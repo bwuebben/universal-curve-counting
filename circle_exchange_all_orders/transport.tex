@@ -1,0 +1,128 @@
+\section{One change of basis for both steps}\label{sec:transport}
+
+Moving the cut across a ray in \eqref{J} changes a product on each side of a partial transpose. We first compute this change on one pair of oscillators. Throughout this section a ray has primitive direction $(d,a)$ with $d,a>0$. For mode $r$ abbreviate
+\[
+ C_0=c^{dr},\quad \Sigma=s^{ar},\quad \rho=\Sigma^{1/2},
+ \quad\beta=(1-\Sigma)/\rho,\quad u=Y^{ar}/X^{dr}.
+\]
+Let $A_1=P^V_+$ and $A_2=P^W_+$ in the notation of \eqref{primitive}. Divide $P^V_-$ and $P^W_-$ by $z_r(C_0^{-1/2}-C_0^{1/2})$ and $z_r(\Sigma^{-1/2}-\Sigma^{1/2})$, respectively, to obtain $l_1,l_2$. By \eqref{ray} the commutators are $[l_i,A_j]=\delta_{ij}$. Distinct modes of a ray commute. The two creation operators raise the corresponding degrees by $dr$ and $ar$, while the annihilation operators lower them by the same amounts.
+
+For this ray the space is a polynomial module in the creation operators, with coefficients in the joint kernel of the annihilation operators. Indeed an operator pair with $[l,A]=1$ and locally nilpotent $l$ has projection $\sum_{j\ge0}(-A)^jl^j/j!$ onto $\ker l$. The Taylor expansion with this projection gives the claimed decomposition, successively for the commuting pairs. All its sums terminate in a fixed degree. A matrix $g$ on the two creation generators in each mode acts by linear substitution on their polynomial algebra and by the identity on the joint kernel. Denote this action by $\Gamma(g)$ for one mode or $\Gamma_w((g_r)_r)$ on a whole ray $w$. The common kernel need not be one-dimensional. Its degree-zero part is spanned by the vacuum.
+
+\subsection*{The kernel at one ray}
+For a column $\eta$ write $A_\eta=\sum_i\eta_iA_i$, and for a row $\xi$ write $l_\xi=\sum_i\xi_il_i$. In these coordinates the two equations \eqref{primitive} say $JA_\eta=A_{\eta'}J$ and $Jl_\xi=l_{\xi'}J$, where
+\[
+ \eta=\binom{1}{-\rho},\quad \eta'=\binom{1}{-C_0\rho},\qquad
+ \xi=(C_0-1,\beta/\Sigma),\quad
+ \xi'=((C_0-1)/\Sigma,\beta/\Sigma).
+\]
+Let $J^-$ denote the same cut with this ray placed in the high factor instead. The one-mode change in $J$ has an elementary rational form. Define
+\begin{equation}\label{g}
+ g=\frac1{1-C_0u}
+  \begin{pmatrix}1-u&u\beta\\-\rho(C_0-1)&\Sigma-C_0u\end{pmatrix},
+ \qquad \widehat g=\diag(1,u)\,g\,\diag(1,u)^{-1}.
+\end{equation}
+Its determinant is $(\Sigma-u)/(1-C_0u)$. The parameter $u$ is free in the calculation that follows.
+
+\begin{lemma}\label{cross}
+Moving one ray across the cut gives
+\[
+ J\,\Gamma_w((\widehat g_r)_r)=\Gamma_w((g_r)_r)\,J^- .
+\]
+The same formula holds with $g_r,\widehat g_r$ evaluated at $u=0$ or at $u=\infty$.
+\end{lemma}
+
+\begin{proof}
+Use variables $z=(z_1,z_2)^{\mathsf T}$ on the polynomial space of one mode and dual variables $w'=(w_1,w_2)^{\mathsf T}$. For any input and output coefficient in the joint kernel, let $\mathcal K(z,w')$ be the corresponding matrix coefficient of $J\exp(z^{\mathsf T}w')$, where $J$ acts on $z$. This divided-power convention turns creation on the left and annihilation on the right into multiplication by $z_i$ and $w_j$. The two equations become
+\[
+  \partial_{w',\eta}\mathcal K=z^{\mathsf T}\eta'\mathcal K,\qquad
+  \partial_{z,\xi'^{\mathsf T}}\mathcal K=\xi w'\mathcal K .
+\]
+Here $\partial_{z,v}$ means the derivative in direction $v$. Write
+\[
+ v=\frac{\Sigma}{\Sigma-u}\binom{-u}{\rho},\qquad
+ h=\frac{(u(C_0-1),\beta)}{1-C_0u}.
+\]
+Multiplication in dimension two gives
+\[
+ g^{-1}=1+v\xi',\qquad \widehat g=1+\eta h,\qquad
+ v\xi\widehat g+\eta'h=
+   \begin{pmatrix}0&\beta\\ \rho(C_0-1)&0\end{pmatrix}.
+\]
+The kernel of $\Gamma(g)^{-1}J\Gamma(\widehat g)$ is
+$\mathcal K(g^{-\mathsf T}z,\widehat g w')$. First translate $z$ along $\xi'^{\mathsf T}$ holding $\widehat g w'$ fixed, and then translate $w'$ along $\eta$. Integrating the displayed directional equations multiplies $\mathcal K(z,w')$ by
+\begin{equation}\label{normal}
+       \exp\!\left(\beta z_1w_2+\rho(C_0-1)z_2w_1\right).
+\end{equation}
+These are formal Taylor identities in homogeneous polynomials. In an individual matrix entry the multiplications on the left can only raise the output degree, and the differentiations on the right can only lower the input degree.
+
+To identify \eqref{normal} with the cut, take the partial transpose again. The first bilinear term inserts on the left the positive ray generator
+$P^V_+\otimes P^*_- /z_r$. The second inserts on the right
+$-(C_0\Sigma)^{1/2}P^V_-\otimes P^*_+/z_r$. Denote the exponential of the first insertion by $F$ and that of the negative of the second insertion by $Q$. The transformed partial transpose is $FJ^{\trp}Q^{-1}$. In \eqref{J} the flipped ray adjoins the high product on the far left and the inverse of its centrally weighted factor removes the ray on the far right. The result is exactly $(J^-)^{\trp}$ for this mode. Distinct modes may be taken successively since they commute on each side. At fixed input and output only finitely many terms of \eqref{normal} act. The right hand side of \eqref{normal} is independent of $u$, and both rational matrices and their inverses are regular at $0,\infty$.
+\end{proof}
+
+\subsection*{The ordered product}
+Let $P$ be the product, in decreasing order of positive slopes, of the $\Gamma_w((g_r)_r)$, and set $\widehat P=L_0 P L_0^{-1}$. Indeed conjugation by $L_0$ acts in mode $r$ by $\diag(X^{dr},Y^{ar})$, giving $\widehat g$ in \eqref{g}. The product takes place over $\kk(x,y)[[\eps]]$, with $X=\eps x$ and $Y=\eps y$. On the diagonal ray $a=d$ the ratio in \eqref{g} is left as a rational function of $x,y$.
+
+\begin{proposition}\label{ordered}
+The product $P$ and its inverse exist coefficientwise, preserve the vacuum and its dual, and satisfy
+\begin{equation}\label{horizontal}
+              T\widehat P=P\,N T'N^{-1}.
+\end{equation}
+\end{proposition}
+\begin{proof}
+Here are the bounds used to order the slopes. For a pair of partitions $i$ write $|i|$ for its total size. For a matrix on the left of a cut impose
+\begin{equation}\label{bound}
+       {\rm ord}_{\eps} M[i,j]\ge \max(0,|j|-|i|).
+\end{equation}
+For a matrix on the right impose the transposed bound. In a product of left matrices every decrease of total degree from column to row costs at least that decrease in $\eps$-order. Hence a path ending at row $i$, modulo $\eps^M$, visits only degrees $<|i|+M$. The right bound gives the same assertion starting from its column. In particular a product with a single unrestricted constant matrix in the middle is associative between left and right matrices satisfying these bounds.
+
+When $a>d$, expand \eqref{g} at $u=0$, and when $a<d$, at $u=\infty$. For example, at a steep ray conversion of one second generator into a first lowers degree by $r(a-d)$, and the upper right entry of $g$ is divisible by $u$. At a shallow ray the lower left entry is divisible by $u^{-1}$. This proves \eqref{bound} for $g$ on every polynomial monomial. The inverse enjoys the same divisibilities. The hatted matrices give the transposed bound. For each ray replace the pair temporarily by its values at the chosen end, using $0$ on the diagonal. The unhatted constant matrix weakly raises total degree and the hatted one weakly lowers it. On degrees at most $n$ the compressed constants are identities whenever $\max(d,a)>n$. For example at a steep ray only the second generator is rescaled, and converting a first into a second leaves the compression if $ar>n$. At a shallow ray interchange the roles of the generators. If $\min(d,a)>n$, even the full substitution acts trivially there. Otherwise the error from taking constants is divisible by $\eps^{|a-d|}$ off the diagonal. Consequently, for a fixed degree bound $n$ and precision $M$, all that can matter are finitely many rays with $\max(d,a)\le n$, or with $\min(d,a)\le n$ and $|a-d|<M$. These bounds prove convergence of the forward and reverse products and allow their multiplication in either order to give the identity. Each substitution preserves the constant polynomial and has constant term one on the vacuum. Since the common-kernel decomposition is homogeneous, positive-degree vectors have no vacuum coefficient after substitution.
+
+For an interval of slopes the relation between the actual cuts can be obtained directly from convex paths. Let $\alpha>\delta$ be its bounding cuts. For $I=(\delta,\alpha]$ take in increasing slope order the raising exponentials of the proof of Lemma~\ref{cross} in $F_I$, and the lowering exponentials with their \emph{positive} sign in $Q_I$. At the vertical endpoint omit the vertical ray from $I$. Splitting a convex path at both ends of $I$ gives
+\[
+               J_\delta^{\trp}\,Q_I=F_I\,J_\alpha^{\trp}.
+\]
+Indeed each side sums the same concatenations: one copy of the interval paths adjoins the high path on its left in the flipped evaluation, and another adjoins the low path on its right in the centrally weighted evaluation. Their coefficients multiply because the two cutoffs do not split a ray. For fixed labels, an edge $(d,a)$ entering $F_I$ must satisfy $d\le N_1({\rm out}),\,a\le N_2({\rm out})$, and the corresponding bounds for $Q_I^{\pm1}$ use the input. The path bounds following \eqref{J} apply to each of the remaining terms. This proves the interval identity entrywise, without any induction over the ordered set of rational numbers.
+
+After undoing the partial transpose, every crossing in this interval acts by \eqref{normal}. Each nonconstant summand raises on the left and lowers on the right. Its central entry has neither degree larger than the prescribed output or input total degree, respectively. It uses a generator of degree at least $r\max(d,a)$ on one side. Consequently on degrees at most $n$ one may compose just the finitely many crossings with $\max(d,a)\le n$. Their intermediate matrices have the same compressions as the actual intervening cuts by the interval identity just proved. The constant case of Lemma~\ref{cross} can therefore be applied in decreasing order on these compressions. The constant unhatted substitutions raise degree and the hatted ones lower it, so their respective compressed products are multiplicative. We obtain the identity for the two ordered products of constants throughout any gap between chosen rays. The argument applies equally to an open end, by assigning the boundary ray to the adjacent factor.
+
+Now choose a finite set of slopes, insert the actual rational matrices there and the interval products of constants in the gaps. The interval identities and Lemma~\ref{cross} telescope, giving the upper endpoint times the hatted product equal to the unhatted product times the lower endpoint. These are well-defined mixed products by \eqref{bound}. Increase the finite set. In any fixed entry to precision $M$, taking $n=\max(|i|,|j|)+M$ in the bounds above gives the full products on both sides after finitely many insertions. Proposition~\ref{ends} identifies their endpoints and proves \eqref{horizontal}.
+\end{proof}
+
+\subsection*{The downward step}
+Inversion of the parameters and the adjoint for the original Macdonald scalar products give a semilinear anti-automorphism $B\mapsto B^\ddagger$ of the matrices wherever their products exist. More explicitly let $b_i$ be the reciprocal squared norm of the monic basis vector $i$. Then $B^\ddagger[i,j]=(b_i/b_j)\iota(B[j,i])$, where $\iota$ sends $s^{1/2},c^{1/2}$ to their inverses. Thus the form in this formula is taken after inverting the matrix entries. The square of $\ddagger$ is conjugation by $k_0$, since the ratio $\iota(b_i)/b_i$ equals $c^{N_1(i)}s^{N_2(i)}$ by the Macdonald norm formula.
+
+In particular $T_D=T^\ddagger$. To see this, the one-variable strip $P_{\mu/\nu}[1]$ is invariant under simultaneous parameter inversion, which multiplies the Macdonald form on each homogeneous degree by a scalar. The ratio of norms turns the transposed strip into $Q_{\mu/\nu}[1]$. On the second space $(p_r)^\dagger=\partial_r/a_r$ exchanges Cauchy multiplication and plethystic translation. Inverting a monomial in \eqref{alph} takes its dual, and $\iota(a_r)=s^r a_r$. Substitution in \eqref{T} gives exactly $K(v_1,u_1)$ with the two labels reversed. Parameter exchange commutes with this adjoint, so $(T')^\ddagger=T_D'$.
+
+Extend this operation to $\#$ by sending $X$ to $X/c$, $Y$ to $Y/s$, and leaving $\eps$ fixed. Denote its action on scalars by $\iota_1$, so $\iota_1(u)=C_0u/\Sigma$. Set $e=\diag(1-C_0,1-\Sigma)$. The ray adjoint in the normalized Fock modules is
+\[
+ A_i^\ddagger=\omega e_{ii}l_i,\qquad
+ l_i^\ddagger=A_i/(\omega e_{ii}),\qquad
+ \omega=(-1)^{dr+1}z_r/\{s\}_1^{2dr}.
+\]
+We give the ray calculation from \eqref{axes}. For $v=(n,h)$ in the closed first quadrant set
+\[
+ m_V(v)=-\left(\frac{-c^{1/2}}{\{s\}_1^2}\right)^n,\qquad
+ m_W(v)=-\left(\frac{-1}{\{s\}_1^2}\right)^n s^{h/2}.
+\]
+On either space we claim $(P_v)^\ddagger=m(v)P_{-v}$. On the coordinate axes this follows directly from \eqref{axes}. Inversion exchanges the two corner alphabets and the adjoint of $p_r$ on the monic space at $(p,t)$ is $r(1-p^r)\partial_r/(1-t^r)$. For instance on the vertical axis of $V$ the eigenvalue $-c^{r/2}\chi_\lambda(p^{-r},s^{-r})$ becomes $-c^{-r/2}\chi_\lambda(p^r,s^r)$, giving multiplier $-1$.
+
+For an interior vector $v=jv_0$ choose primitive parents $v',v''$ in the closed quadrant with sum $v$ and $\det(v',v'')=j$. Choose a solution of $\det(v',v_0)=1$ with $v'$ coordinatewise between zero and $v_0$, and put $v''=jv_0-v'$. Both parents are primitive because they have determinant $\pm1$ with $v_0$. The triangle has no interior lattice point by Pick's formula and both parents have smaller sum of coordinates. The Hall commutators $[P_{\pm v'},P_{\pm v''}]$ are $-z_1Q_{\pm v}$, where $Q_{\pm v}$ is the coefficient of $t^j$ in $\exp(\sum_{i\ge1}\{c\}_i P_{\pm iv_0}t^i/i)$. Under adjunction the commutator reverses and $\iota(z_1)=-z_1$. The sign of the antiaction on $W$ occurs on both sides and cancels. Inductively $Q_v^\ddagger=-m(v)Q_{-v}$, since $m(v')m(v'')=-m(v)$. Every lower monomial of length $a$ in the exponential acquires $a$ signs from $\{c\}_i$ and the product of its multipliers is $(-1)^{a-1}m(v)$. Subtracting these terms leaves the asserted formula for $P_v$. The definitions of $l_i$ give the first adjoint formula, and squaring $\ddagger$ gives the second. For a rank-one substitution one has $\Gamma(1+v h)=\sum_{j\ge0} A_v^j l_h^j/j!$ by Taylor expansion. Adjunction of this formula yields
+\[
+        \Gamma(g)^\#=\Gamma(g^\flat),\qquad
+        g^\flat=e^{-1}\iota_1(g)^{\mathsf T}e .
+\]
+Elementary rank-one substitutions generate the general linear group, and both operations reverse products. Put $d_0=\diag(1,C_0/\Sigma)$. Substituting $C_0^{-1},\Sigma^{-1},\rho^{-1},C_0u/\Sigma$ in \eqref{g} gives
+\[
+       \widehat g^\flat=g^{-1},\qquad
+       g^\flat=(d_0\widehat g d_0^{-1})^{-1}.
+\]
+Conjugation by $k_0$ acts by $d_0$ on the substitutions, since it acts on the generators by the scalar multiple $\diag(C_0^{-1},\Sigma^{-1})$ of $d_0$. Reversing the ordered factors therefore gives $\widehat P^\#=P^{-1}$ and $P^\#=(k_0\widehat P k_0^{-1})^{-1}$. Transposition preserves the finite-entry bounds with their roles reversed. Applying $\#$ to \eqref{horizontal}, using $N^\#=N^{-1}$, and clearing inverses gives
+\[
+             T_D k_0\widehat P k_0^{-1}=P\,N T_D'N^{-1}.
+\]
+
+\begin{proof}[Proof of Theorem~\ref{local}]
+Put $S=PN$. Give the prime steps the exchanged parameters and exchanged spaces, including $X\leftrightarrow Y$. Then their degree operators in our ordering are again $L_0,k_0$. Multiplying the two transport identities by the degree operators gives $HS=SH'$ and $DS=SD'$. The vacuum and its dual are fixed by $S$. Sliding $S$ through an entire boundary word therefore preserves its empty-to-empty matrix coefficient. By Proposition~\ref{transfer} this is the desired identity at $(X,Y)$. Substitution $(x,y)\mapsto(\eps x,\eps y)$ is injective. The disk formulas themselves have coefficients in $\QQ(s,c)$, which proves the assertion over that field.
+\end{proof}

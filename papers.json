@@ -206,6 +206,24 @@
       "archive_url": "https://doi.org/10.5281/zenodo.24579580",
       "website_url": "https://bwuebben.github.io/papers/quadratic-cubic-circle-exchange/",
       "version": "1.0"
+    },
+    {
+      "slug": "all-orders-circle-exchange",
+      "title": "Circle exchange for stable pairs on balanced local curves",
+      "author": "Bernd Johannes Wuebben",
+      "orcid": "0009-0002-4588-3284",
+      "date": "2026-11-28",
+      "status": "Preprint",
+      "pdf": "circle_exchange_all_orders/main.pdf",
+      "pages": 20,
+      "sha256": "77e44639a14f8644410d06d39e755c10aa0d8d33a62e4568f6935104b44cd334",
+      "doi": "10.5281/zenodo.24760268",
+      "concept_doi": "10.5281/zenodo.24760268",
+      "version_doi": "10.5281/zenodo.24760269",
+      "archive_url": "https://doi.org/10.5281/zenodo.24760268",
+      "website_url": "https://bwuebben.github.io/papers/all-orders-circle-exchange/",
+      "version": "1.0",
+      "revision_date": "2026-12-02"
     }
   ]
 }

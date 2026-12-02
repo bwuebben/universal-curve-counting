@@ -1,0 +1,92 @@
+\section{The boundary of a partition}\label{sec:boundary}
+
+Take $s,c$ algebraically independent and put $p=sc$. An alphabet is a finite virtual sum of monomials. We write $U^*$ for inversion of its monomials and $p_r[U]$ for the operation raising them to the $r$th power with their multiplicities unchanged. We use plethystic notation for symmetric functions. In particular $f[Z+U]$ replaces the power sum $p_r[Z]$ by $p_r[Z]+p_r[U]$.
+
+Give a box coordinates $(i,j)$ starting at zero, with $i$ increasing to the right. Let $h$ and $l$ denote its hook and leg lengths. For a filling $d$ put
+\[
+ E_d=\sum_{(i,j)\in\lambda} y^{j-i}s^{-j}p^{-d_{ij}},
+ \qquad H_y(E)=\frac{E-(1-y)EE^*}{1-p},\qquad U_d=H_y(E_d)-H_y(E_0).
+\]
+Write $R_a(\sum n_w w)=\prod((1-aw)/(1-w))^{n_w}$ and
+$F_a(z)=\sum_{j\ge0}(a;p)_j z^j/(p;p)_j$, where
+$(a;p)_j=\prod_{i=0}^{j-1}(1-ap^i)$. The normalized stable-pair vertex of the disk is \cite[\S2]{w2}
+\begin{equation}\label{disk}
+ A_{\lambda;c,s}(x,y)=
+    \prod_{\square\in\lambda} F_c(y^{h}s^{-l})
+    \sum_d (x/c)^{|d|} R_c(U_d).
+\end{equation}
+To obtain the formula, on the affine line the box sheaf of a filling has divisor $d_{ij}[0]$. Multiplication by the two coordinates gives the inclusions into the adjacent box lines. Its polarization is $H_y(E_d)$ by the two-term coordinate Koszul calculation in \eqref{pol}. Relative to the empty filling the change $U_d$ has rank $|d|$. The virtual canonical root contributes $(\det U_d)^{-1}c^{-|d|/2}$, the reflected dual Euler contributes $(-1)^{|d|}\det U_d$ times $R_c(U_d)$, and the ordered external lines with the counting sign give $(-x)^{|d|}c^{-|d|/2}$. The empty Euler is the displayed hook product from the positive Hilbert tangent. Interchanging the internal and external pairs replaces $(x,y;c,s)$ by $(y,x;s,c)$ in these factors \cite[\S5]{w1}.
+
+The differences $(p^e-1)/(1-p)$ in $U_d$ are finite Laurent polynomials. At $y$-degree zero the diagonal terms from a single box are $s^{-j}p^{-i'}$, $i'>0$. For a pair of boxes only equal or consecutive contents contribute. At equal content the two boxes either coincide, giving zero, or lie in different rows. At consecutive contents a pair in the same row or in consecutive rows is ordered along a row or a column. The weak inequalities on $d$ then exclude the monomials $1$ and $sp^{-1}=c^{-1}$, the only possible singular factors. More explicitly, in a same-row term from consecutive contents the exponent of $p$ is strictly negative, and for row difference $+1$ the exponent is nonnegative. Thus one can collect the characters before applying $R_c$. Negative powers of $y$ in an individual monomial cause no pole at $y=0$, since
+\begin{equation}\label{reflect}
+              R_c(w)R_c(1/(cw))=c .
+\end{equation}
+For one box $U_d=p^{-1}+\cdots+p^{-d}$. Reflection gives $c^{-d}R_c(U_d)=(s;p)_d/(p;p)_d$, so \eqref{disk} becomes $F_s(x)F_c(y)$.
+
+\subsection*{Two spaces of symmetric functions}
+Let $V$ and $W$ be copies of the symmetric functions with monic Macdonald bases at $(p,s)$ and $(p,c)$ respectively. We write $P,Q$ for mutually dual Macdonald functions, using the parameters of the indicated space. If $\alpha$ is a partition, write $|\alpha|$ for its size. In $V\otimes W$ denote the two degrees by $N_1,N_2$ and the tensor of the two constants by $e_0$. In either factor the vacuum vector is the degree-zero symmetric function $P_{\varnothing}=1$. The vacuum projection sends a symmetric function to its constant term times $1$. Applying this projection on both sides of an operator in one factor selects the matrix block indexed by the empty partition in both row and column of that factor. The Cauchy kernel in $W$ is
+\[
+ \Pi_c[ZU]=\exp\sum_{r\ge1}\frac{1-c^r}{r(1-p^r)}p_r[Z]p_r[U].
+\]
+Set $K(v,u)f[Z]=\Pi_c[Zv]f[Z+u]$. Its coefficient from $P_\beta$ to $P_\alpha$ is $\sum_\gamma Q_{\alpha/\gamma}[v]P_{\beta/\gamma}[u]$ by the skew Cauchy formula \cite[Ch.~VI, \S7]{mac}.
+
+Let $l_0$ be the number of rows. Trace the boundary in lattice coordinates from $(0,l_0)$ to $(\lambda_1,0)$, increasing $i$ or decreasing $j$ at each step. Call $(1,0)$ a horizontal step ($e=0$) and $(0,-1)$ a downward step ($e=1$). Each cut between steps meets a diagonal of fixed content. Read the entries of $d$ on it from southeast to northwest to obtain a partition $\mu$. At a horizontal step $\mu$ grows by a horizontal strip, and at a downward step it shrinks by one, where a strip can be empty. Conversely two interlacing successive partitions impose exactly the inequalities between neighbors on the two diagonals. The length at any cut is bounded both by the number of preceding horizontal steps and by the number of following downward steps. With empty end partitions these are exactly the possible fillings, and $|d|$ is the sum of the sizes of their slices.
+
+For example, the filling of shape $(3,2)$ and its successive slices are
+\[
+ \begin{array}{|c|c|c|}\hline 1&2&4\\ \hline
+   2&3&\multicolumn{1}{c}{}\\ \cline{1-2}\end{array}
+ \qquad
+ \varnothing\,\xrightarrow{H}\,(2)\,\xrightarrow{H}\,(3,1)
+   \,\xrightarrow{D}\,(2)\,\xrightarrow{H}\,(4)\,\xrightarrow{D}\,\varnothing .
+\]
+The five entries of the filling have sum $12$, also the total size of the four interior slices. A single horizontal step can thus carry more than one unit of Euler degree.
+
+For a step from $\mu$ to $\nu$ form the alphabets
+\begin{equation}\label{alph}
+ \begin{split}
+ \chi_\mu&=1+(s-1)\sum_{j\ge1}s^{-j}(p^{\mu_j}-1),\\
+ v_e&=(\chi_\mu-s^{-e}\chi_\nu)/(s-1),\qquad
+ u_e=(s^e\chi_\nu^*-s\chi_\mu^*)/(s^{-1}-1).
+ \end{split}
+\end{equation}
+As a matrix on $V$ with entries acting on $W$, the two unweighted steps are
+\begin{equation}\label{T}
+ T_{\mu\nu}=P_{\nu/\mu}[1] K(v_0,u_0),\qquad
+ (T_D)_{\mu\nu}=Q_{\mu/\nu}[1] K(v_1,u_1).
+\end{equation}
+The strip coefficients here have parameters $(p,s)$. The row index is the earlier cut. For bookkeeping take $X=\eps x$, $Y=\eps y$, and put
+\[
+ L_0=X^{N_1}Y^{N_2},\qquad k_0=c^{-N_1}s^{-N_2},\qquad
+ H=T L_0,\qquad D=T_D k_0 L_0 .
+\]
+The letter $L_0$ denotes a degree operator, distinct from the Poincar\'e bundle. Multiplication on the right assigns the counting monomial to the later cut.
+
+\begin{proposition}\label{transfer}
+Replace the boundary steps of $\lambda$ by $H,D$ in order and denote the resulting word by $W_\lambda(H,D)$. Then
+\[
+   A_{\lambda;c,s}(\eps x,\eps y)
+          =e_0^{\mathsf T}W_\lambda(H,D)e_0 .
+\]
+\end{proposition}
+
+\begin{proof}
+Fix the first partition at each cut. Let $e_i$ be the step type and $r_i$ the number of downward steps remaining after step $i$. The coefficient of the filling at $y=0$, with $x^{|d|}$ removed, is the product of the one-variable strip coefficients in \eqref{T}, with a factor $c^{-|\nu|}$ for each downward step. This is the termwise Macdonald weight of \cite[\S5, Lem.~5.1]{w1}, using the interlacing formula of \cite[Props.~6--7]{ds}. The power of $c$ follows also by giving the boundary vertex at content $j$ and height $r$ the character $x^jc^r$: its ratio across a step is $x/c^{e_i}$. This uses the value at $y=0$ for each filling, before summing over fillings.
+
+To restore the $y$-dependence write $V_d=E_d^*$ and
+\[
+   C_h(d)=[y^h]\{sV_d+V_d^*-(1-y)(1-s/y)V_dV_d^*\}.
+\]
+By \eqref{reflect}, $(1-p)(U_d-c^{-1}U_d^*)$ is the difference of this character at $d$ and at $0$. The factor multiplying the value at $y=0$ in \eqref{disk} is consequently
+\[
+ \exp\sum_{h,r>0}\frac{1-c^r}{r(1-p^r)}y^{hr}p_r[C_h(d)] .
+\]
+Indeed the $d=0$ terms removed in the difference are restored by the hook product. To see this and to compute $C_h(d)$, put $v_i=v_{e_i},u_i=u_{e_i}$ at successive steps. One has
+\begin{equation}\label{diagfact}
+ C_h(d)=\sum_{j-i=h}s^{r_{j-1}-r_{i-1}}u_i v_j\qquad (h>0).
+\end{equation}
+Here is the telescoping calculation. Let $l_0$ be the number of rows, $Z_i$ the sum of $s^{j}p^{d_{aj}}$ over the diagonal of content $a-j=i-l_0$, and $Z_i=0$ outside the path. Set $B_i=(s-1)Z_i+s^{\max(0,l_0-i)}$. Summation along a diagonal gives $B_i=s^{r_i}\chi_{\mu^{(i)}}$ at the $i$th cut. The two differences $(B_{i-1}-B_i)/(s-1)$ and $(B_i^*-sB_{i-1}^*)/(s^{-1}-1)$ are therefore $s^{r_{i-1}}v_i$ and $s^{-r_{i-1}}u_i$. Multiply the second difference at $i$ by the first at $i+h$ and sum. Writing $J_h=\sum_i Z_{i+h}Z_i^*$, the quadratic terms are $J_{h-1}-(1+s)J_h+sJ_{h+1}$. The linear terms telescope to $sZ_{l_0+h}+Z_{l_0-h}^*$. These are the quadratic and linear terms of $C_h(d)$. At empty heights only a horizontal step followed by a downward step contributes. Such pairs are the boxes of $\lambda$, and their distance and difference in height give $h$ and $-l$.
+
+It remains to contract the second labels in \eqref{T}. For fixed first labels the action of a step on a function of $Z$ is multiplication by $\Pi_c[Zv_i]$ followed, on its argument, by $Z\mapsto Y s^{-e_i}(Z+u_i)$. Thus a factor inserted at step $j$ contracts with the translation at $i<j$ with argument
+$Y^{j-i}s^{-\sum_{i\le h<j}e_h}u_iv_j$. This is the summand of \eqref{diagfact} with its power of $Y$. The empty end labels remove all remaining factors involving $Z$. Every coefficient uses finitely many intermediate labels, since their total size is paid for at the corresponding cut. Multiplication by the first-label weights $X^{|d|}$ finishes the proof.
+\end{proof}

@@ -1,0 +1,86 @@
+\section{The index on the Picard variety}\label{sec:family}
+
+We return to the fivefold \eqref{five}. Its two fixed threefolds have the same compact curve and different deformation theories. The disk identity applies to them only after their determinant lines and the lower limits of their Euler gradings have been matched. We give the comparison here.
+
+\subsection*{The ordered determinants}
+Write $\pi$ for projection off the curve, also after base change to a moduli space of pairs. Projection of the support of a pair to the curve is proper and affine, hence finite. The direct image $E$ of the pure sheaf is torsion free on the smooth curve and has rank $m$. In flat families it is a vector bundle. Put $\mathcal D(E)=\det R\pi_*E$, $M=K/L$ (the slash denotes tensoring by the inverse line), and $c=\kappa^{-1}$. We suppress constant lines with trivial character. The index is the equivariant push to $B$ of the virtual structure sheaf with the following determinant and counting monomial. We use the obstruction theory relative to $B$.
+
+On the local curve the polarization and the two factors are
+\begin{equation}\label{pol}
+ \begin{split}
+ P&=R\pi_*\big(E-(1-tL)\End E\big),\qquad T^{\rm vir}=P-\kappa P^\vee,\\
+ &\hspace{14mm} \sigma^{j+\rk P}(\det P)^{-1},\qquad (-q)^j .
+ \end{split}
+\end{equation}
+On the product with the plane put $k=j+mb$. The corresponding expressions are
+\begin{equation}\label{rot}
+ \begin{split}
+ T^{\rm vir}&=R\pi_*\big(E+cE^\vee-(1-q)(1-c/q)\End E\big),\\
+ &\hspace{5mm} c^{k+mb/2}\mathcal D(E)^{-1}
+         \langle\det E,L/K\rangle,\qquad (-t)^k .
+ \end{split}
+\end{equation}
+Angular brackets denote the Deligne pairing on $C$. In both cases the quadratic term comes from the two coordinate equations in the Koszul resolution of the diagonal. The linear terms are the section of the pair and its Serre dual. In \eqref{pol} curve duality pairs the two halves because the product of the two normal lines is $\kappa K$. The square root of the virtual canonical line is $\sigma^{\rk P}/\det P$, and the ordered external lines in the modified sheaf of \cite{no} supply $\sigma^j$. In \eqref{rot} the endomorphism term has trivial determinant. To check the remaining root, for a line $H$ use
+\[
+ \mathcal D(EH)/\mathcal D(E)
+ =\big(\mathcal D(H)/\mathcal D(\OO)\big)^m\langle\det E,H\rangle .
+\]
+It follows by additivity from the determinant formula for two lines. The underlying square of the root is
+$\mathcal D(EL)/(\mathcal D(EM)\mathcal D(E)\mathcal D(E^\vee))$.
+Relative duality identifies $\mathcal D(E^\vee)$ with $\mathcal D(EK)$ and $\mathcal D(M)$ with $\mathcal D(L)$. The displayed expression in \eqref{rot} chooses its root in the family, with character exponent $(\chi(EM)-\chi(E^\vee))/2$. This reproduces the ordering of \cite[Lem.~2.1]{w1}.
+
+\subsection*{The common expansion}
+First localize at the antidiagonal circle of the two internal lines in either threefold. Every invariant finite support fiber lies at the origin, so the support cycle of a fixed pair is $m[C]$. Compactifying the two-plane bundle projectively, the stable-pair support morphism is proper over this cycle. The fixed moduli therefore have proper pushforward to $B$. On them take the virtual structure sheaf divided by $\laa((T^{\rm mov})^\vee)$ and multiply by the determinant and counting monomial above.
+
+We specify the integral form of localization used here. Let $i$ denote the fixed inclusion and represent the moving obstruction complex on the fixed scheme by moving bundles $[N^{-1}\to N^0]$ in cotangent degrees. Such resolutions exist on these equivariantly quasi-projective moduli by the resolution property and perfect amplitude $[-1,0]$. The virtual pullback for $N^0[1]\to L_i$ satisfies the two identities
+\[
+ i^! i_*(\alpha)=\laa(N^0)\alpha,\qquad
+ i^!\OO^{\rm vir}=\laa(N^{-1})\OO^{\rm vir}_{\rm fix}.
+\]
+The first is the zero-section Koszul identity. The second is the excess obstruction-bundle identity for the fixed theory \cite[Prop.~2.14, Lem.~3.6 and proof of Thm.~3.3]{qu}. Both take place over $\ZZ$. Keep the full torus $T$ and denote the internal circle by $A$. Thomason's concentration theorem makes $i_*$ an isomorphism on inverting $1-\chi$ for full characters $\chi$ whose restriction to $A$ is nontrivial \cite{thom}. Choose a splitting of the tori and expand in the $A$ character. Every such scalar is invertible there. A bundle on the fixed scheme decomposes into $A$-weight bundles with residual action. The Euler of each moving summand has a unit extremal coefficient, either $1$ or its signed determinant line. Its inverse therefore has integral Laurent coefficients in the residual equivariant group. The two Koszul identities give the localization formula in this expansion. After proper pushforward to $B$ each residual character is a Laurent polynomial in $\sigma$. Applying concentration once more for the residual torus gives the fully fixed sum.
+
+For a diagram $\lambda$ let $H_\lambda=\sum_{\square}h$. In the first theory the box $(i,j')$ contributes the line $L^{-i}M^{-j'}\OO(D_{ij'})$ with its torus character, where $D_{ij'}$ is an effective divisor. Its Euler characteristic is $-b(1+i+j')+|D_{ij'}|$. Thus the lowest power of $q$ is $-bH_\lambda$, and the excess $n$ is the sum of the divisor lengths. The hook sum equals $\sum(1+i+j')$ by counting arms and legs in each row and column. It is at most $m(m+1)/2$, since a box has at least $i+j'$ strict predecessors in any linear extension of the diagram. In the Euler ratios of \eqref{pol} reflection of a negative $t$ weight produces only a volume monomial. Hence all $t$ exponents are nonnegative.
+
+In the second theory $k=\sum|D_{ij'}|$. The apparent $q$ shift of a modification cancels with its determinant. Indeed let $V=\sum q^{j'-i}$, $P_1=\sum |D_{ij'}|q^{j'-i}$ and use $*$ for $q\mapsto q^{-1}$. Forgetting volume weights only in the ranks, the change in \eqref{rot} from the empty divisors is
+\[
+ F=P_1-P_1^*-(1-q)(1-q^{-1})(P_1V^*-VP_1^*).
+\]
+It is antisymmetric and $\sum_{h>0}h[q^h]F=F'(1)/2=P_1'(1)$. This is the change of the leading exponent under reflection of the moving Euler factors. The inverse determinant of cohomology contributes $-P_1'(1)$. The two external degrees are equal. The empty tangent is $-b$ times the Hilbert-scheme tangent in its ranks, with positive weights of exponents $h$ for the boxes. Its leading $q$ exponent is again $-bH_\lambda$. Keeping the leg weights and the determinant gives, in either theory, the scalar \cite[\S7.1]{w1}
+\begin{equation}\label{empty}
+       (-1)^{mb}q^{-bH_\lambda}
+          c^{\,b\sum_{\square}(l+1/2)} .
+\end{equation}
+In particular disk bidegree $(n,k)$ occurs at $q^{-bH_\lambda+n}t^k$. Finally $\rk P=j+m^2b$ in \eqref{pol}. The half character in \eqref{pol} and \eqref{rot} has the same parity as $mb$ in powers of $\sigma$. After multiplication by $\sigma^{mb}$ the coefficient ring of either degree sum is $K^0(B)[\kappa^{\pm1}]$.
+
+\subsection*{Two divisors on the curve}
+It remains to justify using the disk calculation before integration over the Picard variety. We give the argument of \cite[Prop.~7.1]{w1} for unrestricted bidegree. Write $C^{(n)}$ for the $n$th symmetric power. Remove \eqref{empty}. Both sides at $(n,k)$ are pushes of classes on
+\[
+               C^{(n)}\times C^{(k)}\times B.
+\]
+The first divisor records the $n$ units counted by $q$, the second the $k$ units counted by $t$. On the first threefold the first divisor is the sum of the box divisors. Their incidence scheme is the double nested Hilbert scheme. The fully fixed virtual sheaf on it is the structure sheaf \cite[Thm.~6.1]{mon}. The equivariant fixed theory pulls back along $B$, since in every fixed arrow and its relation the two box-line twists cancel against the character line of the arrow. The map adding the divisors is finite, being a closed restriction of a finite addition map.
+
+The other divisor comes from the coefficient of a symmetric algebra. To see why this construction is local in both colors, subtract the empty tangent. For any line $H$ and box divisors $A,D$ the difference $H(A-D)-H$ pushes to the difference of two finite bundles,
+\[
+ \pi_*(H(A-D)|_A)-\pi_*(H|_D).
+\]
+Thus all relative determinants and zero-counting-weight corrections have finite support. Restore the empty Euler factors and reflect negative counting characters. For a positive weight of exponent $h$, the coefficient of multiplicity $e$ is obtained by inserting an effective divisor $M_e$ of length $e$ and adding $hM_e$ to the second divisor. A positive line contributes its norm on $M_e$, a negative line its norm times $\det\pi_*\OO_{M_e}$ with parity $e$. These are the symmetric and alternating parts on the ordered power of the curve. Locally the alternating polynomials are generated over the symmetric ones by the Vandermonde. Curve duality converts dual inputs into the same form. The roles of the two colors are reversed on the plane side, where the relative determinant includes the norm of $L/K$ on the box divisor. These constructions also describe intersections of the two divisors. Expand any inverse Euler of counting weight zero and nontrivial volume weight first in the volume character, reflecting negative weights. Fixed $n,k$ allow only finitely many length allocations, and each Laurent coefficient of the auxiliary expansion is integral.
+
+Consider a point with local multiplicities $(a,e)$. In a coordinate with cotangent character $p$ and a frame of $L$ with character $z$, the derived restriction of the normalized class at this point is
+\begin{equation}\label{punctual}
+ z^e(p;p)_a(p;p)_e\,[x^ay^e] A_{\lambda;c,p/c}(x,y)
+\end{equation}
+in the first theory. For the second replace the series by $A_{\lambda;p/c,c}(y,x)$. Indeed localization on the affine line identifies the nested boxes with the fillings in \eqref{disk}, and the marked factors with its expanded Euler ratios. The affine pushforward divides the restriction by the cotangent Euler of each symmetric power. Their local coordinates are the elementary symmetric functions in the point coordinates, with weights $p,\dots,p^a$ and $p,\dots,p^e$. Restoring both Eulers gives \eqref{punctual}. The power of the frame in the second theory comes from the determinant norm. Theorem~\ref{local} identifies the two restrictions with $p$ still an independent character.
+
+For completeness, equality on the punctual strata can be tested before substituting the cotangent line of $C$ for $p$. Locally represent a pair of divisors by monic polynomials $f,g$. Changes of a separating coordinate with invertible derivative and of a line frame, modulo $(fg)^2$, give a smooth groupoid on these polynomial pairs. Substitution is invertible on the resulting finite algebra by the derivative condition on each local factor and separation of distinct roots. More explicitly, an arrow over $(f,g)$ consists of a new coordinate $h$ in $\CC[z]/(fg)^2$ and a unit giving the new frame. The distinct support points must have distinct $h$-values and $dh$ must be nonzero there. The target pair consists of the characteristic polynomials of multiplication by $h$ modulo $f$ and modulo $g$. Composition is substitution in the finite algebra together with multiplication of the transported units. The coefficients of $h$ and the frame are open conditions in vector bundles. The second neighborhood retains the restrictions of divisor ideals, their conormals and the differential of the coordinate. For example $\OO(-D)|_A$ is the ideal of $D$ modulo its product with the ideal of $A$. Thus the finite-divisor classes just constructed descend to the quotient stack of these data. A pair $(D,M)$ on $C$ maps to this stack by taking its second neighborhood $2(D+M)$, its two subdivisors, and the restriction of $L$. Choosing a separating coordinate and a frame locally realizes this morphism as a flat pullback. On the polynomial chart this is the usual \'etale chart for symmetric powers, as seen by separating coprime factors on completed local rings.
+
+Filter by the number of distinct support points, beginning with the open of maximal support. Each new stratum is regularly embedded in its step of the filtration. At a point of type $(a,e)$ its conormal has simultaneous dilation degrees $2,\ldots,a$ and $2,\ldots,e$ from the centered polynomial coefficients, with one additional degree $1$ for the difference of the centers when both colors occur. Modulo its unipotent radical the stabilizer is the product of dilation and frame tori with permutations of equal types. Its integral representation group is graded by simultaneous dilation, since the latter commutes with the permutations. The conormal Euler has degree-zero part $1$ and all its remaining weights are positive. It is therefore a non-zero-divisor in the representation group. Coherent localization and self-intersection now show inductively that derived restriction to all the strata detects a class. A difference vanishing on the preceding open comes by pushforward from the stratum, where its restriction is precisely this Euler times the preimage.
+
+On disjoint supports the finite constructions split by coprime decomposition, with the graded tensor permutation on equal types. The sign here includes the parity of the relative determinant and the alternating factors. On a permutation cycle the supertrace is the character of the punctual virtual space on the product of the torus elements along the cycle. Thus the integral character equality supplied by \eqref{punctual} persists on the full stabilizer. Stratum detection, flat pullback and proper pushforward to $B$, followed by restoration of \eqref{empty}, prove equality for each diagram over
+\[
+ K^0(B)[\sigma^{\pm1},(1-\sigma^j)^{-1}\ (j\ge1)] .
+\]
+This procedure cancels the two punctual cotangent Eulers while their weights are independent, before any specialization to bundles on the curve.
+
+\begin{proof}[Proof of Theorem~\ref{family}]
+At any $q^jt^k$ there are finitely many diagrams. For each diagram with $n=j+bH_\lambda\ge0$ the comparison uses only local lengths $a\le n$ and $e\le k$, all covered by Theorem~\ref{local}. Sum their equalities. The normalized sums were already shown to belong to the integral Laurent polynomial ring coefficientwise. Each $1-\sigma^j$ has a unit extremal coefficient and hence is a non-zero-divisor over $K^0(B)$, including in the presence of torsion. The substitution $\kappa=\sigma^2$ is also injective. The equality therefore holds in the ring of the theorem.
+\end{proof}

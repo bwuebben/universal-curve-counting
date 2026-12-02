@@ -1,0 +1,111 @@
+\pdfoutput=1
+\documentclass[11pt]{amsart}
+\usepackage[margin=1.2in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\setlength{\emergencystretch}{2em}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\QQ}{\mathbb Q}
+\newcommand{\ZZ}{\mathbb Z}
+\newcommand{\CC}{\mathbb C}
+\newcommand{\A}{\mathbb A}
+\newcommand{\kk}{\mathbb K}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\vac}{\mathbf 0}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\ev}{\operatorname{ev}}
+\newcommand{\rk}{\operatorname{rk}}
+\newcommand{\Pic}{\operatorname{Pic}}
+\newcommand{\Tot}{\operatorname{Tot}}
+\newcommand{\End}{\operatorname{End}}
+\newcommand{\Icur}{\mathcal I^{\rm loc}}
+\newcommand{\Ipl}{\mathcal I^{\rm pl}}
+\newcommand{\sym}{\operatorname{Sym}}
+\newcommand{\HC}{\mathcal H}
+\newcommand{\dl}{\partial}
+\newcommand{\trp}{t_2}
+\newcommand{\laa}{\lambda_{-1}}
+\newcommand{\cw}{\mathfrak c}
+\newcommand{\fl}{\mathsf P}
+\newcommand{\gl}{\mathfrak{gl}}
+\hypersetup{pdftitle={Circle exchange for stable pairs on balanced local curves},
+pdfauthor={Bernd Johannes Wuebben},pdfsubject={Family stable-pair indices and toroidal slope factorization}}
+\title[Circle exchange for stable pairs]{Circle exchange for stable pairs\\ on balanced local curves}
+\author{Bernd Johannes Wuebben}
+\date{November 28, 2026\\This version: December 2, 2026}
+\subjclass[2020]{14N35 (primary); 17B37, 05E05, 14C35 (secondary)}
+\keywords{Stable pairs, local curves, Picard varieties, equivariant $K$-theory, quantum toroidal algebra}
+\begin{document}
+\begin{abstract}
+Let $C$ be a smooth projective complex curve of genus $g\ge1$, and let $L$ vary in $\Pic^{g-1}(C)$. The total space of $L\oplus(K_C\otimes L^{-1})$ and the product $C\times\A^2$ occur as fixed loci of two torus actions on a common Calabi--Yau fivefold. We prove that the modified stable-pair indices defined by these embeddings agree in every positive curve degree $m$. The Euler characteristic variable on each side becomes a torus weight on the other, with $m(g-1)$ added to the Euler grading on $C\times\A^2$. Each coefficient of the common normalized series is a Laurent polynomial in the product of the weights on $L$ and $K_C\otimes L^{-1}$, with values in the integral algebraic $K$-theory of the Picard variety. On a formal disk the exchange holds separately for each Young diagram. We express the contribution of a diagram as a matrix entry of a product along its boundary. The slope factorization of the quantum toroidal $R$-matrix gives a single change of basis that realizes the exchange for both horizontal and vertical steps.
+\end{abstract}
+\maketitle
+\section{Introduction}
+
+For a fixed curve class, the Euler characteristic of the sheaf in a stable pair labels the moduli space in which the pair is counted. A torus action on that space gives a different grading, by the weights in its equivariant index. We prove that for two threefolds over the same curve these gradings exchange roles. The threefolds arise as fixed loci of two circles in a common Calabi--Yau fivefold. Here a circle means a one-dimensional algebraic torus. Choosing one circle makes its character the Euler characteristic variable and leaves the other circle acting on the fixed threefold.
+
+Let $C$ be a smooth projective complex curve of genus $g\ge1$. Write $K=K_C$, $b=g-1$ and $B=\Pic^b(C)$. Choose a point of $C$ and let $L$ be the Poincar\'e line bundle on $C\times B$, rigidified there. Over $B$ consider the family of fivefolds obtained by taking the total space over $C$ of the four lines
+\begin{equation}\label{five}
+  tL\ \oplus\ (\kappa/t)KL^{-1}\ \oplus\ q\OO\ \oplus\ (\kappa^{-1}/q)\OO .
+\end{equation}
+A character preceding a line specifies the torus action on its fibers. The tensor product of the lines is $K$, and the product of their characters is one, so the torus preserves the relative volume form. The $q$-circle rotates the last two lines with opposite weights and fixes the local curve $X=\Tot_C(L\oplus KL^{-1})$. Its two normal lines along $C$ both have degree $b$, which is the balance condition. The $t$-circle rotates the first two lines with opposite weights and fixes $X'=C\times\A^2$. Although $X'$ is constant over $B$, its normal bundle in the fivefold varies with $L$ and enters the modified index. The independent character $\kappa$ is the product of the weights on the two normal lines of $C$ in $X$.
+
+A stable pair is a pure one-dimensional sheaf $F$ of proper support together with a section having zero-dimensional cokernel \cite{pt}. Fix the degree $m$ of its support over $C$, and write $j=\chi(F)$. On $X$ the counting monomial is $(-q)^j$, and $t$ occurs in the torus action. On $X'$ the counting monomial is $(-t)^{j+mb}$, and $q$ acts on the plane. Write $\Icur_m$ and $\Ipl_m$ for the respective generating series of equivariant pushforwards to $B$ of the modified virtual structure sheaves. Section~\ref{sec:family} gives the determinant lines in these modifications. Put $\sigma^2=\kappa$ and $D_m=bm(m+1)/2$.
+
+\begin{theorem}\label{family}
+For every $m\ge1$ the two indices satisfy
+\[
+       \sigma^{mb}\Icur_m=\sigma^{mb}\Ipl_m
+       \quad\text{in}\quad q^{-D_m}K^0(B)[\kappa^{\pm1}][[q,t]] .
+\]
+Here $K^0(B)$ is the integral Grothendieck ring of algebraic vector bundles. After localization in the volume character, the equality holds separately for each partition of $m$.
+\end{theorem}
+
+Thus the coefficient of $q^a t^k$ compares pairs with Euler characteristic $a$ on $X$ and pairs with Euler characteristic $k-mb$ on $X'$. In each case the other exponent comes from the torus action. The Laurent polynomial dependence on $\kappa$ allows specialization at any invertible value, including $1$. Earlier work established the equality at $\kappa=1$, its first variation there, and the coefficients through exchanged degree three at free $\kappa$ \cite{w0,w1,w2}. Theorem~\ref{family} removes the bound on the exchanged degree.
+
+\subsection*{The theta class in degree one}
+Passing to numerical indices on individual fibers already loses information in curve degree one. Let $A=R\pi_*L$ for the projection $\pi:C\times B\to B$, and write $\lambda_z$ for the total exterior power, extended multiplicatively to virtual differences. The normalized index $\sigma^b\Icur_1$ is
+\begin{equation}\label{degreeone}
+ (-1)^b q^{-b}(1-q)^b(1-\kappa q)^b\,
+            \frac{\lambda_{-\kappa^{-1}t}(A)}{\lambda_{-t}(A)} .
+\end{equation}
+The coefficient of $t$ in the exterior-power quotient is $(1-\kappa^{-1})A$. By Riemann--Roch the rank of $A$ is zero. Its determinant of cohomology is $\OO_B(-\Theta)$, where $\Theta$ is the divisor of line bundles of degree $g-1$ admitting a nonzero section. Indeed, the differential in a local two-term presentation of $A$ is a square matrix whose determinant defines $\Theta$. Thus the family index detects the theta class in a coefficient whose rank vanishes on every fiber.
+
+To compute \eqref{degreeone}, set $n=j+b$. A fixed pair on $X$ is specified by an effective divisor $D$ of length $n$ on $C$ and has sheaf $\OO(D)$ on the curve. The divisor sequence identifies the fixed summand of the polarization in \eqref{pol} with the tangent bundle of the symmetric power $C^{(n)}$ and the moving summand with $tA$. The square root of the virtual canonical line and the moving Euler class give the exterior-power quotient. After removing the common monomial $(-1)^b q^{-b}$, the remaining coefficient of $q^n$ is $\chi(C^{(n)},\lambda_{-\kappa}\Omega^1_{C^{(n)}})$. The symmetric-product formula computes these Euler characteristics from the Hodge cohomology of $C$. Its even part gives the denominator $(1-q)(1-\kappa q)$ and its odd part the numerator $(1-q)^g(1-\kappa q)^g$, yielding \eqref{degreeone} \cite{macsym}.
+
+\subsection*{The identity on a disk}
+Over the generic point of $C$ the support of a torus-fixed pair is a monomial thickening of $C$ in the two fiber directions. Its transverse section is described by a Young diagram $\lambda$ of size $m$. At finitely many points the pair differs from this generic model. On a formal disk the modification is specified by a reverse plane partition, a filling of $\lambda$ by nonnegative integers weakly increasing along rows and columns. The sum of its entries is the length of the modification. Weighting each filling by its equivariant deformation factors gives the normalized disk series $A_{\lambda;c,s}(x,y)$ of \eqref{disk}. Here $x$ counts the length, $y$ records a fiber weight, and $c=\kappa^{-1}$. The remaining parameter is determined by $sc=p$, the cotangent character of the disk. Thus exchanging $s$ and $c$ leaves the disk character fixed.
+
+\begin{theorem}\label{local}
+For every Young diagram $\lambda$,
+\[
+       A_{\lambda;c,s}(x,y)=A_{\lambda;s,c}(y,x)
+                     \quad\text{in }\QQ(s,c)[[x,y]] .
+\]
+\end{theorem}
+
+For a single box the series splits as a product of a series in $x$ and a series in $y$. Two boxes in a row already show why the general identity is different. The coefficient of $xy^2$ on the left comes from the unique filling $(0,1)$ of size one. On the right it receives contributions from the two fillings $(0,2)$ and $(1,1)$ of size two. The equality is between the sums of their deformation weights.
+
+\subsection*{Proof of the exchange}
+Read the southeast boundary of $\lambda$ as a word of horizontal and downward steps. The diagonals of a filling give successive interlacing partitions along this word. A second partition label arises from the Macdonald Cauchy identity applied to the interactions between different diagonals. In Section~\ref{sec:boundary} we assign operators $H$ and $D$ to the two steps. They act on a tensor product of two spaces of symmetric functions. The disk series is the matrix entry of the resulting product with both partition labels empty at either end.
+
+It therefore suffices to find one change of basis for $H$ and $D$ that fixes the constant vector and the functional extracting its coefficient. It must carry both steps to their counterparts under $(x,y;c,s)\mapsto(y,x;s,c)$. If it does, the changes of basis between successive steps cancel, and the specified matrix entry is the same for every boundary word. The downward step carries an additional degree shift, so the identity for the horizontal step alone does not suffice.
+
+We obtain it from the quantum toroidal algebra of $\gl_1$. Its lattice grading has two distinguished axes. The generators on one axis act diagonally on the first partition label and by multiplication or differentiation on the second. The other axis interchanges these roles. The factorization of the toroidal $R$-matrix by lattice slope \cite{negr} lets us pass between the two actions. At the vertical end, fixing the second partition to be empty at both ends of a matrix entry leaves only paths with horizontal edges, whose sum is an explicit translation on symmetric functions. Its matrix entries give the scalar left undetermined by the intertwining equations for each pair of first partition labels. At each intermediate slope two linear equations give a two-by-two matrix on the generators. The ordered product of the resulting operators gives the required change of basis (Sections~\ref{sec:torus} and~\ref{sec:transport}).
+
+To pass from the disk back to $C$, we keep track of two divisors of modification, one for each variable. Where their supports are disjoint, the local contributions multiply. Where points coincide, we first compare the two restrictions in a local coordinate, retaining its cotangent character. The restrictions for all multiplicities determine the class on the stack of pairs of divisors with changes of coordinate and frame. Section~\ref{sec:family} then pulls this identity back to the product of symmetric powers of $C$ over $B$ and pushes it forward to $B$. The comparison for an individual diagram uses localization in the volume character. Summing over all diagrams of size $m$ gives the integral equality of Theorem~\ref{family}.
+
+\subsection*{Relation to earlier work}
+Nekrasov and Okounkov proposed interpreting the Euler characteristic variable of a threefold as the character of the circle fixing it in a fivefold \cite[\S\S1--2]{no}. Holmes and Schuler formulate the resulting independence of the choice of circle \cite[Conj.~1.7]{hs}. Theorem~\ref{family} establishes this symmetry for the two fixed loci in \eqref{five}, as an equality after pushforward to the Picard variety. The ordered determinant lines, the disk formula and the use of pairs of finite divisors come from the earlier local-curve calculations \cite{w0,w1,w2}.
+
+Okounkov relates the local-curve comparison to twisted quasimaps to the Hilbert scheme of points in the plane \cite[\S5.5]{ok}. In those terms, Theorem~\ref{local} exchanges a K\"ahler variable and an equivariant variable in a formal series at each fixed point. Koroteev and Zeitlin establish the corresponding self-duality of the quantum $K$-ring \cite[Thm.~7.6]{kz}. Crew, Dorey and Zhang identify the one-legged stable-pair vertex with an ADHM vortex sum \cite[\S3]{cdz}, and Botta and Dinkins compare analytic vertex functions for finite type $A$ bow varieties by means of elliptic stable envelopes \cite{bd}. The identity proved here compares individual formal coefficients at the same Young diagram, in the normalization of \eqref{disk}.
+
+\input{boundary}
+\input{algebra}
+\input{transport}
+\input{family}
+\input{references}
+\end{document}
