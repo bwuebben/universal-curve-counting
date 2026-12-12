@@ -35,12 +35,19 @@
 pdfauthor={Bernd Johannes Wuebben},pdfsubject={Family stable-pair indices and toroidal slope factorization}}
 \title[Circle exchange for stable pairs]{Circle exchange for stable pairs\\ on balanced local curves}
 \author{Bernd Johannes Wuebben}
-\date{November 28, 2026\\This version: December 6, 2026}
+\date{November 28, 2026\\This version: December 12, 2026}
 \subjclass[2020]{14N35 (primary); 17B37, 05E05, 14C35 (secondary)}
 \keywords{Stable pairs, local curves, Picard varieties, equivariant $K$-theory, quantum toroidal algebra}
 \begin{document}
 \begin{abstract}
-Let $C$ be a smooth projective complex curve of genus $g\ge1$ and let $L$ vary in $B=\Pic^{g-1}(C)$. The local curve $\Tot_C(L\oplus(K_C\otimes L^{-1}))$ and the product $C\times\A^2$ are the fixed threefolds of two circles in a common family of Calabi--Yau fivefolds. We prove that their modified stable-pair indices agree in every curve degree $m\ge1$. The Euler characteristic variable on each side becomes a torus character on the other, with the Euler grading on $C\times\A^2$ shifted by $m(g-1)$. If $\kappa$ is the product of the two fiber weights on the local curve, multiplying the common index by $\kappa^{m(g-1)/2}$ gives coefficients in $K^0(B)[\kappa^{\pm1}]$, where $K^0(B)$ is the integral Grothendieck ring of vector bundles on $B$. For each Young diagram the normalized one-legged stable-pair vertex on a formal disk is invariant under simultaneous exchange of the length and fiber-weight variables and of the two deformation parameters, whose product is the cotangent character of the disk. We construct from the slope factorization of the quantum toroidal $R$-matrix a single operator intertwining the horizontal and vertical steps of the diagram boundary.
+Let $C$ be a smooth projective complex curve of genus $g\ge1$ and let $L$ vary in $B=\Pic^{g-1}(C)$.
+We prove that the modified stable-pair indices of $\Tot_C(L\oplus(K_C\otimes L^{-1}))$ and $C\times\A^2$ agree in every curve degree $m\ge1$.
+The two threefolds are the fixed loci of two circles in a common family of Calabi--Yau fivefolds.
+The Euler characteristic variable on each side becomes a torus character on the other, with the Euler grading on $C\times\A^2$ shifted by $m(g-1)$.
+If $\kappa$ is the product of the two fiber weights on the local curve, multiplying the common index by $\kappa^{m(g-1)/2}$ gives coefficients in $K^0(B)[\kappa^{\pm1}]$, where $K^0(B)$ is the integral Grothendieck ring of vector bundles on $B$.
+With opposite fiber weights, the same local curves define the positive-genus factors in an earlier product formula for universal curve counting on projective Calabi--Yau threefolds.
+On a formal disk we prove a symmetry of the normalized one-legged stable-pair vertex for each Young diagram, exchanging length with fiber weight and interchanging the two deformation parameters.
+The slope factorization of the quantum toroidal $R$-matrix gives a single operator intertwining the horizontal and vertical steps of the diagram boundary.
 \end{abstract}
 \maketitle
 \section{Introduction}
@@ -65,6 +72,34 @@ Here $K^0(B)$ is the integral Grothendieck ring of algebraic vector bundles. Aft
 \end{theorem}
 
 Thus the coefficient of $q^a t^k$ compares pairs with Euler characteristic $a$ on $X$ and pairs with Euler characteristic $k-mb$ on $X'$. In each case the other exponent comes from the torus action. The Laurent polynomial dependence on $\kappa$ allows specialization at any invertible value, including $1$. Earlier work established the equality at $\kappa=1$, its first variation there, and the coefficients through exchanged degree three at free $\kappa$ \cite{w0,w1,w2}. The reduction from the family index to the disk comparison already applies in every bidegree \cite[Prop.~7.1]{w1}. Theorem~\ref{family} removes the bound on the exchanged degree.
+
+\subsection*{Universal curve counting}
+The circle fixing $X'$ acts on the two normal lines of $C$ in $X$ with weights $+1$ and $-1$.
+This antidiagonal action gives the local factors in a product formula for compact Calabi--Yau threefolds.
+Indeed, let $D$ be a smooth projective curve of genus $h\ge0$ and $M$ a line bundle of degree $h-1$ on $D$.
+For the antidiagonal action on $M\oplus(K_D\otimes M^{-1})$, the normalized equivariant Thom class at $m[D]$ defines a universal class $a_{h,m}$ \cite[\S2]{anti}.
+Let $H_{\ZZ}$ denote the part of Pardon's integral algebra of semi-Fano one-cycles in first Chern number and virtual dimension zero \cite[\S\S2--3]{par}.
+The $a_{h,m}$ for $h\ge0$ and $m\ge1$ freely generate $H_{\ZZ}$ \cite[Thm.~1.1]{gen}.
+
+Let $Y$ be a smooth projective complex threefold with $K_Y\simeq\OO_Y$ and $H^1(Y,\OO_Y)=H^2(Y,\OO_Y)=0$.
+Write $\Gamma_Y\subset H_2(Y;\ZZ)$ for the monoid of effective integral classes.
+The characteristic function of the space of cycles of class $\beta$ defines $U_{Y,\beta}\in H_{\ZZ}$, with $U_{Y,0}=1$.
+Put $A_h(z)=1+\sum_{m\ge1}a_{h,m}z^m$.
+The geometric product formula \cite[Thm.~1.1]{prod}, in its integral form \cite[Thm.~1.2]{gen}, is
+\[
+ \sum_{\beta\in\Gamma_Y} U_{Y,\beta}Q^\beta
+   =\prod_{\beta\in\Gamma_Y\setminus\{0\}}\prod_{h\ge0}
+                  A_h(Q^\beta)^{n_{\beta,h}(Y)}
+       \quad\text{in } H_{\ZZ}[[\Gamma_Y]],
+\]
+where the completion is by degree against an ample divisor.
+The exponents are the signed multiplicities of genus-$h$ elementary clusters of core class $\beta$ in the sense of Ionel and Parker \cite[\S\S3, 8]{ip}.
+Only finitely many genera occur in each class.
+Scaling both lines with weight one instead can give exponents with unbounded denominators on a single such threefold \cite[Thm.~1.2]{triples}.
+
+In positive genus the circle defining $A_g$ on $X$ is the circle whose character $t$ records the shifted Euler characteristic on $X'$.
+Theorem~\ref{family} compares indices over $B$.
+It remains open whether this symmetry characterizes the balanced factors and whether it extends to a refinement of the compact product formula.
 
 \subsection*{The theta class in degree one}
 Passing to numerical indices on individual fibers already loses information in curve degree one. Let $A=R\pi_*L$ for the projection $\pi:C\times B\to B$, and write $\lambda_z$ for the total exterior power, extended multiplicatively to virtual differences. The normalized index $\sigma^b\Icur_1$ is
