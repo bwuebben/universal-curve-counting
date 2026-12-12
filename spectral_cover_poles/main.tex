@@ -1,0 +1,404 @@
+\pdfoutput=1
+\documentclass[11pt]{amsart}
+\usepackage[margin=1.2in]{geometry}
+\usepackage{amsmath,amsthm,amssymb,mathtools,booktabs}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\hypersetup{pdfauthor={Bernd Johannes Wuebben},pdftitle={Spectral covers and poles of the stable-pair index on balanced local curves}}
+\setlength{\emergencystretch}{2em}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}\newtheorem{example}[theorem]{Example}
+\newcommand{\A}{\mathbb A}\newcommand{\C}{\mathbb C}\newcommand{\Q}{\mathbb Q}\newcommand{\Z}{\mathbb Z}
+\newcommand{\PP}{\mathbb P}\newcommand{\OO}{\mathcal O}
+\newcommand{\vir}{\mathrm{vir}}\newcommand{\CSM}{c_{\mathrm{SM}}}
+\DeclareMathOperator{\Tot}{Tot}\DeclareMathOperator{\Pic}{Pic}\DeclareMathOperator{\Sym}{Sym}
+\DeclareMathOperator{\Hilb}{Hilb}\DeclareMathOperator{\End}{End}
+\DeclareMathOperator{\tr}{tr}\DeclareMathOperator{\rk}{rk}
+\title[Spectral covers and poles of the stable-pair index]{Spectral covers and poles of the stable-pair index on balanced local curves}
+\author{Bernd Johannes Wuebben}
+\date{December 11, 2026}
+\subjclass[2020]{14N35, 14C17, 14H60}
+\keywords{Stable pairs, spectral curves, equivariant localization, symmetric products, characteristic classes}
+\begin{document}
+\begin{abstract}
+Let $C$ be a smooth projective complex curve of genus $g\ge2$ and
+$L$ a general line bundle of degree $g-1$. For stable pairs on the
+total space of $L\oplus K_CL^{-1}$, we compute the coefficient of
+the highest possible pole order in one fiber character, with the
+product of the two characters fixed. At each root of unity whose
+order divides the curve degree, this coefficient in each Euler
+grading is an explicit weight factor times a deck-transformation
+trace on a symmetric product of a smooth spectral cover. In degree
+two the pole order is at most $g-1$, and in genus two Monavari's
+refined limit and the four principal parts determine the index.
+For the cohomological invariant, the change from opposite fiber
+weights is the sum of two integrals of Chern--Schwartz--MacPherson
+classes associated to the Euler characteristics of point Hilbert
+schemes on spectral curves. This formula holds in degree two in
+every genus $g\ge2$, and in degree three in genus two and for a
+general line bundle on a general plane quartic.
+\end{abstract}
+\maketitle
+
+\section{Introduction}
+A stable pair on a local curve can move even when the zero section
+has no first-order deformation. Two sheets, for example, can move in
+$\Tot(L)$ along the double cover $y^2=a$, with $a\in H^0(C,L^2)$.
+The circle scaling $L$ acts on $a$ with weight two. Both the identity
+and the involution therefore fix this parameter. The action on the
+curve above it distinguishes the two elements. We show that this
+distinction is visible in the poles of the stable-pair index.
+
+Write $b=g-1$, $M=K_C\otimes L^{-1}$ and $X=\Tot_C(L\oplus M)$.
+The two fiber characters are $t$ and $\kappa/t$. We fix the product
+$\kappa$ as an indeterminate and write $c=\kappa^{-1}$. For pairs
+of class $m[C]$ and Euler characteristic $n$, let $f_{m,n}$ be the
+normalized equivariant Euler characteristic defined in
+\eqref{eq:index}. The circle-exchange theorem \cite{exchange}
+identifies its expansion at $t=0$ with the numerical rank of the
+corresponding coefficient of the modified index on $C\times\A^2$,
+after exchanging the Euler and character gradings. This is the sense
+in which the index here is common to two circles. We take the rank
+after specialization to a point of $\Pic^b(C)$. Characteristic classes
+of the Picard variety require more information than this rank retains.
+
+The first calculation, in \S\ref{sec:double}, determines the polar data
+for a double cover. In genus two each spectral parameter space is a
+line. The constant at infinity and four simple principal parts then
+recover every Euler grading. Monavari's universality theorem then
+gives a second-order recurrence for the entire degree-two series as
+the genus varies. In higher degree the characteristic
+coefficients fixed by a finite-order element form a linear subspace.
+When its order divides $m$, this subspace contains a smooth spectral
+cover. Evaluating a proper pushforward at such a cover computes the
+coefficient of the largest possible pole (Theorem~\ref{th:deck}).
+This coefficient can vanish in an individual Euler grading.
+
+There is a second question even after forgetting the $K$-theory
+refinement. How does the ordinary equivariant residue change when the
+ratio of the two additive fiber weights changes? Theorem~\ref{th:csm}
+expresses this change as one integral for each of the two families of
+spectral curves. Here singular covers contribute through the Euler
+characteristics of their Hilbert schemes of points. The two integrals
+have different arguments. Substituting equal weights evaluates their
+sum at a single value. The support condition for this geometric
+description is a theorem in degree two. For cubics it holds in genus two and for general $L$ on a general
+plane quartic. The obstruction to moving a cubic with both fiber
+coordinates nonzero is a trace pairing: if a family of such cubics
+dominates the Picard variety, its two coordinates have trace-zero
+product. The appendix uses this condition to exclude dominance.
+
+\subsection*{Relation to earlier work}
+Bryan and Pandharipande compute the equivariant local Gromov--Witten
+theory, including the degree-two series at general weights
+\cite[\S8]{bp}. Monavari obtains universal series for local stable
+pairs and computes the $K$-theoretic theory by localization on nested
+Hilbert schemes \cite{monpt,mon}. We use his refined limit to fix the
+constant in our partial fractions. Schimpf's description via Bethe
+roots concerns, in particular, poles in the Euler-characteristic
+variable of the cohomological descendent series \cite{schimpf}. We
+fix that grading when taking a pole in the fiber character.
+Xing computes the numerical degree-two Gopakumar--Vafa polynomial
+for a general extension in arbitrary genus \cite[Thm.~1]{xing}.
+Section~\ref{sec:scalar} identifies the shared scalar specialization.
+Our formulas identify the geometric contributions that remain
+distinguishable on the split bundle before taking that specialization.
+
+\section{Double spectral covers}\label{sec:double}
+Let $P_n=P_n(X,m[C])$ parametrize pairs $\OO_X\to F$ with $F$ pure
+of dimension one, compactly supported, and with zero-dimensional
+cokernel. Projection to $C$ is finite on the support. Its pushforward
+$E$ is torsion free of rank $m$ on the smooth curve and hence locally
+free. The two fiber coordinates give commuting twisted endomorphisms
+of $E$. Let $\rho:C\times P_n\to P_n$ be projection and write $E$
+also for the family. We use the polarization and normalized index
+of \cite{exchange}. With $\sigma^2=\kappa$ they are
+\begin{align}
+ P&=R\rho_*\big[E-(1-tL)\End E\big],\qquad T^\vir=P-\kappa P^\vee,\nonumber\\
+ f_{m,n}(t,\kappa)&=\sigma^{mb}(-1)^n\sigma^{n+\rk P}
+  \chi_T\big(P_n,\OO^\vir\otimes(\det P)^{-1}\big).
+ \label{eq:index}
+\end{align}
+Here $\rk P=n+m^2b$, and $\chi_T$ is defined by equivariant virtual localization on the
+proper torus-fixed locus \cite{qu}. We write $F_m(q,t,\kappa)=
+\sum_n q^n f_{m,n}(t,\kappa)$. The shifted series belongs to the
+completion at $q=t=0$ of the normalized family index of
+\cite{exchange} after taking rank. In particular $f_{m,n}$ is regular
+at $t=0$ with Taylor coefficients in $\Z[\kappa^{\pm1}]$.
+
+For later use denote by $\mathcal H_m$ the affine space
+$\bigoplus_{i=1}^m H^0(C,\Sym^i(L\oplus M))$.
+Expansion of $\det(1-u\phi_L-v\phi_M)$ gives a morphism
+$p:P_n\to\mathcal H_m$. Its coefficients record the joint spectral
+cycle, with multiplicity. In degree two the three potentially nonzero
+summands have weights $t^2,\kappa,\kappa^2/t^2$ and dimensions
+$b,g,b$. Indeed $H^0(L)=H^0(M)=0$ and $L^2,M^2$ are nonspecial
+for general $L$.
+
+\begin{lemma}\label{lem:push}
+The map $p$ is proper. For a torus-equivariant coherent $K$-class
+$\mathcal F$ on $P_n$ put $U_{\mathcal F}=\iota_0^*p_*\mathcal F$,
+where the pullback is derived. Then
+\[
+ \chi_T(P_n,\mathcal F)=
+ \frac{U_{\mathcal F}}{\lambda_{-1}(\mathcal H_m^\vee)} .
+\]
+At a point $a$ fixed by a subgroup $H$ the restriction of the
+numerator to $H$ equals the alternating character of the derived
+restriction of $p_*\mathcal F$ to $a$.
+\end{lemma}
+\begin{proof}
+In the compactification $\PP_C(\OO\oplus L\oplus M)$,
+the Cayley--Hamilton equations for the two coordinates are monic.
+Over a valuation ring with extending characteristic coefficients they
+cut out a scheme finite over the proper relative base curve: locally
+the two coordinates satisfy separate monic equations. The closure
+of the generic support lies in this finite scheme, disjoint from the
+divisor at infinity. Properness of the projective stable-pair moduli
+extends the pair. Its pure special sheaf has no isolated support,
+and its fundamental cycle specializes from the generic one; in
+particular its support avoids infinity. This proves the valuative
+criterion. Equivalently one can impose the two monic equations on
+the family of sheaves, since an endomorphism of a flat family over a
+valuation ring that vanishes generically vanishes everywhere.
+
+Equivariant homotopy invariance on $\mathcal H_m$ identifies its
+coherent $K$-group with $R(T)$, with inverse derived pullback at zero.
+The zero-section pushforward corresponds to multiplication by
+$\lambda_{-1}(\mathcal H_m^\vee)$. Localizing and using proper
+functoriality proves the formula, also for a virtual structure sheaf
+twisted by a line. After restriction to $H$, evaluation at either of
+the two $H$-fixed points $0,a$ gives the same representation, as
+one sees from an equivariant resolution on the affine space.
+\end{proof}
+
+\begin{theorem}\label{th:double}
+Put $\Delta=(1-t^2)(\kappa^2-t^2)$ and $c=\kappa^{-1}$. For $m=2$
+the polynomial $\Delta^b f_{2,n}$ belongs to
+$\Z[\kappa^{\pm1}][t]$ and has degree at most $4b$.
+For $\epsilon=1,-1$ define
+\[
+ G_b(\epsilon)=q^{-3b}\big[(1-q)(1-\kappa q)\big]^b
+       \big[(1-\epsilon q)(1-\epsilon\kappa q)\big]^{2b}.
+\]
+Then, coefficientwise in $q$,
+\[
+ \lim_{t\to\epsilon}(1-\epsilon t)^b F_2
+       =\left(\frac{1-c}{2}\right)^bG_b(\epsilon).
+\]
+At $t=\epsilon\kappa$ the corresponding coefficient in
+$(1-\epsilon t/\kappa)^b F_2$ is $(-1)^b$ times this expression.
+\end{theorem}
+\begin{proof}
+Over $\Q(\sigma)$ Lemma~\ref{lem:push} gives the asserted denominator
+in $t$, up to powers of $t$. The Taylor expansion at zero removes
+those powers and gives integral Laurent coefficients in $\kappa$
+after multiplication by $\Delta^b$.
+Interchanging the lines leaves the normalized twist unchanged. In fact
+if $A=R\rho_*(tL\End E)$, Serre duality replaces $P$ by
+$P-A-\kappa A^\vee$, changing its rank by $-2\rk A$ and its
+determinant by $\kappa^{-\rk A}$. The numerical rank is constant in
+the connected Picard family. Thus $f_{m,n}(t)=f_{m,n}(\kappa/t)$.
+Regularity at infinity gives the degree bound.
+For each nonzero general $a\in H^0(L^2)$ the cover $y^2=a$ is smooth
+of genus $3b+1$. The invariant holomorphic differentials have
+dimension $g$, and the anti-invariant ones have dimension $2b$.
+The calculation in Theorem~\ref{th:deck} applied to this cover gives
+$G_b(\epsilon)$, with the displayed normalization coming from
+$(1-t^{-2})/(1-\epsilon t)\to-2$. The second line of poles follows
+by interchanging $L$ and $M$.
+\end{proof}
+
+\begin{corollary}\label{cor:g2}
+In genus two write $G=G_1$. Then
+\begin{align*}
+ F_2={}&(1+c)q^{-3}(1-q)(1-\kappa q)(1-\kappa q^2)^2\\
+ &+\frac{1-c}{2}\sum_{\epsilon=\pm1}G(\epsilon)
+      \left(\frac1{1-\epsilon t}-\frac1{1-\epsilon t/\kappa}\right).
+\end{align*}
+For $j\ge1$ its $t^j$ coefficient is
+$\tfrac{1-c}{2}(1-\kappa^{-j})[G(1)+(-1)^j G(-1)]$.
+\end{corollary}
+\begin{proof}
+In genus two all four possible poles are simple. The displayed
+fractions have the prescribed principal parts and vanish in pairs at
+zero and at infinity. Their difference from the index is constant
+in $t$. Monavari's refined-limit formula for local stable pairs
+\cite{mon} fixes this constant. For clarity the two diagram terms
+in our normalization are
+\[
+ q^{-3}(1-q)(1-\kappa q)(1-\kappa q^2)
+ \left[(1-q^2)+\kappa^{-1}(1-\kappa^2q^2)\right].
+\]
+The bracket equals $(1+c)(1-\kappa q^2)$. To compare conventions,
+$\sigma^{\rk P}(\det P)^{-1}$ is the square root of
+$\det(T^\vir)^{-1}$ furnished by the polarization. For a weight
+summand of $P$, of character $w$ and rank $r$, the paired terms of
+$T^\vir$ contribute $\kappa^{r/2}w^{-r}(\det P_w)^{-1}$ to this
+square root (with $P_w$ the weight-free bundle). This also applies
+to $w=1,\kappa$, retaining the determinant of the fixed virtual
+tangent. To compare the fixed-locus square roots numerically, their
+quotient has trivial character and square one. Its rational Chern
+character is one, so tensoring by it preserves Euler characteristics.
+With this choice one substitutes $-\sigma q$ for the
+Euler variable of the symmetrized sheaf, and multiplies by
+$\sigma^{mb}$. Expansion of the geometric series gives the last claim.
+\end{proof}
+
+The involution matters in this example even though its parameter
+space is precisely the one fixed by the identity. In particular
+$G(-1)$ has factors $(1+q)^2(1+\kappa q)^2$ in place of the
+corresponding minus signs in $G(1)$. Retaining only the generic rank
+on the affine line would lose this contribution.
+
+\subsection{The degree-two series as the genus varies}
+The genus-two answer also determines the higher pole coefficients in
+degree two. Write $A=F_2|_{g=2}$ as in Corollary~\ref{cor:g2} and set
+\[
+ B=A\,\frac{(1-q)(1-\kappa q)(1-q^2)(1-\kappa^2q^2)}
+                   {(1+\kappa)q^3}.
+\]
+If $\alpha,\beta$ are the two roots of $z^2-Az+B$, then for $g\ge2$
+\[
+                       F_2=\alpha^{g-1}+\beta^{g-1}.
+\]
+In particular one can compute this sequence in the rational function
+field without choosing the roots: its initial terms are $2,A$, and its
+recursion has coefficients $A,-B$.
+
+Indeed Monavari's universality theorem for each Young diagram
+\cite[\S9]{monpt}, with the symmetrized twist as in \cite{mon},
+makes the contribution to the balanced series a $(g-1)$st power.
+Both normal degrees are $g-1$ and the Euler shift and normalization
+in \eqref{eq:index} are exponential in $g-1$. This holds also for
+$g=0$, with exponent $-1$ and the refined-limit convention of
+Corollary~\ref{cor:g2}. Thus $\alpha+\beta=A$. On the resolved
+conifold $L=M=\OO_{\PP^1}(-1)$ the degree-two characteristic space
+is zero. Lemma~\ref{lem:push} makes the result in each grading a
+Laurent polynomial in $t$. It is regular at both ends: in the
+symmetrized localization formula a moving weight and its
+Serre dual give a factor of the form $(1-cw)/(1-w)$ up to a character
+independent of $t$. For positive or negative $t$-degree of $w$ this
+has a finite limit, also on including the nilpotent Chern roots of the
+fixed component. Weight spaces of $t$-degree zero do not affect this
+argument. The polynomial is therefore constant. The two degree-two
+diagrams in the refined limit on the conifold give
+\[
+ \alpha^{-1}+\beta^{-1}=
+ \frac{(1+\kappa)q^3}{(1-q)(1-\kappa q)(1-q^2)(1-\kappa^2q^2)} .
+\]
+Consequently $\alpha\beta=B$. This reconstruction uses universality;
+the geometric computation of the principal coefficient in
+Theorem~\ref{th:deck} does not require it.
+
+\section{Leading coefficients in arbitrary degree}\label{sec:deck}
+Let $m\ge2$, $D=bm(m+1)/2$, and
+$V=\bigoplus_{i=2}^m H^0(C,L^i)\subset\mathcal H_m$.
+The $i$th summand has weight $t^i$ and dimension $d_i=(i-1)b$.
+We take $L$ in the open set on which $L,M$ have no sections,
+$L^2\ne K_C$, and a general section of $L^m$ has simple zeros.
+For $m=2$ this last condition holds by genericity of an effective
+divisor in the universal degree-$2b$ linear system; for $m\ge3$
+the same assertion follows from genericity in $\Pic^{mb}(C)$
+and Bertini. The power maps between the Picard varieties are finite
+and surjective. In particular $H^0(ML^{-j})=0$ for $0\le j<m$.
+The equations over $V$ are
+$y^m+a_2y^{m-2}+\cdots+a_m=0$ in $\Tot(L)$.
+
+\begin{theorem}\label{th:deck}
+If $\zeta^m=1$, let $I=\{i:2\le i\le m,\ \zeta^i=1\}$. The order
+of the pole at $t=\zeta$ is at most $\sum_{i\in I}d_i$. Coefficientwise
+in $q$ one has
+\begin{align}
+ \lim_{t\to\zeta}\ \prod_{i\in I}(1-t^{-i})^{d_i}F_m
+   &=(-1)^{mb}\prod_{i\in I}(c-1)^{d_i}
+      \prod_{i\notin I,\ 2\le i\le m}
+           \left(\frac{c-\zeta^{-i}}{1-\zeta^{-i}}\right)^{d_i}
+      S_\zeta(q), \label{eq:leading}\\
+ S_\zeta(q)&=q^{-D}[(1-q)(1-\kappa q)]^b
+   \prod_{j=1}^{m-1}[(1-\zeta^j\kappa q)
+                      (1-\zeta^{-j}q)]^{(j+1)b}. \nonumber
+\end{align}
+The corresponding formula for the second family follows by $t\mapsto\kappa/t$.
+\end{theorem}
+\begin{proof}
+In the denominator of Lemma~\ref{lem:push}, a weight from
+$L^a M^{i-a}$ is $t^{2a-i}\kappa^{i-a}$. At $(\zeta,\kappa)$ it
+is one precisely for a pure $L^i$ with $i\in I$. This proves the
+bound. Choose $a$ in the fixed subspace giving a smooth connected
+cover $\Sigma$; for instance $y^m=a_m$ with simple branch divisor.
+At a simple zero the cyclic equation is Eisenstein. The cover is
+therefore integral. Since $\pi_*\OO_\Sigma=\bigoplus_{j=0}^{m-1}L^{-j}$,
+Riemann--Roch gives $p_a(\Sigma)=D+1$.
+
+A pair of this cycle is a line bundle with section on $\Sigma$.
+Indeed the ideal of a generically reduced support annihilates the
+pure sheaf, and the residual divisor has length $k=n+D$. The fiber
+is empty for $k<0$, and otherwise is $\Sym^k\Sigma$. Near it the
+space of surface pairs is the relative symmetric product of the
+smooth family, hence smooth of dimension $d=k+\dim V$. The same
+description holds in the threefold. A transverse deformation of the
+sheaf would belong to
+$H^0(\Sigma,\pi^*M)=\bigoplus_{j=0}^{m-1}H^0(C,ML^{-j})=0$.
+This follows either from the normal bundle sequence for the surface
+embedding or by deforming the second commuting endomorphism, initially
+zero. The surface-pair locus is closed with the same tangent space.
+A local ring surjecting onto a regular ring of dimension $d$ and
+having embedding dimension $d$ is regular of that dimension, and
+the surjection is an isomorphism.
+
+On this smooth locus the polarization $P$ is the tangent bundle.
+The two-term resolution in the $L$ direction identifies it with
+$R\operatorname{Hom}_S([\OO_S\to F],F)$ for $S=\Tot(L)$.
+The surface obstruction group vanishes: $\operatorname{Ext}^2_S(F,F)$
+is dual to $H^0(\Sigma,\pi^*M)$, and the map
+$H^1(\OO_\Sigma)\to H^1(\OO_\Sigma(D_k))$ for an effective divisor
+$D_k$ of length $k$ is surjective. Higher groups vanish by dimension.
+In the threefold the obstruction bundle is $\kappa\Omega$ by Serre
+duality. Thus the normalized virtual sheaf on this locus is
+\[
+ (-1)^{mb}c^{\dim V}\sum_p(-\kappa)^p\Omega^p .
+\]
+This follows by multiplying $\lambda_{-1}(cT)$ by the determinant
+and the powers of $\sigma$ in \eqref{eq:index}, using $d=n+m^2b$.
+
+Restrict the numerator in Lemma~\ref{lem:push} to the stabilizer of
+$a$. Near the fiber the map factors through the smooth family over
+$V$ and the linear inclusion $V\subset\mathcal H_m$. Its derived
+fiber contributes the Koszul factor
+$\lambda_{-1}((\mathcal H_m/V)^\vee)$. All these transverse weights
+are nontrivial at $(\zeta,\kappa)$ and cancel. The horizontal
+differentials along $V$ contribute $\prod_i(1-\kappa\zeta^{-i})^{d_i}$.
+It remains to evaluate the trace on the differentials of $\Sym^k\Sigma$.
+
+For an automorphism with eigenvalues $e_\ell$ on holomorphic
+differentials, the equivariant symmetric-product formula is
+\[
+ \sum_{k\ge0}q^k\chi_{-\kappa}(\Sym^k\Sigma)^{\zeta}
+ =\frac{\prod_\ell(1-\kappa e_\ell q)(1-e_\ell^{-1}q)}
+ {(1-q)(1-\kappa q)} .
+\]
+Here $\chi_{-\kappa}$ weights the trace on $H^j(\Omega^p)$ by
+$(-1)^j(-\kappa)^p$. Taking symmetric invariants of the cohomology
+of $\Sigma^k$ gives this identity, as in \cite{macsym}.
+Finite duality identifies $\pi_*K_\Sigma$ with
+$\bigoplus_{j=0}^{m-1}K_C L^j$. The group acts on functions by
+inverse pullback, with weight $\zeta^{-j}$ on $L^{-j}$. Its dual
+on $K_CL^j$ has weight $\zeta^j$. These spaces have dimensions $g$
+for $j=0$ and $(j+1)b$ otherwise. Substitution gives $q^D S_\zeta$.
+Multiplying the horizontal and vertical factors and dividing by
+the nonvanishing factors of $\lambda_{-1}(V^\vee)$ gives
+\eqref{eq:leading}.
+\end{proof}
+
+For $m=3$ the primitive cube roots fix smooth cyclic triple covers.
+The involution fixes curves $y(y^2+a_2)=0$. It therefore requires
+Hilbert schemes of a reducible curve. The condition $\zeta^m=1$
+in Theorem~\ref{th:deck} identifies exactly why the smooth-cover
+calculation applies in one case.
+\input{branches}
+\input{cubic}
+\input{references}
+\end{document}

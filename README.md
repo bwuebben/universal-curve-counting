@@ -65,6 +65,8 @@ The [shared supplement](supplementary_calculations/README.md) contains the calcu
 
 **Circle exchange for stable pairs on balanced local curves**. In every positive genus and curve degree, the two modified stable-pair indices agree in integral algebraic K-theory over the Picard variety, with unrestricted volume character. On a formal disk the symmetry holds for each Young diagram. [PDF](circle_exchange_all_orders/main.pdf) · [Source and exact checks](circle_exchange_all_orders/) · [Paper page](https://bwuebben.github.io/papers/all-orders-circle-exchange/) · [Zenodo](https://doi.org/10.5281/zenodo.24760268).
 
+**Spectral covers and poles of the stable-pair index on balanced local curves**. Deck transformations on smooth spectral covers determine the leading polar terms of the numerical stable-pair index. In degree two the index has four possible poles, and in genus two its principal parts and the refined limit determine it completely. [PDF](spectral_cover_poles/main.pdf) · [LaTeX](spectral_cover_poles/main.tex) · [Quartic calculation](spectral_cover_poles/ancillary/) · [Abstract and citation](https://bwuebben.github.io/papers/spectral-cover-poles/) · [Zenodo](https://doi.org/10.5281/zenodo.25108832).
+
 ## Reproduce the calculations
 
 The computations use Python 3, SymPy 1.14.0 and SageMath (verified with 10.9).

@@ -224,6 +224,23 @@
       "website_url": "https://bwuebben.github.io/papers/all-orders-circle-exchange/",
       "version": "2.0",
       "revision_date": "2026-12-06"
+    },
+    {
+      "slug": "spectral-cover-poles",
+      "title": "Spectral covers and poles of the stable-pair index on balanced local curves",
+      "author": "Bernd Johannes Wuebben",
+      "orcid": "0009-0002-4588-3284",
+      "date": "2026-12-11",
+      "status": "Preprint",
+      "pdf": "spectral_cover_poles/main.pdf",
+      "pages": 12,
+      "sha256": "0b9f1e8f70d388ef063879c024313c038d42020a9deb5cdaf9e78d819ed5d27b",
+      "doi": "10.5281/zenodo.25108832",
+      "concept_doi": "10.5281/zenodo.25108832",
+      "version_doi": "10.5281/zenodo.25108833",
+      "archive_url": "https://doi.org/10.5281/zenodo.25108832",
+      "website_url": "https://bwuebben.github.io/papers/spectral-cover-poles/",
+      "version": "1.0"
     }
   ]
 }

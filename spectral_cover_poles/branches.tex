@@ -1,0 +1,233 @@
+\section{Changing the equivariant weights}\label{sec:csm}
+We now take the ordinary cohomological stable-pair invariant. Write
+$u,v$ for the additive weights on $L,M$, respectively, and $s=u+v$.
+For $uv\ne0$ let $N_{m,n}(u,v)$ be the equivariant integral of $1$
+over the virtual cycle, defined by virtual localization in dimension
+zero. We view it as a homogeneous rational function. Write
+$Z_m=\sum_n N_{m,n}q^n$ in the ordinary stable-pair variable. This
+variable has the sign convention of the ordinary virtual count;
+the factor $(-1)^n$ in \eqref{eq:index} is absent here.
+
+For $A=L,M$ let $V_A=\bigoplus_{i=2}^m H^0(A^i)$, with positive
+integer weights $i$, and let
+$\mathcal P_A=[(V_A\setminus0)/\C^*]$ be its weighted projective
+stack. Set $H=c_1(\OO_{\mathcal P_A}(1))$, where the section variables
+of weight $i$ give sections of $\OO(i)$. A stack integral uses rational
+degrees, so a point with stabilizer of order $w$ has degree $1/w$.
+For the planar spectral curve $\Sigma_a$ associated to $a\ne0$ define
+the invariant constructible function, coefficient by coefficient, by
+\begin{equation}\label{eq:phi}
+ \Phi_A(a)=\sum_{k\ge0}(-1)^{\dim V_A+k}
+       \chi_{\rm top}(\Hilb^k(\Sigma_a))q^{k-D}.
+\end{equation}
+Write $\bar\Phi_A$ for its descent to $\mathcal P_A$. For any such
+function set
+\begin{equation}\label{eq:kernel}
+ {\mathcal I}_z(\Phi_A)=\int_{\mathcal P_A}
+        \frac{-z}{1+zH}\cap\CSM(\bar\Phi_A).
+\end{equation}
+The Chern--Schwartz--MacPherson class is normalized by
+$\CSM(1_Y)=c(TY)\cap[Y]$ on a smooth variety. On the quotient stack
+we use the class descended from the equivariant transformation
+\cite{ohmoto}; the relative tangent of the quotient torsor is a
+trivial line. The fraction in \eqref{eq:kernel} is expanded as a
+finite sum in the nilpotent class $H$.
+
+\begin{theorem}\label{th:csm}
+Let $m=2$ or $3$, suppose $H^0(L)=H^0(M)=0$ and
+$H^1(L^2)=H^1(M^2)=0$, and assume that every integral complete curve
+of degree at most $m$ over $C$ in $X$ is contained in $\Tot(L)$ or
+$\Tot(M)$. Then, coefficientwise in $\Q(u,v)((q))$,
+\begin{equation}\label{eq:twobranch}
+ Z_m(u,v)=Z_m(1,-1)+
+   \mathcal I_{s/u}(\Phi_L)+\mathcal I_{s/v}(\Phi_M).
+\end{equation}
+The degree-two assertion holds for general $L$ in every genus
+$g\ge2$. The degree-three assertion holds for general $L$ when $g=2$,
+and for general $L$ on a general smooth plane quartic when $g=3$.
+\end{theorem}
+
+\begin{lemma}\label{lem:smooth}
+Under the support and cohomology hypotheses of Theorem~\ref{th:csm},
+away from the origin in $V_A$ the threefold-pair space is the relative
+Hilbert scheme of points of the spectral curves. Its total space
+is smooth of dimension $\dim V_A+k$ at a pair of length $k$.
+\end{lemma}
+\begin{proof}
+We give the argument for $A=L$. A nonreduced monic spectral polynomial
+of degree two or three would have a repeated linear factor. Its root
+is integral over the base curve and hence extends to a section of $L$.
+The section would be zero. Since the trace also vanishes, the
+polynomial would be $y^m$, excluded away from the origin.
+Thus the curve $\Sigma$ is reduced and locally planar. It has at most
+one zero-section component. If $\nu:\widetilde\Sigma\to\Sigma$
+is its normalization, then
+\begin{equation}\label{eq:vanish}
+ H^0(\widetilde\Sigma,\nu^*\pi^*M)=0 .
+\end{equation}
+On each component where a section is nonzero, its graph together
+with $y_L$ would give a complete integral curve in $X$.
+The support hypothesis forces $y_L=0$ there, hence the component
+maps isomorphically to the zero section. But $H^0(C,M)=0$.
+
+Here is the smoothness test, including its use for reducible curves.
+Let $N_{\Sigma/S}=\pi^*L^m$ on $S=\Tot(L)$ and let $\mathfrak c$
+be the conductor ideal. By \cite[proof of Cor.~15]{shende} for integral curves
+and the reduced planar criterion in \cite[Thm.~4.16(3)]{msv},
+transversality of the base to the equigeneric tangent cone suffices
+for the smoothness of the relative Hilbert schemes. In local
+deformation coordinates it suffices that the base map onto the
+quotient by the conductor: quotienting the local embedded
+deformations by the conductor gives the normal space in this test.
+The tangent space to our family is $H^0(N_{\Sigma/S})$, as is seen
+from $\pi_*\OO_\Sigma=\bigoplus_{j=0}^{m-1}L^{-j}$. The differential
+of the coefficient map restricts these sections to the singularities.
+Conductor duality gives
+\[
+ \mathfrak c=\nu_*(\omega_{\widetilde\Sigma}\otimes
+                        \nu^*\omega_\Sigma^{-1}),\qquad
+ H^1(\Sigma,N_{\Sigma/S}\mathfrak c)
+       =H^0(\widetilde\Sigma,\nu^*\pi^*M)^\vee.
+\]
+The second equality uses adjunction
+$\omega_\Sigma=N_{\Sigma/S}\otimes\pi^*M$. By \eqref{eq:vanish}
+the map onto $H^0(N_{\Sigma/S}\otimes\OO_\Sigma/\mathfrak c)$ is
+surjective. This verifies the criterion even at singularities where
+the spectral family does not give all local deformations. The
+relative Hilbert scheme has the stated expected dimension, by the
+same criterion (the Hilbert scheme of $k$ points of a reduced
+planar curve has pure dimension $k$).
+
+Surface pairs on a reduced Gorenstein divisor are its Hilbert
+scheme of points, in families \cite[App.~B]{ptbps}: dualizing the
+rank-one pair gives an ideal of finite colength. The result on a
+projective surface applies by compactifying $S$ and restricting
+to divisors disjoint from infinity. Purity forces the ideal of
+the reduced spectral curve to annihilate $F$. For a torsion-free
+rank-one sheaf on $\Sigma$, $\End(F)$ embeds in
+$\nu_*\OO_{\widetilde\Sigma}$ by its action in the total ring of
+fractions and integrality of finite endomorphism algebras.
+Consequently $\operatorname{Hom}(F,F\otimes\pi^*M)=0$ by
+\eqref{eq:vanish}. This excludes transverse tangent vectors, as
+in the proof of Theorem~\ref{th:deck}, and the regular local ring
+argument there identifies the two spaces scheme-theoretically.
+\end{proof}
+
+\begin{proof}[Proof of the formula in Theorem~\ref{th:csm}]
+Virtual localization and proper pushforward along $p$ identify the
+invariant with $p_*[P_n]^\vir/e_T(\mathcal H_m)$ in localized
+equivariant Chow theory. Off zero the image separates into the two
+disjoint pieces $V_L\setminus0$ and $V_M\setminus0$. Every component distinct from the zero section has degree at least
+two, since neither line bundle has a section. A cycle of degree at
+most three cannot contain such a component in each surface. By the localization sequence for the origin,
+different lifts of the pushed-forward zero-dimensional virtual class
+differ by a rational multiple of the class of the origin.
+After division by $e_T(\mathcal H_m)$ this is a constant. Pushing a
+class from a linear subspace $V$ multiplies its polynomial
+representative by $e_T(\mathcal H_m/V)$. Thus it suffices on each
+branch to divide the pushforward by $e_T(V)$. The resulting only
+possible weight denominators are powers of $u$ or $v$. This
+establishes regularity on $s=0$ before that specialization is used.
+
+On the punctured branch the smooth pair space $Y$ of
+Lemma~\ref{lem:smooth} has obstruction bundle $\Omega_Y\otimes
+\C_s$, by equivariant Serre duality. If $d=\dim Y$, its virtual
+cycle is
+\[
+ e_T(\Omega_Y\otimes\C_s)\cap[Y]
+    =(-1)^d\sum_{j=0}^d(-s)^j c^T_{d-j}(TY)\cap[Y].
+\]
+Proper functoriality of the equivariant MacPherson transformation
+identifies the pushforward of the total Chern class with the class
+of the function $a\mapsto\chi_{\rm top}(\Hilb^k\Sigma_a)$.
+It suffices to work in equivariant Borel--Moore homology here.
+For a punctured representation with positive weights its even
+rational equivariant homology is identified with equivariant Chow
+groups by the localization sequence at zero. The other torus
+factor acts trivially on the branch and simply extends coefficients.
+
+For precision, let $v_0=\dim V$, let $w_1,\ldots,w_{v_0}$ be its
+positive weights, and take the $L$ branch. Its equivariant Euler
+class is $u^{v_0}\prod w_i$. For $1\le j\le v_0$ a component of
+dimension $j$ of the equivariant Chern class on the punctured
+representation descends to a component of dimension $j-1$ on
+$\mathcal P$. If its lift is $a_j u^{v_0-j}[V]$, then
+\[
+ \int_{\mathcal P}H^{j-1}\cap\CSM(\bar\Phi)_{j-1}
+       =a_j/\textstyle\prod w_i ,
+\]
+since $\int_{\mathcal P}H^{v_0-1}=1/\prod w_i$. Here the sign
+$(-1)^d$ has been included in $\Phi$ as in \eqref{eq:phi}.
+Multiplication by $(-s)^j$ and division by $e_T(V)$ now gives the
+$j$th term of \eqref{eq:kernel} at $z=s/u$. Components with $j>v_0$
+vanish on the base. Only the constant lift at $j=0$ is undetermined.
+The same calculation on $M$ gives $z=s/v$. Both integrals vanish
+at $s=0$, which fixes the remaining constant as $Z_m(1,-1)$.
+\end{proof}
+
+\subsection{The support of double covers}
+Let an integral complete curve of degree two lie in neither surface
+and let $\widetilde C\to C$ be its normalization. The double cover
+has trace-free summand $\ell^{-1}$ in its direct image of the
+structure sheaf and a nonzero branch section of $\ell^2$
+(including the \'etale case). Both coordinates are trace free.
+Thus $L=\ell(A)$, $M=\ell(B)$ for effective divisors $A,B$ of
+equal degree, and $\ell^2=\OO(E)$ for an effective divisor $E$.
+It follows that $A+B+E$ is canonical and $L^2=K_C(A-B)$.
+The canonical linear system has dimension $g-1$. For each canonical
+divisor there are finitely many choices of subdivisors $A,B$ and
+then finitely many square roots $L$. The exceptional locus therefore
+has dimension at most $g-1$ in $\Pic^b(C)$. This proves the
+unconditional degree-two assertion.
+
+In genus two $\mathcal P_L$ and $\mathcal P_M$ are both points
+with stabilizer $\mu_2$. Each nonzero member is a smooth double
+cover of genus four for general $L$. The symmetric-product formula
+gives $\Phi_A=-q^{-3}(1+q)^6$. Hence the two corrections in
+\eqref{eq:twobranch} are respectively
+\[
+       \frac{u+v}{2u}\,q^{-3}(1+q)^6,\qquad
+       \frac{u+v}{2v}\,q^{-3}(1+q)^6 .
+\]
+At $(u,v)=(1,2)$ their multipliers are $3/2$ and $3/4$.
+At equal weights each multiplier is one. This is a direct
+calculation on the two spectral families of information that is
+combined in the scalar count.
+
+\subsection{Comparison at equal weights}\label{sec:scalar}
+Write $x=4\sin^2(\lambda/2)$ in the local Gromov--Witten series.
+At the scalar circle the degree-one and disconnected degree-two
+values of the local-curve formula \cite[\S8]{bp} in the
+Calabi--Yau normalization are
+\[
+ Z^{\rm sc}_1=x^b,\qquad
+ Z^{\rm sc}_2=x^{2b}\big[(4+2\sqrt{x})^b+(4-2\sqrt{x})^b\big].
+\]
+The square roots cancel. Taking the logarithm of the partition
+function removes $(Z^{\rm sc}_1)^2/2$. The degree-two multiple
+cover of the primitive degree-one term contributes
+$[x(4-x)]^b/2$, since $4\sin^2\lambda=x(4-x)$. Thus the
+degree-two genus polynomial is
+\[
+ x\left(Z^{\rm sc}_2-\tfrac12 x^{2b}
+                        -\tfrac12[x(4-x)]^b\right).
+\]
+For $g=3$ this is $-8x^3+4x^4+31x^5+8x^6$. Xing's
+Theorem~1 identifies this numerical expression with the
+Maulik--Toda polynomial for a general extension of a general
+quotient of degree at least $2g-1$ by its Serre complement
+\cite{xing}. At the scalar circle the usual local-curve change of variables
+$q=-e^{i\lambda}$ gives $x=(1+q)^2/q$ in the ordinary
+stable-pair series. The general extension need only carry the scalar
+action. The two independent weights in \eqref{eq:twobranch}
+are defined on the split bundle.
+
+\subsection{Beyond two spectral families}
+A curve in both nonzero fiber coordinates gives another component
+of the support of the characteristic map. Two components of degree
+two may also occupy different surfaces once $m\ge4$. In that degree
+a single surface already contains nonreduced spectral curves away
+from the origin, for example $(y^2+a_2)^2=0$. Extending
+\eqref{eq:twobranch} then requires the virtual contribution of
+such loci. The smooth cyclic calculation \eqref{eq:leading}
+continues to apply at the roots specified there.

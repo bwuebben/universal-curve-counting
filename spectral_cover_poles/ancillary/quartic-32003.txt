@@ -1,0 +1,26 @@
+[   0.0s] field Finite Field of size 32003   f = -28*X^4 + 14*X^3*Y + 42*X^2*Y^2 + 42*X*Y^3 + 42*Y^4 - 42*X^3*Z - 14*X^2*Y*Z - 42*X*Y^2*Z + 12247*X^2*Z^2 + 3716*X*Y*Z^2 - 8769*Y^2*Z^2 - 12177*X*Z^3 + 8727*Y*Z^3
+[   0.1s] C smooth: True
+[   0.1s] six points distinct and on C: True
+[   0.1s] h0(L) = 0  h0(L^2) = 2  h0(L^3) = 4  h0(L^4K^-1) = 2
+[   0.1s] p_1: mult of p_j in phi-fibre through p_i: [1, 0, 0, 0, 0, 0]  in psi-fibre: [1, 0, 0, 0, 0, 0]
+[   0.1s] p_2: mult of p_j in phi-fibre through p_i: [0, 1, 0, 0, 0, 0]  in psi-fibre: [0, 1, 0, 0, 0, 0]
+[   0.1s] p_3: mult of p_j in phi-fibre through p_i: [0, 0, 1, 0, 0, 0]  in psi-fibre: [0, 0, 1, 0, 0, 0]
+[   0.1s] p_4: mult of p_j in phi-fibre through p_i: [0, 0, 0, 1, 0, 0]  in psi-fibre: [0, 0, 0, 1, 0, 0]
+[   0.1s] p_5: mult of p_j in phi-fibre through p_i: [0, 0, 0, 0, 1, 0]  in psi-fibre: [0, 0, 0, 0, 1, 0]
+[   0.1s] p_6: mult of p_j in phi-fibre through p_i: [0, 0, 0, 0, 0, 1]  in psi-fibre: [0, 0, 0, 0, 0, 1]
+[   0.1s] no S_B point and no common-fibre pair among p_1..p_6
+[   0.1s] p_1 + Q: common points of the two fibres through p_1 off D: none
+[   0.1s] p_2 + Q: common points of the two fibres through p_2 off D: none
+[   0.1s] p_3 + Q: common points of the two fibres through p_3 off D: none
+[   0.2s] p_4 + Q: common points of the two fibres through p_4 off D: none
+[   0.2s] p_5 + Q: common points of the two fibres through p_5 off D: none
+[   0.2s] p_6 + Q: common points of the two fibres through p_6 off D: none
+[   0.2s] base points of |L^2| off D: none
+[   0.2s] base points of |L^4K^-1| off D: none
+[   0.3s] ramification points of phi off D (with mult.): 12   of psi: 12
+[   0.3s] common ramification of phi and psi off D: none
+[ 163.4s] incidence of pairs computed; Krull dim of the bihomogeneous ideal: 2
+[ 163.4s] ordered pairs (P,Q) in common fibres, P != Q, off D (with mult.): 12
+[ 163.8s] tangent vector e = [1, 2, 5] : determinant vanishes at no pair: True
+[ 163.8s] RESULT: h^0(L^3(-2W)) = 0 for every common-fibre pair W off D
+[ 163.8s] RESULT: the pair lies outside S_A and S_B
