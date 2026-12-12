@@ -1,0 +1,205 @@
+\section{The diagonal of the symmetric square}\label{sec:diagonal}
+
+Write $I_n$ for the pushforward of $F_n$ to $\BB$, and define the
+index series $I$, its smooth Hodge reference $J$, and their quotient by
+\[
+ I(q)=1+\sum_{n\ge1}q^n I_n,\qquad
+ \log J(q)=\sum_{n\ge1}\frac{q^n}{n}\psi^n J_1,\qquad
+ D_n=[q^n](I/J).
+\]
+Here $J(0)=1$ and the Adams operation $\psi^n$ raises each line
+character, including $\kappa$, to its $n$th power. This is the graded
+symmetric-power formula for the cohomology of a smooth curve
+\cite{macdonald}. In particular $J_2=[q^2]J=(J_1^2+\psi^2J_1)/2$.
+The logarithmic coefficient $D_2-D_1^2/2$ removes the product of two
+independent length-one contributions. We compute it on the marked curve.
+
+In the following rational functions $X$ denotes the cotangent line of $C$
+and $z=W^{-1}$ as before. Set
+\begin{align*}
+ A(u)&=\frac{1-\kappa u}{1-u},&
+ B&=A(X)A(z)/A(z^3),\\
+ B_h&=B A(X^2)A(z/X)/A(z^3/X),&
+ B_v&=B A(X/z),\\
+ T_2&=(1-X)(B_h+B_v-B^2/2),&
+ R&=T_2-\frac{P(z^2)-\kappa^2 X^2P(z^{-2})}{2(1+X)} .
+\end{align*}
+The letters $h,v$ refer to subschemes lying in the zero section and to
+the double structure along a fibre at a point of that section.
+Individual factors can have poles at $X=1$. All cancellations in $T_2$
+and $R$ precede substitution of the line bundles.
+
+\begin{theorem}\label{th:diagonal}
+Let $\sigma:C^2\to C^{(2)}$ be addition and $\delta:C\to C^{(2)}$ the
+double-point embedding. Suppress their products with the parameter space.
+In rational equivariant $K$-theory, with coefficients completed in $\kappa$,
+\begin{align}
+ F_2&=\tfrac12\sigma_!(F_1\boxtimes_{\BB}F_1)+\delta_!T_2(K,z),
+                  \label{eq:unordered}\\
+ D_2-\tfrac12D_1^2&=(pi)_!i^*\Gamma(K,z),&
+ \Gamma(X,z)&=\frac{R(X,z)}{1-z^2}.                    \label{eq:two-root}
+\end{align}
+The rational function $\Gamma$ is regular at $X=1$, $z=\pm1$ over
+$\QQ(\kappa)$. Formula~\eqref{eq:two-root} gives a specified class on the finite
+root divisor, including at a multiple root.
+\end{theorem}
+
+\begin{proof}
+First keep the fibre character $t$ indeterminate. In ambient $K$-theory the
+Koszul class of the equation section is
+$\lambda_{-1}((M^{[2]})^\vee)$, independent of the section. We may thus
+compute on the proper Hilbert square before passing to the punctured
+parameter space, using the equation $y^3=0$. Equivariant localization
+\cite{takeda} eliminates all fixed components meeting infinity since the
+equation is a unit there. In the affine chart the invariant length-two
+algebras are either subschemes of the zero section, parametrized by
+$C^{(2)}$, or the vertical doubles $(\xi,y^2)$, parametrized by $C$.
+Indeed an invariant algebra decomposes by fibre weight. A nonzero positive
+fibre degree leaves precisely one dimension each in degrees zero and one.
+
+On $C^{(2)}$ the moving normal bundle is $W^{[2]}$: varying the fibre
+coordinate gives its value on the length-two divisor. The equation bundle
+is $(W^3)^{[2]}$. At a vertical double the cotangent weights from
+$\operatorname{Hom}((\xi,y^2),\OO/(\xi,y^2))^\vee$ are
+$X,X/z,z^2,z$. Here $X$ is fixed; the equation conormals are $z^3,z^2$,
+so the two $A(z^2)$ factors cancel. These identities in $K$-theory hold
+over the whole fixed curve: the two ideal generators and the filtration
+$\langle y\rangle\subset\langle1,y\rangle$ have the indicated line
+quotients under a change of coordinate or line frame. After relative
+Riemann--Roch the vertical class on $C$ has density $dB_v$,
+where $d=c_1(T_C)$ and $X=e^{-d}$.
+
+For the horizontal component pull back to $C^2$, writing $\Delta$ for
+the diagonal and also its divisor class. For a line $N$ its tautological
+bundle pulls back in $K$-theory to $N_1+N_2\OO(-\Delta)$, by restricting
+to the first point of the sum of the two universal graphs. The cotangent
+bundle of $C^{(2)}$ similarly pulls back to $K_1+K_2\OO(-\Delta)$:
+the relative cotangent sheaf of the degree-two quotient is $K|_\Delta$,
+as seen in a difference coordinate $v$ and its square $v^2$.
+
+Define $Q(d)=d A(e^{-d})$ and $H(d,z)=Q(d)A(z)/A(z^3)=dB$.
+Half the pushforward under $\sigma$ of the following Riemann--Roch
+density is the horizontal contribution:
+\[
+ H(d_1,z_1)\, Q(d_2+\Delta)
+        \frac{A(z_2 e^\Delta)}{A(z_2^3 e^\Delta)} .
+\]
+The factor $1/2$ follows from the degree of $\sigma$ on cycles. The term at
+$\Delta=0$ gives the density of $\sigma_!(F_1\boxtimes F_1)/2$.
+For every power series $G$ one has
+$G(\Delta)-G(0)=\iota_*((G(d)-G(0))/d)$ for $\iota:C\hookrightarrow C^2$,
+with its coefficient classes restricted to $C$ on the right. This uses
+$\OO(\Delta)|_\Delta=T_C$; the quotient is taken as a power series before
+truncation. Consequently the horizontal excess has density
+\[
+ \frac{H(d,z)}{2d}
+   \left(Q(2d)\frac{A(z e^d)}{A(z^3 e^d)}-H(d,z)\right)
+   =d(B_h-B^2/2).
+\]
+The extra divisor factor in the pullback is where ramification of the
+ordering map enters. Adding the vertical term and dividing the diagonal
+density by $\td(C)=d/(1-X)$ gives \eqref{eq:unordered}.
+Here one can apply ordinary rational Riemann--Roch on $C$ and $C^{(2)}$
+over the field of fibre characters, since the torus acts trivially on these
+targets. The Todd-adjusted Chern character is an isomorphism on their
+rational $K$-groups. After cancellation the equality is regular and
+pulls back to $\BB$ coefficientwise.
+
+Integrating \eqref{eq:unordered} gives $I_2-I_1^2/2=p_!T_2$.
+The logarithmic smooth term is $\psi^2J_1/2$. Since
+$J_1=p_!(P(z)-\kappa K P(z^{-1}))$, Riemann--Roch on the curve gives
+\[
+ \psi^2 J_1=p_!\left(\frac{P(z^2)-\kappa^2 K^2P(z^{-2})}{1+K}\right).
+\]
+Indeed doubling the Chern roots of a class before pushing along $C$
+requires the factor $1/(1+e^{-d})$, as follows by taking the component of
+degree one along $C$. This proves $D_2-D_1^2/2=p_!R$.
+
+For the divisibility in \eqref{eq:two-root}, a common denominator after
+cancellation for $R$ is
+\[
+ 2z^4(1+X)(X-\kappa z^3)(1-\kappa z^3)^2 .
+\]
+To check this, use $A(z)/A(z^3)=P(z)(1-\kappa z)/(1-\kappa z^3)$.
+The possible pole at $z=X$ cancels between $B_h$ and $B_v$, since
+$A(z/X)+A(X/z)=1+\kappa$ and $A(X^2)/A(z^3/X)=1$ there.
+At $X=1$ the double pole in $B_h-B^2/2$ cancels. Substitution of
+$z=1$ and $z=-1$ in the remaining numerator gives zero in each case.
+Thus the numerator is divisible by $1-z^2$. The displayed denominator is
+invertible on the curve over rational $K$-theory with formal $\kappa$.
+Applying the Koszul resolution of $D$ proves \eqref{eq:two-root}.
+\end{proof}
+
+For comparison, the underlying ordered class satisfies
+\[
+ \sigma^*F_2-F_1\boxtimes F_1
+   =\iota_!\left((1+K)T_2-\tfrac12 F_1^2\right).
+\]
+Indeed $\sigma$ is flat and $\sigma^{-1}\delta(C)=2\Delta$ with
+successive quotients $1,K$ along $\Delta$. The fibre square of $\sigma$
+with itself is the union of the identity and transposition graphs meeting
+along $\Delta$, giving
+$\sigma^*\sigma_!M=M+\mathrm{swap}^*M-\iota_!\iota^*M$.
+Thus an unordered pair includes a ramification term even before the
+smooth Hodge subtraction.
+
+\section{Multiple roots and the genus-four coefficient}\label{sec:second-net}
+At the homogeneous root of order $m$, define $Z_m=-e^{-md/2}$ as in
+\eqref{eq:multiple}. The local logarithmic length-two character specified
+by \eqref{eq:two-root} is
+\[
+ b_m(d)=\sum_{j=0}^{m-1} e^{-jd}\,\Gamma(e^{-d},Z_m).
+\]
+The finite algebra gives the sum over $j$. In particular the weights at
+distinct roots add in the logarithm. With $f_*(s)=b_1(2s)$, put
+\begin{align*}
+ u_0&=\frac{\kappa(\kappa-1)(2\kappa^2+3\kappa+2)}{(1+\kappa)^3},&
+ u_1&=\frac{\kappa(5\kappa^4+6\kappa^2+5)}{(1+\kappa)^4},\\
+ v_0&=\frac{\kappa(37\kappa^4+9\kappa^3+52\kappa^2+9\kappa+37)}
+                {12(1+\kappa)^4}.
+\end{align*}
+These choices give
+\begin{align*}
+ b_2(d)-2f_*(d)&=2d(u_0+u_1d)+O(d^3),\\
+ b_3(d)-3f_*(3d/2)-6d(u_0+u_1d)&=6d^2v_0+O(d^3).
+\end{align*}
+In particular the length-two contribution at a triple root can be read
+on the homogeneous germ before summing over a net.
+
+\begin{corollary}\label{cor:q2}
+For $C$ of genus four and $L$ general of degree three, the involution
+character of $D_2$ in $\QQ(\kappa)[x]/(x^3)$ is
+\begin{align}
+ &\frac{12\kappa(\kappa^2+7\kappa+1)}{(1+\kappa)^2}
+ +\frac{54\kappa(\kappa-1)(\kappa^2+5\kappa+1)}{(1+\kappa)^3}x
+ \nonumber\\[-2pt]
+ &\hspace{1cm}
+ +\frac{3\kappa(171\kappa^4+915\kappa^3-332\kappa^2+555\kappa+99)}
+              {4(1+\kappa)^4}x^2 .\label{eq:q2net}
+\end{align}
+\end{corollary}
+
+\begin{proof}
+With $s=c_1(L)+H/2$ and $d^2=0$, expand
+$\td(C)R(e^{-d},-e^{-s})$ through degree three. The result is
+\[
+ 2s f_*(s)+2s(2s-d)(u_0+u_1d)+2s(2s-d)(2s-2d)v_0 .
+\]
+One way to obtain the coefficients is to keep $d$ formal. After division by
+$d$, restriction to $s=md/2$ gives $b_m(d)$ because
+$(1-e^{-md})/(1-e^{-d})=\sum_{j<m}e^{-jd}$. The successive restrictions
+$m=1,2,3$ determine the degree-three polynomial: after the factor $2s$,
+each vanishing along $2s=jd$ gives the next linear factor to the retained
+order. Expanding $\Gamma$ gives the two residuals above and the first
+three coefficients of $f_*$,
+\[
+ \frac{2\kappa(\kappa^2+\kappa+1)}{(1+\kappa)^2},\quad
+ \frac{3\kappa(\kappa-1)(\kappa^2+1)}{(1+\kappa)^3},\quad
+ \frac{9\kappa(\kappa-1)^2(\kappa^2-\kappa+1)}{2(1+\kappa)^4}.
+\]
+Writing these as $f_0,f_1,f_2$, integration gives
+$6f_0+(6f_1+18u_0)H+(9f_2/2-6u_1+36v_0)H^2$.
+Add $D_1^2/2$ from \eqref{eq:net} and substitute $H=x+x^2/2$.
+This proves \eqref{eq:q2net}. Its quadratic coefficient specializes to
+$5733/256$ and $620283/24010$ at $\kappa=1/3$ and $2/5$.
+\end{proof}

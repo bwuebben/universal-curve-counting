@@ -1,0 +1,230 @@
+\section{The small diagonal of the symmetric cube}\label{sec:cube}
+At length three a vertical double can meet a third point on the zero
+section. This gives a component with no counterpart in the Hilbert
+square. Keep $A,B,B_h,B_v,T_2$ from Section~\ref{sec:diagonal}.
+The horizontal, mixed and vertical diagrams in length three give,
+respectively,
+\begin{align*}
+ B_3 &= B_h A(X^3)A(z/X^2)/A(z^3/X^2),&
+ B_{111}&=A(X)A(X/z)A(X/z^2),\\
+ B_{21}&= \frac{A(X)^2 A(z)^2 A(X^2/z)A(z^2/X)}
+                  {A(z^3) A(z^2) A(z^3/X)} .
+\end{align*}
+Define the small-diagonal term and its smooth Hodge correction by
+\begin{align}
+ T_3&=(1-X)\{ B_3+B_{21}+B_{111}-B(B_h+B_v)+B^3/3\},
+                                                            \label{eq:T}\\
+ R_3&= T_3-\frac{P(z^3)-\kappa^3 X^3 P(z^{-3})}{3(1+X+X^2)},&
+ \Gamma_3&=R_3/(1-z^2).                                   \label{eq:R}
+\end{align}
+Cancellations in these rational functions precede substitution of bundles.
+
+\begin{theorem}\label{th:small}
+Let $a_{111}:C^3\to C^{(3)}$ be addition, let
+$a_{21}:C^2\to C^{(3)}$ send $(p,r)$ to $2p+r$, and let
+$\delta_3(p)=3p$. Taking their products with the parameter space, we have in rational
+equivariant $K$-theory with coefficients completed in $\kappa$
+\begin{align}
+ F_3&=\tfrac16(a_{111})_! F_1^{\boxtimes 3}
+       +(a_{21})_!(T_2\boxtimes F_1)+(\delta_3)_!T_3,\label{eq:F}\\
+ [q^3]\log(I/J)&=(pi)_! i^*\Gamma_3(X,z).                 \label{eq:three-root}
+\end{align}
+All exterior products are over the common parameter. The second formula
+specifies a class on the finite divisor of marked roots. On a completed
+base the class splits into a summand for each distinct root.
+\end{theorem}
+
+\begin{proof}[Proof of Theorem~\ref{th:small}]
+Work first with the fibre character indeterminate. In ambient $K$-theory
+the Koszul class is independent of the equation section. For fibre
+localization we can take $y^3$, whose zero scheme misses infinity.
+An invariant finite algebra is graded by powers of the fibre coordinate.
+Its degree-$j$ quotient on $C$ is $W^{-j}\OO_{D_j}$ for effective divisors
+$D_0\ge D_1\ge\cdots$; multiplication by $y$ gives the inclusions.
+Conversely the divisors determine the graded ideal, in families on the
+fixed locus. The three fixed components meeting the zero scheme are
+$C^{(3)}$ for $(D_0)=(p+r+s)$, $C^2$ for $(D_0,D_1)=(p+r,p)$,
+and $C$ for $(D_0,D_1,D_2)=(p,p,p)$.
+
+Write $d=c_1(T_C)$ and use $X=e^{-d}$ in Riemann--Roch densities, keeping
+the fibre character in $z$. Define
+\[
+ Q(d)=d A(e^{-d}),\qquad G(s)=Q(d+s)\frac{A(ze^s)}{A(z^3e^s)},
+ \qquad H=G(0)=dB .
+\]
+The notation $G_i$ means that $d,z$ are pulled from the $i$th point.
+We compute the densities of proper pushforwards, including the Todd class
+of their targets. When restricting a divisor difference quotient to $C$,
+divide as a formal power series and only then use $d^2=0$.
+
+\smallskip\noindent\emph{Three points on the zero section.}
+On $C^{(3)}$ the moving normal is $W^{[3]}$, and the equation bundle is
+$(W^3)^{[3]}$. Over the ordered cube set $e_i=\sum_{j<i}\Delta_{ji}$,
+where $\Delta_{ji}$ is a pair diagonal. A tautological line $N^{[3]}$
+has successive classes $N_i\OO(-e_i)$, by adding the universal graphs
+one at a time. The tangent of $C^{(3)}$ is the push of $\OO_D(D)$ for
+the universal divisor; the exact sequences for these same graphs give
+the terms $(T_C)_i\OO(e_i)$. Thus the ordered density before pushforward
+and division by $6$ is $H_1G_2(\Delta_{12})G_3(\Delta_{13}+\Delta_{23})$.
+
+The constant term gives the product of three singletons. Terms involving
+exactly one of the three pair diagonal variables give the horizontal
+two-point excess times a singleton, with multiplicity $3/6$. Two distinct
+diagonals meet transversely in the small diagonal. Every further diagonal
+factor restricts there to $d$. Hence a monomial of total degree $n$ involving
+at least two distinct diagonals pushes from the small diagonal with
+factor $d^{n-2}$. Setting the three formal diagonal variables equal to $d$
+and subtracting the constant and the three single-edge contributions gives
+the density
+\[
+ \frac{H}{6d^2}\{G(d)G(2d)-3HG(d)+2H^2\}
+      =d\{B_3-B B_h+B^3/3\}.
+\]
+This calculation includes the ramification of ordering three coincident
+points.
+
+\smallskip\noindent\emph{A vertical double and a third point.}
+On $C^2$ write $p$ for the projection of the vertical double, $r$ for
+the remaining point and $U=\OO(\Delta_{pr})$. Let $N=T_C$ and write
+$W_i,N_i$ for pullbacks from either factor. The equation bundle has class
+$W_p^3(1+z_p)+W_r^3U^{-1}$. The tangent of the ambient Hilbert cube on
+this component differs from the sum of the vertical-double tangent at $p$
+and the singleton tangent at $r$ by
+\begin{equation}
+ (1-U^{-1})(z_pN_p^2-W_p^2).                              \label{eq:mixed}
+\end{equation}
+
+Here are the details of the excess calculation. On $C\times C^2$ denote
+the two graph inclusions by $i_p,i_r$ and projection by $\pi$.
+The structure sheaf of the graded finite algebra has, on the zero section,
+class $Q_0=(i_p)_*(1+z_p)+(i_r)_*U^{-1}$. This follows by subtracting
+the first graph from $p+r$ in degree zero. The tangent class is
+\[
+ \pi_!\{Q_0-W Q_0^\vee-(1-W)Q_0^\vee Q_0\}.
+\]
+Indeed the trace-free ideal-sheaf tangent is
+$\chi(\OO,\OO)-\chi(I,I)$ for the family, by the trace isomorphisms
+in degrees zero and two on the smooth surface. Expanding $I=\OO-\OO_Z$
+and applying the zero-section duality and self-intersection formulas
+gives the displayed expression \cite{egl}. The dual of a graph term
+$(i_j)_*b$ is $-(i_j)_*(N_j b^\vee)$. Self-intersection contributes
+$1-X_j$, and the two different graphs meet transversely. With
+$j:\Delta\hookrightarrow C^2$ and $U|_\Delta=N$, the difference from
+the two separate tangents is consequently
+\[
+ U^{-1}-1+W_rN_r(U-1)+j_*\big((1-W)N((1+W)X+N(1+z))\big).
+\]
+Since $U^{-1}-1=-j_*1$ and $U-1=j_*N$, this reduces to \eqref{eq:mixed}.
+
+After dualizing \eqref{eq:mixed}, the multiplicative correction to the
+separated density $d_p (B_v)_p H_r$ is
+\[
+ M(U)=\frac{A(X_p^2/z_p)A(z_p^2 U)}
+             {A(X_p^2 U/z_p)A(z_p^2)}
+       \frac{A(z_r^3)}{A(z_r^3 U)} .
+\]
+These are the moving weights; the fixed tangent is that of $C^2$.
+The term at $U=1$ supplies the vertical part of $T_2\boxtimes F_1$.
+The remaining density on the small diagonal is
+$d B_vB(M(e^d)-1)=d(B_{21}-B B_v)$, by direct substitution.
+
+\smallskip\noindent\emph{The vertical triple and the root divisor.}
+At $(\xi,y^3)$, tangent homomorphisms from these two generators to
+$\langle1,y,y^2\rangle$ give cotangent weights
+$X,X/z,X/z^2,z^3,z^2,z$. The equation conormals $z^3,z^2,z$ cancel
+the corresponding exterior ratios. The remaining density on the small
+diagonal is $dB_{111}$. This derivation can be made on each line frame:
+the filtration by fibre degree and the two conormal generators give the
+stated line classes globally. Adding the three excesses and dividing by
+$\operatorname{td}(C)=d/(1-X)$ proves \eqref{eq:T} and \eqref{eq:F}.
+Rational Riemann--Roch detects the equality on the smooth symmetric cube;
+the torus acts trivially on this target before passing to the parameter
+quotient, so generic fibre-character localization is injective there
+coefficientwise.
+
+Integration of \eqref{eq:F} and expansion of the ordinary logarithm
+cancel the separated and two-plus-one terms. The smooth subtraction is
+$\psi^3 J_1/3$. Riemann--Roch on the curve replaces a pushed-forward
+Adams class by the pushforward of the cubed line characters divided by
+$1+X+X^2$, giving \eqref{eq:R}. The following polynomial check records
+the required cancellation explicitly. Put
+\[
+ D_*= z^6(1+X+X^2)(1-\kappa z^2)(X^2-\kappa z^3)
+             (X-\kappa z^3)(1-\kappa z^3)^3 .
+\]
+Substituting $A(u)=(1-\kappa u)/(1-u)$ in \eqref{eq:R} gives
+$D_*R_3\in\QQ[X,z,\kappa]$ and zero remainder on division by $1-z^2$.
+These identities may be verified without expanding the quotient: reduce
+the three products in \eqref{eq:T} to a common fraction, subtract the
+Adams term, and divide its numerator successively by $z-1$ and $z+1$.
+Both remainders vanish; the denominator of $\Gamma_3$ in lowest terms
+is $D_*$ up to a nonzero rational factor. All factors of $D_*$ are units
+at $X=1$ with formal $\kappa$ and $z$ invertible. The class $1-z^2$ is
+the Koszul resolution of $D$. This proves \eqref{eq:three-root}. The decomposition
+at distinct roots follows from the unique lifting of the idempotents of
+their finite fibre algebra over a henselian base.
+
+\end{proof}
+
+\section{The length-three coefficient on the genus-four net}\label{sec:third-net}
+Let $g(C)=4$ and let $L$ be general of degree three. The coarse parameter
+space is $\PP H^0(C,L^2)=\PP^2$. Write $H=c_1(\OO(1))$ and
+$x=1-e^{-H}=1-t^{-2}$, taking $t=-(1-x)^{-1/2}$. In Riemann--Roch
+at this involution $z=-\exp(-c_1(L)-H/2)$.
+
+\begin{corollary}\label{cor:number}
+In $\QQ(\kappa)[x]/(x^3)$ write the involution character of
+$D_3=[q^3](I/J)$ as $c_0+c_1x+c_2x^2$. Its first two coefficients are
+\begin{align*}
+c_0&=\frac{4\kappa(3\kappa^4+39\kappa^3+112\kappa^2+39\kappa+3)}
+               {(1+\kappa)^3},\\
+c_1&=\frac{18\kappa(5\kappa^6+45\kappa^5+31\kappa^4-146\kappa^3+
+                           31\kappa^2+45\kappa+5)}
+               {(\kappa-1)(1+\kappa)^4}.
+\end{align*}
+The quadratic coefficient is
+\begin{align}
+ [x^2]D_3&=\frac{3\kappa}{4(\kappa-1)^2(\kappa+1)^5}
+ \big(363\kappa^8+3259\kappa^7-498\kappa^6-11603\kappa^5\nonumber\\
+ &\hspace{21mm}+15222\kappa^4-7019\kappa^3-1122\kappa^2+2179\kappa+243\big).
+                                                               \label{eq:answer}
+\end{align}
+Its leading Laurent term at $\kappa=1$ is $24/(\kappa-1)^2$.
+\end{corollary}
+\begin{proof}
+The integral of $R_3$ before expansion in $x$ is
+\[
+ \left.\big(6\partial_X-3z\partial_z-3\big)R_3(X,z)
+       \right|_{X=1,\ z=-\sqrt{1-x}}.
+\]
+Indeed $\deg T_C=-6$, $\deg L=3$ and the Todd class contributes $-3$.
+For $l_j=[q^j]\log(I/J)$ add $l_1l_2+l_1^3/6$ to $l_3$ before
+extracting the coefficients in $x$. Here $l_1=D_1$ and
+$l_2=D_2-D_1^2/2$ by Theorem~\ref{th:diagonal}. Substitution of
+\eqref{eq:net} and \eqref{eq:q2net} gives the three displayed coefficients. In the three fixed-component formulas only $B_{21}$
+has an inverse equation factor with denominator $1-\kappa z^2$ after
+the vertical cancellations. At $z=-1$ this factor accounts for the new
+pole. Its order and leading coefficient follow from \eqref{eq:answer};
+this specialization is taken after expansion in $x$.
+\end{proof}
+
+For a root of multiplicity $m$ use $X=e^{-d}$, $Z_m=-e^{-md/2}$,
+with the auxiliary scaling of the germ $a=\xi^m$. The character of the
+chosen lift is $b_m(d)=\sum_{j=0}^{m-1}e^{-jd}\Gamma_3(X,Z_m)$.
+For the extension $f(s)=b_1(2s)$ define $u_0,u_1,v$ by
+\[
+ b_2(d)-2f(d)=2d(u_0+u_1d)+O(d^3),\qquad
+ b_3(d)-3f(3d/2)-6d(u_0+u_1d)=6d^2 v+O(d^3).
+\]
+Expansion of the indicated finite-root characters gives
+\begin{align*}
+ v=\frac{\kappa}{12(\kappa-1)^2(\kappa+1)^5}
+  \big(&91\kappa^8-197\kappa^7+398\kappa^6-347\kappa^5
+  +494\kappa^4\\[-3pt]
+  &-347\kappa^3+398\kappa^2-197\kappa+91\big).
+\end{align*}
+This is the triple-root weight in the logarithm for this choice of
+extension. It has leading coefficient $1$ at the double pole. The net has
+second-jet Euler number $36$; the remaining incidences also enter
+\eqref{eq:answer}. The coefficient in \eqref{eq:answer} is $775/8$ at $\kappa=1/3$
+and $296980513/2521050$ at $\kappa=2/5$.

@@ -1,0 +1,343 @@
+\pdfoutput=1
+\documentclass[11pt]{amsart}
+\usepackage[margin=1.2in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\hypersetup{pdfauthor={Bernd Johannes Wuebben},pdftitle={A crossing formula for the refined index of spectral cubics through length three}}
+\setlength{\emergencystretch}{2em}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\PP}{\mathbb P}
+\newcommand{\GG}{\mathbb G}
+\newcommand{\CC}{\mathbb C}
+\newcommand{\QQ}{\mathbb Q}
+\newcommand{\BB}{\mathcal B}
+\DeclareMathOperator{\Hilb}{Hilb}
+\DeclareMathOperator{\ch}{ch}
+\DeclareMathOperator{\td}{td}
+\DeclareMathOperator{\Tot}{Tot}
+\title[A crossing formula for spectral cubics]{A crossing formula for the refined index of spectral cubics through length three}
+\author{Bernd Johannes Wuebben}
+\date{December 11, 2026\\This version: December 11, 2026}
+\subjclass[2020]{14N35, 14C17, 14H60}
+\keywords{Spectral curves, Hilbert schemes of points, equivariant K-theory, multiple zeros}
+\begin{document}
+\begin{abstract}
+Let $L$ be a line bundle of positive degree on a smooth projective curve
+$C$. The zero section and the double cover of the spectral cubic
+$y(y^2+a)=0$ meet at the zeros of $0\ne a\in H^0(C,L^2)$.
+Divide the virtual $\chi_{-\kappa}$ series of relative Hilbert schemes
+of points by the smooth symmetric-product Hodge series. We express
+the first three coefficients of the logarithm of this quotient as finite
+pushforwards from the universal zero divisor of $a$. Over a completed local base these classes split over the distinct
+roots. For a root of multiplicity $m$ we compute the character of the
+specified class under the scaling of the germ $a=\xi^m$.
+For general $L$ of degree three in genus four, we determine the
+principal parts of the numerical degree-three stable-pair index on
+$\operatorname{Tot}_C(L\oplus K_C L^{-1})$ at the fibre involution
+$t=-1$ in Euler characteristics $-18,-17,-16,-15$. For $x=1-t^{-2}$ and length variable $q$, the coefficient of
+$x^2q^3$ in the Hilbert-scheme quotient has leading Laurent term
+$24/(\kappa-1)^2$ at $\kappa=1$. This pole comes from the component
+where a vertical double meets a third point on the zero section.
+\end{abstract}
+\maketitle
+\section{The index of one point}
+At a simple zero of $a$ the zero section meets the double cover $y^2=-a$
+transversely. When two zeros come together, the cubic acquires an ordinary
+triple point. A divisor can also have two double zeros at distinct points.
+An index computed after integration over the curve has forgotten which of
+these points carried the subscheme. We first retain the point and calculate
+the correction on the universal zero divisor. 
+For two points with the same projection the correction lies on the
+diagonal of the symmetric square (Theorem~\ref{th:diagonal}). For three
+points we first subtract the contributions from three independent points
+and from a coincident pair with an independent third point. The remaining
+class lies on the small diagonal $p\mapsto 3p$ in the symmetric cube.
+Theorem~\ref{th:small} computes it from the three fixed components of
+the Hilbert cube. On the component where a vertical double meets the
+third point, the tangent bundle acquires an excess along the diagonal.
+This term produces a double pole in the quadratic coefficient on the
+genus-four net (Corollary~\ref{cor:number}). To pass from Hilbert schemes
+to the numerical threefold index, we prove smoothness in the full cubic
+family through length three and compare the proper pushforwards over the
+punctured net (Theorem~\ref{th:pt}).
+
+Let $C$ be a smooth projective connected complex curve and $L$ a line bundle
+of positive degree with $V=H^0(C,L^2)\ne0$. The group $\GG_m$ scales the fibre
+of $L$ with character $t$ and acts on $V$ with weight two. Work over
+$\BB=[(V\setminus0)/\GG_m]$. Its coarse space is $\PP V$ and the element
+$-1$ fixes every parameter. Write $T$ for the character line on $\BB$, so
+$T^2=\OO_{\PP V}(1)$ pulled back to $\BB$. On $C\times\BB$ write
+$W=L\otimes T$, $z=W^{-1}$, $K=K_C$ and $p:C\times\BB\to\BB$.
+The universal coefficient $a$ is a section of $W^2$. Let
+$i:D=(a=0)\hookrightarrow C\times\BB$ and let
+$h:Y\to C\times\BB$ be the cubic $y(y^2+a)=0$ in $\Tot(W)$.
+For a bundle $E$ put $\lambda_{-\kappa}(E)=\sum_j(-\kappa)^j[\wedge^jE]$.
+We use completed coefficients $K^0(-)[[\kappa]]$, so exterior classes with
+constant coefficient one are invertible. The symbol $!$ denotes derived
+pushforward in coherent $K$-theory. All bases used below are smooth.
+
+The length-one relative Hilbert scheme is $Y$. Its virtual relative cotangent
+class is $K+z-z^3$ pulled back to $Y$, by the hypersurface presentation.
+Set $I_1=(ph)_!\lambda_{-\kappa}(K+z-z^3)$ and
+$E=(ph)_!\OO_Y$. The smooth Hodge term is $J_1=E+\kappa E^\vee$.
+For a smooth family of curves, relative duality gives
+$f_!\Omega^1=- (f_!\OO)^\vee$, which explains this reference.
+The difference $D_1=I_1-J_1$ is the coefficient of $q$ in the quotient
+of the two index series with constant term one, where $q$ records length.
+
+\begin{theorem}\label{th:root}
+Let $P(z)=1+z+z^2$. In $K^0(\BB)[[\kappa]]$ one has
+\begin{equation}\label{eq:root}
+ D_1=(p i)_!\,i^*\!\left(
+ \frac{\kappa P(z)(Kz^{-2}-z)}{1-\kappa z^3}\right).
+\end{equation}
+The morphism $pi$ is finite flat of degree $2\deg L$. After passing to the
+completed local parameter space at a divisor, the right hand side is the
+sum of its direct images over the distinct roots of that divisor.
+\end{theorem}
+
+\begin{proof}
+The monic cubic has basis $1,y,y^2$ in its finite algebra, giving
+$h_*\OO_Y=P(z)$ as a bundle, with the indicated fibre characters
+\cite{bnr}. Duality for $p$ gives $E^\vee=-p_!(K P(z^{-1}))$.
+Consequently the integrand on $C\times\BB$ for $I_1-J_1$ is
+\begin{align*}
+ (1-\kappa K)P(z)\frac{1-\kappa z}{1-\kappa z^3}
+     -P(z)+\kappa K P(z^{-1})
+ &= (1-z^2)\frac{\kappa P(z)(Kz^{-2}-z)}{1-\kappa z^3}.
+\end{align*}
+Since every parameter gives a nonzero section on $C$, its zero divisor is
+relative effective Cartier and finite flat of the stated degree.
+Its Koszul resolution has class $1-z^2$. The projection formula gives
+\eqref{eq:root} with a specified class on $D$. Over the complete local
+base on an atlas, the distinct closed-fibre roots determine orthogonal
+idempotents of the finite algebra, which lift uniquely. Each root is fixed
+by the stabilizer and the decomposition is equivariant.
+\end{proof}
+
+The class on $D$ also determines the character of an individual root.
+For the homogeneous germ $a=\xi^m$, let the tangent line of $C$ at the root
+have character $e^d$ and let $W$ have character $-e^{md/2}$, including
+the involution. These weights describe an auxiliary action on the germ.
+Writing $Z_m=-e^{-md/2}$, its contribution to \eqref{eq:root} is
+\begin{equation}\label{eq:multiple}
+ r_m(d)=\left(\sum_{j=0}^{m-1}e^{-jd}\right)
+ \frac{\kappa P(Z_m)(e^{-d}Z_m^{-2}-Z_m)}{1-\kappa Z_m^3}.
+\end{equation}
+Indeed the fibre algebra has basis $1,\xi,\dots,\xi^{m-1}$, and $K$ has
+character $e^{-d}$. Here $d$ is a formal weight with arbitrary powers.
+For $m=1$ the identity $P(Z)(1-Z)=1-Z^3$ gives
+$r_1(d)=\kappa(e^{3d/2}+1)/(e^{3d/2}+\kappa)$.
+
+\section{Three root incidences on a net}
+Take $g(C)=4$ and $L$ general of degree three. Riemann--Roch gives
+$h^0(L^2)=3$, since $K L^{-2}$ is a nontrivial degree-zero bundle.
+Set $H=c_1(\OO_{\PP V}(1))$, $s=c_1(L)+H/2$ and $d=c_1(T_C)$.
+On the involution component the character-valued Chern character sends
+$z$ to $-e^{-s}$ and $K$ to $e^{-d}$. We integrate on $C$ over the base
+and identify its rational Chow ring classes pulled back from the net
+with their coarse counterparts. This relative pushforward has no stabilizer
+multiplicity. In formulas for the integrand we retain the classes pulled
+back from $C$, in particular $d^2=0$. Define
+\[
+ f(s)=\kappa\frac{e^{3s}+1}{e^{3s}+\kappa},\qquad
+ U=\frac{\kappa}{1+\kappa},\qquad V_3=\frac{7\kappa}{12(1+\kappa)} .
+\]
+
+\begin{theorem}\label{th:net}
+In $\mathrm{CH}^*(\PP^2)\otimes\QQ(\kappa)$, the involution character
+of $D_1$ is the integral over $C$ of
+\begin{equation}\label{eq:jet}
+ 2s f(s)+2s(2s-d)\,Ud+2s(2s-d)(2s-2d)\,V_3 .
+\end{equation}
+The three products of linear factors are the top Chern classes of the
+bundles of values, first jets and second jets of $W^2$ along $C$,
+respectively. These conditions are nested and use the indicated extension
+$f(s)$ of the simple-root weight $r_1(2s)$. In the coordinate $x=1-e^{-H}=1-t^{-2}$ the result is
+\begin{equation}\label{eq:net}
+ \frac{12\kappa}{1+\kappa}
+ +\frac{18\kappa(\kappa-1)}{(1+\kappa)^2}x
+ +\frac{3\kappa(59\kappa^2-14\kappa+35)}{4(1+\kappa)^3}x^2
+ \pmod{x^3}.
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+Put $Z=-e^{-s}$. Relative Riemann--Roch and Theorem~\ref{th:root} give
+the following integrand before pushing to the net:
+\[
+ G=(1+d/2)(1-Z^2)
+  \frac{\kappa(1+Z+Z^2)((1-d)Z^{-2}-Z)}{1-\kappa Z^3}.
+\]
+Here $1+d/2=\td(T_C)$ and $1-d=\ch K$. To exhibit the two multiple-root
+terms, expand the part left after subtracting $2s f(s)$. Collecting terms
+through codimension three gives
+\[
+ G-2s f(s)=\frac{14}{3}U s^3-3U s^2 d .
+\]
+Indeed $f(s)$ has coefficients $2U$, $3\kappa(\kappa-1)/(1+\kappa)^2$,
+and $9\kappa(\kappa-1)^2/(2(1+\kappa)^3)$ through $s^2$, and substitution
+of $Z=-1+s-s^2/2+s^3/6$ gives the displayed remainder.
+Since $d^2=0$, the same remainder is
+$2s(2s-d)Ud+2s(2s-d)(2s-2d)V_3$.
+The successive line quotients in the jet filtration are
+$W^2$, $W^2 K$, $W^2 K^2$, proving the assertion on the Euler classes.
+Finally $\int_C c_1(L)=3$ and $\int_C d=-6$.
+If $f=f_0+f_1s+f_2s^2+\cdots$, integration gives
+\[
+ 6f_0+6f_1 H+(9 f_2/2-6U+36V_3)H^2 .
+\]
+Substitution of $H=x+x^2/2$ proves \eqref{eq:net}.
+\end{proof}
+
+The individual weights in \eqref{eq:jet} can also be recovered before
+integration. At the root $a=\xi^m$ of \eqref{eq:multiple}, put $s=md/2$.
+The weights of the $j$-jet Euler factors are $md,(m-1)d,\dots,(m-j)d$.
+After division by the tangent Euler class $d$, the first term of
+\eqref{eq:jet} contributes $m f(md/2)$. Expanding \eqref{eq:multiple}
+for the next two multiplicities gives
+\begin{align*}
+ r_2(d)-2f(d)&=2U d^2+O(d^3),\\
+ r_3(d)-3f(3d/2)-6U d^2&=6V_3d^2+O(d^3).
+\end{align*}
+Thus the extension $f(s)$ followed by the first-jet weight $Ud$
+gives the indicated second-jet weight already on the homogeneous germ.
+In a net with transverse triple-root incidence the second-jet Euler class
+has degree $36$ on integration over $C\times\PP^2$.
+Its contribution to the coefficient of $x^2$ is $36V_3$.
+At $\kappa=1/3$ and $2/5$ the quadratic coefficient in \eqref{eq:net} is $249/64$ and
+$2913/686$, respectively. Omitting the second-jet term gives $-87/64$
+and $-1203/686$. At a divisor with two separated double zeros,
+Theorem~\ref{th:root} already gives two separate summands for those roots.
+This last statement uses the finite map $D\to\BB$ itself, before taking
+the Chern character. It distinguishes an actual separation of contributions
+from agreement of their sum after integration.
+
+\section{Remembering the support in higher lengths}
+For length $n$ the underlying points of a subscheme project to a divisor
+of degree $n$ on $C$. Retaining that divisor gives a proper morphism, even
+over an open set of support configurations. We describe the class obtained
+by this pushforward.
+
+Work equivariantly on the parameter atlas $B=V\setminus0$. Compactify
+$\Tot(L)$ to the ruled surface $S$ obtained by adding the infinity section.
+The homogenized monic cubic has no zeros at infinity. Write $M$ for its
+equivariant equation line bundle on $S$ (on $\Tot(L)$ it is the pullback
+of $L^3$ with weight three). Let $S_n=\Hilb^n S$, smooth and projective
+by Fogarty's theorem \cite{fogarty}. Denote by $M^{[n]}$ the rank-$n$
+bundle of values of $M$ on the universal finite subscheme.
+On $S_n\times B$ the induced section has zero scheme
+$\Hilb^n(Y/B)$, with $Y$ here pulled back to $B$. Write $K_n^\bullet$ for
+its Koszul complex. Define
+\[
+ F_n=(\pi_n)_!\left([K_n^\bullet]\,
+       \frac{\lambda_{-\kappa}(\Omega_{S_n})}
+            {\lambda_{-\kappa}((M^{[n]})^\vee)}\right),
+ \qquad
+ \pi_n:S_n\times B\longrightarrow C^{(n)}\times B .
+\]
+Here $C^{(n)}$ is the symmetric power, and $\pi_n$ projects the Hilbert--Chow
+cycle to $C$. This is the relative virtual exterior class for the zero
+scheme of a section on a smooth ambient family. In length one its integral
+is $I_1$. Dividing the absolute exterior class by
+$\lambda_{-\kappa}(\Omega_B)$ gives the relative convention in this definition.
+
+\begin{proposition}\label{prop:product}
+Let $U\subset C^{(r)}\times C^{(s)}$ consist of pairs of disjoint effective
+divisors. Under the addition map $a:U\to C^{(r+s)}$,
+\[
+ (a\times1)^* F_{r+s}
+ =\operatorname{pr}_{1,B}^*F_r\,\operatorname{pr}_{2,B}^*F_s
+ \quad\text{in }K^0_{\GG_m}(U\times B)[[\kappa]] .
+\]
+The product is over the same cubic parameter on both sides.
+\end{proposition}
+
+\begin{proof}
+Addition is étale on $U$. After this base change the source of $\pi_{r+s}$
+is the product of the two ambient Hilbert schemes over the common parameter,
+restricted to $U$. Indeed a finite subscheme over disjoint projected divisors
+splits uniquely into its two open and closed parts. The universal finite
+algebra and the bundle of equation values split accordingly. The Koszul
+complex of the resulting section is the tensor product of the two complexes.
+The relative ambient cotangent bundle is the sum of the two cotangent
+bundles, so the exterior factors multiply.
+
+For the last pushforward one can first give the two factors independent
+parameters in $B\times B$. Proper pushforward of their exterior product
+is the exterior product of their pushforwards by the Künneth and
+projection formulas \cite{stacks}. Restrict along the diagonal of $B$
+by derived pullback. The ambient maps and their targets are products with
+the parameter space, so this square is Tor-independent. The derived pullback
+on the target is precisely the product in the statement. Étale base change
+for addition identifies the other side. An absolute cotangent factor from
+$B$ would occur once on the left and twice in the product on the right.
+\end{proof}
+
+\subsection*{One point at each of two distinct roots}
+Let $U=C^2\setminus\Delta$, with $\Delta$ the diagonal, and write
+$J^{C}=P(z)-\kappa K P(z^{-1})$ on $C\times B$. This is the integrand of
+the length-one smooth Hodge term. Write $A$ for the class inside
+$i^*$ in \eqref{eq:root}. For a class on $C\times B$, subscripts $1,2$
+denote pullback to the corresponding marked point.
+On $U\times B$ subtract the two terms with one smooth factor from the
+ordered length-two class and add back the entirely smooth term. By
+Proposition~\ref{prop:product} and the proof of Theorem~\ref{th:root},
+the result is
+\begin{align}
+ (a\times1)^*F_2-(F_1)_1J^C_2-J^C_1(F_1)_2+J^C_1J^C_2
+ &=\big((F_1)_1-J^C_1\big)\big((F_1)_2-J^C_2\big)\notag\\
+ &=j_!j^*(A_1 A_2),\label{eq:two}
+\end{align}
+where $j$ is the inclusion of $(D\times_B D)|_U$ and we use $D$ on the
+atlas. The two pulled-back root
+equations form a regular sequence along their intersection: imposing the
+first leaves a family flat over $B$, and the second remains relative
+Cartier. This proves the equality with the indicated class on the ordered
+root incidence.
+
+Over a completed base where two roots are distinguished, the sector with
+one point on each of their two root clusters is finite over the base.
+On that sector the pushforward of \eqref{eq:two} is the product of the
+two finite pushforwards in \eqref{eq:root}, by finite flat base change
+and the projection formula. Labelling the two different clusters orders
+this pair uniquely. This identifies the mixed term with one mark on each
+cluster, including two distinct double roots. Terms with both marks
+projecting to the same point still enter the index.
+
+The class left over on the diagonal will now be computed by working with
+the unordered divisor and pulling back its tautological bundles to $C^2$.
+
+\input{length_two}
+\input{length_three}
+\input{stable_pair_comparison}
+
+\begin{thebibliography}{Wue26}
+\bibitem[BNR89]{bnr} A.~Beauville, M.~S.~Narasimhan and S.~Ramanan,
+\emph{Spectral curves and the generalised theta divisor},
+J. Reine Angew. Math. \textbf{398} (1989), 169--179.
+\href{https://doi.org/10.1515/crll.1989.398.169}{doi:10.1515/crll.1989.398.169}.
+\bibitem[EGL01]{egl} G.~Ellingsrud, L.~Göttsche and M.~Lehn,
+\emph{On the cobordism class of the Hilbert scheme of a surface},
+J. Algebraic Geom. \textbf{10} (2001), 81--100.
+\href{https://arxiv.org/abs/math/9904095}{arXiv:math/9904095}.
+\bibitem[Fog68]{fogarty} J.~Fogarty, \emph{Algebraic families on an algebraic surface},
+Amer. J. Math. \textbf{90} (1968), 511--521.
+\href{https://doi.org/10.2307/2373541}{doi:10.2307/2373541}.
+\bibitem[Mac62]{macdonald} I.~G.~Macdonald, \emph{Symmetric products of an algebraic curve},
+Topology \textbf{1} (1962), 319--343. \href{https://doi.org/10.1016/0040-9383(62)90019-8}{doi:10.1016/0040-9383(62)90019-8}.
+\bibitem[PT10]{pt} R.~Pandharipande and R.~P.~Thomas, \emph{Stable pairs and BPS invariants},
+J. Amer. Math. Soc. \textbf{23} (2010), 267--297. \href{https://arxiv.org/abs/0711.3899}{arXiv:0711.3899}.
+\bibitem[SP]{stacks} The Stacks Project Authors, \emph{The Stacks Project},
+\href{https://stacks.math.columbia.edu/tag/08ET}{Cohomology and base change}
+and \href{https://stacks.math.columbia.edu/tag/0FLN}{Künneth formula}.
+\bibitem[Tak94]{takeda} Y.~Takeda, \emph{Localization theorem in equivariant algebraic $K$-theory},
+J. Pure Appl. Algebra \textbf{96} (1994), 73--80. \href{https://doi.org/10.1016/0022-4049(94)90088-4}{doi:10.1016/0022-4049(94)90088-4}.
+\bibitem[Wue26]{poles} B.~J.~Wuebben, \emph{Spectral covers and poles of the
+stable-pair index on balanced local curves}, preprint (2026).
+\href{https://doi.org/10.5281/zenodo.25108832}{doi:10.5281/zenodo.25108832}.
+\end{thebibliography}
+\end{document}

@@ -67,6 +67,8 @@ The [shared supplement](supplementary_calculations/README.md) contains the calcu
 
 **Spectral covers and poles of the stable-pair index on balanced local curves**. Deck transformations on smooth spectral covers determine the leading polar terms of the numerical stable-pair index. In degree two the index has four possible poles, and in genus two its principal parts and the refined limit determine it completely. [PDF](spectral_cover_poles/main.pdf) · [LaTeX](spectral_cover_poles/main.tex) · [Quartic calculation](spectral_cover_poles/ancillary/) · [Abstract and citation](https://bwuebben.github.io/papers/spectral-cover-poles/) · [Zenodo](https://doi.org/10.5281/zenodo.25108832).
 
+**A crossing formula for the refined index of spectral cubics through length three**. The first three logarithmic Hilbert-scheme coefficients are finite pushforwards from the crossings of the spectral cubic. The Hilbert cube identifies the component producing a double pole in the genus-four character. [PDF](spectral_curve_crossing_formula/main.pdf) · [Source and calculations](spectral_curve_crossing_formula/) · [Paper page](https://bwuebben.github.io/papers/spectral-cubic-crossing-formula/) · [Zenodo](https://doi.org/10.5281/zenodo.25110013).
+
 ## Reproduce the calculations
 
 The computations use Python 3, SymPy 1.14.0 and SageMath (verified with 10.9).
