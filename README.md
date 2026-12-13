@@ -69,6 +69,14 @@ The [shared supplement](supplementary_calculations/README.md) contains the calcu
 
 **A crossing formula for the refined index of spectral cubics through length three**. The first three logarithmic Hilbert-scheme coefficients are finite pushforwards from the crossings of the spectral cubic. The Hilbert cube identifies the component producing a double pole in the genus-four character. [PDF](spectral_curve_crossing_formula/main.pdf) · [Source and calculations](spectral_curve_crossing_formula/) · [Paper page](https://bwuebben.github.io/papers/spectral-cubic-crossing-formula/) · [Zenodo](https://doi.org/10.5281/zenodo.25110013).
 
+## Hilbert schemes of curves
+
+**Derived indecomposables for Hilbert schemes of points on locally planar curves**. On a locally planar curve, a configuration of distinct points can be assembled by subdividing its support. Extending this product across collisions gives a filtration whose derived indecomposables in length at least two live over singular points. In exterior degree one they detect quasihomogeneity through eventual splitting. [PDF](paper_iii/main.pdf) · [Source and calculations](paper_iii/) · [Paper page](https://bwuebben.github.io/papers/derived-indecomposables-planar-curves/) · [Zenodo](https://doi.org/10.5281/zenodo.25156831).
+
+**What the proper subcurves of a plane curve do not determine**. All proper subunions of a collection of smooth plane branches can stay fixed as a diagram while the Tjurina number of their union drops by any prescribed positive integer. At sufficiently large length an endomorphism algebra of the full restriction diagram recovers the analytic germ. [PDF](paper_iv/main.pdf) · [Source and calculations](paper_iv/) · [Paper page](https://bwuebben.github.io/papers/proper-subcurves-plane-curve/) · [Zenodo](https://doi.org/10.5281/zenodo.25156877).
+
+**Integral Hilbert–Chow decomposition for multiple curves**. How much of a multiple curve does a set of points remember? The integral Hilbert–Chow direct image splits into summands indexed by partitions whose parts are bounded by the thickness. In a one-node smoothing this gives the first length at which each prime power occurs as the order of a monodromy coinvariant. [PDF](paper_v/main.pdf) · [Source and calculations](paper_v/) · [Paper page](https://bwuebben.github.io/papers/integral-hilbert-chow-multiple-curves/) · [Zenodo](https://doi.org/10.5281/zenodo.25156841).
+
 ## Reproduce the calculations
 
 The computations use Python 3, SymPy 1.14.0 and SageMath (verified with 10.9).
