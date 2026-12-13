@@ -52,6 +52,8 @@ See the [Universal curve counting programme](https://bwuebben.github.io/research
 
 The [shared supplement](supplementary_calculations/README.md) contains the calculations for the branched-cover and spin papers. For the numerical checks accompanying the five papers, run `python3 verify_series.py` with SageMath and uv available.
 
+**A one-mark criterion for specialization in local curve counting**. A rational test on the cup pairing for one moving point detects whether a tensor functor kills contributions on the nodal boundary. For split local curves the test recovers the balanced series from prescribed smooth configurations taken once per monomial ideal. [PDF](paper_viii/main.pdf) · [Source and calculations](paper_viii/) · [Paper page](https://bwuebben.github.io/papers/one-mark-specialization/) · [Zenodo](https://doi.org/10.5281/zenodo.25159334).
+
 ## Topological strings and curve counting
 
 **The topological string on balanced local curves from two circle actions on a Calabi–Yau fivefold**. On a balanced local curve the variable grading the Euler characteristic of a stable pair becomes a plane rotation weight when the external circle of the fivefold is exchanged. The equality holds on the common space of cycles in every positive curve degree and throughout the Picard family. The November 26 revision states the genus-two first variation at the lowest original grading as Theorem 1.2. [PDF](circle_exchange/main.pdf) · [Source and calculations](circle_exchange/README.md) · [Abstract and citation](https://bwuebben.github.io/papers/circle-exchange-local-curves/) · [Zenodo](https://doi.org/10.5281/zenodo.24549724).
@@ -65,6 +67,8 @@ The [shared supplement](supplementary_calculations/README.md) contains the calcu
 
 **Circle exchange for stable pairs on balanced local curves**. In every positive genus and curve degree, the two modified stable-pair indices agree in integral algebraic K-theory over the Picard variety, with unrestricted volume character. On a formal disk the symmetry holds for each Young diagram. The revised introduction identifies the circle defining the [universal factors](paper4/main.pdf) with the circle whose character records the shifted Euler characteristic on the product threefold. 28 November 2026, revised 12 December 2026. [Current PDF](circle_exchange_all_orders/main.pdf) · [Source and exact checks](circle_exchange_all_orders/) · [Paper page](https://bwuebben.github.io/papers/all-orders-circle-exchange/) · [arXiv:2612.13019](https://arxiv.org/abs/2612.13019) · [December 12 archive](https://doi.org/10.5281/zenodo.24760268).
 
+**Circle exchange before taking the stable-pair index**. In curve degree one a common complex gives both circle reductions before the stable-pair index is taken. In genus and degree two a marked example gives a comparison over the Picard surface. Two nonzero extension classes disappear on forgetting a determinant. [PDF](paper_vii/main.pdf) · [Source and calculations](paper_vii/) · [Paper page](https://bwuebben.github.io/papers/circle-exchange-before-index/) · [Zenodo](https://doi.org/10.5281/zenodo.25159313).
+
 **Spectral covers and poles of the stable-pair index on balanced local curves**. Deck transformations on smooth spectral covers determine the leading polar terms of the numerical stable-pair index. In degree two the index has four possible poles, and in genus two its principal parts and the refined limit determine it completely. [PDF](spectral_cover_poles/main.pdf) · [LaTeX](spectral_cover_poles/main.tex) · [Quartic calculation](spectral_cover_poles/ancillary/) · [Abstract and citation](https://bwuebben.github.io/papers/spectral-cover-poles/) · [Zenodo](https://doi.org/10.5281/zenodo.25108832).
 
 **A crossing formula for the refined index of spectral cubics through length three**. The first three logarithmic Hilbert-scheme coefficients are finite pushforwards from the crossings of the spectral cubic. The Hilbert cube identifies the component producing a double pole in the genus-four character. [PDF](spectral_curve_crossing_formula/main.pdf) · [Source and calculations](spectral_curve_crossing_formula/) · [Paper page](https://bwuebben.github.io/papers/spectral-cubic-crossing-formula/) · [Zenodo](https://doi.org/10.5281/zenodo.25110013).
@@ -76,6 +80,10 @@ The [shared supplement](supplementary_calculations/README.md) contains the calcu
 **What the proper subcurves of a plane curve do not determine**. All proper subunions of a collection of smooth plane branches can stay fixed as a diagram while the Tjurina number of their union drops by any prescribed positive integer. At sufficiently large length an endomorphism algebra of the full restriction diagram recovers the analytic germ. [PDF](paper_iv/main.pdf) · [Source and calculations](paper_iv/) · [Paper page](https://bwuebben.github.io/papers/proper-subcurves-plane-curve/) · [Zenodo](https://doi.org/10.5281/zenodo.25156877).
 
 **Integral Hilbert–Chow decomposition for multiple curves**. How much of a multiple curve does a set of points remember? The integral Hilbert–Chow direct image splits into summands indexed by partitions whose parts are bounded by the thickness. In a one-node smoothing this gives the first length at which each prime power occurs as the order of a monodromy coinvariant. [PDF](paper_v/main.pdf) · [Source and calculations](paper_v/) · [Paper page](https://bwuebben.github.io/papers/integral-hilbert-chow-multiple-curves/) · [Zenodo](https://doi.org/10.5281/zenodo.25156841).
+
+**Interchanging length and exterior degree on Hilbert schemes of plane curves**. Two projections of a single complex on pairs of Hilbert schemes interchange the number of points and the exterior degree of a derived differential form. For plane curves of degree D a common multiplication is defined through degree D + 1 in both variables, including on nonreduced curves. [PDF](paper_vi/main.pdf) · [Source and calculations](paper_vi/) · [Paper page](https://bwuebben.github.io/papers/length-exterior-degree-plane-curves/) · [Zenodo](https://doi.org/10.5281/zenodo.25159303).
+
+**Integral relations in Hilbert schemes of nodal curves and compact stable-pair spaces**. The integral image of the intersection map for a nodal curve splits on a transverse slice. In a compact stable-pair example with interchangeable components, a squared factorial obstructs splitting over the stratum. The surviving relations distinguish ordered from unordered products. [PDF](paper_ix/main.pdf) · [Source and calculations](paper_ix/) · [Paper page](https://bwuebben.github.io/papers/integral-relations-nodal-curves/) · [Zenodo](https://doi.org/10.5281/zenodo.25159338).
 
 ## Reproduce the calculations
 
@@ -105,6 +113,8 @@ another SageMath executable. Individual scripts can also be run directly; for
 These checks establish finite rational identities, toric data and table entries.
 The geometric support arguments, stable-pair moduli identification and imported
 comparison theorems are given in the papers.
+
+The standalone articles in `paper_iii/` through `paper_ix/` each have a separate README and verification script. From any of these directories, run `python3 verify.py --render` to check the calculations, rebuild the article and compare the rendered pages with the supplied PDF.
 
 ## Build the manuscripts
 
