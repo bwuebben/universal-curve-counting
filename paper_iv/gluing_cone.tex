@@ -1,0 +1,467 @@
+\section{The cotangent complex at a crossing}\label{sec:glue-cone}
+
+How much does the intersection scheme determine?
+We first identify the comparison map in length one. Even in this
+length its cone distinguishes families which have the same
+supported character. The contraction in Theorem~\ref{thm:threshold-map}
+will give the first vanishing length for restriction on derived
+indecomposables in exterior degree one in Section~\ref{sec:edges}.
+
+\subsection{Two Cartier divisors}
+In this section $S$ is a scheme of finite type over $\CC$,
+possibly nonreduced. Let $M$ be a smooth relative surface over $S$. Suppose $A,B$
+are relative effective Cartier divisors meeting in $D$, a
+relative effective Cartier divisor on each, finite flat over $S$.
+Write $Y=A\cup B$, $U=\OO_M(-A)$, $V=\OO_M(-B)$ and $E=UV$.
+Use direct images to $M$ in forming
+\[
+ \mathcal E_r=\operatorname{cofib}\left(
+       \LL\Lambda^r L_{Y/S}\longrightarrow
+       \LL\Lambda^r L_{A/S}\oplus\LL\Lambda^r L_{B/S}\right),
+\]
+where the arrows are the pullbacks of forms, by adjunction.
+We put no shift in this definition. Thus the contribution of
+the union minus the components in length one is
+$-\sum_r(-\kappa)^r[\mathcal E_r]$.
+
+\begin{proposition}\label{prop:cross-coker}
+Write $f,g$ for local equations of $A,B$. Put
+\[
+ Q_k=\operatorname{coker}\left(
+ E^k|_Y\xrightarrow{(g^k,f^k)}
+                    U^k|_A\oplus V^k|_B\right).
+\]
+Then $\mathcal E_r$ is represented in degree $-k$, $0\le k\le r$,
+by $Q_k\otimes\Omega^{r-k}_{M/S}$, with differential induced
+by exterior multiplication by $df,dg$ on the two components.
+There is a natural exact sequence
+\begin{equation}\label{eq:thick-cross}
+ 0\to E^k|_D\to Q_k\to U^k|_{kD\subset A}\oplus
+                                      V^k|_{kD\subset B}\to0 .
+\end{equation}
+For $k=0$ the last term is zero. In $G_0(D)[[\kappa]]$,
+using d\'evissage for the prescribed support,
+\begin{equation}\label{eq:cross-character}
+ -\sum_{r\ge0}(-\kappa)^r[\mathcal E_r]_D
+   =-\lambda_{-\kappa}(\Omega^1_{M/S}|_D)
+       \frac{1-\kappa^2 E}{(1-\kappa U)(1-\kappa V)(1-\kappa E)}
+                                                       [\OO_D].
+\end{equation}
+\end{proposition}
+\begin{proof}
+The conormal resolutions give the indicated map of complexes,
+with divided powers of the negative line. In each degree it
+factors through $E^k|_A\oplus E^k|_B$. The first map is injective
+by the union sequence and the second by regularity of the two
+restrictions. Taking the successive cokernels proves
+\eqref{eq:thick-cross}. In particular the quotient complex
+represents the cofibre. The two filtrations by powers of the
+ideal of $D$ give
+\[
+ [Q_k]_D=(E^k+U^k[k]_V+V^k[k]_U)[\OO_D],
+\]
+where $[k]_L=\sum_{j=0}^{k-1}L^j$ for a line $L$, with empty
+sum zero. Summing in $k$ and then in the degree
+of the ambient forms gives \eqref{eq:cross-character}.
+All terms of the sequences are flat over $S$, by the same
+filtrations, so the descriptions commute with base change.
+\end{proof}
+
+\begin{corollary}\label{cor:surface-support}
+Write $j:D\hookrightarrow M$. There is a natural triangle
+\[
+ j_*(E|_D)[1]\longrightarrow\mathcal E_1
+      \longrightarrow j_*L_{D/S}\longrightarrow j_*(E|_D)[2].
+\]
+The object $\mathcal E_1$ belongs to the essential image of
+$j_*$ on bounded coherent complexes precisely when $D/S$ is
+\'etale.
+\end{corollary}
+\begin{proof}
+Use \eqref{eq:thick-cross} for $k=1$. The differential vanishes
+on $E|_D$. In the quotient, reversing the sign of one conormal
+generator gives the cotangent presentation for the regular
+sequence $f,g$. This proves the triangle and the assertion in
+the \'etale case.
+
+For the converse pass to a geometric fibre. The terms in the
+model are flat over the base. Since $D$ and $M$ are also flat
+over $S$, derived base change of an object pushed from $D$
+would be pushed from the fibre of $D$, so its cohomology would
+be killed by both equations. At a non\'etale point the conormal
+map on that fibre is a square matrix with nonunit determinant
+over the local Artin ring of the intersection. It therefore
+has a nonzero kernel. Lift a nonzero kernel vector to $Q_1$
+in the stalk. The lift is a cycle in degree $-1$.
+In a frame write $e_A,e_B$ for the two generators. Then
+\[
+     f e_A=g e_B=0,\qquad g e_A=-f e_B
+\]
+and the last common element generates the copy of $E|_D$
+freely over the intersection. Multiplication by $g$ or by $f$
+therefore detects a nonzero component of the vector, up to
+sign. There are no boundaries in degree $-1$. This is the
+required contradiction.
+\end{proof}
+
+\subsection{Projection and the linear coefficient}
+Take $M$ to be the total space of a line $W$ on a smooth family
+of curves $C/S$, with zero section $A$. Put $X=\Omega^1_{C/S}$,
+$z=W^{-1}$. For $B$ take the monic equation
+\[
+ F(y)=y^m+\cdots+\beta y+a,\qquad m\ge2 .
+\]
+Suppose $D=(a=0)$ is finite flat and relatively Cartier on $C$.
+Thus $a$ is a section of $W^m$ and $\beta$ of $W^{m-1}$.
+Write $i:D\hookrightarrow C$ and $\mathcal E$ for the direct
+image of $\mathcal E_1$ on $C$. Direct image is exact here,
+since the projection is affine. The formula for the character
+reduces to
+\[
+  -\frac{(1-\kappa X)(1-\kappa^2 z^{m+1})}
+         {(1-\kappa z^m)(1-\kappa z^{m+1})}[\OO_D].
+\]
+Its coefficient of
+$\kappa$ is $(X-z^m-z^{m+1})[\OO_D]$ for arbitrary $m$.
+
+\begin{theorem}\label{thm:cross-cone}
+There is a natural triangle on $C$
+\begin{equation}\label{eq:cross-triangle}
+ i_*(z^{m+1}|_D)[1]\longrightarrow\mathcal E
+    \longrightarrow i_*L_{D/S}
+    \longrightarrow i_*(z^{m+1}|_D)[2].
+\end{equation}
+For $F=y^m+a$ the triangle splits canonically, with the first
+term of character $-1$ modulo $m$ for sheet rotation and the
+third term invariant. For general $F$ the triangle splits if
+and only if there exists a homomorphism
+\begin{equation}\label{eq:global-lift}
+     h:X|_D\longrightarrow z|_D,\qquad h\circ da=2\beta|_D
+                     \quad\text{on }z^m|_D .
+\end{equation}
+On an affine coordinate chart with coordinate $x$ and a frame
+for $W$, the obstruction to splitting is represented, up to the
+sign of the connecting map, by
+\begin{equation}\label{eq:linear-obstruction}
+                2\beta\bmod(a,\partial_x a).
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+Order the two components as $B,A$ and take differences in that
+order. The degree-zero term after projection is
+$(X\oplus z)|_D$ by the canonical splitting at the zero section.
+In degree minus one the map into the two conormals takes $p$ to
+\[
+                   (yp\bmod F,\ a p(0)).
+\]
+In its cokernel use $e_F,e_y$ for the generators of the two
+conormals. Then $y e_F=-a e_y$ and $y^j e_F=0$ for
+$2\le j\le m+1$. Reduction by $F$ gives precisely
+\[
+                a(e_F-\beta e_y)=0,\qquad a^2 e_y=0 .
+\]
+Indeed the columns for $1,y,\ldots,y^{m-2}$ eliminate the
+positive powers of $y$ below $m$. The last two columns are
+$y^m e_F$ and $y^{m+1}e_F$, giving these relations after
+subtracting a multiple of the first from the second.
+
+The differential on $e_F,e_y$ is $(da,\beta),(0,-1)$ on $D$.
+Remove the surjection onto the vertical term by taking its
+kernel. In degree minus one this leaves the module $P$ with
+generators and relations
+\begin{equation}\label{eq:linear-model}
+ u=e_F+\beta e_y,\quad w=a e_y,\qquad
+               au=2\beta w,\quad aw=0 .
+\end{equation}
+The remaining differential to $X|_D$ sends $u$ to $da$ and
+$w$ to zero. In particular the two occurrences of $\beta$ add.
+The generators transform as frames of $z^m,z^{m+1}$. The
+differential of a change of frame in $da$ vanishes on $D$
+after multiplication by $a$ in the product rule. Thus the model
+is global. There is an exact sequence
+\[
+ 0\longrightarrow i_*(z^{m+1}|_D)
+     \xrightarrow{w} P\longrightarrow i_*(z^m|_D)\longrightarrow0 .
+\]
+Its quotient in the two-term complex is the conormal presentation
+of $i_*L_{D/S}$. This proves \eqref{eq:cross-triangle}.
+For $\beta=0$ the presentation is split, and in the cyclic case
+the two summands are also distinguished by their characters.
+The splitting is on the projected curve. On the surface the
+relation $ye_F=-a e_y$ still couples the summands.
+
+To prove the global criterion use the extension
+\[
+ 0\longrightarrow i_*(z^{m+1}|_D)\longrightarrow
+       z|_{2D}\longrightarrow i_*(z|_D)\longrightarrow0 .
+\]
+The extension defining $P$ is its pullback along $2\beta$
+on $z^m|_D$. Indeed, in the fibre product $u$ maps to the pair
+consisting of the local generator of $z^m|_D$ and $2\beta$
+times the frame of $z|_{2D}$, and $w$ to $(0,a e_y)$.
+This uses $\beta$ on the ambient curve and respects changes
+of frame. Vanishing of the connecting morphism means exactly
+that the extension of $P$ is pulled back along $da$ from
+an extension of $i_*X|_D$ by $i_*(z^{m+1}|_D)$. Taking the
+associated sections of the sheaves of first extensions gives
+\eqref{eq:global-lift}, since the resolution of $D$ contributes
+its normal line $z^{-m}|_D$. Conversely, pulling the displayed
+extension back along $h$ gives the required lift.
+
+In a frame over an affine chart with ring $R$ put $B_0=R/(a)$.
+The resolution by multiplication by $a$ identifies
+$\Ext^1_R(B_0,B_0)$ with $B_0$, and the extension of $P$
+has class $2\beta$ by lifting the quotient generator.
+The complex $[B_0\xrightarrow{\partial_x a}B_0]$ has second
+Ext into $B_0$ equal to the cokernel of multiplication by
+$\partial_x a$ on this first Ext group, since
+$\Ext^2_R(B_0,B_0)=0$. The connecting morphism is the image of
+the extension of $P$. This proves \eqref{eq:linear-obstruction}.
+\end{proof}
+
+There is a geometric description of the same calculation on
+the surface. Inside the doubled zero section take the vertical
+critical equation of the union:
+\[
+ \widetilde D=(y^2,\partial_y(yF))=(y^2,a+2\beta y).
+\]
+The equations are invariant under changes of frame. In
+\eqref{eq:linear-model}, $yu=-w$ and $yw=0$. Hence $P$ as a
+module on $M$ is generated by $u$ and is $z^m|_{\widetilde D}$.
+Indeed the two relations obtained from $a+2\beta y$ on $1,y$
+are exactly those of \eqref{eq:linear-model}. The ideal of $D$
+in $\widetilde D$ is square-zero and is $z|_D$, so the length
+over $S$ doubles. The surface complex is
+\[
+          [z^m|_{\widetilde D}\longrightarrow X|_D],
+\]
+where the arrow is restriction followed by $da$. This explains
+the coefficient two and exhibits a scheme carrying the complex
+when descent to $D$ itself fails.
+
+\begin{example}\label{ex:cross-thickness}
+On a fixed germ take $a=x^l$, $\beta=x^j$, $l\ge1$, $j\ge0$.
+The kernel in \eqref{eq:linear-model} is generated by $xu,w$
+with relations $x^{l-1}(xu)=2x^j w$ and $x^l w=0$.
+The two elementary divisors have lengths
+\[
+              e,\quad 2l-1-e,\qquad e=\min(j,l-1).
+\]
+A length zero denotes an absent summand. This follows by taking
+the common divisor of the entries and the determinant. Thus even
+the cohomology sheaf can change while \eqref{eq:cross-character}
+stays fixed.
+
+Over the parameter $s$ take $a=x^2-s^k$, $\beta=s^j$ with
+$1\le j<k$. The triangle splits over every geometric fibre.
+Over the family its obstruction is $2s^j$ in
+$\CC[s]/(s^k)$, with annihilator $(s^{k-j})$ in the parameter
+ring. The first restriction detecting it is modulo $s^{j+1}$,
+since the monic equation for $D$ stays regular after every
+such base change. In particular the relative splitting problem
+can require arbitrarily high order in a parameter already
+in length one.
+\end{example}
+
+\begin{corollary}\label{cor:abstract-cone}
+The triangle \eqref{eq:cross-triangle} splits if and only if
+its middle object is isomorphic to the direct sum of the two
+outer objects.
+\end{corollary}
+\begin{proof}
+Given such an isomorphism, compose the first map with the
+projection to the shifted line. It suffices to show that this
+endomorphism of the shifted line is invertible. Pull back to
+each geometric fibre of $S$. This is derived pullback, and the
+terms of the displayed models are flat over $S$.
+At a point of multiplicity $l$ take a parameter $x$ on the
+fibre and put $R_0=\CC[[x]]/(x^l)$, extending the coefficient
+field if necessary. In degree $-1$ the first map is injective
+since the third term has no cohomology below degree $-1$.
+In frames it is therefore an injection
+\[
+ R_0\longrightarrow R_0\oplus
+                        \operatorname{Ann}_{R_0}(x^{l-1}).
+\]
+If the projection to the first factor were multiplication by
+a nonunit, the map would kill $x^{l-1}\ne0$. Thus the
+endomorphism is invertible on every fibre, hence everywhere.
+The projection followed by its inverse gives a retraction.
+\end{proof}
+
+\subsection{The threshold for the restriction of higher forms}
+The question for $r\ge2$ is different. Even when neither of the
+two cotangent complexes is zero, the map between their derived
+exterior powers can vanish. Return to the two divisors of
+Proposition~\ref{prop:cross-coker}. Write $\Sigma_A$ for the
+relative singular scheme, cut out on $A$ by the coefficients of
+$df$, and likewise for $B$. All complexes in the next statement
+are considered on $M$.
+
+\begin{theorem}\label{thm:threshold-map}
+Let $r\ge2$. The comparison map defining $\mathcal E_r$ vanishes
+locally in the derived category if and only if
+\begin{equation}\label{eq:nil-cross}
+ \mathcal I_{D/A}^{\,r-2}\OO_{\Sigma_A}=0,\qquad
+ \mathcal I_{D/B}^{\,r-2}\OO_{\Sigma_B}=0 .
+\end{equation}
+If $S$ is affine and both relative singular schemes are finite
+over $S$, the criterion is also equivalent to global vanishing.
+In the cyclic family $F=y^m+a$ the map vanishes globally
+for $r\ge m+1$ over any base. This is the first such degree
+among $r\ge2$ if $D/S$ has a non\'etale point.
+\end{theorem}
+\begin{proof}
+Work first in a frame. In ambient form degrees $j=0,1,2$ the
+map to $A$ is restriction followed by multiplication by $g^{r-j}$.
+Its action on the last cohomology sheaf in degree $2-r$ is
+multiplication by $g^{r-2}$ from the quotient by $(fg,d(fg))$
+to the quotient by $(f,df)$. In particular the first condition
+in \eqref{eq:nil-cross} is necessary.
+
+Conversely, write $g^{r-2}=\langle v,df\rangle$ on $A$ for a
+local relative vector field along $A$. A homotopy in positive
+form degree $j$ is restriction followed by
+$g^{2-j}\iota_v$, where $\iota_v$ denotes contraction.
+Indeed $d(fg)|_A=g\,df$ and the anticommutator of contraction
+and exterior multiplication by $df$ is $\langle v,df\rangle$.
+This includes the two end terms of the three-term complex.
+Apply the same argument to $B$. For the global assertion over
+an affine base, the cohomology sheaves of the derived Hom are
+supported on $\Sigma_A\cup\Sigma_B$ since the target complexes
+are acyclic off this set. They have no higher cohomology by
+filtration on that finite support. The local-to-global spectral
+sequence gives the assertion.
+
+In the cyclic case the zero section is smooth and on $B$ the
+singular ideal is locally $(y^{m-1},a,da)$ in the ambient space.
+Moreover the vertical field
+$y^{r-m-1}\partial_y/m$ contracts $dF$ to $y^{r-2}$ for
+$r\ge m+1$. This particular homotopy glues. In the map to $B$
+the source equation is $yF$ and the target equation is $F$.
+When the frame of $W$ is multiplied by $c$, the coordinate
+becomes $c^{-1}y$ and the field is multiplied by $c^{m+2-r}$.
+Together with $y^{2-j}$ this gives the factor $c^{m+j-r}$,
+as required for the homotopy from the $(r-j)$th power of
+the source conormal to the $(r-j+1)$st power of the target
+conormal. The map to the smooth component is zero in the
+derived category. At a non\'etale point $y^{m-2}$ survives in
+the singular quotient. This proves sharpness.
+\end{proof}
+
+When the map vanishes its cofibre is isomorphic to the direct
+sum of the target and the shifted source. This is a splitting
+of the triangle in length one. It is distinct from the internal
+splitting of the complex of derived indecomposables on symmetric powers in
+\cite[\S11]{prim}.
+
+\begin{proposition}\label{prop:cross-length}
+At a point of $D$ the first vanishing of the restriction map
+among $r\ge2$ is detected by the first pair of isomorphic
+consecutive top cohomology modules of the cones. If the two
+singular schemes on a fixed fibre have finite length there, the
+top lengths determine a Jordan partition.
+\end{proposition}
+\begin{proof}
+In the local ring $R$ put
+\[
+ J_A=(f,df),\quad J_B=(g,dg),\quad T=R/J_A\oplus R/J_B,
+ \qquad H=R/(J_A\cap J_B)\subset T,\quad h=f+g .
+\]
+Here the derivatives are relative, and $H$ maps diagonally.
+In local frames, writing $n=r-2$, we have
+\[
+             \mathcal H^{2-r}(\mathcal E_r)=T/h^n H .
+\]
+Indeed the last map on cohomology is induced by the pair
+$(g^n,f^n)$, the two restrictions of $h^n$. Its image is
+$h^nH$. The source has no higher cohomology. The quotient for
+$n+1$ surjects onto that for $n$. If they are isomorphic as
+modules the surjection is an isomorphism, since a surjective
+endomorphism of a finite module over a Noetherian ring is
+injective. Thus $h^nH=h^{n+1}H$ and $h^n H=0$ by Nakayama.
+The converse is immediate. This vanishing is exactly
+\eqref{eq:nil-cross} at the point.
+
+Apply the calculation on a geometric fibre with $T$ of finite
+length. Now $h$ acts nilpotently on $H$. The increase from
+$n$ to $n+1$ in the top lengths is the dimension of
+$h^nH/h^{n+1}H$, the number of Jordan blocks of size at least
+$n+1$. In particular the partition is independent of the chosen
+equations. The first vanishing degree is two plus the largest
+block size, taken as zero for the empty partition.
+\end{proof}
+
+\begin{corollary}\label{cor:no-finite-cross}
+Even for a smooth branch and a reduced monic quadratic, no
+finite initial segment of the $\mathcal E_r$, together with
+the entire supported character \eqref{eq:cross-character},
+determines the remaining $\mathcal E_r$.
+\end{corollary}
+\begin{proof}
+Work at the origin with $A=(y=0)$ and
+\[
+ F_l=y^2+2x(1-x^{l-2})y+x^2
+      =(y+x(1-x^{l-2}))^2+x^l(2-x^{l-2}),\qquad l\ge3.
+\]
+These equations define reduced germs. The intersection ideal is
+$I=(y,x^2)$ in every case and \eqref{eq:cross-character}
+is independent of $l$. Given $R\ge1$, take $l\ge2R+1$. Then
+$F_l\equiv(y+x)^2$ modulo $I^{R+1}$.
+In a frame $Q_k$ has the presentation
+\[
+     f e_A=g e_B=0,\qquad g^k e_A+f^k e_B=0
+\]
+with $f=y$ and $g=F_l$. Hence $I^{k+1}Q_k=0$.
+For $k\le R$ the presentation can be taken modulo $I^{k+1}$.
+The differential from $Q_k$ uses $dg$ only modulo $I^k$
+since its target involves $Q_{k-1}$. Consequently the quotient
+complexes are identical through degree $R$.
+
+On the other hand the singular scheme of $B$ has ideal
+$(y+x(1-x^{l-2}),x^{l-1})$ by the completed square.
+Thus the first vanishing degree of the restriction for $r\ge2$
+is $l+1$. Moreover $A$ is smooth and the last cohomology of
+the cone in degree $2-r$ is the cokernel of the last
+cohomology map. Up to the line factor, it is
+$\OO_{\Sigma_B}/(y^{r-2})$, of length
+$\min(l-1,r-2)$. Two distinct sufficiently large values of $l$
+give different lengths for large $r$.
+\end{proof}
+
+\subsection{A global obstruction}
+There is a separate distinction between local and global
+splitting of \eqref{eq:cross-triangle}. Take a smooth projective
+curve $C_0$ of genus at least two. Use $C=C_0\times C_0$ over
+the second factor and write $\sigma$ for the canonical section
+of $W=\OO_C(\Delta)$ along the diagonal. Put
+\[
+          F=y^m+\sigma^{m-1}y+\sigma^m,\qquad m\ge2 .
+\]
+The intersection is $D=m\Delta$. Locally $2\beta$ is a multiple
+of the derivative of $a$, so the triangle splits locally. We
+claim that the triangle does not split globally.
+
+Indeed \eqref{eq:global-lift} would give
+\[
+ h\in H^0(D,zX^{-1}|_D),\qquad h\, da=2\sigma^{m-1}|_D .
+\]
+Thus the section
+$h$ would restrict to $2/m$ in
+$zX^{-1}|_\Delta\simeq\OO_\Delta$.
+
+Already on $2\Delta$ no such lift exists. In local coordinates
+$x,t$ on the two factors the frame $(x-t)\partial_x$ changes
+under $x\mapsto\phi(x)$, $t\mapsto\phi(t)$ by
+\[
+ \frac{\phi(x)-\phi(t)}{(x-t)\phi'(x)}
+     =1-\frac{\phi''(t)}{2\phi'(t)}(x-t)\pmod{(x-t)^2}.
+\]
+Identifying the ideal of the diagonal modulo its square with
+$K_{C_0}$, the obstruction to lifting the unit is therefore
+represented, up to sign, by half the logarithmic derivative of
+the transitions of $K_{C_0}$. This is nonzero in
+$H^1(C_0,K_{C_0})$ by the degree formula for the first Chern
+class. Corollary~\ref{cor:abstract-cone} now also excludes an
+abstract direct sum decomposition with these two terms.

@@ -1,0 +1,5 @@
+k=4, n=3, slope 2: h^1=77, annihilator dimensions in degrees 0..3 = 0,0,0,2; both rows recovered.
+k=4, n=3, slope 3: h^1=77, annihilator dimensions in degrees 0..3 = 0,0,0,2; both rows recovered.
+k=4, n=3, slope 5: h^1=77, annihilator dimensions in degrees 0..3 = 0,0,0,2; both rows recovered.
+k=4, n=3, slope 7: h^1=77, annihilator dimensions in degrees 0..3 = 0,0,0,2; both rows recovered.
+PASS: changing one slope by one fails the corresponding relation for each module.

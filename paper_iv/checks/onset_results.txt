@@ -1,0 +1,2 @@
+PASS: 2600 simultaneous quotient rank checks for k=3..14 over F_4324321.
+Retaining a single deletion loses injectivity in 1222 checks.

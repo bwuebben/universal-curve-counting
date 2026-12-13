@@ -1,0 +1,347 @@
+\section{Successive lengths, local cohomology and splitting}
+\label{sec:successive}
+
+The schemes $Z_n$ in \eqref{eq:truncated-scheme} increase with
+$n$. We construct the maps before taking the last dual
+cohomology. These maps have two consequences. In a family,
+their direct limit gives sections of the derivative complex
+with support on the common intersection. At a fixed reduced
+germ they give a splitting of the entire restriction diagram
+in sufficiently high length.
+
+\subsection{The transition}
+Use the setting of Theorem~\ref{thm:restriction} and the
+notation of Section~\ref{sec:recovery}. Put $D=\bigcap_iY_i$,
+$\omega=cE^{-1}|_Y$ and
+\[
+            \mathcal T_n=\omega^{n-2}\mathcal L_n,\qquad n\ge2.
+\]
+Here we work entirely on $Y$. For the empty list of retained
+indices use a zero vertex. For a nonempty $I$ set
+$h_I=\prod_{i\notin I}g_i$ in local frames and $E_I=\OO_M(-Y_I)$.
+The factors give a canonical section $h_I$ of $E_I E^{-1}$.
+Recall the derivative complex $\cJ$ from \eqref{eq:jacobian}.
+
+\begin{theorem}\label{thm:successive}
+There are natural transitions $\mathcal T_n\to\mathcal T_{n+1}$
+for the presented factors, compatible with grouping and
+derived base change. They give a functorial equivalence
+\begin{equation}\label{eq:local-limit}
+       \mathop{\rm colim}_{n\ge2}\mathcal T_n
+                 \simeq \RR\underline{\Gamma}_D(\cJ_{Y/T})
+                      \qquad\text{in }D_{\rm qc}(Y).
+\end{equation}
+After direct image to $M$, the induced maps on third dual
+cohomology are the ordinary quotient maps
+\[
+ (c E^{-3})|_{Z_{n+1}}\longrightarrow(c E^{-3})|_{Z_n}.
+\]
+\end{theorem}
+\begin{proof}
+Use the explicit diagrams of Theorem~\ref{thm:restriction-edge}.
+After twisting, the vertex on $Y_I$ is
+\[
+           \cJ_{Y_I/T}\otimes(E_I E^{-1})^{n-2}.
+\]
+Use its direct image to $Y$. At this vertex the transition
+is multiplication by $h_I$. If passing from $I$ to $J$
+discards a product $g$, then $h_J=g h_I$, and each of the
+three powers in \eqref{eq:retained-powers} increases by one.
+This proves commutativity on complexes, using the same
+derivative Koszul convention in every length. In particular
+replacing several factors by their product uses exactly the
+same transition at each retained vertex. For a subdiagram
+whose largest vertex is $I$ the transition uses the common
+twist by $\omega$ and includes the extra factor $h_I$.
+This is the convention for compatibility with the grouping
+triangle. Pullback of the conormal models uses terms flat over the
+base, also for thickenings. Comparison with the Hilbert
+construction under changes of smooth bases uses
+Theorem~\ref{thm:restriction-edge}. At the full vertex the transition is the
+identity, so on the last dual cohomology it induces the
+quotient map by the proof of \eqref{eq:top-dual}. The twist
+changes its line to $cE^{-3}$ independently of $n$.
+
+Filtered colimits commute with the finite total fibre.
+At the vertex $I$ the colimit is localization at $h_I$,
+with the line twists trivialized there by the section.
+On this open the curves $Y_I$ and $Y$ agree. More precisely,
+the restriction from the full vertex in the colimit gives
+the identification with $\cJ_{Y/T}$ localized there.
+Indeed at length two the powers of $h_I$ in the three terms
+are $2,1,0$, all invertible on this open. At the empty
+vertex localization on $Y$ at $F$ is zero. All transition
+and restriction maps commute with the identifications by
+restriction from the full vertex. The resulting diagram is
+therefore the augmented \v Cech diagram of localizations for
+the cover of $Y\setminus D$ by the opens $g_i\ne0$.
+Its total fibre gives \eqref{eq:local-limit}, as is seen on
+each affine chart by \cite[Tag 0A6T]{stacks}.
+\end{proof}
+
+These are maps on the common space of the marked position
+after the twist. We have not identified them with multiplication
+by a length-one Hilbert class. In fact the latter multiplication
+is removed in passing to indecomposables.
+
+\subsection{The exact threshold for splitting the whole diagram}
+
+We give a global criterion, working without the group action.
+Write $N_i=\OO_M(Y_i)$ with section $g_i$ and
+$N_S=\bigotimes_{i\in S}N_i$. For $k\ge2$ write
+$\widehat i=[k]\setminus\{i\}$. Denote by $C_I$ the
+derivative Koszul complex $\cJ_{Y_I/T}$ of \eqref{eq:jacobian}
+pushed to $Y$, with $C_\emptyset=0$. For $n\ge2$ write
+$P_I(n)$ for the vertex on the marked position of
+\eqref{eq:edge-diagram}, before applying the small diagonal.
+Put $p=n-2$. Its normalization by $\omega^p$ is
+\begin{equation}\label{eq:normalized-vertex}
+                D_I(p)=C_I\otimes N_{[k]\setminus I}^p .
+\end{equation}
+Consider the $k$ elements
+\begin{equation}\label{eq:unit-test}
+       g_i^p\cdot 1 \ \in\
+       \mathbb H^0(Y,C_{\widehat i}\otimes N_i^p).
+\end{equation}
+The units refer to the Koszul algebras. In local rings
+these are simply the images of the powers in the singular
+rings of the corresponding subunions.
+
+\begin{theorem}\label{thm:split-cube}
+The following conditions are equivalent.
+\begin{enumerate}
+\item All $k$ classes \eqref{eq:unit-test} vanish.
+\item The projection $\mathcal L_n\to P_{[k]}(n)$ admits
+a section in the derived category of the union.
+\item The restriction diagram $I\mapsto P_I(n)$ is
+equivalent to the direct sum of the diagrams concentrated
+at its individual vertices with their given values.
+\end{enumerate}
+In this case
+\begin{equation}\label{eq:split-cube}
+        \mathcal L_n\simeq\bigoplus_{\emptyset\ne I\subseteq[k]}
+                                 P_I(n)[|I|-k].
+\end{equation}
+The splittings can be chosen simultaneously for all lengths
+from $n$ on, compatibly after normalization with the transitions
+of Theorem~\ref{thm:successive}. No canonical choice is asserted.
+\end{theorem}
+
+\begin{proof}
+The unweighted maps $R_{IJ}:C_I\to C_J$, $J\subseteq I$,
+are restrictions multiplied in degree $-a$ by the $a$th
+power of the discarded product. They preserve the Koszul
+algebra structure. Indeed the degree $-a$ term is the
+$a$th exterior power of $V^\vee E_I$ on the curve, where
+$V=\Omega^1_{M/T}$, and the differential contracts with
+the derivative. The conormal maps intertwine these
+differentials. The normalized maps in \eqref{eq:normalized-vertex}
+are $R_{IJ}$ times the $p$th power of the discarded product.
+It follows that \eqref{eq:unit-test} is the composite of the
+unit at the full vertex with the corresponding deletion.
+Either of the last two conditions forces each deletion to
+be null, by \eqref{eq:obstruction-limit} for the second.
+
+Suppose the first condition holds. We construct a section
+at every top vertex $I$, using the subdiagram on $J\subseteq I$.
+For each $i\in I$ let
+\[
+       u_i(p):\OO_Y\longrightarrow C_{\widehat i}\otimes N_i^p
+\]
+represent \eqref{eq:unit-test}. The arrows form systems in $p$
+with identity on the source and multiplication by $g_i$ on
+the target. Choose a lift of the identity to the fibre of
+$u_i(p)$. Composing with subsequent transitions gives a
+section of this fibre projection on the whole tail. More
+explicitly a map from the constant unit system on a tail
+to a system of fibres is a map to its first term, since
+the indexing poset has an initial object.
+
+Form the cube obtained by tensoring the arrows $u_i(p)$ for
+$i\in I$ in distinct directions, and tensor it with the
+constant cube of value $D_I(p)$. All tensor products are
+derived over $Y$. The total fibre is the tensor product
+of $D_I(p)$ with the fibres of the arrows, since tensor
+product is exact separately in each variable. It therefore
+has a section over its initial vertex $D_I(p)$.
+
+There is a map of this cube to the given subdiagram. At
+$J\subseteq I$ it is
+\[
+ D_I(p)\otimes\bigotimes_{i\in I\setminus J}
+                  (C_{\widehat i}\otimes N_i^p)
+                   \longrightarrow D_J(p).
+\]
+Restrict every Koszul algebra to $C_J$ by the unweighted
+maps, then multiply. The line factors on the left give
+exactly the line on the right. Deleting a further index
+inserts its $p$th power times the unit, so the square
+commutes. These are coherent maps of cubes by associativity
+and the unit law. Concretely one can first use functorial
+flat resolutions of the systems, augment the tensor factors
+to the displayed complexes of sheaves and use their strict
+Koszul products.
+The same comparison commutes with the length transitions,
+since the factors omitted from $I$ and the new deletions
+together comprise the factors omitted from $J$. At $I$
+the comparison is the identity. Applying total fibres
+gives all the claimed sections.
+
+Finally in the category of diagrams a map from the diagram
+concentrated at $I$ with value $P_I(n)$ into the given
+diagram is a map from $P_I(n)$ to the total fibre of the
+subdiagram on $J\subseteq I$. Indeed first extend from that
+subdiagram by zero on the other vertices, a left Kan
+extension since all arrows go to smaller lists. Within the
+subdiagram mapping out of the concentrated diagram amounts
+to a map at its top vertex and a coherent null homotopy
+over the proper limit. Equivalently the concentrated diagram
+is the cofibre of the constant diagram on the proper lists,
+extended by zero at the top, mapping to the constant diagram
+on the whole subdiagram. Thus the sections just obtained
+supply maps from the individual concentrated diagrams.
+Their sum is an equivalence at every vertex.
+Apply the concentrated-diagram argument also in the
+category of length systems. The equivalence on total fibres
+then has transition on the $I$th normalized summand given
+by $h_I$, with no off-diagonal maps. Undo the common twist
+at a fixed length to obtain \eqref{eq:split-cube}.
+\end{proof}
+
+\begin{corollary}\label{cor:local-sharp}
+In a local ring put $A_J=\OO_M/(F_J,d_{M/T}F_J)$ for
+$F_J=\prod_{j\in J}g_j$ and set
+\[
+        e_i=\min\{b\ge0:g_i^b A_{\widehat i}=0\},\qquad
+        e=\max_i e_i,
+\]
+allowing infinity. The diagram splits precisely for
+$n\ge2+e$. At a fixed reduced plane germ with all components
+through the origin, $e$ is finite and this threshold is
+sharp even for the abstract isomorphism \eqref{eq:split-cube}.
+\end{corollary}
+\begin{proof}
+In a local ring degree-zero hypercohomology is ordinary
+degree-zero cohomology of the Koszul complex. In the fixed
+case the vertex cohomologies have finite length. When
+$p<e$ some map on degree-zero cohomology out of the full
+vertex is nonzero. Hence the first differential of the
+spectral sequence in cubical degree is nonzero. The sum
+of all cohomology lengths drops strictly, excluding the
+displayed isomorphism.
+\end{proof}
+
+This splits the restriction diagram. It leaves untouched
+the internal attaching class of each $P_I(n)$ and the
+filtration of $\cC(Y)$ by products. Nor does a
+splitting on a fibre imply one over a deformation. In
+Section~\ref{sec:colliding-lines} a third line cuts the
+singular section of a pair only at the central parameter.
+Its equation acts as a parameter on that section, with no
+power vanishing on it.
+
+One can bound the delay from local to global splitting.
+Suppose the diagram splits locally everywhere for $n=p+2$.
+Then each class in \eqref{eq:unit-test} has filtration at
+least one in the hypercohomology spectral sequence. This
+filtration respects products, by using a common affine
+\v Cech cover, the Koszul multiplication and the usual cup
+product. In total degree zero its third step vanishes
+since the complexes begin in degree $-2$. Thus cubing the
+classes gives zero, and $3p+2$ suffices globally. If the
+union is an absolute curve or if all $C_{\widehat i}$ have
+vanishing cohomology sheaf in degree $-2$, the second step
+already vanishes, giving $2p+2$.
+
+\begin{example}\label{ex:conic}
+Even a local splitting everywhere can fail to globalize.
+Let $D$ be a smooth conic in $\mathbb P^2$, take $Y_1=D$,
+$Y_2=2D$, and write $g$ for the conic section of
+$N=\OO_{\mathbb P^2}(2)$. Consider length three. For the
+smooth component the derivative complex is zero. For the
+double component $g$ lies locally in the derivative ideal
+of $g^2$. Thus the diagram splits locally everywhere.
+
+If it split globally, $g$ would be a boundary in the
+hypercohomology of $\cJ_{2D}\otimes N$. Use a \v Cech
+resolution on affine opens of $2D$. The local primitives in
+degree $-1$ are sections of $T_{\mathbb P^2}\otimes N^{-1}$
+on $2D$. In frames they satisfy
+$2g\,dg(v)=g$ and their differences are boundaries from
+degree $-2$, hence vanish on $D$. Consequently $2v|_D$
+would give a global splitting of
+$T_{\mathbb P^2}|_D\to N|_D$. There is no such splitting.
+On $D\simeq\mathbb P^1$ the Euler sequence twisted by
+$N^{-1}$ gives
+\[
+     0\longrightarrow\OO(-4)\longrightarrow\OO(-2)^3
+       \longrightarrow T_{\mathbb P^2}|_D(-4)\longrightarrow0.
+\]
+The first map on $H^1$ is an isomorphism by duality,
+since the three conic coordinates form a basis of the
+quadratic forms. Hence the last bundle has no sections.
+Length four splits globally since $g^2$ vanishes on $2D$.
+\end{example}
+
+\subsection{Recovery precedes splitting}
+
+Take a fixed reduced singular plane germ $F$ with $k\ge2$
+factors through the point. Write $b_i$ for the nilpotence
+index of $g_i$ on $A_F$ and $b_{\max}=\max_i b_i$.
+
+\begin{proposition}\label{prop:gap}
+For every $i$ one has $e_i+1\le b_i\le e_i+2$.
+The first length at which \eqref{eq:all-ends} gives the
+whole Tjurina algebra is $\max(1,b_{\max}-1)$. This precedes
+splitting of the diagram by one or two lengths.
+\end{proposition}
+\begin{proof}
+Write $F=gP$, $g=g_i$. For $q\ge1$ one has
+\[
+ g^q\in(F,dF)
+ \quad\Longleftrightarrow\quad
+ g^{q-1}\in(P)+\{v(P):v\text{ a derivation with }v(g)\in(g)\}.
+\]
+Indeed write $g^q=wF+v(F)$ and reduce modulo $g$.
+Since $P$ is a nonzero divisor there, $v(g)\in(g)$.
+Divide by $g$ to obtain the right side. Multiplication
+by $g$ gives the converse. Dropping the tangency condition
+gives the lower bound. Multiplying a derivation by $g$
+makes it tangent and gives the upper bound. Now apply
+Theorem~\ref{thm:recover-algebra} and Corollary~\ref{cor:local-sharp}.
+\end{proof}
+
+In the examples of Theorem~\ref{thm:irreducible} the three
+stages occur at consecutive lengths:
+\[
+ \begin{array}{c|l}
+  2k-4&\text{the endomorphism algebra detects the deformation},\\
+  2k-3&\text{it recovers the full algebra and the dimension changes},\\
+  2k-2&\text{the entire diagram first splits}.
+ \end{array}
+\]
+Indeed $e\le2k-4$ by \eqref{eq:weighted-jac}. At $n=2k-4$
+the class of $x^{m(k-1)}y^{k-2}$ in $A_{F_s}$ survives
+on both fibres by its weight $m(2k-3)<w$, but vanishes in
+\eqref{eq:truncated-milnor}. Thus $b_{\max}\ge2k-2$, forcing both
+bounds to be equalities. The same recovery and splitting thresholds hold
+on all the parameter thickenings. Indeed on each graph
+the other factors restrict to powers of $x$ times units,
+so the cancellation modulo $g$ is still valid. Detection
+of the change requires $s^b\ne0$ on the thickening, as in
+Theorem~\ref{thm:early-end} and \eqref{eq:defect-jets}.
+
+The two-length gap also occurs. Take $g=x$ and
+$P=y^3+x^7+x^5y$. Its initial form for weights $(3,7)$
+has isolated critical point, so $P$ is reduced by the
+derivative calculation of \eqref{eq:weighted-jac}. In
+$(P,xP_x,P_y)$ lie $x^7$ and $x^5y$, by using
+$xP_x$ and $3P-yP_y$. But $x^6$ survives modulo
+$(P,P_x,P_y)$. Indeed the functional
+\[
+        [x^6]-\tfrac75[x^4y]-\tfrac13[xy^2]
+\]
+on coefficients kills all monomial multiples of the three
+generators. Thus $e_x=7$ and $b_x=8$ by the tangency test.
+For the other deletion $e_P=0$ and $b_P\le2$. The two
+thresholds are seven and nine.

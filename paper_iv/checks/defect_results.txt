@@ -1,0 +1,7 @@
+k=3, m=4, d=2: first distinction mod s^4, lengths [86, 88]
+k=3, m=9, d=7: first distinction mod s^5, lengths [253, 260]
+k=4, m=6, d=3: first distinction mod s^6, lengths [411, 414]
+k=5, m=5, d=2: first distinction mod s^5, lengths [478, 480]
+k=6, m=7, d=5: first distinction mod s^4, lengths [815, 820]
+k=8, m=6, d=4: first distinction mod s^5, lengths [1641, 1645]
+PASS: 70 comparisons with the three-variable Jacobian lengths. Later parameter powers agree through the previous precision.

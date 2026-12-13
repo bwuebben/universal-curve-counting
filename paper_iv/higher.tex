@@ -1,0 +1,363 @@
+\section{An interaction undetermined by all proper subunions}
+\label{sec:irreducible}
+
+There are two senses in which a contribution can require
+all the components. For a diagram $Q_I$ as in
+\eqref{eq:component-cube} there is a canonical triangle
+\begin{equation}\label{eq:obstruction-limit}
+ \mathcal K(Y_1,\ldots,Y_k)\longrightarrow Q_{[k]}
+       \longrightarrow\lim_{I\subsetneq[k]} Q_I .
+\end{equation}
+The limit is derived. The triangle follows by taking fibres
+one direction at a time, since finite limits commute.
+Thus a nonzero total fibre obstructs recovery by this particular
+limit. We will show that even knowledge of all the proper
+subcurves, with their inclusions, can leave the total fibre
+itself undetermined.
+
+First observe the composition law. For any list $\mathcal Y$
+of further divisors there is a natural triangle
+\begin{equation}\label{eq:group-factors}
+ \mathcal K(A,B,\mathcal Y)
+ \longrightarrow\mathcal K(A+B,\mathcal Y)
+ \longrightarrow
+ \mathcal K(A,\mathcal Y)\oplus\mathcal K(B,\mathcal Y).
+\end{equation}
+Indeed take fibres in the directions of $\mathcal Y$, leaving
+a square with initial vertex $P$, side vertices $P_A,P_B$
+and final vertex $Z$. Its total fibre is the fibre of
+$P\to P_A\times_Z P_B$. Take fibres over $Z$ on the two
+sides of this last map. The fibre on the right is the sum
+of the two individual fibres. This gives
+\eqref{eq:group-factors}, with $Z=0$ for the empty list.
+All iterates use the same cube by Theorem~\ref{thm:restriction}.
+The identifications for successive fibres are coherent by
+the universal property of the limits. In particular a
+decomposition into two groups retains the higher terms
+through the maps in these triangles.
+
+\subsection{Changing just one branch}
+
+Take $k\ge3$, $m\ge3$, $1\le d\le m-2$, $b\ge1$, and put
+\[
+ h=m(k-1)-1-d,\qquad
+ G=\frac{y^k-x^{mk}}{y-x^m},\qquad
+ F_s=G(y-x^m-s^b x^h),\qquad \mu=(mk-1)(k-1).
+\]
+Use the $k$ labelled graphs over the $x$-line, with parameter
+$s$. Work near the zero section of the $x$-line over
+$\AAff^1_s$, deleting the other intersections and shrinking
+further for the \'etale maps below. Denote this common open
+in the $(x,s)$-plane by $U$. We compare
+with the constant family $F_0$ over the same open. Write
+$\mathcal K_s$ for \eqref{eq:component-cube} of the family,
+and $\mathcal K_s|_a$ for derived restriction modulo $s^a$,
+$a\ge1$. All lengths of modules below are complex dimensions
+at the indicated closed point.
+
+\begin{theorem}\label{thm:irreducible}
+The diagrams of all proper subunions of $F_s$ and $F_0$ are
+isomorphic over $U$, respecting the parameter, labels
+and inclusions. The diagrams of algebras of derived forms relative to the
+$s$-line, with restriction maps on the symmetric powers of
+the proper subunions, are equivalent under these identifications.
+This holds also after direct image to the relative symmetric
+powers of $U$.
+In every bidegree the supported classes of the two full
+interactions agree. For every $n\ge2k-2$, however,
+\begin{equation}\label{eq:defect-jets}
+ \dim_\CC\cH^{-1}\bigl(\mathcal K_{s;n,1}|_a\bigr)
+                   =(\mu-d)a+d\min(a,b).
+\end{equation}
+On the constant family this dimension is $\mu a$.
+On a fibre $s\ne0$ the corresponding dimension drops from
+$\mu$ to $\mu-d$. Over the parameter, the torsion of
+$\cH^0(\mathcal K_{s;n,1})$ at zero, viewed as a module over
+$\CC[[s]]$, is
+\[
+                   \big(\CC[[s]]/(s^b)\big)^{\oplus d}.
+\]
+\end{theorem}
+
+The data kept here include the maps to the smooth line.
+The individual inclusions in a common \emph{surface} would
+specify the entire product of the equations. Those inclusions
+are not kept. The theorem concerns each $k$, including three
+and four, and allows arbitrary $d$ by varying the common
+contact $m$.
+
+\begin{proof}[Proof of the statements about the curves and the classes]
+We use the classical conductor calculation. For $l$ smooth
+branches with common contact $m$ the conductor exponent on
+each branch is $m(l-1)$, the sum of the intersection numbers
+with the remaining branches \cite[p.~5 and proof of Proposition~4.3]{hh}.
+We give the argument over the parameter as well.
+
+On a proper subunion take the values of functions on its
+labelled graphs. This embeds its ring in the product of
+the branch rings, since the graphs are distinct prime divisors.
+For a list of $l$ graphs with heights $\phi_i$, the polynomial
+$\prod_{j\ne i}(y-\phi_j)$ gives a function on just the $i$th
+branch with value a unit times $x^{m(l-1)}$. Indeed the
+differences have precisely order $m$, since $h>m$.
+Thus both subalgebras contain every tuple divisible by
+$x^{m(l-1)}$. As $l\le k-1$ and $h>m(k-2)$, the two tuples
+of heights agree modulo this ideal. They generate their
+respective subalgebras over the base of the graphs, so the
+subalgebras are equal. All restrictions are projections of
+tuples. We justify the compatibility of the algebra
+diagrams below.
+
+For the whole list the intersection scheme in both cases has
+ideal $(y,x^m)$. The first two distinct fixed graphs already
+give a regular sequence with this ideal. Each remaining
+equation vanishes on the intersection and has trivial line.
+Thus its Koszul factor on the intersection contributes zero
+to the class. By \eqref{eq:common-intersection} both full
+classes are zero with support in every bidegree, without
+equivariance. This also holds on every fibre.
+\end{proof}
+
+\subsection{The missing cohomology}
+
+\begin{proof}[Proof of \eqref{eq:defect-jets} and the torsion assertion]
+Use the completed ring $R=S[[x,y]]$ with $S=\CC[s]/(s^a)$
+or the field of a fibre. Give $x,y$ weights $1,m$.
+For an equation $P$ of a subunion of $l$ branches its
+initial form $P_0$ is a product of distinct $y-\zeta x^m$.
+For $l\ge2$ the two derivatives of $P_0$ form a regular
+sequence over $\CC$. Their only common zero is the origin
+by the weighted Euler identity and smoothness off the origin.
+Consequently the two derivatives of $P$ form a regular
+sequence over $R$, and
+\begin{equation}\label{eq:weighted-jac}
+ \operatorname{gr} R/(P_x,P_y)
+       =S\otimes_\CC\CC[x,y]/((P_0)_x,(P_0)_y).
+\end{equation}
+For clarity, filter the derivative Koszul complex by weight
+with the generator shifts given by the two initial weights.
+Its associated graded is exact in negative degrees by flat
+extension from $\CC$. Lifting the initial term of a cycle
+and iterating in strictly increasing weight proves exactness
+there and strictness of the last differential by completeness.
+In particular the quotient is free over $S$ on lifts of
+a homogeneous basis. Its largest weight is
+$2m(l-1)-2$, by the two degrees $ml-1,ml-m$ of the regular
+sequence. For one branch the quotient is zero.
+
+By Theorem~\ref{thm:restriction-edge}, on each nonempty
+vertex the object in bidegree $(n,1)$ is the derivative
+Koszul complex on the curve up to a line and closed push.
+This holds also after derived restriction to $S$: the
+conormal models are flat over the parameter, as are the
+relative symmetric powers, and closed push commutes with
+this restriction. Equivalently, resolve the curve equation
+as well as its derivatives on the plane. After direct image
+to the plane, taking the derivatives first by \eqref{eq:weighted-jac} gives
+\begin{equation}\label{eq:mult-f}
+      [\,M_P\xrightarrow{P}M_P\,]\quad(-1,0),
+                     \qquad M_P=R/(P_x,P_y).
+\end{equation}
+
+For any deletion from the full vertex let $g$ be the
+discarded equation. Its weight is at least $m$. On the
+retained $k-1$ branches $g^{n-2}$ has weight at least
+$2m(k-2)$, above the last weight in
+\eqref{eq:weighted-jac}. Thus it lies in the derivative ideal.
+By the contraction of Theorem~\ref{thm:threshold-map} each
+of these arrows is zero in the derived category. In the
+spectral sequence of the cube, the only term of total degree
+$-1$ is in cubical degree zero by \eqref{eq:mult-f}. Its
+first differential is zero, and the targets of all higher
+differentials have internal degree below $-1$. Hence
+\[
+            \cH^{-1}(\mathcal K_{s;n,1}|_a)
+                 \simeq\ker(F_s:M_{F_s}\to M_{F_s})
+\]
+up to the same trivialized line and direct image. This
+argument needs no simultaneous choice of null homotopies.
+
+Here $M_{F_s}$ is free of rank $\mu$, on the monomials
+$x^i y^j$ with $i\le mk-2$, $j\le k-2$. Put
+$D_0=2m(k-1)-2$. The weight of $x^hG$ is
+$w=D_0+1-d>mk$. Applying the weighted Euler field gives
+\[
+             mk F_s=(w-mk)s^b x^hG\qquad\text{in }M_{F_s}.
+\]
+In the associated graded the initial form of $x^hG$ reduces
+to the single monomial $x^{mk-1-d}y^{k-2}$. The term in
+$y^{k-1}$ vanishes, and every later term has $x$-exponent
+at least $mk-1$. Since $w+d>D_0$ and $d<m$, the image
+of multiplication by $x^hG$ is generated by the products
+with $1,x,\ldots,x^{d-1}$. Their initial terms are distinct
+basis monomials, so they span a free direct summand of
+rank $d$. Multiplication by $F_s$ thus has image of
+length $d\max(a-b,0)$, proving \eqref{eq:defect-jets}.
+The same proof on the field of a fibre gives the stated
+drop. On the constant family $F_0$ acts by zero.
+
+Finally the cohomology is finite over the parameter near
+zero by support on the thickened zero section. Over
+$\CC[[s]]$ the degree $-1$ module has rank $\mu-d$ and is
+torsion free: the spectral sequence embeds it into the
+degree $-1$ cohomology of the full vertex, a submodule of
+a free module by the same filtered calculation. The
+reduction sequence for multiplication by $s^a$ therefore
+gives length $d\min(a,b)$ for the kernel of $s^a$ in
+degree zero. Successive differences determine the elementary
+divisors over the discrete valuation ring. This proves the
+last assertion.
+\end{proof}
+
+\subsection{Comparing the proper diagrams}
+We finish the proof of Theorem~\ref{thm:irreducible}. It is
+important here that a change of surface coordinates available
+for one proper subunion need not realize the specified
+identification simultaneously for all the others.
+
+For a proper list $I$ containing the moving branch put
+\[
+ P_I=\prod_{\zeta\ne1,\ \zeta\in I}(y-\zeta x^m),
+ \qquad c_I=\prod_{\zeta\ne1,\ \zeta\in I}(1-\zeta).
+\]
+Here we index branches by the $k$th roots of unity. The map
+of planes fixing $x$ and taking the second coordinate to
+\begin{equation}\label{eq:lift-subcurve}
+         y+c_I^{-1}s^b x^{h-m(|I|-1)}P_I
+\end{equation}
+induces the given map from the constant subunion to the
+moving one. For lists without this branch use the identity.
+The exponent is positive. These lifts are \'etale around
+$x=y=0$, and we can shrink the common base of the graphs
+so they are \'etale along the retained subcurves. There are
+only finitely many lifts to consider. By restricting a lift for
+a larger list we obtain further lifts for a smaller one.
+Any two on the same list agree on its curve, and their
+difference in the second coordinate is a multiple of its
+equation. For each lift the inverse image of the moving
+divisor is the prescribed constant divisor locally along it,
+since each factor pulls back to the corresponding factor
+times a unit. This follows also from the vertical differential
+being a unit along the graphs.
+
+A single lift on the largest list of a flag compares its
+whole diagram by \'etale pullback in
+Theorem~\ref{thm:restriction}. We explain why these comparisons
+can be made coherent as the lifts vary. Work at finite length
+and exterior bounds, first with absolute algebras. For clarity use the category over the poset of lists
+with objects $(I,\mathcal A_I)$, algebras on the symmetric
+spaces of the identified $I$th curve. Over $I\supseteq J$
+use the mapping space
+\[
+    \operatorname{Map}_{\rm CAlg}
+          (\mathcal A_I,(i_{JI})_*\mathcal A_J)
+\]
+on the spaces for $I$, where $i_{JI}$ is induced by inclusion.
+Composition uses monoidal finite direct image. This is the
+Cartesian construction for the diagram of categories with
+transition functors $(i_{JI})_*$ \cite[\S3.2]{htt}.
+A face omitting the first vertex thus starts on its own
+symmetric spaces. We never infer a comparison there from
+one after a closed pushforward.
+
+Order the nonempty proper lists once and for all. For a flag
+$\sigma$ of such lists in decreasing order take the simplex
+on the labels of the proper lists containing its largest list.
+Each vertex gives a lift by restriction, even when two
+restrictions happen to coincide. A face of the flag gives
+an inclusion of these simplices.
+
+We claim that the comparisons on a flag extend over this
+simplex, compatibly with its faces and the faces of the flag.
+We give the construction, since agreement of maps on the
+underlying complexes need not determine a comparison of
+algebras after specialization. For a tuple of lifts
+$\phi_0,\ldots,\phi_p$ of a flag, deform the final product
+and the successive differences independently on the moving
+surface as in Section~\ref{sec:restriction}. Write $H$ for
+the product of all these enlarged equations and $H_0$ for
+its undeformed value. On the constant side use their pullbacks
+by $\phi_0$. In the second coordinate write
+\[
+      \phi_j-\phi_0=(H_0\circ\phi_0)v_j,\qquad
+      \widetilde\phi_j=\phi_0+(H\circ\phi_0)v_j ,
+\]
+leaving the first coordinate fixed. These are regular near
+the given supports by the preceding divisibility. They are
+\'etale on a neighbourhood of the original marked supports
+and induce the very same map on the deformed top divisor.
+For each block its pullbacks differ by a multiple of the
+whole product and hence agree up to a unit near these
+supports. All comparisons now take place on the same
+symmetric charts there. In fact the map of the top curves
+is common to the tuple. On its allowed support open the
+pullbacks of the moving diagram and all its subdivision
+spaces are consequently independent of $j$.
+
+Construct the simplices by induction on flag dimension plus
+tuple dimension. A single lift gives the comparison already
+specified. For a longer tuple the boundary comparisons are
+available on the enlarged family by induction. More explicitly
+the induction is for flags of relative Cartier equations with
+a tuple of \'etale lifts agreeing on their largest curve,
+on allowed supports. It uses no special form of the graph
+equations beyond existence of these lifts and divisibility
+of the differences. The construction just given works for
+this data on smooth parameter bases, is compatible with
+their change by the filtered comparisons, and hence applies
+also to the deformed boundary flags. Deleting the first lift
+merely uses the inductively constructed comparison for the
+remaining lifts on this base. Deleting a vertex of the flag
+groups equations or restricts the same tuple to a smaller
+divisor. Thus no equality of the auxiliary systems used for
+different faces is required.
+
+For clarity, on the enlarged family the comparison is a
+map of the prism formed by the flag simplex, the interval
+between the two diagrams and the tuple simplex. On the two
+ends of the interval it is constant in the tuple direction.
+Fill the remaining simplices in order of dimension, using
+the ordinary triangulation by chains in the product of
+the three ordered sets. Every simplex outside the prescribed
+boundary projects onto the entire flag and the entire
+interval. Its endpoints therefore compare the first moving
+algebra to the last pulled back algebra. This mapping space
+is discrete by \eqref{eq:mixed-incidence}, on the common
+\'etale chart, and detected on distinct positions away from
+the discarded factors. For a flag consisting of one vertex
+use \cite[Corollary~3.2]{prim} with the free algebra
+resolution of Section~\ref{sec:restriction} instead. On that
+open all composites are the same restriction along the
+common map of the curves. A missing edge uses the component of a boundary path
+composite. Thus the required paths exist and
+the higher fillings are unique up to contractible choice.
+The same argument compares the fillers on enlargement of
+the systems of sections, including on refinements of support
+opens. Specialize to zero as in the proof of
+Theorem~\ref{thm:restriction}. This proves the claim with
+all boundary comparisons fixed.
+
+Finally take the homotopy limit of spaces over the face category of nondegenerate
+flags, with arrows to their faces. The diagram of simplices just
+used has contractible limit in spaces since each term is
+contractible. Its map to the corresponding diagram of spaces
+of comparisons therefore gives a compatible comparison of
+the whole diagrams. Indeed the nerve of the poset is glued
+from its flag simplices along their faces, and giving a
+natural transformation on it amounts to giving such compatible
+transformations on the simplices. Equivalently, adjoining
+simplices in dimension order uses pushouts along boundary
+inclusions and gives homotopy pullbacks on the spaces of
+comparisons. All comparisons here are equivalences objectwise.
+The empty vertex has the canonical augmentation. Augmentation
+in the base forms and the exterior shifts give the assertion
+for the relative algebras. We can work throughout on the
+identified symmetric spaces of the subcurves, pushing along
+the inclusions for each flag. Include the two cutoffs among
+the refinement indices. A larger system of jets remains
+admissible at smaller bounds, and truncations preserve the
+boundary diagrams. The same contractible choices of fillings
+compare all these refinements before specialization. Taking
+the compatible limit therefore gives the graded comparison.
+It persists after finite projection to the relative symmetric
+powers of $U$ over the parameter. This completes the proof.

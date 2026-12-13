@@ -1,0 +1,284 @@
+\section{Interchanging the two degrees on restriction maps}
+\label{sec:edges}
+
+We prove an object version of the symmetry in
+Theorem~\ref{thm:whole-difference} when one of the degrees is
+one. Put $c=\det\Omega^1_{M/T}$. In this section $\delta_n$
+denotes the diagonal of the full union, and we take direct
+images to this union before applying $\delta_{n*}$.
+
+\begin{theorem}\label{thm:restriction-edge}
+In the setting of Theorem~\ref{thm:restriction}, for $n\ge2$
+there is an equivalence of diagrams
+\begin{equation}\label{eq:edge-diagram}
+ \left(Q_{n,1}(\cC(Y_I))\right)_I
+   \simeq
+ \left(\delta_{n*}\bigl(c^{1-n}\LL\Lambda^n L_{Y_I/T}
+                                       [2-n]\bigr)\right)_I .
+\end{equation}
+The right side uses the ordinary functorial maps on derived
+exterior powers. The equivalence is compatible with derived
+change of smooth bases and uses one normalization per length
+as in \cite[Theorem~10.1]{prim}. In particular
+\begin{equation}\label{eq:tfib-swap}
+ \mathcal K_{n,1}\simeq
+           \delta_{n*}\bigl(c^{1-n}\mathcal K_{1,n}[2-2n]\bigr).
+\end{equation}
+\end{theorem}
+
+We need the line calculation for the fixed surface, including
+when a component is everywhere multiple. We supply the local
+extension of \cite[\S10]{prim}. It also fixes the
+identifications used in the restriction maps.
+
+\begin{lemma}\label{lem:extended-edge}
+For a relative Cartier divisor $Y$ in the surface presentation
+of \cite[Theorem~15.1]{prim} and $n\ge2$ there are identifications
+\[
+ Q_{n,1}(\cC(Y))\simeq
+ \delta_{n*}(\cJ_{Y/T}\otimes\omega_{Y/T}^{2-n})
+\]
+extending \cite[Theorem~10.1]{prim}. They commute with restrictions to opens of allowed
+supports and with \'etale surface charts injective on the support.
+\end{lemma}
+\begin{proof}
+Work first after adding independent parameters to the equation
+on an affine surface chart, spanning all ambient jets through
+order at least $3n$ at up to $n$ positions. One can also work on
+the allowed opens for an \'etale plane chart, by polynomial
+interpolation. In this argument we only need surjectivity
+onto the simultaneous jets of orders prescribed in the proof
+of \cite[Lemma~10.2]{prim}, the bounds of
+\cite[\S2]{prim} and surjectivity onto the second jets
+at a single position. We use $B_0$ for the enlarged base.
+The singular incidence $\Sigma$ is smooth of dimension
+$\dim B_0-1$, with ordinary nodes dense, by the independent
+constant, linear and quadratic terms.
+
+The proof of \cite[Corollary~9.2]{prim} works on the surface
+chart. At a finite support trivialize the equation line and
+choose relative \'etale coordinates separating the positions.
+Indeed after shrinking the base one can prescribe values
+and first differentials at those points on an affine chart.
+On the resulting support open the Hilbert square for the
+ambient surface is cartesian over the \'etale symmetric chart,
+and the tautological bundles and relative surface Hilbert
+differentials pull back. Thus the vanishing bounds on the
+terms of the Koszul resolution follow from
+\cite[Lemma~9.1]{prim} by flat base change, whether or not
+the equation is a polynomial in those coordinates.
+
+Now the proof of \cite[Lemma~10.2]{prim} applies without
+change to these higher images. The dimension estimates there
+use only interpolation of values and two-jets. The generic
+fibre is smooth near all allowed positions by the dimension
+of $\Sigma$. Thus the degree-zero algebra is free on $\OO_Y$
+in length one through the chosen length bound. In exterior degree
+one remove the free module on $\cC_{1,1}$ by taking the cofibres
+\[
+  D_j=\operatorname{cofib}
+      (\cC_{j-1,0}\star\cC_{1,1}\longrightarrow \cC_{j,1}),
+       \qquad j\ge1.
+\]
+The finite resolution \cite[(37)]{prim} for $Q_{n,1}$ has terms
+$D_{n-r}\star\Lambda_\star^r\OO_Y$ in degrees $-r$ for
+$0\le r\le n-2$, with signed coinvariants for the exterior
+power. Embed the symmetric space locally in a smooth scheme $W$.
+Put $d=\dim W-\dim B_0-n$ and $s=d+n+1$, the codimension of
+the singular diagonal. The same duality argument on these terms
+gives \cite[(38)]{prim} after closed direct image to $W$,
+\[
+    Q_{n,1}\in D^{\le0},\qquad
+    \RR\mathcal Hom_W(Q_{n,1},\omega_W)\in D^{\le s}.
+\]
+The support bound follows from
+\cite[Theorem~15.1]{prim}. Consequently $Q_{n,1}$ is a pure
+Cohen--Macaulay sheaf if nonzero. Its generic length along
+each component of the singular diagonal is one, by
+\cite[(50)]{prim}, \cite[(28)]{prim} and regularity of the
+first-jet equations. Equivalently this follows at the ordinary
+nodes from the local calculation below. Purity kills the
+singular diagonal ideal, and the sheaf is the push of a line
+on $\Sigma$ as in \cite[Proposition~10.3]{prim}.
+
+We describe the normalization of this line. On the open of
+ordinary nodes there are \'etale coordinates in which the
+equation becomes $xy=\tau$ with $\tau$ a base parameter.
+Indeed solve the two critical equations \'etale locally over
+the base, by the invertible Hessian. Subtract the critical
+value. In coordinates centred there the function is a
+quadratic form with regular function coefficients, nonsingular
+along the critical section. Complete the square and take
+\'etale square roots of units. The resulting two coordinates
+have independent differentials, and the critical value has
+nonzero differential by the independent constant term.
+The normalized isomorphism for the smoothing in
+\cite[\S10]{prim} therefore gives one on this
+open by \'etale pullback and change of smooth bases.
+
+For precision, its independence of the \'etale charts can be
+checked on fibres of the line, as follows. Use a common
+\'etale neighbourhood and take a curve in the base transverse
+to the node, with coordinate $\tau$ from the first chart.
+The other parameter is $\tau'$ with
+$\tau'/\tau$ a unit. Pull back the first surface chart along
+$x=sX,\ y=sY,\ \tau=s^2v$, taking the fibre product for the
+base coordinate as in \cite[\S10]{prim}.
+Along $X=Y=v=0$ choose the lift of the marked point to the
+common chart, constant in $s$. The rescaled curve on this
+chart is $XY=v$. The second pair of coordinates divided by
+$s$ is regular near the marked line, since the original
+coordinates vanish at the marked point and belong locally
+to $(x,y,\tau)$. At $s=0$ their relative differential is the
+invertible linear change of the two tangent coordinates.
+Their product on the rescaled curve is $\tau'/s^2$, by
+flatness. Thus the second comparison also extends along the
+line, with base coordinate $(\tau'/\tau)v$. Both maps are
+isomorphisms of lines there. Their ratio is a unit on
+$\AAff^1_s$, equal to one at zero by the linear and constant
+frame calculation of \cite[\S10]{prim}. This
+proves independence at $s=1$. In this test one can retain
+only the chosen lift above the marked line by separated
+\'etaleness. Both comparisons use the same operations on the
+rescaled family by \'etale pullback from the smoothing.
+The construction on the nodal open commutes with pullback
+between the indicated enlarged families: the nodal equation
+pulls back, and the critical value on the new base is again
+a parameter by jet surjectivity.
+
+This nodal normalization agrees with the polynomial one.
+Indeed on the universal marked incidence translate the node
+to the origin and write the polynomial as $q+h_{\ge3}$.
+The ratio of the two maps on the lines pulls back to a unit
+along the entire line $q+s h_{\ge3}$, since $q$ is
+nondegenerate. At zero the ratio is one by linear equivariance
+and the normalization on the smoothing $q-\tau$. Hence it
+is also one at the given polynomial.
+
+It remains to extend the normalized isomorphism over worse
+singularities. The equality of line classes alone would not
+show that this particular isomorphism extends. Use a moving
+point $p$ on the enlarged surface over $B_0$, working now on
+ordinary affine opens of that surface. Choose coordinates
+$\xi$ centred along its graph and an equation frame as in
+\cite[\S15]{prim}. Work near a point of $\Sigma$.
+Introduce the independent polynomial $h$ and the parameter
+$t$ in \cite[(53)]{prim} for sufficiently large degree.
+At the moving position impose vanishing of the three low
+coefficients of $h$. Write $Z$ for the resulting open in the
+bundle of higher coefficients over the moving surface, with
+the zero polynomial omitted. The marked singular position
+is now parametrized by $Z\times\AAff^1_t$. On the allowed
+support open the independent polynomial coefficients supply
+the preceding jet bounds. Thus both lines to be compared on
+the singular scheme restrict to lines on $Z\times\AAff^1$.
+Here and below we restrict the \emph{lines} after removing
+their closed pushforward.
+
+At zero the normalized isomorphism exists by the polynomial
+calculation and \'etale pullback. It extends uniquely as an
+isomorphism of these lines over $Z\times\AAff^1$. Indeed
+$Z$ is smooth, so its Picard group is invariant under product
+with the affine line, and all units on the product come from
+$Z$. For the Picard assertion one can compactify to
+$Z\times\mathbb P^1$, extend divisors by closure and use the
+projective bundle formula for the Picard group, removing the
+section at infinity. On the open where the quadratic part
+of $h$ is nonsingular this extension equals the nodal
+normalization, since that normalization exists throughout
+the product there and agrees at zero.
+
+At one put $h=f_{\le l'}$ for the Taylor order $l'$ used in
+the deformation. Before imposing the three low equations
+this specialization recovers the original enlarged family
+with a smooth base change by the moving surface. Its marked
+singular scheme pulls back scheme-theoretically, and the
+three first-jet equations remain regular at the variable
+singular position. Thus the normalized lines restrict as
+ordinary lines: equivalently take degree zero of derived
+base change of the pushed sheaves, which is ordinary base
+change, using the comparison of the bar diagrams.
+Evaluating on the graph over $\Sigma$ gives the desired
+extension there. It agrees on nodes by the functoriality
+already proved. Density on the smooth singular scheme now
+gives agreement on all overlaps and under comparison between
+enlargements. The maps being compared on enlarged charts are
+maps of sheaves and their mapping spaces are discrete.
+Specialize the coherent diagram by the zero sections of
+the enlargements as in \cite[\S15]{prim}. This
+proves the lemma.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:restriction-edge}]
+For an equation with conormal $E$ the last three terms of the
+derived exterior power of index $n$ are
+\[
+       E^n\longrightarrow E^{n-1} V\longrightarrow E^{n-2}c,
+        \qquad V=\Omega^1_{M/T}.
+\]
+There are no other terms. After the indicated shift and twist
+this is the derivative Koszul complex tensored by
+$\omega^{2-n}$, since $\omega=cE^{-1}$. Use divided powers
+on the conormal, with the middle term multiplied by
+$(-1)^{2-n}$ to account for the shift differential. This gives \eqref{eq:edge-diagram} on objects
+by Lemma~\ref{lem:extended-edge}.
+
+For restriction from $fg$ to $f$ add independent parameters
+to $f,g$ as in Section~\ref{sec:restriction}. On the enlarged
+chart the target is the push of a line on the smooth marked
+singular scheme of $f$. The source is in degrees at most zero
+by the lemma, including where both factors vanish. A map into
+the target is therefore determined by its map on degree zero,
+and the mapping space is discrete. On the marked singular
+scheme of $f$ the open $g\ne0$ is dense by the independent
+constant term of $g$. On this open the restriction of Hilbert
+algebras is the identification of the same curve in two
+equation frames, and the normalized comparisons agree.
+Consequently the map is everywhere the map of exterior
+powers. In frames the three arrows between corresponding
+terms are restriction followed by multiplication by
+\begin{equation}\label{eq:retained-powers}
+                     g^n,\quad g^{n-1},\quad g^{n-2}.
+\end{equation}
+In particular the last exponent depends on the point length.
+
+For a chain, deform the final product and the successive
+differences independently as in Theorem~\ref{thm:restriction}.
+All source terms are still in degrees at most zero, and the
+last target is still a sheaf. Thus the agreement on arrows
+extends to the prescribed homotopies by the same induction
+on chains, this time for the comparisons of the two diagrams.
+Explicitly, add the comparison direction to the partially
+ordered set, comparing one copy of the chain with the other.
+For a simplex involving that direction the first and last
+terms have discrete mapping space on this enlargement, so
+agreement of the endpoint composites suffices for the
+filling, also relative to its already given faces. Specialize
+the comparisons. This proves the assertion on diagrams.
+At length one $Q_{1,n}$ already carries a shift by $[n]$.
+Taking total fibres gives \eqref{eq:tfib-swap}.
+\end{proof}
+
+For two divisors satisfying both the hypotheses here and
+those of Section~\ref{sec:glue-cone} the result
+reads
+\[
+        \mathcal K_{n,1}(A,B)
+            \simeq\delta_{n*}(c^{1-n}\mathcal E_n[1-n]),
+\]
+where the cofibre defining $\mathcal E_n$ is taken on the
+union before its direct image to the surface. In particular
+the restriction to the two components in bidegree $(n,1)$
+vanishes locally precisely under \eqref{eq:nil-cross} with
+$r=n$. Necessity follows by the last cohomology map, since
+closed direct image is exact and faithful on sheaves.
+Sufficiency follows from the same homotopy on the union as
+in Theorem~\ref{thm:threshold-map}. For the cyclic cover
+there the global contraction also takes place on the union.
+Hence the first such length at a ramified point is $m+1$.
+For the reduced quadratic examples of
+Corollary~\ref{cor:no-finite-cross} it is $l+1$, and
+$\cH^1(\mathcal K_{n,1})$ has length $\min(l-1,n-2)$.
+The parameters of the equations can therefore change the
+first vanishing at arbitrarily large point lengths with
+the same degree and the same intersection scheme.

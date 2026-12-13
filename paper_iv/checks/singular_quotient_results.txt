@@ -1,0 +1,13 @@
+graphs3m3v0: lengths [9, 14, 16, 16]; wrong exponents detected 3, 2
+graphs3m3v1: lengths [9, 14, 15, 15]; wrong exponents detected 3, 2
+graphs3m4v0: lengths [12, 19, 22, 22]; wrong exponents detected 3, 2
+graphs3m4v1: lengths [12, 19, 20, 20]; wrong exponents detected 3, 2
+graphs4m3v0: lengths [9, 18, 26, 31, 33, 33]; wrong exponents detected 5, 4
+graphs4m3v1: lengths [9, 18, 26, 31, 32, 32]; wrong exponents detected 5, 4
+graphs5m3v0: lengths [9, 18, 30, 41, 49, 54, 56, 56]; wrong exponents detected 7, 6
+graphs5m3v1: lengths [9, 18, 30, 41, 49, 54, 55, 55]; wrong exponents detected 7, 6
+cusp: lengths [4, 7, 9, 10, 11, 12, 12]; wrong exponents detected 6, 5
+tangent: lengths [8, 14, 18, 20, 21, 21, 21]; wrong exponents detected 5, 4
+twoCusps: lengths [8, 13, 17, 20, 22, 24, 26]; wrong exponents detected 7, 7
+four: lengths [4, 8, 12, 15, 17, 18, 19]; wrong exponents detected 7, 7
+PASS: all simultaneous kernel lengths and annihilator ideals agree with the power n+1. Every socle has dimension one.

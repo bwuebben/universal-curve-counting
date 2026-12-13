@@ -1,0 +1,275 @@
+\section{Colliding lines and the directions of the branches}
+\label{sec:colliding-lines}
+
+We give a calculation where the whole diagram is explicit.
+In this family one can see how equal contributions of opposite
+parities grow with length. One can also recover a configuration
+of directions from the module structure of just one of the
+cohomology groups.
+
+Take $k\ge3$ and $M=\AAff^k$ with coordinates $x_1,\ldots,x_k$.
+Choose a two-plane in $\CC^k$ such that the restrictions $v_i$
+of the $dx_i$ are pairwise linearly independent. Write $V$ for
+its dual space. Use the quotient by this plane as the map
+$M\to T$. Thus the fibres are affine planes and the relative
+differentials of the coordinates are the $v_i$. Let the $k$
+curves be the sections of these planes by the coordinate
+hyperplanes. Each two meet transversely in every fibre.
+All $k$ meet just at the origin of the total space.
+In this section use direct image of the diagram equivalence
+\eqref{eq:edge-diagram} to $M$ from the single position on
+the diagonal, and trivialize the determinant factor. Denote
+the resulting full interaction in degree $(n,1)$ by $K_n$,
+$n\ge2$. In particular we keep the module structure at the
+position, before projection to $T$.
+
+\begin{theorem}\label{thm:many-lines}
+The cohomology of $K_n$ is concentrated in degrees $k-3,k-2$.
+In those degrees its dimensions are respectively
+\begin{align}
+ (n+1)^k-n^k-kn^{k-1}
+       +\sum_{l=3}^k(l-2)\binom{k}{l}(n-1)^{k-l},
+                                              \label{eq:lower-lines}\\
+             \sum_{l=2}^k(l-1)\binom{k}{l}(n-2)^{k-l},
+                                              \label{eq:upper-lines}
+\end{align}
+with $0^0=1$. For every $n\ge2$ the first of the two modules
+determines the unordered configuration of $[v_1],\ldots,[v_k]$
+on the projective line, up to projectivity. This holds even
+when the parameters $x_i$ of the regular local ring are
+forgotten.
+\end{theorem}
+
+\subsection{The cube of conormal powers}
+Write $R=\CC[x_1,\ldots,x_k]$ and
+\[
+ T_j=R/(x_1^j,\ldots,x_k^j),\qquad
+ B_j=\ker(T_{j+1}\to T_j)\qquad(j\ge0),
+\]
+so that $T_0=0$. A monomial basis of $B_j$ consists of the
+exponent vectors with maximum exactly $j$.
+
+\begin{lemma}\label{lem:box}
+The cohomology modules of $K_n$ are those of the complex
+\begin{equation}\label{eq:box}
+       B_n\longrightarrow B_{n-1}\otimes V
+           \longrightarrow B_{n-2}\otimes\Lambda^2 V
+                  \qquad (k-3,k-2,k-1).
+\end{equation}
+On $x^\alpha\in B_j$ each arrow lowers a unique maximal
+exponent $\alpha_i=j$ by one and wedges on the left with
+$v_i$. If more than one exponent is maximal its value is zero.
+\end{lemma}
+\begin{proof}
+Use the conormal model on each subunion in
+\eqref{eq:edge-diagram}. In ambient form degree $n-j$ the
+cubical diagram, apart from the common form factor, has terms
+$R/(\prod_{i\in I}x_i)$, and deleting $i$ multiplies by $x_i^j$.
+Use the zero term at the empty set. Resolve each vertex by
+multiplication by $\prod_{i\in I}x_i$, including the identity
+at the empty set. On the relation terms deletion now multiplies
+by $x_i^{j+1}$. Thus the total complex of this row is the
+cofibre of
+\[
+ \bigotimes_i [R\xrightarrow{x_i^{j+1}}R]\longrightarrow
+ \bigotimes_i [R\xrightarrow{x_i^j}R],
+\]
+with the factors in degrees zero and one, and maps given
+by multiplication by $x_i$ in degree zero and the identity
+in degree one. These complexes have cohomology only in
+degree $k$, where the map is $T_{j+1}\to T_j$. The row
+therefore gives $B_j$ in degree $k-1$.
+
+Explicitly, representatives from the singleton vertices
+map to $B_j$ by
+\[
+          (p_i\bmod x_i)_i\longmapsto\sum_i x_i^j p_i
+                                                    \pmod{(x_l^{j+1})_l},
+\]
+absorbing the signs of the last cubical differential in the
+singleton representatives. This is the connecting map of
+the two resolutions. The differential of relative forms on
+a singleton wedges with $v_i$. Under the displayed map it
+therefore replaces $x_i^j p_i$ by $x_i^{j-1}p_i$ with this
+wedge, reduced modulo all $x_l^j$. This proves the rule,
+up to a common sign in each arrow removed by changing signs
+on terms. The row calculation is functorial: projecting each
+row to its last cohomology by truncation is a quasi-isomorphism
+since the empty vertex is zero. The differential of forms
+commutes with the restrictions on the curves, so the same
+projection applies to the total complex.
+\end{proof}
+
+\begin{proof}[Proof of the dimension formulas]
+The first kernel contains all monomials with at least two
+maximal exponents. Their number is the first three terms of
+\eqref{eq:lower-lines}. For a target monomial of maximum
+$n-1$ let $I$ be its set of maximal indices, of size $l$.
+The incoming unique maxima give the map
+$\CC^I\to V$ with columns $v_i$. The kernel has dimension
+$\max(l-2,0)$, giving the remaining sum.
+
+In the middle term, after dividing out by the first image,
+a monomial survives only for a unique maximal index $i$.
+Its coefficient space becomes $V/\CC v_i$, and wedge by
+$v_i$ identifies this line with $\Lambda^2 V$. Thus for
+each last monomial with maximal set $I$ the induced arrow
+is summation of $l$ copies of that line. It is surjective
+and its kernel has dimension $l-1$, as asserted.
+\end{proof}
+
+The alternating dimension is consequently
+\begin{equation}\label{eq:third-difference}
+ (-1)^{k-3}\bigl((n+1)^k-3n^k+3(n-1)^k-(n-2)^k\bigr).
+\end{equation}
+Indeed the three terms of \eqref{eq:box} have dimensions
+given by the first differences of $j^k$ with multiplicities
+$1,2,1$. This also follows from \eqref{eq:whole-difference}
+using $N_{n,1}(e)=(1-e)^3e^{n-2}$ in the trivial plane
+frame, taking the coefficient of $\prod_i(1-u_i)$ at
+$u_i=1$. In particular for $k=3$ the two dimensions are
+$3n+2,3n-4$ while the difference is always six. The terms
+growing with $n$ come from monomials along the edges where
+two exponents tie. The arrow to the top exterior power
+imposes one relation for each last monomial. Both the growth
+and its cancellation follow from these maps.
+
+\subsection{The pencil of lowest relations}
+\begin{proof}[Proof of the reconstruction in Theorem~\ref{thm:many-lines}]
+Let $H=\cH^{k-3}(K_n)$ and consider its annihilator in the
+local ring of $M$ at zero. In the associated graded for the
+maximal ideal, put $J=(x_1^{n+1},\ldots,x_k^{n+1})$.
+We claim the annihilator ideal in degrees below $k-1$ is
+just $J$ in those degrees. In degree $k-1$ it is the direct
+sum of $J_{k-1}$ and the pencil
+\begin{equation}\label{eq:ann-pencil}
+       \left\{\ \sum_{i=1}^k \ell(v_i)\prod_{j\ne i}x_j:
+                                        \ell\in V^\vee\right\}.
+\end{equation}
+Indeed $J$ kills every element of $B_n$. The first kernel
+of \eqref{eq:box} is homogeneous
+in the ordinary polynomial grading, so we may test homogeneous
+annihilators. This also computes the initial terms after
+completion. For each pair $i,j$ the monomial $x_i^n x_j^n$
+belongs to the kernel. For a multiplier of degree at most
+$k-1$, discard the monomials in $J$. Among those remaining,
+every term missing both variables survives on
+this monomial, with no cancellation possible. Each term of
+an annihilator must therefore involve all but at most one
+variable. In the prescribed range it must be a product of
+$k-1$ different variables.
+
+Write the coefficients of these products as $c_i$, indexed
+by the omitted variable. On the kernel element
+\[
+       \sum_{i=1}^k a_i x_i^n\prod_{j\ne i}x_j^{n-1},
+              \qquad \sum_i a_i v_i=0 ,
+\]
+multiplication gives $\sum_i c_i a_i$ times $\prod_j x_j^n$.
+Hence the coefficients must belong to the row space in
+\eqref{eq:ann-pencil}. Conversely that condition suffices.
+All tied maxima are killed. On the relations above any
+monomial $x^\alpha$ of maximum $n-1$, indexed by a dependence
+among the $v_i$ at its maximal positions, the result is the
+same dependence evaluated by $\ell$, times $x^\alpha\prod_j x_j$.
+This proves \eqref{eq:ann-pencil}.
+
+For $n+1>k-1$ this already recovers the pencil.
+Otherwise consider the linear forms whose $(n+1)$st powers
+are in the annihilator. These give exactly the coordinate
+lines. Indeed a power involving two coordinates with nonzero
+coefficients contains a term $x_i^n x_j$, which is neither
+in $J$ nor squarefree, since $n\ge2$. Having recovered the
+axes in the cotangent space, intersect the annihilator in
+degree $k-1$ with the squarefree span in those axes. This
+again gives the pencil intrinsically.
+
+Its reducible members are precisely the $k$ points
+$\ell(v_i)=0$ on $\mathbb P(V^\vee)$. Indeed a zero coefficient
+makes $x_i$ a factor. When all coefficients are nonzero,
+invert all the variables and replace them by their reciprocals.
+Up to a unit the polynomial becomes a linear form, irreducible
+also on the torus. There is no common coordinate factor in the
+original polynomial, so it is irreducible. Reducibility in the
+symmetric algebra of the cotangent space is preserved by all
+linear changes of coordinates. The $k$ points thus recover the
+configuration by duality of projective lines.
+
+In fact when $k\ge4$ each reducible member has a unique
+linear factor. The other factor is irreducible of degree
+$k-2$ by the same torus argument on the remaining variables.
+Thus we recover all coordinate lines $L_i$ in the cotangent
+space $A=\bigoplus L_i$ in this case as well. The squarefree
+span of degree $k-1$ is canonically
+$A^\vee\otimes\bigotimes_i L_i$. Under this identification
+\eqref{eq:ann-pencil} tensored by $(\bigotimes_i L_i)^{-1}$
+recovers the original relative tangent plane in $A^\vee$.
+\end{proof}
+
+For four lines the dimensions in length three are $77,17$.
+The pencil distinguishes their cross ratios up to relabelling,
+although neither dimension depends on the cross ratio.
+
+\subsection{The order in the deformation parameter}
+
+Take $k=3$ and $t=x_1+x_2-x_3$. At $t\ne0$ the three pairwise
+nodes are distinct. At $t=0$ the three lines are concurrent.
+The total fibre measures the correction to assembly from
+the three moving pairs. There is more information than its
+length over the parameter.
+
+\begin{proposition}\label{prop:triple-jordan}
+For this family multiplication by $t$ on the two cohomology
+modules has Jordan block lengths
+\[
+ \begin{array}{c|c}
+         \cH^0(K_n) & n+1,\ n,\ n,\ 1\\
+         \cH^1(K_n) & n-1,\ n-1,\ n-2 .
+ \end{array}
+\]
+A block of length zero is omitted. On the central fibre the
+dimensions in degrees $-1,0,1$ are $4,7,3$ for $n\ge3$ and
+$4,6,2$ for $n=2$.
+\end{proposition}
+\begin{proof}
+Write $t=\sum c_i x_i$ with all $c_i\ne0$. In the first kernel
+of \eqref{eq:box}, the tied maxima form three strings generated
+by $\prod_{j\ne i}x_j^n$. Only $c_i x_i$ acts on the $i$th
+string, and the three strings of length $n+1$ share their
+last vector $\prod x_j^n$ up to nonzero factors. Thus their
+sum has lengths $n+1,n,n$, by rescaling the initial vectors
+and subtracting one of them from the other two. The only
+additional kernel vector up to this sum comes from the
+relation on all three directions over the monomial
+$\prod x_j^{n-1}$. Its multiple by $t$ lies in the span of
+the penultimate vectors of the three strings. Since $n\ge2$,
+these are themselves in the image of $t$ on the strings.
+Changing the lift gives a final block of length one.
+
+In the second kernel after division by the first image, a
+last monomial of maximum $n-2$ with maximal set $I$ carries
+the hyperplane of vectors in $\CC^I$ of sum zero.
+Multiplication by an index outside $I$ raises that exponent
+and extends the vector by zero if the maximal set increases.
+An index in $I$ kills the vector: in its middle representatives
+it either exceeds the allowed maximum or gives a tied maximum
+already in the first image. Thus for $n>2$ the three two-index
+sets give strings of length $n-1$ ending in the three distinct
+lines spanned by the differences of the coordinate vectors
+in the two-dimensional final hyperplane. There is exactly
+one relation on their last vectors. The lengths are therefore
+$n-1,n-1,n-2$. For $n=2$ only the final hyperplane occurs.
+
+Finally derived restriction to zero takes the cokernel of
+$t$ in each degree and the kernel in the next degree, in a
+short exact sequence. By Theorem~\ref{thm:restriction-edge}
+and flatness of the terms of the conormal models this is the
+interaction of the central fibre. Counting blocks proves the
+last assertion.
+\end{proof}
+
+Thus the family requires successively higher infinitesimal
+neighbourhoods in the parameter as $n$ grows. The ordinary
+Euler characteristic on the central fibre is zero throughout.
+Even the individual dimensions on this fibre are constant
+from length three on.

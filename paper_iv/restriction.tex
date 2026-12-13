@@ -1,0 +1,371 @@
+\section{Restriction to the components}\label{sec:restriction}
+
+We now compare all the Hilbert complexes of a union with those of
+its components. There are two different operations. One can retain
+just one component. One can also separate the components and
+allow any distribution of the marks between them. The first
+operation uses a closed immersion of Hilbert schemes. For the
+second there need not be a morphism of Hilbert schemes in either
+direction inducing the desired identification on disjoint
+configurations. At the node $xy=0$ a pair of points $(s,0),(0,cs)$
+on the two branches has limit with ideal
+$(y+cx,x^2)$ for $c\ne0$. Indeed the family has ideal
+$(y+cx-cs,x^2-sx)$ and basis $1,x$. The point in the product of
+the branches has a unique limit independent of $c$.
+Conversely, fix a smooth point of the first branch and let
+another point tend to the node along either branch. The limit
+on the union is the same, whereas the two separated limits
+have different distributions between the branches.
+
+Use the hypotheses of \cite[Theorem~15.1]{prim}, with smooth
+surface $M/T$ and a list of relative effective Cartier divisors
+$Y_1,\ldots,Y_k$ given by invariant sections of linearized lines.
+For $I\subseteq [k]$ write $Y_I$ for their sum as divisors over
+$i\in I$. Its equation is the product of the equations. The group preserves
+each labelled divisor. We allow multiplicities. Write $Y=Y_{[k]}$ and $X_n=Y^{(n)}_T$.
+Push all the sequences forward to the $X_n$. Direct image by
+a finite map on curves, applied to all symmetric powers, is
+symmetric monoidal for convolution. Indeed the maps commute
+with addition and the exterior product formula follows from
+the tensor product over the base, all symmetric powers being
+flat over the base. Write $\mathbf1$ for the convolution unit.
+The algebra of the empty curve is $\mathbf1$.
+
+\begin{theorem}\label{thm:restriction}
+In the setting above the following maps are natural maps of
+augmented commutative algebras, compatible with derived change of
+smooth bases, restriction to opens of allowed supports and
+pullback by separated \'etale maps of presented surfaces where
+distinct support positions have distinct images.
+\begin{enumerate}
+\item For $J\subset I$ there are restrictions
+$\cC(Y_I)\to\cC(Y_J)$ forming a coherent cube. On Hilbert schemes
+these are the pullbacks of relative derived forms by the closed
+immersions, followed by direct image.
+\item For $Y=A+B$ the restriction to the two components extends
+to a map
+\begin{equation}\label{eq:separation}
+       \Phi:\cC(Y)\longrightarrow\cC(A)\star\cC(B)
+                               =\cC(A\amalg B).
+\end{equation}
+Its two projections by the augmentations are the preceding
+restrictions. Off $A\cap B$ it is the disjoint union identification.
+It respects interchange of the two components.
+\end{enumerate}
+The maps respect decomposition into disjoint groups of marks.
+In \eqref{eq:separation} the product identification is made
+on the disjoint union, using the open and closed loci for the
+two lengths there. Only then do we push to $X_n$, where the
+images of the marks can coincide.
+\end{theorem}
+
+\subsection{The target of the correspondence}
+We use absolute forms once more. On a possibly singular total
+Hilbert scheme $H$ use
+$D_H^{\mathrm{der}}=\bigoplus_r\LL\Lambda^r L_{H/\CC}$,
+without shifts, with the symmetry of \cite[\S3]{prim}.
+For any one equation over a smooth base $B_0$, the construction
+of \cite[\S15]{prim} gives an algebra on the direct images
+of these complexes over $D_{B_0}$. Indeed first add parameters
+for that equation as a whole, obtaining smooth total Hilbert
+schemes over a smooth base $B'$. Before augmentation extend scalars
+from $D_{B'}$ to $D_{B_0}$ along the zero section. Formula
+\cite[(6)]{prim} holds with $D^{\mathrm{der}}$ on the right
+when the fibre product is singular. The two-term presentation
+there is now the cotangent complex by Tor independence.
+Equivalently the free graded commutative algebra takes the
+cotangent pushout to the derived tensor product of algebras.
+The same argument works between two singular total spaces
+over smooth bases, since the Hilbert schemes are flat over
+their bases. In particular the comparisons for the filtered
+systems of enlargements in \cite[\S15]{prim} apply
+before augmentation. They give base change by extension of
+scalars, including all comparison homotopies. On distinct
+points the operations are pullback and summation over
+subdivisions, by the same description on the enlarged chart.
+Augmenting and shifting gives the earlier relative algebra.
+
+For an arrow in the theorem, work first with its source curve
+as the whole curve. In the first case write its equation as
+$fg$, where $f$ defines the target. In the second case $f,g$
+define the two target components. Work locally on an affine
+neighbourhood of the support. Add independent parameters to
+$f$ and $g$ spanning all ambient jets needed through the length
+bound, as in \cite[Proposition~4.1]{prim}. Write $B_0$
+for this enlarged base, of dimension $d$. The target Hilbert
+scheme $H'$ in length $n$ is smooth of dimension $d+n$ over
+$\CC$, even in the second case. Indeed in the product for a
+distribution of the marks the equations on the two surface
+Hilbert schemes have independently surjective parameter
+differentials. For the source use the preceding absolute
+construction for the single equation $fg$. No assertion of
+smoothness of its total Hilbert scheme is needed.
+
+Let $U$ be the locus of distinct positions avoiding $f=g=0$.
+For any subdivision of the source let $p:H_\lambda\to X_n$
+be its cycle map followed by addition. Use $v:H'\to X_n$ for
+the target map. We claim
+\begin{equation}\label{eq:mixed-incidence}
+          \dim (H_\lambda\times_{X_n}H')|_{X_n\setminus U}<d+n .
+\end{equation}
+At one position of multiplicity $m$ let $b$ be the number of
+nonempty punctual ideals in the source subdivision, and $a$
+the corresponding number in the target, one or two. The two
+coordinates of the position, the punctual bounds and the
+conditions imposed on the two equations by the target give
+a contribution at most
+\[
+                  2+(m-b)+(m-a)-m=m+2-a-b
+\]
+in addition to the parameter dimension. The conditions have
+the indicated rank simultaneously at all positions by the
+choice of jets. For $a=b=1$, at an intersection we have
+one further condition on the other equation. Away from the
+intersection the other equation is a unit. Different ideals
+then impose together at least $m+1$ conditions on the same
+equation, by taking their intersection. For equal ideals the
+punctual dimension is counted only once, giving at most
+$2+(m-1)-m=1$. Thus there is a strict inequality for a repeated
+point or a point of the intersection. Summation proves
+\eqref{eq:mixed-incidence}. The same argument with the target
+alone gives density of $v^{-1}U$ in $H'$.
+
+Consequently the absolute mapping spaces from every convolution
+of source terms into the corresponding target term are discrete,
+with components detected over $U$. In \cite[Lemma~3.1]{prim}
+replace the sheaf on $H_\lambda$ by a bounded coherent complex
+in degrees at most zero. The upper bound on its direct image
+is unchanged and over $U$ the source cycle map is finite.
+The proof with support uses only \eqref{eq:mixed-incidence}
+and regularity of the target. Apply \cite[Corollary~3.2]{prim}
+with these changes. The input generators in a fixed exterior
+degree are nonpositive since they are exterior products of
+derived exterior powers of cotangent complexes on flat
+Hilbert schemes over $B_0$. The target has ordinary forms.
+
+\subsection{Maps and their compatibilities}
+For retention of a component, pull back the derived absolute
+forms by the closed immersion $H'\to\mathsf H_n(Y)$, using adjunction.
+For separation take the reduced closure of the graph of union
+over $v^{-1}U$ in $\mathsf H_n(Y)\times_{X_n}H'$ and resolve its
+components, isomorphically there. Pull back derived absolute
+forms to this smooth resolution, then use \cite[(5)]{prim}
+and proper duality to trace to $H'$. Both steps are linear over
+$D_{B_0}$. Each component over the open occurs once. This gives
+the two desired absolute maps. On $U$ they respect the products
+since on each retained configuration they preserve every
+subdivision, and the sums and wedge signs are unchanged.
+
+Here the source algebra has already been constructed and its
+own operation spaces need not be discrete. To verify the algebra
+maps, resolve its positive part by free nonunital commutative
+algebras as in \cite[\S5]{prim}, over $D_{B_0}$.
+Mapping into the target gives a limit of spaces of maps from
+sums of permutation quotients of convolution powers of the
+source terms to target terms. These spaces are discrete by
+the preceding estimate and their components are detected on
+$U$. Thus all identities of the resolution follow by
+restriction to $U$. In detail, the given underlying map
+defines each level by first multiplying the generators of
+the iterated free algebra in the source. All faces and
+degeneracies agree by the test on $U$, which proves existence
+and uniqueness of the lift. This argument also proves
+independence of resolution, symmetry and compatibility with
+projection to each component. For disjoint groups one applies
+it on the summands of \cite[\S3]{prim} indexed by
+the distribution of each block. The identification with the
+tensor product on disjoint groups uses the cotangent pushout
+above.
+
+The mapping argument applies to comparisons on larger systems
+of parameters or their restrictions when the target and the
+incidence still satisfy the bounds. On the retained open the
+maps commute with base change, and the absolute algebras do so
+by extension of scalars. Thus the maps compare coherently by
+the filtered systems of \cite[Proposition~4.1]{prim}.
+Specialize to zero. This constructs the arrows also on a
+smooth base without independent parameters, compatibly with
+restriction of charts, isomorphisms of the given presentations
+and change of smooth bases. Where the discarded equation is a
+unit the map to the retained divisor is the identity under
+the identification of the two curves. This follows already
+on the enlarged open where it is a unit by the same uniqueness
+test. The analogous assertion for separation follows on the
+complement of the intersection, using disjoint groups.
+
+We give the details for composition, since uniqueness on the
+specialized space would not suffice. Work with absolute algebras
+and construct the simplices for chains
+$I_0\supsetneq\cdots\supsetneq I_s$ by induction on $s$.
+Use the product on $I_s$ as a single equation and the products
+on the successive differences as separate equations. Enlarge
+all these equations independently. The construction for a
+shorter chain applies over this base, grouping adjacent
+differences by multiplication whenever a vertex is omitted.
+Indeed the construction for a chain uses only these grouped
+equations. In particular the
+face omitting the last vertex uses the already specialized
+construction, since its target can have singular total space.
+Forgetting the first vertex also requires finite
+pushforward to the symmetric powers for $I_0$.
+In the estimate for any initial vertex mapping to the final
+one, the discarded product now has several factors. At a point
+where it vanishes at least one of those independent equations
+vanishes, which gives the same strict bound. On the open of
+distinct positions avoiding these intersections the composites
+are the same restrictions. The space of maps from the first
+to the last algebra is discrete and detected on this open.
+Thus the boundary of the simplex has a unique coherent filling
+up to contractible choice. Indeed in the mapping space between
+the two endpoints one needs a path for $s=2$, and in higher
+dimensions the extension of a map from the boundary of
+$[0,1]^{s-1}$ to the mapping space in the homotopy coherent
+nerve. The same argument applies to the
+underlying sequences. Hence on forgetting algebra structures
+the coherences agree with functorial pullback of derived forms,
+including the homotopies. Empty targets and repeated vertices
+use the augmentation and identities.
+
+At each induction step all faces were constructed functorially
+on smooth bases before adding the new simplex. Comparison on
+larger parameter systems is therefore relative to the given
+boundary and again takes place in the discrete spaces at the
+last vertex. Specialization gives the required simplices with
+their prescribed faces and base change comparisons. This
+argument also works after restriction of supports, so descends
+on the same affine covers and action groupoids as in
+\cite[\S15]{prim}.
+
+For a separated \'etale map of surfaces restrict to the
+allowed open of the theorem. The Hilbert and ordered-support
+squares of \cite[\S\S2 and 13]{prim}
+are cartesian there for each retained product, subdivision
+and separated target. For ordered cycles this is
+\cite[Props.~3.3.6, 3.3.15, 4.1.5(iv) and 4.2.4]{rydh}.
+For Hilbert schemes one uses the decomposition by idempotents
+and formal \'etaleness as in \cite[\S2]{prim}. The parameter systems pulled back from
+below continue to span all required jets, since the completed
+local rings agree and the image positions are distinct.
+Compare to any other choice by sums. On enlarged charts
+\'etale pullback preserves absolute forms and the incidence
+bound. Agreement on $U$ identifies the arrows and the
+coherent comparisons before specialization by the preceding
+argument. This also identifies the free resolutions and their
+finite total fibres after pullback.
+
+Augmenting and shifting completes
+the proof of Theorem~\ref{thm:restriction}.
+
+\subsection{A filtration for separation into two components}
+For $k\ge1$ let
+\begin{equation}\label{eq:component-cube}
+ \mathcal K(Y_1,\ldots,Y_k)=
+       \operatorname{tfib}_{I\subseteq[k]} Q(\cC(Y_I)).
+\end{equation}
+Here $Q$ is applied to the positive part. The total fibre is the
+iterated fibre in all the directions, with arrows deleting an
+index. In a complex representing a strict diagram a term for
+$I$ occurs in cubical degree $k-|I|$, with alternating signs
+for the deletions. We use $Q$ in length one as well.
+Thus $\mathcal K$ for one divisor is its full sequence of
+indecomposables.
+
+\begin{theorem}\label{thm:component-tower}
+The term of $\mathcal K(Y_1,\ldots,Y_k)$ in bidegree $(n,r)$ is
+bounded coherent with support on
+$\delta_n(\bigcap_i Y_i)$. For two components put
+\[
+ \mathcal A=\cC(A+B),\qquad
+ \mathcal B=\cC(A)\star\cC(B),\qquad
+ \mathcal R=\mathbf1\otimes^{\LL}_{\mathcal A}\mathcal B
+\]
+using \eqref{eq:separation}. Then $Q(\mathcal R)\simeq
+\mathcal K(A,B)[1]$ and the positive part $\mathcal R^+$
+is supported on cycles lying entirely in $A\cap B$.
+There is a finite iterated filtration of $\mathcal A_n$, in
+each exterior degree, with terms
+\begin{equation}\label{eq:relative-pieces}
+       \mathcal B_h\star
+         \left((\mathcal R^+[-1])^{\star s}\right)_{n-h},
+       \qquad 0\le h\le n,\quad 0\le s\le n-h .
+\end{equation}
+In particular
+\begin{equation}\label{eq:relative-sym}
+        [\mathcal A]=[\mathcal B]\star[\Sym_\star\mathcal K(A,B)]
+\end{equation}
+in integral coherent theory. These constructions commute with
+derived change of smooth bases.
+\end{theorem}
+
+\begin{proof}
+For $n>1$ all vertices in \eqref{eq:component-cube} are supported
+on the small diagonal by \cite[Theorem~15.1]{prim}. In any
+length, away from a chosen component the restrictions deleting
+it are equivalences on configurations in that open. Taking their
+fibres first proves the support assertion. The complexes are
+bounded by finiteness of the cube and \cite[Theorem~5.2]{prim}.
+
+The tensor product of commutative algebras is their coproduct,
+computed over a third algebra by the two-sided bar construction.
+One can see this by first forming the simplicial coproduct
+resolution of a pushout. Its terms are ordinary coproducts,
+given by convolution since two maps into a commutative algebra
+extend by multiplication. Realization is computed on the
+underlying objects, by the same compatibility with convolution
+powers as in \cite[\S5]{prim}. It gives the derived
+relative tensor product. By the adjunction proved there, $Q$
+preserves these colimits. Thus $Q(\mathcal B)$ is the sum of
+the two component sequences, with projections induced by
+augmentation. The map into this sum is precisely the pair of
+restrictions by Theorem~\ref{thm:restriction}. Consequently
+$Q(\mathcal R)$ is the cofibre of this map. Applying the
+filtration of \cite[\S5]{prim} to $\mathcal R^+$
+proves its support assertion. Applying the filtration to
+$\mathcal A,\mathcal B$ and filtering symmetric powers of the
+triangle for $\mathcal K(A,B)$ gives \eqref{eq:relative-sym}.
+
+For the actual filtration write $J=\operatorname{fib}(\Phi)$
+in $\mathcal A$-modules. In this paragraph relative tensors
+are derived. Use the tower
+\[
+ \cdots\longrightarrow J^{\otimes_{\mathcal A}2}
+               \longrightarrow J\longrightarrow\mathcal A
+\]
+given by applying $J\to\mathcal A$ in the first position.
+A term with $s$ factors vanishes in lengths below $s$ by
+positivity. Its quotient by the next term is
+$\mathcal B\otimes_{\mathcal A}J^{\otimes_{\mathcal A}s}$,
+where the zeroth power is $\mathcal A$. Filter the two-sided
+bar for this last expression by requiring length at least $h$
+in the leftmost $\mathcal B$. The first face only increases
+that length, and on the graded term the action is therefore
+through the augmentation. This gives
+\[
+ \mathcal B_h\star
+       (\mathbf1\otimes_{\mathcal A}J^{\otimes_{\mathcal A}s})
+ \simeq\mathcal B_h\star
+       (\mathbf1\otimes_{\mathcal A}J)^{\star s}.
+\]
+Extension of scalars takes $J$ to the fibre of the split
+unit $\mathbf1\to\mathcal R$, that is, $\mathcal R^+[-1]$.
+This proves \eqref{eq:relative-pieces}. In every normalized
+two-sided bar each internal position has positive length,
+so the constructions are finite in each bidegree and preserve
+bounded coherence and base change.
+\end{proof}
+
+The powers in \eqref{eq:relative-pieces} are ordered. The tower
+uses the attaching maps given by restriction, module action and
+augmentation. It gives no splitting into its successive quotients.
+For more components the identities of classes can also be
+written
+\[
+ [\cC(Y)]=\mathop{\raisebox{-.2ex}{\Large$\star$}}_{\emptyset\ne I\subseteq[k]}
+                  [\Sym_\star\mathcal K((Y_i)_{i\in I})].
+\]
+Indeed the alternating sum defining each total fibre in the
+group of classes inverts summation over subsets. Apply the
+symmetric algebra identity of \cite[\S5]{prim}.
+For instance, when three components have a common point, the
+contribution of all three is the fibre left after accounting
+for all the single and pair restrictions and their compatibilities.

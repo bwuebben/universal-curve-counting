@@ -1,0 +1,149 @@
+\section{The class at a common intersection}\label{sec:component-class}
+
+The cube separates a contribution on the intersection of any
+number of components. In particular it distinguishes a meeting
+of three components from the sum of three pairwise crossings.
+We compute its class with this support, including excess
+intersections.
+
+Let $V=\Omega^1_{M/T}$, $c=\det V$, and let $a,b$ denote its
+two roots. Write $u_i=\OO_M(-Y_i)$, $u_I=\prod_{i\in I}u_i$,
+$D=\bigcap_i Y_i$ and $J_e=(1-e)(1-e/a)(1-e/b)$. Use the
+\emph{full} density of the plane indecomposables
+\begin{align}
+ N_{n,r}(e)
+   &=J_e U_{n,r}(V,e)
+       +\mathbf1_{n=1}[\kappa^r](1-e)(1-\kappa c/e),
+                                  \label{eq:whole-density}\\
+ W_{n,r}(u_1,\ldots,u_k)
+   &=\frac{\displaystyle\sum_{I\subseteq[k]}
+                    (-1)^{k-|I|}N_{n,r}(u_I)}
+           {\displaystyle\prod_{i=1}^k(1-u_i)} .
+                                  \label{eq:whole-difference}
+\end{align}
+Compute the quotient before substitution. It is an integral
+Laurent polynomial symmetric in $a,b$ and in the $u_i$,
+since the numerator vanishes at each $u_i=1$.
+The empty term is zero. Write $Z_D$ for the Koszul complex
+on $M$ of the $k$ defining sections, with last term $\OO_M$
+in degree zero.
+
+\begin{theorem}\label{thm:whole-difference}
+With the hypotheses of Theorem~\ref{thm:restriction}, one has
+\begin{equation}\label{eq:common-intersection}
+ [\mathcal K_{n,r}(Y_1,\ldots,Y_k)]_D
+       =W_{n,r}(u_1,\ldots,u_k)|_D\,[Z_D]_D
+                  \qquad\text{in }G_0^G(D)
+\end{equation}
+for every $n\ge1$, $r\ge0$. In particular for a regular
+intersection $[Z_D]_D=[\OO_D]$.
+For positive $n,r$ the classes satisfy
+\[
+ c^n[\mathcal K_{n,r}]_D=c^r[\mathcal K_{r,n}]_D .
+\]
+\end{theorem}
+
+\begin{proof}
+Take first $k$ independent plane polynomials of degree at most
+$l'$ with $l'\ge3n$, each punctured at the zero polynomial.
+Use $\mathrm{GL}_2\times\Gm^k$ with the separate conormal
+characters $u_i$. Over this base every subproduct is a
+relative Cartier equation. It need not have independent
+coefficients. After push to the plane symmetric power the
+Hilbert class for $I$ is nevertheless $A_n(u_I,\kappa)$ of
+\cite[\S7]{prim}, by the tautological Koszul resolution
+and the relative conormal presentation. Therefore
+\cite[(24)]{prim} and \cite[(23)]{prim}
+give the push of the full indecomposables to the representation
+$W_n$ of \cite[Lemma~7.1]{prim} as $C_nN_{n,r}(u_I)$.
+Indeed the triangular identity computes the classes from
+the Hilbert classes alone, and the smooth reference pushes
+by the same centred diagonal. Taking the alternating sum
+computes the ambient image of the left side of
+\eqref{eq:common-intersection}.
+
+For the supported assertion put
+\[
+ E_i^+=\prod_{1\le s+t\le l'}(1-u_i a^{-s}b^{-t}),
+ \qquad R_0=\ZZ[a^{\pm1},b^{\pm1}]^{\mathfrak S_2},
+ \qquad R'=R_0[u_1^{\pm1},\ldots,u_k^{\pm1}] .
+\]
+The marked intersection is the plane of centroids with the
+$k$ constant coefficients eliminated by evaluation, all other
+coefficients free except that each remaining list must be
+nonzero. As in \cite[Lemma~7.1]{prim}, the direct image is
+\[
+ \frac{R'}{(E_i^+:1\le i\le k)}
+ \ \xrightarrow{\ C_n\prod_i(1-u_i)\ }\
+ \frac{R'}{((1-u_i)E_i^+:1\le i\le k)} .
+\]
+The quotient descriptions follow by applying localization
+successively to the separate origin strata. The map is
+injective. Indeed in one variable multiplication by $1-u_i$
+between the corresponding quotients is injective by
+cancellation. Both modules are free over $R_0$, since the
+two polynomials have unit leading and constant coefficients.
+Tensor these injections one factor at a time over $R_0$.
+Multiplication by $C_n$ is injective on the resulting free
+module. The evaluation equations form a regular sequence.
+This proves \eqref{eq:common-intersection} for the polynomial
+family.
+
+Use now the smooth affine torsor $p:P\to M$ and the graph
+neighbourhood with coordinates $\xi$ of
+\cite[\S15]{prim}, identifying all the equation lines
+with the pullbacks of their restrictions to the graph.
+Put $A=P\times_M D$. The cut by the centroid of the pulled
+back total fibre computes the pullback of its class to $A$.
+Indeed the two graph equations still resolve the graph after
+tensoring with a sheaf from $D$, by flatness of $p$, exactly
+as for the singular scheme there. The support is on the single
+marked position by Theorem~\ref{thm:component-tower}.
+
+Choose $l'$ sufficiently large so that on $A$ each Taylor
+polynomial has a nonzero term of positive degree, using the
+fibre Cartier condition. Shrink about $A$. In
+\cite[(53)]{prim} use $k$ separate polynomials $h_i$ with
+nonzero positive-degree parts, replacing each local equation
+$f_i$ by
+\[
+            h_i(\xi)+t(f_i-(f_i)_{\le l'}(\xi)).
+\]
+Keep the allowed supports and the relative Cartier locus of
+all the factors. All the constructions including restriction
+commute with specialization by Theorem~\ref{thm:restriction}.
+After the centroid cut the support is given by $h_i(0)=0$
+for all $i$, independently of $t$. The two slices have the
+same supported class by homotopy invariance and the slice
+calculation of \cite[\S13]{prim}. At zero, passage
+to the frame bundle of $V$ and the $k$ lines gives the
+polynomial calculation just made, using \'etale compatibility
+in Theorem~\ref{thm:restriction}. The marked position has
+two free coordinates before the cut, since the constant
+coefficients are eliminated. Hence the cut gives the class
+$W_{n,r}$ times the structure sheaf of the indicated linear
+locus.
+
+At one, restrict to $h_i=(f_i)_{\le l'}$. The regular Koszul
+resolution by the constant coefficients pulls back to the
+Koszul complex of the values $f_i(p)$, even if their common
+vanishing has smaller codimension. As in
+\cite[\S15]{prim}, the resolution of the graph of
+this specialization gives the same calculation with support,
+by the projection formula and d\'evissage. This proves the
+assertion after pullback to $A$, which is injective by
+\cite[(52)]{prim}. Finally \cite[(27)]{prim} applies to
+every summand of \eqref{eq:whole-difference} for positive
+indices, since the extra term then occurs only for $n=r=1$.
+\end{proof}
+
+Symmetry in the characters $u_i$ does not give the class
+for a group permuting the components. For the interchange of
+two axes the fibre in bidegree $(1,0)$ is the shifted
+difference of branch values, of class $-\epsilon$ in the
+notation of \cite[\S14]{prim}. The labelled
+formula alone gives $-1$.
+
+For two factors meeting regularly, $n=1$ gives
+\eqref{eq:cross-character} with the shifts of
+\eqref{eq:hilbert-complex}.

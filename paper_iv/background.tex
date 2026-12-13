@@ -1,0 +1,147 @@
+\section{Derived forms on Hilbert schemes of points}\label{sec:background}
+
+We recall the inputs from \cite{prim}. Section~\ref{sec:glue-cone}
+only uses cotangent complexes. The construction on all symmetric
+powers begins in Section~\ref{sec:restriction}.
+
+\subsection{Conventions and the multiplication theorem}
+Let $M/T$ be a smooth relative surface with $T$ smooth over $\CC$.
+A complex reductive group $G$ may act, with $M,T$ both
+$G$-quasi-projective. For an invariant section of a linearized
+line defining a relative effective Cartier divisor $Y$ write
+\[
+     \nu_n\colon \mathsf H_n(Y)=Y^{[n]}_T\longrightarrow X_n=Y^{(n)}_T
+\]
+for the cycle map. It is proper even for a nonproper $Y$.
+The empty cycle gives $X_0=T$. We use cochain degrees and set
+\begin{equation}\label{eq:hilbert-complex}
+  \cC_{n,r}(Y)=\RR\nu_{n*}(\LL\Lambda^r L_{\mathsf H_n(Y)/T})[r].
+\end{equation}
+For sequences of complexes on the $X_n$, convolution $\star$ adds
+lengths and exterior degrees. Its operation on a pair of terms
+is derived exterior product over $T$ followed by finite direct
+image under addition of cycles. For spaces of maps, realizations
+and limits we use the derived $\infty$-categories of quasi-coherent
+complexes. All finite terms in the assertions about $\cC$ are
+bounded coherent.
+
+By \cite[Theorem~15.1 and its proof]{prim} the displayed sequence
+is an augmented commutative algebra for convolution. It factors
+over disjoint groups of points and commutes with derived change of
+smooth bases. On distinct points the product is the sum over
+subdivisions of the wedge products of forms. The construction uses
+the given presentation on $M$, including when $Y$ is nonreduced.
+In particular we do not assume functoriality in arbitrary maps of
+curves. By an open of allowed supports we mean cycles all of whose
+positions belong to a specified open of the curve. For an \'etale
+chart we also require distinct positions to have distinct images.
+
+Here is the part of the proof used for comparisons. Fix bounds on
+length and exterior degree. On affine neighbourhoods of the support
+enlarge the equation by independent parameters spanning simultaneous
+ambient jets. This gives smooth total Hilbert schemes over a smooth
+parameter space $B$, where smoothness of the total spaces is over
+$\CC$. Use the absolute exterior algebras
+$D_W=\bigoplus_r\Omega_W^r$ on smooth schemes $W$, with zero
+differential and the sign $(-1)^{ij+rs}$ on bidegrees
+$(i,r),(j,s)$ of cochain and exterior degrees. Before taking
+relative forms use derived convolution over $D_B$. For a
+subdivision $\lambda$ write $H_\lambda$ for the product of the
+corresponding Hilbert schemes over $B$, with map $p_\lambda$
+to the symmetric power by addition.
+
+Two features of this construction are used below.
+First, extend the sums by tracing absolute forms from resolutions
+of the closures of the subdivision graphs. The trace for a proper
+map of smooth spaces of equal dimension is the dual, under wedge
+pairing and proper duality, of pullback in complementary degree.
+Second, the incidence of $H_\lambda$ with the target Hilbert
+scheme over the repeated cycles has dimension strictly less than
+$\dim B+n$. For the operations on absolute forms the mapping
+spaces are consequently discrete and restriction to distinct
+cycles detects maps \cite[Lemma~3.1 and Corollary~3.2]{prim}.
+The estimate is used for the target of the map. Section~\ref{sec:restriction}
+will allow singular source spaces.
+
+Compare two enlargements by adjoining their parameters together.
+The comparisons are made before specialization, by extending
+scalars in the algebras of base forms. Pull back along the zero
+sections and augment the algebra of base forms to functions.
+The shift by exterior degree in \eqref{eq:hilbert-complex} then
+gives the ordinary cochain symmetry. This order of operations
+lets one specialize the comparison homotopies together with
+the maps.
+
+\subsection{Removing products}
+For a positive-length sequence $W$ let
+$\mathbb F W=\bigoplus_{l\ge1}(W^{\star l})_{\mathfrak S_l}$
+be the free nonunital commutative algebra. Coinvariants over
+$\CC$ are exact. For an augmented algebra with positive part
+$I$ use the derived indecomposables
+\[
+                  Q=\big|B_\bullet({\rm Id},\mathbb F,I)\big|.
+\]
+In simplicial degree $s$ this is $\mathbb F^s I$. The faces use
+projection to linear terms, substitution and the multiplication
+of $I$, respectively. The degeneracies insert units of the monad.
+A normalized term of degree $s$ requires at least $s+1$ inputs.
+Thus the realization is finite in each length. It is left adjoint
+to giving a positive sequence zero multiplication.
+Filtering the free resolution by the number of outer factors gives
+a multiplicative filtration with graded terms $\Sym_\star^l Q$
+\cite[Theorem~5.2]{prim}. In particular $Q_1=\cC_1$, with no
+subtraction of smooth terms. For $n>1$, $Q_n$ is supported on
+$\delta_n(\Sigma)$, where $\delta_n$ is the small diagonal
+and $\Sigma$ the relative singular scheme of $Y$.
+
+Let $E=\OO_M(-Y)$, $V=\Omega^1_{M/T}$, $c=\det V$ and
+$\omega=cE^{-1}|_Y$. Define
+\begin{equation}\label{eq:jacobian}
+ \cJ_{Y/T}=\operatorname{cofib}(L_{Y/T}\longrightarrow\omega)
+                   \otimes\omega^{-1}.
+\end{equation}
+The map is the fundamental class, given in a frame by wedging
+with the derivative of the equation. Thus $\cJ$ is the derivative
+Koszul complex in degrees $-2,-1,0$. In exterior degree one and
+length $n\ge2$ the formula on the universal plane family is
+$\delta_{n*}(\cJ\otimes\omega^{2-n})$
+\cite[\S10]{prim}. We shall extend this identification to
+the given surface presentations and their restriction maps.
+
+\subsection{The input for classes with support}
+We write $[K]_D$ for the class on $D$ of a bounded coherent
+complex supported on a closed subscheme $D$, also when the
+embedding includes a small diagonal. Filter the cohomology
+sheaves by powers of the ideal and take alternating sums of
+the successive quotients. This is d\'evissage in $G_0^G(D)$.
+Integrality refers to the Grothendieck group without rationalizing.
+
+We specify the Laurent polynomials needed in
+Section~\ref{sec:component-class}. For the plane $S$ let $a,b$
+be the coordinate characters, $c=ab$, $e$ the conormal character,
+and $\mathcal V$ the tautological algebra on $S^{[n]}$. Write
+$\lambda_t$ for the total exterior power and $A_n(e,\kappa)$
+for the push to $S^{(n)}$ of
+\[
+   \lambda_{-1}(e\mathcal V^\vee)
+   \frac{\lambda_{-\kappa}(\Omega^1_{S^{[n]}})}
+        {\lambda_{-\kappa}(e\mathcal V^\vee)} .
+\]
+Expand in $\kappa$. Take $Z$ to be the generating series in $q$
+of the Hilbert characters of $A_n$, starting with $1$.
+Define $\operatorname{PLog}$ as the inverse of
+$F\mapsto\exp(\sum_{j\ge1}\psi^j(F)/j)$, with $\psi^j$ raising
+all characters and grading variables to their $j$th powers.
+Then \cite[Theorem~7.2 and Proposition~8.1]{prim} gives
+\[
+ (1-a)(1-b)\operatorname{PLog}Z
+   =q(1-e)(1-\kappa c/e)
+     +(1-e)(1-e/a)(1-e/b)\sum_{n\ge1,r\ge0}q^n\kappa^r U_{n,r}
+\]
+with integral Laurent coefficients $U_{n,r}$ symmetric in $a,b$
+and $c^n U_{n,r}=c^r U_{r,n}$ for positive indices. On a surface
+we substitute the roots of $V$ and the class of $E$. The factor
+$C_n=\prod_{2\le i+j\le n}(1-a^i b^j)$, $i,j\ge0$, is the
+conormal Euler class of the plane of centroids in the ambient
+representation of centred moments through degree $n$. It occurs
+when we push a class off the diagonal.

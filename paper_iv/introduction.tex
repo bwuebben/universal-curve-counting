@@ -1,0 +1,192 @@
+\section{Introduction}
+
+Consider the three branches
+\[
+        y=\zeta x^3,\qquad y=\zeta^2 x^3,\qquad
+        y=x^3+\lambda x^4
+\]
+at the origin, where $\zeta$ is a primitive cube root of unity.
+Each branch is a copy of the $x$-line. The ring of any pair,
+viewed on its normalization, consists of the pairs of series
+congruent modulo $x^3$. Indeed the difference of the two heights
+generates the ideal $(x^3)$, and linear interpolation gives every
+such pair. The maps to the individual branch rings are the
+projections. Thus the entire diagram of proper subcurves over
+the line is independent of $\lambda$. Yet the Tjurina number
+of the triple is $16$ at $\lambda=0$ and $15$ at $\lambda=1$.
+
+We ask what part of the geometry of the whole curve is missing
+from this diagram. We will recover the analytic type of the
+singularity from a sequence of modules on its symmetric powers.
+Already the second module distinguishes the two triples, although
+it has dimension $14$ in both cases.
+
+\subsection{Restriction and the contribution of all the branches}
+Let $Y$ be the sum of $k$ labelled effective Cartier divisors
+$Y_i$ on a smooth complex surface, and put $Y_I=\sum_{i\in I}Y_i$.
+We also work in families. In length $n$ and exterior degree $r$,
+take the derived exterior power of the cotangent complex of
+the Hilbert scheme of $n$ points on $Y_I$, shift by $[r]$ and
+push to the symmetric power by the cycle map. These complexes
+form an algebra $\cC(Y_I)$ under subdivision of cycles
+\cite{prim}. We recall the construction in
+Section~\ref{sec:background}.
+
+The first problem is functoriality. Pulling forms back to the Hilbert
+scheme of a subcurve gives a map of complexes. Multiplication, however,
+involves extending a sum over subdivisions across collisions.
+Theorem~\ref{thm:restriction} shows that the pullbacks are compatible
+with this extension, including the homotopies for arbitrary chains
+of inclusions. There is also a comparison with the disjoint union
+of two components, even though the rational map separating them
+can be indeterminate in both directions.
+
+Write $Q_I$ for the derived indecomposables of $\cC(Y_I)$, the
+derived quotient of its positive part by products. Push the diagram
+to the symmetric powers of $Y$. Define the \emph{interaction}
+$\mathcal K$ of the labelled divisors to be the fibre of
+\[
+             Q_{[k]}\longrightarrow
+                     \lim_{I\subsetneq[k]} Q_I ,
+\]
+where the limit is derived. This is the total fibre of the cube
+of restrictions. It is supported on cycles concentrated at a single
+point common to all the divisors. For a further list $\mathcal Y$
+there is a natural triangle
+\[
+ \mathcal K(A,B,\mathcal Y)\longrightarrow
+ \mathcal K(A+B,\mathcal Y)\longrightarrow
+ \mathcal K(A,\mathcal Y)\oplus\mathcal K(B,\mathcal Y).
+\]
+Thus successive groupings use the maps of a single cube.
+Theorem~\ref{thm:component-tower} gives a filtration for separation
+into two groups, and Theorem~\ref{thm:whole-difference} computes
+the integral coherent class of each interaction on the common
+intersection. The formula includes excess intersections.
+
+\subsection{The algebra which recovers the singularity}
+For a reduced plane germ $F=\prod_{i=1}^k g_i$ with $k\ge2$,
+all factors passing through the origin, set
+\[
+       A_F=\CC[[x,y]]/(F,F_x,F_y),\qquad
+       H_n=\cH^{-1}(\mathcal K_{n,1})_{n\cdot 0}.
+\]
+The module structure is over the local ring of the symmetric power.
+For analytic germs we use the completed diagram of exterior
+powers described in Section~\ref{sec:recovery}.
+Theorem~\ref{thm:recover-algebra} gives
+\[
+                 \operatorname{End}(H_n)
+                   \simeq A_F/(g_1^{n+1},\ldots,g_k^{n+1}).
+\]
+In particular the algebra eventually determines the unlabelled
+analytic germ by the theorem of Mather and Yau \cite{my}.
+The exponent comes from two different maps. On the first term
+of the exterior complex the restriction deleting $g_i$ has factor
+$g_i^n$. Resolving the divisor itself supplies the remaining factor.
+
+The essential geometric step is Theorem~\ref{thm:restriction-edge}.
+It identifies the whole diagram in bidegree $(n,1)$ with a diagram
+of derived exterior powers of order $n$ on the curves, up to a
+shift, a determinant twist and direct image by the small diagonal.
+An identification of the individual terms would leave the total
+fibre undetermined.
+
+For the opening example, put $z=y-\lambda x^4/3$. At $n=2$ the
+formula becomes
+\[
+              \CC[x,z]/(x^8,x^6z,z^2-\lambda x^7/3)
+\]
+by \eqref{eq:truncated-milnor}. Both rings have basis
+$1,x,\ldots,x^7,z,xz,\ldots,x^5z$. Only the first, for
+$\lambda=0$, has a square-zero element with nonzero linear part.
+Indeed such an element $A(x)+B(x)z$ has linear part proportional
+to $z$ by the quadratic relation. Then $B$ is a unit and the
+coefficient of $z$ in the square forces $x^6\mid A$. For
+$\lambda=1$ the term $B^2 x^7/3$ cannot cancel.
+
+\subsection{Indistinguishable proper subcurves}
+For each $k\ge3$ we move one of the branches of $y^k=x^{mk}$
+by adding $s^b x^{m(k-1)-1-d}$ to its height, where $b,d\ge1$
+and $m\ge d+2$. We compare with the constant family over the
+$s$-line. Theorem~\ref{thm:irreducible} identifies all proper
+subunions over a common neighbourhood of the zero section in the
+$(x,s)$-plane and proves equivalence of
+their full diagrams of algebras of derived forms. We retain
+the labels and inclusions. We forget the simultaneous embeddings
+in the plane, which of course would specify the product.
+The two full interactions have zero class with support in every
+bidegree, without equivariance.
+
+The following lengths are sharp on comparing the central and a
+nonzero fibre. Put $\mu=(mk-1)(k-1)$.
+\begin{center}
+\begin{tabular}{cl}
+\toprule
+Length & First occurrence\\
+\midrule
+$2k-4$ & The two endomorphism algebras are nonisomorphic.\\
+$2k-3$ & The dimensions of $H_n$ differ, giving $\mu$ and $\mu-d$.\\
+$2k-2$ & The exterior-power diagram splits as a sum over vertices.\\
+\bottomrule
+\end{tabular}
+\end{center}
+See Theorem~\ref{thm:early-end}, Proposition~\ref{prop:exact-onset}
+and Corollary~\ref{cor:local-sharp} with the calculation following
+Proposition~\ref{prop:gap}. In the second row the dimension
+after derived restriction of the moving interaction modulo $s^a$
+is $(\mu-d)a+d\min(a,b)$. The third row concerns the diagram of derived exterior powers
+on each fixed germ before diagonal pushforward. It becomes a direct
+sum of diagrams supported at the individual vertices. It says nothing about
+splitting the cohomology of a vertex or the filtration by products.
+
+Section~\ref{sec:successive} constructs maps between successive
+lengths after a line twist and identifies the limit by local
+cohomology. Section~\ref{sec:colliding-lines} treats a different
+collision, in a family of affine lines. There the module structure
+of a single cohomology sheaf on the total space determines the
+configuration of directions up to projectivity.
+
+\subsection{Related work}
+The use of a total fibre is familiar from cross-effects, for example
+\cite[\S3]{goodwillie}. Here the sum of intersecting divisors
+replaces a coproduct. The issue is to realize the cube by
+restriction of these algebras and calculate its fibre. Migliorini,
+Shende and Viviani \cite[Theorem~1.10 and Corollary~1.11]{msv}
+express Hilbert scheme cohomology in terms of compactified Jacobians
+of subcurves and perverse filtrations. Kivinen
+\cite[Theorem~1.1]{kivinen} constructs operators on rational Borel--Moore
+homology of Hilbert schemes of reducible curves. We work with coherent complexes
+on symmetric powers and retain their local module structure.
+
+Joint invariants of branches occur already in the formulas of
+Bayer, Ni\~no de Guzm\'an, Hefez and Hernandes \cite{bghh} for the Tjurina
+number and in the refinements of Hefez and Hernandes
+\cite[Theorems~3.4 and 4.3]{hefez}. For analytic normal forms
+of multigerms see Hernandes and Hernandes
+\cite[Theorem~5.10]{hh}.
+
+In particular the numerical drop for three branches has a close
+precedent. De Carvalho, Fern\'andez-S\'anchez and Hernandes
+\cite[\S4.3, case $r=3$, 2(b)]{cfh} compute the Tjurina number of
+\[
+                y(y-x^m)(y+x^m-a x^h),\qquad m<h<2m-1 .
+\]
+Their values $6m-2$ at zero and $4m+h-1$ for $a\ne0$ give
+arbitrary drops. The pair rings over the line in that example
+are constant by the interpolation at the start of this paper.
+For an example with singular branches and equal pairwise contact
+see Almir\'on and Hernandes \cite[Example~4.4]{ah}.
+
+Here we retain the diagram of algebras and its restriction maps
+for arbitrarily many branches. Even when a change of plane
+coordinates realizes each proper identification, different
+subunions can require different changes. Section~\ref{sec:irreducible}
+compares tuples of such lifts on enlarged families before
+specialization.
+The first length in our comparison concerns the endomorphism
+algebra of $H_n$ in exterior degree one. Indeed the same distinction
+can be seen in length one if exterior degree $2k-4$ is allowed,
+by \eqref{eq:tfib-swap} and the diagonal quotient of local rings.
+Here $H_n$ comes from cohomological degree $1-2n$ on the curve,
+up to a line twist.

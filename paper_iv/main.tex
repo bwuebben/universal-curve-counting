@@ -1,0 +1,90 @@
+\pdfoutput=1
+\documentclass[11pt]{amsart}
+
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[margin=1.2in]{geometry}
+\usepackage{booktabs}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\hypersetup{pdfauthor={Bernd Johannes Wuebben},
+  pdftitle={What the proper subcurves of a plane curve do not determine}}
+\setlength{\emergencystretch}{2em}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{question}[theorem]{Question}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\CC}{\mathbb C}
+\newcommand{\QQ}{\mathbb Q}
+\newcommand{\ZZ}{\mathbb Z}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\AAff}{\mathbb A}
+\newcommand{\LL}{\mathbf L}
+\newcommand{\RR}{\mathbf R}
+\newcommand{\Gm}{\mathbb G_m}
+\newcommand{\Sym}{\operatorname{Sym}}
+\newcommand{\Hilb}{\operatorname{Hilb}}
+\newcommand{\Hom}{\operatorname{Hom}}
+\newcommand{\Ext}{\operatorname{Ext}}
+\newcommand{\cH}{\mathcal H}
+\newcommand{\cC}{\mathcal C}
+\newcommand{\cP}{\mathcal P}
+\newcommand{\cJ}{\mathcal J}
+\newcommand{\vir}{\mathrm{vir}}
+
+\title[Subcurves and Hilbert schemes]{What the proper subcurves of a plane curve\\
+do not determine}
+\author{Bernd Johannes Wuebben}
+\subjclass[2020]{14H20 (primary); 14B05, 14C05, 14F08 (secondary)}
+\keywords{Plane curve singularities, Hilbert schemes of points, Tjurina algebra,
+restriction of differential forms, derived indecomposables}
+\date{December 12, 2026\newline This version: December 13, 2026}
+
+\begin{document}
+\begin{abstract}
+For every $k\ge3$ we construct deformations of $k$ smooth complex
+plane branches with any prescribed positive drop in Tjurina number.
+Near the zero section the diagram of proper subunions is independent
+of the parameter up to isomorphism, including all inclusions and
+finite projections to the germ of the line. The corresponding
+diagram of algebras of derived forms pushed forward by the
+Hilbert--Chow maps is independent of the parameter up to equivalence.
+We adjoin the full union and take the total fibre of the
+restriction cube on derived indecomposables.
+In length $n$ and exterior degree one its degree $-1$ cohomology
+at the multiple point is a module over the local ring of the
+symmetric power. For a reduced plane germ with at least two factors
+$g_i$ through the origin, the endomorphism algebra of this module
+is the Tjurina algebra modulo the powers $g_i^{n+1}$. By the
+Mather--Yau theorem it determines the unlabelled analytic germ
+for large $n$. In our examples the algebra first detects the
+deformation at length $2k-4$ and its dimension first changes at
+$2k-3$. On each fixed germ the restriction diagram of derived
+$n$th exterior powers of the cotangent complexes of the subunions
+first splits as a sum of diagrams supported at individual vertices
+at $n=2k-2$.
+\end{abstract}
+\maketitle
+\setcounter{tocdepth}{2}
+\newpage
+\tableofcontents
+\newpage
+\input{introduction}
+\input{background}
+\input{gluing_cone}
+\input{restriction}
+\input{component_class}
+\input{component_edge}
+\input{higher}
+\input{recovery}
+\input{successive}
+\input{lines}
+\input{references}
+\end{document}
