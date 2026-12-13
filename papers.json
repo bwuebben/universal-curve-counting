@@ -387,6 +387,24 @@
       "archive_url": "https://doi.org/10.5281/zenodo.25159338",
       "website_url": "https://bwuebben.github.io/papers/integral-relations-nodal-curves/",
       "version": "1.0"
+    },
+    {
+      "slug": "stable-pairs-triple-curve",
+      "title": "Stable pairs over a triple curve and an obstruction to integral splitting",
+      "author": "Bernd Johannes Wuebben",
+      "orcid": "0009-0002-4588-3284",
+      "date": "2026-12-13",
+      "revision_date": null,
+      "status": "Preprint",
+      "pdf": "paper_x/main.pdf",
+      "pages": 31,
+      "sha256": "cdcd93c71c5504e04369af84173abc8a5ea2051cb4d2e47f62ffe7fa0046343f",
+      "doi": "10.5281/zenodo.25163757",
+      "concept_doi": "10.5281/zenodo.25163757",
+      "version_doi": "10.5281/zenodo.25163758",
+      "archive_url": "https://doi.org/10.5281/zenodo.25163757",
+      "website_url": "https://bwuebben.github.io/papers/stable-pairs-triple-curve/",
+      "version": "1.0"
     }
   ]
 }
