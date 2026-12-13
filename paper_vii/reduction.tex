@@ -1,0 +1,135 @@
+\section{The two reductions}\label{sec:spaces}
+
+Let $C$ be a smooth projective connected complex curve of genus $g\geq1$.
+Put $b=g-1$, $K=K_C$, $B=\Pic^b C$, and let $L$ be the
+Poincar\'e line on $C\times B$, trivialized at $o\in C$.
+Write $M=K/L$, $c=\kappa^{-1}$, using division for tensoring
+with an inverse line. All weights on coordinates of points are
+point weights. Functions have the dual weights. Use the two
+normal planes
+\begin{equation}\label{eq:planes}
+ N_1=tL\oplus(\kappa/t)M,\qquad
+ N_2=q\OO\oplus(c/q)\OO .
+\end{equation}
+Taking the fixed loci of the $q$- and $t$-circles on the total
+space of $N_1\oplus N_2$ gives the total spaces of $N_1$ and
+$N_2$, respectively. This is a family of fivefolds with trivial
+equivariant canonical line. The residual character $\kappa$ records
+the volume weight of the first plane after removal of $K$.
+
+\subsection{The complexes and their signs}
+A stable pair $\OO\to F$ on either threefold has proper support
+for $F$, pure of dimension one, and zero-dimensional cokernel.
+Write $d>0$ for its curve degree. The direct image $E$ of $F$ on
+the curve is a vector bundle of rank $d$. Indeed projection on the
+support is proper and affine, hence finite, and purity excludes
+torsion on the curve. Fibrewise flatness gives the same description
+in families. Denote push off the curve by $\pi$, also with parameter
+spaces present. On the first side prescribe $j=\chi(F)$, on the
+second $k=\chi(F)+db$. The two sheaves need not have the same
+Euler characteristic.
+
+Use the fixed-determinant derived moduli spaces of pairs relative
+to $B$, constructed below. On them use the following lines with
+shifts, tensoring with the respective derived structure sheaves.
+Put $D_d=bd(d+1)/2$ and
+\begin{align}
+ P &= \RR\pi_*\big[E-(1-tL)\End E\big],&
+ \mathcal V &=\kappa^{j+D_d}(\det P)^{-1}[j],
+                       \label{eq:original}\\
+ &&\mathcal V' &= c^k(\det\RR\pi_* E)^{-1}
+                    \langle\det E,L/K\rangle[k].\label{eq:rotated}
+\end{align}
+In the first line take ordered determinants of the indicated
+perfect complexes. For lines $F,G$ we use
+$\langle F,G\rangle=\det\RR\pi_*((F-1)(G-1))$.
+The bundle $E$ on the derived spaces is supplied by
+Theorem~\ref{thm:matrix}. We fix this lift, including in the
+second line. In particular $\det E$ on the curve is different
+from the trivialized determinant of the pair complex on the
+threefold. We write $H^i(A[s])=H^{i+s}(A)$.
+
+These are the normalizations of \cite[(18)--(19)]{exchange}
+after a common multiplication by $\sigma^{db}$,
+$\sigma^2=\kappa$, with the two counting signs lifted to shifts.
+Indeed $\rk P=j+d^2 b$ and $db+j+\rk P=2(j+D_d)$.
+The factor $c^{db/2}$ on the second side cancels the common
+factor. Changing the lifts of the signs changes the grading
+statements below.
+
+Let $Z$ on either space be the locus where the characteristic
+polynomial of the first coordinate action is $u^d$.
+For a complex $G$, let $\RR\underline\Gamma_Z G$ be the fibre
+of restriction to the complement followed by derived direct image.
+Write $\rho$ for the projection to $B$. Our two objects are
+\begin{equation}\label{eq:indices}
+ \mathsf A_{d;j,k}=(\RR\rho_* \RR\underline\Gamma_Z\mathcal V)_{t^k},
+ \qquad
+ \mathsf B_{d;j,k}=(\RR\rho_* \RR\underline\Gamma_Z\mathcal V')_{q^j}.
+\end{equation}
+They retain the $\kappa$-action. The support is imposed before
+extraction. For example, a single affine coordinate with point
+weight $t$ contributes $\bigoplus_{r\ge1}t^r[-1]$, the negative
+Laurent powers in its function coordinate.
+
+\begin{proposition}\label{prop:expansion}
+Each coefficient in \eqref{eq:indices} is bounded coherent over
+$B$ with finitely many volume weights. Its class is the corresponding
+coefficient of the localized index in the Laurent expansion at
+zero in the indicated variable. On exterior products the support construction for the sum
+of cycles gives the derived tensor product of the supported
+expansions.
+\end{proposition}
+
+\begin{proof}
+The separate characteristic coefficients are sections on the curve.
+Embed their spaces in vector bundles $U,V$ on $B$ by allowing
+fixed poles of sufficiently large order, retaining the weights.
+The weights of $U$ are strictly positive in the variable being
+expanded and those of $V$ strictly negative. The map from the
+classical pair space to $U\oplus V$ is proper. Indeed absence
+of poles is closed by restriction to the pole divisor. Over a
+valuation ring with extending coefficients use properness of
+projective stable pairs \cite[\S1]{pttheory} on
+$\PP_C(\OO\oplus N_i)$, with the convention of lines. The two
+homogenized monic equations annihilate the extended sheaf by
+flatness and have no simultaneous zero at infinity. This argument
+works over the parameter base with a relative polarization.
+It also proves properness for the product plane.
+
+For classes work with cohomology sheaves on the truncation.
+Push to $U\oplus V$ and take support at zero in $U$. The
+complement triangle identifies this with the required supported
+push. For a free module with trivial generator the result is
+\[
+ \det U[-\rk U]\otimes\Sym U\otimes\Sym V^\vee .
+\]
+Indeed the top \v Cech module in the first variables has negative
+exponent in each of them. Its initial line transforms by the
+determinant, as follows also from the top Koszul class.
+All polynomial generators now have positive weight. Locally on the
+smooth base resolve an equivariant coherent module by finite sums
+of character twists of free modules, up to a projective summand at
+the last step. This is possible by regularity and homogeneous
+generation, taking the degree-zero part of a splitting at the last
+step. This proves bounded coherence, also for the derived structure
+sheaf by its finite truncation filtration. On classes the displayed
+answer is the expansion of the inverse exterior Euler class of
+$(U\oplus V)^\vee$. The same computation with a resolution gives
+the pullback to zero divided by this class, the localization
+formula for the push. Equivalently, localization followed by proper
+push to $U\oplus V$ gives this formula by the projection formula.
+
+For a sum of cycles, vanishing of all the first coordinates is
+equivalent to vanishing for both factors. On a derived product
+over $B$ the two lists of equations give the tensor product of
+the two \v Cech complexes. This computation commutes with push
+by relative K\"unneth, which can be checked on affine covers.
+It respects permutations and iteration. Each coefficient is a
+finite sum by the lower weight bounds above.
+\end{proof}
+
+In particular the known equality of classes
+\cite[Theorem~1.1]{exchange} applies to \eqref{eq:indices}.
+The proofs of the isomorphisms below compute the two sides
+separately.

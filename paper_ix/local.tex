@@ -1,0 +1,268 @@
+\section{The first supported degree}\label{sec:local}
+
+Let $D$ be a connected complex projective nodal curve with smooth
+irreducible components $D_i$ indexed by a set $I$. All nodes are
+between distinct components. Write $E$ for the set of nodes
+and $\delta=|E|$. We allow several nodes between the same pair.
+Take a flat projective family of curves with central member $D$
+over a small complex polydisc $B$ of dimension $\delta$. We assume
+that at each node $e$ the equation is $xy=s_e$ and the $s_e$ form
+a coordinate system on $B$. All arguments are local over $B$.
+In particular we can take a transverse slice in a larger family
+with independent node smoothings.
+
+Write $p_k:H_k\to B$ for the relative Hilbert scheme of $k$ points,
+$F_k$ for its central fibre. For $\alpha\in\NN^I$ of sum $k$ let
+$F_\alpha$ be the closure of the configurations of $\alpha_i$
+distinct smooth points on each $D_i$, away from the nodes.
+Here $\NN$ includes zero. Use classical topology and integral
+coefficients unless indicated otherwise.
+
+\subsection{Local branches}
+We recall the exact local input from Ran \cite[Theorems~1--3, (12) and
+Corollary~4(i),(iii)]{ran}. We use the equations for distinguishing principal ideals below.
+The description factors over the distinct support
+points. For a node at which the punctual ideal is $(x^p,y^q)$, $p,q\ge1$,
+the relative local model has coordinates $u_e,v_e$ and smooth variables,
+with $s_e=u_e v_e$. This includes a single reduced mark at the node. For a
+principal punctual ideal or no mark at that node, $s_e$ is a smooth
+coordinate. At several nodes the models are simultaneous products because
+the smoothing parameters are independent. Thus the central fibre has
+reduced local branches obtained by choosing one of the equations $u_e=0$,
+$v_e=0$ at each crossing. Its dimension is $k$. Each branch can be
+approached by marks off the nodes, with the two choices at one node
+differing by transfer of one mark between its ends. For instance deform the
+two pure powers to polynomials with simple roots and one common zero at the
+node, then move that last point either way. This gives precisely the
+components $F_\alpha$. The locus with positive length at some node is of
+smaller dimension, since its punctual fibre has dimension zero for length
+one and dimension one for any length at least two.
+
+For an explicit check of the equation, near $(x^p,y^q)$ use the quotient basis
+\[
+  1,x,\ldots,x^{p-1},y,\ldots,y^{q-1}.
+\]
+Write the two monic border relations as $f=xP(x)+B(y)$, $g=yQ(y)+D(x)$ with
+$P,Q$ monic of degrees $p-1,q-1$ and $\deg B\le q-1,\deg D\le p-1$. Put
+$u=[y^{q-1}]B$ and $v=[x^{p-1}]D$. Comparing $yf-ug$ and $xg-vf$ in the
+basis forces $B=uQ$, $D=vP$ and $s=uv$ since $xy=s$. Conversely these
+relations span the quotient by the indicated basis after reduction of mixed
+powers and then pure powers. For $uv\ne0$ eliminate $y$ and multiply $f$ by
+$x^{q-1}$, giving a polynomial of degree $p+q-1$ with nonzero constant.
+Thus the spanning map from a free module is generically an isomorphism and
+has zero kernel on the integral parameter chart. The principal ideals
+$(x^a+c y^b)$ with $c\ne0$ occur with $p=a,q=b+1,u=c,v=0$, where $s$ is
+smooth. This gives the same equation, also for $p=1$ or $q=1$.
+
+In particular $H_k$ is smooth of dimension $\delta+k$.
+The bound on transfer of marks in a single chart will be
+important. On the branch $v=0$ a general nonzero $u$ gives
+$q-1$ points on the $y$-branch and $p$ on the $x$-branch.
+Indeed away from the origin the two systems are $Q(y)=0$ and
+$xP(x)+uQ(0)=0$ respectively. On $u=0$ the counts are $q,p-1$.
+Thus two configurations specializing to the same scheme can
+differ at a given node by at most one mark, regardless of its
+punctual length.
+
+\subsection{The map}
+By duality with Borel--Moore homology the first possible
+nonzero group of sections with support is
+\begin{equation}\label{eq:bm}
+ H^{2\delta}_{F_k}(H_k,\ZZ)
+     =H^{\BM}_{2k}(F_k,\ZZ)=\bigoplus_{|\alpha|=k}\ZZ[F_\alpha].
+\end{equation}
+Both the dimension bound and the generators can be read off on
+the open of distinct smooth marks. Let $c_\alpha$ denote the
+class of $[F_\alpha]$ in $H^{2\delta}(F_k,\ZZ)$ after forgetting
+supports and restricting. Put $P_r=\ZZ[x_i:i\in I]_r$ in degree
+$r$, zero for $r<0$, and write $M_r=P_r^\vee$ when referring
+to the dual lattice. We identify \eqref{eq:bm} with $M_k$ by
+the basis dual to the monomials. Orient each edge and put
+\[
+ V=\prod_{e:i\to j}(x_i-x_j)=\sum_\eta v_\eta x^\eta .
+\]
+
+\begin{theorem}\label{thm:image}
+There are unique integral classes $b_\tau$, $|\tau|=k-\delta$,
+such that
+\begin{equation}\label{eq:expansion}
+   \sum_{|\alpha|=k} c_\alpha x^\alpha
+          =V(x)\sum_{|\tau|=k-\delta} b_\tau x^\tau .
+\end{equation}
+The map to ordinary cohomology factors as
+\begin{equation}\label{eq:phi}
+ M_k\xrightarrow{\;\phi=(\cdot V)^\vee\;}M_{k-\delta}
+    \xrightarrow{\ b\ }H^{2\delta}(F_k,\ZZ),
+\end{equation}
+with the first map split surjective and the second split
+injective as abelian groups. At $k=\delta$ the intersection
+matrix in $H_\delta$ is
+\begin{equation}\label{eq:form}
+   [F_\alpha]\cdot[F_\beta]=(-1)^\delta v_\alpha v_\beta .
+\end{equation}
+These assertions also hold with coefficients in any field.
+\end{theorem}
+
+The splittings asserted in \eqref{eq:phi} are pointwise.
+The distinction from splitting a complex over a stratum
+will appear in Theorem~\ref{thm:ideal}.
+
+\subsection{Relations from partial smoothings}
+Fix vertices $i,j$ with $m>0$ edges between them.
+Prescribe the counts at all other vertices. Summation over
+$\alpha$ below varies the two remaining counts with fixed sum.
+For $0\le r<m$ we claim
+\begin{equation}\label{eq:bin}
+     \sum_\alpha \binom{\alpha_i}{r} c_\alpha=0 .
+\end{equation}
+If their sum is less than $r$ there is nothing to prove.
+Keep all nodes except these $m$ fixed, varying the indicated $s_e$ in a
+polydisc $B'$ of dimension $m$. Normalize the total space of the relative
+Hilbert scheme of $r$ points on $B'$, obtaining $Y$. This normalization is
+smooth of dimension $m+r$. Indeed in the charts at nonprincipal node
+ideals, a moving node gives $uv=s_e$ and a fixed node gives $uv=0$, in
+independent variables. At a principal ideal there is a smooth projection to
+the smoothing parameter. After fixing the other parameters the local
+normalization separates the branches of the fixed crossings. This also
+proves flatness locally for each normalized branch and the fibre dimension
+bound $r$. The normalization is finite, so $Y$ is proper over $B'$. For
+$r=0$ take $Y=B'$.
+
+In the central fibre of $Y$ take the closure $Z$ of the configuration of
+$r$ distinct smooth points on component $i$. The normalization is an
+isomorphism there. Its class with supports on the central fibre has degree
+$2m$. Its ordinary cohomology class vanishes on the germ of $Y$ over zero.
+Indeed the direct limit of ordinary cohomology over the inverse images of
+shrinking neighbourhoods is the cohomology of the central fibre by proper
+base change. The latter has no degree $2m$ since $r<m$.
+
+Consider the other $k-r$ points over $B'$. On the open of all $m$
+coordinates nonzero the two components become one. The other components are
+still distinguished. To see the grouping, normalize the family along the
+persistently marked outside nodes. At the origin this separates the outside
+vertices from each other and from the pair. Over a small polydisc those
+separated parts continue, by properness and disjoint neighbourhoods of
+their compact central fibres, and smoothing the chosen edges joins exactly
+the indicated pair. The positions under consideration avoid all nodes.
+Require the same outside counts and the remaining count on the joined
+component. Require the $r$ points of $Y$ to lie on the joined
+component. Use all configurations subject to these conditions,
+with the $k$ points distinct and smooth on their respective
+components.
+Take the closure of the graph of union, in the product over $B'$ of $Y$,
+the relative $(k-r)$-point Hilbert scheme and the relative $k$-point
+Hilbert scheme. Denote this closure, with reduced fundamental cycle, by
+$W$. The graph on the specified open is smooth of pure dimension $m+k$.
+More explicitly impose the closed incidence $I_r I_{k-r}\subset I_k$ for
+the respective universal ideals and retain the reduced components meeting
+the prescribed open. There disjointness and length force union. The partial
+normalization just described separates the required distributions on the
+generic base. All projections needed below are proper over the output, even
+over a smaller polydisc.
+
+Pull the supported class of $Z$ back from $Y$ and cap with the fundamental
+cycle of $W$. This gives a degree-$2k$ Borel--Moore class on its central
+fibre. Push it to $F_k$. Its image after forgetting supports in the smooth
+total space $H_k$ is zero, since the ordinary class on $Y$ vanishes after
+shrinking. Here the projection from the partial family to $H_k$ includes
+the closed base slice. The assertion follows by naturality of cap product
+and proper pushforward for the inclusion of the central fibre. We never
+require that $W$ be smooth.
+
+Compute the pushforward on the open of $k$ distinct smooth marks. There the
+graph simply specifies a choice of $r$ of them. Every such choice with
+first group on $i$ occurs, by moving the separate marks in disjoint smooth
+discs while smoothing the $m$ nodes. The projection to $Y$ is smooth there
+and the pullback of $Z$ has multiplicity one. Thus the coefficient on
+$F_\alpha$ is exactly $\binom{\alpha_i}{r}$, and no distributions with
+incorrect outside counts occur. The complement in $F_k$ has dimension less
+than $k$, hence cannot change this top homology computation. Applying
+duality in $H_k$ and restricting to $F_k$ proves \eqref{eq:bin}.
+
+\subsection{Integral division and detection}
+
+With coefficients in the abelian group $H^{2\delta}(F_k,\mathbb Z)$
+substitute $x_i=x_j+u$ in the left side of \eqref{eq:expansion}. Relations
+\eqref{eq:bin} give zero through degree $m-1$ in $u$, including in positive
+residue characteristic. This proves divisibility by $(x_i-x_j)^m$. We can
+combine the different pairs without any hypothesis on torsion in the
+coefficient group. Modulo the difference for a new pair each previous
+difference is still a difference of two distinct variables, hence
+multiplication by its image is injective by the leading coefficient one.
+Consequently divisibility by the new difference passes to the quotient by
+the old factors, repeating after cancellation for each power. This proves
+\eqref{eq:expansion} and uniqueness. A monomial order with leading
+coefficient of $V$ equal to $\pm1$ gives a triangular unit minor for
+multiplication by $V$ on $P_t$, $t=k-\delta$, hence the asserted integral
+surjectivity in \eqref{eq:phi}.
+
+\subsection{Two extreme configurations}
+We first establish \eqref{eq:form}. At $k=\delta$ equation
+\eqref{eq:expansion} gives $c_\alpha=v_\alpha b_0$.
+Symmetry of the pairing and a coefficient equal to one up to
+sign imply that the matrix is $a(v_\alpha v_\beta)$ for an integer
+$a$. To determine $a$, order the vertices and orient all edges
+from earlier to later. This changes at most the sign of $V$.
+Let $\lambda$ count each edge at its earlier end and $\mu$ at
+its later end. These give the lexicographically first and last
+monomials, of coefficients $1$ and $(-1)^\delta$ in that order.
+
+For every initial segment of vertices, the difference between
+the numbers of marks prescribed by $\lambda$ and $\mu$ in that
+segment is exactly the number of edges leaving it. At any point
+of $F_\lambda\cap F_\mu$, normalize the local branches of the
+Hilbert scheme and choose one branch for each distribution.
+Only nodes crossing the cut can change this count, and each
+can change it by at most one. Equality forces a mark at every
+node crossing the cut. Every edge crosses some initial cut.
+There are exactly $\delta$ marks, so the intersection consists
+of the scheme with a single reduced mark at each node. It occurs
+by moving the marks independently along the two choices of ends.
+At that scheme the two prescribed branches are unique. Indeed
+every crossing has to contribute with the specified sign.
+They are opposite axes at every node in the product of the
+charts $uv=s_e$. The intersection number is one, giving
+$a=(-1)^\delta$. When $\delta=0$ the statement is the
+intersection number of a point.
+
+\subsection{Detection in higher lengths}
+For a distribution $\tau$ of $t\ge0$ extra points take disjoint smooth
+local sections through that many separate points on the specified
+components. Addition of these sections gives a map $H_\delta\to H_k$ even
+when other marks meet them, by multiplication by an invertible ideal on the
+curve. Pulling back the supported class of $F_\alpha$ gives the class of
+$F_{\alpha-\tau}$ at length $\delta$, taken as zero for negative entries.
+Indeed the computation is transverse over the central configurations
+avoiding the sections and nodes, and supported degree $2\delta$ on
+$H_\delta$ is detected on that open by top homology. Restrict to the fibre
+and evaluate on any fixed component $F_\eta$ of length $\delta$ with
+$v_\eta=\pm1$, available by the leading term. The resulting functional on
+$c_\alpha$ gives $(-1)^\delta v_\eta v_{\alpha-\tau}$ by \eqref{eq:form}.
+Apply this calculation to \eqref{eq:expansion} and cancel $V$. Up to that
+fixed sign the functional takes $b_{\tau'}$ to the Kronecker delta of
+$\tau,\tau'$. This proves \eqref{eq:phi} with an explicit integral
+retraction. All the arguments, including top homology and the tests by
+sections, work over fields.
+
+\begin{corollary}\label{cor:relations}
+The kernel of \eqref{eq:phi} is generated over $\ZZ$ by the
+relations \eqref{eq:bin}, for all edges with the indicated
+outside counts. Along a smooth stratum with independent
+smoothings its image is a local system with the permutation
+action on the $\tau$'s multiplied by the sign of the change in
+edge orientations.
+\end{corollary}
+
+\begin{proof}
+In the quotient of $M_k$ by the proposed relations use the images
+of the basis vectors in place of $c_\alpha$. The same division
+works with this coefficient group. Its quotient coefficients
+give a map from $M_{k-\delta}$ back to that quotient of $M_k$.
+Composing with $\phi$ gives the quotient map, proving the kernel
+assertion. Locally along the stratum the cycle classes are given
+by the closures of the smooth configurations over the stratum.
+Their restrictions to transverse slices have multiplicity one
+on those configurations, which detect the supported classes.
+The unit minor gives local sections for the coefficients
+$b_\tau$, and uniqueness gives the indicated transition maps.
+\end{proof}

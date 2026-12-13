@@ -1,0 +1,97 @@
+\pdfoutput=1
+\documentclass[11pt]{amsart}
+
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[margin=1.2in]{geometry}
+\usepackage{booktabs}
+
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\hypersetup{pdfauthor={Bernd Johannes Wuebben},
+  pdftitle={Interchanging length and exterior degree on Hilbert schemes of plane curves}}
+\setlength{\emergencystretch}{2em}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{question}[theorem]{Question}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\CC}{\mathbb C}
+\newcommand{\QQ}{\mathbb Q}
+\newcommand{\ZZ}{\mathbb Z}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\AAff}{\mathbb A}
+\newcommand{\LL}{\mathbf L}
+\newcommand{\RR}{\mathbf R}
+\newcommand{\Gm}{\mathbb G_m}
+\newcommand{\Sym}{\operatorname{Sym}}
+\newcommand{\Hilb}{\operatorname{Hilb}}
+\newcommand{\Hom}{\operatorname{Hom}}
+\newcommand{\Ext}{\operatorname{Ext}}
+\newcommand{\cH}{\mathcal H}
+\newcommand{\cC}{\mathcal C}
+\newcommand{\cP}{\mathcal P}
+\newcommand{\cJ}{\mathcal J}
+
+\newcommand{\Pp}{\mathbb P}
+\newcommand{\cB}{\mathcal B}
+\newcommand{\cD}{\mathcal D}
+\newcommand{\cL}{\mathcal L}
+\newcommand{\cO}{\mathcal O}
+\newcommand{\cT}{\mathcal T}
+\newcommand{\cA}{\mathcal A}
+\newcommand{\cV}{\mathcal V}
+\newcommand{\rh}{\RR\mathcal Hom}
+\newcommand{\rd}{\RR\operatorname{Hom}}
+\newcommand{\Fitt}{\operatorname{Fitt}}
+\newcommand{\fib}{\operatorname{fib}}
+\newcommand{\cofib}{\operatorname{cofib}}
+\newcommand{\sgn}{\mathrm{sgn}}
+\newcommand{\pr}{\operatorname{pr}}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\id}{\mathrm{id}}
+\newcommand{\cQ}{\mathcal Q}
+\newcommand{\cW}{\mathcal W}
+\newcommand{\cM}{\mathcal M}
+\title[Length and exterior degree on plane curves]{Interchanging length and exterior degree on Hilbert schemes of plane curves}
+\author{Bernd Johannes Wuebben}
+\subjclass[2020]{14C05 (primary); 14F08, 14B05, 14H20 (secondary)}
+\keywords{Hilbert schemes of points, plane curves, derived McKay correspondence, exterior powers, incidence ideals}
+\date{December 13, 2026}
+\begin{document}
+\begin{abstract}
+We realize an interchange of length and exterior degree on Hilbert
+schemes of plane curves by two projections of a single complex. Over
+the complete linear system of complex plane curves of degree $D>0$,
+we construct this complex from the incidence ideal of two finite
+subschemes of arbitrary lengths. Its direct image on either Hilbert
+scheme is a shifted derived exterior power of the absolute cotangent
+complex, twisted by the norm of the canonical bundle of the plane.
+The exterior degree is the other length.
+
+On pairs of symmetric powers the direct images carry a commutative
+convolution product preserved by interchange, for output lengths at
+most $D+1$. In positive bidegrees its derived indecomposables
+project, up to norms and even shifts, to those of the derived
+exterior powers of the relative cotangent complexes in opposite
+bidegrees. Except in bidegree $(1,1)$ their joint support consists
+only of pairs of cycles concentrated at the same singular point.
+This comparison specializes to individual plane curves, including
+nonreduced curves.
+\end{abstract}
+\maketitle
+
+\input{introduction}
+\input{incidence}
+\input{deformation}
+\input{maps}
+\input{product}
+\input{support}
+\input{references}
+\end{document}

@@ -1,0 +1,2 @@
+integral bar matrices, d^2, ranks, Smith factors: 17 histograms
+Bockstein and unordered blocks, p=2,3,5,7 through p^3

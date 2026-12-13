@@ -1,0 +1,95 @@
+\pdfoutput=1
+\documentclass[11pt]{amsart}
+
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[margin=1.2in]{geometry}
+\usepackage{booktabs}
+
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\hypersetup{pdfauthor={Bernd Johannes Wuebben},
+  pdftitle={Integral relations in Hilbert schemes of nodal curves and compact stable-pair spaces}}
+\setlength{\emergencystretch}{2em}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{question}[theorem]{Question}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\CC}{\mathbb C}
+\newcommand{\QQ}{\mathbb Q}
+\newcommand{\ZZ}{\mathbb Z}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\AAff}{\mathbb A}
+\newcommand{\LL}{\mathbf L}
+\newcommand{\RR}{\mathbf R}
+\newcommand{\Gm}{\mathbb G_m}
+\newcommand{\Sym}{\operatorname{Sym}}
+\newcommand{\Hilb}{\operatorname{Hilb}}
+\newcommand{\Hom}{\operatorname{Hom}}
+\newcommand{\Ext}{\operatorname{Ext}}
+\newcommand{\cH}{\mathcal H}
+\newcommand{\cC}{\mathcal C}
+\newcommand{\cP}{\mathcal P}
+\newcommand{\cJ}{\mathcal J}
+
+\newcommand{\PP}{\mathbb P}
+\newcommand{\BM}{\mathrm{BM}}
+\newcommand{\id}{\mathrm{id}}
+\newcommand{\rk}{\operatorname{rk}}
+\newcommand{\Pic}{\operatorname{Pic}}
+\newcommand{\Tot}{\operatorname{Tot}}
+\newcommand{\cF}{\mathcal F}
+\newcommand{\cL}{\mathcal L}
+\newcommand{\cK}{\mathcal K}
+\newcommand{\cD}{\mathcal D}
+\newcommand{\bD}{\mathbb D}
+\newcommand{\fS}{\mathfrak S}
+\newcommand{\NN}{\mathbb N}
+\newcommand{\cI}{\mathcal I}
+\newcommand{\cA}{\mathcal A}
+\title[Integral relations in Hilbert schemes of nodal curves]{Integral relations in Hilbert schemes of nodal curves and compact stable-pair spaces}
+\author{Bernd Johannes Wuebben}
+\subjclass[2020]{14C05 (primary); 14N35, 14F43, 14H20 (secondary)}
+\keywords{Hilbert schemes of points, nodal curves, stable pairs, integral cohomology, divided powers}
+\date{December 13, 2026}
+\begin{document}
+\begin{abstract}
+For a connected projective nodal curve over $\CC$ with smooth
+components and $\delta$ nodes, consider the relative Hilbert scheme
+of $k$ points in a transverse smoothing. The integral map from
+cohomology supported on the central fibre to ordinary fibre
+cohomology in degree $2\delta$ factors as the dual of multiplication
+by the graph polynomial followed by a split injection.
+
+We construct an elliptic Calabi--Yau threefold with quadric section.
+Consider transverse unions of $n\ge3$ unlabelled smooth irreducible
+curves of equal strictly positive bidegree on the section. For
+arbitrary $k$ take the kernel of this map on permutation-invariant
+cycles. Divide out by products of invariant cycles summed over
+ordered proper partitions of the components, requiring a kernel
+class on some block. The quotient has order $p$ for prime powers
+$n=p^a\mid k$ and vanishes otherwise. Counting identical factors
+without order leaves exactly $n=p\mid k$.
+
+On a reduced nodal open where this stratum is closed, the relative
+Hilbert scheme at length $\delta$ parametrizes stable pairs. For
+stratum inclusion $i$ and projection $\rho$, compositions
+$i_*\ZZ\to\RR\rho_*\ZZ\to i_*\ZZ$ form $(n!)^2\ZZ$, with constant
+sheaves shifted by source dimension.
+\end{abstract}
+\maketitle
+\input{introduction}
+\input{local}
+\input{compact}
+\input{descent}
+\input{relations}
+\input{collision}
+\input{references}
+\end{document}

@@ -1,0 +1,117 @@
+\section{The integral obstruction to splitting}\label{sec:descent}
+
+Let $H=H_\delta^\circ$, $\rho=\rho_\delta$. Consider the two
+objects of the integral constructible derived category on $P^\circ$
+\[
+ \cL=i_*\ZZ_Y[d],\qquad \cK=\RR\rho_*\ZZ_H[N+\delta],
+ \qquad d=N-\delta.
+\]
+The first is the constant complex on the stratum, shifted once
+after descent. Taking the exterior product of already shifted
+complexes and then descending can introduce a sign. We consider
+that case separately.
+
+\begin{theorem}\label{thm:ideal}
+The set of compositions $\cL\to\cK\to\cL$ is precisely the ideal
+\[
+                       |G_+|^2\ZZ\,\id_{\cL}.
+\]
+In particular if all $n$ components have the same positive
+bidegree it is $(n!)^2\ZZ$. After inverting $|G_+|$ the object
+$\cL$ is a direct summand. For any nontrivial sign character of
+$G$ the corresponding rank-one local system in place of $\ZZ_Y$
+has zero composition ideal, even rationally.
+\end{theorem}
+
+\begin{proof}
+Both complexes are Verdier self-dual by smoothness and proper
+pushforward. By adjunction and duality on $H$,
+\[
+    \Hom(\cL,\cK)=H_{2N}^{\BM}(\rho^{-1}Y,\ZZ).
+\]
+Indeed the source after pulling back to $H$ is the shifted
+constant sheaf on $\rho^{-1}Y$ extended by zero, and
+$N+\delta+d=2N$. The inverse image has dimension $N$.
+Its top classes have a basis of orbit sums of the $F_\alpha$.
+To see this, pull back to the connected ordering cover. For a
+given distribution the configurations of distinct smooth marks
+over the ordered stratum form an irreducible family. The rest
+has smaller dimension by Section~\ref{sec:local}. Complex
+orientations give the ordinary permutation action. Descent in
+top homology is therefore described by orbit sums, each with
+multiplicity one on its open branches.
+
+Restrict to a normal slice. The induced pairing of these maps
+with their duals is the local intersection form, up to the common
+orientation convention. Indeed a supported class is represented
+by the corresponding fundamental cycle. Its image after forgetting
+support restricts to $c_\alpha$, and evaluation on the other
+cycle is the trace of the dual composition. This computation is
+local along the smooth stratum, where one can take product
+coordinates for the smooth stratum directions. For this last calculation one may extend
+coefficients to $\QQ$ and use the costalk-to-stalk description
+of the intersection form \cite[\S3.1 and Lemma~3.4]{jmw}.
+Indeed a scalar endomorphism of $\cL$ is determined at one
+point of $Y$, and $\ZZ\to\QQ$ is injective. We have already
+identified the two integral Hom groups before this step. Thus by
+\eqref{eq:form} it suffices to compute the image of the linear
+functional $v=(v_\alpha)$ on the invariant lattice.
+
+Order the vertices in consecutive groups of like bidegree
+and orient from earlier to later. The polynomial $V$ is invariant
+under $G$, since the number of edges within an equal group at
+any pair is the even self-intersection of the bidegree.
+From $V$ remove one Vandermonde determinant in each positive
+group, obtaining
+\[
+               V=\Big(\prod_A \Delta_A\Big) W .
+\]
+The product runs over the positive groups. Both factors are
+alternating in each such group. In the coefficient of $x^\alpha$
+the stabilizer $H_\alpha$ in $G_+$ acts freely on the possible
+monomials of $\prod_A\Delta_A$, whose exponents are all distinct
+within each group. Corresponding signs of the two factors cancel.
+Thus $|H_\alpha|$ divides $v_\alpha$. Each orbit sum for $G_+$
+therefore has value divisible by $|G_+|$, and so does each
+$G$-orbit sum. For the leading monomial the coefficient is one,
+so $H_\alpha$ is trivial. Its exponents on like parallel rulings
+are equal, since there are no edges within that group. Its
+$G$-orbit is a single $G_+$-orbit, giving precisely $|G_+|$.
+All multiples of the square are obtained by scaling one of the
+two maps.
+
+For a nontrivial sign local system the same adjunction on the
+ordering cover gives vectors transforming by the sign character.
+An invariant functional with values in $\ZZ$ vanishes on these
+vectors. This proves the last assertion.
+\end{proof}
+
+For two smooth curves of type $(1,1)$ meeting in two points the
+vector is $(1,-2,1)$ in the order $(2,0),(1,1),(0,2)$. Its
+pairing is unimodular after division by the radical on a labelled
+slice. On the stratum without labels the two orbit sums have
+values $2$ and $-2$. The composition ideal is $4\ZZ$.
+In particular the failure of integral splitting over the stratum
+does not require torsion in the ordinary image at a single point.
+
+\subsection{Maps in the first supported degree}
+Let $M_k=P_k^\vee$ denote the lattice of \eqref{eq:bm} and also
+its associated local system. Dropping the dimension shifts, for
+a lattice $T$ with $G$-action, viewed as a local system on $Y$,
+there is a natural identification
+\begin{equation}\label{eq:maps}
+ \Hom(i_*T[-2\delta],\RR\rho_{k*}\ZZ)
+                    =\Hom_G(T,M_k).
+\end{equation}
+Indeed $i^!\RR\rho_{k*}\ZZ$ vanishes below degree $2\delta$
+and has $M_k$ in that degree. Locally this follows by proper
+base change with supports and duality in the smooth total space.
+Over a small open of $Y$ the inverse image has dimension $d+k$.
+Its top Borel--Moore classes are the labelled component classes
+as above. Here and below base change with closed supports follows
+by applying the open complement triangle and proper base change.
+Adjunction and truncation now give \eqref{eq:maps}.
+Taking ordinary cohomology in degree $2\delta$ after restriction
+amounts to applying \eqref{eq:phi} to the values of such a map.
+Thus a nonzero element of the kernel of this operation is a
+nonzero morphism of complexes.

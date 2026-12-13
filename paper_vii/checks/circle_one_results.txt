@@ -1,0 +1,13 @@
+Coincident marks n=0..5. All 21 exterior evaluations have full rank.
+Control at n=h=2. Replacing the determinant by the permanent gives rank 0, expected 1.
+g=1..4, e,k=0..5. Generic, simple jump, thickenings of orders 2 and 3.
+Double jump also tested for g=3,4. All differentials square to zero.
+The shifted pair agrees with its projection in 1296 comparisons.
+Checked 15876 (i,h) summands including zeros, by weight and cochain degree.
+Controls below give (cochain degree, Q-dimension).
+g=1, (e,k)=(1,0), w=0. Original [(-2, 1), (-1, 1)], rotated [(0, 1), (1, 1)] over a point, Euler 0.
+g=1, (e,k)=(1,0), w=1. Original [(-1, 1), (0, 1)], rotated [(-1, 1), (0, 1)] over a point, Euler 0.
+g=1, (e,k)=(0,1), w=0. Omitting the rotated shift leaves degree -2 instead of 0.
+g=2, (e,k)=(0,1), w=0. Original generic, jump, mod s^3, frozen mod s^3.
+[] [(1, 1), (2, 1)] [(1, 1), (2, 1)] [(1, 3), (2, 3)] All four Euler characteristics vanish.
+Scope limited to dimensions of the local models and the exterior evaluation ranks.

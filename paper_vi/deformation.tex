@@ -1,0 +1,195 @@
+\section{From incidence to differentials}\label{sec:def}
+
+Let $M=E^{-1}=\OO_S(D)\boxtimes\OO_B(1)$, pulled back as needed,
+and let $h:Z\to H_a$ denote the universal cluster. We write $p$
+for projection from $H_a\times S$ to $H_a$. Set
+\[
+ C_Z=\rh_S(I,F\otimes K),\qquad
+ W_{a,d}=\RR p_* C_Z(-d),\qquad V_{a,d}=W_{a,d}^\vee[-1],
+ \qquad d\geq0 .
+\]
+The subscript $S$ includes the full parameter scheme. Twists $(d)$
+are in the surface variable. The complexes are perfect. Indeed the
+ideals have the resolutions used above and $p$ is smooth projective.
+
+\subsection{Keeping one set of positions}
+
+There is a canonical formula on $H_a\times S^{(b)}$
+\begin{equation}\label{eq:ordered}
+ \RR(\id\times\rho)_*j_*\cB_{a,b}
+   \simeq N_aK\otimes(s_* C_Z^{\boxtimes b})^{\mathfrak S_b}.
+\end{equation}
+In this formula and below the external powers of $C_Z$ are over
+$H_a$. To see the formula apply Lemma~\ref{lem:mckay} to the
+external powers of $I$ and $F K$. The first transform is the
+derived restriction of the surface ideal in its first parameter.
+The second is $j_*(\cD_{a,b}\otimes N_bK)$. In fact $K^{\boxtimes b}$
+descends, since stabilizers act trivially on its fibres. The
+transition functions of its pullback to $A_b$ are determinants of
+multiplication by the transitions of $K$ on the finite algebra.
+One can check this on the dense open of distinct points since
+$A_b$ is reduced. This proves the norm formula of the introduction.
+Use adjunction for $j$ on the perfect first entry, and the
+compatibility of Hom of perfect complexes with external products.
+The two sign twists cancel, so the permutations on the right have
+just the cochain signs.
+
+In particular, tensoring by the norm of $\OO_S(-d)$ on the second
+space and forgetting it gives
+\begin{equation}\label{eq:test}
+ \RR\pr_{1*}(\cB_{a,b}\otimes N_b\OO_S(-d))
+    \simeq N_aK\otimes\Sym^b W_{a,d}
+    \simeq N_aK\otimes(\LL\Lambda^b V_{a,d}^\vee)[-b].
+\end{equation}
+This is relative K\"unneth on the ordered product, followed by
+exact invariants. All factors are flat spaces over the parameter
+and the inputs are perfect, so the successive base changes and
+projection formulas compute the derived tensor over $H_a$. We use
+the sum of permutations to identify coinvariants with invariants.
+In particular the exterior multiplication later in the proof
+corresponds to a sum over shuffles, with no binomial denominator.
+The formulas include $b=0$.
+
+\subsection{Displacements of a cluster}
+
+Put $U_j=H^0(S,\OO_S(j))$. Write $f$ for the universal equation
+and set
+\[
+ T_{Z,d}=h_*(\mathcal Hom(I,\OO_Z)\otimes\OO_S(d)),
+ \qquad
+ R_d=(U_{D+d}\otimes\OO_B(1))/(fU_d).
+\]
+The subbundle in this quotient is the image of the trivial bundle
+with fibre $U_d$ under multiplication by the universal equation.
+The first bundle is locally the tangent bundle of $A_a$ pulled
+back to $H_a$, by trivializing the line near the cluster and using
+the Hilbert functor. More explicitly, formation of the Hom here
+commutes with restriction from $A_a$. Its presentation as a kernel
+on the finite cluster comes from the length-one resolution of $I$.
+After finite push the matrix has constant rank on the smooth $A_a$
+since the tangent spaces have dimension $2a$. Its kernel is
+therefore a bundle compatible with arbitrary base change.
+
+\begin{lemma}\label{lem:displace}
+There is a functorial identification
+\begin{equation}\label{eq:displace}
+ V_{a,d}\simeq
+ \fib\left(T_{Z,d}\oplus R_d\longrightarrow(M(d))^{[a]}\right).
+\end{equation}
+The two arrows are restriction of the displacement to $E\to I$ and
+evaluation of the variation of the equation, with the convention
+that the two values must sum to zero. The identification respects
+multiplication by homogeneous forms in every degree.
+\end{lemma}
+
+\begin{proof}
+Relative Serre duality on the projective plane gives
+\[
+ V_{a,d}=\RR p_*\rh_S(F,I(d))[1].
+\]
+Before push and twist this is the cone of
+$\rh(I,I)\to\mathcal Hom(E,I)=MI$ by $E\to I\to F$.
+Here and below products with a line mean tensor products.
+We describe the cone including its gluing map.
+
+Put $\cT=\mathcal Hom(I,\OO_Z)$. The rank-one trace splitting is
+\begin{equation}\label{eq:trace}
+          \rh(I,I)\simeq\OO\oplus\cT[-1].
+\end{equation}
+Indeed $\mathcal Hom(I,\OO)=\OO$ by grade two of the finite
+cluster, and the scalar maps give all endomorphisms. In the
+sequence from $I\to\OO\to\OO_Z$, the map
+$\mathcal Ext^1(I,\OO)\to\mathcal Ext^1(I,\OO_Z)$ is an isomorphism.
+To verify this, the last cokernel in the dual resolution shows that
+the latter sheaf is the former tensored ordinarily with $\OO_Z$.
+The former equals $\mathcal Ext^2(\OO_Z,\OO)$ and is annihilated
+by $I$. Hence the connecting map from $\cT[-1]$ induces the
+desired isomorphism in degree one. It has zero trace with a unique
+nullhomotopy, since maps from $\cT$ into a line have no Ext in
+degrees zero and one by codimension two and Cohen--Macaulayness.
+Together with the identity section of trace this proves
+\eqref{eq:trace}.
+
+The scalar maps to $MI$ by multiplication by $f$. Its cokernel is
+$MF$. On the second summand restriction along $E\to I$ and passage
+to this cokernel gives the composition
+\[
+ \cT[-1]\longrightarrow M|_Z[-1]\longrightarrow MF .
+\]
+The first arrow evaluates a homomorphism on the equation. The
+second is the boundary of $MF\to M|_Y\to M|_Z$. This follows by
+restricting the connecting map just used along $E\to I$ in the
+first argument of Hom, then dividing $MI$ by the scalar image.
+The cone of the composition is the fibre of
+$\cT\oplus M|_Y\to M|_Z$, with the choice of sign in the statement.
+For the tangent convention used here the displacement of an
+element of $I$ is its image in the moving quotient divided by the
+infinitesimal parameter. Thus the image of the moving equation in
+that quotient is the sum of the two displayed variations.
+
+Tensor by $\OO_S(d)$ and push. The divisor sequence
+\[
+ 0\to\OO_S(d)\xrightarrow{f}M(d)\to M(d)|_Y\to0
+\]
+and vanishing of higher cohomology in nonnegative degrees on the
+plane identify the second direct image term with $R_d$. Every map
+was obtained before twisting or from this sequence, proving the
+last assertion even at zeros of a multiplying form.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:abs}]
+At $d=0$ the Euler sequence gives $R_0=T_B$. The two arrows in
+\eqref{eq:displace} differentiate the section cutting out $H_a$
+in $A_a\times B$. Regularity of the section gives
+$V_{a,0}=L_{H_a/\CC}^\vee$. Apply \eqref{eq:test} and the
+involution of \eqref{eq:kernel}.
+\end{proof}
+
+For $a\leq N\leq D+1$, the map from the polynomial
+summand in \eqref{eq:displace} is surjective for every $d\geq0$.
+Indeed on a finite cluster of length $a$ in an affine chart the
+images of polynomials of degree at most $j$ increase in dimension
+strictly until they span, since equality at successive steps
+implies stability under both coordinates. Degree $a-1$ suffices.
+Thus $V_{a,d}$ is a bundle, and $H_a$ is smooth over $\CC$ in
+this range.
+
+\subsection{The scalar morphism}\label{sec:scalar}
+
+There is a natural map
+\begin{equation}\label{eq:scalar}
+ K|_Y\longrightarrow C_Z
+\end{equation}
+adjoint to $I\otimes^{\LL}\OO_Y\to F$. Its dual after
+\eqref{eq:displace} is the projection $V_{a,d}\to R_d$.
+We give the map explicitly because a comparison of bundles alone
+would leave an ambiguity in the product.
+
+Under the Serre pairing, precomposition with
+$I\otimes^{\LL}\OO_Y\to F$ is followed by trace on $I$.
+Represent this first arrow by the map
+$[EI\to I]\to[E\to I]$, with inclusion and identity as components.
+On applying Hom into $I$ and taking trace, we get a morphism from
+the cone of $\rh(I,I)\to MI$ to the cone of $\OO\to M$.
+On the sources it is trace, and on the targets it is inclusion
+$MI\to M$. Indeed an element of $MI$ acts by multiplication
+after restriction to $EI$, and the trace of a scalar is that
+scalar. Under \eqref{eq:trace} the homotopy on $\cT[-1]$ in the
+square with target $M$ is unique by the same grade bound.
+The induced map of fibres is therefore projection onto $M|_Y$.
+Twisting and pushing proves the assertion.
+
+More generally, on the open of disjoint clusters $Z=Z_1\amalg Z_2$
+there is an arrow
+\begin{equation}\label{eq:forget}
+                     C_{Z_1}\longrightarrow C_Z .
+\end{equation}
+Off $Z_2$ it is the identification. Off $Z_1$ use
+\eqref{eq:scalar}. The two prescriptions agree by the identity
+off both, giving the arrow by descent with this agreement.
+The dual arrow on displacements keeps the polynomial variation
+and forgets the displacement at $Z_2$. Indeed the map to the
+variation follows by composition with \eqref{eq:scalar}, and the
+projection to the displacement at $Z_1$ can be computed off
+$Z_2$. In the bundle range the map to the kernel in
+\eqref{eq:displace} is determined by these projections.

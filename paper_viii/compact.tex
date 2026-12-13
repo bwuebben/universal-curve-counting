@@ -1,0 +1,98 @@
+\section{The one-mark test on a compact threefold}\label{sec:compact}
+
+We exhibit \eqref{eq:trace} on an actual compact pair space.
+Only the one-mark family is needed for this purpose. A stable
+pair is a pure one-dimensional sheaf with a section having
+zero-dimensional cokernel. Its Euler characteristic is that of
+the sheaf.
+
+\begin{proposition}\label{prop:compact}
+There is a smooth projective Calabi--Yau threefold $X$ with a
+section $S=\PP^1\times\PP^1$ of an elliptic fibration such that
+the following holds for every $g\ge1$. In the linear system of
+bidegree $(2,g+1)$ there is an integral one-node curve and a
+transverse smoothing disc $B$ of integral curves. Over this
+disc the stable-pair space in the section class of the curve
+and Euler characteristic $2-g$, mapped by the projected divisor,
+is the family of curves. Its unshifted constant direct image
+has pairing \eqref{eq:trace}.
+\end{proposition}
+
+\begin{proof}
+Put $L=K_S^{-1}$. In the projective bundle of lines in
+$\OO_S\oplus L^2\oplus L^3$ with coordinates $z,x,y$ of the
+corresponding twists take
+\[
+            y^2z=x^3+f xz^2+h z^3,\quad
+            f\in H^0(L^4),\quad h\in H^0(L^6)
+\]
+with general coefficients. This is anticanonical and smooth,
+by Bertini on $z=1$ and the derivative in $z$ at infinity.
+The divisor sequence and Serre duality give $H^1(\OO_X)=
+H^2(\OO_X)=0$. Write $p:X\to S$ for projection and identify
+$S$ with the section $x=z=0$. Its normal bundle is $K_S$.
+Each fibre is integral since a monic cubic in $x$ cannot be a
+square. Hence $S+p^*L$ has degree zero on curves in the section
+and positive degree on all other irreducible curves, by
+intersection with the section on fibres and ampleness on the
+base otherwise.
+
+It follows that the sheaves in question are supported
+set-theoretically on the section. Their supports are finite
+over $S$, also for families, by properness and quasi-finiteness
+over the corresponding product. The pushforward $G$ is pure
+on each fibre, since any maximal zero-dimensional subsheaf is
+preserved by the finite algebra. It is flat over the parameter
+space and has a relative square presentation locally on the
+surface. Indeed a free cover has flat kernel which is locally
+free on fibres by depth one and regularity of the surface.
+Thus the kernel is locally free, and the two ranks agree. The
+determinant gives a relative effective Cartier divisor by
+fibrewise regularity. This zeroth Fitting divisor has the
+projected curve class, and defines the required map to the
+linear system.
+
+Over an integral projected divisor $D$ the sheaf is generically
+of length one, so the section ideal kills it by purity. The
+resulting sheaf $G$ on $D$ is torsion free of rank one. Its
+endomorphism algebra is contained in the normalization algebra,
+since its elements are rational functions integral over
+$\OO_D$. Negativity gives
+$\Hom_S(G,G\otimes K_S)=0$. This also excludes transverse
+infinitesimal families. In a small Artinian extension with
+kernel $J$ killed by the maximal ideal, if the section ideal
+acts trivially before extension, its lifted action factors
+through
+\[
+                  K_S^{-1}\otimes G\longrightarrow G\otimes_\CC J
+\]
+on the special fibre by flatness. Induction proves that all
+such deformations remain on $S$. The inclusion of surface pairs
+is a closed immersion by properness and full faithfulness on
+families of sheaves. The calculation of completions gives an
+isomorphism over the integral open.
+
+Surface pairs are relative Hilbert schemes by
+\cite[Proposition~B.8]{ptb}. The map to divisors agrees with
+the one just constructed. The Fitting ideal annihilates the
+sheaf and hence the image $\OO_D$ of the section, giving an
+inclusion in the ideal of the universal divisor on the pair
+space. These Cartier ideals agree fibrewise by equality of
+classes and therefore agree in families by Nakayama's lemma.
+Adjunction gives genus $g$ and the length is $(2-g)-(1-g)=1$.
+
+For existence take the equation $a(y)u^2+c(y)v^2=0$, with
+$[u:v]$ on the first factor. Take $a,c$ of degree $g+1$ on
+the second factor with disjoint zeros, all simple except one
+double zero of $a$. A simple zero of $c$ prevents the quotient
+$-c/a$ from being a square, so the curve is integral. The
+double zero is the only singularity and gives an ordinary node.
+Varying $a$ in a direction nonzero there smooths it transversely.
+This includes the case $g=1$. The family of one point now has
+the prescribed cup product and trace.
+\end{proof}
+
+The comparison used only the underlying classical moduli and
+ordinary integral sheaves. Nothing in the proof restricts an
+oriented obstruction theory on a multiple divisor to copies of
+the one-mark family.

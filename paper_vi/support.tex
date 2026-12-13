@@ -1,0 +1,237 @@
+\section{The mixed indecomposables and their support}\label{sec:supp}
+
+\subsection{Changing from absolute to relative forms}
+
+We spell out how removing products interacts with projection.
+For an augmented algebra with strictly positive total degrees in
+its augmentation ideal $I^+$, let
+$\mathbb F(M)=\bigoplus_{h>0}(M^{\star h})_{\mathfrak S_h}$.
+The simplicial complex with terms $\mathbb F^s I^+$, $s\geq0$,
+first face projection onto the linear terms, middle faces
+substitution, and last face multiplication in $I^+$, realizes
+to the derived indecomposables. The degeneracies use the unit of
+the monad $\mathbb F$. This is the free resolution in
+\cite[\S5]{prim} with the positive grading $a+b$. It also gives
+the left adjunction to the functor endowing an augmentation ideal
+with zero products, by applying that adjunction on free terms.
+In a fixed positive degree the normalized terms are finite in
+number. Each nondegenerate level of substitution must contain a
+nonlinear operation and hence increases the required number of
+leaves by at least one. Our complexes are bounded coherent in
+each degree, since the spaces are flat over the smooth base and
+addition is finite.
+
+Push forgetting one set of positions is symmetric monoidal for
+these convolutions. Indeed projection commutes with addition, and
+the external products push by the relative K\"unneth formula.
+The same holds with a norm twist on the forgotten set, by its
+multiplicativity. Applied to the resolution this proves that
+projection commutes with indecomposables.
+
+Let $A$ be the algebra after forgetting the second set, retaining
+both gradings. By Section~\ref{sec:exchange} it is the direct
+image of absolute forms with $N_aK$ and the shift $[-b]$.
+The part in first length zero is the subalgebra
+\[
+       R=\bigoplus_b\Omega_B^b[-b]
+         =\Sym(\Omega_B^1[-1]).
+\]
+Its action is multiplication by base forms, by the test with a
+zero first block. Form the derived pushout of commutative algebras
+\[
+                 \OO_B\otimes_R^{\LL} A .
+\]
+Before cycle push and apart from the norm twist, its value in
+length $a$ is the free graded commutative algebra on
+$L_{H_a/B}[-1]$. Indeed forming the free algebra on the cofiber of
+$\Omega_B^1[-1]\to\Omega_{H_a}^1[-1]$ computes precisely this
+pushout. Pushforward commutes with this calculation by the
+projection formula on the bar resolution for the base algebra.
+In fixed weight it is finite after normalization. The induced
+multiplication is the augmented trace of absolute forms, which
+is the relative multiplication of \cite[\S\S3--4]{prim} after
+regrading. Explicitly, the term of exterior degree $b$ becomes
+\[
+          N_aK\otimes\RR\nu_{a*}(\LL\Lambda^b L_{H_a/B})[-b]
+                    =N_aK\otimes\cC_{a,b}[-2b].
+\]
+The even shift is additive in $b$, and the norms multiply under
+addition of cycles. These two operations therefore commute with
+the resolution defining $Q$.
+
+By the left adjunction, derived indecomposables of the pushout
+are the cofiber of the map from those of $R$ to those of $A$.
+The source has first length zero. This proves the first equivalence
+of \eqref{eq:mixed} and interchange gives the second. In particular,
+on pushing all the way to $B$ one obtains an isomorphism in its
+derived category. Taking separate associated graded objects of
+two filtrations would not justify this step.
+
+\subsection{Locating both cycles}
+
+The two projections alone would not rule out a complex invisible
+to both, for example an external product of two acyclic line
+bundles on projective lines. To locate the support we use the
+whole collection of twists in \eqref{eq:tests}.
+
+Let $A(d)$ be the algebra obtained by applying $\Phi^b_d$ in every
+bidegree. Its part in first length zero is $\Sym(R_d^\vee[-1])$.
+On removing this part by pushout as above the value in first
+length $a$, before cycle push and the norm twist, is the free
+algebra on $J_{a,d}^\vee[-1]$, where
+\begin{equation}\label{eq:moving}
+       J_{a,d}=[\,T_{Z,d}\longrightarrow(M(d))^{[a]}\,]
+                    \qquad(0,1).
+\end{equation}
+Indeed $J_{a,d}$ is the fibre of $V_{a,d}\to R_d$, and
+Section~\ref{sec:exchange} gives the action of the free scalar
+algebra by the dual of this last map. No surjectivity of
+$V_{a,d}\to R_d$ is required.
+
+Let $s\in U_l$ for $l>0$. The maps of algebras $A(d+l)\to A(d)$
+from $s^{\boxtimes b}$ respect the scalar algebras. After pushout
+the induced maps are equivalences wherever the entire first support
+avoids the zero set of $s$. In fact multiplication by $s$ is an
+isomorphism on both finite-cluster terms of \eqref{eq:moving}
+there. This holds for every subdivision, so the same conclusion
+applies to the positive first lengths of the indecomposables.
+It follows that over this open every negative twist test kills
+the cone of
+\[
+       \cQ_{a,b}\otimes N_b\OO_S(-l)
+               \xrightarrow{s^{\boxtimes b}} \cQ_{a,b}.
+\]
+The projective resolution of the diagonal in
+Lemma~\ref{lem:tests} detects vanishing of an object, without
+any hypothesis on morphisms. Thus the arrow is an equivalence
+over the open with the second positions retained. If a second
+position is absent from the first set, take a line through it
+avoiding all first positions. In a local frame the equivalence
+is multiplication by an element of the maximal ideal. Nakayama's
+lemma gives vanishing of every cohomology stalk there. Reverse
+the roles to see that the two sets of positions coincide.
+
+The resulting closed support is proper and quasi-finite over each
+cycle space, since there are only finitely many distributions of
+a fixed length on a fixed set. Both projections are finite on
+every closed thickening of this support. Hence their direct images
+are exact and detect vanishing on the coherent cohomology sheaves
+there. Now use \eqref{eq:mixed} and
+\cite[Theorems~5.2 and~15.1]{prim}. In every positive bidegree
+other than $(1,1)$ the first cycle must be $ax$ for a singular
+point $x$. The second cycle is then $bx$. In $(1,1)$ the equality
+of sets already gives the stated bound. The argument allows
+nontrivial actions of functions vanishing on the reduced support.
+
+\subsection{Specialization}
+
+For a morphism from a smooth quasi-projective base to $B$ use
+derived pullback on both cycle spaces. The relative symmetric powers
+are flat over $B$, by the finite invariant projector on the ordered
+products. All products and the Hilbert schemes used above are flat
+over $B$. Proper base change in the resulting Tor-independent
+squares commutes with convolution, the cycle pushes and both
+projections. Proposition~\ref{prop:fit} identifies the ordinary
+image ideal after this pullback, while the first argument of
+\eqref{eq:kernel} is a pullback of a perfect complex throughout.
+The operations and their relations therefore pull back together.
+The relative algebra is the specialized one of
+\cite[\S4 and Theorem~15.1]{prim}. In particular the relative
+cotangent complexes pull back in the same squares. The support
+bound is preserved and exactness on the finite supports applies
+again. This completes the proof of Theorem~\ref{thm:exchange}.
+
+\section{Examples and consequences}\label{sec:examples}
+
+\subsection{The universal line}
+
+Let $S=\Pp(V)$ parametrize lines in a three-dimensional vector
+space with trivialized determinant. Write $B=\Pp(V^\vee)$ and
+let $U$ be the rank-two kernel of the universal functional
+$V\otimes\OO_B\to\OO_B(1)$. In degree one the scheme
+$H_2=\Pp_B(\Sym^2 U^\vee)$ parametrizes binary quadratics up to
+scale. On ordered points of $\Pp(U)$ the line of a vanishing
+linear form is the point line tensored by $(\det U)^{-1}$.
+Multiplying two such forms gives the tautological quadratic.
+The product of the two point lines consequently descends to
+$\OO_{H_2}(-1)\otimes(\det U)^2$. Cubing gives
+\[
+         N_2K=\OO_{H_2}(-3)\otimes(\det U)^6.
+\]
+For $f_2:H_2\to B$, projective bundle duality gives
+\[
+ \RR f_{2*}N_2K=\det(\Sym^2 U^\vee)\otimes(\det U)^6[-2]
+                  =(\det U)^3[-2]=\Omega_B^2[-2].
+\]
+Thus both the norm and the shift of Theorem~\ref{thm:abs} are
+visible in a system with no singular curves.
+
+\subsection{One of the two lengths equal to one}
+
+Under the hypotheses of Theorem~\ref{thm:exchange} put
+$E=\OO(-Y)|_Y$ and let $\cJ$ be the Koszul complex of the
+relative derivatives on $Y$, ending in $\OO_Y$ in degree zero.
+More precisely its terms are the exterior powers of $T_S\otimes E$
+with contraction by the derivative. For $2\leq a\leq N$, the
+joint object is given by
+\begin{equation}\label{eq:edge}
+ \cQ_{a,1}\simeq (\delta_a,\id)_*
+              (K^2 E^{a-2}\otimes\cJ)[-2]
+                  \qquad\text{on }X_a\times_B Y,
+\end{equation}
+where $\delta_a(x)=ax$. This description remains valid after
+the specializations of the theorem.
+
+Indeed in length one there are no products in the relative
+augmentation ideal. The second projection in \eqref{eq:mixed}
+is $K\otimes\LL\Lambda^a L_{Y/B}[-a]$. Expanding the exterior
+power of $[E\to\Omega_S|_Y]$ gives precisely
+$K^2 E^{a-2}\otimes\cJ[-2]$. In this calculation the term
+with two ordinary differentials has degree $2-a$ before the
+shift. The divided powers of the line $E$ supply the other
+terms. On the universal system the incidence $\Sigma$ is empty for $D=1$ and otherwise smooth
+of codimension two in $Y$, since the equation and its first
+derivatives are independent linear conditions at a fixed
+point. Thus $\cJ$ resolves $\OO_\Sigma$. By finiteness on the
+support the joint object too is a single sheaf shifted by $[-2]$.
+Over an affine open of $\Sigma$ its projection is a line.
+Restrict further so that the first positions lie in an affine
+chart. Functions there act by endomorphisms of this line, hence
+as functions on $\Sigma$. Their values at every closed point
+are evaluation at $ax$ by the support theorem. Reducedness gives
+the equality of actions, proving the graph description. It
+specializes by flatness of the ambient spaces over $B$ and
+derived pullback of the Koszul resolution.
+
+In particular the first projection yields
+$Q_{a,1}=\delta_{a*}(\omega_{Y/B}^{2-a}\otimes\cJ)$ by
+$N_aK|_{\delta_a}=K^a$ and adjunction. At a node the local
+Koszul complex is the complex on $y,x$ over $\CC[[x,y]]/(xy)$.
+It has one copy of the residue field in degrees $-1$ and zero,
+by computing Tor of that field with the hypersurface over the
+smooth plane. This proves the two assertions about the grading
+in the introduction.
+
+\subsection{Isolated singularities and two components}
+
+On a reduced member the singular scheme is finite.
+For $(a,b)\ne(1,1)$ with $a,b>0$ the stalks at $ax$ and $bx$ in
+\eqref{eq:mixed} come from the same joint stalk. The dimensions
+of its cohomology over $\CC$ are the lengths over either local
+ring, because the residue fields are $\CC$. This proves
+\eqref{eq:dimensions}. Over a base on which the support is
+finite, the same push to the base may be performed separately
+on each open and closed part of the joint support.
+
+For instance, let $C=C_1\cup C_2$ be a reduced member with two
+smooth components. For the same bidegrees the two proper
+components have zero singular contribution by
+\cite[Theorem~5.2]{prim}. The total fibre of restriction to the
+proper subunions \cite[Theorem~4.1]{sub}, with empty vertex zero, is then just the
+contribution on $C$, supported at the intersections. Thus the
+joint stalk comparison applies to the interaction there, including
+at a tangency. More generally the argument works near any
+intersection where both components are smooth. In the interior $a,b>1$, a comparison of
+restriction diagrams with nonzero proper terms would require
+compatibility of the construction with their attaching maps.
+Interchange for the union alone does not provide this compatibility.

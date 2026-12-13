@@ -1,0 +1,2 @@
+Pinched surface forms, genera 1..6, rational and four prime fields: 630
+Generator changes commute with augmentation variables: 30

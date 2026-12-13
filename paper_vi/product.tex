@@ -1,0 +1,223 @@
+\section{Multiplication and interchange}\label{sec:exchange}
+
+\subsection{Extending the product in one order}
+
+We first use the second factor for the twists of
+\eqref{eq:tests}. Over distinct first positions, take an ordered
+subdivision of them into clusters $Z_i$. Forgetting the other
+displacements of $Z$, while keeping the polynomial variation,
+gives a map from $V_{a,d}$ to each $V_{a_i,d}$ on this cover.
+Take duals, wedge in block order, and sum over the cover.
+This defines the test product for the given list. An empty
+first block retains the entire polynomial variation.
+
+\begin{lemma}\label{lem:lift}
+For every list there is a unique morphism
+\[
+       P_{a_1,b_1}\star\cdots\star P_{a_l,b_l}\longrightarrow P_{a,b}
+\]
+with the prescribed test products on distinct first positions at
+all exponents divisible by $e$.
+\end{lemma}
+
+\begin{proof}
+We construct the map of \eqref{eq:tests} for each $d\geq0$.
+Work where a fixed form $s\in U_d$ is a unit on the first support,
+using a local trivialization of its line. These opens cover.
+The map of systems $[f]\mapsto[sf]$ embeds $B$ into the system
+of degree $D+d$. With clusters in $s\ne0$ the pullback of the
+larger Hilbert family is the original one. On this pullback
+the absolute tangent bundle of the larger total Hilbert scheme
+maps onto $V_{a,d}$ by
+\begin{equation}\label{eq:large}
+        (v,\phi\bmod sf)\longmapsto
+                      (sv,\phi\bmod fU_d).
+\end{equation}
+Here both variations are in $U_{D+d}\otimes\OO_B(1)$ before
+taking quotients, with the first quotient by the line of the
+equation. In the derivative of $sf$ on a displacement the term
+with $f|_Z$ vanishes. Hence the map lands in the kernel of
+\eqref{eq:displace}. Division by $s$ on $Z$ lifts each displacement
+and any representative lifts the variation. The kernel consists
+of variations $fU_d$ modulo the equation. This includes length
+zero and holds for every block. The exterior powers of the duals
+are consequently subbundles of the restricted absolute forms with
+bundle quotients.
+
+Apply the trace of absolute forms for the larger system.
+Here we use its underlying map on tensor products over the
+structure sheaf, by the canonical map to tensor products over
+base forms. In weight $b$ shift the resulting forms by $[-b]$.
+This regrading changes the exterior symmetry into the cochain
+symmetry. For cochains in original degrees $i,j$ of weights
+$r,s$, the tensor isomorphism
+\[
+ A[-r]\otimes B'[-s]\longrightarrow(A\otimes B')[-r-s]
+\]
+has sign $(-1)^{is}$, moving the second shift past the first
+cochain as in \cite[\S3]{prim}. Raising $i$ by one introduces
+$(-1)^s$, which converts the first differential from
+$(-1)^r d$ to $(-1)^{r+s}d$. The second differential already
+has the required sign, and $ij+rs+is+jr$ is congruent to
+$(i+r)(j+s)$ modulo two. Pull back the operation along $[f]\mapsto[sf]$.
+Flatness over the larger base of the spaces and bundles in the
+trace construction gives the stated ordinary restrictions before
+push, by Tor-independent base change. The open condition on the
+output cycle holds for all its subcycles.
+
+Restrict the inputs to the subbundles from \eqref{eq:large}.
+Project the output to the direct image of the quotient bundle.
+This composite vanishes for distinct first positions since
+\eqref{eq:large} commutes with forgetting displacements. It
+vanishes everywhere by \eqref{eq:red} for the quotient bundle.
+There is a unique lift up to contractible choice into the direct
+image of the subbundle since the mapping space to the quotient
+is discrete. The lifts agree on overlaps by the same detection
+argument. This constructs the product in the test and gives,
+at $d=0$, the absolute trace product.
+
+For a section $u\in U_{d-d'}$, $d\geq d'$, multiplication by
+$u^{\boxtimes b}$ from test $d$ to test $d'$ is induced by
+$V_{a,d'}\to V_{a,d}$, by \eqref{eq:ordered} and
+Lemma~\ref{lem:displace}. It commutes with the test products
+over distinct first positions, including at the zeros of $u$.
+Use \eqref{eq:red} with these different twists to extend the
+commutativity. Polarization gives all coordinate arrows and
+Lemma~\ref{lem:tests} gives the required map with its values at
+all multiples of $e$.
+\end{proof}
+
+For any two successive groupings, tests at a common multiple
+of $e$ commute with convolution by the argument of
+\eqref{eq:tests}. Over distinct first positions the two ways of
+multiplying give the sum over the final ordered blocks, each
+occurring once. Permutations introduce precisely the signs of
+exterior multiplication. The empty list gives the unit and its
+insertion does not change the operation. The lemma gives all these
+identities on the full product of cycle spaces. Since the mapping
+spaces for every list of inputs to its prescribed output are
+discrete, their symmetric multicategory is equivalent to its
+ordinary multicategory of components. Thus these identities give
+the coherent commutative algebra. In particular the normalization
+is fixed even in bidegrees on the axes.
+
+\subsection{Retaining the second positions}
+
+We need to compare the preceding multiplication with the one made
+in reverse order. Work on the open of distinct first positions,
+order them by finite \'etale pullback, and push the second cycles
+into $S^{(b)}$. For each subdivision of the first positions
+use \eqref{eq:forget} from $Z_i$ to $Z$ on each of the $b_i$
+ordered second positions of block $i$. Take the exterior tensor
+of these maps in the surface variables, and sum over the cosets
+of $\prod_i\mathfrak S_{b_i}$ in $\mathfrak S_b$ on the
+invariants of the blocks. Finally sum over the first subdivisions.
+By \eqref{eq:ordered} this is a map between the closed direct
+images of the original source and target.
+
+In every test $d$ this rule gives exactly the prescribed product.
+The duals of \eqref{eq:forget} forget the omitted displacements
+and preserve the variation. The comparison of the sum over cosets
+with the wedge product follows by composing it with the sums of
+permutations in the individual blocks. This is the sum over all
+permutations, as used in \eqref{eq:test}. In particular the map
+agrees with the constructed product on the test window of
+Lemma~\ref{lem:tests}, hence agrees on this open with the second
+positions retained in the ambient symmetric power. This proof also
+gives the value of the constructed map at every $d$, whether or
+not divisible by $e$, by applying \eqref{eq:red} to extend
+equality of the two test maps across repeated first positions.
+
+\subsection{When both sets of positions are distinct}
+
+Restrict further to smooth curves with the second positions also
+distinct and order both sets. Positions of opposite sets may
+coincide. Near any given configuration only a matching of first
+and second positions can meet, after shrinking the ordered open.
+The intersection algebra splits as a direct sum over the possible
+pairs. Its Fitting ideal is the product of the corresponding
+diagonal ideals, both on the surface and on the curve. This product
+is their tensor product since the pairs use disjoint variables,
+flat over the smooth-curve base. The surface assertion can first
+be made on the ordered open of the surface powers.
+
+On this open the isospectral cover is the ordering torsor for
+each set. Evaluation at the chosen ordering identifies the
+alternating parts in the two entries of Hom, and the common
+determinant normalization cancels. For each possible pair the
+factor is therefore Hom from the derived pullback of the surface
+diagonal ideal to its ordinary image on the curve, in either
+description. A matched pair within one input block contributes
+the identity. A matched pair from different input blocks
+contributes the scalar section adjoint to the map from the derived
+pullback to the image. Indeed for one fixed first point the two
+ideals are $I_Z$ and $F_Z$ in the second variable, so this is
+\eqref{eq:scalar}. The same section occurs in reverse order.
+Unmatched positions contribute only the corresponding norm lines.
+All permutations use the tensor symmetry of complexes.
+Each subdivision in the two sets occurs with coefficient one.
+This proves local equality on the ordered charts, including on
+the common diagonals of the two sets. We justify descent of this
+equality in the following argument.
+
+\subsection{Crossing the remaining diagonals}
+
+We prove the needed injectivity when the second positions collide.
+We still work over smooth curves with distinct ordered first
+positions. Locally near one first point write the smooth curve as
+$x=0$ and the point as $(x,y)=(0,0)$ in relative coordinates.
+The ideal $F_Z=(y)$ on the curve is a line. A resolution of
+$(x,y)$ identifies $C_Z$ up to the line $K$ with
+\[
+            [\, F_Z^{\oplus 2}\xrightarrow{(-y,0)}F_Z\,]
+                   \qquad (0,1).
+\]
+Thus degree zero is the scalar line and degree one is a line
+on the marked section. For several first points the degree-one
+terms are on disjoint sections. Both cohomology sheaves are flat
+over the ordered first chart.
+
+Filter the ordered products in \eqref{eq:ordered} by these
+cohomology sheaves, using the tensor filtration, then apply finite
+push and exact invariants. A degree $j$ piece assigns $j$ second
+labels to first positions of their respective blocks, leaving
+the rest free. On the graph of a repeated assignment in one
+block, interchange of the repeated labels acts trivially on the
+graph and by negation on the two degree-one factors together.
+The invariants of the orbit vanish. Distinct blocks have disjoint
+first positions. Thus every surviving assignment is injective,
+both for the source and the target.
+
+Let $m$ be the dimension of the product of the ordered first chart
+with the relative symmetric power of the smooth curve in the
+second variable. Denote the locus of repeated second positions by
+$W$. A surviving degree $j$ piece of the source, with support $L$,
+has dimension $m-j$. Its intersection with $W$ has dimension
+at most $m-j-1$, since the assigned positions are distinct and
+the other positions are free. A degree $l$ target piece is a
+summand of a finite push of a line from a smooth ordered graph
+of dimension $m-l$. On that graph the inverse image of
+$W\cap L$ has codimension at least $j+1-l$. Local cohomology
+of the line with these supports consequently starts in degree
+at least $j+1-l$. After the shift $[-l]$ it starts in degree
+at least $j+1$. These bounds hold after finite push into the
+ambient spaces, since local cohomology with supports commutes
+with such push.
+
+For maps out of the degree $j$ source piece into sections supported
+on $W$, one can first impose support on $L$ in the target.
+The shift $[-j]$ in the source thus leaves a lower bound of
+one for the derived Hom. By the filtrations the same lower bound
+holds for the whole source and target with these support conditions.
+The same estimate with the whole open in place of $W$
+starts with $\dim L=m-j$, so that the lower bound on the
+derived Hom is zero. This remains true on all \'etale opens.
+The mapping spaces there are discrete. In particular local
+equality on the ordered charts descends to equality on the
+open where both sets are distinct. The localization triangle
+now proves the desired injectivity across $W$.
+This applies to maps after closed push and avoids any assertion
+that the operation is determined by its values off the mixed
+diagonals. The detection following \eqref{eq:tests} now gives
+equality globally. Discreteness for all lists makes the interchange
+a coherent involution.

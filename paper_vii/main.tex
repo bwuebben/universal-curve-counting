@@ -1,0 +1,94 @@
+\pdfoutput=1
+\documentclass[11pt]{amsart}
+
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[margin=1.2in]{geometry}
+\usepackage{booktabs}
+
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\hypersetup{pdfauthor={Bernd Johannes Wuebben},
+  pdftitle={Circle exchange before taking the stable-pair index}}
+\setlength{\emergencystretch}{2em}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{question}[theorem]{Question}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\CC}{\mathbb C}
+\newcommand{\QQ}{\mathbb Q}
+\newcommand{\ZZ}{\mathbb Z}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\AAff}{\mathbb A}
+\newcommand{\LL}{\mathbf L}
+\newcommand{\RR}{\mathbf R}
+\newcommand{\Gm}{\mathbb G_m}
+\newcommand{\Sym}{\operatorname{Sym}}
+\newcommand{\Hilb}{\operatorname{Hilb}}
+\newcommand{\Hom}{\operatorname{Hom}}
+\newcommand{\Ext}{\operatorname{Ext}}
+\newcommand{\cH}{\mathcal H}
+\newcommand{\cC}{\mathcal C}
+\newcommand{\cP}{\mathcal P}
+\newcommand{\cJ}{\mathcal J}
+
+\newcommand{\PP}{\mathbb P}
+\newcommand{\bV}{\mathbf V}
+\newcommand{\End}{\operatorname{End}}
+\newcommand{\Nm}{\operatorname{Nm}}
+\newcommand{\Pic}{\operatorname{Pic}}
+\newcommand{\Tot}{\operatorname{Tot}}
+\newcommand{\cO}{\mathcal O}
+\newcommand{\cK}{\mathcal K}
+\newcommand{\cS}{\mathcal S}
+\newcommand{\sgn}{\mathrm{sgn}}
+\newcommand{\rk}{\operatorname{rk}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\fib}{\operatorname{fib}}
+\newcommand{\bbT}{\mathbb T}
+\newcommand{\bL}{\mathbf L}
+\newcommand{\bR}{\mathbf R}
+\title[Circle exchange and the stable-pair index]{Circle exchange before taking the stable-pair index}
+\author{Bernd Johannes Wuebben}
+\subjclass[2020]{14N35 (primary); 14D23, 14F08, 14H40 (secondary)}
+\keywords{Stable pairs, local curves, derived moduli spaces, refined indices, Picard varieties}
+\date{December 13, 2026}
+\begin{document}
+\begin{abstract}
+We realize refined circle exchange in curve degree one by two
+projections of a common complex on a product of symmetric powers.
+Let $C$ be a smooth projective complex curve of genus $g>0$ and vary
+$L$ in $\Pic^{g-1}C$. In curve degree $d$ we compare stable pairs on
+$L\oplus K_C L^{-1}$ of Euler characteristic $j$ at circle weight
+$k$ with pairs on $C\times\AAff^2$ of Euler characteristic
+$k-d(g-1)$ at circle weight $j$. We take determinant twists of the
+derived structure sheaves with support where the first coordinate
+acts nilpotently.
+
+After projection to the Picard variety, with counting signs lifted
+by $[j]$ and $[k]$, the unique additive shift in $(d,j,k,w)$ taking
+the first complex to the second for all degree-one coefficients is
+$2(w-j+k)$. Here $w$ is the weight of the torus scaling the two
+normal determinants inversely. The same shift gives an isomorphism
+for $g=d=2$ and $(j,k)=(-2,1)$. Two nonzero extension classes in the
+first reduction vanish on forgetting the determinant of the rank-two
+direct image on $C$.
+\end{abstract}
+\maketitle
+\input{introduction}
+\input{reduction}
+\input{matrix}
+\input{one}
+\input{double}
+\input{first}
+\input{attachments}
+\input{plane}
+\input{references}
+\end{document}

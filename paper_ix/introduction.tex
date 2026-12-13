@@ -1,0 +1,219 @@
+\section{Introduction}
+
+A rank-one intersection form with primitive image can give rise
+to an integral splitting on each transverse slice and yet fail
+to give a splitting over the stratum. The simplest example in
+this paper has two components. Let two smooth projective curves
+meet transversely at two points on a smooth complex surface.
+The Hilbert scheme of two points on their union has three
+components, according as two, one or none of the points lie on
+the first curve at a general configuration. In a family smoothing
+the two nodes independently, the components are surfaces in a
+smooth fourfold. Their intersection matrix is
+\[
+ \begin{pmatrix}
+     1&-2&1\\ -2&4&-2\\ 1&-2&1
+ \end{pmatrix}.
+\]
+The matrix is the outer product of the primitive vector
+$(1,-2,1)$ with itself. If monodromy exchanges the two curves,
+an invariant cycle has coefficients $(a,b,a)$. Pairing it with
+this vector gives $2(a-b)$. The pairing of two invariant cycles
+takes precisely the values
+in $4\ZZ$.
+
+This calculation has a sheaf-theoretic consequence. An inclusion
+of a direct summand and its retraction must compose to the
+identity. For a stratum of unions of two curves of bidegree
+$(1,1)$ on a quadric, the two maps are represented by invariant
+cycles and composition is given by the displayed form. The
+constant sheaf of the stratum, shifted by its dimension and
+extended by zero, splits off over $\QQ$. Over $\ZZ$ the smallest
+positive scalar one can obtain in place of the identity is four.
+
+The support theorem of Migliorini, Shende and Viviani
+\cite[Theorem~5.10]{msv} describes the rational contributions
+of partitions of a planar curve into connected subcurves.
+We study the contribution for the partition into individual
+components. Two integral questions arise. Which multiples of
+the identity factor through the direct image when the components
+can be permuted? Which invariant relations among the ordinary classes of the
+component cycles come from relations on proper subcurves? The first
+question concerns the image of a local intersection map, the
+second its kernel. Both depend on the lattice of cycles before
+one forgets supports.
+
+\subsection{The intersection form}
+Let $D$ be a connected projective nodal curve over $\CC$ with
+smooth irreducible components. Orient the $\delta$ edges of
+its dual graph. Write
+\[
+              V(x)=\prod_{e:i\to j}(x_i-x_j).
+\]
+There is a factor for every node. In a transverse smoothing with
+one independent parameter per node let $F_k$ be the central
+fibre of the relative Hilbert scheme of $k$ points. Write $H_k$ for the total space.
+Its dimension is $k+\delta$, and the components of $F_k$ have
+dimension $k$. The first possibly nonzero map from cohomology
+with supports to the cohomology of the fibre is therefore
+\[
+ H^{2\delta}_{F_k}(H_k,\ZZ)\longrightarrow H^{2\delta}(F_k,\ZZ).
+\]
+By duality the source has a basis of top cycles. A distribution
+$\alpha$ of $k$ points among the components of $D$ gives one
+such cycle by closure from distinct smooth points. Write
+$c_\alpha$ for its image. When $k<\delta$ the target vanishes.
+At $k=\delta$ one can evaluate the image on a second top cycle,
+giving the intersection pairing of the opening example.
+We prove that
+\[
+     \sum_{|\alpha|=k} c_\alpha x^\alpha
+             =V(x)\sum_{|\tau|=k-\delta} b_\tau x^\tau ,
+\]
+where the $b_\tau$ are a basis of an integral direct summand
+(Theorem~\ref{thm:image}). Thus the map in the first possible
+supported degree factors as the dual of multiplication by the
+graph polynomial followed by a split injection. At $k=\delta$ the
+intersection form is $(-1)^\delta vv^t$ for the coefficient
+vector $v$ of $V$. In particular the two-curve example comes
+from the coefficients of $(x_1-x_2)^2$.
+
+A rank calculation over $\QQ$ would leave open the possibility
+that the classes span a proper sublattice of finite index in
+their saturation. To obtain integral divisibility
+we smooth just the nodes joining two chosen components. An
+incidence with a smaller Hilbert scheme gives a binomial relation
+for every order below the number of these nodes. To fix the
+normalization of the form, we compare two configurations extremal
+for every initial cut of an ordering of the vertices. They meet
+transversely at the scheme consisting of one reduced point at
+each node. Adding smooth sections gives integral tests dual
+to all the $b_\tau$.
+
+\subsection{Splitting over the stratum}
+We construct an elliptic Calabi--Yau threefold with section
+$S=\PP^1\times\PP^1$. Let $Y$ be the stratum of transverse
+unions $D$ of $n$ distinct smooth irreducible curves of a common
+bidegree $(a,b)$, with $a,b>0$ and no triple points. There are
+$\delta=2ab\binom n2$ nodes. The curves are unlabelled, and
+their monodromy is the full symmetric group. We work on an open
+$P^\circ$ of the complete linear system where $Y$ is closed
+and the divisors are reduced with at most nodes and independent
+smoothing parameters.
+
+A stable pair consists of a pure one-dimensional sheaf with a
+section of finite cokernel. For class $[D]$ and Euler
+characteristic $\chi(\OO_D)+k$, projection to the divisor on
+$S$ identifies the pair space over $P^\circ$ with the relative
+Hilbert scheme of $k$ points (Proposition~\ref{prop:pairs}).
+The length $k=\delta$ is distinguished also by the normalization
+sequence. At this length the Euler characteristic is the sum
+of the Euler characteristics of the structure sheaves of the
+individual curves.
+
+Write $i:Y\hookrightarrow P^\circ$ and let $\rho:H\to P^\circ$
+be the projection at length $\delta$. We ask which endomorphisms
+of $\cL=i_*\ZZ_Y[\dim Y]$ factor in the integral constructible
+derived category of $P^\circ$ through
+$\cK=\RR\rho_*\ZZ_H[\dim H]$. We prove that
+\[
+  \{\,g f:f:\cL\to\cK,\ g:\cK\to\cL\,\}
+                     =(n!)^2\ZZ\,\id_{\cL}.
+\]
+Here the maps are defined on $P^\circ$. After restriction to a
+single transverse slice the composition ideal would be $\ZZ$.
+Theorem~\ref{thm:ideal} also allows components of different
+bidegrees and repeated parallel rulings. One factor of $n!$
+comes from each map. To see it, remove a Vandermonde determinant
+from $V$. The remaining polynomial is alternating. Its signs
+cancel those of the determinant, and the stabilizer of any
+distribution acts freely on the monomials of the determinant.
+This forces divisibility of the orbit sum by $n!$. The leading
+monomial attains the bound.
+
+\subsection{Relations on proper subcurves}
+With labels, all relations among the $c_\alpha$ are generated
+by the binomial relations on pairs of components, with the
+remaining counts fixed (Corollary~\ref{cor:relations}).
+Averaging over labels would introduce denominators. To see
+which invariant relations can be obtained integrally, we use
+the graph of union of disjoint configurations and the trace
+over choices of subcurves (Proposition~\ref{prop:union}).
+
+Fix the common positive bidegree and let $I_{n,k}$ be the group
+of invariant supported classes whose ordinary images are zero.
+For a decomposition of the components into groups, take invariant supported
+classes on the groups, at least one of them a relation, and sum
+their products over the choices of the groups. Require at least
+two nonempty groups. Let $P_{n,k}$ be generated by these sums
+with the slots ordered. Let $P^{\rm sym}_{n,k}$ also allow sums
+in which identical inputs are unordered. In the latter case
+each choice is counted just once. These are integral operations
+on cycles. Theorem~\ref{thm:prime} gives the following answer.
+
+\begin{theorem}\label{thm:overview}
+For $n\ge3$ the quotient $I_{n,k}/P_{n,k}$ is cyclic of order
+$p$ if $n$ is a positive power of a prime $p$ and $n\mid k$,
+and is zero otherwise. For $I_{n,k}/P^{\rm sym}_{n,k}$ the
+nonzero cases are exactly $n=p$ prime with $p\mid k$.
+In both cases the fundamental cycle of the whole fibre
+represents a generator whenever the quotient is nonzero.
+\end{theorem}
+
+For example, four curves of bidegree $(1,1)$ have twelve nodes.
+At length twelve the whole fibre gives a relation of order two
+modulo ordered products. At the distribution $(3,3,3,3)$ the
+three ways of making two unordered pairs give an odd count.
+The corresponding product of two identical relations kills
+the class. For three such curves at length six the class has
+order three under either convention.
+
+The proof orders orbits of distributions by the sum of squares of their
+entries. A repeated count or a pair of counts closer than the
+intersection number admits integral elimination with leading
+coefficient one. The remaining orbits are counted by
+the rank of the rational image on invariants. This leaves a single candidate
+for a new relation. Subdivision counts bound its order by the
+greatest common divisor of the interior binomial coefficients
+of $n$. Binomial identities in $k$ kill the class when $n$
+does not divide $k$. Otherwise evaluation at the constant
+distribution determines its order.
+
+The divisibility $n\mid k$ holds in particular at the node
+count. For five components of bidegree $(2,2)$ that count is
+eighty. The relation of order five then admits a description by
+a connecting homomorphism on a family of marked pairs in which
+all five components coalesce (Example~\ref{ex:five}).
+Theorem~\ref{thm:bar} identifies the ordered quotient for $n\ge3$
+with the last cohomology of a complex of transfers at the
+collision. The differential merges consecutive blocks, with
+multiplicities given by the choices of sheets.
+The comparison uses local degrees of cycles at prescribed marks. Restricting
+the ordinary classes would lose the entire kernel.
+
+\subsection{Related work}
+Ran gives the local geometry of the relative Hilbert schemes and
+their component count \cite{ran}. For the graph polynomial and
+the signed enumeration of orientations see Alon and Tarsi
+\cite[Lemma~2.2 and Corollary~2.3]{at}. Kivinen constructs
+operators on the homology of Hilbert schemes of a reducible
+curve, including addition of points on specified components
+\cite{kivinen}. Here we use a family to compute which supported
+cycles have the same ordinary image.
+
+The partition separating every component in
+\cite[Notation~5.8, Theorem~5.10 and (5.5)]{msv} already
+accounts for the characteristic-zero ranks in our calculation.
+The relation between multiplicities over fields and local
+intersection forms is explained in
+\cite[Proposition~3.2 and Lemma~3.4]{jmw}. In the local plane
+and quadric theories Zhao identifies the rational partition
+summands, including the permutation action and the signs
+arising from exchange of branches
+\cite[Proposition~3.3]{zhao1},
+\cite[(8.2), Lemma~8.3, Theorem~8.4 and Appendix~B]{zhao}.
+On the reduced nodal open we use ordinary integral complexes
+on the stable-pair space. At a multiple divisor our comparison
+only involves the prescribed finite family of marked pairs.
+It gives no calculation of the full vanishing cycles or of
+multiplicities in a curve-counting product.

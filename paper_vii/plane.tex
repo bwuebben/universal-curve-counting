@@ -1,0 +1,390 @@
+\section{The reduction on the product with a plane}\label{sec:rotated}
+
+We now compute $\mathsf B_{2;-2,1}$ from the second derived
+pair space without using the first calculation. The curve
+module has degree one. Write $W=q\oplus c/q$ and $\Delta=c$.
+The line with shift from \eqref{eq:rotated} is
+\begin{equation}
+ \Delta(\det \RR\Gamma E)^{-1}
+        \langle\det E,L/K\rangle[1].\label{eq:R1}
+\end{equation}
+Here and below $\RR\Gamma$ denotes relative push off the fixed curve
+in a family. Use sections supported where the two first coordinates
+of the cycle are zero. Take $q^{-2}$ and push to $B$.
+
+We keep the determinant of $E$ until the final projection.
+A possible second extension on its Picard surface will be
+detected by derived pullback to the Abel curve.
+\subsection{The centred pair space}
+
+Put $V=H^1(C,\OO)$, $U=\RR\Gamma(\OO)$ and
+$H_K=\RR\Gamma(K)$. By \eqref{eq:split}, the
+scalar fields split off as $\mathbf V(\RR\Gamma W)$. The support
+condition requires their first coordinate to vanish and the first
+coordinate of the centred cycle to vanish. By the residue computation
+of \eqref{eq:one-cech} the scalar factor is
+\begin{equation}
+ q^{-1}(\det V)^{-1}[1]\otimes
+          \operatorname{Sym}\big(q(U\oplus\kappa H_K[1])\big).\label{eq:R3}
+\end{equation}
+The determinant line in \eqref{eq:R1} comes from the centred space. We absorb
+$(\det V)^{-1}$ from \eqref{eq:R3} into that line and reserve the two shifts
+$[1]$ in \eqref{eq:R1}, \eqref{eq:R3} for the end.
+
+Write $\ell\subset W$ for the tautological line on $\mathbb P(W)$,
+$Q=W/\ell$ and $T=\operatorname{Tot}(\ell)$. The truncation of the
+centred space is $C\times T$. Denote a point by $(p,\ell,\xi)$
+with $\xi\in\ell$. On the copy of $C$ carrying the fields the pair
+has
+\begin{equation}
+ E=\OO\oplus D,\qquad D=\ell^{-1}\OO(p),\qquad
+ i_0=\binom10,\qquad
+ X_W=\begin{pmatrix}\xi&0\\ u&-\xi\end{pmatrix},\label{eq:R4}
+\end{equation}
+where $u$ is the canonical section of $\OO(p)$ in $DW$.
+
+Indeed $i_0$ is nowhere zero. A zero would give a double zero
+of both components of $i_0\wedge X_Wi_0$ in the degree-one
+determinant, whereas at least one component is nonzero by generic
+cyclicity. On the chart of such a component $X$, the divisor of
+$i_0\wedge Xi_0$ gives a point $p$. The other component is a
+scalar multiple because $H^0(\OO(p))$ consists of the
+multiples of its canonical section. The two trace-free fields are
+proportional by commutation on the cyclic open and hence everywhere.
+At $p$, $X$ acts by a scalar $x$ on the frame. Thus $Xi_0-xi_0$
+is divisible by the local equation at $p$ and induces the second
+summand of \eqref{eq:R4}, since its wedge with the frame gives exactly
+that equation. Cayley--Hamilton gives $X^2=x^2$, as the scalar
+coefficient is constant on $C$ and can be evaluated at $p$.
+This proves the matrix formula and its independence of the chosen
+component. The argument applies in families by the relative Cartier
+divisor criterion, base change for $\OO(p)$ and regularity
+of the local equation on the total curve. Conversely \eqref{eq:R4} gives
+the required centred pair. The support on $T$ is therefore
+$Z=\{\xi_1=0\}$, for the first coordinate $\xi_1$ in $W$.
+
+\subsection{The ordered line}
+
+Use the determinant map to a second copy $S=\operatorname{Pic}^1(C)$.
+Write $a:C\to S$ for $p\mapsto\OO(p)$ and $D_o$ for the
+restriction of $\det E$ to $o$. With $\mathcal D$ the normalized line
+on $C\times S$ we have
+\[
+ \langle\det E,L/K\rangle
+       =D_o^{-1}\,\langle\mathcal D,L/K\rangle .
+\]
+The exponent is $\deg(L/K)=-1$. This factorization holds on the
+derived space by rigidifying the determinant. Indeed the rigidified
+Picard variety of the curve is smooth with the same derived
+deformation theory, since $\RR\Gamma(\OO(-o))[1]$ is
+concentrated in degree zero. In particular the second pairing is a
+line on $S\times B$ which may be put back after pushing to $S$.
+
+For the centred computation take the line
+\[
+ \mathcal R=\Delta(\det V)^{-1}(\det \RR\Gamma E)^{-1}D_o^{-1}.
+\]
+On the truncation $\det \RR\Gamma E=(\det V)^{-2}T_pC$, by the
+divisor sequence and $\chi(\OO(p))=0$. Also
+$D_o=\ell^{-1}\OO(o)_p$ up to a fixed trivialization.
+Thus
+\begin{equation}
+ \mathcal R|_{C\times T}=\Delta\,\ell\,\det V\otimes J_0,\qquad
+ J_0=K(-o),\qquad
+ J_0\otimes (a\times 1)^*\langle\mathcal D,L/K\rangle=L.\label{eq:R5}
+\end{equation}
+All line bundles depending on $p$ are on the marking curve.
+In particular the plane character of the Deligne pairing includes
+$\ell$.
+
+\subsection{The obstruction bundle}
+
+We give the calculation also over the exceptional divisor $\xi=0$.
+The injection $T_pC\to V$ from the divisor sequence defines the
+line $H\subset V$ on the marking curve. It induces the canonical
+map $C\to\mathbb P(V)$, with $H$ pulled back from $\OO(-1)$.
+Put $R=V/H$. For every vector bundle mentioned below we retain
+the torus action.
+
+On \eqref{eq:R4} fix the frame by the infinitesimal gauge action and
+eliminate the opposite framing field against the upper row of the
+equation. These are isomorphisms between the corresponding terms
+of the tangent complex \eqref{eq:D2}. After removing the two scalar fields,
+the complex on the curve in degrees $-1,0,1$ is
+\begin{equation}
+ \OO\oplus D^{-1}
+ \longrightarrow DW\oplus W\oplus D^{-1}W
+ \longrightarrow D\Delta\oplus\Delta,\label{eq:R6}
+\end{equation}
+with differentials
+\[
+ (g,f)\longmapsto (gu,uf,-2\xi f),\qquad
+ (v,b,s)\longmapsto (2u\wedge b-2\xi\wedge v,u\wedge s).
+\]
+For example the remaining gauge matrix has upper right entry $f$
+and lower right entry $g$. The middle variables are variations of
+the lower left, upper left and upper right entries. The obstruction
+bundle $\mathcal E$ is the first cohomology of the curve push of
+\eqref{eq:R6}.
+
+\smallskip\noindent\emph{Splitting and descent.} There is an equivariant isomorphism
+\begin{equation}
+             \mathcal E=\Delta\oplus\mathcal E_0\label{eq:R7}
+\end{equation}
+with $\mathcal E_0$ the middle cohomology of the following
+complex on $T\times\mathbb P(V)$ pulled back by the canonical map.
+\begin{equation}
+ V\oplus V\ell\longrightarrow
+ R\ell^{-1}W\oplus VW\oplus V\ell^2\longrightarrow R\ell^{-1}\Delta .
+\label{eq:R8}
+\end{equation}
+Use the same formulas as in \eqref{eq:R6}, omitting the last equation and
+interpreting multiplication by the canonical section on $H^1$ as
+$V\to R$ for $\OO\to\OO(p)$ and as the identity for
+$\OO(-p)\to\OO$. The factors $\ell\to W$ are inclusions.
+
+To prove this, replace $D^{-1}W$ by $D^{-1}\ell$ in \eqref{eq:R6} and
+delete the final $\Delta$. The resulting subcomplex has quotient
+\[
+            [\OO(-p)\to\OO]\Delta
+                   \quad\text{in degrees }0,1 .
+\]
+After push the quotient is $\Delta[-1]$, and the map from the
+last $\Delta$ of \eqref{eq:R6} in degree one by constant sections gives
+a splitting after push. For the subcomplex the $H^0$ row surjects
+onto its last term, by $H^0(\OO)\simeq H^0(\OO(p))$.
+The $H^1$ row is \eqref{eq:R8}. Its last map is surjective and its middle
+cohomology contributes the entire obstruction of the subcomplex.
+There is no higher differential involving this middle group.
+
+For detail, the kernel of the first map in \eqref{eq:R8} is $H$ in the
+$g$ term, and the last map surjects by $b$. The middle cohomology
+has rank four. On either affine chart of $\mathbb P(W)$ split
+$W$ into the tautological line and the complementary coordinate
+line. Eliminate the $\ell$ components of $v,b$ by $g,f$.
+The remaining $s$ gives $V\ell^2$ and the variables $v_Q,b_Q$
+satisfy one equation, the projection of $b_Q$ to $RQ$ being
+$\xi v_Q$. Thus $\mathcal E_0$ has, on this chart, factors
+\begin{equation}
+                  V\ell^2,\quad HQ,\quad RQ/\ell\label{eq:R9}
+\end{equation}
+in a filtration by subbundles. We use the filtration, with the
+map to $RQ/\ell$ given by $v_Q$, without assuming that it splits.
+The kernel and cokernel calculations hold on all of
+$T\times\mathbb P(V)$. Together with the scalar factor this
+checks the use of the actual restriction of the deformation
+complex, including the locus of simultaneous vanishing at $p$.
+
+We will also need the derived space of $(D,u)$ alone, with $D$ a
+line of degree one and $u\in DW$ a nonzero section modulo changes
+of frame of $D$. It has truncation $C\times\mathbb P(W)$.
+There is a map to it from the centred pairs, using
+$\det E$ and $i_0\wedge X_W i_0$, and the determinant map to $S$
+factors through it. Its tangent is the push of
+$[\OO\to DW]$ in degrees $-1,0$. Its obstruction is
+$RQ/\ell$. The map on obstructions is projection to $v_Q$ in
+\eqref{eq:R8}. In particular it kills the summand $\Delta$ of \eqref{eq:R7}.
+
+\subsection{The two lowest weights with support}
+
+Let $\mathcal F$ denote the derived push to $S$ of sections with
+support of $\mathcal R$ on the centred derived pair space. For a
+bundle on $C\times T$ write $P_Z$ for push off $T$ with support
+in $Z$, in cohomological degree one.
+
+\smallskip\noindent\emph{Concentration.} This supported push of a bundle has no other
+cohomological degree. The closed part of $Z$ over the second
+coordinate line is the entire fibre of $\ell$ there. In the
+second affine chart, called the column, take local cohomology in
+the slope transverse to that fibre. The open complement in $Z$
+is the zero section in the first chart, called the row. There
+take local cohomology in the fibre coordinate. Both calculations
+are along one regular equation in a relative affine plane. Excision
+and the triangle for the closed subset prove the assertion and
+give a short exact sequence with the column as subobject. In each
+calculation the \v Cech complex is $[F\to F[z^{-1}]]$ in degrees $0,1$,
+with the localization map as differential. For a coordinate on a
+point line of weight $z_0$, inverse powers start with $z_0[-1]$.
+
+The centred space is quasi-smooth by \eqref{eq:D2} and has smooth
+truncation by \eqref{eq:R4}. Its structure sheaf in cohomological degree
+$-m$ is $\Lambda^m\mathcal E^\vee$. In a local Koszul presentation
+split off equations forming a regular sequence for the smooth
+truncation and subtract multiples of these from the others. The
+identification by exterior multiplication from degree $-1$ is
+intrinsic. Concentration gives
+\begin{equation}
+ \mathcal H^{1-m}(\mathcal F)=
+       a_*P_Z\big(\mathcal R|_{C\times T}
+                              \otimes\Lambda^m\mathcal E^\vee\big).\label{eq:R10}
+\end{equation}
+This computes cohomology sheaves. A further argument for the complex
+is required below.
+
+\subsection{Enumeration on the charts}
+
+Remove the common factor $J_0$ in \eqref{eq:R5}. Use point characters
+$\ell,Q$ at the corresponding fixed line, in the order
+$(q,c/q)$ on the row and $(c/q,q)$ on the column. The frames
+of the two bundles on each chart have these characters.
+The factors from the line and the supported coordinate and the
+two remaining polynomial generators are
+\[
+\begin{array}{c|c|c}
+ &\text{initial factor}&\text{polynomial generators}\\ \hline
+ \text{row}&\Delta\ell\,\det V\cdot\ell&\ell,\ \ell/Q\\
+ \text{column}&\Delta\ell\,\det V\cdot Q/\ell&Q/\ell,\ \ell^{-1}.
+\end{array}
+\]
+The exterior variables are the duals of
+$\Delta,V\ell^2,HQ,RQ/\ell$ by \eqref{eq:R7}--\eqref{eq:R9}. Write
+$\epsilon\in\{0,1\}$ for the number of copies of $\Delta^\vee$
+and set $h=1-\epsilon$. The minimum $q$-power is $-2$ in
+either chart. The row uses the top exterior power of $(V\ell^2)^\vee$
+and the column uses the two dual lines of $HQ,RQ/\ell$.
+The determinants of $V$ cancel since $H\otimes R=\det V$.
+The next power requires a change of one unit in $q$, so the
+complete list through $q^{-1}$ is
+\begin{equation}
+\begin{array}{c|c|c|c|c}
+ q\text{-power}&\text{chart and change from minimum}
+           &w&m&\text{line after removing }J_0\\ \hline
+ -2&\text{row}&-h&3-h&\OO\\
+ -2&\text{column}&-1-h&3-h&\OO\\ \hline
+ -1&\text{row, next inverse fibre power}&-h&3-h&\OO\\
+ -1&\text{row, add }(HQ)^\vee&1-h&4-h&H^\vee\\
+ -1&\text{column, fibre function}&-h&3-h&\OO\\
+ -1&\text{column, omit }(HQ)^\vee&-1-h&2-h&H .
+\end{array}\label{eq:R11}
+\end{equation}
+For example the column minimum carries
+$\Delta^{1-\epsilon}\ell/Q=q^{-2}c^{2-\epsilon}$.
+Powers of the slope change the $q$-degree by two. All weight
+spaces in use are finite. The filtrations computing each
+chart from \eqref{eq:R9} are exact after supported push by concentration.
+
+The sheaves in the last column, including their extensions at
+a fixed $(q,w,m)$, descend to $\mathbb P(V)$ before tensoring
+with $J_0$. Indeed \eqref{eq:R7}--\eqref{eq:R8}, the support and the remaining line
+are defined on $T\times\mathbb P(V)$. The two chart calculations
+and the triangle commute with pullback to $C$, as is also seen
+by the finite filtrations by vector bundles in each weight.
+At $q^{-1}$ the exterior degree is always $m=w+3$. At $w=0$
+only $\OO$ and $\OO(1)$ occur, at $w=-1$ only
+$\OO$ and $\OO(-1)$ occur, and at the other weights
+only one line occurs. Consequently every extension splits on
+$\mathbb P(V)\simeq\mathbb P^1$, by $H^1(\OO(r))=0$
+for $r\ge-1$. On the curve $H=T_C$. This proves the asserted
+direct sums for $\mathcal F$ at $q^{-1}$, as there is only
+one cohomological degree at each $w$.
+
+\subsection{The extension at the minimum}
+
+At $q^{-2}$ only $w=-1$ admits two terms. In that weight
+$\mathcal F$ has cohomology $a_*F$ in degree $-1$ from the row
+and $a_*G$ in degree $-2$ from the column, with $F=G=J_0$.
+The possible attaching class is in
+\begin{equation}
+                    \operatorname{Ext}^2_S(a_*F,a_*G).\label{eq:R12}
+\end{equation}
+The row has $\epsilon=0$, whereas the column has $\epsilon=1$.
+
+We recall the test for \eqref{eq:R12}. The Abel embedding $a$ is a smooth
+Cartier divisor with normal line $N$. Write $\mathcal F_*$ for
+this weight of $\mathcal F$ and put $P=\mathcal F_*[-1]$, so
+$P$ has its two cohomology sheaves in degrees $0,-1$. Under
+the isomorphism
+\[
+  \operatorname{Ext}^2_S(a_*F,a_*G)
+       \simeq\operatorname{Ext}^1_C(F\otimes N^\vee,G)
+\]
+the attaching class is represented, up to sign, by
+\begin{equation}
+ 0\longrightarrow G\longrightarrow
+    \mathcal H^{-1}(\LL a^*P)\longrightarrow F\otimes N^\vee
+                \longrightarrow0.\label{eq:R13}
+\end{equation}
+Indeed apply $\LL a^*$ to the truncation triangle with boundary
+$a_*F\to a_*G[2]$. Compose the pulled back boundary with the
+counit to $G[2]$ and restrict it to the negative truncation
+$(F\otimes N^\vee)[1]$ of $\LL a^*a_*F$. Adjunction and vanishing
+of $\operatorname{Ext}^2_C(F,G),\operatorname{Ext}^3_C(F,G)$
+give the isomorphism. These two operations on the triangle leave
+its middle cohomology in degree $-1$ unchanged and give \eqref{eq:R13}.
+
+Compute the pullback by taking the derived fibre product of the
+centred space with $C$ over $S$. This computes $\LL a^*$ of the
+supported push by the divisor resolution, the projection formula
+and the open complement triangle. The truncation stays $C\times T$
+and the new space is quasi-smooth. Its obstruction bundle
+$\widetilde{\mathcal E}$ fits into
+\begin{equation}
+         0\to N\to\widetilde{\mathcal E}\to\mathcal E\to0 ,
+\label{eq:R14}
+\end{equation}
+with $N$ pulled back along the marking. Indeed the differential
+of the determinant on the classical tangent factors through
+$T_C$, so its projection to the normal line is zero.
+
+Apply the same construction to the derived space of $(D,u)$
+above. Its corresponding exact sequence ends in $RQ/\ell$.
+The map of these sequences is the identity on $N$, so \eqref{eq:R14}
+is the pullback of that sequence by
+$\mathcal E\to RQ/\ell$. This map kills $\Delta$. In particular
+we may write
+\[
+ \widetilde{\mathcal E}=\Delta\oplus\widetilde{\mathcal E}_0
+\]
+compatibly with \eqref{eq:R7}, with $N\subset\widetilde{\mathcal E}_0$.
+
+By the calculation of \eqref{eq:R10}, the middle term of \eqref{eq:R13} is
+$P_Z$ of the line \eqref{eq:R5} tensored with
+$\Lambda^3\widetilde{\mathcal E}^\vee$, in the indicated weight.
+The maps in \eqref{eq:R13} correspond to the exterior sequence
+\begin{equation}
+ 0\to\Lambda^3\mathcal E^\vee
+   \to\Lambda^3\widetilde{\mathcal E}^\vee
+   \to N^\vee\otimes\Lambda^2\mathcal E^\vee\to0 .\label{eq:R15}
+\end{equation}
+Indeed the map from the original structure sheaf to the one
+after derived pullback induces the dual of the obstruction
+projection in degree $-1$ and its exterior powers in every
+degree. The quotient in \eqref{eq:R15} is the one extra exterior generator
+from the divisor resolution. Concentration identifies the
+induced inclusion with the first map in \eqref{eq:R13}. Equivalently one
+can push the two-term divisor resolution to $S$ and use the
+induced map on the degree $-2$ cohomology of $\mathcal F_*$.
+The divisor ideal kills this sheaf, so the arrow is precisely
+the inclusion of the zeroth Tor term. The two arrows can be
+identified after direct image along the Abel embedding, which
+is fully faithful on sheaves.
+
+Now \eqref{eq:R15} splits into two sequences according to whether
+$\Delta^\vee$ occurs. The left supported contribution uses
+$\Delta^\vee$ and the right one omits it by \eqref{eq:R11}.
+Consequently \eqref{eq:R13} splits and the attaching class in \eqref{eq:R12}
+vanishes. This argument does not require a lift of the marked
+point to a morphism from the original derived space to $C$.
+
+\subsection{The final projection}
+
+Restore the remaining pairing of \eqref{eq:R5} by the projection formula
+and push from $S\times B$ along $S$.
+Each occurrence of $J_0$ is replaced on $C\times B$ by $L$.
+The centred minimum $q^{-2}$ must use degree one in the symmetric
+algebra of \eqref{eq:R3}, giving $\kappa^i \RR\Gamma(K^i)[i]$ for $i=0,1$.
+The next centred power $q^{-1}$ uses its unit. All other powers
+are excluded by \eqref{eq:R3} and \eqref{eq:R11}. The exterior and supported
+degrees give $[m-1]$, to which the two reserved shifts add $[2]$.
+Thus the minimum gives the two translation terms in \eqref{eq:R2}.
+At $q^{-1}$ take the two row changes in order $i=0,1$ and
+the two column changes in order $i=1,0$. This gives precisely
+the two relative terms there, including the factor $K^{-1}$
+from $H$ in the column. This proves \eqref{eq:R2}.
+
+The proof gives a splitting over the whole Picard surface for
+these weights, including the locus where $L$ has a section.
+It uses the obstruction bundle on the smooth truncation and one
+derived intersection. It gives no general formality assertion for
+the centred pair space and no comparison of multiplication maps
+between charges.

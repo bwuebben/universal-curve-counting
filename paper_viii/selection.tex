@@ -1,0 +1,170 @@
+\section{The balanced series and its integral alternatives}\label{sec:series}
+
+\subsection{The specialization criterion}
+
+Return to the smoothing of Section~\ref{sec:trace} and put
+$t=g-1$. On $U$ use the spaces of Section~\ref{sec:config}.
+For a diagram of size $m$ and a length $k$ specify the input
+and the Euler grading as
+\begin{equation}\label{eq:input}
+     L_{\lambda,k}=\RR p_{M*}\ZZ[k+t(H_\lambda-m)],
+              \qquad J_{\lambda,k}=k-tH_\lambda .
+\end{equation}
+These data have the following meaning. For normal degrees
+$t,t$ the Euler characteristic of the line indexed by $(i,j)$
+in $V_\lambda$ is $-t(1+i+j)$, so \eqref{eq:incl} gives
+$J_{\lambda,k}$. The shift realizes the sign of
+Theorem~\ref{thm:function}. More explicitly, on each smooth fibre let
+$\rho:M_k\to C^{(k)}$ send the configuration to its sum.
+Before projection to the curve parameter one has the equality
+of constructible functions
+\[
+             \rho_*\big((-1)^{k+t(H_\lambda-m)}1_{M_k}\big)
+                         =f_{\lambda,k}.
+\] The calculation fixes the parity of the shift.
+It gives no identification of the ordinary complex with a
+virtual complex. We choose the indicated integral shift to
+state a comparison of graded groups.
+
+Write $X_l=(1-q^l)(1-q^{-l})$ and $X=X_1$ for a formal
+variable $q$. Use $z$ to record curve degree and $(-q)^J$
+to weight the stable-pair Euler grading. For a perfect complex
+$P$ write $\chi(P)=\sum_i(-1)^i\rk H^i(P)$.
+
+\begin{theorem}\label{thm:select}
+Suppose $F$ satisfies the equivalent conditions of
+Theorem~\ref{thm:radical}. For every $\lambda,k$ let
+$\overline L_{\lambda,k}$ be any object of its domain equipped
+with an identification of its restriction to $U$ with
+\eqref{eq:input}. Such extensions exist even in the smallest
+domain. Their images have the graded cohomology of
+\eqref{eq:input} on a smooth fibre, naturally after a common
+choice as in Theorem~\ref{thm:open}. In particular
+\begin{equation}\label{eq:shape}
+ \sum_{k\ge0}(-q)^{J_{\lambda,k}}\chi(F(\overline L_{\lambda,k}))
+             =\prod_{s\in\lambda} X_{h_s}^{t}.
+\end{equation}
+The same conclusion on Euler characteristics holds with $W_k$
+in place of $M_k$ and the indicated shift. Summing over the
+diagrams with multiplicity one, including the empty diagram,
+gives the balanced antidiagonal series
+\begin{equation}\label{eq:balanced}
+        A_g(z)=\sum_\lambda z^{|\lambda|}
+                         \prod_{s\in\lambda}X_{h_s}^{g-1}.
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+Proposition~\ref{prop:config} puts the inputs in the range of
+Theorem~\ref{thm:open}, which gives both the extensions by
+zero and the cohomology comparison. At identity transport
+\eqref{eq:lefschetz} gives the left side of \eqref{eq:shape}
+as
+\[
+ (-q)^{-tH_\lambda}(-1)^{t(H_\lambda-m)}
+                         \prod_s(1-q^{h_s})^{2t}.
+\]
+Since $X_l=-q^{-l}(1-q^l)^2$, the equality follows. All sums
+are degreewise Laurent series with a finite lower bound.
+\end{proof}
+
+For one additional handle remove the initial sign and monomial
+from \eqref{eq:shape}. The normalized factors for $(3)$ and
+$(2,1)$ are respectively
+\[
+ (1-q)^2(1-q^2)^2(1-q^3)^2,\qquad
+ (1-q)^4(1-q^3)^2 .
+\]
+Their linear terms are $-2$ and $-4$. Directly, at defect one
+the configurations are one or two copies of $C$, according to
+the number of corners. At genus two the Euler characteristic
+of each copy is $-2$. This recovers the difference without
+using the remaining coefficients.
+
+For genus one every shape contributes one. In degree two the
+two zero-defect ideals are $(x^2,y)$ and $(x,y^2)$, and in
+degree $m$ the answer is the number of partitions of $m$.
+Any operation retaining only one of the two ideals at the double
+would have changed the smooth input. Excision gives no way to
+supply a missing shape by an object supported at the node.
+
+\subsection{An ambiguity over the integers}
+
+To specify the strength of the selection statement we compare
+integral coordinates directly on series. We restrict here to
+positive genera. All $X_l$ are integral polynomials in $X$ of
+degree $l$ and divisible by $X$, by the recursion for
+$q^l+q^{-l}$ in $q+q^{-1}$. Consider the multiplicative group
+\[
+                     \mathcal G=1+z\ZZ[X][\![z]\!].
+\]
+Every element has a unique product expansion in
+$A_h(z^e)$, $h,e\ge1$, with integral exponents and finitely
+many $h$ at each $e$. Indeed the coefficient of $z^e$ of such
+a factor is $X^{h-1}$. After matching the coefficients below
+$e$, divide by the product already found and use the ordinary
+monomial basis in degree $e$. This also proves uniqueness from
+the first differing degree. Thus in this group specifying
+\eqref{eq:input}, the summation convention and the pairing test
+leaves just one element in every genus.
+
+Here is a different integral basis. Expand
+$X^{h-1}=\sum_l c_l q^l$ and define the single-particle factor
+\begin{equation}\label{eq:particle}
+                   P_h(z)=\prod_l(1-zq^l)^{-c_l}.
+\end{equation}
+Its coefficients are integral Laurent polynomials fixed by
+$q\leftrightarrow q^{-1}$, hence in $\ZZ[X]$ by the same
+recursion. Its linear coefficient is $X^{h-1}$. The proof
+above applies unchanged to $P_h(z^e)$. Over $\QQ$ the logarithm
+is $\sum_{a\ge1}z^a X_a^{h-1}/a$, giving the usual
+Gopakumar--Vafa multiple-cover expression in these variables.
+The two systems are related integrally by substitutions in
+degrees divisible by the starting degree, with identity diagonal.
+This comparison is in the group of evaluated series.
+
+\begin{proposition}\label{prop:ambiguity}
+Set $T_d=d(d+1)/2$. For fixed $t\ge0$, the elements
+$G\in\mathcal G$ with $[z]G=X^t$ and
+\begin{equation}\label{eq:bounds}
+        X^{td}\mid[z^d]G,\qquad
+                   \deg_X [z^d]G\le tT_d\qquad(d\ge1)
+\end{equation}
+are exactly
+\begin{equation}\label{eq:ambiguity}
+     A_{t+1}(z)\prod_{e\ge2}\prod_{et\le j\le tT_e}
+                       A_{j+1}(z^e)^{b_{e,j}},
+                  \qquad b_{e,j}\in\ZZ .
+\end{equation}
+Independent choices for all $t$ give integral bases after
+including all substitutions.
+\end{proposition}
+
+\begin{proof}
+For a diagram of size $d$, $H_\lambda\le T_d$, since each
+unordered pair of distinct boxes shares at most one row or
+column. This proves the bounds for $A_{t+1}$. They are stable
+under products and reciprocals by $T_a+T_b\le T_{a+b}$
+and recursion on the degree. For a factor in the indicated
+range its coefficient in degree $ed$ is divisible by $X^{jd}$
+and has degree at most $jT_d$. Use $jd\ge ted$ and
+$T_eT_d\le T_{ed}$. Conversely at the first unmatched degree
+$e$ the bounds on the residual series allow exactly the
+monomials $X^j$ in the stated interval. This proves the formula.
+The linear coefficient proves the last assertion.
+\end{proof}
+
+In genus one the product over diagrams is
+$A_1(z)=\prod_{e\ge1}(1-z^e)^{-1}$ by recording multiplicities
+of parts. Already $P_1(z)=(1-z)^{-1}$ has coefficient one
+instead of two in degree two. The change
+$A_1(z)\mapsto A_1(z)A_1(z^5)$ obeys \eqref{eq:bounds} and
+agrees through degree four. It gives eight instead of seven
+in degree five. Both alternatives fail Theorem~\ref{thm:select}
+with the same smooth inputs. In every genus, however, one can
+change basis and reexpress a product by changing its exponents.
+The geometric question for a compact threefold is therefore
+which smooth inputs and multiplicities its elementary
+contributions carry. Proposition~\ref{prop:compact} provides
+the trace test. It does not supply these inputs at multiple
+curves.

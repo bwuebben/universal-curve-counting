@@ -1,0 +1,202 @@
+\section{Recovering morphisms from negative twists}\label{sec:maps}
+
+Suppose $i:Z\hookrightarrow X\times\Pp^m$ is a closed immersion,
+$p$ the projection to the noetherian scheme $X$, and $\Phi_j A=
+\RR p_*((i_*A)(-j))$. We use Beilinson's resolution of the diagonal
+\cite{beilinson} to recover maps on a singular space $Z$.
+In particular we cannot treat a closed direct image as fully
+faithful on derived categories.
+
+\begin{lemma}\label{lem:tests}
+Let $A,C$ be bounded coherent complexes on $Z$. Suppose that on
+each open in an affine basis of $X$ one has
+\begin{equation}\label{eq:cross}
+ \rd_X(\Phi_j A,\Phi_l C)\in D^{\geq0}\qquad(j,l\geq0),
+\end{equation}
+where notation on the open denotes restriction. Then
+$\operatorname{Map}_Z(A,C)$ is discrete. Its set of components is
+the set of maps $\Phi_j A\to\Phi_j C$ for $0\leq j\leq m$
+commuting with multiplication by homogeneous coordinates.
+If such a system is given for all $j\geq0$, the corresponding
+morphism induces all the prescribed maps.
+\end{lemma}
+
+\begin{proof}
+First work on $P=X\times\Pp^m$ over an affine open. The vector
+bundle $G=\bigoplus_{j=0}^m\OO(j)$ has endomorphism algebra over
+$X$ concentrated in degree zero by projective space cohomology.
+The entries from $\OO(j)$ to $\OO(l)$ are homogeneous polynomials
+of degree $l-j$, zero for $l<j$. The functor
+$\RR p_*\rh(G,-)$ to right modules over this algebra is an
+equivalence on quasi-coherent complexes. Here are details for
+this application. The left adjoint is tensor with $G$ over the
+pulled-back algebra. The unit is an equivalence on free modules
+by projection formula, hence on all modules by the free module
+resolution, since the right adjoint preserves colimits. The
+right adjoint detects zero. Indeed the map from the tautological
+line of the first factor to the universal quotient on the second
+cuts out the diagonal regularly on $\Pp^m\times\Pp^m$. Its Koszul
+resolution has terms
+$\OO(-j)\boxtimes\Omega^j(j)$, $0\leq j\leq m$. Applying this
+resolution of the identity proves detection and hence the assertion.
+
+Compute module maps by the bar resolution by free modules, relative
+to the diagonal idempotents. In each simplicial degree the mapping
+spaces before totalization are products of spaces of maps between
+the tests, with finite vector space factors. They are discrete by
+\eqref{eq:cross}. The limit is therefore the ordinary equalizer
+imposing compatibility with the module actions. The coordinates
+generate those actions. This proves the assertion on $P$.
+Exactly the same argument gives discreteness on $P$ with source
+$(i_*A)(-t)$ for every $t\geq0$.
+
+To descend the map to $Z$, write $R=i_*\OO_Z$. Locally over $X$,
+resolve $R$ by $\OO_P$ in degree zero with the given unit and by
+finite sums of $\OO_P(-t)$, $t\geq0$, in negative degrees.
+Successive surjections onto coherent kernels give such a resolution.
+Inserting units gives
+\[
+ \operatorname{Map}_P(R^{\otimes h}\otimes i_*A,i_*C)
+                  \longrightarrow\operatorname{Map}_P(i_*A,i_*C).
+\]
+The source is discrete and the map is injective on components.
+In fact attach the negative terms of the tensor resolution in
+order of decreasing degree. The maps out of the successive
+quotients $(i_*A)(-t)[u]$, $u>0$, have contractible mapping
+spaces by the preceding vanishing. Take the inverse limit for a
+resolution infinite to the left. Now apply the free $R$-module
+resolution to compute maps on $Z$. The two arrows out of
+cosimplicial degree zero agree since they agree after insertion
+of a unit. This proves the claim on affine opens and thus by
+descent on $X$.
+
+Finally the Koszul complex of the $m+1$ coordinates has zero
+cohomology. For $j>m$ it represents $\Phi_j C$ by terms starting
+with $(\Phi_{j-1} C)^{\oplus(m+1)}$ in degree zero and ending with
+$\Phi_{j-m-1}C$ in degree $m$. By \eqref{eq:cross} maps from
+$\Phi_j A$ into this complex inject into the maps to its degree
+zero term, using the filtration by the terms. Compatibility with
+the coordinates proves the assertion by induction.
+\end{proof}
+
+\subsection{Application to the cycle maps}
+
+We now impose the bound of Theorem~\ref{thm:exchange}. We recall
+the two facts about the Hilbert schemes in a simultaneous
+deformation that will be used. For an ordered subdivision
+$\lambda=(a_1,\ldots,a_l)$ of $a$, put
+$H_\lambda=\prod_B H_{a_i}$, and let $p_\lambda:H_\lambda\to X_a$
+be the cycle map followed by addition. Write $U_a\subset X_a$ for
+the distinct-point locus.
+\begin{enumerate}
+\item For any coherent sheaf $L$ on $H_\lambda$ and vector
+bundle $G$ on $H_a$ the complex
+\begin{equation}\label{eq:red}
+ \rd_{X_a}(\RR p_{\lambda*}L,\RR\nu_{a*}G)
+\end{equation}
+has no negative cohomology, and degree zero injects under restriction
+to $U_a$. This holds also locally on $X_a$.
+\item Absolute differential forms on the $H_{a_i}$ admit a trace
+product after direct image on the cycle spaces. It is linear over
+the exterior algebra of base forms. On $U_a$ it wedges forms
+in the given order and sums over the ordered subdivisions.
+\end{enumerate}
+These are \cite[Lemma~3.1 and Proposition~3.3]{prim}. To check
+the hypotheses, for distinct points $x_i$ and $\sum m_i\le N$,
+ambient jets modulo $\mathfrak m_{x_i}^{m_i}$ can be prescribed
+simultaneously by polynomials of degree at most $\sum m_i-1$.
+For each $i$ multiply powers of linear forms vanishing at the
+other points and invert their product in the truncated local ring
+at $x_i$. The remaining polynomial there has degree at most
+$m_i-1$ in affine coordinates. Homogenize and sum.
+This uses only $\sum m_i-1\leq N-1\leq D$. Passing
+to the further quotient by the equation and its derivatives
+allows us to divide the space of variations by the line of the
+given equation. Thus \cite[Lemma~2.2]{prim} supplies the required
+dimension estimate also for nonreduced members. These arguments
+continue to hold for the systems of degree $D+d$ used below and
+for zero parts by inserting base bundles.
+
+For $D\geq2$ this argument has a natural limit. At a point
+of the multiple line $y^D=0$, the truncated quotient by
+the equation and its derivatives modulo $(x,y)^{D+2}$ still
+contains $x^{D+1}$. Variations of degree $D$ cannot supply
+that jet. This is a limitation of the sufficient criterion for
+the trace construction. The projection formula of
+Theorem~\ref{thm:abs} continues to hold.
+
+We will also need the first fact after closed push to
+$B\times S^{(a)}$. For clarity, the dimension estimate just cited
+is
+\[
+ \dim (H_\lambda\times_{X_a}H_a)|_{X_a\setminus U_a}
+               <\dim B+a .
+\]
+It is unchanged on the larger target. Indeed both maps factor
+through the same closed immersion. On pulling the first direct
+image in \eqref{eq:red} back to $H_a$ along the composite cycle
+map, its $j$th cohomology for $j\geq0$ meets the inverse image
+of the repeated locus in codimension at least $j+1$. The proper
+cohomological dimension bound gives this by restricting to
+the locus where the input fibre has dimension at least $j$,
+then using the displayed estimate. For $j<0$ codimension one
+suffices. Local Hom into a bundle on the smooth $H_a$, with support
+on that inverse image, therefore starts in degree one. Indeed
+the term for the $j$th cohomology sheaf starts at the codimension
+of the intersection of supports minus $j$, by the Cousin resolution
+of a bundle. One may truncate the pullback sufficiently far to
+the left for any fixed degree. Away from repeated positions the
+input direct image has no higher cohomology and its derived
+pullback is in nonpositive degrees. Adjunction and localization
+prove both assertions on the larger target.
+
+\subsection{Twisting the second factor}
+
+Call the factors of $X_a\times_B X_b$ first and second, and for
+$d\geq0$ write
+\[
+ \Phi^b_d(A)=\RR\pi_{1*}(A\otimes N_b\OO_S(-d)).
+\]
+When $b>0$, choose a common positive power $e$ of the norm of
+$\OO_S(1)$ very ample on $S^{(b)}$ for all $b\le N$.
+Such a power exists by ampleness after finite surjective pullback.
+Embed $X_a\times_B X_b$ over $X_a$ using this embedding of the
+second ambient symmetric power. The tests in Lemma~\ref{lem:tests}
+are the exponents divisible by $e$. Every coordinate arrow is a
+linear combination of multiplications by $u^{\boxtimes b}$, with
+$u\in U_e$. Indeed the sections on the symmetric power are the
+invariant tensors and pure powers span them by polarization.
+For $b=0$ use the identity test.
+
+Consider a list $(a_i,b_i)$ of total $(a,b)$, and set
+\[
+ A=P_{a_1,b_1}\star\cdots\star P_{a_l,b_l},\qquad C=P_{a,b}.
+\]
+Formula \eqref{eq:test} gives
+\begin{align}
+ \Phi^b_d(C)&=N_aK\otimes
+           \RR\nu_{a*}(\Lambda^b V_{a,d}^\vee)[-b],
+            \label{eq:tests}\\
+ \Phi^b_d(A)&=N_aK\otimes\RR p_{\lambda*}
+       \left(\boxtimes_{B,i}\Lambda^{b_i} V_{a_i,d}^\vee\right)[-b].
+                   \nonumber
+\end{align}
+In the second line use multiplicativity of the norm under addition
+and relative K\"unneth. The exterior product inside the push is
+ordinary, since the Hilbert schemes are flat over $B$ and the
+factors are bundles. The common shift cancels. Thus \eqref{eq:red}
+gives \eqref{eq:cross} even for two different exponents.
+
+Consequently the space of operations on the indicated list is
+discrete. We can check equality of operations after closed push
+to $B\times S^{(a)}\times S^{(b)}$, on smooth curves with distinct
+first positions. Indeed Lemma~\ref{lem:tests} detects them on the
+first space by their tests. There they are detected on $U_a$ by
+\eqref{eq:red}. These test objects on $U_a$, up to their common
+shift, are bundles, and closed push is faithful on their sheaf
+maps. Smooth curves are dense there. For $a>0$ this follows by
+ordering the points and using the open of a projective bundle of
+equations through them over the space of distinct plane points,
+by interpolation. For $a=0$ use density in $B$.
+This detection statement concerns only the operations just
+specified. In particular it need not persist on a single fibre.

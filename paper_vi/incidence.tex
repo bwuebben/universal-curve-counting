@@ -1,0 +1,248 @@
+\section{Two transforms of the incidence ideal}\label{sec:inc}
+
+We work over $\CC$. Pullbacks, tensor products and direct images of
+complexes are derived unless specified otherwise. The superscript
+$[a]$ on a line bundle denotes the ordinary direct image of its
+restriction to the universal finite flat subscheme. For $A_a$ we
+use smoothness and dimension $2a$ by Fogarty's theorem, in the
+plane chart of \cite[Proposition~3.2.2]{hai}. Each finite set of
+the projective plane lies in such a chart.
+
+We shall use two dimension estimates. The punctual scheme of length
+$m$ at a prescribed point of the plane has dimension at most $m-1$.
+Indeed, in a frame of the quotient algebra we have commuting
+nilpotent matrices and a cyclic vector. For a fixed Jordan type of
+the first matrix with centralizer of dimension $c$ these have at
+most
+\[
+ (m^2-c)+(c-1)+m
+\]
+parameters, since the second matrix has trace zero and the identity
+has nonzero trace. Subtract the dimension $m^2$ of the frame group.
+This argument bounds dimension on the reduction, which suffices.
+On any plane divisor each distinct position contributes at most one
+parameter. Thus the subschemes of length $b$ on the divisor have
+dimension at most $b$. They are the zero scheme of the section
+of the rank $b$ bundle $\OO(D)^{[b]}$ defined by the equation.
+They form a complete intersection of pure dimension $b$. The same
+argument on the fibres of the universal family, by the fibrewise
+criterion for a regular sequence, gives the regular embedding
+$H_b\subset A_b\times B$ and flatness over $B$. In particular
+$H_b$ is Cohen--Macaulay, even when the evaluation of equations
+of degree $D$ on a cluster is not surjective. The same statements
+hold after change to any smooth base of equations.
+
+\subsection{The sign functor}
+
+Write $\rho:A_b\to S^{(b)}$ and $s:S^b\to S^{(b)}$ for the
+cycle and quotient maps. Put
+\[
+ D_b=(A_b\times_{S^{(b)}}S^b)_{\rm red},\qquad
+ \pi:D_b\to A_b,\quad q:D_b\to S^b.
+\]
+Haiman's theorem \cite[\S3.8, Theorem~1]{hai} gives
+Cohen--Macaulayness. Since $\pi$ is finite over a smooth scheme
+of the same dimension, it is flat. Its degree is $b!$ and
+$\pi_*\OO_{D_b}$ has the regular representation on fibres, by
+the open of distinct positions and local constancy of the ranks
+of the isotypic summands. This is again local in a plane chart.
+From now on, an extra parameter is introduced by base change of
+this diagram, without any further reduction.
+
+Let $V=\OO^{[b]}$ on $A_b$. Each label lies in the universal
+subscheme $W$, scheme-theoretically by reducedness. Hence $D_b$
+is a closed subscheme of the $b$-fold fibre power of $W$ over
+$A_b$. The surjection
+$V^{\otimes b}\to\pi_*\OO_{D_b}$ induces an isomorphism
+\[
+ \det V\xrightarrow{\sim}(\pi_*\OO_{D_b})^{\sgn}
+\]
+on taking the alternating parts, since both have rank one.
+For perfect permutation-equivariant inputs on $R\times S^b$,
+with parameter scheme $R$ suppressed from the maps, define
+\[
+ \Psi(G)=(\pi_*\LL q^*G)^{\sgn}\otimes(\det V)^{-1}.
+\]
+We use the image of the alternating idempotent, forgetting the
+sign action. Thus $\Psi(\OO)=\OO$. The functor preserves perfect
+complexes and commutes with derived changes of $R$ by finite
+flatness, exactness of the projector and flatness of the products
+over $R$.
+
+\begin{lemma}\label{lem:mckay}
+For perfect equivariant $G,J$ and $R$ of finite type the evaluation
+map induces an equivalence on $R\times S^{(b)}$
+\begin{equation}\label{eq:mckay}
+ (s_*\rh(G,J))^{\mathfrak S_b}
+       \longrightarrow\RR\rho_*\rh(\Psi G,\Psi J).
+\end{equation}
+It commutes with tensoring the target by a line from the symmetric
+power and with derived change of parameter.
+\end{lemma}
+
+\begin{proof}
+Pull the left side back along $\rho\pi=sq$. The counit on the
+ordered power followed by evaluation acts on $\LL q^*G$ with values
+in $\LL q^*J$. Push by $\pi$, apply the projection formula and
+pass to the sign summands with the same determinant twist. Adjunction
+gives the arrow. This construction takes place in quasi-coherent
+complexes, since pullback from the symmetric power can be unbounded.
+Both final objects are bounded coherent. All squares for changes
+of $R$ are Tor independent. In particular the comparison commutes
+with derived restriction to closed points of $R$.
+
+Over a point the functor $\Psi$ is an equivalence. To specify the
+direction, the equivalence in \cite[Corollary~2.8]{krug} is
+$\Phi(E)=\RR q_*\pi^*E$. Here $D_b$ is the universal
+permutation cluster by \cite[Theorem~6]{hai}, as can be checked
+in a plane chart containing the full support. With
+$U(G)=(\pi_*\LL q^*G)^{\mathfrak S_b}$ one has
+\[
+ \rd(E^\vee,U(G^\vee))
+   \simeq\RR\Gamma(D_b,\pi^*E\otimes\LL q^*G^\vee)^{\mathfrak S_b}
+   \simeq\rd_{\mathfrak S_b}(G,\Phi(E)).
+\]
+Thus $U$ is the inverse conjugated by perfect dualities, as in
+the reverse transform of \cite[p.~2 and proof of Proposition~2.9]{krug}.
+Here we follow the direction of the proof there, since the
+display of that proposition interchanges the projection letters
+in diagram (6).
+The two twists in $\Psi$ are equivalences. Applying global
+sections to \eqref{eq:mckay} gives the map on derived morphisms
+induced by $\Psi$. This is also true if $J$ is twisted by a
+line pulled back from the symmetric power. Testing with large
+positive powers of an ample line therefore kills the cone by
+Serre vanishing and generation. Derived Nakayama applied at the
+closed points of $R\times S^{(b)}$ finishes the proof.
+\end{proof}
+
+\subsection{Images and minors}
+
+For a parameter $R$, let $I$ be the ideal of a family $Z$ of
+length $a$ on $S$. Write $I^{\boxtimes b}$ for the external power
+over $R$ with its natural permutation action. The image in $\OO$
+of $\cH^0\Psi(I^{\boxtimes b})$ is the ideal of maximal minors of
+\begin{equation}\label{eq:columns}
+           p_*(I|_W)\longrightarrow V
+\end{equation}
+on $R\times A_b$, using ordinary restriction. Indeed the inputs
+are flat over the parameter, and zeroth cohomology of their
+derived pullback is ordinary pullback. Sections on the fibre power
+of $W$ are generated by pure tensors of sections on $W$, locally
+on this base. They surject after restricting to the closed subscheme
+$D_b$ and pushing by the finite map. Passing to the alternating
+summand takes precisely the wedges of $b$ columns. In a frame,
+division by the generator of $\det V$ gives the minors. This
+argument needs no freeness of the source of \eqref{eq:columns}.
+Its cokernel is $p_*\OO_{Z\cap W}$.
+
+\begin{proposition}\label{prop:fit}
+For $R=A_a$ one has
+\[
+              \Psi(I^{\boxtimes b})=\cL_{a,b}.
+\]
+Now take $R=H_a$ and let $E=\OO(-Y)$, $F=I/E$, considered as a
+sheaf on the surface with parameter $H_a$. For the closed embedding
+$j:H_a\times_B H_b\hookrightarrow H_a\times A_b$ one has
+\[
+             \Psi(F^{\boxtimes b})=j_*\cD_{a,b}.
+\]
+Both equalities identify the natural maps to the respective
+structure sheaves. Each ideal is flat over either of the two
+Hilbert schemes in its definition. Formation of the second ideal
+commutes with derived specialization in $B$.
+\end{proposition}
+
+\begin{proof}
+We recall the depth argument. On a Cohen--Macaulay scheme take
+a complex represented locally in degrees $[-l,0]$ by vector
+bundles. At a minimal point of the union of its negative cohomology
+supports the negative cohomology modules have finite length. If
+the local dimension there is at least $l$, local cohomology at
+the maximal ideal of the complex has no negative degrees, by the
+spectral sequence on the terms. But a nonzero negative module
+in the lowest degree would survive in the spectral sequence on
+cohomology, in local degree zero. Thus such a point cannot occur.
+The length $l$ may be chosen separately at each candidate point.
+In particular a complex of this amplitude supported in codimension
+at least $l$ is a sheaf. Where nonzero it is Cohen--Macaulay of
+codimension $l$, by the depth bound from its resolution.
+
+The ideal $I$ has a resolution of length at most one. For instance,
+a sheaf of a finite flat subscheme in the relative plane has a
+length-two resolution locally, using the two commuting coordinate
+operators on its finite locally free algebra and the differences
+from the surface coordinates. These differences form a Koszul
+resolution, by successive division by monic linear operators.
+The assertion for $I$ follows from the ideal sequence. This also
+works at a fixed cluster or over a singular parameter.
+
+On $A_a\times D_b$ consider the cone of
+$\LL q^*I^{\boxtimes b}\to\OO$. If precisely $k$ labels meet $Z$,
+counting repetitions, the cone is zero for $k=0$ and has free
+amplitude $[-k-1,0]$ otherwise. Indeed the other ideals are units
+locally. For a fixed $Z$, a block of $m$ labels sharing one position
+in $Z$ contributes at most $m-1$ parameters in place of $2m$.
+There are finitely many multiplicity patterns. The locus of
+the indicated coincidences thus has codimension at least $k+1$
+when $k>0$, since ordering is finite. The depth argument kills
+negative cohomology of the cone. Consequently the derived pullback
+is a sheaf injecting into $\OO$. The calculation of minors proves
+the first assertion.
+
+For the second, $F$ is flat over $H_a$ by
+$0\to F\to\OO_Y\to\OO_Z\to0$, and has a resolution of length at
+most one on the surface by $0\to E\to I\to F\to0$.
+On $H_a\times D_b$ the derived pullback of the external power
+has amplitude $[-b,0]$. Its support requires every position to
+lie on the divisor. This costs at least $b$ dimensions by the
+punctual bound. The product is Cohen--Macaulay. Hence the pullback
+is a sheaf, and so is its transform. The latter has a locally
+free resolution of length at most $b$ locally, by finite flatness
+of $\pi$ and the direct summand property. It too is Cohen--Macaulay
+of codimension $b$ on its support. The same proof applies to
+$\OO_Y$.
+
+We claim that the quotient from $\Psi(\OO)$ to
+$\Psi(\OO_Y^{\boxtimes b})$ cuts out exactly $j$. Choose a local
+equation $f$ near the finite support. In the labelled product one
+imposes $f$ in every slot. After restricting to $D_b$ the kernel
+of this quotient is generated by tensors with an entry $fv$,
+$v\in V$, and arbitrary entries in the other slots. Indeed the
+labelled algebra is a quotient of the tensor algebra
+$V^{\otimes b}$ over the parameter ring, with its componentwise
+multiplication. Taking wedges with the remaining columns yields all
+entries of multiplication by $f$ on $V$. These generate the same
+ideal as the entries of $f^{[b]}$, by applying multiplication to
+the unit in one direction and using the structure constants in
+the other. This proves the claim, including its scheme structure.
+
+The morphism induced by $F\to\OO_Y$ is an isomorphism away from
+a common position. Requiring a position on the divisor to belong
+to the finite $Z$ costs at least one more dimension in the preceding
+bound. Purity therefore gives injectivity. Lifting the columns of
+$F$ to $I$ and reducing the minors modulo the entries of $f^{[b]}$
+computes its image. These lifts generate after ordinary restriction
+and finite push, by right exactness. On $W\subset Y$ the cokernel
+of the columns is again $p_*\OO_{Z\cap W}$. This gives the asserted
+Fitting ideal on the product over $B$.
+
+The arguments for the two transforms apply at every fixed first
+cluster. Derived restriction in the first parameter consequently
+gives sheaves in degree zero, including for the closed push by $j$
+since the product over $B$ is flat over $H_a$. This proves flatness
+by the fibre criterion. Symmetry gives flatness on the other
+side. The injection on the curve product remains injective on
+each fibre over $B$ by the same argument, so its cokernel is also
+flat over $B$. Ordinary base change of the Fitting presentation
+now agrees with derived pullback of the ideal.
+\end{proof}
+
+\begin{example}
+In a plane chart over $\CC[t]$ take
+$Z=(x^2-t,y)$ and $W=(x^2,y)$, writing ideals for subschemes.
+The intersection algebra is free of rank two over $\CC[t]/(t)$.
+Its zeroth Fitting ideal over $\CC[t]$ is $(t^2)$. Reducing the
+pulled-back incidence on this test family would lose an order of vanishing even
+on the smooth line $y=0$.
+\end{example}

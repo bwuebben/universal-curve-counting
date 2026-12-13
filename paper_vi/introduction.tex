@@ -1,0 +1,274 @@
+\section{Introduction}
+
+On a smooth curve the Hilbert scheme of $a$ points is the
+$a$th symmetric power. A differential form of degree $b$ on
+this space vanishes if $b>a$. On a singular curve the
+cotangent complex can have a term in degree $-1$, and its
+derived exterior powers can be nonzero in arbitrarily high
+degrees. This makes it possible to ask how forms of degree $b$
+on the Hilbert scheme of $a$ points are related to forms of
+degree $a$ on the Hilbert scheme of $b$ points.
+
+The symmetry appears after removing products. At a cycle of
+distinct smooth points one can multiply forms by wedging them
+on disjoint groups of points and summing over the subdivisions
+of the cycle. The extension of this operation across collisions
+gives an algebra on the symmetric powers \cite{prim}. Its
+derived indecomposables measure what remains after taking
+products and their relations into account. In positive bidegrees
+other than $(1,1)$ they are supported on cycles concentrated
+at a single singular point \cite[Theorems~5.2 and~15.1]{prim}.
+
+In integral coherent $K$-theory, interchanging the two degrees
+preserves the classes of these contributions after a determinant
+twist \cite[Theorem~13.1]{prim}. The equality takes place on
+the singular scheme. The complexes themselves live on different
+symmetric powers. Can one recover both from a single complex
+on the product, together with their differentials and the actions
+of both local rings?
+
+For plane curves we construct such a complex. The construction
+begins with two finite subschemes of the same curve. There are
+two results. For absolute differentials on the total Hilbert
+schemes over the complete linear system, the two projections
+give the desired exterior powers in all lengths. To compare
+relative differentials we construct a multiplication before
+either projection. For curves of degree $D$ this gives the
+comparison of indecomposables when both degrees are at most
+$D+1$. The latter result applies also to a fixed curve.
+
+A node illustrates why the grading matters. Write $x$ for the
+node and use the convention that a derived exterior power of
+degree $b$ is shifted by $[b]$. In length two and exterior
+degree one, removing products leaves the Jacobian Koszul complex
+at $2x$ \cite[Theorem~10.1]{prim}. In the local equation $uv=0$
+this is the Koszul complex on $v,u$, ending in degree zero.
+In length one and exterior degree two there are no products
+to remove. The shifted second derived exterior power at $x$
+has the same two one-dimensional cohomology groups, now in
+degrees $-3,-2$ instead of $-1,0$. The alternating sums vanish
+in both cases. Section~\ref{sec:examples} recovers the shift
+from the joint complex on the graph $x\mapsto(2x,x)$.
+
+\subsection{The two projections}
+
+Write $S=\Pp^2_{\CC}$, $K=\omega_S$ and $B=|\OO_S(D)|$, $D>0$.
+Let $Y\subset S\times B$ be the universal divisor and put
+\[
+ A_a=S^{[a]},\qquad H_a=Y^{[a]}_B,\qquad
+ X_a=Y^{(a)}_B,\qquad \nu_a:H_a\longrightarrow X_a .
+\]
+Here brackets designate a Hilbert scheme of points, parentheses
+a symmetric power, and $\nu_a$ is the cycle map. Both spaces of
+length zero over $B$ are $B$. Denote by $N_aK$ the descent of
+$K^{\boxtimes a}$ to the symmetric power, or its pullback.
+On the Hilbert scheme it is
+$\det K^{[a]}\otimes(\det\OO^{[a]})^{-1}$ in tautological bundle
+notation.
+
+Consider the incidence of $Z\in A_a$ and $W\in A_b$. On
+$A_a\times A_b$ let
+\[
+ \cL_{a,b}=\Fitt_0(p_*\OO_{Z\cap W}),
+\]
+where the subschemes are universal, the intersection is ordinary
+and $p$ forgets the point of $S$. Let
+$i:H_a\times_B H_b\to A_a\times A_b$ forget the equation.
+Write $\cD_{a,b}$ for the image of $i^*\cL_{a,b}\to\OO$, or
+equivalently the same Fitting ideal formed on the curve product.
+Set
+\begin{equation}\label{eq:kernel}
+ \cB_{a,b}=
+ \rh(\LL i^*\cL_{a,b},\cD_{a,b})
+       \otimes(N_aK\boxtimes_B N_bK).
+\end{equation}
+The incidence ideal records multiplicity. For example, the
+length-two subschemes with ideals $(x^2-t,y)$ and $(x^2,y)$
+on the same line meet only at $t=0$. Their intersection algebra
+has two generators over $\CC[t]$, each killed by $t$, and the
+pulled-back Fitting ideal is $(t^2)$ (Section~\ref{sec:inc}).
+
+The distinction between the two arguments of the derived Hom
+matters already for $a=b=1$. The surface diagonal has two
+equations. On a smooth curve its diagonal is Cartier. The
+difference supplies a degree-one term on the diagonal, used in
+Section~\ref{sec:exchange}.
+
+\begin{theorem}\label{thm:abs}
+For every $D>0$ and $a,b\geq0$, the two projections from
+$H_a\times_B H_b$ satisfy
+\begin{align}
+ \RR\pr_{1*}\cB_{a,b}&\simeq N_aK\otimes
+           \LL\Lambda^b L_{H_a/\CC}[-b],\label{eq:absolute}\\
+ \RR\pr_{2*}\cB_{a,b}&\simeq N_bK\otimes
+           \LL\Lambda^a L_{H_b/\CC}[-a].\nonumber
+\end{align}
+Interchange of the two incidence factors takes one construction to
+the other. In particular the two right sides have isomorphic direct
+images on the whole linear system.
+\end{theorem}
+
+The differentials here are absolute. If $H_a$ and $H_b$ are smooth,
+taking cohomology gives
+\[
+ H^{k-b}(H_a,N_aK\otimes\Omega^b_{H_a})
+   \simeq H^{k-a}(H_b,N_bK\otimes\Omega^a_{H_b}).
+\]
+For the universal line, $H_2$ is a projective plane bundle
+over the dual plane. At $(a,b)=(2,0)$ the norm restricts to
+$\OO(-3)$ on each fibre. Its second direct image is the bundle
+of top forms on the dual plane (Section~\ref{sec:examples}).
+
+\subsection{Removing products}
+
+To pass from absolute to relative forms one must remove
+differentials pulled back from the linear system. After the
+first projection these are precisely the forms in first length
+zero. After the second projection it is the other axis that
+plays this role. The reason for constructing the product on
+pairs of cycles is that either operation leaves the
+indecomposables of strictly positive bidegree unchanged.
+
+We recall the conventions for relative differentials. On sequences
+of complexes on $X_a$ use convolution
+\[
+ F\star G=\RR{\rm add}_*(F\boxtimes_B^{\LL}G)
+\]
+under addition of cycles. On pairs of symmetric powers add each
+cycle separately. Both operations use the usual sign for complexes,
+and $H^j(C[t])=H^{j+t}(C)$. We use the derived category of
+quasi-coherent complexes with its mapping spaces. A commutative
+algebra includes coherent symmetry and associativity.
+
+For the family $Y/B$, or its pullback to a smooth quasi-projective
+complex base, put
+\[
+ \cC_{a,b}=\RR\nu_{a*}(\LL\Lambda^b L_{H_a/B})[b].
+\]
+Use the multiplication of \cite[Theorems~2.1 and~15.1]{prim}
+for the given surface presentation. On distinct points the product
+sums wedge products over ordered subdivisions. Write $Q_{a,b}$ for
+its derived indecomposables, that is, the left derived functor of
+quotienting the augmentation ideal by products. In length one
+$Q_{1,b}=\cC_{1,b}$. We retain this convention throughout,
+including $Q_{1,1}=L_{Y/B}[1]$. The singular contribution in
+\cite[Definition~5.1]{prim} further removes the dualizing forms
+in this one bidegree among positive pairs.
+
+Set $P_{a,b}=\RR(\nu_a\times_B\nu_b)_*\cB_{a,b}$. Its two
+projections to cycle spaces are denoted by $\pi_1,\pi_2$.
+All statements through a bound $N$ retain operations whose output
+lies in $0\leq a,b\leq N$. In these degrees the free resolutions
+for positive total degree use no larger bidegrees.
+
+\begin{theorem}\label{thm:exchange}
+Let $D\geq1$ and $1\leq N\leq D+1$. Through this bound the complexes
+$P_{a,b}$ form a commutative algebra for convolution, with unit in
+$(0,0)$. Interchange acts by an involution of the algebra.
+Under \eqref{eq:absolute} the projected multiplication on the
+first space is the trace of absolute forms, with the indicated
+norms and shifts. The analogous assertion holds on the second.
+
+Write $\cQ_{a,b}$ for the derived indecomposables of $P$.
+For $a,b>0$ there are equivalences
+\begin{align}
+ \RR\pi_{1*}\cQ_{a,b}&\simeq N_aK\otimes Q_{a,b}[-2b],
+                \label{eq:mixed}\\
+ \RR\pi_{2*}\cQ_{a,b}&\simeq N_bK\otimes Q_{b,a}[-2a].\nonumber
+\end{align}
+For $a,b>0$ with $(a,b)\ne(1,1)$ the support of $\cQ_{a,b}$ lies in
+\[
+ \{(ax,bx):x\in\Sigma\},\qquad
+ \Sigma=\operatorname{Sing}(Y/B).
+\]
+For $(1,1)$ replace $\Sigma$ by $Y$. These are containments of
+closed sets. The algebra, comparisons \eqref{eq:mixed} and support
+containments specialize by derived pullback to families of nonzero
+equations of degree $D$ over smooth quasi-projective bases.
+\end{theorem}
+
+The bound comes from interpolating jets. Polynomials of degree
+$D$ suffice for the simultaneous jet conditions used in the
+trace construction through length $D+1$. On a multiple line
+the next order can fail (Section~\ref{sec:maps}). This explains
+where our proof of multiplicativity stops. Theorem~\ref{thm:abs}
+uses no such interpolation.
+
+There is no assumption of reducedness on a member. After specialization
+the absolute forms in the first part of the theorem are pulled
+back from the total Hilbert schemes. In contrast the $Q$'s in
+\eqref{eq:mixed} are formed using relative cotangent complexes of
+the specialized family itself.
+
+For a reduced member with a singular point $x$, both projections
+are finite on the support in positive bidegrees other than $(1,1)$.
+Consequently
+\begin{equation}\label{eq:dimensions}
+ \operatorname{length}_{ax}\cH^j Q_{a,b}
+    =\operatorname{length}_{bx}\cH^{j+2b-2a} Q_{b,a}.
+\end{equation}
+For instance one can compare $(2,3)$ and $(3,2)$ in the interior
+of the range. Neither the differentials nor the two local ring
+actions can be recovered from this equality of lengths. On the
+edge $b=1$ the joint complex itself can be described on a graph
+(Section~\ref{sec:examples}). In this case interchange on a
+single cycle space is already known, even for diagrams of
+restrictions to subunions \cite[Theorem~6.1]{sub}. Here both
+cycles are retained and the construction also applies when both
+degrees exceed one.
+
+\subsection{Method and related work}
+
+The class formula of \cite[Theorem~13.1]{prim} applies much more
+generally than Theorem~\ref{thm:exchange}. Its local calculation uses
+a symmetry of a partition sum, related to the finite Macdonald
+polynomial identities of Rains and Warnaar
+\cite[\S3, in particular Lemma~3.1]{rw}. We use no character
+calculation. Instead we consider two different restrictions of
+the incidence ideal, one derived and one given by its image.
+Each admits a description by the isospectral Hilbert scheme.
+The sign summand with the determinant normalization occurs in
+Arinkin's construction of a sheaf on the product of a Hilbert
+scheme and a compactified Jacobian
+\cite[(4.1), Proposition~4.2]{arink}. Li uses the sign construction
+over a family of spectral curves including nonreduced members
+\cite[(1.4), Proposition~1.3.2]{li}. Here the two inputs are
+universal ideals. We identify their transforms by minors on
+the surface and the curve, respectively. The resulting two ideals
+each have a symmetry in the two lengths which survives passage
+to the derived Hom.
+
+The equivalence used to compute Hom is the derived McKay
+correspondence in the direction from ordered powers to Hilbert
+schemes, as in Krug \cite[Corollary~2.8 and Proposition~2.9]{krug}.
+It gives the symmetric power of a single deformation complex.
+The latter occurs in the surface stable-pair calculation of
+Kool and Thomas with Panov \cite[Appendix~A, (91)--(94)]{kt}.
+For us it is essential to vary this identification under
+multiplication by a polynomial, even at clusters where the
+polynomial vanishes.
+
+The problem in passing to relative differentials is that taking
+two filtrations of one complex gives no identification of their
+individual quotients. We construct the product before either
+projection. To recover a map on both symmetric powers we first
+twist negatively on one and construct maps of direct images on
+the other. A depth estimate for products of Hilbert schemes gives
+the vanishing of negative morphism groups even between different
+twists. This lets us recover the map, including its compatibilities,
+by a resolution of the projective diagonal. The twists are
+needed even for the support statement. For example, on a
+product of projective lines $\OO(-1)\boxtimes\OO(-1)$ is
+nonzero but both of its derived direct images vanish.
+
+It remains to show that the two choices of projection give the
+same multiplication. On a smooth curve we can check this with
+one set of points distinct. The odd cohomology line at a matched
+pair then prevents two points in the second set from being
+assigned to the same point of the first. The resulting bound on
+the dimensions of the collision loci proves injectivity of
+restriction for the maps in question. Finally, removing the
+generators of length zero in one coordinate converts absolute
+forms to relative forms and leaves all mixed indecomposables
+unchanged. Repeating the argument with twists also determines
+their joint support.

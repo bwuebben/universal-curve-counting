@@ -1,0 +1,95 @@
+\pdfoutput=1
+\documentclass[11pt]{amsart}
+
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[margin=1.2in]{geometry}
+\usepackage{booktabs}
+
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\hypersetup{pdfauthor={Bernd Johannes Wuebben},
+  pdftitle={A one-mark criterion for specialization in local curve counting}}
+\setlength{\emergencystretch}{2em}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{question}[theorem]{Question}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\CC}{\mathbb C}
+\newcommand{\QQ}{\mathbb Q}
+\newcommand{\ZZ}{\mathbb Z}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\AAff}{\mathbb A}
+\newcommand{\LL}{\mathbf L}
+\newcommand{\RR}{\mathbf R}
+\newcommand{\Gm}{\mathbb G_m}
+\newcommand{\Sym}{\operatorname{Sym}}
+\newcommand{\Hilb}{\operatorname{Hilb}}
+\newcommand{\Hom}{\operatorname{Hom}}
+\newcommand{\Ext}{\operatorname{Ext}}
+\newcommand{\cH}{\mathcal H}
+\newcommand{\cC}{\mathcal C}
+\newcommand{\cP}{\mathcal P}
+\newcommand{\cJ}{\mathcal J}
+
+\newcommand{\one}{\mathbf 1}
+\newcommand{\PP}{\mathbb P}
+\newcommand{\End}{\operatorname{End}}
+\newcommand{\Pic}{\operatorname{Pic}}
+\newcommand{\Perf}{\operatorname{Perf}}
+\newcommand{\rk}{\operatorname{rk}}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\pt}{\mathrm{pt}}
+\newcommand{\cD}{\mathcal D}
+\newcommand{\cV}{\mathcal V}
+\newcommand{\eu}{\chi_{\rm top}}
+\newcommand{\vir}{\mathrm{vir}}
+\newcommand{\HH}{\mathbb H}
+\newcommand{\moduli}{\mathcal M}
+\newcommand{\cF}{\mathcal F}
+\newcommand{\kk}{\Bbbk}
+\title[Specialization in local curve counting]{A one-mark criterion for specialization\\ in local curve counting}
+\author{Bernd Johannes Wuebben}
+\subjclass[2020]{14N35 (primary); 14F08, 14H10, 14C05 (secondary)}
+\keywords{nodal curves, stable pairs, specialization, monodromy, integral generators}
+\date{December 13, 2026}
+\begin{document}
+\begin{abstract}
+Let $\pi$ be a smoothing of an integral nodal projective complex
+curve over a small polydisc with independent node parameters. For
+the coordinate stratification let $F$ be an exact strong symmetric
+monoidal functor from a full thick tensor subcategory of integral
+constructible complexes containing the unit and $\RR\pi_*\ZZ$ to
+perfect integral complexes. We prove that $F$ annihilates all
+boundary-supported objects precisely when the trace pairing on
+$H^1(F(\RR\pi_*\ZZ)\otimes\QQ)$ is nondegenerate. For complexes with
+unipotent integral monodromy off the boundary, this rational test on
+one moving point recovers the graded cohomology of a smooth stalk,
+including torsion.
+
+For stable pairs on a split local Calabi--Yau curve with equal
+normal degrees, we compute the signed antidiagonal contribution over
+each divisor of the section's cokernel. On the smooth locus we take
+the derived direct images of constant integral sheaves on double
+nested Hilbert schemes, shifted for these signs, once per monomial
+ideal. The criterion recovers the balanced series of Bryan and
+Pandharipande and of Monavari for every extension in the domain.
+\end{abstract}
+\maketitle
+\input{introduction}
+\input{pairing}
+\input{open}
+\input{compact}
+\input{configurations}
+\input{pairs}
+\input{twists}
+\input{selection}
+\input{references}
+\end{document}

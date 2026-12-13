@@ -1,0 +1,13 @@
+Small lattices m=2,4,6 n=3..9 k=0..9: 210
+Counts by pair of torsion orders: [((1, 1), 165), ((2, 1), 15), ((3, 1), 6), ((3, 3), 12), ((5, 5), 6), ((7, 7), 6)]
+m n k 2 3 6 ambient 7 kernel 6 Smith torsion (ordered; symmetric) (3,) (3,)
+m n k 2 3 8 ambient 10 kernel 8 Smith torsion (ordered; symmetric) () ()
+m n k 2 4 12 ambient 34 kernel 33 Smith torsion (ordered; symmetric) (2,) ()
+m n k 2 4 14 ambient 47 kernel 45 Smith torsion (ordered; symmetric) () ()
+m n k 2 5 20 ambient 192 kernel 191 Smith torsion (ordered; symmetric) (5,) (5,)
+m n k 2 6 12 ambient 58 kernel 58 Smith torsion (ordered; symmetric) () ()
+m n k 2 8 16 ambient 186 kernel 186 Smith torsion (ordered; symmetric) (2,) ()
+m n k 2 9 18 ambient 318 kernel 318 Smith torsion (ordered; symmetric) (3,) ()
+m n k 4 3 12 ambient 19 kernel 18 Smith torsion (ordered; symmetric) (3,) (3,)
+m n k 6 3 18 ambient 37 kernel 36 Smith torsion (ordered; symmetric) (3,) (3,)
+PASS. Smith divisors of the two transfer lattices, not a test of the geometric identifications.

@@ -1,0 +1,254 @@
+\section{The common complex in degree one}\label{sec:one}
+
+Write
+$S_n=C^{(n)}$, $S_0=\operatorname{Spec}\CC$. For a line $F$
+on $C$, possibly varying over $B$, put
+\[
+ F^{[n]}=p_*(F|_{\mathcal D_n}),\qquad
+ \operatorname{Nm}_n F=\det F^{[n]}\otimes(\det\OO^{[n]})^{-1}
+\]
+for the universal divisor $p:\mathcal D_n\to S_n$ with the
+base understood.
+
+\subsection{The pair and its divisor}
+For this calculation write $N$ for either normal plane and
+$\Delta$ for its determinant. In order, the choices are
+\[
+ N=tL\oplus(\kappa/t)M,\quad \Delta=\kappa K_C,
+ \qquad
+ N=q\OO\oplus(c/q)\OO,\quad \Delta=c\OO.
+\]
+Let $\pi$ denote projection off $C$.
+
+\begin{proposition}\label{prop:pair-one}
+In curve degree one and Euler characteristic $n-b$ the
+fixed-determinant derived pair space is equivariantly
+\begin{equation}\label{eq:one-split}
+ \mathbf V(\RR\pi_*N)\times_B^{\RR}
+      \mathbf V_{S_n\times B}\big(\Delta^{[n]}[-1]\big)
+\end{equation}
+for $n\ge0$. The line on $C$ underlying the pair is
+$\OO(\mathcal D_n)$ on truncations.
+\end{proposition}
+
+\begin{proof}
+On truncations the sheaf is a line on the graph of a section
+of $N$. Indeed the push to $C$ is a line bundle and both
+coordinate actions are scalar. Its nonzero section specifies
+an effective divisor. This argument works in families by
+the flatness criterion for relative Cartier divisors.
+
+We give the derived comparison to keep track of the case when
+the section vanishes at a point. Use a line $E$, a section $i$
+of $E$, a map $a:E\to\Delta$ and scalar fields $(X,Y)$ in
+$N$. Impose the derived equation $ia=0$ modulo changes of frame
+of $E$, then take derived sections over $C$ with $i$ generically
+nonzero. The derived space of $(E,i)$ on this open is $S_n$.
+Its tangent is the push of $[\OO\to\OO(\mathcal D_n)]$ in
+degrees $-1,0$, which is the tangent bundle of $S_n$ by
+the divisor sequence. The remaining linear equation on $a$
+has fibre
+\[
+ \operatorname{fib}\big(\RR\pi_*\Delta(-\mathcal D_n)
+                 \longrightarrow\RR\pi_*\Delta\big)
+                   =\Delta^{[n]}[-1].
+\]
+The fields $X,Y$ are free. This gives the right side
+of \eqref{eq:one-split}.
+By Theorem~\ref{thm:matrix} this computation with the equation
+$ia=0$ gives the fixed-determinant space, even at the zeros of $i$.
+\end{proof}
+
+\subsection{Obstruction to a simultaneous fixed locus}
+Already at $n=1$ the derived loci fixed by rotation of the
+remaining plane have different obstruction lines. Indeed the
+opposite-weight circle removes both summands in $\RR\pi_*N$
+from the fixed tangent. It leaves $\kappa K_C$ on $C$ in
+the first case and $c\OO_C$ in the second. For $g>1$ even
+their degrees differ. The same obstruction holds for $n>0$.
+After forgetting characters, the first obstruction bundle is
+$\Omega_{S_n}$ by finite duality, and the second is
+$V_n=\OO^{[n]}$. Their determinants differ by
+$\operatorname{Nm}_n K_C$, of degree $2g-2$ on
+$x\mapsto x+D_0$ for a fixed divisor $D_0$ of degree $n-1$.
+Every automorphism preserves the canonical line. For $g=1$
+the weights still differ if $\kappa$ is retained.
+
+Consequently, for $n>0$ and with the same $\kappa$-action,
+these derived pair spaces cannot be the two fixed loci of a common derived space with commuting circles
+if both identifications preserve this sector, the base and the
+remaining actions. At $n=0$ the product of the two translation
+spaces over $B$ does give such a model. For positive $n$,
+taking the two fixed loci in either order
+would give the same doubly fixed tangent, since taking invariants
+for the two tori commutes. For the fixed cotangent complex see
+\cite[Cor.~A.31]{aklpr}. This obstruction concerns keeping the
+same $n$ through both operations.
+
+\subsection{Exchange of a character and a divisor}
+Put $j=e-b$, $e,k\geq0$. In \eqref{eq:indices} keep the maps
+of \eqref{eq:one-split} to $S_e\times B$, $S_k\times B$ before
+the last projection to $B$. Denote the resulting coefficient
+complexes by $P_{e,k}$ and $P'_{e,k}$ respectively.
+
+For a perfect complex $F$ on $C\times B$ put
+\[
+ \mathcal S_n(F)=
+       \left((\nu_n)_* F^{\boxtimes_B n}\right)^{\mathfrak S_n},
+ \qquad \nu_n:C^n\times B\longrightarrow S_n\times B,
+\]
+with the cochain permutation and $\mathcal S_0(F)=\OO_B$.
+Let $p_e,p_k$ be the first and second projections of
+$S_e\times S_k\times B$ retaining $B$.
+
+\begin{theorem}\label{thm:circle-one}
+The complex
+\[
+ \mathcal K_{e,k}=
+ \left(\mathcal S_e(\OO\oplus\kappa K_C[1])
+    \boxtimes_B\mathcal S_k(L\oplus cL[-1])\right)[b]
+\]
+has the following direct images at every $\kappa$-weight $w$.
+\begin{align}
+  (\RR p_{e*}\mathcal K_{e,k})_w
+                &\simeq (P_{e,k})_w[2(w-j)],\label{eq:one-first}\\
+  (\RR p_{k*}\mathcal K_{e,k})_w
+                &\simeq (P'_{e,k})_w[-2k].\label{eq:one-second}
+\end{align}
+The identities hold over the entire Picard variety.
+\end{theorem}
+
+\begin{proof}
+We use two identifications. First, for a perfect complex $D$
+in degrees zero and one, take functions on $\mathbf V(zD)$
+with support at zero, pushed to the base. With $a=\operatorname{rk}D$
+these are
+\begin{equation}\label{eq:one-cech}
+        z^a\det D[-a]\otimes\Sym(zD).
+\end{equation}
+Indeed use the residue pairing on $D=[D^0\to D^1]$. Top local cohomology in the polynomial
+variables gives $\det(zD^0)[-\operatorname{rk}D^0]$ times
+the dual of the polynomial algebra, taken weight by weight.
+Reflect the exterior powers of $(zD^1)^\vee$ about the top
+exterior power. Multiplication pairs the resulting expression
+perfectly with functions into $z^a\det D[-a]$. This pairing
+commutes with the linear Koszul differential. Dualizing
+symmetric powers by the norm in characteristic zero gives
+\eqref{eq:one-cech}. In the present application one may use a
+global two-term resolution by evaluation on a large divisor.
+
+Second, for lines $F,G$ on the curve and $\epsilon=\pm1$,
+\begin{equation}\label{eq:one-taut}
+ \mathcal S_n(F\oplus zFG[\epsilon])\simeq
+ \operatorname{Nm}_n F\otimes
+       \bigoplus_{h=0}^n z^h\Lambda^h G^{[n]}[\epsilon h].
+\end{equation}
+This is the alternating description of the exterior powers of
+a tautological bundle \cite[Rem.~3.6, (16)]{krug}, with the
+norm by projection formula. To see the identification over $B$,
+pull the norm to the ordered product by adjoining one point at a
+time in the divisor sequence. The result is $F^{\boxtimes_B n}$.
+In the summand with $h$ odd factors evaluate the exterior power
+at the first $h$ points and alternate. Locally in a separating
+coordinate and a line frame this sends wedges of the monomials
+$1,x,\ldots,x^{n-1}$ to alternating determinants. The elementary symmetric functions of the last $n-h$
+variables are polynomials in those of all variables and of
+the first $h$. Thus over the full symmetric ring the target
+is generated by alternants in the first $h$ variables. Reduce
+each exponent by the common monic polynomial of degree $n$.
+The resulting determinants are all evaluation images.
+The map is generically an isomorphism from a vector bundle,
+hence injective. This proves the claim through collisions. Evaluation gives the
+same map in every frame. Pushing $\mathcal S_n(F^\bullet)$
+off $S_n$ gives $\Sym^n(\RR\pi_* F^\bullet)$ by the relative
+K\"unneth formula and exactness of invariants.
+
+Put $A=\RR\pi_*L$, $U=\RR\Gamma(C,\OO)$ and
+$H=\RR\Gamma(C,K_C)$. Thus $\RR\pi_*M=A^\vee[-1]$ and
+$U^\vee=H[1]$. On the first space the determinant in
+\eqref{eq:original} is $\det T_{S_e}\otimes\det A$
+by the divisor sequence and $\operatorname{rk} A=0$.
+The first translation in \eqref{eq:one-cech} cancels $\det A$
+against the inverse determinant in the normalization. The
+second translation contributes ordinary functions, with linear
+part $tcA[1]$. The remaining odd functions on $S_e$ are
+$\Lambda^p T_{S_e}[p]\kappa^{-p}$ since
+$K_C^{[e]}=\Omega_{S_e}$. Multiplication by
+$\kappa^e(\det T_{S_e})^{-1}$ and reflection $i=e-p$ give
+\begin{equation}\label{eq:one-original}
+ P_{e,k}\simeq
+ \bigoplus_{i=0}^e \kappa^i\Omega^i_{S_e}[j+e-i]
+                 \otimes\Sym^k(A\oplus cA[1]).
+\end{equation}
+Here and below the symmetric powers of complexes are derived.
+
+On the rotated space the positive translation gives
+$q^{-b}\det U[b]\otimes\Sym(qU)$. The negative translation
+gives $\Sym(q\kappa H[1])$. The line $\det U$ cancels the
+corresponding factor of $\det\RR\pi_*\OO(\mathcal D_k)$.
+The Deligne pairing in \eqref{eq:rotated} is
+$\operatorname{Nm}_k(L/K_C)$. Now the odd functions are
+$\Lambda^p V_k^\vee[p]c^{-p}$. Reflect with $h=k-p$, using
+\[
+       \det T_{S_k}\otimes\det V_k
+                         =(\operatorname{Nm}_k K_C)^{-1}.
+\]
+The coefficient of $q^j$ uses symmetric degree $j+b=e$.
+We obtain
+\begin{equation}\label{eq:one-rotated}
+ P'_{e,k}\simeq
+ \operatorname{Nm}_k L\otimes
+ \bigoplus_{h=0}^k c^h\Lambda^h V_k[b+2k-h]
+               \otimes\Sym^e(U\oplus\kappa H[1]).
+\end{equation}
+
+In \eqref{eq:one-original} let $h$ count the factors of
+$cA[1]$, so $w=i-h$. The total displayed shift is $j+e-i+h$.
+Adding $2(w-j)$ gives $b+i-h$. In \eqref{eq:one-rotated} let
+$i$ count the factors of $\kappa H[1]$. Subtracting $2k$ gives
+the same shift. Both identifications now follow from
+\eqref{eq:one-taut} and the direct image of $\mathcal S_n$.
+\end{proof}
+
+The dependence on $w$ is necessary with these sign conventions.
+At $e=1,k=0$, after projection to $B$, the summands of weights
+zero and one involve $U$ and $H$ respectively. To pass from the
+first complex to the second requires shifts $2(b-1)$ and $2b$.
+Neither nonzero bounded complex is periodic. A single shift
+depending only on $e,k$ therefore fails. In genus one the same
+example has zero alternating character in each weight. Both
+complexes still have cohomology.
+\subsection{Uniqueness of the regrading}
+\begin{corollary}\label{cor:unique}
+Any additive integral shift in $(d,j,k,w)$ identifying the first
+complex over $B$ with the second for all degree-one coefficients
+is
+\[
+                  \tau(j,k,w)=2(w-j+k).
+\]
+This shift defines a symmetric monoidal regrading. It commutes
+with taking derived symmetric powers and with duality reversing
+the charges. Its sum with the shift after $(j,k,w)\mapsto(k,j,-w)$
+is zero.
+\end{corollary}
+
+\begin{proof}
+The two projections followed by push to $B$ give the asserted
+shift. At $d=1$ use successively
+\[
+ (-b,0,0),\quad (1-b,0,0),\quad (1-b,0,1),\quad (-b,1,0).
+\]
+These coefficients are nonzero by \eqref{eq:one-original}.
+The last uses $\RR\pi_*L$, which has a nonzero derived fibre at
+any effective $L$. The four charge vectors including $d$ form
+an integral basis. Nonperiodicity proves uniqueness. Additivity
+and evenness give the tensor and permutation assertions, with
+the usual tensor isomorphisms of even shifts. The other assertions
+follow by substitution and by duality of shifts.
+\end{proof}
+
+With sign lifts $[-j],[-k]$ the same computation leaves $2w$.
+It comes from the reflection of the two exterior factors, in
+which the signed number of odd choices is $i-h$. The corollary
+specifies the grading of an involution. It does not construct a
+map squaring to the identity in higher degree.

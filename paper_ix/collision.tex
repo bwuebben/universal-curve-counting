@@ -1,0 +1,211 @@
+\section{Collision at a multiple divisor}\label{sec:collision}
+
+We give a geometric interpretation of the quotient by ordered
+products. Choose the bidegree $A$ as in Section~\ref{sec:relations}.
+We will use two different families. The supported cycles are
+always taken in the ambient smoothing of all the nodes. A disc of
+curves gives a family of unions over its symmetric power. A
+finite family of marks over that space supplies test schemes at
+which to evaluate the cycles.
+
+\subsection{A finite family of marked pairs}
+Choose a smooth member $D$ and a smooth point $x$ of it. Use a holomorphic
+arc of members $D_b$ through $D=D_0$ whose normal velocity is nonzero at
+$x$, such that a general tuple of $n$ parameters gives smooth transverse
+members without triple points. Such arcs exist for every fixed $n$. In a
+common affine chart of the linear system interpolate the central member, an
+allowed derivative and $n$ general members at separate nonzero parameters
+by a polynomial. General members have the stated property by very ampleness
+and transversality. The bad locus in the parameter tuples is a proper
+algebraic subset, so arbitrarily small discs work. After shrinking the disc
+$U$ the arc is embedded and its members smooth and irreducible. Orderings
+over the good unordered locus have full monodromy since the good ordered
+locus is connected. Using a pencil through a fixed base locus would fail
+for $n\ge3$.
+
+Near $x$ there are common surface coordinates $t,z$ in which $D_b$ is
+$t=b$, by the implicit function theorem applied to the incidence of the
+arc. Mark $z=0$. Over $U^{(n)}$ use the divisor $\sum D_{b_i}$ and
+prescribe the defect in this chart. On distinct members use the length
+$a_i$ subscheme of $D_{b_i}$ at its mark, $\sum a_i=k$. The schematic
+closure, relative to this parameter base, is
+\begin{equation}
+   \cF_k(U)=(U^n\times L_k)/\mathfrak S_n,\qquad
+   L_k=\{a\in\mathbb N^n:\sum a_i=k\}.                            \label{eq:finite}
+\end{equation}
+Here the assertion concerns the closure in the relative Hilbert
+scheme pulled back to $U^{(n)}$. For $k=0$ take the empty
+subscheme. For general $k$ the quotient on each orbit of labels
+is a product $\prod_h U^{(m_h)}$, where $m_h$ is the frequency of
+the label $h$. We call the assigned length $h$ the height.
+In particular the source of \eqref{eq:finite} is
+smooth and finite over the parameter space. On this product
+write $g_h(t)$ for the monic polynomial of the positions of
+height $h$, with $g=\prod_h g_h$. Define the ideal of the
+marked scheme in the surface chart by
+\begin{equation}\label{eq:monic}
+ I=\left(z^j\prod_{h>j}g_h(t):j\geq0\right).
+\end{equation}
+It contains $g$ and a power of $z$. In degree $j$ in $z$ the
+quotient is free with the monic basis of length $\sum_{h>j}m_h$.
+These ranks add to $k$, so we obtain a flat family on the divisor.
+Away from collisions it gives exactly the required marks.
+
+Conversely, the degree pieces of this quotient recover all the
+successive monic products, including on nonreduced test bases,
+by the characteristic polynomials of multiplication by $t$.
+Take consecutive quotients of the monic products, including the
+given $g$, to recover all $g_h$, even $g_0$. The ranks recover
+the frequencies. This proves that the map over $U^{(n)}$ is a
+monomorphism. One may use polynomial division here also in the
+analytic category since all the quotients are finite and the
+roots stay inside the chart. The map is proper over the base
+and therefore a closed embedding. The source is reduced, with
+the locus of good configurations dense in each component, proving
+the closure assertion. Compare the nested divisors of
+\cite[\S2]{mon}. By Proposition~\ref{prop:pairs} this is a
+marked family of actual compact pairs, including at the multiple
+divisor. Its Euler characteristic is $\chi(\OO_{nD})+k$.
+
+\begin{proposition}\label{prop:degrees}
+Evaluation by local degrees followed by continuation along the
+marked family gives an isomorphism
+\[
+       B_{n,k}\ \xrightarrow{\ \sim\ }\
+                 H^0(\cF_k(U)_{n[0]},\ZZ).
+\]
+In the orbit bases it is the identity. It intertwines the
+transfers for ordered groups and for groups with equal inputs
+identified, with the corresponding sums over sheets.
+\end{proposition}
+
+\begin{proof}
+At a good configuration of components a marked scheme in this
+family lies in the smooth part of the Hilbert scheme of the
+fibre. In disjoint discs the symmetric powers of smooth curves
+are smooth even at a repeated mark. A top cycle therefore has
+a local Borel--Moore degree at the marked scheme. For
+$[F_\alpha]$ this is the characteristic function of the
+distribution $\alpha$, as is seen by separating the marks
+inside the discs. In particular we evaluate the cycle with
+supports, before applying \eqref{eq:phi}.
+
+On the good locus an invariant section evaluates to a locally
+constant function on the marking cover. Each component of
+\eqref{eq:finite} has a connected dense good open and a single
+point over $n[0]$. This gives unique extension and the asserted
+isomorphism. The use of $H^0$ ignores nilpotents in the finite
+fibre. It is the indexing by the height frequencies which makes
+the isomorphism independent of the coordinate choices.
+
+For an ordered subdivision, on the good locus the map is the
+sum over choices of the blocks by Proposition~\ref{prop:union}.
+The same computation holds on the intermediate cover for equal
+blocks. Each resulting function extends as above. At the collision
+one must count the choices on the good locus with their limiting
+multiplicity. Counting just the distinct points in a ramified
+fibre would give another operation.
+\end{proof}
+
+\subsection{An integral complex on the position space}
+Let $T$ be the free lattice on labels $e_b$ of height $b\ge0$.
+We use only finite parts at fixed total height. Let
+$\nu:U^n\to U^{(n)}$ be the quotient. For a composition
+$\lambda=(n_1,\ldots,n_s)$ of $n$ into positive parts put
+$G_\lambda=\prod_i\fS_{n_i}$ on consecutive blocks. In degree
+$-s$ take the direct sum over such compositions of the sheaves
+\[
+             (\nu_*\ZZ\otimes T^{\otimes n})^{G_\lambda}.
+\]
+These are ordinary invariants. For the differential merge
+consecutive blocks $i,i+1$ with sign $(-1)^{i-1}$, summing
+over left cosets of the smaller group in the larger. Transitivity
+of the sums and the signs give square zero. In degree $-1$ the
+height-$k$ summand is the ordinary direct image of the constant
+sheaf from \eqref{eq:finite}. Indeed functions on the finite
+quotient are precisely invariant functions on the cover.
+
+Take the stalk at $n[0]$. Finite push and invariants here commute
+with taking stalks, by proper base change and finite kernels.
+The resulting complex $K_n(T)$ is the arity $n$ part of the
+reduced associative bar complex of the divided power algebra
+$\Gamma(T)$. Explicitly the terms for $\lambda$ are
+\[
+             \Gamma^{n_1}(T)\otimes\cdots\otimes\Gamma^{n_s}(T),
+       \qquad \Gamma^l(T)=(T^{\otimes l})^{\fS_l},
+\]
+with ordinary multiplication of divided powers on merging.
+This follows on the orbit bases, since multiplication is the
+sum over shuffles.
+
+\begin{theorem}\label{thm:bar}
+For $n>1$,
+\[
+ H^{-n}K_n(T)=\Lambda^n T,\qquad
+ H^{-1}K_n(T)=
+ \begin{cases}
+ T/pT & n=p^a,\quad a\ge1,\ p\text{ prime},\\
+ 0 &\text{otherwise}.
+ \end{cases}
+\]
+A label of height $b$ in the latter description contributes at
+height $nb$. For $n\ge3$ evaluation of supported cycles and
+projection to the last cohomology group induce
+\[
+             I_{n,k}/P_{n,k}\ \simeq\ H^{-1}K_n(T)_k .
+\]
+Factoring by the images of transfers with equal blocks identified
+gives the second quotient of Theorem~\ref{thm:prime}, provided
+that a proper relation is required among the inputs.
+\end{theorem}
+
+\begin{proof}
+In degree $-n$ the differential has one component for each
+adjacent transposition $s_i$, namely $1+s_i$ with its sign.
+Alternating orbit sums thus identify the kernel with the
+exterior power over $\ZZ$ without division. In degree $-1$
+take the quotient by all products of two nonempty groups.
+A nonconstant orbit sum is a product with coefficient one by
+separating all occurrences of one label. On the constant string
+the coefficients are the intermediate binomial coefficients
+of $n$. Their greatest common divisor is $p$ at a prime power,
+and one otherwise, as in the proof of Theorem~\ref{thm:prime}.
+The identification sends the class of $e_b$ to the constant
+string of height $b$.
+
+The differential allows every ordered product, even without
+a relation among its inputs. Thus projection annihilates
+$P_{n,k}$. The two groups to be compared have the same order
+by Theorem~\ref{thm:prime}. In each nonzero case $h_{n,k}$ has
+coefficient one on the unique constant string, so the comparison
+is onto. The assertion for equal blocks follows by the
+compatibility in Proposition~\ref{prop:degrees}.
+\end{proof}
+
+The torsion exponent in the ambient bar calculation is classical.
+By \cite[Theorem~11.6, Lemma~11.7 and the paragraph following
+it]{touze}, the $p$-primary torsion in every cohomology group of
+this stalk is killed by $p$. Indeed put the labels in degree two
+there. This shifts internal degree by $2n$ without changing merge
+signs. Apply the result to a finite set of labels and take the
+direct summand of a given multidegree.
+
+\begin{example}\label{ex:five}
+Take $n=p^a$, $l=p^{a-1}$. Modulo $p$ the constant string
+with a cut after $l$ is a cycle in degree $-2$. Its integral
+connecting homomorphism for multiplication by $p$ is
+$\binom nl/p$ times the class of that string in degree $-1$,
+a unit multiple by \eqref{eq:order} and its proof.
+For five curves of bidegree $(2,2)$ each pair has eight nodes.
+At $k=\delta=80$ the marked scheme at the collision has ideal
+$(t^5,z^{16})$ in the coordinates of \eqref{eq:monic}. The
+cut $1+4$ gives the integer five, so the connecting map takes
+this mod-five cycle to the generator. The exterior power $\Lambda^5 T$ at
+the other end has no contribution on the constant distribution
+$(16,16,16,16,16)$.
+\end{example}
+
+The construction extends evaluations and transfers. It gives no
+specialization of the entire compact obstruction theory to a
+multiple divisor. In particular the order-five class does not
+determine an exponent of an enumerative product.

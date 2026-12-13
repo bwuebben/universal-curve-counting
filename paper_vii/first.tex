@@ -1,0 +1,194 @@
+\section{The two theta divisors in the first reduction}\label{sec:first}
+
+We calculate $\mathsf A_{2;-2,1}$ before the extra even shift.
+We will keep the determinant of $E$ in the calculation of the
+centred terms.
+
+\subsection{The two cyclic charts}
+Remove the translations by Theorem~\ref{thm:matrix}, assigning
+$(\det\RR\pi_*tL)^{-1}$ to the translation factor. It cancels
+the determinant in \eqref{eq:one-cech}. The factors at $t^0,t^1$
+are therefore
+\begin{equation}
+                      \OO_B,\qquad A\oplus c A[1].\label{eq:J1}
+\end{equation}
+The full support condition splits into the vanishing of the first
+translation and that of the first centred polynomial. This holds
+set-theoretically and suffices for sections with support.
+
+There are two opens $U_x,U_y$ of generic cyclicity for the respective
+operator. They cover since in dimension two at least one operator takes the
+framing out of its line at the generic point. The framing has no zeros as a
+vector section. Indeed, one of $i_0\wedge X_0i_0$ and $i_0\wedge Y_0i_0$ is
+a nonzero section of a degree-one line, where $i_0$ is the frame and
+$X_0,Y_0$ the centred operators. A zero of the frame would contribute twice
+to this divisor. Thus it is a subbundle. Retain the determinant of the
+curve module as a map to
+\[
+                   J=\operatorname{Pic}^0 C\times B
+\]
+with coordinates $(D,L)$. This is the rigidified Picard scheme, forgetting
+base line factors. On $U_x$ we have $D=L^{-1}(p)$ for a unique $p\in C$,
+and on $U_y$ we have $D=M^{-1}(p')$. These charts therefore map to smooth
+divisors $X,Y$ in $J$. The determinant map on derived spaces factors on
+each chart through the indicated divisor. We justify this as part of the
+description below. The divisors meet transversely since
+$(D,L)\mapsto(DL,DM)$ is \'etale, an isogeny followed by translation, and
+the degree-one Abel curve is smooth. Their intersection $I$ is finite
+\'etale over $C\times C$, given by $L^2=K(p-p')$.
+
+For the first chart take the derived space $H_L$ of centred triples
+$(E,X_0,i_0)$ with $X_0$ cyclic generically. It is the derived incidence
+over $C\times B$
+\begin{equation}
+     \lambda\in tL_p,\qquad s\in \RR\pi_*(tL)^2,\qquad
+                           \lambda^2=s(p),\label{eq:J2}
+\end{equation}
+where the subscript $p$ denotes evaluation. To see this without smoothness
+assumptions, quotient the frame subbundle to get the line $D$. The
+projection of $X_0 i_0$ is a section of $tLD$ of degree one, with a single
+zero $p$. The derived stack of such line-section pairs is the smooth
+divisor space by the divisor calculation in Section~\ref{sec:one}. The
+remaining data admit the following local description. In a splitting with
+first vector $i_0$ write
+\[
+           X_0=\begin{pmatrix}x&a\\ u&-x\end{pmatrix},
+                 \qquad s=x^2+au,\qquad \lambda=x\bmod u .
+\]
+Here $u$ is the given section vanishing at $p$, and a change of lift of the
+quotient changes $x$ by a multiple of $u$, preserving $s$. Before global
+sections the relative quotient by these changes maps to the homotopy fibre
+product of sections of $(tL)^2$ and of $tL|_p$ over $(tL)^2|_p$. On
+truncations choose local lifts of $\lambda$, divide $s-x^2$ by $u$ and glue
+by the unique changes of lift. On tangents with $u$ fixed, variations of
+$x$ modulo changes give $tL|_p$, and variations of $a$ inject by $u$ with
+quotient $(tL)^2|_p$. The remaining differential is $2\lambda$ on the
+restricted variation. Equivalently the comparison is the map from the
+two-term gauge complex to the fibre of $(\dot s,\dot\lambda)\mapsto\dot
+s|_p-2\lambda\dot\lambda$, an equivalence by the divisor sequences. All
+maps are natural, using the scalar $X_0^2$ and the induced eigenvalue on
+the framed line at $p$. This proves the description after sections by the
+perfect cotangent criterion. It also proves the asserted factorization on
+$J$.
+
+By the ordered cotangent presentation, $U_x$ is the $\kappa$-twisted
+shifted cotangent over $H_L$. The analogous description of $U_y$
+interchanges the two lines including characters. The centred determinant on
+each is the inverse determinant of the tangent of its own triple space in
+the normalization. In the change of order the full ratio is a power of
+$\kappa$ of exponent $\chi(L\operatorname{End}E)=0$. Also $\det
+\RR\pi_*(tL)$ and $\det \RR\pi_*((\kappa/t)M)$ agree by curve duality. This
+identifies the centred determinants equivariantly.
+
+\subsection{Residue along the zero transverse field}
+We record the relative calculation needed on the second chart.
+Let $H$ be either derived triple space, with
+$\bbT=\bbT_{H/B}$ of virtual rank $h_0$.
+In \eqref{eq:shifted} set
+$\mathcal R_p=\Sym^p(c\bbT[1])$. The push of functions supported
+on the zero transverse field is
+\begin{equation}\label{eq:residue}
+ \kappa^{-h_0}\det\bbT[h_0]\otimes
+                  \bigoplus_{p\geq0}\mathcal R_p^\vee ,
+ \qquad \mathcal R_p^\vee=\kappa^p\LL\Lambda^p L_{H/B}[-p].
+\end{equation}
+Here the dual is taken separately in each weight of the scaling
+of the transverse field. To check this, use a two-term
+presentation $[T_0\to T_1]$ in degrees $0,1$ of ranks $a,l$.
+Take top local cohomology in the even polynomial generators
+$cT_1$. Its component with pole degree $l+s$ is
+$\kappa^{l+s}(\det T_1)^{-1}(\Sym^s T_1)^\vee[-l]$.
+Pair the odd variables $cT_0[1]$ in complementary degrees.
+The extremal part is a single determinant in shift $[a-l]$,
+and multiplication into it gives the asserted isomorphism of
+complexes. Indeed it commutes with the Koszul differential,
+and the two pairings are perfect on the underlying graded terms.
+The residue line transforms by the inverse determinant of the
+polynomial generators as in Proposition~\ref{prop:expansion}.
+For a global presentation of \eqref{eq:J2} let $F$ be the active
+line, including its character, and take a fixed sufficiently large
+effective divisor $P$ on the curve. Use the vector bundle of
+$\lambda\in F_p$ and $s\in\pi_*F^2(P)$ with the equation
+\[
+ s|_{P+p}=\iota(\lambda^2),\qquad
+ \iota:F^2/F^2(-p)\hookrightarrow F^2(P)/F^2(-p).
+\]
+Indeed the fibre of restriction to $P+p$ is
+$\RR\pi_*F^2(-p)$ and the inverse image of the indicated
+subbundle is the derived space of sections of $F^2$, with
+its evaluation at $p$. This works also when $p$ belongs to
+$P$. The relative tangent is presented by the tangent of the
+ambient bundle over $B$ mapping to the bundle of equations.
+
+\subsection{The two terms of the localization triangle}
+
+Let $Z$ denote the first-coordinate support. Within $Z$ the complement of
+$U_x$ is closed and in $U_y$ is exactly the zero transverse field. Indeed
+if $X_0 i_0$ is dependent on $i_0$ and $Y_0$ is generically cyclic,
+commutation makes $X_0$ scalar and centering makes it zero. Conversely in
+$U_y$ this forces membership in $Z$. Thus there is a support triangle with
+closed term from $U_y$ and open term from $U_x$. On $U_x$ the support
+condition is $s=0$.
+
+Let $h_0=2$ be the virtual dimension of the centred triples over $B$. For a
+line $F$ on $C\times B$ let $G^p_m(F)$ denote the piece of dilation
+character $-m$ in the push to $C\times B$ of $\mathbf L\Lambda^p
+L_{H_F/B}$. This uses dilation of the active field with point weight one.
+Every generator of the functions and differential forms over the marked
+curve has nonpositive character. The equation, coefficient bundle and their
+differentials have weight $-2$. Thus $m\ge0$, and for $m=0,1$ we have
+exactly the forms of these weights on $\operatorname{Tot} F$. In order
+$p=0,1,2$ they are
+\begin{equation}
+ \begin{array}{c|ccc}
+ 0&\OO&K&0\\
+ 1&F^{-1}&J^1(F^{-1})&KF^{-1}.
+ \end{array}\label{eq:J3}
+\end{equation}
+Higher $p$ give zero. $J^1$ is the bundle of first principal parts along
+$C$. Indeed a weight-one differential is a sum of a vertical differential
+and a linear coefficient times a base differential. The exact sequence has
+kernel $KF^{-1}$ and quotient $F^{-1}$. The exterior derivative on linear
+functions splits this sequence as modules over the Picard base, generally
+not as bundles over $C\times B$.
+
+Before the extra even shift the two centred terms at $t^m$ on $J$ are, suppressing their two closed immersions,
+\begin{equation}
+\begin{split}
+ R_m^p&=\kappa^{1-p}(G^p_m(L))^\vee K[j+p-h_0+1],\\
+ C_m^p&=\kappa^{p-1-m}G^p_m(M)[j+h_0-p].
+\end{split}\label{eq:J4}
+\end{equation}
+For the row take ordinary functions on the shifted cotangent in exterior
+degree $p$ and use duality with support on $H_L$ over the marked curve. The
+relative dualizing complex there is the determinant of the relative
+cotangent shifted by $h_0-1$, accounting for $K$ after removing the triple
+determinant. Explicitly embed \eqref{eq:J2} over the marked curve into the
+positive vector bundle of $\lambda$ and auxiliary coefficients. Its derived
+equations are the evaluation equations. The Koszul dual and the ordinary
+top \v Cech pairing in the bundle identify supported push of the relative
+dual with weightwise dual of ordinary push. The origin is exactly the
+required support on truncations, since $s=0$ forces $\lambda=0$. For the
+column take the residue along the zero transverse field as in
+\eqref{eq:residue}. The exterior power of the triple cotangent has shift
+$-p$ after reflection, with $j+h_0$ common. The active weight is
+$\kappa/t$, accounting for $-m$. This argument works with the two-term
+derived incidence even at a theta characteristic.
+
+After push from $J$ to $B$ the row jet sequence splits as well, by duality
+and the same relative derivative. For $m=0$ the only common residual weight
+is zero. The boundary would be a map from a line on $X$ with shift $[-2]$
+to a line on $Y$ with shift $[-1+1]$. For $m=1$ the two possible boundaries
+have weight zero ($p=1$ to $p=2$) or weight $-1$ ($p=2$ to $p=1$). In
+either case the two terms before inserting the connecting $[1]$ have the
+same shift. These are genuine extension problems.
+
+In particular the supported triangle on $J$ at each $t^m$,
+$m=0,1$, in the order closed, total, open, is
+\begin{equation}\label{eq:triangle}
+ \bigoplus_p i_{Y*}C_m^p\longrightarrow \mathcal T_m
+ \longrightarrow\bigoplus_p i_{X*}R_m^p
+ \xrightarrow{\partial_m}\bigoplus_p i_{Y*}C_m^p[1].
+\end{equation}
+Here $i_X,i_Y$ are the two divisor inclusions. No negative
+powers occur by \eqref{eq:J4}, so \eqref{eq:J1} suffices.

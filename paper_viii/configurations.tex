@@ -1,0 +1,122 @@
+\section{Configurations on the smooth curve}\label{sec:config}
+
+Let $C$ be a smooth connected projective curve of genus $g$. Fix
+a partition $\lambda$ of $m>0$, with rows and columns indexed
+from zero. For a box $s=(i,j)$, its arm and leg count the boxes
+strictly to its right and strictly below it. Write $h_s$ for one
+plus their sum. Put
+\[
+ H_\lambda=\sum_{s\in\lambda} h_s
+           =\sum_{(i,j)\in\lambda}(1+i+j).
+\]
+The equality counts pairs of boxes in a row or a column in the
+two orders. A reverse plane partition is a nonnegative integral
+array on $\lambda$ weakly increasing to the right and down.
+Write $m_\lambda(a)$ for their number of total sum $a$.
+
+Consider the following two proper spaces over the symmetric
+product $C^{(k)}$.
+\begin{enumerate}
+\item $M_k$ parametrizes a divisor $D_{ij}$ at each box,
+increasing by inclusion to the right and down. The sum of the
+divisors has degree $k$ and gives the projection.
+\item $W_k$ parametrizes independent effective divisors $D_s$,
+with projection $\sum h_sD_s$ of degree $k$.
+\end{enumerate}
+The first space is the disjoint union of double nested Hilbert
+schemes over all admissible arrays of degrees, as in
+\cite[\S2]{mon}. For the second take the disjoint union of the
+corresponding products of symmetric powers. For ordinary sheaves
+the descriptions on complex points with their topology suffice.
+Over a smooth family both constructions are locally topologically
+trivial. Indeed a local trivialization of the oriented surfaces
+transports finite multisets and respects the closed incidence
+conditions. Write $p_M,p_W$ for their structure maps to the
+smooth parameter space.
+
+\begin{proposition}\label{prop:config}
+On $U$ as in Section~\ref{sec:trace}, the integral cohomology
+sheaves of $\RR p_{M*}\ZZ$ and $\RR p_{W*}\ZZ$ are unipotent.
+For any orientation-preserving transport $T$ on a smooth fibre
+write $L_T(Z)=\sum_l(-1)^l\Tr(T\mid H^l(Z,\QQ))$. Then
+\begin{equation}\label{eq:lefschetz}
+   \sum_{k\ge0}u^k L_T(M_k)=\sum_{k\ge0}u^k L_T(W_k)
+       =\prod_{s\in\lambda}
+             \frac{\det(1-u^{h_s}T\mid H^1(C,\QQ))}
+                  {(1-u^{h_s})^2}.
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+In our convention the reverse plane partition identity of
+Stanley \cite[Proposition~18.3]{stan} and Hillman and Grassl
+\cite{hg} is
+\begin{equation}\label{eq:hg}
+            \sum_{a\ge0}m_\lambda(a)u^a
+                      =\prod_{s\in\lambda}(1-u^{h_s})^{-1}.
+\end{equation}
+Subtracting one in every box removes the initial factor
+$u^m$ in Stanley's positive-entry convention. The Hillman--Grassl
+correspondence replaces an array of sum $a$ by a multiset
+of boxes of total hook weight $a$. For our purposes choose any
+bijection between the two finite sets for each $a$. A point
+of multiplicity $a$ in the projected divisor carries one label
+from the first set for $M_k$, and one from the second for $W_k$.
+Over the ordered configuration of distinct sites with prescribed
+multiplicities the labels vary in a constant finite set. The
+same bijection at every site commutes with permutations of the
+sites, hence descends over each multiplicity stratum. Filtering
+by the number of sites and using additivity of compactly supported
+traces proves the first equality. There is no assertion that
+the bijections match across the diagonals.
+
+For symmetric powers over $\QQ$, finite projection and averaging
+identify cohomology with the permutation invariants of the
+cohomology of the product. Indeed the invariant part of the
+ordinary direct image of the constant sheaf is constant by the
+single orbit in each fibre, and finite fibres have no higher
+cohomology. Künneth gives symmetric powers on the even groups
+and exterior powers on the odd group. The two even lines have
+trivial transport. Taking the trace with alternating signs,
+then replacing $u$ by $u^{h_s}$ independently, gives the product.
+
+We verify the assertion with integral coefficients without
+averaging. The class of unipotent modules is closed under
+subquotients and finite extensions, and under tensor products
+by the filtration by powers of $I$. On $C^r$ the cohomology
+is unipotent by \eqref{eq:blocks} and integral Künneth, since
+the factors have free cohomology. A union of partial diagonals
+has unipotent cohomology by Mayer--Vietoris, since intersections
+are smaller powers of $C$. One can triangulate these finite
+diagonal arrangements simultaneously. Excision gives the same
+conclusion for compactly supported cohomology of the ordered
+configuration, and orientation duality gives it for ordinary
+homology.
+
+Each labelled stratum is a finite disjoint union of quotients
+of these configurations by freely acting groups $G'$ of site
+permutations. On a quotient use the homological Cartan--Leray
+spectral sequence
+\[
+       H_a(G',H_b(\operatorname{Conf}_r(C),\ZZ))
+          \ \Longrightarrow\
+       H_{a+b}(\operatorname{Conf}_r(C)/G',\ZZ).
+\]
+Indeed tensor the singular chains over $\ZZ[G']$ with a free
+resolution of the trivial module. They are degreewise free by
+freeness of the action, and quotient simplices lift, uniquely
+up to the group. This gives the stated abutment. Transport
+commutes with $G'$, so the terms on the left are unipotent
+by taking a bar resolution, finite in each degree. The filtration
+in each total degree is finite. Permutations preserve orientation
+since $C$ has even real dimension. Duality on the quotient
+therefore gives unipotence for compactly supported cohomology.
+The closed filtration by at most $r$ sites now proves the claim.
+\end{proof}
+
+At $T=1$ the equality for $M_k$ is the Euler characteristic
+formula of \cite[Theorem~2.11]{mon}. Its proof already identifies
+the unsigned function over any divisor $\sum a_\nu p_\nu$,
+with the $p_\nu$ distinct, as $\prod_\nu m_\lambda(a_\nu)$.
+To use this function for stable pairs we need its sign over
+the entire symmetric product.

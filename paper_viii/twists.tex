@@ -1,0 +1,91 @@
+\section{Torsion twists and the poles of the punctual series}\label{sec:twists}
+
+There is a way to read the factors of the punctual series on
+another family of pairs, without a defect calculation. For
+$g\ge1$ fix $o\in C$. Vary $T\in\Pic^0(C)$ rigidified at $o$
+and consider pairs on the total space of $T\oplus T^{-1}$ with
+curve degree $m$ and Euler characteristic $m(1-g)$. Here we
+take the whole classical moduli space, before imposing any
+condition on the projected cycle in a plane direction. The
+argument applies also when the total space of $T\oplus T^{-1}$
+is not Calabi--Yau.
+
+\begin{proposition}\label{prop:twisted}
+Evaluation at $o$ embeds the family as a closed subscheme of
+$\Pic^0(C)\times\Hilb^m(\AAff^2)$. At $T$ of exact order $r$
+the fibre is the fixed scheme for the subgroup $\mu_r\subset S$
+of the antidiagonal torus. For $T$ of infinite order use $S$
+itself. Let $d_r(\lambda)$ be half the dimension of the fibre
+at the monomial section $\lambda$ at exact order $r$. Then the
+pole order at a primitive $r$th root of unity of
+\begin{equation}\label{eq:punctual}
+     \sum_{a\ge0}(-u)^a
+         f_{\lambda,a}(ap)/\sigma_\lambda
+\end{equation}
+is $d_r(\lambda)$, with zero for regular values. These dimensions
+determine the series.
+\end{proposition}
+
+\begin{proof}
+The curve module $E$ has degree zero by Riemann--Roch. At the
+generic point choose $m$ independent coordinate words on the
+framing. Each is a map from a power of $T$ into $E$. Their
+determinant is a nonzero section of a line bundle of degree
+zero, hence nowhere vanishing. The pair is therefore cyclic
+everywhere. This is indeed the minimum degree since the same
+argument precludes negative degree. Any such basis at $o$
+is a basis on the entire curve and remains so locally in
+families by properness. Thus we have sections of the associated
+bundle of plane Hilbert schemes.
+
+Use the invariant affine opens of the Hilbert scheme where
+specified words give a basis. They have coordinates the two
+commuting matrices and a framing, subject to the equations
+that the chosen words give the standard basis vectors. The
+entries are homogeneous for the torus with the induced change
+of basis. A coordinate of weight $l$ in the associated bundle
+is a section of a power $T^l$, using point weights. Given a
+value at $o$, extension is unique and is a closed condition
+over the entire Picard variety. Indeed $T^l(-o)$ has no
+sections and its first cohomology forms a vector bundle by
+base change, also for the universal rigidified bundle. Thus
+one must set the connecting homomorphism of the value equal
+to zero. Its formation commutes with arbitrary base change,
+as is also seen from the two-term complex of the evaluation
+sequence. The homogeneous equations then hold identically if
+they hold at $o$, by the same injectivity. This proves the
+closed immersion on a covering by opens.
+
+For fixed $T$ only coordinates with trivial $T^l$ may be
+nonzero, and the rigidification trivializes those powers
+compatibly with multiplication. These are exactly the fixed
+scheme equations claimed, over arbitrary test algebras.
+The fixed scheme is smooth with the invariant tangent space.
+Indeed one can choose equivariant parameters in the complete
+local ring at a fixed point by lifting a weight basis of the
+cotangent space, using linear reductivity at each finite order.
+By the tangent formula in Lemma~\ref{lem:quot},
+\[
+                      d_r(\lambda)=\#\{s\in\lambda:r\mid h_s\}.
+\]
+On the other hand, \eqref{eq:point} and \eqref{eq:hg} give
+$\prod_s(1-u^{h_s})^{-1}$ for \eqref{eq:punctual}. Every
+vanishing factor in its denominator has a simple zero. Finally
+the number of occurrences of $h$ is
+$\sum_{a\le m/h}\mu(a)d_{ah}(\lambda)$ by M\"obius inversion,
+where $\mu$ is the arithmetic M\"obius function.
+\end{proof}
+
+For three boxes the horizontal row and the diagram $(2,1)$
+both have $d_1=3$ and $d_3=1$. At a nontrivial two-torsion
+line the first fixed fibre has dimension two at the row and
+dimension zero at $(2,1)$. The multiplicity of the hook of
+length one is consequently one for the row and two for
+$(2,1)$. This distinction can also be seen at defect one.
+An array of total sum one places the unique nonzero entry
+at a removable corner.
+
+Proposition~\ref{prop:twisted} compares a constructible function
+with dimensions of classical fibres. It uses the same monomial
+section for both rank-two bundles. It does not compare derived direct
+images with support or their determinant lines.

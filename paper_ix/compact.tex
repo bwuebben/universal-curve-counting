@@ -1,0 +1,153 @@
+\section{Stable pairs on a compact threefold}\label{sec:compact}
+
+We now realize the preceding groups in a single projective
+Calabi--Yau threefold. The reduced locus is essential for the
+comparison of moduli spaces. For the collision in
+Section~\ref{sec:collision} we will only require an inclusion
+at the multiple divisor.
+
+\subsection{The section}
+Use $S=\PP^1\times\PP^1$ and $L=K_S^{-1}$.
+In the bundle of lines $\PP_S(\OO\oplus L^2\oplus L^3)$ with
+homogeneous coordinates $z,x,y$ of twists $1,L^2,L^3$, take
+\[
+ X:\quad y^2 z=x^3+f xz^2+h z^3,\qquad
+       f\in H^0(S,L^4),\quad h\in H^0(S,L^6)
+\]
+with general coefficients. On $z=1$ the linear system generated
+by the fixed cubic and the two moving terms has no base points.
+At infinity the derivative in $z$ is nonzero. Thus $X$ is smooth
+by Bertini. The defining bundle $\OO(3)L^6$ is anticanonical.
+The divisor sequence and Serre duality give
+$H^1(X,\OO_X)=H^2(X,\OO_X)=0$. Identify $S$ with the section
+$z=x=0$. Its normal line is $K_S$. Write $\pi:X\to S$.
+
+The divisor $S+\pi^*L$ is numerically trivial on the section and
+positive on every irreducible curve outside it. For a curve mapping
+onto a curve this follows by ampleness of $L$. Each geometric fibre
+is an irreducible reduced cubic meeting the section, since a monic
+cubic of odd degree in $x$ cannot be a square on $z=1$. It follows
+that a sheaf of pure dimension one in a class from $S$ is supported
+set-theoretically on $S$. The push of classes from $S$ is injective
+because it has a left inverse.
+
+\begin{proposition}\label{prop:pairs}
+Fix a nonzero effective class from $S$, with complete linear
+system $P$, and let $D$ be a divisor of that class. The relative
+Hilbert scheme of $k$ points of the universal divisor embeds as a
+closed subscheme of the compact stable-pair moduli of Euler
+characteristic $\chi(\OO_D)+k$. On the open of reduced projected
+divisors the map is an isomorphism.
+\end{proposition}
+
+\begin{proof}
+A stable pair is a pure one-dimensional sheaf $F$ with a section
+having zero-dimensional cokernel. For the surface, the
+identification with the relative Hilbert scheme is
+\cite[Proposition~B.8]{pt}. In particular the sheaf on the divisor
+associated to $Z\subset D$ is $\mathcal Hom_D(I_{Z/D},\OO_D)$.
+This applies also to nonreduced divisors. Section pushforward
+is a monomorphism on pair families by full faithfulness for
+sheaves and is proper, so is a closed immersion.
+
+There is a projection to $P$ on the compact pair scheme.
+The support is finite over $S$, also in families, by properness
+and the support calculation above. The push to $S$ is pure of
+dimension one in every geometric fibre. Indeed zero-dimensional
+torsion in the push is stable under the finite algebra and hence
+comes from a subsheaf. The push is flat over the parameters,
+and has locally a relative square presentation of projective
+dimension one. To see this, resolve by a free module and use
+flatness of the kernel and local freeness on the fibres, where
+purity on the smooth surface gives depth one. The determinant
+therefore defines a relative Cartier divisor by the fibre
+criterion. This is the zeroth Fitting divisor. Its class is the
+given bidegree and $\Pic^0 S=0$. On a surface pair this is
+the given divisor also in families. Indeed the zeroth Fitting
+ideal annihilates the sheaf and hence the image of the section,
+so is contained in the ideal of the given divisor. The two
+relative Cartier divisors have the same class and agree on
+each geometric fibre by the inclusion and ampleness. The
+ideals therefore agree by Nakayama's lemma.
+
+For a reduced projected divisor the generic module on each
+component has length one. Hence the ideal of the section kills
+$F$ away from finitely many points and then everywhere by purity.
+On $D$ the sheaf is torsion free of rank one. Its endomorphisms
+embed in the normalization algebra, since they are rational
+functions on each component integral over $\OO_D$. Consequently
+\[
+                \Hom_S(F,F\otimes K_S)=0 ,
+\]
+as $K_S$ has negative degree on every component.
+
+For clarity consider a small Artinian extension with kernel $J$
+annihilated by the maximal ideal. Suppose the section ideal
+$\mathcal I_S$ kills the family modulo $J$. Its action in the
+extension takes values in $F\otimes J$, using flatness and writing
+$F$ for the special fibre. It factors through
+$(\mathcal I_S/\mathcal I_S^2)\otimes F$ since the section ideal
+kills the special fibre. This map vanishes by the displayed Hom
+calculation and the normal line of the section. Induction proves
+the assertion on completed local rings and hence on schemes.
+\end{proof}
+
+This proof uses no identification of derived thickenings. On
+the local canonical bundle of the quadric Zhao's
+Proposition~8.1 \cite{zhao} includes the corresponding rational
+oriented comparison over reduced divisors. We use shifted
+constant sheaves on a smooth open subset of the compact
+stable-pair moduli space. The choice
+of coefficients is part of the assertion.
+
+\subsection{The locus of transverse unions}
+Fix a list of bidegrees $A_i=(a_i,b_i)$, each either strictly positive in
+both entries or a ruling $(1,0),(0,1)$. Assume the union connected. Take
+distinct smooth irreducible curves of these bidegrees in general position.
+Equal bidegrees are allowed. Put
+\[
+ A=\sum_i A_i,\quad P=|\OO_S(A)|,\quad N=\dim P,\quad
+ \delta=\sum_{i<j}(a_i b_j+a_j b_i),\quad d=N-\delta .
+\]
+Write $Y\subset P$ for the stratum of unordered unions of this type with
+transverse intersections and no triples. The labelling cover is the open of
+$\prod_i|\OO_S(A_i)|$ of the indicated configurations, connected of
+dimension $d$. The group is $G=\prod_B\mathfrak S_{m_B}$, with $m_B$ the
+number of occurrences of each bidegree $B$ in the list. Put $G_+\subset G$
+equal to the product only over bidegrees with positive self-intersection.
+Thus repeated parallel rulings are omitted from $G_+$. The cover is finite
+\'etale. Indeed addition is finite by factorization, unique up to those
+permutations on this locus. Infinitesimally, variation of an equation in
+one position is detected by restriction to the smooth part of that
+component, so the differential is injective. Equivalently the following
+independent smoothing calculation gives local coordinates on the image.
+
+For the nodal union $D$ with node scheme $J$, sections of $\OO_D(D)$
+vanishing at all nodes form the direct image from the disjoint
+normalization of the sum of $\OO_{D_i}(D_i)$. At a node this uses the ideal
+of functions with both constant values zero. The twist lost on each
+normalized branch is its intersection with the other components. Each of
+these lines has $H^1=0$ by the divisor sequence on $S$. Thus evaluation
+onto $\OO_J(D)$ is surjective on the tangent of $P$, which is
+$H^0(\OO_D(D))$. This proves independence, and the smooth
+codimension-$\delta$ locus retaining every node agrees locally with $Y$.
+The label cover has no additional identifications from the unordered nodes.
+
+Shrink to an open $P^\circ$ in $P$ on which $Y$ is closed and
+all curves are reduced with only nodes and independent smoothings.
+Indeed being reduced nodal with locally independent smoothing
+parameters is open here. The calculation at $Y$ gives such
+coordinates at all nearby nodes as well. The stratum is locally
+closed by the finite product map of the component linear systems,
+removing the image of its bad locus. By Proposition~\ref{prop:pairs}
+the projection of the stable-pair scheme on this open is
+\[
+                 \rho_k:H_k^\circ\longrightarrow P^\circ .
+\]
+Its source is smooth of dimension $N+k$ by the local charts of
+Section~\ref{sec:local}. Denote the inclusion by $i:Y\to P^\circ$.
+At $k=\delta$ the Euler characteristic of the sheaf is the sum
+of those of the structure sheaves of the individual components,
+by the normalization sequence. This is the degree in which to
+test the contribution with no extra marks on the separated
+components.

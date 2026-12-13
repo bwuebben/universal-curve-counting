@@ -1,0 +1,10 @@
+node (1, 1) image t central derivative ranks 0 0
+node (2, 1) image t^2 central derivative ranks 1 0
+node (2, 2) image t^3 central derivative ranks 1 1
+node (2, 3) image t^4 central derivative ranks 1 3
+triple (1, 1) image t central derivative ranks 0 0
+triple (2, 1) image t central derivative ranks 0 0
+triple (2, 2) image t^2 central derivative ranks 0 0
+triple (2, 3) image t^2 central derivative ranks 0 1
+PASS 16 ordered determinant tests and 16 derivative matrices plus a double point with image (t^2).
+Controls changed 10 without norm, 10 after reduction.

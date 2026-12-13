@@ -1,0 +1,13 @@
+Staircases through d=14, d>=2: 506. Only the two axes attain the minimum.
+Polynomial inverse checks at d=2..7, middle dimensions [12, 24, 40, 60, 84, 112]
+Two translations pair by d. The other d-1 pairs have identity matrix.
+At d>=3, undeformed w^2 has trace -2*c2 and couples to x translation.
+When M=L a slope r gives second cyclic determinant r^(d(d-1)/2) on the repeated graph.
+Theta equations (sa,sb): Jacobian ranks off theta / punctured plane / origin = 2/1/0.
+H^-1 has weight kappa^-1. Ambient Euler identities give theta excess v in Chow.
+Controls omitting the syzygy, intersection or theta normal all fail.
+At d=2..8, ordered P matches the rank, determinant weights and theta class
+of the corresponding monic polarization on each axis.
+Each signed scalar is (-1)^(bd), with response / scalar = d including translations.
+For b=1..3 at u=0,v=1, the first chart gives v e(kappa V*)=1 but v e(V)=0.
+Scope: finite chart and Euler checks, assuming curve duality and the smooth theta model.

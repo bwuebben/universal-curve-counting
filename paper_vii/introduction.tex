@@ -1,0 +1,219 @@
+\section{Introduction}
+
+An equivariant index records an alternating sum in each weight.
+It cannot distinguish a complex from the direct sum of its
+cohomology sheaves. Even the dimensions of these sheaves can
+change without affecting the numerical index. We ask how much
+of a symmetry between two stable-pair indices survives if we
+keep the complexes that give rise to them.
+
+The symmetry is suggested by two circle actions on a
+fivefold \cite{no,hs}. Each circle fixes a threefold, the total space of a
+rank-two bundle on a curve. A stable pair on this threefold
+consists of a pure one-dimensional sheaf of proper support and
+a section with finite cokernel. The sheaf has an Euler
+characteristic, and the remaining circle supplies a character
+grading. In the two reductions considered here the Euler grading
+on one side becomes the circle weight on the other, with a
+correction depending on the genus and curve degree. The
+resulting identity of modified indices holds over a Picard
+variety in all curve degrees \cite[Theorem~1.1]{exchange}.
+
+In degree one we obtain the two complexes from a single object
+on a product of symmetric powers of the curve. Projection to one
+factor keeps the divisor of a pair and turns the length of the
+other divisor into a character grading. With our lifts of the counting signs, the comparison requires
+an even shift depending on a third weight. This shift disappears
+on taking the index.
+
+In degree two the normal coordinates act by matrices and the
+commutator equation couples them. We treat a coefficient in
+genus two for which the same shift gives an isomorphism over
+the entire Picard surface. Here the theta divisor in $\Pic^1 C$
+consists of the lines $L$ admitting a nonzero section. The
+total cohomology dimension of either derived fibre is eight
+off this divisor and sixty-four on it. The alternating dimension in each weight is
+constant. Moreover, before the last projection the first
+calculation involves two nonzero extension classes. The
+isomorphism over the Picard surface requires understanding
+why these classes vanish there.
+
+\subsection{The comparison}
+Let $C$ be a smooth projective complex curve of positive genus
+$g$, let $b=g-1$, and vary $L$ over $B=\operatorname{Pic}^b C$.
+The normal bundles of the two local curves are
+\[
+ tL\oplus(\kappa/t)K_C L^{-1},\qquad
+ q\OO_C\oplus(\kappa^{-1}/q)\OO_C .
+\]
+Their total spaces occur as fixed loci in the total space of
+the sum. Indeed the determinant of the sum is $K_C$, so its
+total space has trivial canonical bundle. The $q$-circle fixes
+the first threefold and the $t$-circle fixes the second. The
+letters $q,t$ denote the respective characters. The
+products of the two weights in each plane are inverse to one
+another. We retain the weight $w$ of $\kappa$, called the
+volume weight.
+
+The direct image $E$ on $C$ of the sheaf of a pair is a
+vector bundle. Its rank is the curve degree $d$, and
+Riemann--Roch gives $\deg E=\chi(E)+db$. We compare the two
+choices
+\[
+\begin{array}{c|ccc}
+ & \chi(E) & \deg E & \text{character extracted} \\ \hline
+ \text{first threefold}  & j & j+db & t^k\\
+ \text{second threefold} & k-db & k & q^j .
+\end{array}
+\]
+Thus the second integer $k$ is the degree of the bundle on the
+second side. Although the second threefold is a product, its
+modification of the structure sheaf involves $L$ through a determinant
+pairing on $C$ (Section~\ref{sec:spaces}). In each case we
+tensor the derived structure sheaf of the pair space with the
+line specified in Section~\ref{sec:spaces}. We take sections
+with support where the first coordinate acts nilpotently on $E$,
+push to $B$ and extract the indicated character. Support
+chooses the Laurent expansion at zero. For example, if a point
+of an affine line has weight $t$ and $x$ is its coordinate
+function, the local cohomology at the origin has basis
+$x^{-1},x^{-2},\ldots$ in degree one. These terms have weights
+$t,t^2,\ldots$. Proposition~\ref{prop:expansion} makes this
+description precise for the pair spaces. We lift
+the counting signs $(-1)^j$ and $(-1)^k$ by the shifts $[j]$
+and $[k]$.
+Our convention is that $[1]$ moves a sheaf to degree $-1$.
+
+\begin{theorem}\label{thm:summary}
+In curve degree one the two complexes have a common source on
+\[
+        C^{(j+b)}\times C^{(k)}\times B,\qquad j+b,k\geq0 ,
+\]
+where $C^{(n)}$ denotes the $n$th symmetric power of $C$.
+The two projections of the common complex give the supported
+complexes with shifts
+$[2(w-j)]$ and $[-2k]$ respectively, retaining the divisor of
+the pair on each side.
+
+After direct image to $B$ the shift taking the first complex
+to the second is therefore
+\[
+                       [\,2(w-j+k)\,].
+\]
+It is the unique additive correction in the four integers
+$d,j,k,w$ compatible with all degree-one comparisons. The same
+correction gives an isomorphism over $B$ for every smooth curve
+of genus two at $(d,j,k)=(2,-2,1)$.
+\end{theorem}
+
+The two assertions have different strengths.
+Theorem~\ref{thm:circle-one} constructs the common source by
+symmetric powers of two complexes on $C$. Corollary~\ref{cor:unique}
+gives the uniqueness. The proof of Theorem~\ref{thm:double}
+gives isomorphisms by splittings, with no distinguished choice.
+We give the summands over $B$ in Section~\ref{sec:double}.
+The comparison preserves the differential in the derived category
+over the whole Picard variety. An isomorphism at each geometric
+point would give less.
+
+\subsection{Why the volume weight enters}
+
+In degree one $E$ is a line and the section cuts out a divisor
+of degree $e=j+b$ or $k$, respectively. Each coordinate action
+is a translation of the curve in a normal direction. After
+separating these translations the obstruction bundle over
+the symmetric power is the restriction of the normal determinant
+to the universal divisor, pushed to the symmetric power
+(Proposition~\ref{prop:pair-one}). Its exterior powers enter the
+functions on the derived space. Pairing complementary exterior
+powers contributes a shift for each odd factor. The difference
+of the two counts of odd factors is precisely $w$
+(Theorem~\ref{thm:circle-one}).
+
+Take $e=1$ and $k=0$. At weights zero and one the required
+shifts are $2(b-1)$ and $2b$, respectively. Both complexes
+at these weights are nonzero, even in genus one where their
+Euler characteristics vanish. Thus no shift depending only
+on the two lengths can give the comparison.
+
+\subsection{How the determinants enter}
+One might first try to realize the two derived pair spaces as
+fixed loci for commuting circles, keeping the base, the remaining
+actions including $\kappa$, and the same positive divisor length
+through both fixed operations. In degree one the fixed tangents
+already exclude this construction. For a single mark the obstruction
+lines on $C$ are $\kappa K_C$ and $\kappa^{-1}\OO_C$. They
+would have to agree since taking invariants for the two
+circles commutes. At length zero only translations remain,
+and this obstruction disappears.
+Instead of identifying marks on the two sides, the common source
+keeps two divisors. The two lengths determine the circle weights by the
+grading conventions above.
+
+We now take $g=d=2$ and $(j,k)=(-2,1)$. We use the determinant $\det E$ on $C$ as
+a further parameter. This differs from the determinant of the
+pair complex on the threefold, which is trivialized. Subtracting
+the scalar parts of the two matrix fields leaves the commutator
+equation intact. Theorem~\ref{thm:matrix} separates these
+translations on the derived space in every curve degree. On
+the first side the section of the pair and its image under
+one of the two fields span the rank-two bundle at the generic point.
+The two choices give charts lying over two
+transverse theta divisors in $\Pic^0 C\times B$.
+The connecting morphism for sections with support has two
+components at the first positive weight of the centred theory.
+Both are nonzero generically along the intersection
+(Theorem~\ref{thm:attachments}). Their images on $B$ are
+self-extensions on the theta divisor which must vanish by the
+hyperelliptic involution. On the second side the determinant has
+degree one. A possible class in a second extension group requires
+a different argument. We take the derived pullback along the
+Abel embedding $p\mapsto\OO_C(p)$ into the determinant surface
+and distinguish one line of the obstruction bundle.
+The two parts of the suspected extension use different exterior
+degrees in that line. This proves the splitting needed for the
+comparison.
+
+\subsection{Prior work}
+The fivefold interpretation of modified stable-pair indices
+goes back to Nekrasov and Okounkov \cite[Conjecture~1 and
+\S5.1]{no}. Holmes and Schuler formulate and test a symmetry of
+partition functions \cite[Conjecture~1.7 and Remark~1.9]{hs}.
+Monavari computes the refined local curve theory by localization
+\cite[Theorem~1.1]{mon}. For the bundles here the all-degree
+equality in coherent $K$-theory over $B$ is
+\cite[Theorem~1.1]{exchange}. Its proof uses both sets of
+divisors. We use its determinant conventions. The equality of
+classes is not used to infer any isomorphism.
+
+Okounkov already computes an obstruction complex with zero
+differential on a symmetric power and its graded cohomology
+\cite[Lemma~5.1.12, \S5.1.15 and Theorem~5.1.16]{ok}.
+The invariant direct image in \cite[(5.2.6)]{ok} is closely
+related to our degree-one formula. Here we compare two supported
+reductions in a family, keeping their determinant lines, the
+two divisor projections and the change of grading.
+
+The description by matrices in Section~\ref{sec:monad} uses
+the ADHM construction. For the curve see Diaconescu
+\cite[Theorem~1.9]{dia}. For the whole plane quotient, including
+unstable points, see Braverman, Finkelberg and Gaitsgory
+\cite[Theorem~5.7]{bfg} and the comparison of obstruction
+theories in Nesterov \cite[\S6.4]{nes}. See also Gammelgaard
+\cite[Theorems~5.13 and 7.2]{gam} for the equivalences on
+the projective plane. We give the map of derived moduli spaces
+explicitly to follow the two scalar fields, the equation and the
+determinant through both calculations.
+
+The coefficient in degree two also receives a contribution
+from a product of two degree-one coefficients. The last part
+of Section~\ref{sec:double} identifies it in the decomposition
+over $B$. It is only a part of the terms involving translations.
+To remove independent configurations at the level of complexes
+one would need a specified multiplication map.
+
+A common source retaining both determinants in higher degree
+would have to account for the connecting maps of
+Section~\ref{sec:attachments}. We obtain no such source here.
+Nor does a comparison of coherent complexes by itself identify a
+space of normalizable states.

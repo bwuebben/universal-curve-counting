@@ -1,0 +1,73 @@
+\section{A marked double in genus two}\label{sec:double}
+
+From now on $g=d=2$, $j=-2$ and $k=1$. The excess $j+D_d$
+on the first side is also one. Put $A=\RR\pi_*L$. We can state the comparison in curve degree two entirely over
+the Picard surface $B$.
+
+\begin{theorem}\label{thm:double}
+In $D^b_{\rm coh}(B)$, for each volume weight $w$,
+\[
+ (\mathsf A_{2;-2,1})_w[2(w+3)]\simeq
+                     (\mathsf B_{2;-2,1})_w.
+\]
+More precisely, both sides are isomorphic to the sum of the terms
+of weight $w$ in the following table, with $i,h\in\{0,1\}$.
+\begin{equation}
+\begin{array}{c|c|c}
+ & w & \text{complex}\\ \hline
+ \text{row, translation} & i-h & A\otimes \RR\Gamma(K^i)[4+i-h]\\
+ \text{column, translation} & i-h-1 & A\otimes \RR\Gamma(K^i)[4+i-h]\\
+ \text{row, relative} & i-h & \RR\pi_*(LK^i)[4+i-h]\\
+ \text{column, relative} & i-h-1 & \RR\pi_*(LK^{i-1})[3+i-h].
+\end{array}\label{eq:R2}
+\end{equation}
+\end{theorem}
+
+We call the chart of the first coordinate the row and that of the
+second the column, after the two partitions of two. The first
+two lines in the table use one power from the symmetric algebra
+of translations. The last two use its unit. The splittings in
+this description need not be canonical. On the first side we
+exhibit two nonzero extensions over the determinant of the curve
+module in Theorem~\ref{thm:attachments}. On the second we must
+rule out a possible second extension on a different determinant
+space. Our proof of Theorem~\ref{thm:double} occupies the next
+three sections.
+
+\subsection{Reading the table}
+Taking derived fibres already distinguishes this assertion from
+equality of the two indices. Write $\Theta$ for the image of the
+degree-one Abel map in $B$. Off $\Theta$ the fibre of $A$ is
+zero. On $\Theta$ both its cohomology groups have dimension one.
+The remaining entries follow from $h^0(KL)=h^1(L/K)=2$ with the
+other cohomology zero. In the next table $(r,n)$ gives dimension
+$n$ in degree $r$. The last column is the Euler characteristic
+on either locus.
+\[
+\begin{array}{c|c|l|r}
+w& L\notin\Theta & L\in\Theta &\chi\\ \hline
+-2 &(-1,2)&(-3,1),(-2,3),(-1,4)&-2\\
+-1 &(-2,2)&(-4,3),(-3,9),(-2,10),(-1,2)&2\\
+0  &(-4,2)&(-5,2),(-4,10),(-3,9),(-2,3)&2\\
+1  &(-5,2)&(-5,4),(-4,3),(-3,1)&-2
+\end{array}
+\]
+The sum of the dimensions rises from eight to sixty-four.
+The family class can detect the theta divisor even though the
+numerical characters of the fibres agree.
+
+\subsection{The independently assembled term}
+For a product of two degree-one coefficients one needs
+$e_1=e_2=0$ and $\{k_1,k_2\}=\{0,1\}$. The symmetric square
+takes one copy of the cross term. There is no diagonal Adams
+term at odd $k$. Formula~\eqref{eq:one-rotated} gives, after
+push to $B$,
+\[
+                   A[4]\oplus cA[3].
+\]
+This is just the unit part of $\RR\Gamma(\OO_C)$ for $i=0$
+in the first line of \eqref{eq:R2}, split by evaluation at $o$.
+Consequently subtracting the translation terms would remove too
+much. Subtracting the displayed class makes sense in the
+Grothendieck group. To take a cone one would also have to
+specify an assembly morphism.

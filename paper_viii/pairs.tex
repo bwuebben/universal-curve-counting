@@ -1,0 +1,311 @@
+\section{The signed function over the defect divisor}\label{sec:pairs}
+
+Let $A,B'$ be line bundles on $C$ with $AB'=K_C$. In this
+section their degrees are arbitrary. Use the total space of
+$A\oplus B'$ and the antidiagonal torus $S=\Gm$ of weights
+$1,-1$ on plane points. We keep the letter $B$ for the
+parameter space of the smoothing. All pairs have proper support
+and curve class $m[C]$. For a partition $\lambda$ of $m$ write
+\[
+              V_\lambda=\bigoplus_{(i,j)\in\lambda}
+                         A^{-j}(B')^{-i}
+\]
+for the monomial algebra with multiplication truncated outside
+the diagram. We refer to $\lambda$ as the shape of a pair if
+over the generic point its cyclic module is this plane quotient.
+The defect is the finite cokernel of the section. Its length
+$k$ and the Euler characteristic $J$ of the sheaf are related
+by $k=J-\chi(V_\lambda)$.
+
+\subsection{The whole antidiagonal fixed scheme}
+
+\begin{lemma}\label{lem:quot}
+The fixed pairs of shape $\lambda$ and defect length $k$ form
+an open and closed subscheme $Z_{\lambda,k}$ of the fixed scheme
+in Euler characteristic $\chi(V_\lambda)+k$. They exhaust the
+fixed pairs as $\lambda,k$ vary. This subscheme is the $S$-fixed
+part of the projective scheme of length-$k$ module quotients of
+$V_\lambda^\vee$ over $V_\lambda$. In particular there is a
+proper morphism
+\[
+                   d:Z_{\lambda,k}\longrightarrow C^{(k)}
+\]
+sending the pair to its defect divisor. Its fixed subscheme
+under the full plane torus is $M_k$.
+\end{lemma}
+
+\begin{proof}
+First consider the plane Hilbert scheme $\Hilb^m(\AAff^2)$.
+It is smooth. At a monomial point the tangent characters for
+the full torus on plane points are, up to interchange of axes,
+\[
+          x^{a_s+1} y^{-l_s},\quad x^{-a_s} y^{l_s+1},
+               \qquad s\in\lambda ,
+\]
+where $a_s,l_s$ are arm and leg, respectively
+\cite[Proposition~3.19]{nak}. In particular the $S$-weights
+are the pairs $\pm h_s$. Every $S$-fixed plane subscheme has
+support at zero. Its residual torus orbit has a monomial limit
+by properness of the punctual Hilbert scheme. The tangent
+calculation makes this limit an isolated reduced point of the
+$S$-fixed scheme, so the original point equals the limit.
+This proves that the whole plane fixed scheme consists of
+reduced monomial points.
+
+The support of a pair is finite over the curve by properness
+and affineness, also in families. The resulting curve module
+$E$ is a vector bundle by purity and flatness, with commuting
+coordinate actions and a framing from the section. A fixed pair
+has a unique linearization preserving the framing because it
+has no automorphisms. On the open of cyclic generation we have
+a family of plane quotients. Local frames and the reduced
+discrete fixed scheme just computed show that the shape is
+locally constant there even over nonreduced parameter schemes.
+It is constant on each such fibre open by irreducibility of $C$.
+Choosing a cyclic point locally over the parameters shows local
+constancy in the family.
+
+The monomial relations on the framing extend over the curve.
+Locally a minor of the cyclic words nonzero generically on the
+fibre is relatively regular. An equality in $E$ after inverting
+this minor already holds before inversion. Thus there is a
+homomorphism
+\begin{equation}\label{eq:incl}
+                          V_\lambda\longrightarrow E
+\end{equation}
+which is generically an isomorphism on every curve fibre.
+Its determinant is relatively regular, so the map is injective
+with flat finite cokernel of length $k$. This determinant defines
+$d$. The monomial annihilator kills $E$ by the same extension
+argument, and the actions extending those on $V_\lambda$ are
+unique.
+
+Transpose \eqref{eq:incl}. The dual injection has cokernel
+a finite module quotient of $V_\lambda^\vee$. Conversely the
+kernel of such a quotient is relatively locally free by the
+fibre criterion on the smooth curve. Dualizing gives the
+required actions and framing. The transposed maps are injective
+on each fibre by their determinants, so cokernels are flat
+and commute with base change. Transposing twice recovers the
+original data. The module condition is closed in the ordinary
+curve Quot scheme. Indeed it imposes vanishing of the maps
+from the universal kernel to the quotient after multiplication
+by the coordinate generators. These conditions can be tested
+on generating sections after a sufficiently large twist.
+Taking $S$-fixed schemes now proves the assertion. For the
+full torus the summands are distinct weight lines, so enlarging
+each by a divisor gives exactly the inclusions defining $M_k$,
+as in \cite[Proposition~3.1]{mon}. Repeated $S$-weights alone
+would not justify this last description.
+\end{proof}
+
+\subsection{The sign before integration}
+
+Use the trace-free stable-pair obstruction theory
+\cite[\S2.3]{pt}, with its equivariant form on local curves
+as in \cite[\S3]{mon}. The $S$-action preserves volume.
+Serre duality pairs the moving weights with opposite weights
+in complementary obstruction degrees. Write $T^{\vir}_+$ for
+the positive moving part of the virtual tangent class. On
+$Z=Z_{\lambda,k}$ let $\nu_Z$ be its intrinsic Behrend function
+and set
+\begin{equation}\label{eq:function}
+              f_{\lambda,k}
+               =d_*\big((-1)^{\rk T^{\vir}_+}\nu_Z\big),
+\end{equation}
+where pushforward integrates constructible functions using
+Euler characteristic. The rank in the exponent is locally
+constant. Set $\sigma_\lambda=f_{\lambda,0}(\pt)$.
+The integral of \eqref{eq:function} is the cohomological
+localization contribution. Indeed the virtual localization
+formula \cite{gp} pairs each positive bundle with its dual in
+the opposite virtual degree, giving its rank sign in the
+inverse Euler factor. The fixed obstruction theory is symmetric
+by the invariant volume and fixed-part duality. The fixed
+scheme is projective by Lemma~\ref{lem:quot}, so the degree
+of its virtual cycle is its weighted Euler characteristic
+\cite[Theorem~4.18]{beh}, applied on each connected component.
+More precisely, we use \cite[Lemma~3.2, Theorem~3.4 and
+Remark~3.5]{ckl} with zero cosection. The needed two-term
+resolution of the virtual normal complex exists on the
+projective fixed scheme. Resolve each weight summand using
+the ample line bundle and truncate by Tor-amplitude, since
+$S$ acts trivially on the base. This avoids any global
+embedding hypothesis on the open pair space.
+
+\begin{theorem}\label{thm:function}
+For distinct $p_\nu\in C$ and $\sum a_\nu=k$ one has
+\begin{equation}\label{eq:point}
+        f_{\lambda,k}\Big(\sum_\nu a_\nu p_\nu\Big)
+           =\sigma_\lambda(-1)^k\prod_\nu m_\lambda(a_\nu).
+\end{equation}
+If $\deg A=\deg B'=g-1$, then
+\[
+                  \sigma_\lambda=(-1)^{(g-1)(H_\lambda-m)}.
+\]
+The function on a punctual fibre used here is the restriction
+from the fixed scheme with moving divisor.
+\end{theorem}
+
+\begin{proof}
+We first separate the dependence on the global geometry of
+the two lines. In equivariant $K$-theory the virtual tangent
+has class
+\begin{equation}\label{eq:tangent}
+ \RR\Gamma_C\left(E+E^\vee AB'
+                     -\End(E)(1-A)(1-B')\right).
+\end{equation}
+For the framed sheaf $\cF$ the negative trace-free endomorphism
+class of $[\OO\to\cF]$ is
+$\RR\Gamma\cF+\RR\Hom(\cF,\OO)-\RR\Hom(\cF,\cF)$.
+Resolve $\cF$ by the two coordinate differences acting on the
+pullback of $E$. These commute, and successively eliminating
+the variables gives the Koszul resolution, since each
+difference is monic in its own variable. Dualizing or mapping
+to $\cF$ gives \eqref{eq:tangent}. At $E=V_\lambda$ the
+expression inside the parentheses is the relative plane
+Hilbert tangent. Indeed it is the same ideal-sheaf calculation
+on each plane, with trace removed. Equivalently the plane
+character is $V_\lambda+V_\lambda^\vee xy-
+V_\lambda^\vee V_\lambda(1-x)(1-y)$ with plane point characters
+$x,y$. Each positive tangent line $A^a(B')^b$ has $a-b=h_s$.
+For balanced degrees its Euler characteristic is
+$(a+b-1)(g-1)$. As the zero-defect fixed scheme is a reduced
+point, this gives the claimed $\sigma_\lambda$.
+
+\smallskip\noindent\emph{Locality.}
+Subtracting the class for $V_\lambda$ in \eqref{eq:tangent}
+gives terms supported at the defect by \eqref{eq:incl} and
+its transpose. For instance expand the difference of the two
+endomorphism bundles by subtracting in one tensor factor at
+a time. Thus the difference of positive ranks is a sum of
+local terms, unchanged under identifications of coordinate
+discs with frames of the two lines.
+
+The same locality holds for the scheme germs needed for
+$\nu_Z$. A quotient is killed by its determinant ideal by
+the adjugate identity. Over a disc, reduce the dual module
+modulo the monic polynomial of the moving divisor. Take its
+Grassmannian of quotient spaces, imposing the module and
+weight conditions and requiring the characteristic polynomial
+of the disc coordinate to be the prescribed polynomial.
+This describes the relative Quot problem since that characteristic
+polynomial generates the Fitting ideal of a finite flat family
+of modules on the disc, by the presentation by coordinate
+minus multiplication. Disjoint discs give a product of these
+problems, with the original module unchanged off their union.
+This also identifies the analytic germs along the whole
+fibre for different framed discs. The Behrend function is local
+for such identifications by its definition from the normal
+cone and local Euler obstruction, and multiplicative on
+products \cite[Proposition~1.5]{beh}. The normalized function
+$f_{\lambda,k}/\sigma_\lambda$ therefore multiplies at disjoint
+points and its punctual value depends only on the diagram and
+the multiplicity. We may calculate it at zero on $\PP^1$ with
+$A=B'=\OO(-1)$.
+\smallskip\noindent\emph{The punctual calculation.}
+Enlarge $S$ to the two-dimensional volume-preserving torus.
+At zero use function characters $X,Y$ of the two plane coordinates
+and $s=(XY)^{-1}$ of a local parameter $z$ on the curve. The
+linearizations extend with $AB'=K_C$ equivariantly. In the
+localized module supplied by the frame write $X^jY^i$ also
+for its monomial vector. At a point fixed by this larger torus
+the lattice has the form
+\begin{equation}\label{eq:lattice}
+ E=\bigoplus_{(i,j)\in\lambda}
+           X^jY^i z^{-l_{ij}}\CC[[z]],\qquad
+             l_{ij}\ge0,\qquad\sum l_{ij}=k .
+\end{equation}
+To see this, work modulo the initial module inside its twist
+by $k[0]$, so the torus acts on a finite-dimensional space.
+In a weight vector the terms are on a single diagonal and their
+curve powers increase by one at each forward step. The vector
+is its first term times a polynomial in the invariant operator
+$zXY$ with nonzero constant. That polynomial acts invertibly on
+the lattice, since multiplication by the plane monomial $XY$
+is nilpotent. The first term and hence all the other terms lie
+in the lattice. Thus the lattice is monomial. Preservation by
+the two plane actions is exactly weak increase of the $l_{ij}$
+along rows and columns.
+
+These points have zero invariant tangent even on the scheme
+with \emph{moving} divisor. A first-order deformation gives a
+module map from $E$ to the localized module modulo $E$ by taking
+the first variation of a lift of each generator. This is injective
+on tangent spaces. Inverting $z$ identifies the deformed framing
+with the undeformed one, as the determinant becomes invertible
+also over the dual numbers. If the variations vanish modulo $E$,
+lifting generators and Nakayama give the constant lattice.
+A weight-preserving map can send the generator at $(i,j)$ only
+to a sum of terms
+\[
+                X^{j-d}Y^{i-d}z^{-l_{ij}-d},\qquad d>0 ,
+\]
+since all terms with $d\le0$ already lie in $E$. For $j=0$
+the sum is empty. Induct on $j$. The previous generator in
+the row multiplied by $X$ equals the present one times
+$z^{l_{ij}-l_{i,j-1}}$. Its image vanishes by induction. But
+after multiplication by this power of $z$ each candidate term
+still has pole order
+$l_{i,j-1}+d>l_{i-d,j-d}$, and distinct terms are independent.
+This proves the assertion.
+
+On the $S$-fixed scheme the residual torus has an equivariant
+symmetric obstruction theory, since the weight-zero part
+descends to it. Each fixed point above has an invariant affine
+neighbourhood. On the affine line the monic presentation uses
+a free module with weight basis over the polynomial parameter
+space. The nonvanishing of a Pl\"ucker eigen-coordinate through
+the point cuts out an affine chart, with closed equations there.
+By \cite[Theorem~3.4]{bf} the value of $\nu_Z$ is
+$(-1)^{\dim T_E Z}$. Euler integration of the invariant
+function on the punctual fibre reduces to these fixed points.
+Indeed on a projective weight chart stratify the nonfixed part
+by a nonzero ratio of two coordinates of different weights.
+After the finite power covering of $\CC^\times$ of that weight
+difference, each such stratum with a fixed function value is
+a product with $\CC^\times$, so has Euler characteristic zero.
+
+\smallskip\noindent\emph{Parity.}
+Order the characters first by $S$, then by the residual torus
+on its kernel in the character lattice. The sign of a point
+including the moving factor in \eqref{eq:function} is $(-1)$
+to the positive virtual rank for this order. Indeed on the
+$S$-fixed part there is no doubly invariant tangent, and
+obstruction is dual to tangent. The further positive virtual
+rank is therefore congruent to $\dim T_E Z$ modulo two.
+
+By Serre duality \eqref{eq:tangent} equals $P(E)-P(E)^\vee$ for
+\[
+                  P(E)=\RR\Gamma_C(E-\End(E)(1-A)).
+\]
+The ordinary rank of $P$ increases by $k$ since $\End(E)$
+has constant rank and degree zero. We verify that its trivial
+character does not change. The added terms in $E$ have characters
+$X^jY^i s^{-b}$ with $1\le b\le l_{ij}$, all nontrivial.
+For endomorphisms use target minus source differences
+$\Delta i,\Delta j$ and $D$ of the respective pole orders.
+For $D>0$ the added characters, allowing the factor $A$, are
+\[
+                X^{\Delta j-e}Y^{\Delta i}s^{-b},
+            \qquad 1\le b\le D,\quad e=0,1 .
+\]
+Triviality would require $\Delta i=-b,\ \Delta j=e-b$, giving
+$D\le0$. For $D<0$ the removed characters have $s^b$ instead,
+with $0\le b<-D$. Triviality forces $\Delta i=b,\ \Delta j=b+e$,
+giving $D\ge0$. This accounts for every correction. Each nonzero
+character of $P$ counts once modulo two in the positive part
+of $P-P^\vee$. The relative sign is thus $(-1)^k$ at every
+lattice. Counting \eqref{eq:lattice} proves \eqref{eq:point}.
+\end{proof}
+
+The point calculation is consistent with the toric signs of
+\cite[\S\S3, 5.3]{ptv} and \cite[Theorem~7.3]{mon}. There is
+also a short numerical check on the locality argument. Write
+$w(u)$ for the normalized punctual series in the defect
+variable. On $\PP^1$ the integral of a multiplicative function
+on effective divisors is $w(u)^2$ by the configuration count
+of \cite[Lemma~2.10]{mon}. Thus the known normalized integrated
+series of \cite[Corollary~7.4]{mon} has the square root
+$\prod_s(1-(-u)^{h_s})^{-1}$ with constant term one.
+The proof above keeps the divisor throughout the sign calculation.
