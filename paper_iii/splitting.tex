@@ -1,0 +1,381 @@
+\section{Splitting on a symmetric power}\label{sec:splitting}
+
+There are two different splitting questions. We can ask whether a
+singular contribution is the direct sum of its cohomology sheaves,
+placed in their degrees. For $n\ge2$ we can also ask whether the direct
+image $\cC_{n,1}$
+is the direct sum of the graded terms of \eqref{eq:assembly}.
+The first question detects quasihomogeneity. The second has a
+negative answer on every singular fibre, even in cases where the
+first splitting holds.
+
+\subsection{The two cohomology sheaves}
+Fix a singular point $p$ on a reduced locally planar curve over
+$\CC$. Use a convergent plane equation $f$ in coordinates centred at $p$
+and put
+\[
+ \begin{gathered}
+ F=\CC[[x,y]],\qquad g=f_x,\qquad h=f_y,\qquad J=(g,h),\\
+ P=F/(f),\qquad M=F/J,\qquad A_f=M/(f),\qquad
+ N=\operatorname{ann}_M(f).
+ \end{gathered}
+\]
+Thus $M$ and $A_f$ are the Milnor and Tjurina algebras. We work at
+$np$ in the completed local ring $R_n$ of the symmetric power of
+the curve. Completion detects vanishing of the extension class by
+faithful flatness and flat base change for Ext of finite modules.
+The twist in \eqref{eq:first-degree} is locally trivial. We therefore
+have to decide when the Koszul complex $K$ of $g,h$ over $P$ splits
+after restriction of scalars by the diagonal $R_n\to P$.
+
+\begin{theorem}\label{thm:threshold}
+For $n\geq2$ the following assertions hold.
+\begin{enumerate}
+ \item If $f\notin J$, the complex $\delta_{n*}K$ does not split for
+ any $n$.
+ \item If $f\in J$, put $D=M[[u,v]]$, $\mathfrak d=(u,v)$ and
+ $G=f(x+u,y+v)$ in $D$. The complex $\delta_{n*}K$ splits precisely
+ when
+ \begin{equation}\label{eq:colon}
+                    (\mathfrak d^{\,n+1}:_D G)\subseteq\mathfrak d .
+ \end{equation}
+ This holds for all sufficiently large $n$. If $d$ is the
+ multiplicity and $\mathfrak m_M^k=0$, the first splitting length lies
+ between $d$ and $\min\{d+(k-1)(d-2),d+k-1\}$.
+\end{enumerate}
+In particular $\cP_{n,1}$ splits at $np$ for all sufficiently large
+$n$ if and only if the singularity at $p$ is quasihomogeneous.
+\end{theorem}
+
+The last equivalence uses Saito's criterion \cite[pp.~123--124]{saito}. An analytic
+function with an isolated critical point belongs to its Jacobian ideal
+if and only if in suitable analytic coordinates it is a weighted
+homogeneous polynomial with positive weights. Membership can be
+checked after completion. The theorem also gives a global test on a
+fixed proper curve. The cohomology sheaves are supported at finitely
+many points, so the local-to-global Ext sequence identifies the
+obstruction with its collection of local classes.
+
+\begin{proof}
+We first compute the attachment of the two cohomology sheaves.
+This part works also in a family over a smooth base, with $F$ then
+including the formal base parameters and $g,h$ still the relative
+derivatives. In the special fibre the critical point is isolated.
+Indeed on a positive-dimensional component of the critical locus
+the equation would be constant, hence zero, contradicting reducedness
+of the curve. Thus $g,h$ form a regular sequence, also in the family
+by adjoining a system of parameters of the base.
+
+The complex $K$ is the derived tensor of $M$ with $P$ over $F$.
+Consequently it has cohomology $N$ in degree $-1$ and $A_f$ in degree
+zero. To compute the extension, use the map $(a,b)\mapsto ag+bh$
+before reduction modulo $f$. The only syzygy is the Koszul relation,
+so the middle term modulo boundaries is $J/fJ$. We get
+\begin{equation}\label{eq:two-extension}
+ 0\longrightarrow N\xrightarrow{\ b\mapsto bf\ }J/fJ
+   \longrightarrow P\longrightarrow A_f\longrightarrow0 .
+\end{equation}
+For a surjection $R\to P$ write $I=\ker(R\to A_f)$. By dimension
+shifting against $0\to I\to R\to A_f\to0$ this two-extension vanishes
+in $\Ext_R^2(A_f,N)$ exactly when the map $I\to P$ lifts to an
+$R$-linear map $I\to J/fJ$. Indeed the corresponding one-extension
+is the pullback of $J/fJ\to\ker(P\to A_f)$ to $I$. We use $R=F$ and
+$R=R_n$. The centroid defines a map $F\to R_n$ whose composite with
+diagonal evaluation is the original map to $P$.
+
+Suppose $0\ne N\ne M$. This includes every fixed singularity with
+$f\notin J$, since the class of $f$ in the local Artin algebra $M$
+is nilpotent. Over $F$ we have $I=J+(f)$. A lift would send
+\[
+   g\mapsto g+fr,\qquad h\mapsto h+ft,\qquad f\mapsto fw
+            \quad\text{in }J/fJ,\qquad r,t,w\in N .
+\]
+For $b\in N$ lift $b$ to $F$ and write $bf=cg+eh$. Both $c,e$ are
+in the maximal ideal. To see this, the relative vector field
+$c\partial_x+e\partial_y$ takes $f$ to $bf$. Differentiating shows
+that it preserves $(f,g,h)$. It therefore induces a derivation of
+the local Artin algebra of the singular scheme in the special fibre.
+In characteristic zero such a derivation preserves the maximal ideal,
+since differentiating the first vanishing power of a nilpotent element
+excludes a unit derivative. Apply this to $x,y$.
+
+The images of the relation $bf=cg+eh$ now give
+\[
+                        b+cr+et=bw\qquad\text{in }M .
+\]
+Since $N$ is a proper ideal, $w$ too belongs to the maximal ideal.
+It follows that $N=\mathfrak m_M N$, contradicting Nakayama's lemma.
+This rules out splitting over $F$, and hence over $R_n$ by restriction
+along the centroid. In particular this part applies to families with
+$0\ne N\ne M$.
+
+\subsection{The obstruction from the positions of the points}
+Return to a fixed curve with $f\in J$. Now $A_f=N=M$ and the natural
+map $J\to J/fJ$ gives a lift over $F$. It remains to test relations
+in the symmetric power. Let $B_n$ be the completed ring of the
+symmetric power of the plane at $np$. Use the centroid coordinates
+$x,y$ and deviations $u_i,v_i$ of sum zero. Then $B_n$ is the
+completed tensor product of $F$ with the invariant ring of the
+deviations, completed at the origin. Denote the augmentation ideal
+of this latter ring by $\mathfrak a$. For a multi-index $\alpha$ set
+\[
+        m_\alpha=\frac1n\sum_i u_i^{\alpha_1}v_i^{\alpha_2}.
+\]
+The moments with $2\leq|\alpha|\leq n$ form a basis of
+$\mathfrak a/\mathfrak a^2$. Generation follows from the power sum
+argument of Lemma~\ref{lem:detection}. For independence in degree
+$j\leq n$ set $u_i=p_1 z_i$, $v_i=p_2 z_i$, $\sum z_i=0$. A
+relation would express a binary form in $p_1,p_2$ times the $j$th
+power sum in the $z_i$ as a sum of products of lower degrees.
+By Newton's identities and algebraic independence of the elementary
+symmetric functions of degrees two through $n$, the binary form
+must vanish.
+
+The ideal of $R_n$ in $B_n$ is topologically generated by
+\begin{equation}\label{eq:averages}
+       F_\alpha=\frac1n\sum_i u_i^{\alpha_1}v_i^{\alpha_2}
+                       f(x+u_i,y+v_i),\qquad \alpha\in\ZZ_{\geq0}^2 .
+\end{equation}
+Indeed take the average of a combination of the ordered curve
+equations. The coefficient of the first equation may first be
+averaged over the other labels. The resulting invariants are generated
+over the full invariant ring by the first coordinate pair, since the
+power sums in the remaining labels are obtained by subtraction.
+Replacing that pair by its deviations and averaging over all labels
+gives \eqref{eq:averages}. The argument passes to completions since
+finite averaging commutes with completion at the coincident orbit
+and ideals in the complete local ring are closed.
+
+The inverse image of $I$ in $B_n$ is
+$\widetilde I=JB_n+\mathfrak a B_n$. First evaluate at zero
+deviations and take the natural map $J\to J/fJ$. This sends $F_0$
+to $f$, representing $1\in M$ in \eqref{eq:two-extension}, and
+all other $F_\alpha$ to zero. Any correction to this lift is a
+$B_n$-map $\widetilde I\to M$, thus kills $\widetilde I^2$. Its
+values on $g,h$ enter $F_0$ with the coefficients in $f=cg+eh$,
+which are in the maximal ideal by the vector field argument.
+The constant contribution to $F_0$ is therefore a unit. The
+corrections on the moments are arbitrary $r_\beta\in M$ for
+$2\leq|\beta|\leq n$. Indeed projection to the centred linear terms
+followed by reduction of the coefficients modulo $J$ gives all
+these maps, killing $J$. Dividing the moment corrections by the
+preceding unit allows us to set the corrections on $g,h$ to zero.
+
+Write $G=\sum_\beta G_\beta u^{\beta_1}v^{\beta_2}$. Its terms of
+degree zero and one vanish. Applying the corrected lift to
+\eqref{eq:averages} gives the complete system
+\begin{equation}\label{eq:moments}
+ \sum_\beta G_\beta r_{\alpha+\beta}=-\mathbf1_{\alpha=0},
+       \qquad r_\gamma=0\quad (|\gamma|>n).
+\end{equation}
+Equivalently we seek an $M$-linear functional on
+$D/\mathfrak d^{n+1}$ taking $GH$ to $-H(0,0)$ for every $H$.
+The prescription on the ideal generated by $G$ is well-defined
+exactly under \eqref{eq:colon}. It then extends since the Artin
+complete intersection $M$ is Gorenstein \cite[Tag 0DWA]{stacks}.
+Indeed $\operatorname{Tor}_2^F(M,\CC)$ is one-dimensional by the
+Koszul resolution on $g,h$, and is the socle of $M$ by the one
+on $x,y$. A nonzero functional on this socle,
+extended to $M$, identifies $M$ with its vector space dual by
+multiplication. Under this identification the extension follows
+from extension of ordinary linear functionals on a subspace.
+
+\subsection{Finiteness of the threshold}
+Condition \eqref{eq:colon} persists as $n$ increases. To prove
+finiteness choose a line $(u,v)=(p_1 z,p_2 z)$ on which
+$f(p_1 z,p_2 z)$ has order $d$. On this line write $G=A+B$, where
+$A=f(p_1 z,p_2 z)$ and $B$ has coefficients in $\mathfrak m_M$.
+Then
+\[
+                 G^{-1}=\sum_{j=0}^{k-1}(-1)^j B^j A^{-j-1}
+                              \quad\text{in }M((z)).
+\]
+If the pole order is at most $n$, restriction of
+$GH\in\mathfrak d^{n+1}$ to this line implies $H(0,0)=0$.
+Since $B$ starts in degree at least two, the pole order is at most
+$d+(k-1)(d-2)$. Also its coefficient at degree $i$ belongs to
+$\mathfrak m_M^{\max(1,d-i)}$ by total degree. Hence a nonzero term
+of $B^j$ has order at least $jd-(k-1)$, giving the bound $d+k-1$.
+For the lower bound multiply $G$ by a nonzero socle element of $M$.
+All terms below degree $d$ disappear while the multiplier has
+nonzero constant term. This proves the theorem.
+\end{proof}
+
+\subsection{A collision of nodes}
+\begin{proposition}\label{prop:collision}
+For $m\geq2$ the family
+\[
+                         y(y^2+x^m-s)=0
+\]
+has $m$ nodes near the origin for $s\ne0$. In the family at the
+collision the first exterior contribution is nonsplit for every
+$n\geq2$. On the central fibre it first splits in length four for
+$m=2$ and in length five for every $m\geq3$.
+\end{proposition}
+
+\begin{proof}
+To apply Theorem~\ref{thm:first-degree} one can take
+$d=\lceil m/2\rceil$ and homogenize $x^m-s$ to
+$X^m Z^{2d-m}-sZ^{2d}$ on $\mathbb P^1$. The monic cubic in the
+total space of $\OO(d)$ is finite flat over
+$\mathbb P^1\times\AAff^1_s$ with reduced fibres over $\AAff^1_s$,
+since it is generically separable on each base curve. We restrict
+to the stated affine open.
+
+For $s\ne0$ the two components are smooth and meet transversely at
+$y=0$, $x^m=s$. On the family the relative critical algebra is
+\[
+ M=\CC[[x,y]]/(x^{m-1}y),\qquad s=x^m+3y^2,\qquad f=-2y^3
+                         \quad\text{in } M .
+\]
+Thus $N=(x^{m-1})$ is nonzero and proper. The argument with
+\eqref{eq:two-extension} applies in every length.
+
+For the central fibre $f=y^3+x^my$ belongs to its Jacobian ideal
+by the weighted Euler relation. We have
+\[
+ M=\CC[[x,y]]/(x^{m-1}y,x^m+3y^2),\qquad
+ G(0,v)=v^3+3yv^2 .
+\]
+Using the monic quadratic in $y$ gives the basis
+$1,x,\ldots,x^{2m-2}$ and $y,xy,\ldots,x^{m-2}y$.
+In particular $y^3=0$. The inverse on this line is
+$v^{-3}-3yv^{-4}+9y^2v^{-5}$, giving splitting from length five.
+
+Suppose $m\geq3$. Consider the multiplier
+\[
+ H=9x^{m-2}y^2-3x^{m-2}yv+x^{m-2}v^2-mx^{2m-3}u
+          +\mathbf1_{m=3}\frac{11}{3}x^2u^2 .
+\]
+It has constant term $-3x^{2m-2}\ne0$ and $GH\in\mathfrak d^5$.
+For the latter assertion expand
+\[
+ G=v^3+3yv^2+mx^{m-1}uv+
+            \sum_{j=2}^m\binom mj x^{m-j}u^j(y+v).
+\]
+The pure vertical terms through degree four cancel. The two terms
+in $uv^3$ have opposite coefficients $mx^{2m-3}$ and $-mx^{2m-3}$.
+The other mixed coefficients through degree four vanish by
+$x^{m-1}y=x^{2m-1}=0$, except when $m=3$. In this case, before
+the last correction in $H$, the coefficient of $u^3v$ is
+$-3x^4-3xy^2-9x^4=-11x^4$. The correction contributes $11x^4$
+to this coefficient alone through degree four. Thus
+\eqref{eq:colon} fails at length four.
+
+For $m=2$ the three distinct directions may be carried to those
+of $x^3+y^3$ by a linear change. Up to a nonzero scalar use this
+equation, so
+\[
+ M=\CC[x,y]/(x^2,y^2),\qquad G=3xu^2+3yv^2+u^3+v^3 .
+\]
+The multiplier $xy-(yu+xv)/3$ has nonzero constant term and kills
+$G$ through degree three. At length four the functional
+\[
+ r_{30}=r_{03}=-1/2,\qquad r_{40}=3x/2,\qquad r_{04}=3y/2
+\]
+with remaining entries zero solves \eqref{eq:moments}. This proves
+the stated first splitting length.
+\end{proof}
+
+For comparison, every singularity $y^2+x^k=0$ with $k\geq2$ has
+first splitting length two. Indeed $G(0,v)=v^2$ in its Milnor
+algebra. Even for the same central curve the two families given by
+the constant equation and by Proposition~\ref{prop:collision}
+behave differently. At and above the central threshold the constant
+family inherits the splitting by flat pullback, while the moving
+family remains nonsplit. In each family the alternating class agrees
+with that of the direct sum of its own cohomology sheaves.
+
+\subsection{Why the filtration by products cannot split}
+
+\begin{theorem}\label{thm:no-section}
+Let $Y/T$ be as in Theorem~\ref{thm:transfer} and suppose some
+geometric fibre is singular. In every length $n\geq2$ the object
+$Q_{n,1}$ is not a retract of $\cC_{n,1}$. In particular
+\eqref{eq:assembly} cannot be replaced by a direct sum of its
+graded terms in this bidegree, even as an isomorphism of objects.
+\end{theorem}
+
+\begin{proof}
+Since the relative singular scheme is nonempty and locally of
+finite type over $\CC$, take a closed complex point $p$ of it.
+A retract would remain a retract under derived restriction to the
+fibre through $p$. Work on this fibre at $np$. We show
+\begin{equation}\label{eq:retract}
+  \cH^0_{\{np\}}\bigl(\cH^{-1}\cC_{n,1}\bigr)=0,\qquad
+  \cH^0_{\{np\}}\bigl(\cH^{-1}Q_{n,1}\bigr)\ne0 ,
+\end{equation}
+where the outer functor takes sections supported at $np$.
+The second assertion follows from \eqref{eq:first-degree} and
+\eqref{eq:two-extension}, since $N$ is nonzero at every singularity
+of a fixed reduced curve.
+
+Choose the plane open of the proof of Theorem~\ref{thm:first-degree}.
+Write $H=Y^{[n]}$, $X=Y^{(n)}$ on this open, and let $V_n$ be the
+tautological algebra on the ambient surface Hilbert scheme $P_n$.
+Here $H$ is reduced. Indeed it is locally a complete intersection
+of pure dimension $n$. The complement of the configurations of
+distinct smooth points has dimension at most $n-1$, since a smooth
+cluster has at most one parameter and a singular cluster of length
+$m$ at most $m-1$. The conormal differential is therefore injective
+by generic injectivity, so $L_H\simeq\Omega^1_H$ and
+\[
+ 0\longrightarrow E=V_n^\vee|_H
+   \longrightarrow\Omega^1_{P_n}|_H\longrightarrow\Omega^1_H
+   \longrightarrow0.
+\]
+We have $R^1\nu_{n*}E=0$. Indeed the Koszul resolution of the
+restricted bundle has terms $\Lambda^j V_n^\vee\otimes V_n^\vee$
+in degrees $-j$, and Lemma~\ref{lem:one-forms} bounds their direct
+images above by $j$. Passing to a plane open restricts this argument
+to its open of cycles. We also have $\nu_{n*}\OO_H=\OO_X$ by the
+degree-zero equivalence proved in Section~\ref{sec:first-degree}.
+
+Put $W=\nu_n^{-1}(np)$. Over the inverse image of an affine
+neighbourhood of $np$, every section of $E$ off $W$ extends uniquely.
+In fact the monomials of degree less than $n$ generate $V_n$ by
+growth of the degree filtration of a quotient. Dualizing embeds $E$
+as a subbundle of a trivial bundle. Thus the section gives functions
+on $X\setminus\{np\}$ locally by the equality for $\nu_{n*}\OO_H$.
+Pull them back to the ordered power, which is Cohen--Macaulay of
+dimension $n\geq2$. They extend uniquely across the omitted tuple
+by depth, and descend by invariance. Pulling the extended functions
+back to $H$ gives a section of $E$, since the image in the quotient
+bundle vanishes off $W$ and $W$ has dimension at most $n-1$ in the
+reduced pure-dimensional scheme $H$.
+
+A local section of $\nu_{n*}\Omega^1_H$ supported at $np$ lifts to
+the restricted ambient cotangent bundle by the vanishing of
+$R^1\nu_{n*}E$. Away from $W$ the lift lies in $E$. Extend this
+section of $E$ and subtract it from the lift. The difference is a
+section of a vector bundle vanishing on a dense open of $H$, hence
+zero. This proves the first assertion of \eqref{eq:retract}. The two
+assertions preclude a retract, as required.
+\end{proof}
+
+On a smooth chart of the universal atlas there is a stronger
+vanishing. Let $P$ be any coherent sheaf supported on the singular
+diagonal, allowing thickenings. Then
+\begin{equation}\label{eq:chart-no-map}
+      \Hom_{D(X_n)}(P,\cC_{n,1}[i])=0\qquad (i\leq0,\ n\geq2).
+\end{equation}
+Indeed for a base of dimension $b$ the marked singular scheme has
+dimension $b-1$ and the punctual fibres have dimension at most
+$n-1$. Its inverse image under the cycle map, taken on the small
+diagonal, has codimension at least two in $H_n$. Over singularities
+worse than nodes this becomes at least three by density of nodes
+on the marked scheme. Over nodes the punctual dimension is at most
+one. Thus codimension two occurs only for $n=2$, and the general
+point there is relatively smooth by the calculation in
+Lemma~\ref{lem:comparison}.
+
+By adjunction use $\LL\nu_n^*P$ on $H_n$, a complex in nonpositive
+degrees with the preceding support. On the relative smooth locus
+the target $L_{H_n/T}[1]$ is a bundle in degree $-1$. The
+codimension-two estimate gives mapping cohomology in degrees at
+least one by the argument of Lemma~\ref{lem:map-bound}. For maps
+with support in the complementary closed locus the codimension is
+at least three and the target has terms in degrees $-2,-1$,
+again giving the same bound. Localization proves
+\eqref{eq:chart-no-map}. On an individual singular fibre we used
+the degree $-1$ cohomology in \eqref{eq:retract} instead.

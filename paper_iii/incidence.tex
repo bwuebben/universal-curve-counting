@@ -1,0 +1,373 @@
+\section{The class on the singular scheme}\label{sec:incidence}
+
+Let $Y/T$ be a projective family as in Theorem~\ref{thm:transfer}.
+We allow an action of a complex reductive group $G$, with
+$G$-quasi-projective base and a linearized relatively ample line
+bundle on $Y$. This includes the trivial group. On the relative
+singular scheme $\Sigma$ put
+\[
+ V=\cH^0(\LL i^*L_{Y/T}),\qquad E=\cH^{-1}(\LL i^*L_{Y/T}),
+                   \qquad i:\Sigma\hookrightarrow Y .
+\]
+These are bundles of ranks two and one. Indeed in a surface chart
+the differential of the conormal presentation vanishes on $\Sigma$
+scheme-theoretically. The two bundles there are the restrictions
+of the relative cotangent bundle of the surface and the conormal
+line of the equation. The symmetric Laurent polynomial $U_{n,r}$
+of Theorem~\ref{thm:plane-character} therefore defines a virtual
+bundle $U_{n,r}(V,E)$ by substitution of the cotangent roots and
+conormal character.
+
+\begin{theorem}\label{thm:incidence}
+For every $n\geq1$, $r\geq0$ there is an integral equality
+\begin{equation}\label{eq:incidence}
+      [\cP_{n,r}]_\Sigma= U_{n,r}(V,E)[\cJ_{Y/T}]_\Sigma
+                            \quad\text{in }G_0^G(\Sigma).
+\end{equation}
+The left side uses d\'evissage with support along $\delta_n i$ on
+$X_n$ and the right side along $i$ on $Y$. In particular for
+$n,r\geq1$ one has
+\begin{equation}\label{eq:incidence-symmetry}
+ (\det V)^n[\cP_{n,r}]_\Sigma=(\det V)^r[\cP_{r,n}]_\Sigma .
+\end{equation}
+\end{theorem}
+
+The second identity follows from \eqref{eq:transpose}. The complexes
+it compares originate on different symmetric powers. The first
+identity describes their classes on a common scheme and makes no
+assertion that they are themselves pushed from this scheme.
+
+We prove \eqref{eq:incidence} first over a smooth base $B$ supplying
+all simultaneous first-order deformations of the singularities.
+On such a family $\Sigma$ is smooth and $\cJ$ resolves $\OO_\Sigma$
+as in Section~\ref{sec:first-degree}. The plane calculation gives
+the desired identity on local charts. Equality in coherent
+$K$-theory cannot in general be checked on such a cover. We shall
+instead make one calculation along the whole marked singular scheme,
+after a pullback which is injective on its coherent group.
+
+\subsection{A plane with moving origin}
+Embed $Y$ equivariantly in $Z=\mathbb P_B(\mathcal D)$ of relative
+dimension $N\geq2$ by a sufficiently high relatively ample power.
+The conormal bundle of this immersion has rank $N-1$. On $\Sigma$
+its map to $\Omega^1_{Z/B}$ has rank $N-2$ with kernel $E$, by
+elimination of the smooth equations. Take an equivariant torsor
+$P\to Z$ under a vector bundle of rank $k$, with $P$ affine
+\cite[Definition~2.18 and Proposition~2.20]{hoyois}. We use this result over $\operatorname{Spec}\CC$,
+which has the equivariant resolution property, with $Z$
+equivariantly quasi-projective. Write $A=P\times_Z\Sigma$.
+By strong homotopy invariance \cite[Thm.~11]{merkurjev},
+\begin{equation}\label{eq:torsor}
+                   G_0^G(\Sigma)\longrightarrow G_0^G(A)
+\end{equation}
+is an isomorphism.
+
+We describe the auxiliary neighbourhoods explicitly. Every shrinking
+below retains the whole indicated closed affine scheme. In an affine
+$G$-scheme we may shrink an invariant open about an invariant closed
+subscheme to an invariant principal neighbourhood. Take a function
+zero on the complement and one on the subscheme, then project to
+invariants. Likewise we can lift equivariant sections of a bundle
+from a closed subscheme and split exact sequences of bundles.
+These assertions use affineness and exactness of invariants over
+$\CC$.
+
+There is an affine equivariant \'etale neighbourhood $P'\to P$
+of $A$ with inverse image exactly $A$ and a retraction to $A$.
+Indeed embed the smooth affine scheme $A$ equivariantly in a
+representation $F$, using a finite-dimensional stable space of
+algebra generators. Extend the map to $P$. Split
+$T_A\subset F\otimes\OO_A$. Addition of the complementary vectors
+to the points of $A$ gives a map from the complementary bundle to
+$F$ which is \'etale along the zero section. Pull back by $P\to F$
+and shrink to the \'etale locus. The chosen section over $A$ is
+open and closed in the inverse image of $A$ by separated
+\'etaleness, so the remaining inverse images can be removed.
+Take a principal neighbourhood in the original affine fibre product.
+Projection to $A$ gives the retraction.
+
+Let $p:P'\to Z$ be the resulting smooth map. Regard $p$ as a
+moving point, with graph in $P'\times_B Z$. This graph has an
+equivariant affine neighbourhood, the complement of the relative
+hyperplane obtained by splitting the tautological line or quotient
+along $p$. Over $A$ split the conormal of $Y$ in $Z$ pulled to
+the graph into $E$ and a complement. Extend both bundles to $P'$
+by the retraction and write $E'$ for the extension of $E$.
+Lift the two summand inclusions into the conormal to maps to the
+ideal of $P'\times_B Y$ on the graph neighbourhood. Such lifts exist
+since the ideal surjects onto the conormal restricted to the closed
+graph over $A$, and we can tensor by the duals of the two extended
+bundles before lifting. Denote the $N-2$ equations from the complement
+by $F_1$ and the final equation by $f$, with values in $(E')^\vee$.
+They generate the ideal near the graph over $A$ by Nakayama's lemma.
+The derivatives of $F_1$ in the second position have rank $N-2$
+there, so $F_1=0$ defines a smooth relative surface nearby.
+
+Restrict the parameter to the locus
+\[
+                  P''=\{w\in P':F_1(w,p(w))=0\}.
+\]
+This is smooth over $B$ of relative dimension $k+2$ near $A$.
+Indeed the derivative in the first position alone, keeping the second
+fixed over $B$, is zero along the graph over $A$ since the equations
+lie in the ideal pulled back from the second position. In the second
+position we obtain the surjection just proved, composed with the
+surjective relative differential of $p$. Shrink to an invariant
+affine neighbourhood of $A$ in $P''$. We now have a smooth surface
+$S/P''$ through the section $p$, with the pulled-back curve given by
+$f=0$ near the section. Here we first shrink about the graph over
+$A$, then restrict the base by the inverse image of this open under
+the section. Scheme-theoretically $P''\times_Z\Sigma=A$, since
+the added equations vanish there. The section $p$ need not lie on
+the curve.
+
+Finally choose equivariant coordinates in the form of an \'etale map
+\[
+            \xi:S\longrightarrow\mathbb V(p^*T_{S/P''})
+\]
+sending $p$ to the zero section with identity relative differential.
+Here $\mathbb V$ denotes total space. Lift the identity on the
+conormal of the section to its ideal on an affine neighbourhood.
+Shrink to the \'etale locus and remove any remaining inverse images
+of zero as above.
+
+\subsection{Cutting by the centroid}
+On the relative symmetric power take the mean of the $n$ vectors
+$\xi$. This is a section of a rank-two bundle. Work on the open
+of cycles on which distinct support points have distinct images.
+It contains all single-position cycles. Indeed the diagonal in
+$S\times_{\mathbb V}S$ is both open and closed by separated
+\'etaleness. Thus the pairs of different points with the same image
+form a closed set in $S\times_{P''} S$, and the quotient from the
+ordered power is finite. All subcycles of an allowed cycle are
+allowed. For finite addition and its iterates we use the inverse
+images of the output open.
+
+Pull back $\cP_{n,r}$ along the smooth parameter map $P''\to B$,
+restrict to this open, and tensor with the Koszul complex of the
+mean. By \eqref{eq:sing-support} the result is supported at $np$
+over $A$. We claim that its class with this support is exactly the
+image of $[\cP_{n,r}]_\Sigma$ under \eqref{eq:torsor}.
+
+In fact the singular diagonal before the cut is open in
+$P''\times_B\Sigma$, smooth of dimension $\dim\Sigma+k+2$ near $A$.
+On this diagonal the mean equals $\xi$ of the marked point, so
+its zero scheme is precisely $A$, smooth of codimension two. The
+Koszul complex there resolves $\OO_A$. On a sheaf from $\Sigma$
+the cut computes derived pullback by the composite
+$A\to P''\times_B\Sigma\to\Sigma$, which is the smooth torsor map.
+Hence there is no higher Tor. Tensoring with the Koszul complex is
+additive on classes with support, so d\'evissage proves the claim
+also for complexes supported on thickenings. Moving the centre gave
+a regular intersection on the singular diagonal and avoided a
+self-intersection factor.
+
+\subsection{Deformation to a polynomial}
+Fix the length bound $l$. Choose $D\geq3l$ so large that at every
+point of $A$ the Taylor polynomial $f_{\leq D}$ in $\xi$ has a
+nonzero term of degree at least two. The fibre Cartier condition at
+a singular point gives such an order at that point, and $A$ is
+quasi-compact. The polynomial is defined over $P''$ since the
+\'etale coordinates identify the infinitesimal neighbourhoods of the
+two sections and the equation line comes from $P''$. Shrink $P''$
+about $A$ so the same nonvanishing holds everywhere. Write
+$V'=p^*\Omega^1_{S/P''}$ and let $L$ be the open in the bundle
+\[
+                 \bigoplus_{j=0}^D\Sym^j(V')\otimes(E')^\vee
+\]
+of polynomials $h$ with a nonzero part of degree at least two.
+Over $L\times\AAff^1_t$ take the equation
+\begin{equation}\label{eq:deform}
+                    h(\xi)+t\bigl(f-f_{\leq D}(\xi)\bigr)=0 .
+\end{equation}
+Work on the relative Cartier locus, which contains the section since
+the $D$-jet is $h$. On allowed cycles, the polynomial directions give
+\eqref{eq:jets} through length $l$ by the interpolation in
+Section~\ref{sec:plane}. The support images are distinct, and
+\'etaleness identifies the individual jets. This holds for every
+subdivision and also on the parameter slices $t=0,1$. Thus the
+absolute construction, augmentation and bar comparison apply on
+these opens.
+
+Let $A_L\subset L$ be given by zero constant and linear coefficients.
+The singular diagonal of \eqref{eq:deform} cut by the centroid is
+$A_L\times\AAff^1$. Indeed the zero centroid forces the single
+position to be $p$, where the first jet is that of $h$. Take the
+class of the singular contribution tensored with the centroid
+Koszul complex, with this support. Its derived restrictions to zero
+and one agree in $G_0^G(A_L)$ by homotopy invariance. To see that
+these are precisely the restrictions of the constructed complexes,
+use the comparison of Section~\ref{sec:descent}, then resolve the
+slice by its single parameter. On sheaves from $A_L\times\AAff^1$
+this computes the usual derived pullback to the slice, by the
+projection formula. D\'evissage gives the assertion without any
+flatness assumption on the cohomology sheaves.
+
+At zero we have the polynomial family on the vector bundle of
+tangent planes pulled back by $\xi$. On the allowed open the
+ordered support square is cartesian by
+\cite[Propositions~3.3.6, 4.1.5(iv) and 4.2.4, Corollary~4.2.5]{rydh}. Taking invariants under the subgroups
+permuting labels within each block gives the same assertion for all
+subdivisions, by flat pullback and finite averaging. The corresponding
+Hilbert square is cartesian by the lifting argument of
+Section~\ref{sec:charts}. Thus by restriction of the transfer this
+is the situation of Theorem~\ref{thm:plane-character}. For clarity,
+pass to the common frame bundle of $V'$ and $E'$. Apply the
+equivariant plane identity there with the two frame groups, retaining
+the given $G$-action. Equivariant sheaves for the frame groups on
+their principal bundle descend to sheaves on the base. This gives
+the indicated substitution of $V',E'$ before cutting.
+
+On the polynomial singular incidence the marked vector and the high
+coefficients are free, since the three low coefficients can be
+eliminated. The cut now sets the two coordinates of that vector
+equal to zero, a regular sequence. Consequently the class on the
+zero slice, and hence on the one slice, equals
+\begin{equation}\label{eq:cut-class}
+                   U_{n,r}(V',E')[\OO_{A_L}]
+                              \quad\text{in }G_0^G(A_L).
+\end{equation}
+At $t=1$ restrict along the section $h=f_{\leq D}$. The resulting
+family on the chosen support open satisfies the simultaneous
+hypothesis because $P''\to B$ is smooth and the original family
+does. Section~\ref{sec:descent} therefore compares the operations
+along this possibly nonflat section. The centroid Koszul complex
+pulls back as well.
+
+The three low coefficients defining $A_L$ pull back to the three
+first-jet equations for $f$ at $p$. Their zero scheme in $P''$ is
+$A$, since membership of the graph in the relative singular scheme
+is precisely $p\in\Sigma$. It has codimension three, by
+$\dim P''=\dim B+k+2$ and $\dim A=\dim B-1+k$. Therefore the
+Koszul resolution of $A_L$ pulls back to a resolution of $\OO_A$.
+Equivalently one may resolve the section of $L$ and tensor on
+$A_L$. This computes the action on supported classes since the
+symmetric powers are flat over $L$ and the projection formula
+applies on the support. As $V',E'$ restrict to the pullbacks of
+$V,E$ on $A$, \eqref{eq:cut-class} restricts to
+$U_{n,r}(V,E)[\OO_A]$. The calculation of the moving centroid and
+injectivity in \eqref{eq:torsor} prove \eqref{eq:incidence} on the
+simultaneous family.
+
+\subsection{Specialization with support}
+\begin{proof}[Completion of the proof of Theorem~\ref{thm:incidence}]
+For the given projective family over $T$ choose an equivariant
+embedding in $\mathbb P_T(\mathcal D)$ with
+$H^1(Y_t,\OO_{Y_t}(1))=0$ on every fibre, using relative Serre
+vanishing and cohomology and base change. Take the open $B$ of the
+relative Hilbert scheme of the projective bundle parametrizing
+reduced locally planar curves of pure dimension one with this
+vanishing. It contains the classifying section of the given family.
+The Pl\"ucker construction gives equivariant quasi-projectivity,
+treating the Hilbert polynomials on open and closed pieces.
+
+The map $B\to T$ is smooth and the universal family supplies all
+simultaneous first-order deformations. In fact the Euler sequence
+and $H^2(Y_t,\OO_{Y_t})=0$ give
+$H^1(Y_t,T_{\mathbb P}|_{Y_t})=0$, with the tangent bundle of the
+ambient projective fibre. Thus a small-extension deformation of the
+abstract curve admits a lift of the embedding. Locally trivialize
+the projective bundle, lift the morphism on affine opens by smoothness
+of the target and use the vanishing to remove the differences on
+overlaps by vector fields. The lift is a closed immersion by
+properness, finiteness and Nakayama's lemma. Smoothness of the
+abstract curve stack and the local-to-global surjection of
+Section~\ref{sec:descent} give the two assertions.
+
+The section $T\to B$ is regular. Pulling the universal algebra back
+along it gives the intrinsic algebra on the family, with all its
+filtrations. On classes with support, this pullback sends a sheaf on
+the universal singular scheme to its alternating Tor over $B$ with
+$\OO_T$ on the new singular scheme. Indeed resolve the section on
+the base and use flatness of the symmetric powers, the projection
+formula and d\'evissage, exactly as for \eqref{eq:cut-class}.
+The two bundles on the universal singular scheme pull back to $V,E$,
+as follows from the conormal presentation with zero differential there.
+They commute with the Tor calculation. Finally the derived restriction
+of the universal singular structure sheaf is $\cJ_{Y/T}$ with support.
+One can resolve it by the two derivatives on the flat universal curve,
+or pull back the fundamental class triangle. The result may have
+negative cohomology. This proves \eqref{eq:incidence} without assuming
+that the singular scheme is flat over $T$.
+\end{proof}
+
+In particular a fixed reduced curve can have zero nonequivariant
+class on the singular scheme even when its complex is nonzero.
+Choose a regular linear combination of the partials on the curve
+at each singularity and impose it first. The other partial acts on
+a finite length quotient, with kernel and cokernel of equal length.
+Their classes cancel. In the smoothing $uv=t$, on the other hand,
+the singular scheme of the total family carries a line in
+\eqref{eq:first-degree}. Equivariant restriction to the nodal fibre
+remembers the weight of $t$.
+
+\subsection{Integral factorization and the split node}
+Combining \eqref{eq:integral-assembly} and \eqref{eq:incidence},
+and using $q$ for the length, we obtain on the symmetric powers
+of $Y/T$
+\begin{equation}\label{eq:all-weights}
+ [\cC]=\Sym_\star\left(
+ q([\OO_Y]-\kappa[\omega_{Y/T}])+
+ \sum_{n\geq1,\ r\geq0} q^n\kappa^r
+  (\delta_n i)_*\bigl(U_{n,r}(V,E)[\cJ_{Y/T}]_\Sigma\bigr)
+                                  \right).
+\end{equation}
+The formula is integral in each bidegree. Along a finite morphism
+of curves over $T$ one can push the generators to the new symmetric
+powers before forming the symmetric algebra. Indeed finite pushforward
+commutes with exterior products over $T$, addition and finite averaging.
+
+\begin{corollary}\label{cor:split-nodes}
+Suppose the singularities form disjoint sections $p_i$ of split
+nodes, with a smooth simultaneous normalization
+$\eta:\widetilde Y\to Y$. Assume that each node and both of its
+branches are individually labelled and preserved by the group.
+Let $a_i,b_i$ be the two cotangent lines on the normalization along
+the preimages of $p_i$, and put $c_i=a_i b_i$. Write $I_Y$ for the
+series obtained by pushing $[\cC]$ to $T$. Then
+\[
+                  I_Y=I_{\widetilde Y}\prod_i H_{c_i}(q)
+\]
+with $H$ given by \eqref{eq:node-factor}. Before integration, push
+the normalization series along the symmetric powers of $\eta$ and
+multiply by the same factors for convolution, placing their length
+$n$ coefficients at the sections $np_i$.
+\end{corollary}
+
+\begin{proof}
+For a single node first work with independent characters $a,b$
+and $c=ab=e$. The one-axis recurrence
+$(1-q)S_a(q)=(1-\kappa a q)S_a(aq)$ gives
+$\operatorname{PLog} S_a=q\phi(a)$. The length-one smooth term in
+\eqref{eq:universal-character}, divided by $m$, is now
+\[
+             \frac{(1-c)(1-\kappa)}{(1-a)(1-b)}
+                        =\phi(a)+\phi(b)-(1+\kappa).
+\]
+Since $J_e/m=1-c$ at $e=c$, Proposition~\ref{prop:node} gives
+\begin{equation}\label{eq:node-primitive}
+ \operatorname{PLog}H_c=-(1+\kappa)q+
+          (1-c)\sum_{n\geq1,\ r\geq0} q^n\kappa^r U_{n,r}(a,b,c).
+\end{equation}
+All coefficients on the right are integral Laurent polynomials.
+Exponentiate this integral identity in the completed representation
+ring first, then substitute actual lines, including trivial ones,
+by the map preserving exterior powers. This requires no
+rationalization on the base.
+
+The normalization exact sequence subtracts a copy of $\OO_{p_i}$
+from the functions. Regular differentials on the normalization
+include into the dualizing line after pushforward, with quotient
+one residue at each node. A branch ordering fixes the residue sign.
+Thus the smooth reference changes by $-(1+\kappa)$ per node. The
+two derivative equations at $uv=0$ resolve the node in the ambient
+surface. Restricting to the curve gives excess conormal line $c_i$,
+so $[\cJ]_\Sigma=1-c_i$ there. The same local presentation identifies
+the conormal with $a_i b_i$ and the plane cotangent bundle with the
+sum of the two branch lines. Formula \eqref{eq:node-primitive} now
+gives exactly the change of generators in \eqref{eq:all-weights}.
+Convolution powers of a section pushforward are ordinary symmetric
+powers on $T$ placed on its multiples, since addition sends the
+repeated section to those multiples with trivial permutation on the
+base. This proves both assertions.
+\end{proof}

@@ -1,0 +1,426 @@
+\section{The complex in exterior degree one}\label{sec:first-degree}
+
+Write $\omega=\omega_{Y/T}$ and define
+\begin{equation}\label{eq:jacobian}
+       \cJ_{Y/T}=\operatorname{cofib}(L_{Y/T}\longrightarrow\omega)
+                             \otimes\omega^{-1},
+\end{equation}
+using the fundamental class of \eqref{eq:one-comparison}.
+In a surface presentation let $V$ be the relative cotangent bundle
+of the surface restricted to $Y$ and let $E$ be the conormal line.
+By adjunction $\omega=\det(V)E^{-1}$. The complex
+\[
+        E\omega^{-1}\longrightarrow V\omega^{-1}
+                  \longrightarrow\OO_Y \qquad(-2,-1,0)
+\]
+is the Koszul complex of the two partial derivatives of the relative
+equation. Indeed the wedge pairing identifies the middle term with
+$V^\vee E$ and the first with its second exterior power, with the
+sign chosen to give the Koszul differential. In particular the
+equation line enters both arrows.
+
+\begin{theorem}\label{thm:first-degree}
+For the families of Theorem~\ref{thm:transfer}, in every length
+$n\geq1$ one has
+\begin{equation}\label{eq:first-degree}
+ \cP_{n,0}=0,\qquad \cP_{n,1}\simeq
+     \delta_{n*}(\cJ_{Y/T}\otimes\omega^{2-n})
+            \quad\text{in }D^b_{\rm coh}(X_n).
+\end{equation}
+The identifications can be made compatible with base change and
+isomorphisms of families. In each length $n\geq2$ we fix one scalar
+normalization on the family $uv=t$.
+\end{theorem}
+
+The length-one assertion is the definition of the comparison fibre.
+In higher lengths there are two issues. On the space of equations we
+must prove that removing all products leaves a single line on the
+singular scheme. For descent we must compare the resulting maps, even
+under nonlinear changes of coordinates.
+
+\subsection{Comparing the ordered and Hilbert differentials}
+Return to the universal family over $B^\circ$ of
+Section~\ref{sec:plane}, with $1\le n\le l$ and $D\ge3l$.
+Let $b_0=\dim B^\circ$ and
+$\pi_n:Y^n_{B^\circ}\to X_n$ be the finite quotient. Use $A,N$ as
+in \eqref{eq:weight-one-reduction}, and set $A_1=\OO_Y$.
+Consider the actual multiplication maps
+\begin{equation}\label{eq:two-maps}
+ \Sym_\star^n A_1\longrightarrow A_n,\qquad
+      A_{n-1}\star\cC_{1,1}\longrightarrow N_n .
+\end{equation}
+Here $A_n$ denotes the degree-zero Hilbert object on $X_n$,
+in distinction to the plane class $A_n(e,\kappa)$.
+
+\begin{lemma}\label{lem:comparison}
+The first map in \eqref{eq:two-maps} is an equivalence. The second
+identifies its source with $\tau_{\leq-1}N_n$. Its cofibre is the
+sheaf
+\[
+                 M_n=R^1\nu_{n*}\Omega^1_{H_n/B^\circ}.
+\]
+\end{lemma}
+
+\begin{proof}
+The ordered and Hilbert families are flat complete intersections
+of dimension $b_0+n$ with smooth generic fibre. Indeed the singular
+incidence has dimension $b_0-1$. Flatness gives dominance on every
+component. Thus the conormal differentials of the two presentations
+are injective at generic points, hence everywhere since the sources
+are locally free on Cohen--Macaulay schemes. The relative cotangent
+complexes are ordinary differentials, of projective dimension at
+most one on their respective spaces.
+
+Let $T_n\subset X_n$ be the closed locus of cycles containing twice a
+singular point. Away from $T_n$ the cycle morphism is an isomorphism.
+Every cluster is smooth on its curve or a singleton. On a smooth
+cluster invariant forms on the ordered powers give the forms on the
+symmetric powers, as in the proof of Theorem~\ref{thm:assembly}.
+On a singleton the comparison is the identity. By the disjoint
+product property, \eqref{eq:two-maps} gives these identifications
+on the open, using the sum over permutations to identify
+coinvariants with invariants.
+
+We verify extension of the sheaves of functions and of relative
+differentials from this open on both spaces. At a cycle of $k$
+distinct points put $t=n-k$. For a stratum in $T_n$ one has $t\geq1$.
+The $k$ values and two derivatives at the designated repeated point
+give $k+2$ independent conditions on the equation for fixed positions.
+Thus the dimension is at most $b_0+k-2$. The complement in the
+ordered space has codimension at least $t+2\geq3$. In the Hilbert
+space it has codimension at least two, since the fibres of $\nu_n$
+have dimension at most $t$ by Lemma~\ref{lem:jets} and its proof.
+
+For codimension two in the Hilbert space both estimates must be
+equalities. A second singularity among the supports, or a degenerate
+quadratic part at the chosen point, lowers the first bound by jet
+interpolation. The punctual Hilbert scheme at an ordinary node has
+dimension at most one by Section~\ref{sec:node}, so equality forces
+$t=1$. We therefore need only consider a nodal double and distinct
+smooth singletons. At the general point of its exceptional line the
+Hilbert scheme is smooth over the base. To check this in the fibre,
+take completed coordinates $uv=0$. In the chart with basis $1,u$
+write $u^2=A+Bu$, $v=C+Du$. The equations are $DA=C+DB=0$.
+On the dense open $D\ne0$ of the punctual line they eliminate $A,C$,
+giving a smooth surface in the fibre. Flatness proves the assertion.
+
+At points of codimension at least three, depth of the relative
+differentials is at least two by the length-one resolution. At the
+remaining codimension-two points this follows from local freeness
+just proved. The same depth bound holds for functions. Thus these
+sheaves equal their direct images from the open, by vanishing of
+local cohomology in degrees zero and one. Pushing forward to $X_n$
+and taking invariants preserves these extension identities.
+It follows that the natural identifications on the open extend to
+\[
+  \OO_{X_n}\simeq\nu_{n*}\OO_{H_n},\qquad
+  (\pi_{n*}\Omega^1_{Y^n_{B^\circ}/B^\circ})^{\mathfrak S_n}
+                    \simeq\nu_{n*}\Omega^1_{H_n/B^\circ}.
+\]
+By Corollary~\ref{cor:higher} the first equality identifies the
+first multiplication in \eqref{eq:two-maps} in the derived category.
+For the second map, distinguishing the differentiated mark identifies
+the invariant sheaf on the left, shifted by one, with
+$A_{n-1}\star\cC_{1,1}$. Indeed the ordered differential is a direct
+sum over the marks, and all the undifferentiated factors are flat
+over $B^\circ$. The map from this shifted sheaf factors uniquely
+through $\tau_{\leq-1}N_n$. Its map in degree $-1$ is the stated
+isomorphism by agreement on the open and the depth calculation.
+Corollary~\ref{cor:higher} leaves exactly the stated cofibre.
+\end{proof}
+
+\subsection{Removal of the undifferentiated points}
+The algebra $A$ is now free on $A_1$ through the chosen length
+bound. In particular the indecomposables in exterior degree zero
+vanish beyond length one. The maps on the right in \eqref{eq:two-maps}
+form the $A$-linear map from the free module generated by $\cC_{1,1}$
+to $N$. Its cofibre $M$ is an $A$-module with $M_0=M_1=0$.
+After applying $\mathbf1\otimes_A^{\LL}(-)$ the free module has
+only length one. Hence for $n\geq2$,
+\[
+              Q_{n,1}\simeq(\mathbf1\otimes_A^{\LL}M)_n
+\]
+by \eqref{eq:weight-one-reduction}.
+
+The right side is represented by the finite complex
+\begin{equation}\label{eq:removal}
+        M_{n-r}\star\Lambda_\star^r A_1
+                  \quad\text{in degree }-r,\qquad 0\leq r\leq n-2 .
+\end{equation}
+Here $\Lambda_\star^r$ denotes signed coinvariants. The differential
+on a word $m\otimes(x_1\wedge\cdots\wedge x_r)$ is
+\[
+ \sum_{j=1}^r(-1)^{j-1}(x_j m)\otimes
+        x_1\wedge\cdots\wedge\widehat{x_j}\wedge\cdots\wedge x_r .
+\]
+The formula uses the module action and finite addition of the labelled
+marks. All products with free factors are ordinary sheaves because
+the ordered powers are flat over $B^\circ$. In particular every string of $A$-factors
+with one $M$-factor is a sheaf. Its mapping space to $M$ is discrete.
+Thus the module identities are identities of sheaf maps and the
+displayed differential squares to zero.
+In length four the first arrow is the difference between multiplying
+in the first or the second free mark.
+
+For completeness, resolve $\mathbf1$ by the free $A$-modules
+$A\star\Lambda_\star^r A_1$ with this differential. In positive
+total length $k$ label the $k$ slots before taking coinvariants.
+Choosing the alternating slots gives the exterior algebra of
+$\CC^k$ with contraction by the all-ones functional. Wedging by
+the average of the basis vectors is an equivariant contracting
+homotopy. Tensor with the ordered structure sheaf and take
+coinvariants to get exactness in length $k$. In length zero only
+the unit survives. The resolution is finite in each length and
+tensoring a free module over $A$ with $M$ gives the convolution of
+its generators with $M$. This proves \eqref{eq:removal}.
+
+\subsection{Purity and the line on the incidence}
+\begin{proposition}\label{prop:plane-line}
+On the punctured polynomial family, for $2\leq n\leq l$, there is a
+$G$-equivariant identification
+\[
+     Q_{n,1}\simeq\delta_{n*}\OO_\Sigma\otimes(c/e)^{2-n}.
+\]
+\end{proposition}
+
+\begin{proof}
+Use the closed embedding in $W=W_n\times B^\circ$ of
+Lemma~\ref{lem:detection}. Put
+\[
+ d=\dim W-b_0-n,\qquad s=d+n+1,\qquad
+ \mathbb D=\RR\mathcal Hom_W(-,\omega_W)
+\]
+after closed pushforward. The singular diagonal is smooth irreducible
+of codimension $s$. We have
+\begin{equation}\label{eq:dual-bounds}
+                Q_{n,1}\in D^{\leq0},\qquad
+                 \mathbb D Q_{n,1}\in D^{\leq s}.
+\end{equation}
+The first assertion follows from \eqref{eq:removal}. For the second
+take $i=n-r\geq2$. Before placement in degree $-r$ a term in that
+complex is a summand of the cofibre of the second map in
+\eqref{eq:two-maps} in length $i$, convolved with $r$ ordered marks.
+The spaces on the two sides are
+$Y^n_{B^\circ}$ and $H_i\times_{B^\circ}Y^r_{B^\circ}$, with
+finite permutation projectors on the ordered terms. Flatness of
+the free marks justifies this description. Both spaces are complete
+intersections locally, of pure dimension $b_0+n$.
+
+For their proper maps $g:Z\to W$ the relevant complexes before
+taking summands are $\RR g_*(F[1])$, where $F$ is the pullback of
+the relative cotangent complex of the first $i$ marks or of $H_i$.
+Proper duality \cite[Example~48.20.11]{stacks} gives
+\[
+       \mathbb D\RR g_*(F[1])\simeq
+           \RR g_*(F^\vee\otimes\omega_Z)[-d-1].
+\]
+Indeed the normalized dualizing complexes of $Z,W$ are their
+dualizing lines shifted by their dimensions. The dual $F^\vee$ has
+terms in degrees zero and one. The two fibre bounds are zero and
+$i-1$, respectively, the latter by the punctual estimate in
+Lemma~\ref{lem:jets}. Thus the upper degrees after duality are $d+2$
+and $d+i+1$ \cite[Tag 02V7]{stacks}. Dualizing the cofibre brings
+the first bound to $d+3$, still at most $d+i+1$. Placement in
+degree $-r$ increases the upper bound by $r$, giving exactly $s$.
+
+By \eqref{eq:sing-support} every cohomology sheaf of $Q_{n,1}$ has
+codimension at least $s$. Its Ext into $\omega_W$ vanishes below
+$s$, by the grade bound on a regular scheme. The first inequality
+of \eqref{eq:dual-bounds} therefore bounds $\mathbb D Q_{n,1}$ below
+by $s$. By the second it is concentrated in degree $s$. It has the
+same support bound, so biduality gives $Q_{n,1}\in D^{\geq0}$.
+This proves that $Q_{n,1}$ is a sheaf. Its projective dimension at
+each point of its support is $s$, by the top nonzero Ext over the
+regular local ring. The Auslander--Buchsbaum formula makes the sheaf
+Cohen--Macaulay and pure of codimension $s$ if nonzero.
+
+Theorem~\ref{thm:plane-character} and \eqref{eq:edge} now determine
+the sheaf. The rank of its class with support on $\Sigma$ is one.
+This rank is the length at the generic point of the singular
+diagonal, by the filtration by powers of its ideal. Hence that ideal
+kills the sheaf generically. Its product with the sheaf is supported
+in higher codimension, so vanishes by purity. We thus have the
+pushforward of a maximal Cohen--Macaulay sheaf of rank one on the
+smooth scheme $\Sigma$, necessarily a line bundle. Its class in
+$G_0^G(\Sigma)$ equals the class of the line of character
+$(c/e)^{2-n}$. Taking determinants gives an equivariant isomorphism
+of lines. Here one may take determinants on perfect complexes since
+$\Sigma$ is regular, with the induced linearizations. Equivalently,
+$\Sigma$ is an open in a representation with complement of codimension
+at least two. All ordinary lines are trivial and all units constant.
+An equivariant structure on a trivial line therefore comes from a
+character. Two such characters congruent modulo $E_D$ coincide,
+as seen by setting $e=a^2$ and $e=b^2$ in turn.
+\end{proof}
+
+\subsection{Normalization and passage to the atlas}
+\begin{proof}[Proof of Theorem~\ref{thm:first-degree}]
+In the polynomial family the three first-jet equations form a regular
+sequence. Thus $\cJ$ resolves $\OO_\Sigma$, and the character of
+$\omega$ in the adjunction frame is $c/e$. By
+Proposition~\ref{prop:plane-line} both sides of \eqref{eq:first-degree}
+in exterior degree one are lines on $\Sigma$ pushed to the symmetric
+power. Their identifications differ by a constant scalar since
+$\OO(\Sigma)^\times=\CC^\times$. Restrict to the smoothing $uv=t$
+by its coefficient map. The two partial derivatives are still a
+regular sequence on the total family. Choose once and for all an
+isomorphism of the ordinary fibres of the two supported lines at the
+marked point of the total smoothing, in each length $n\geq2$. This normalizes the
+polynomial isomorphism uniquely. The same normalization works under
+increasing the degree bound, by the pullback comparison of
+Section~\ref{sec:descent}. Truncation compares different length bounds.
+
+The map is equivariant for linear changes of the plane and constant
+changes of equation frame by Proposition~\ref{prop:plane-line}.
+It is also translation invariant. Over the product of the translation
+group with $\Sigma$ the ratio of the two maps is a unit, necessarily
+constant by extension across codimension two, and is one at the
+identity. In particular the normalization respects interchange of
+the branches, with the determinant in the dualizing line.
+
+Consider a smooth atlas chart of the stack used in
+Section~\ref{sec:descent} with projective family over a base $U$.
+The marked singular scheme $\Sigma_U$ is smooth, and ordinary nodes
+form a dense open in each of its components. Indeed apply the
+moving-centre jet argument of Lemma~\ref{lem:jets} through order
+two. In the space of jets, first-jet vanishing cuts out a linear
+space of codimension three on which the nondegenerate quadrics are
+open dense. Pull back by the smooth jet map, then forget the auxiliary
+coordinate and unit jets. Both conditions are invariant under these
+changes. In particular $\cJ$ resolves $\OO_{\Sigma_U}$ on the chart.
+
+Near any singular mark $p$ we can give the family one polynomial
+equation on a plane open. Choose a projective embedding and project
+linearly to the plane. At the given fibre the centre of projection
+may be taken disjoint from the closed join of $p$ with the curve
+and from the tangent plane at $p$, since each has dimension at most
+two. We may increase the embedding dimension first. This gives a
+base point free projection separating $p$ from every other point
+and injective on its tangent space. Extend the projection near the
+base point. It is finite there by properness and relative ampleness
+of the pullback of the hyperplane bundle. Its fibre at the image
+of $p$ has length one, by tangent injectivity and separation. The
+map from the structure sheaf of the plane to the finite algebra is
+therefore surjective near that image by Nakayama's lemma. The
+resulting immersion has a principal equation locally by flatness and
+the hypersurface presentation on the fibre. Shrink to a principal
+open on an affine plane chart over an affine base. Clearing
+denominators and shrinking the base gives a polynomial which is
+nonzero on every fibre.
+
+Restrict to cycles supported in this open and pull back the polynomial
+isomorphism by its coefficient map. Every subdivision stays in the
+open. Both the atlas and the polynomial family satisfy the simultaneous
+deformation hypotheses on this support open, regardless of any
+singularities elsewhere in the polynomial model. Apply
+\eqref{eq:independence} and the comparison of absolute operations
+on this open to every subdivision. They identify the augmented bar
+diagrams term by term, and the two sides are still pushed lines. The
+degree-zero comparison in Lemma~\ref{lem:comparison} also pulls
+back. Together with the smooth calculation and disjoint factorization
+this gives the equivalence from the free degree-zero algebra on the
+entire chart. In exterior degree one both sides of the desired
+identification vanish off the singular diagonal. We need only check
+agreement of the maps on overlapping polynomial presentations.
+
+\subsection{Nonlinear changes of coordinates}
+On the common marked singular scheme two identifications differ by
+a regular unit. It suffices to compare them at ordinary nodes by
+smoothness and density. Through the base point of such a node take a
+smooth curve in $U$ transverse to the smoothing parameter of the
+node. This is possible by \eqref{eq:jets} and \'etale coordinates on
+$U$. Use a local \'etale coordinate $\tau$ on the curve with value
+zero at that point. On each plane translate the node to the origin.
+The two equations $f_i(x,\tau)$, with $x$ a pair of coordinates, have
+initial terms
+\[
+               q_i(x)+c_i\tau,\qquad c_i\ne0,
+\]
+for weights one on $x$ and two on $\tau$. Here $q_i$ are nondegenerate
+binary quadrics.
+
+Shrink so that $\tau$ has only one zero. Make the base change
+$\tau=s^2v$ by fibre product with the \'etale coordinate chart.
+The new base is \'etale over the $(s,v)$-plane and contains the
+entire closed line $v=0$ over the chosen point. The polynomials
+\[
+                g_i(X,s,v)=s^{-2}f_i(sX,s^2v)
+\]
+are regular there, since the constant and linear coefficients of
+$f_i$ vanish at $\tau=0$. At $s=0$ they give $q_i(X)+c_i v$.
+Along $v=0$ the quadratic part is $q_i$.
+We can therefore shrink the base around this whole line to exclude
+the zero polynomial. The rescaled families are flat there, with $s$
+a nonzerodivisor. The marked origins $X=0$, $v=0$ form a line of nodes, transverse
+to the $v$ direction. The Jacobian determinant of the equation and
+the two derivatives in the variables $v,X$ along this line is
+$c_i\det\operatorname{Hess}(q_i)\ne0$. Consequently the closed marked
+line is also open in the singular scheme near it, by the \'etale
+criterion over the $s$-line and the section given by the origins.
+Remove the closed complement of the line in that singular scheme
+from the curve. Only the marked node can occur as a singularity
+in each fibre of the resulting open, and its smoothing direction
+is present. This proves \eqref{eq:jets} for all supports there. The
+same argument with just the transverse parameter applies to the
+original slice.
+
+The two rescaled curve germs are isomorphic along the whole line.
+Indeed lift the coordinate functions of the original change on
+the curves to regular functions $\phi(x,\tau)$ on the first
+ambient space, vanishing at the marked point. Then
+\[
+                       s^{-1}\phi(sX,s^2v)
+\]
+is regular near the line and specializes at zero to $LX$. The
+matrix $L$ is invertible since the tangent space of the node is
+the whole plane. The construction for the inverse gives inverse
+morphisms on the curves. The equations and inverse identities
+hold for $s\ne0$ and thus everywhere by flatness. At $s=0$ we have
+\[
+             q_2(LX)+c_2v=u\bigl(q_1(X)+c_1v\bigr)
+                        \qquad (u\in\CC^\times),
+\]
+as is seen by restricting to $v=-q_1(X)/c_1$.
+
+Compare the polynomial identifications on these isomorphic germs,
+using the intrinsic operations on the simultaneous charts. Their
+ratio restricts to a unit on $\AAff^1_s$, hence is constant. At
+$s=0$ the linear and constant frame calculation gives one. At
+$s=1$ we recover the ratio at the original node. This proves
+agreement, allowing movement with the parameter and multiplication
+of the equation by a nonconstant unit.
+
+On every smooth chart of the atlas nerve these are comparisons of
+sheaves. Their mapping spaces are discrete. Pullback along an arrow
+gives the polynomial identification for the pulled back presentation,
+so the agreements just proved give coherent descent. Pull the whole
+diagram back to the family over $T$ as in Section~\ref{sec:descent}.
+The finite diagonal commutes with this derived restriction by flatness
+of the curve and symmetric powers over the chart base. The complex
+\eqref{eq:jacobian} also commutes with it. This proves
+\eqref{eq:first-degree}, even when the specialized Koszul complex has
+negative cohomology.
+\end{proof}
+
+For a family of nonzero plane polynomials $f_t$ of bounded degree,
+the same formula holds for the ambient construction of
+Proposition~\ref{prop:plane-change}. Indeed add all monomials
+through a sufficiently large degree $D$ with independent coefficients
+$h$. The change of parameters $h\mapsto f_t+h$ gives the product of
+the base with $B^\circ$ after exclusion of the zero equation.
+Setting $h=0$ thus restricts the polynomial comparison by the
+coefficient map, including when the original family fails
+\eqref{eq:jets}.
+
+\begin{example}\label{ex:spectral-frame}
+Let $L=\OO_{\mathbb P^1}(d)$ and consider $f=y(y^2+a(x))$ in its
+total space, with $a$ a nonzero section of $L^2$. On the overlap use
+$x'=1/x$, $y'=x^{-d}y$ and $f'=x^{-3d}f$. In the adjunction frame
+\[
+       \frac{dx'\wedge dy'}{f'}=-x^{2d-2}\frac{dx\wedge dy}{f}.
+\]
+The extra line in \eqref{eq:first-degree} thus has transition
+$(-x^{2d-2})^{2-n}$. In the differential the term $f\,d(x^{-3d})$
+vanishes on $Y$. Both rules apply unchanged when a multiple root
+of $a$ lies on the overlap.
+\end{example}

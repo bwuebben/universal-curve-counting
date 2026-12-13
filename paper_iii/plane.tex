@@ -1,0 +1,219 @@
+\section{The universal plane equation}\label{sec:plane}
+
+Theorem~\ref{thm:assembly} gives a complex with support on the
+singular diagonal. We now determine its class \emph{with this support}.
+The distinction is important. Restriction of an ambient character
+to an open set of equations can destroy the very information one
+wants to recover. We first compute the map which forgets support.
+
+\subsection{A class on the marked singular scheme}
+Let $S=\AAff^2$ with coordinate functions $x,y$ of characters $a,b$.
+Use the group $G={\rm GL}_2\times\Gm$, where the last factor allows
+an independent character $e$ for the equation. Put
+\[
+  R=\ZZ[a^{\pm1},b^{\pm1},e^{\pm1}],\qquad
+  R_G=R^{\mathfrak S_2},\qquad c=ab,\qquad m=(1-a)(1-b).
+\]
+Fix a length bound $l$ and a polynomial degree $D\geq3l$. Denote the
+space of polynomials of degree at most $D$ by $B$, and let
+$B^\circ=B\setminus\{0\}$. In the universal equation
+$f=\sum f_{ij}x^iy^j$ the coefficient functions have characters
+$ea^{-i}b^{-j}$. Let $Y$ be the zero scheme over $B^\circ$ and
+\[
+ \Sigma=(f=f_x=f_y=0)\subset S\times B^\circ .
+\]
+This family satisfies \eqref{eq:jets}. To interpolate jets at distinct
+points, multiply the required local Taylor polynomial at each point
+by a product of powers of linear forms vanishing at the other points.
+Invert that product in the truncated local ring at the chosen point
+before taking the Taylor polynomial. For truncation orders $m_P$
+this uses degree at most $\sum_P m_P-1$. The larger bound $3l$
+also allows independent second jets at $l$ points.
+
+Nonreduced Cartier fibres occur here, and a constant nonzero
+equation has empty fibre. The construction of
+Sections~\ref{sec:charts}--\ref{sec:assembly} applies directly
+through length $l$. Indeed the absolute conditions hold by
+Lemma~\ref{lem:jets}, the cycle maps are proper over their support
+spaces, and the proof of Theorem~\ref{thm:assembly} only uses those
+conditions and the calculation on the relative smooth locus.
+The fundamental class is defined by the displayed plane equation.
+The operations are $G$-equivariant by the absolute comparison on
+the action groupoid.
+
+Because of \eqref{eq:sing-support}, the alternating sum of the
+cohomology sheaves of $\cP_{n,r}$ defines a class in the equivariant
+coherent group with support in $\delta_n\Sigma$. By d\'evissage
+this group is $G_0^G(\Sigma)$. Explicitly one filters each cohomology
+sheaf by powers of the ideal of the closed subscheme and takes the
+sum of the successive quotients there. Denote the resulting class by
+$h_{n,r,D}$. This construction does not require the ideal to kill the
+original cohomology sheaves.
+
+\begin{lemma}\label{lem:detection}
+Set
+\[
+ C_n=\prod_{2\leq i+j\leq n}(1-a^i b^j),\qquad
+ E_D=\prod_{2\leq i+j\leq D}(1-ea^{-i}b^{-j}),\qquad
+ J_e=(1-e)(1-e/a)(1-e/b)
+\]
+with $i,j\geq0$. There is an equivariant closed embedding of
+$S^{(n)}$ in a representation $W_n$ for which the direct image of
+the marked singular diagonal is the injection
+\begin{equation}\label{eq:detection}
+ G_0^G(\Sigma)=R_G/(E_D)\longrightarrow
+ G_0^G(W_n\times B^\circ)=R_G/(J_e E_D),\qquad
+ h\longmapsto C_n J_e h .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Take the centroid and the sums of the centred monomials of degrees
+two through $n$. They generate the coordinate ring of the symmetric
+power. In fact sums of arbitrary monomials generate it, by expanding
+products and removing coincident indices inductively. Apply Newton's
+identities to a general linear combination of the two coordinates
+and compare its coefficients to reduce to degrees at most $n$.
+Translation by the centroid then gives the assertion. Let $W_n$
+be the affine space of these coordinates before imposing the
+relations. The small diagonal is the plane of centroids cut out
+by all the centred coordinates.
+
+On that plane the three equations at the marked point solve for the
+constant and linear coefficients, equivariantly with respect to $G$.
+The singular incidence is therefore the product of the plane with
+the representation of the remaining coefficients punctured at zero.
+The two group descriptions follow from equivariant vector bundle
+invariance and localization at the removed subspace
+\cite[\S2.2.3, Thm.~8 and Cor.~12]{merkurjev}. The zero section in
+the coefficient representation contributes its conormal Euler class.
+On the target the centred coordinates and the three first-jet
+conditions form a regular sequence, giving the multiplier $C_nJ_e$.
+
+For injectivity we may cancel $J_e$ in the Laurent ring before taking
+the quotients. The factors $C_n$ and $E_D$ are relatively prime in
+$R$. Indeed $C_n$ is independent of $e$, while the constant term
+of $E_D$ in $e$ is one. If $E_D$ divides an invariant element of
+$R$, the quotient is invariant as well. This proves injectivity.
+\end{proof}
+
+\subsection{The plane series}
+On $S^{[n]}$ let $\mathcal V$ again denote the tautological algebra.
+Consider the equivariant class
+\begin{equation}\label{eq:plane-integrand}
+  L_n(e,\kappa)=\lambda_{-1}(e\mathcal V^\vee)
+    \frac{\lambda_{-\kappa}(\Omega^1_{S^{[n]}})}
+         {\lambda_{-\kappa}(e\mathcal V^\vee)} .
+\end{equation}
+The quotient is expanded in exterior degree. Push to $S^{(n)}$ by
+the surface cycle map and call the resulting class $A_n(e,\kappa)$.
+Although no single equation has been chosen on $S$, flat pullback to
+$B^\circ$ gives exactly the image of the Hilbert series of the
+universal curve. Indeed the tautological section of $e^{-1}\mathcal V$
+is regular there. The Koszul resolution and the relative cotangent
+presentation give \eqref{eq:plane-integrand} after closed pushforward.
+
+The Hilbert character of $A_n$ is the coefficient of $q^n$ in
+\begin{equation}\label{eq:plane-series}
+ Z(q,\kappa)=\sum_\lambda q^{|\lambda|}
+   \frac{\lambda_{-1}(e V_\lambda^\vee)}
+        {\lambda_{-1}(T_\lambda)}
+   \frac{\lambda_{-\kappa}(T_\lambda)}
+        {\lambda_{-\kappa}(e V_\lambda^\vee)}.
+\end{equation}
+Here $\lambda$ runs over partitions, including the empty partition.
+For a box of coarm $i$ and coleg $j$ its monomial in $V_\lambda$ is
+$b^ia^j$. Thus $y$ is the horizontal coordinate. The symbol
+$T_\lambda$ denotes the \emph{cotangent} character. For a box of
+arm $A$ and leg $L$ its two summands are
+\begin{equation}\label{eq:plane-hooks}
+ b^{A+1}a^{-L},\qquad a^{L+1}b^{-A}.
+\end{equation}
+These are the monomial fixed point formulas of
+\cite[(52) and Propositions~3.1--3.3]{haiman}. The character computation is
+equivariant localization for the proper map to $W_n$. Indeed
+restriction of its push to the origin divided by $mC_n$ gives the
+Hilbert character, by a graded free resolution on $W_n$.
+Localizing on the smooth source gives \eqref{eq:plane-series}.
+Equivalently all characters of sections may be expanded in the
+positive plane grading with $e$ of degree zero, coefficientwise in
+$q$ and $\kappa$.
+
+We use the plethystic exponential
+\[
+ \operatorname{Exp}(F)=
+ \exp\left(\sum_{k\geq1}\frac{\psi^k F}{k}\right),
+\]
+where $\psi^k$ replaces every character and every grading variable
+by its $k$th power. Its inverse is denoted by
+$\operatorname{PLog}$. The series in the exponent have zero
+constant term in the grading used for completion. This is the
+character formula for the graded symmetric algebra. In particular
+a minus sign representing a cohomological shift remains a minus sign
+under $\psi^k$.
+
+\begin{theorem}\label{thm:plane-character}
+There are symmetric Laurent polynomials
+$U_{n,r}\in R_G$, independent of $D$, such that
+\begin{equation}\label{eq:universal-character}
+ m\operatorname{PLog}Z
+   = q(1-e)(1-\kappa c/e)
+       + J_e\sum_{n\geq1,\ r\geq0} q^n\kappa^r U_{n,r}.
+\end{equation}
+For $n\leq l$ the class $h_{n,r,D}$ on the marked singular scheme is
+the restriction of $U_{n,r}$.
+\end{theorem}
+
+\begin{proof}
+Define classes $B_{n,r}$ on the symmetric powers of the plane by
+the triangular identity
+\begin{equation}\label{eq:plane-triangular}
+ \sum_{n\geq0}q^n A_n(e,\kappa)
+  =\Sym_\star\left(q(1-e)(1-\kappa c/e)[\OO_S]
+           +\sum_{n\geq1,\ r\geq0}q^n\kappa^r B_{n,r}\right).
+\end{equation}
+In each new length the unknown term occurs once, with coefficient
+one, so the identity defines integral classes. The first term is the
+image of the smooth reference in length one, by adjunction. Through length $l$, after
+pullback to $B^\circ$, Theorem~\ref{thm:assembly} identifies the
+image of $[\cP_{n,r}]$ with the pullback of $B_{n,r}$. Indeed the
+closed push from the curve symmetric powers commutes with convolution
+and finite permutation summands. In this assertion the products are
+relative to $B^\circ$, over which the curve and plane symmetric powers
+are flat. The plane operations before pullback are over the ground field.
+
+Let $N_{n,r}\in R_G$ be the direct image of $B_{n,r}$ in $W_n$,
+identified by vector bundle invariance. It is independent of $D$.
+On the affine symmetric powers global sections take convolution to
+tensor product and commute with invariants. Taking Hilbert characters
+in \eqref{eq:plane-triangular}, and multiplying by $m C_n$ to pass
+to the class in $W_n$, yields
+\begin{equation}\label{eq:ambient-character}
+ N_{n,r}=C_n[q^n\kappa^r]\left(
+ m\operatorname{PLog}Z-q(1-e)(1-\kappa c/e)\right).
+\end{equation}
+This computation precedes any restriction to the punctured coefficient
+space. Lemma~\ref{lem:detection} now gives, for a lift $\widetilde h$
+of $h_{n,r,D}$,
+\begin{equation}\label{eq:divisibility}
+             N_{n,r}\equiv C_n J_e\widetilde h\pmod {J_e E_D}.
+\end{equation}
+
+Fix $n,r$, take $l\geq n$ and let $D\geq3l$ vary. We have
+$N_{n,r}=J_e L$ for a Laurent polynomial $L$.
+Modulo $C_n$ the fixed polynomial $L$ is divisible by $E_D$ for
+arbitrarily large $D$. In the Laurent ring in $e$ over
+$\ZZ[a^{\pm1},b^{\pm1}]/(C_n)$ the leading and constant coefficients
+of $E_D$ are units. Hence the difference between the largest and
+smallest exponents of $e$ in any nonzero multiple is at least
+$\deg_e E_D$. The degree tends to infinity, so $L$ vanishes modulo
+$C_n$. For $n=1$ the factor $C_1$ is one and this last division is
+unnecessary. We have proved $N_{n,r}=C_n J_e U_{n,r}$ in $R_G$.
+Equation \eqref{eq:ambient-character} proves the character identity
+and injectivity in \eqref{eq:detection} proves the assertion with support.
+\end{proof}
+
+In particular no specialization of the character field over the
+puncture was used. Over that field the quotient by $J_eE_D$ would
+have been zero, and \eqref{eq:divisibility} would have given no
+information about the marked singular scheme.

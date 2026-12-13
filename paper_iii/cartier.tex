@@ -1,0 +1,127 @@
+\section{A fixed surface and nonreduced curves}\label{sec:cartier}
+
+A monic equation can have a multiple component on every fibre.
+The simultaneous deformation used at the end of
+Section~\ref{sec:incidence} is then unavailable in general. There
+is another way to make the cut by the centroid. Keep the surface
+fixed, move the marked point over the \emph{whole surface}, and
+retain the Koszul complex of the first jet at the last step.
+
+\begin{theorem}\label{thm:cartier}
+Let $S/T$ be a smooth relative surface, with $T$ smooth over $\CC$.
+Let $G$ be a complex reductive group acting on the pair, with $S,T$
+$G$-quasi-projective. Let $f$ be an invariant section of a linearized
+line bundle $M$ on $S$, defining a relative effective Cartier divisor
+$Y$. The operations for this presentation give the filtration
+by products \eqref{eq:assembly} and the singular diagonal support
+\eqref{eq:sing-support}. The class formula \eqref{eq:incidence}
+and the factorization \eqref{eq:all-weights} hold integrally
+and equivariantly. In
+particular the class on $\Sigma$ in \eqref{eq:incidence} is independent
+of the presentation. No reducedness or properness of $Y/T$ is required.
+\end{theorem}
+
+Here the last assertion about the class follows also from the
+right side of \eqref{eq:incidence}. The two bundles on $\Sigma$ are
+the indicated cohomology of the cotangent complex. Moreover
+\[
+  [\cJ_{Y/T}]_\Sigma=(\det V)^{-1}
+                      [\LL\Lambda^2 L_{Y/T}]_\Sigma .
+\]
+Indeed the second derived exterior power of
+$[M^{-1}\to\Omega^1_{S/T}]|_Y$, tensored by the inverse determinant
+of the surface cotangent bundle, is the derivative Koszul complex.
+The determinant acts on the supported class through its restriction
+to $\Sigma$. The left side is therefore intrinsic as a class. We make
+no assertion of global independence of the algebra in this generality.
+
+\begin{proof}
+Use Proposition~\ref{prop:plane-change} on affine neighbourhoods
+of finite supports. The symmetric powers of these opens cover the
+symmetric powers of the curve by quasi-projectivity. Every
+subdivision over a cycle in such an open stays in that open.
+Fix a length bound and index the enlargements on an affine open by
+finite-dimensional complex subspaces $W$ of sections spanning the
+\emph{ambient} jets of Proposition~\ref{prop:plane-change}. They are
+ordered by inclusion and filtered by sums. We add the section with
+parameter in $W$. If the original chart already satisfies
+\eqref{eq:jets}, comparison with the zero subspace recovers the
+operations on that chart.
+
+Under restriction to a smaller affine neighbourhood of the support
+or change of smooth bases $T'\to T$, let $W'$ be the image of $W$.
+It still spans the required jets. Compare with the original family
+over $T'\times W$ and with the new one by
+$T'\times W\to T'\times W'$. Both comparisons are between enlarged
+charts satisfying the absolute hypotheses, even if the base change
+is nonflat or some sections have become dependent. Apply
+\eqref{eq:independence} and the absolute comparison, then restrict
+to zero. The maps of parameter spaces commute with inclusions,
+composition and zero sections. Thus the filtered comparison of
+Section~\ref{sec:plane-charts} is coherent on all refinements of
+multiple intersections by such affine neighbourhoods. Descent for
+the complexes and their mapping spaces gives the operations and
+their relations, compatibly with specialization. This applies also
+on the action groupoid, and on opens of allowed supports stable
+under taking subcycles.
+
+The Hilbert schemes are flat by Lemma~\ref{lem:jets} and the cycle
+maps proper by the surface cycle maps. The proof of
+Theorem~\ref{thm:assembly} applies with the given equation in length
+one.
+
+Choose as in \eqref{eq:torsor} a smooth affine torsor
+$p:P\to S$ under a vector bundle, and put $A=P\times_S\Sigma$.
+The pullback on $G_0^G(\Sigma)$ is injective. Use the graph of $p$
+in $P\times_T S$ as the moving section. It admits an equivariant
+affine neighbourhood. Indeed embed $S$ equivariantly as a locally
+closed subscheme of a projective space of a representation.
+Over $P$ take the complement of a relative hyperplane disjoint
+from the graph, by splitting the line of the graph. The intersection
+of $P\times_T S$ with this affine bundle is locally closed, since
+$T$ is separated, and contains the graph. In its closure separate
+the graph from the boundary
+by an invariant principal open, as in Section~\ref{sec:incidence}.
+On a smaller such neighbourhood identify the equation line with
+the pullback of $p^*M$, by lifting the identity on the graph.
+Choose the coordinates $\xi$ there as in that section, with
+$\xi^{-1}(0)$ equal to the graph.
+
+Make the same restriction to allowed supports and cut the pullback
+of $\cP_{n,r}$ by the centroid. On $P\times_T\Sigma$ the zero
+scheme of the centroid on the singular diagonal is $A$. Its two
+equations form a regular sequence even when $\Sigma$ is singular.
+Indeed the graph in $P\times_T S$ is cut out regularly by the two
+coordinates and is flat over the second factor $S$, via $p$.
+The ambient product is flat over $S$ as well. Its Koszul resolution
+therefore remains exact on base change by $\Sigma\to S$ in negative
+degrees. Tensoring the resolution with a sheaf from $\Sigma$ gives
+just its flat pullback to $A$. By d\'evissage the cut computes
+$p^*[\cP_{n,r}]_\Sigma$ with support on $A$.
+
+Take a degree $D\geq3l$ for which the Taylor polynomial of $f$
+has a nonzero term of degree at least two everywhere on $A$.
+This is possible by the fibre Cartier hypothesis and
+quasi-compactness. Shrink $P$ about $A$ for this property. Use
+\eqref{eq:deform} over $P$ with $V'=p^*\Omega^1_{S/T}$ and
+$E'=p^*M^{-1}$. The deformation with all polynomial coefficients
+free satisfies the same interpolation condition, so
+\eqref{eq:cut-class} holds at $t=1$. Specialize along $h=f_{\leq D}$
+using the compatibility just proved. On the support $A_L$ the
+derived restriction of $\OO_{A_L}$ now gives the Koszul complex of
+the three first-jet equations at $p$. In detail, the three low
+coefficients resolve $\OO_{A_L}$ by a regular Koszul resolution in
+$L$. For the restriction with support one can equally resolve the
+graph of the section of $L$ and tensor on $A_L$. The two complexes
+are the two calculations of the derived intersection. The
+identification of the support with the marked cycle $np$ respects
+this calculation by the projection formula.
+
+The first of the three equations is $p^*f$, a nonzerodivisor.
+Modulo it the remaining two are the two components of the relative
+derivative. Thus this last class, including any higher Koszul
+homology, is $p^*[\cJ_{Y/T}]_\Sigma$ on $A$. Multiplying by
+$U_{n,r}(V',E')$ and using injectivity gives \eqref{eq:incidence}.
+Here the shrinking of $P$ did not change $A$ or its map to $\Sigma$.
+Equation \eqref{eq:all-weights} follows by the filtration.
+\end{proof}

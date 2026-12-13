@@ -1,0 +1,94 @@
+\pdfoutput=1
+\documentclass[11pt]{amsart}
+
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[margin=1.2in]{geometry}
+\usepackage{booktabs}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\hypersetup{pdfauthor={Bernd Johannes Wuebben},
+  pdftitle={Derived indecomposables for Hilbert schemes of points on locally planar curves}}
+\setlength{\emergencystretch}{2em}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{question}[theorem]{Question}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\CC}{\mathbb C}
+\newcommand{\QQ}{\mathbb Q}
+\newcommand{\ZZ}{\mathbb Z}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\AAff}{\mathbb A}
+\newcommand{\LL}{\mathbf L}
+\newcommand{\RR}{\mathbf R}
+\newcommand{\Gm}{\mathbb G_m}
+\newcommand{\Sym}{\operatorname{Sym}}
+\newcommand{\Hilb}{\operatorname{Hilb}}
+\newcommand{\Hom}{\operatorname{Hom}}
+\newcommand{\Ext}{\operatorname{Ext}}
+\newcommand{\cH}{\mathcal H}
+\newcommand{\cC}{\mathcal C}
+\newcommand{\cP}{\mathcal P}
+\newcommand{\cJ}{\mathcal J}
+\newcommand{\vir}{\mathrm{vir}}
+
+\title[Derived indecomposables on symmetric powers]{Derived indecomposables for Hilbert schemes\\
+of points on locally planar curves}
+\author{Bernd Johannes Wuebben}
+\subjclass[2020]{14C05 (primary); 14B05, 14H20, 14F08, 14C35 (secondary)}
+\keywords{Hilbert schemes of points, planar curves, cotangent complexes,
+derived indecomposables, equivariant $K$-theory}
+\date{December 12, 2026\newline This version: December 13, 2026}
+
+\begin{document}
+\begin{abstract}
+For a flat proper family of geometrically reduced locally planar
+curves over a smooth quasi-projective complex base, we construct
+a commutative algebra under convolution on the Hilbert--Chow
+direct images of the shifted derived exterior powers of the
+relative cotangent complexes. On cycles of distinct points the product sums
+wedge products over ordered subdivisions. The filtration by products
+is finite in each length and has associated graded the symmetric
+algebra on the derived indecomposables. In lengths at least two
+the derived indecomposables are supported on the small diagonal of
+the singular locus and in exterior degree one are diagonal
+pushforwards of twists of the Jacobian Koszul complex. At a singular point of a
+fixed curve this complex on the symmetric power splits into its
+cohomology sheaves in all sufficiently large lengths precisely for
+quasihomogeneous germs. In every length at least two it fails to be a direct
+summand of the corresponding Hilbert--Chow direct image. For projective families, after removing
+functions and dualizing forms in length one, we compute the classes
+on the singular scheme in integral coherent $K$-theory.
+Interchanging positive length and exterior degree preserves them
+up to a determinant twist.
+\end{abstract}
+\maketitle
+\setcounter{tocdepth}{1}
+\newpage
+\tableofcontents
+\newpage
+\input{introduction}
+\input{charts}
+\input{transfer}
+\input{descent}
+\input{assembly}
+\input{node}
+\input{plane}
+\input{rectangle}
+\input{one_forms}
+\input{first_degree}
+\input{splitting}
+\input{pairs}
+\input{incidence}
+\input{branches}
+\input{cartier}
+\input{cycles}
+\input{references}
+\end{document}

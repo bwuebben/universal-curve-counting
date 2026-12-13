@@ -1,0 +1,274 @@
+\section{Trace of absolute forms}\label{sec:transfer}
+
+Assume \eqref{eq:chart-smooth} and \eqref{eq:inc-bound} over $B$.
+For a smooth scheme $V$ write
+\[
+  D_V=\bigoplus_{r\geq0}\Omega^r_V .
+\]
+Use exterior degree $r$ and cochain degree zero, with zero differential.
+In particular we use the wedge algebra without the de Rham differential.
+The symmetry on complexes with this extra grading has sign
+$(-1)^{ij+rs}$ in bidegrees $(i,r),(j,s)$. For modules over
+$D_B$, pulled back to the $X_n$, use convolution $\star_D$ defined by
+derived exterior tensor over $D_B$ followed by finite addition. Put
+$\mathcal A_n=\RR\nu_{n*}D_{H_n}$ and $\mathcal A_0=D_B$.
+
+\subsection{A uniqueness lemma}
+
+\begin{lemma}\label{lem:map-bound}
+Let $E$ be a coherent sheaf on $H_\lambda$ and $F$ a vector bundle on
+$H_n$. Then
+\[
+ \RR\Hom_{X_n}\bigl(\RR p_{\lambda*}E,\RR\nu_{n*}F\bigr)
+\]
+has no negative cohomology, and its zeroth cohomology injects under
+restriction to $X_n\setminus D_n$. Both assertions hold on every
+\'etale chart of $X_n$.
+\end{lemma}
+\begin{proof}
+Write $H=H_n$, $W=\nu_n^{-1}D_n$ and
+$M=\LL\nu_n^*\RR p_{\lambda*}E$. By adjunction the complex in the
+lemma is $\RR\Hom_H(M,F)$. On $H\setminus W$ both cycle maps before
+pullback are finite \'etale, so the assertion about negative degrees
+holds there.
+
+We claim that $\RR\Gamma_W\RR\mathcal Hom_H(M,F)$ has cohomology
+in degrees at least one. For $j\geq0$, the locus
+\[
+ W\cap\operatorname{Supp}\cH^j(M)
+\]
+has codimension at least $j+1$ in $H$. In fact at a point where the
+fibre of $p_\lambda$ has dimension $h$ the proper cohomological
+dimension bound gives $\RR p_{\lambda*}E$ in degrees at most $h$
+locally. Derived pullback preserves this upper bound. Over the locus
+in $W$ where $h\geq j$, the projection
+$H_\lambda\times_{X_n}H\to H$ has fibres of dimension at least $j$.
+Now apply \eqref{eq:inc-bound}. For $j<0$ it suffices that $W$ have
+positive codimension, which follows by applying the same estimate
+to the one-part subdivision.
+
+For a coherent sheaf $Q$ and a locally free $F$ on the regular scheme
+$H$, the lower bound on the degrees of
+$\RR\Gamma_W\RR\mathcal Hom_H(Q,F)$ is the codimension of
+$W\cap\operatorname{Supp}Q$. Indeed, in the Cousin resolution of $F$
+the summands in degree $c$ are supported at the closures of points of
+codimension $c$. For a summand to contribute it must be indexed by a
+point of $W$ at which $Q$ has nonzero stalk. Applying this bound to
+$\cH^j(M)[-j]$ subtracts $j$ from the codimension bound, proving the
+claim. The complex $M$ is bounded above with coherent cohomology.
+Truncation arbitrarily far to the left is harmless here, since maps
+from the omitted tail to $F$ occur in arbitrarily high degrees. In
+particular no finite Tor dimension for $\nu_n$ is used. The localization
+triangle proves both assertions. The argument is unchanged by \'etale
+restriction.
+\end{proof}
+
+\begin{corollary}\label{cor:map-bound}
+The space of exterior-degree-preserving $D_B$-module maps
+\[
+ \mathcal A_{n_1}\star_D\cdots\star_D\mathcal A_{n_k}
+                  \longrightarrow \mathcal A_n
+\]
+is discrete. Restriction to the distinct-point locus is injective on
+its set of components.
+\end{corollary}
+\begin{proof}
+Resolve each input by the simplicial free $D_B$-module resolution.
+In normalized simplicial degree $s_i$ the generators consist of the
+underlying complex of $\mathcal A_{n_i}$ tensored with $s_i$ copies
+of $D_B^+=\bigoplus_{r>0}\Omega_B^r$. This is the bar resolution
+for the free and forgetful adjunction. Multiplication and the module
+action are the faces, insertion of the unit gives degeneracies, and
+the extra unit contracts the augmented resolution after forgetting the
+module action.
+
+The convolution of free terms is free on the corresponding exterior
+product followed by addition. This follows from the projection formula.
+The generators are sums of $\RR p_{\lambda*}E$ as in
+Lemma~\ref{lem:map-bound}, by the relative K\"unneth formula. Here
+$E$ is a tensor of pullbacks of absolute forms and bundles from the
+base. Flatness of all the Hilbert schemes and symmetric powers over
+$B$ justifies the ordinary fibre products in this calculation.
+By the free module adjunction the lemma applies to each such term.
+In simplicial degree $s=\sum s_i$ the shift of the source raises the
+lower mapping bounds by $s$. Only $s\leq d+n$ can occur since each
+inserted positive form increases exterior degree and the target has
+no forms above $d+n$. The finite filtration of this computation gives
+vanishing in negative degrees and injectivity in degree zero. The
+positive homotopy groups of the mapping space are precisely the negative
+cohomology groups of the mapping complex.
+\end{proof}
+
+\subsection{Construction of the operation}
+Let $m=d+n$. Over $X_n\setminus D_n$ take the correspondence of ordered
+subdivisions in $H_\lambda\times_{X_n}H_n$. Take its reduced closure
+and a proper resolution of its components, isomorphic over the open
+correspondence. Write
+\[
+ H_\lambda\xleftarrow{\ \alpha\ }W_\lambda
+                         \xrightarrow{\ \beta\ }H_n .
+\]
+The schemes in the middle are smooth of dimension $m$. Each component
+of the open correspondence occurs once. We use resolution of
+singularities over $\CC$ preserving the smooth locus
+\cite[Theorem~1.0.3]{wl}, and work on scheme charts. Independence
+under further restriction will follow from Corollary~\ref{cor:map-bound}.
+
+With $\operatorname{pr}_i:H_\lambda\to H_{n_i}$ the projections,
+the relative K\"unneth identification is
+\[
+ \mathcal A_{n_1}\star_D\cdots\star_D\mathcal A_{n_k}
+ \simeq\RR p_{\lambda*}
+    \left(\operatorname{pr}_1^*D_{H_{n_1}}\otimes^{\LL}_{D_B}\cdots
+       \otimes^{\LL}_{D_B}\operatorname{pr}_k^*D_{H_{n_k}}\right).
+\]
+Indeed the projections are flat and the termwise projection formula
+in the free resolutions above identifies both sides before
+realization. In each exterior degree the normalized bar computation
+is finite.
+
+Pull the absolute forms from the factors to $W_\lambda$ and take
+their wedge product. The maps to $B$ coincide, so the operation
+is balanced over $D_B$. More precisely, before applying
+$\RR p_{\lambda*}$ the exterior product over $D_B$ is computed by
+the exterior products of the free resolutions in the preceding proof.
+Augment to the ordinary balanced tensor of forms, then use pullback
+of forms and wedge on $W_\lambda$. This gives a map to
+$\RR\alpha_*D_{W_\lambda}$ in $D_B$-modules.
+
+To trace an $r$-form back to $H_n$, dualize pullback of $(m-r)$-forms
+using the perfect wedge pairings. The result is the map
+\begin{equation}\label{eq:trace-form}
+ \Omega^r_{W_\lambda}\longrightarrow
+ \beta^*\Omega^r_{H_n}\otimes\omega_{W_\lambda}
+                                  \otimes\beta^*\omega_{H_n}^{-1}.
+\end{equation}
+These maps commute with exterior multiplication by forms pulled back
+from $H_n$. The assertion holds on the dense \'etale locus, where
+\eqref{eq:trace-form} is the usual identification, and the maps to be
+compared are bundle maps on the reduced scheme $W_\lambda$.
+Proper duality gives
+\[
+ \RR\beta_*(\omega_{W_\lambda}\otimes\beta^*\omega_{H_n}^{-1})
+                 =\RR\beta_*\beta^!\OO_{H_n}\longrightarrow\OO_{H_n}.
+\]
+The dimensions agree, so there is no shift. By the projection formula
+this gives the trace to $D_{H_n}$, linear over $D_B$. Pushing the two
+steps to $X_n$ gives the desired operation. On the distinct locus the
+trace of a finite \'etale cover sums over its sheets.
+
+\begin{proposition}\label{prop:absolute}
+The operations just constructed make $\mathcal A$ a commutative algebra
+under $\star_D$. They are independent of the resolutions, and the
+specified operations and their coherences are unique up to contractible
+choice on a family satisfying \eqref{eq:chart-smooth} and
+\eqref{eq:inc-bound}.
+\end{proposition}
+\begin{proof}
+On the distinct locus every iterated subdivision is specified by its
+final ordered blocks. Two successive sums thus give the sum for the
+refined subdivision. Permuting blocks gives precisely the sign of the
+wedge product. Corollary~\ref{cor:map-bound} gives independence of
+resolution and the same identities everywhere. Length zero acts by
+the module unit. To see that this also supplies the higher
+compatibilities, consider the symmetric multicategory whose colours
+are the $\mathcal A_i$ with their lengths and whose operations are
+the indicated mapping spaces for lists of the prescribed total length.
+All its operation spaces are discrete up to equivalence by the
+corollary. It is therefore equivalent to the multicategory of its
+components. The identities there give the algebra in complexes,
+including all homotopies. Applying the corollary on \'etale
+intersections proves the gluing assertion for scheme charts.
+\end{proof}
+
+\subsection{Extension of scalars}
+Suppose $V,B,B'$ and $V'=V\times_B B'$ are smooth over $\CC$,
+with $V$ flat over $B$. We have on $V'$, suppressing pullbacks,
+\begin{equation}\label{eq:exterior-base}
+ D_V\otimes^{\LL}_{D_B}D_{B'}\simeq D_{V'} .
+\end{equation}
+Indeed the underlying schemes are Tor independent, so the cotangent
+triangle gives a subbundle injection
+$\Omega_B\to\Omega_V\oplus\Omega_{B'}$ with signs $+,-$ and cokernel
+$\Omega_{V'}$. The derived tensor is the free graded commutative
+algebra on this two-term presentation, with the generators of exterior
+degree one. To see the Tor assertion explicitly, resolve the multiplication
+diagonal of the exterior algebra over $D_B\otimes_{\OO_B}D_B$
+by divided powers with $d\epsilon(v)=v\otimes1-1\otimes v$.
+After the two pullbacks the differential is the indicated difference
+of differentials. Locally split the subbundle injection. The resolution
+in the identified directions is acyclic in negative degrees and the
+remaining generators are $\Omega_{V'}$.
+
+For the augmentation $D_B\to\OO_B$ the same free algebra computation
+gives instead
+\begin{equation}\label{eq:augmentation}
+ (D_V\otimes^{\LL}_{D_B}\OO_B)_r
+   \simeq\LL\Lambda^r[\Omega_B\longrightarrow\Omega_V]
+   =\LL\Lambda^r L_{V/B}.
+\end{equation}
+The base forms are in cochain degree $-1$ in the brackets.
+Concretely the resolution of the augmentation is free over $D_B$
+on divided powers of generators $\epsilon(v)$ of bidegree $(-1,1)$,
+with differential $d\epsilon(v)=v$ for $v\in\Omega_B$. In one generator
+it is exact in negative degrees since the image and kernel of wedge by
+$v$ both consist of multiples of $v$. Tensoring the one-generator
+resolutions proves the formula in frames. The divided powers are
+functorial under change of frame.
+
+\subsection{Disjoint support}
+Separate a cycle into prescribed disjoint groups on the \'etale chart
+of addition. The Hilbert scheme there is the product of the Hilbert
+schemes of the groups, by the idempotents in the algebra of the
+subscheme. This identification holds on families, including
+nonreduced test schemes. Indeed the cycles of the resulting factors
+give a second lift to the disjoint chart. Since the diagonal of an
+\'etale morphism is open, agreement on geometric points makes the
+two lifts equal. The resulting product over $B$ is smooth
+absolutely on this chart, so \eqref{eq:exterior-base}, applied
+successively, gives its absolute forms as the tensor over $D_B$.
+
+For a subdivision the preimage of this chart decomposes according to
+the matrix of lengths assigned by each source block to the target
+groups. Indeed, after pulling the disjoint chart back to the ordered power
+$Y^n_B$, each assignment of the labels to groups gives an open
+section of an \'etale map over the locus where the groups are
+disjoint. Distinct assignments cannot meet, and the sections exhaust
+the geometric points, hence form an open and closed decomposition.
+Taking invariants within each source block identifies precisely the
+assignments with the same matrix. Each such summand is a retract
+of the source. Within each block use the preceding identification on
+its disjoint pieces. Between the blocks use the derived tensor.
+The exterior product of the subdivision operations in the separate
+groups, with the indicated shuffle, agrees on distinct points with the
+restriction of the total operation. Apply Corollary~\ref{cor:map-bound}
+on this chart after projection to the summand. This proves agreement
+also when some points within a group coincide. In particular, if each
+block is assigned to its own group, the operation on that summand is
+the exterior product identification.
+
+\subsection{The signs in relative degree}
+After \eqref{eq:augmentation} shift exterior degree $r$ by $[r]$.
+The cochain differential on this shift is $(-1)^r d$. For bidegrees
+$(i,r),(j,s)$ before shifting, the map from the tensor of the shifted
+complexes to the shifted tensor has sign $(-1)^{is}$. Indeed raising
+$i$ by one changes this sign by $(-1)^s$, exactly the change between
+the differentials $(-1)^r d$ and $(-1)^{r+s}d$ in the first factor.
+The second factor already has the required sign. The identity
+\[
+ ij+rs+is+ jr\equiv(i-r)(j-s)\pmod 2
+\]
+gives the cochain symmetry after shifting.
+
+For instance the map
+$\cC_{2,1}\star\cC_{2,1}\to\cC_{4,2}$ multiplies the resolution
+factors and traces the absolute forms. Before shifting,
+$\epsilon(v)^2=2\gamma_2(v)$ for the second divided power. In the
+shifted product this term has sign $-1$. Over two disjoint length-two
+groups, each ordering assigned to whole groups identifies its source
+with the summand of exterior degrees $(1,1)$. The two orderings
+together give the graded sum. The summands of degrees $(0,2)$ and
+$(2,0)$ are separate. Over a single point the operation is still
+defined by the trace. Associativity identifies the maps obtained by
+first grouping four singletons as $2+2$ or as $3+1$, without choosing
+an intermediate subscheme at the collision.

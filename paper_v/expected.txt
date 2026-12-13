@@ -1,0 +1,16 @@
+length 1: 1 binary ideals in 1 partitions
+length 2: 3 binary ideals in 2 partitions
+length 3: 7 binary ideals in 3 partitions
+length 4: 19 binary ideals in 5 partitions
+length 5: 43 binary ideals in 7 partitions
+length 6: 115 binary ideals in 11 partitions
+length 7: 259 binary ideals in 15 partitions
+length 8: 659 binary ideals in 22 partitions
+s=1, rank=1, elementary divisors={}
+s=2, rank=2, elementary divisors={}
+s=3, rank=5, elementary divisors={2: 1}
+s=4, rank=10, elementary divisors={2: 2}
+s=5, rank=22, elementary divisors={2: 6, 3: 1}
+s=6, rank=44, elementary divisors={2: 12, 3: 2}
+s=7, rank=93, elementary divisors={2: 28, 3: 8, 4: 1}
+All powers through the first zero agree by exact integral reduction.

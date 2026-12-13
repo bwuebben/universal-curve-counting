@@ -1,0 +1,4 @@
+t = 2 kappa = 3/5 quotient [1, 11/35, 3/5] zero through 10 singular Euler denominators 76
+t = -3/2 kappa = 2/7 quotient [1, 16/7, 2/7] zero through 10 singular Euler denominators 76
+t = 5/3 kappa = -4/7 quotient [1, 41/1141, -4/7] zero through 10 singular Euler denominators 76
+PASS 3 exchanged characters through length ten and all three omission or sign controls.

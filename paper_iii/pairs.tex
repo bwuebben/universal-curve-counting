@@ -1,0 +1,195 @@
+\section{Products of the length-two contributions}\label{sec:pairs}
+
+The two-extension \eqref{eq:two-extension} belongs to a single
+singular contribution. In the source of multiplication in exterior
+degree two we find a nonsplit short exact sequence of torsion
+modules. We first specify the comparison in which they occur.
+
+\subsection{Multiplication after removing exterior degree zero}
+Let $A=\cC_{\bullet,0}$ as in \eqref{eq:weight-one-reduction}.
+Form the pushout of commutative algebras
+\[
+                   D=\mathbf1\otimes_A^{\LL}\cC .
+\]
+Its underlying complex is given by the two-sided bar for convolution.
+Indeed, mapping the bar formed with coproducts of commutative
+algebras into a test algebra gives the cosimplicial diagram computing
+the homotopy pullback of the two mapping spaces over the one for $A$.
+Thus its realization gives the pushout. These coproducts are tensor
+products \cite[Proposition~3.2.4.7]{ha}. Realization is computed on the underlying
+objects by the commutation of symmetric powers with realization
+used in Section~\ref{sec:assembly}. Derived indecomposables take
+this pushout to a pushout by their adjunction. Since those of $A$
+have exterior degree zero, the positive exterior degrees of the
+indecomposables are unchanged.
+
+Now $D_{\bullet,0}=\mathbf1$. In the positive-length part every
+factor has positive exterior degree. Applying the filtration
+\eqref{eq:assembly} in the first two degrees gives
+\begin{equation}\label{eq:pair-comparison}
+ D_{\bullet,1}\simeq Q_{\bullet,1},\qquad
+ \Sym_\star^2 Q_{\bullet,1}\xrightarrow{\ \mu\ } D_{\bullet,2}
+                  \longrightarrow Q_{\bullet,2}
+\end{equation}
+with the last three terms a cofibre sequence. Here $\mu$ is actual
+multiplication in $D$. In length four its source is
+\[
+       (Q_{1,1}\star Q_{3,1})\oplus\Sym_\star^2 Q_{2,1}.
+\]
+Over disjoint groups of lengths two and two the first summand and
+the cofibre vanish by \eqref{eq:sing-support}. A triple cannot be
+contained in such a cycle. Thus the pair product is an equivalence
+there. The same diagram at a merger is defined by derived base
+change, without lifting a quotient term to the original algebra.
+
+For comparison with the index, let $b(q)=\sum_{n\geq1}q^n\chi(Q_{n,1})$
+on a proper curve, allowing equivariant characters. The source in
+\eqref{eq:pair-comparison} has series $(b^2+\psi^2 b)/2$. Indeed the
+two terms are the traces of the identity and the graded transposition.
+Consequently for a series $F$ of Hilbert indices divided by its
+exterior-degree-zero part,
+\[
+ [\kappa^2]\operatorname{PLog}F
+   =[\kappa^2]\log F-\tfrac12\psi^2\bigl([\kappa]\log F\bigr).
+\]
+Here $\psi^2 q=q^2$. Subtracting the formula for a smooth reference
+gives the same rule for the quotient. The operation must be applied
+to the characters before evaluating at an involution.
+
+\subsection{The first moment of a product}
+Work in the affine model of Proposition~\ref{prop:collision} with
+$m\geq2$. Write
+$B=\CC[s]$. The involution sends $y$ to $-y$ and fixes $x,s$.
+Let $e$ denote its sign representation. On the symmetric power
+in length $2j$ use the function $a$ equal to half the sum of all
+horizontal coordinates. On $j$ diagonal pairs it is
+$x_1+\cdots+x_j$. Denote the derived image of $\Sym^j_\star Q_{2,1}$
+under the map to $\operatorname{Spec} B[a]$ by $P_j$. This map
+is affine and finite on the support in question. The complex is a
+summand of the image of the $j$th graded piece of
+\eqref{eq:assembly} in bidegree $(2j,j)$.
+
+Put
+\[
+  R=\CC[x,y]/(x^{m-1}y),\qquad s=x^m+3y^2 .
+\]
+For one pair, after projection to $s,x$, the first exterior
+contribution is
+\begin{equation}\label{eq:pair-matrix}
+     [eR\xrightarrow{-2y^3}R]\qquad(-1,0).
+\end{equation}
+Indeed the dualizing twist is trivial in length two. To compute the
+Koszul complex on the ambient plane, first resolve the two partials,
+which form a regular sequence, and then impose $f$. The resulting
+critical algebra is $R$ and $f=-2y^3$ there. This order of resolution
+uses the projection to $s,x$, which forgets the action of the curve
+algebra. It gives the required image with its involution.
+
+The algebra $R$ is finite free over $B$. Modulo $s$ a basis is
+given by the monomials in the proof of Proposition~\ref{prop:collision}.
+The positive grading with $x,y,s$ of degrees $2,m,2m$ lifts them
+to a generating set by induction on degree. Neither associated
+prime $(x),(y)$ of $R$ contains a nonzero polynomial in $s$, proving
+torsion freeness. The differential in \eqref{eq:pair-matrix} is
+$s\partial$, where $\partial$ is multiplication by $-2y/3$.
+The kernel $U=e(x^{m-1})$ and cokernel $\CC[x]$ of $\partial$ are
+free of rank $m$ over $B$. For $s\partial$ the kernel is unchanged.
+The cokernel $T=R/(y^3)$ maps onto $\CC[x]$ with kernel
+\begin{equation}\label{eq:pair-torsion}
+      V=(\CC[x]/x^{m-1})y\oplus(\CC[x]/x^{m-1})y^2 ,
+                 \qquad sV=0 .
+\end{equation}
+
+\begin{proposition}\label{prop:pair-moment}
+Set $W=e(R/sR)$ and $U_0=U/sU$. For all $j\geq1$ there is an
+isomorphism of modules with involution and $a$-action
+\begin{equation}\label{eq:pairs-all}
+  \operatorname{tors}_s H^{1-j}(P_j)
+                \simeq \Lambda^j_{\CC} W/\Lambda^j_{\CC} U_0 .
+\end{equation}
+The left side is killed by $s$ and $a$ on the right acts by the
+sum of the $x$ actions. For $j=2$ there is a nonsplit exact sequence
+of $\CC[a]$-modules
+\begin{equation}\label{eq:pair-sequence}
+ 0\longrightarrow U_0\otimes_{\CC} V\longrightarrow
+    \operatorname{tors}_s H^{-1}(P_2)\longrightarrow
+                \Lambda^2 V\longrightarrow0 .
+\end{equation}
+The nilpotency index of $a$ on the middle term is $3m-3$.
+\end{proposition}
+
+\begin{proof}
+The affine projection commutes with products over $B$ when the
+horizontal coordinates are added. Since the terms in
+\eqref{eq:pair-matrix} are free over $B$, take the ordinary graded
+symmetric power over $B$. Its differential is $s\partial_j$ where
+$\partial_j$ is the differential induced by $\partial$. The complex
+with differential $\partial_j$ has free cohomology over $B$, by
+K\"unneth and averaging. The bottom term is $\Lambda^j(eR)$ and
+the kernel there is $\Lambda^j U$, with the exterior power forced
+by the cochain sign. Thus in degree $1-j$ the torsion for
+$s\partial_j$ is the first term of the exact sequence
+\[
+ 0\to\operatorname{im}\partial_j^{-j}/s\operatorname{im}\partial_j^{-j}
+      \to H^{1-j}(P_j)\to H^{1-j}(\partial_j)\to0 ,
+\]
+where the last term is free over $B$.
+The bottom differential identifies this with \eqref{eq:pairs-all},
+since $eR/U$ is free over $B$. All maps commute with the moment
+action. This calculation retains the involution and forgets the
+auxiliary positive grading.
+
+For $j=2$ the filtration of $\Lambda^2 W$ for $U_0\subset W$ gives
+\eqref{eq:pair-sequence} immediately. Indeed $\partial$ identifies
+$W/U_0$ with $yR/syR=V$, since $sy=3y^3$. This sequence is also the
+torsion part of the invariant K\"unneth sequence. In degree $-1$
+the tensor terms give $U\otimes_B T$ after exchanging the factors.
+The first Tor of $T$ with itself is $V\otimes_{\CC}V$ via the
+parameter $s$. Its flip is minus the ordinary exchange, as the Tor
+cycle for two copies of $B/(s)$ is the difference of the two
+degree $-1$ generators resolving $s$. The invariant quotient is
+therefore $\Lambda^2 V$. More explicitly the wedge of a kernel
+element with a lift of a class in $V$ maps under $\partial_2$ to
+the cross term with that class, up to the sign of the chosen order.
+This identifies the submodule $U_0\otimes_{\CC} V$ and proves the
+description including surjectivity on torsion.
+
+Write $L_b=\CC[x]/x^b$ and record the involution in a subscript.
+Reduction modulo $s$ gives
+\[
+ W=(L_{2m-1})_-\oplus(L_{m-1})_+,\qquad
+ U_0=x^{m-1}(L_{2m-1})_- .
+\]
+The odd part of \eqref{eq:pairs-all} for $j=2$ is exactly
+$L_{2m-1}\otimes_{\CC}L_{m-1}$ with $a=x_1+x_2$. Its last nonzero
+power on $1\otimes1$ is $a^{3m-4}$, with coefficient
+$\binom{3m-4}{m-2}$.
+
+For the even part, and more generally for any $j$, take $p$ entries
+from the first summand and $q$ from the second, $p+q=j$, within
+their dimensions. The nilpotency index on this sector is
+\[
+  1+p(2m-1-p)+q(m-1-q)
+       -\begin{cases}\max(0,m+1-p)&q=0,\\0&q>0.\end{cases}
+\]
+In fact write each wedge with strictly increasing exponents.
+Applying $a$ raises one exponent by one, with coefficient one, or
+gives zero at a repetition or boundary. Any allowed final tuple is
+reached from the minimum by raising the largest entry first, then
+the next largest, and so on. All paths have the same sign. Thus
+the largest total degree minus the smallest gives the last nonzero
+power. When $q=0$ the smallest exponent must stay at most $m-2$ to
+survive the quotient by $\Lambda^j U_0$. This gives the indicated
+loss. In particular the even sector for $j=2$ has index $3m-4$.
+
+In \eqref{eq:pair-sequence} the left term is killed by $a^{2m-2}$
+and the right term by $a^{2m-3}$, by their block lengths. The middle
+term has index $3m-3$, so the sequence cannot split.
+\end{proof}
+
+For two merging nodes the odd and even parts of the torsion have
+single blocks of lengths three and two. Thus even after retaining
+just one function of the positions the cohomology of the product
+detects an extension. The calculation concerns the source of
+$\mu$ in \eqref{eq:pair-comparison}. Determining how much of this
+torsion survives its image requires a further calculation.

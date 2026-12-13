@@ -1,0 +1,141 @@
+\section{Length, exterior degree and the finite rectangle}\label{sec:rectangle}
+
+We use a symmetry of Rains and Warnaar to compute the first exterior
+degree in every length. Their identity concerns a finite rectangle.
+Its two sides specialize to the two orders of reading the coefficients
+of the plane series. Theorem~\ref{thm:plane-character} lets us read
+the resulting equality on the marked singular scheme.
+
+\begin{proposition}\label{prop:transpose}
+For $n,r\geq1$ one has
+\begin{equation}\label{eq:transpose}
+             c^n U_{n,r}=c^r U_{r,n}.
+\end{equation}
+In particular for every $n\geq1$,
+\begin{equation}\label{eq:edge}
+          U_{n,0}=0,\qquad U_{n,1}=(c/e)^{2-n}.
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+Use variables $X,Y$ and write $u=Y/c$. Introduce a second independent
+character $h$. Consider
+\begin{equation}\label{eq:rectangle}
+ \operatorname{Exp}\left(\frac{Y(1-e)(1-h)}{m}\right)
+ \sum_\lambda X^{|\lambda|}
+  \frac{\lambda_{-1}(eV_\lambda^\vee)\lambda_{-1}(hV_\lambda)}
+       {\lambda_{-u}(eV_\lambda^\vee)\lambda_{-Y}(hV_\lambda)}
+  \frac{\lambda_{-u}(T_\lambda)}{\lambda_{-1}(T_\lambda)} .
+\end{equation}
+In each bidegree this is a polynomial in $e,h$ over $\QQ(a,b)$.
+For positive integers $M,N$ set
+\[
+  Q=b,\qquad t=a^{-1},\qquad e=b^M,\qquad h=a^{-N},\qquad T=Xu .
+\]
+Then \eqref{eq:rectangle} equals the function
+$f_{N,M}(u,T;Q,t)$ of \cite[(3.1), Prop.~3.3]{rw}. We give the
+conversion, as all the twists in \eqref{eq:transpose} depend on it.
+
+The exponential becomes
+$\prod_{i=1}^N\prod_{j=1}^M(1-u Q^j t^{i-1})$, by the geometric
+series identity in its exponent. For a box with monomial $v=b^ia^j$
+the two factors for the boundary of the rectangle are
+\[
+ \frac{1-hv}{1-uchv},\qquad \frac{1-e/v}{1-ue/v}.
+\]
+Thus partitions of width greater than $M$ or height greater than $N$
+vanish. For the two cotangent weights $z,w$ in \eqref{eq:plane-hooks},
+in that order, the remaining hook ratio in their formula is
+\[
+ \frac{(1-uz)(1-u^{-1}w^{-1})}{(1-z)(1-w^{-1})}
+     =u^{-1}\frac{(1-uz)(1-uw)}{(1-z)(1-w)} .
+\]
+The extra factor $u^{-1}$ changes $T$ to $X$ in each box.
+
+The involution $u\mapsto tT/(uQ)$ at fixed $T$ in
+\cite[Lem.~3.1, (3.2b)]{rw} now exchanges $X$ and $Y$. The grid
+$(b^M,a^{-N})$ is Zariski dense over $\QQ(a,b)$ by interpolation in
+each variable. Hence \eqref{eq:rectangle} is symmetric for arbitrary
+$e,h$. Setting $h=0$ gives the symmetry of
+\begin{equation}\label{eq:one-rectangle}
+      \operatorname{Exp}\left(\frac{Y(1-e)}{m}\right) Z(X,Y/c).
+\end{equation}
+At $Y=0$ this determines $Z(X,0)$ by the value at $X=0$, giving
+$U_{n,0}=0$. Apply the plethystic logarithm. The mixed smooth term
+in \eqref{eq:universal-character} becomes $-XY(1-e)/e$ after
+multiplication by $m$. It is itself symmetric. Comparing mixed
+coefficients gives \eqref{eq:transpose}. Finally the one-box
+contribution gives
+\[
+ J_e\sum_{r\geq0}\kappa^r U_{1,r}
+  =(1-e)\left(\frac{(1-\kappa a)(1-\kappa b)}{1-\kappa e}
+                  -1+\kappa c/e\right)
+  =J_e\,\frac{\kappa c/e}{1-\kappa e}.
+\]
+Transposition gives the stated formula for $U_{n,1}$.
+\end{proof}
+
+\subsection{Proper support for the finite rectangle}
+Keeping both equations gives a geometric proof of
+Conjecture~3.4 of Rains and Warnaar \cite{rw}. The two simultaneous
+conditions force proper support, which removes the localization
+denominators.
+
+\begin{proposition}\label{prop:polynomial}
+For all positive $N,M$,
+\[
+                 f_{N,M}(u,T;Q,t)\in\ZZ[Q,t,u,u^{-1},T].
+\]
+\end{proposition}
+
+\begin{proof}
+Use the same specialization as in the proof of
+Proposition~\ref{prop:transpose}. The coefficient of $(T/u)^d$
+in the sum in \eqref{eq:rectangle} is the localized Euler
+characteristic on $S^{[d]}$ of
+\[
+ \lambda_{-1}(e\mathcal V^\vee)\lambda_{-1}(h\mathcal V)
+ \frac{\lambda_{-u}(\Omega^1_{S^{[d]}})}
+      {\lambda_{-u}(e\mathcal V^\vee)\lambda_{-uc}(h\mathcal V)}.
+\]
+Expand at $u=0$. Since
+\[
+ \lambda_{-1}(h\mathcal V)=(-h)^d\det(\mathcal V)
+                  \lambda_{-1}(h^{-1}\mathcal V^\vee),
+\]
+the two Euler factors, up to an invertible twist and a sign, come
+from the Koszul complexes of $y^M$ and $x^N$ in the tautological
+bundles $e^{-1}\mathcal V$ and $h\mathcal V$. Their tensor product
+has cohomology supported on
+\[
+        \Hilb^d\bigl(\operatorname{Spec}\CC[x,y]/(x^N,y^M)\bigr).
+\]
+This scheme is projective. In the Grassmannian of quotients of the
+finite algebra the condition that the kernel is stable under $x$
+and $y$ is closed. No regularity of the two sections is required.
+
+Each coefficient of the remaining quotient is a virtual bundle.
+Consequently its product with the Koszul factors has an ordinary
+equivariant Euler characteristic in $\ZZ[a^{\pm1},b^{\pm1}]$.
+For comparison with localization, homogenize the two powers on
+$\mathbb P^2$ with third coordinate of weight one. They are invariant
+sections of $e^{-1}\OO(M)$ and $h\OO(N)$ with common zero scheme
+inside the given affine chart.
+Take the tautological bundles of the two linearized line bundles,
+and extend the determinant and the other factors by the ordinary
+tautological algebra and cotangent bundle on the projective Hilbert
+scheme. The Koszul tensor is exact off the same support, so all fixed
+points outside the affine chart give zero.
+
+After multiplication by the prefactor each coefficient of $T^d u^k$
+is therefore a Laurent polynomial in $Q,t$ with integral coefficients.
+The finite sum in \cite[(3.1)]{rw} gives $0\leq d\leq NM$ and
+$-d\leq k\leq NM-d$. Finally the box formula of
+\cite[Prop.~3.3]{rw} is regular at $Q=t=0$ over $\QQ(u)$. The hook
+denominators involve $z,w^{-1}$, both monomials of positive total
+degree. The two other denominator monomials, apart from $u$, are
+$Q^{i+1}t^{N-j-1}$ and $Q^{M-i}t^j$ for a box inside the rectangle.
+All exponents are nonnegative and one in each pair is positive.
+A finite Laurent polynomial regular there has no negative powers
+of either variable. This proves the assertion.
+\end{proof}

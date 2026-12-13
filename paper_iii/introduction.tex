@@ -1,0 +1,229 @@
+\section{Introduction}\label{sec:intro}
+
+Let $p$ be a singular point of a reduced projective plane curve $Y$.
+The subschemes of length two supported at $p$ form a projective line.
+At a node only two of its points represent directions along the
+branches. To understand what a singularity contributes to the
+Hilbert scheme one must also account for the remaining directions
+and for the way in which they occur as points of the curve come
+together.
+
+There are two distinct extension problems even for the contribution
+of one-forms. One concerns the way in which the cohomology sheaves
+of this contribution fit together. The other concerns the way in
+which the contribution itself enters the Hilbert scheme. We will
+show that at a node the first extension splits in every length
+at least two, while the second never splits. For an arbitrary
+isolated plane curve singularity, the first extension detects
+quasihomogeneity.
+
+\subsection{Multiplication on the symmetric powers}
+Let $Y\to T$ be a flat proper family of geometrically reduced
+locally planar curves over a smooth quasi-projective complex
+variety. Write
+\[
+       \nu_n\colon H_n=Y^{[n]}_T\longrightarrow X_n=Y^{(n)}_T
+\]
+for the map from the Hilbert scheme of $n$ points to the relative
+symmetric power. The objects of interest are
+\begin{equation}\label{eq:hilbert-complex}
+ \cC_{n,r}=\RR\nu_{n*}(\LL\Lambda^r L_{H_n/T})[r],
+                      \qquad n,r\geq0 .
+\end{equation}
+Here $L$ is the cotangent complex, and the shift incorporates
+the sign of exterior degree. On a smooth curve these are the
+ordinary differential forms on the symmetric powers placed in
+degrees $-r$. A singular curve can have nonzero terms of arbitrarily
+high exterior degree.
+
+Addition of cycles defines convolution
+$F\star G=\RR{\rm add}_*(F\boxtimes_T^{\LL}G)$. Over the locus of
+distinct points a product
+\[
+       \cC_{i,r}\star\cC_{j,s}\longrightarrow\cC_{i+j,r+s}
+\]
+has a natural definition. Distribute the points into two ordered
+groups of the prescribed sizes, take the wedge product and sum
+over the distributions. Over a multiple point the two subschemes
+need no longer have a union of the right length. Even an extension
+of the binary map would leave the coherences of all iterated
+products to be determined.
+
+Theorem~\ref{thm:transfer} constructs a unital commutative algebra
+with these products and with the usual factorization for disjoint
+support. It is intrinsic to the family and commutes with derived
+base change between the indicated bases. The key is to do the
+extension on absolute differential forms on the Hilbert schemes
+of a sufficiently large simultaneous deformation. A strict
+dimension estimate makes the spaces of operations discrete and
+gives injectivity of restriction to distinct points. Traces on
+resolutions of correspondences supply the maps. Passing to
+relative forms and then specializing retains the algebra structure.
+The injectivity assertion is used on the auxiliary family, before
+specialization.
+
+\subsection{Derived indecomposables}
+Write $I$ for the positive-length part of this algebra.
+Its \emph{derived indecomposables} $Q$ are the derived quotient
+by products, computed by a simplicial resolution by free
+commutative algebras. For example
+\[
+             Q_2=\operatorname{cofib}
+                (\Sym_\star^2\cC_1\longrightarrow\cC_2),
+\]
+where a single subscript retains all exterior degrees. In length
+three the resolution also records the relations between ways of
+multiplying three length-one factors. In length one the derived
+indecomposables include the smooth
+contribution. To isolate the singular part write
+$\omega=\omega_{Y/T}$ and set
+\[
+ \cP_1=\operatorname{fib}\bigl(\cC_1\longrightarrow
+                       \OO_Y\oplus\omega[1]\bigr),
+ \qquad \cP_n=Q_n\quad(n\ge2).
+\]
+The comparison in degree one is the fundamental class
+$L_{Y/T}\to\omega$, with the shift in~\eqref{eq:hilbert-complex}.
+
+Let $\Sigma$ be the relative singular scheme and
+$\delta_n\colon Y\to X_n$ the small diagonal. Theorem~\ref{thm:assembly}
+gives a multiplicative filtration with
+\[
+   \operatorname{gr}^h I\simeq\Sym_\star^h Q,\qquad
+   \operatorname{Supp}\cP_{n,r}\subseteq\delta_n(\Sigma).
+\]
+Only $1\le h\le n$ occurs in length $n$. The support inclusion
+allows infinitesimal thickenings. In the coherent Grothendieck
+groups of the symmetric powers the filtration gives the integral
+identity
+\[
+ [\cC]=[\Sym_\star(\OO_Y\oplus\omega[1])]
+                      \star[\Sym_\star(\cP)] .
+\]
+At the level of complexes, the filtration also specifies how the
+graded terms are attached.
+
+\subsection{Two splitting questions}
+In exterior degree one the singular part has a uniform description.
+Put
+\[
+ \cJ=\operatorname{cofib}(L_{Y/T}\longrightarrow\omega)
+                            \otimes\omega^{-1}.
+\]
+In local surface coordinates for $Y=(f=0)$ this is the Koszul
+complex of $f_x,f_y$ on $Y$. Theorem~\ref{thm:first-degree} gives
+\[
+      \cP_{n,1}\simeq
+       \delta_{n*}(\cJ\otimes\omega^{2-n})\qquad(n\ge1).
+\]
+On a fixed singular germ the two nonzero cohomology modules,
+up to the line twist, are the Tjurina algebra and the annihilator
+of $f$ in the Milnor algebra. Their lengths agree. The resulting
+class at a complex point without a group action vanishes, whatever
+the extension between the modules.
+
+The extension is taken over the symmetric power. Its vanishing
+can therefore depend on $n$, even though the two modules come
+from the same curve. Theorem~\ref{thm:threshold} gives an ideal
+quotient test for its vanishing and shows that eventual splitting
+at $np$ is equivalent to quasihomogeneity at $p$. In the family
+\[
+                       y(y^2+x^m-s)=0,\qquad m\ge2,
+\]
+$m$ nodes coalesce at the origin. The extension on the central
+fibre first splits at length four for $m=2$ and at length five
+for all $m\ge3$. The relative complex remains nonsplit there in
+every length at least two (Proposition~\ref{prop:collision}).
+
+On the other hand, if any fibre is singular, the quotient
+$Q_{n,1}$ is never a retract of $\cC_{n,1}$ for $n\ge2$
+(Theorem~\ref{thm:no-section}). This holds even as a statement
+about the underlying objects. On a singular fibre $Q_{n,1}$
+has nonzero cohomology in degree $-1$ supported at the multiple
+point, whereas in that degree $\cC_{n,1}$ has no section
+supported there. Section~\ref{sec:pairs} shows what additional
+extensions occur in a graded term formed from two length-two
+factors.
+
+\subsection{Classes on the singular scheme}
+For projective families we compute the classes of all $\cP_{n,r}$
+by d\'evissage on $\Sigma$, allowing the group actions of
+Section~\ref{sec:incidence}. If $i\colon\Sigma\hookrightarrow Y$,
+write $V$ and $E$ for the cohomology bundles of $\LL i^*L_{Y/T}$
+in degrees zero and $-1$. Theorem~\ref{thm:incidence} gives a universal Laurent
+polynomial in their characters times the class of $\cJ$
+with support. In particular, for $n,r\ge1$,
+\[
+       (\det V)^n[\cP_{n,r}]_\Sigma
+                      =(\det V)^r[\cP_{r,n}]_\Sigma .
+\]
+The two complexes here live on different symmetric powers.
+For a possibly nonreduced Cartier divisor in a prescribed smooth
+surface the same formula holds, with the algebra constructed using
+the presentation (Theorem~\ref{thm:cartier}).
+
+The calculation starts with a node and the universal plane
+equation in Sections~\ref{sec:node} and~\ref{sec:plane}.
+A rectangle identity of Rains and Warnaar \cite[\S3]{rw}
+interchanges the two gradings. Imposing both boundary equations
+on the plane Hilbert scheme gives a complex with proper support.
+This yields a geometric proof of their polynomiality conjecture
+for the finite rectangle (Proposition~\ref{prop:polynomial}).
+We use the one-dimensional
+character in exterior degree one, together with the vanishing
+and purity arguments of Sections~\ref{sec:one-forms}
+and~\ref{sec:first-degree}, to identify the complex.
+For the global class calculation it is essential to retain the
+marked singular point throughout the deformation. The result
+detects interchange of branches at a node
+(Theorem~\ref{thm:unlabelled}). The last section describes the
+ordinary logarithm with rational coefficients and explains the
+obstruction to its diagonal support for actions permuting points.
+
+\subsection{Relation to earlier work}
+Okounkov \cite[\S5.3, Lemma~5.3.4]{ok} treats factorization for
+classes on symmetric powers and explicitly considers differentials
+pushed from Hilbert schemes. Rennemo \cite[Propositions~5.4, 6.10 and 7.1]{ren}
+constructs a complex on ordered powers which is acyclic off the
+small diagonal, after replacing a factorizable system by a strict
+one. Thimm \cite[Theorem~3.22 and Lemma~3.52]{thimm} gives a
+factorization theorem in equivariant $K$-theory for orbifolds,
+also using complexes with small-diagonal support. The additional input here is a multiplication on the
+direct images across the collision loci. Its derived
+indecomposables give a particular filtration with extension maps
+whose splitting we can test. No choice of an expression for the
+index as a product is needed to define these maps.
+
+Filtrations with these graded terms occur in operadic
+Koszul duality. For the arity filtration in spectra see
+Kuhn and Pereira \cite[Theorem~3.4]{kp}. For the cofiltration
+in a pro-nilpotent category and its use in factorization see
+Ho \cite[Corollary~3.3.6 and Remark~3.3.7]{ho21},
+\cite[\S2.4]{ho}. Here a finite bar
+calculation in each length allows us to follow coherent support
+and base change throughout the filtration.
+
+The Macdonald formula of Maulik and Yun \cite{myun} and the
+support theorem of Migliorini, Shende and Viviani \cite{msv}
+relate the cohomology of Hilbert schemes of planar curves to
+compactified Jacobians. The
+normalization formula for the Hilbert zeta function of nodal
+curves over finite fields in \cite[Proposition~3.12]{msv}
+already records the permutation of the branches. Our correction
+in Section~\ref{sec:branches} keeps both the sign line and the
+character of the smoothing parameter.
+
+For the cotangent complex on a Hilbert scheme of points on a
+planar curve, Ran \cite[Theorem~9]{ran15} gives a description
+by a transform along the universal subscheme for a fixed curve
+and for families with smooth total space and base. Here we study
+the direct image on the symmetric power and remove the products
+there. For a smooth surface Fu \cite[Proposition~5.6]{fu} gives
+a decomposition of the coherent direct images of differential
+forms into shifts of finite direct images from products of
+symmetric powers. The failure of a splitting in
+Theorem~\ref{thm:no-section} concerns the particular filtration
+by products on a singular curve. Another characterization of
+quasihomogeneity, for integral projective locally planar curves,
+uses degeneration at $E_2$ of the Hodge-completed derived
+Hodge-to-de Rham spectral sequence \cite[Theorem~1.6]{hw}.

@@ -1,0 +1,201 @@
+\section{Descent to the curve}\label{sec:descent}
+
+\subsection{Change of auxiliary family}
+Suppose $B'\to B$ is a morphism between smooth bases and the two
+families related by pullback both satisfy \eqref{eq:chart-smooth}
+and \eqref{eq:inc-bound}. The morphism of bases need not be flat.
+For each of the Hilbert and symmetric spaces, formation of the space
+commutes with this base change. In the symmetric case this follows
+by finite averaging locally on the quotient. Moreover for a source
+$W=H_n$ or $H_\lambda$ over $X_n$, writing primes for base change,
+\begin{equation}\label{eq:independence}
+ \OO_W\otimes^{\LL}_{\OO_{X_n}}\OO_{X'_n}
+ \simeq\OO_W\otimes^{\LL}_{\OO_B}\OO_{B'}\simeq\OO_{W'} .
+\end{equation}
+The first equality uses flatness of $X_n$ over $B$ and the second
+flatness of $W$ over $B$. The same holds for products of the symmetric
+powers. Thus Tor-independent base change applies to the pushforwards
+and to the sources of the product maps \cite[Tag 08IR]{stacks}.
+
+Apply \eqref{eq:exterior-base} to the Hilbert schemes and use the
+projection formula on each term of the bar resolution. It follows
+that extension of scalars from $D_B$ to $D_{B'}$ transports
+$\mathcal A_n$ to $\mathcal A'_n$ and commutes with convolution.
+The transported operations agree over distinct points with the sums
+over subdivisions. Corollary~\ref{cor:map-bound} on $B'$ therefore
+identifies them with the absolute operations constructed over $B'$.
+These identifications are coherent for composites. The base change
+equivalences compose by the tensor product description
+\eqref{eq:independence}, and the comparison of the operations takes
+place in the discrete mapping spaces on the last chart.
+
+Now augment along $D_B\to\OO_B$ and make the shifts of
+Section~\ref{sec:transfer}. Equation \eqref{eq:augmentation} and the
+projection formula give exactly $\cC_{n,r}(Y/B)$. The square of
+augmentations over $B'\to B$ commutes, so the relative operations
+also agree. For an arbitrary specialization $T\to B$ we may pull
+back this relative algebra. Indeed \eqref{eq:independence} continues
+to apply, and the relative cotangent complexes pull back by Tor
+independence \cite[Tag 08QQ]{stacks}. Derived exterior powers of a
+perfect complex commute with derived pullback. We obtain the relative
+complexes $\cC_{n,r}$ of the specialized family, with the disjoint
+factorization proved above. This last step uses no uniqueness theorem
+for maps on the specialized family.
+
+\subsection{A smooth atlas}
+\begin{proof}[Proof of Theorem~\ref{thm:transfer}]
+Let $\mathcal M$ be the open substack of the stack of proper curves
+over $\CC$ consisting of geometrically reduced locally planar fibres
+of pure dimension one. These are local complete intersections with
+finite singular locus. Conversely the embedding-dimension bound is
+open on the family, by the cotangent fibre criterion, and properness
+allows us to impose it on the entire fibre. Together with openness
+of geometric reducedness and the pure dimension condition this gives
+the asserted open in the smooth stack of local complete intersection
+curves with finite singular locus \cite[Tag 0DZX]{stacks}.
+Take a smooth atlas by schemes $U\to\mathcal M$, refining \'etale
+locally to have projective families \cite[Tag 0E6F]{stacks}.
+
+Every atlas family satisfies \eqref{eq:jets} in all lengths. Indeed,
+for a geometric fibre $Y_s$ the local-to-global sequence gives a
+surjection
+\[
+ \Ext^1(L_{Y_s},\OO_{Y_s})\longrightarrow
+ H^0\bigl(Y_s,\mathcal{E}\!xt^1(L_{Y_s},\OO_{Y_s})\bigr)
+\]
+since $H^2(Y_s,\mathcal T_{Y_s})=0$.
+Here $\mathcal T_{Y_s}$ in the obstruction term denotes the degree-zero
+tangent sheaf. The target is a direct sum over the singularities.
+The local hypersurface presentation identifies its summands with
+$R_P/(f_P,\partial_x f_P,\partial_y f_P)$. Smoothness over
+$\mathcal M$ lifts every first-order deformation to the chart.
+This proves simultaneous surjectivity before the further quotients
+in \eqref{eq:jets}. It applies also on smooth scheme charts for all
+the iterated intersections of the atlas.
+
+Write $U_\bullet$ for the nerve of the atlas. By
+Lemma~\ref{lem:jets} the absolute comparison of the preceding
+subsection applies to all its arrows, including the degeneracies.
+Isomorphisms between the pulled back curve families respect the
+absolute operations by their characterization over distinct points.
+The augmented algebras consequently form a compatible diagram on
+$U_\bullet$.
+
+For the given family pull this diagram back to
+$T\times_{\mathcal M}U_\bullet$. The maps to $U_\bullet$ may again
+be nonflat. Use \eqref{eq:independence} to identify the underlying
+complexes and products, and pull back the comparison homotopies
+already obtained on the universal diagram. Quasi-coherent complexes
+with their mapping spaces satisfy smooth descent
+\cite[Theorem~6.1 and Corollary~6.13]{dagvii}. Indeed, after
+passage to affine charts a smooth cover of an affine admits
+a faithfully flat refinement by a finite disjoint union of
+affines. Apply flat descent for modules and the symmetric
+monoidal identification for ordinary rings
+\cite[Theorem~7.1.2.13]{ha}. The operations therefore descend. More explicitly, at finite length and exterior bounds their
+sources are constructed by derived tensor and finite pushforward,
+which commute with smooth restriction. The mapping spaces from those
+sources to the corresponding target complexes are sheaves of spaces.
+Descent applies to the maps and to the simplices for all the algebra
+identities. This gives the asserted algebra on $T$.
+
+A common refinement compares any two atlases. The construction
+commutes with pullback of $T$ by the same universal diagram and
+\eqref{eq:independence}. Increasing the cutoffs preserves every
+previous multiplication since the absolute construction has the
+specified normalization in each length. Bounded coherence in each
+bidegree follows from the local complete intersection assertion in
+Lemma~\ref{lem:jets} and properness of the cycle maps. This proves the
+theorem.
+\end{proof}
+
+\subsection{Comparison with plane equations}\label{sec:plane-charts}
+
+For later calculations we need to use a chosen local equation while
+retaining the preceding multiplication. We spell out the comparison.
+
+\begin{proposition}\label{prop:plane-change}
+Over a smooth base let a relative Cartier curve be given in a smooth
+quasi-projective relative surface. At any finite support, one may add
+independent parameters to the equation until \eqref{eq:jets} holds
+through a given length, construct the absolute operations, augment,
+and put the parameters equal to zero. These operations agree under
+enlargement of the system of parameters, under restriction of charts
+and under changes of coordinates and equation frame. For a proper
+family as in Theorem~\ref{thm:transfer} they identify, \'etale locally
+at each finite support, with the intrinsic operations of that theorem.
+\end{proposition}
+
+\begin{proof}
+Near the finite support work on an affine chart over an affine base,
+taking disjoint \'etale charts if necessary. Choose finitely many
+generators for the equation line bundle and multiply them by monomials
+in affine algebra generators up to a fixed degree. The resulting
+sections can be chosen to span every quotient needed in
+\eqref{eq:jets}. Indeed the sum of the lengths of the ambient jet
+algebras is bounded by $\sum_P m_P(m_P+1)/2\leq N(N+1)/2$.
+In an algebra quotient of that length the filtration by the degrees
+of monomials must grow strictly until it exhausts the quotient, since
+equality at two consecutive steps makes the space stable under all
+generators. Adding these sections with independent scalar parameters
+therefore suffices. Restrict the family near the supports to the
+relative Cartier locus. The ambient charts need only be defined over
+the support open under consideration. The cycle maps remain proper
+over this open.
+
+Index by the finite-dimensional subspaces spanned by the chosen
+sections. Passing from a list to its span is a linear surjection of
+parameter spaces, so the base change already proved compares their
+constructions. Inclusion of a subspace in a larger one amounts to
+putting the additional parameters equal to zero. The poset of
+admissible subspaces is filtered by sums. Under restriction take the
+image subspace, comparing once again by a linear surjection. If a
+new chart requires more parameters, add a spanning subspace there.
+The coherent comparisons obtained before specialization thus give
+compatible maps on every overlap. A change of equation frame
+represents the same sections in another trivialization. Pullback to an
+\'etale chart injective on the support is compatible by the Hilbert
+and symmetric charts used in Section~\ref{sec:charts} and uniqueness of
+the absolute operations there.
+
+To compare two embeddings of the same curve near a point, take a
+common \'etale neighbourhood along the curve. Here is its local
+construction. Lift two relative parameters of the second smooth
+surface to functions on the first. At a singular point they have
+independent relative differentials, since the cotangent space of the
+fibre curve already has dimension two. At a smooth point adjust one
+lift by a multiple of the equation to obtain independence in the
+normal direction. The resulting map to the coordinate plane is \'etale
+near the chosen point. Pull back the \'etale coordinate chart of the
+second surface and retain the prescribed lift on the curve. The
+inverse image of the curve in either surface is the given curve after
+shrinking. Indeed the prescribed section of the \'etale pullback
+over the curve is open and closed there. The two Cartier equations on
+this neighbourhood thus differ by a unit in local frames. The preceding
+enlargement argument compares the two lists on this common chart.
+
+Finally choose an \'etale-local section of the smooth cover of
+the given base used in the proof of Theorem~\ref{thm:transfer}.
+This gives a lift of the family to the universal atlas. On the universal atlas choose
+local presentations and enlarge their equations by the spanning
+sections above. The empty list was already admissible on the atlas.
+After change of base to the cover of the given family, leave the new
+parameters free at first. The chosen monomials still span the required
+jets, so the absolute comparison applies between the two enlarged
+charts. Putting the additional parameters equal to zero and using the
+common neighbourhood identifies the local operations with the pullback
+of the intrinsic algebra. For a single operation equality as a
+morphism in the derived category can also be tested by this faithfully
+flat comparison on affine support charts. The source is pseudo-coherent
+and the target bounded. A resolution of the source by finite free
+modules in each degree shows that the group of maps commutes with
+flat base change on affines. The coherent global comparison on proper
+families uses the universal nerve above.
+\end{proof}
+
+The proof constructs compatible operations for a fixed ambient pair
+even when the curve is not proper. The intrinsic assertion of
+Theorem~\ref{thm:transfer} uses properness to take the universal atlas.
+For an action of an algebraic group the same descent on its action
+groupoid gives the equivariant construction, since the comparisons
+are functorial for isomorphisms and smooth pullback.

@@ -1,0 +1,158 @@
+\section{Higher images of one-forms}\label{sec:one-forms}
+
+The character in \eqref{eq:edge} is the character of a line. To
+identify the corresponding complex we need to exclude cancellation
+between sheaves in different degrees. We begin by bounding the higher
+direct images on the entire surface Hilbert scheme.
+
+Write $P_n=S^{[n]}$ for the Hilbert scheme of the plane,
+$V_n$ for its tautological algebra and $E_{n,j}=\Lambda^j V_n^\vee$,
+with value zero outside $0\leq j\leq n$. In this section we may
+forget equivariance when proving vanishing.
+
+\begin{lemma}\label{lem:one-forms}
+For all $n,j\geq0$ the following groups vanish in the indicated range:
+\begin{align*}
+ H^i(P_n,E_{n,j}),\quad H^i(P_n,E_{n,j}\otimes V_n)
+                                      &\qquad (i>0),\\
+ H^i(P_n,E_{n,j}\otimes V_n^\vee),\quad
+ H^i(P_n,E_{n,j}\otimes\operatorname{End} V_n)
+                                      &\qquad (i>j),\\
+ H^i(P_n,E_{n,j}\otimes\Omega^1_{P_n})
+                                      &\qquad (i>j+1).
+\end{align*}
+\end{lemma}
+
+\begin{proof}
+We first describe the tangent bundle of $P_n$. Let $X,Y$ denote
+multiplication by the two coordinates and $v$ the unit of $V_n$.
+A tangent complex in degrees $-1,0,1$ is
+\[
+ \operatorname{End}V_n\longrightarrow
+ (\operatorname{End}V_n)^{\oplus2}\oplus V_n\oplus V_n^\vee
+ \longrightarrow \operatorname{End}V_n ,
+\]
+with arrows
+\[
+ D\longmapsto([D,X],[D,Y],Dv,0),\qquad
+ (A,B,w,\lambda)\longmapsto [A,Y]+[X,B]+v\lambda .
+\]
+The left arrow is injective by cyclicity. Under the trace pairing a
+matrix annihilating the image of the right arrow commutes with $X,Y$
+and kills $v$, hence vanishes. On the kernel, pairing with polynomials
+in $X,Y$ shows that $\lambda$ vanishes on the cyclic span of $v$.
+Thus the middle cohomology describes variations of a commuting pair
+with cyclic vector modulo change of frame. This gives the tangent
+bundle since a framed quotient algebra is exactly such data, also
+over the dual numbers. Taking determinants gives $\omega_{P_n}\simeq
+\OO_{P_n}$ as ordinary lines.
+
+For $n\geq1$ use the nested Hilbert scheme
+\[
+             P_n\xleftarrow{\ p\ } S^{[n-1,n]}
+                \xrightarrow{\ q\ } P_{n-1}\times S .
+\]
+The second map records the smaller scheme and the residual point.
+Write $V'$ for the pullback of $V_{n-1}$. There is an exact sequence
+\[
+      0\longrightarrow L\longrightarrow p^*V_n
+          \longrightarrow V'\longrightarrow 0.
+\]
+Let $Z\subset P_{n-1}\times S$ be the universal family with ideal
+$\mathcal I$. In the convention of one-dimensional quotients the
+nested scheme is $\mathbb P(\mathcal I)$ and $L=\OO(1)$. In fact
+the residual quotient of the ideal of the smaller scheme is a line
+on the graph of the residual point. Conversely the kernel of such a
+quotient is an ideal, and the resulting algebra is an extension of
+the smaller one by a line, hence flat of the required length.
+
+We claim that
+\begin{align}
+ \RR p_*\OO=V_n,\quad &\RR p_*L^{-1}=V_n^\vee,\label{eq:nested-p}\\
+ \RR q_*\OO=\OO,\quad \RR q_*L=\mathcal I,\quad
+ &\RR q_*L^{-1}=\OO,\quad
+ \RR q_*L^{-2}=\RR\mathcal Hom(\mathcal I,\OO).
+ \label{eq:nested-q}
+\end{align}
+The nested scheme is smooth of dimension $2n$. It resolves the
+universal family over $P_n$, which has rational singularities.
+For $n\ge3$ these assertions follow from Song
+\cite[Theorem~1.1 and Propositions~2.2--2.3]{song}. For $n=2$ the universal
+family is itself the nested scheme, the blowup of the diagonal in
+$S^2$, since specifying one point in the double chooses the smaller
+subscheme. Passing from that point to the residual one uses the
+involution $a\mapsto\operatorname{Tr}(a)-a$ of a rank-two algebra.
+For $n=1$ the assertions are immediate. This proves the
+first equality in \eqref{eq:nested-p}.
+
+To compute the images under $q$, observe that $Z$ is Cohen--Macaulay of codimension two by finite flatness
+over $P_{n-1}$. Locally take a resolution
+$0\to F\to G\to\mathcal I\to0$ of ranks $k,k+1$.
+The $k$ equations of $\mathbb P(\mathcal I)$ in $\mathbb P(G)$
+form a regular sequence by the dimension just recalled. In their
+Koszul resolution the twists run from $-k$ to zero. Pushing to
+$P_{n-1}\times S$ gives $\OO$. After twisting by one the two
+surviving terms are $F\to G$, giving the natural identification
+with $\mathcal I$. By adjunction the relative canonical line is
+$L^{-1}\otimes q^*(\det G\otimes\det F^{-1})=L^{-1}$. Here the
+determinant of $\mathcal I$ is trivial by the inclusion in $\OO$
+off codimension two. These adjunction identifications agree on
+overlaps since they agree off the centre. Both targets have trivial
+canonical line and the same dimension as the nested scheme.
+Proper duality \cite[Example~48.20.11]{stacks} now gives the remaining
+formulas in \eqref{eq:nested-p} and \eqref{eq:nested-q}.
+
+The last complex in \eqref{eq:nested-q} has $\OO$ in degree zero
+and $\mathcal{E}\!xt^2(\OO_Z,\OO)$ in degree one, with no other
+cohomology sheaves. The latter sheaf pushes to $V_{n-1}^\vee$ by
+finite duality \cite[Remark~48.20.12]{stacks} and the canonical line
+calculation above. Thus, for
+a bundle $F_0$ on $P_{n-1}$ pulled back along the first projection,
+$H^i(q^*F_0\otimes L^{-2})$ vanishes if
+\begin{equation}\label{eq:nested-two}
+ H^i(P_{n-1},F_0)=H^{i-1}(P_{n-1},F_0\otimes V_{n-1}^\vee)=0.
+\end{equation}
+The degree-zero row also has a factor $\CC[S]$ which does not affect
+vanishing.
+
+Induct on $n$, starting with $P_0$ a point. Write $E'_j$ for the
+pullback from length $n-1$. The filtration of $p^*E_{n,j}$ has
+pieces $E'_j$ and $E'_{j-1}L^{-1}$. Using $\RR p_*\OO$ and then
+\eqref{eq:nested-q} gives the positive-degree vanishing with factor
+$V_n$. The unit and the trace divided by $n$ split off $E_{n,j}$.
+For the factor $V_n^\vee$ instead push $L^{-1}$ along $p$. The
+pieces become $E'_jL^{-1}$ and $E'_{j-1}L^{-2}$. The second has no
+cohomology above $j$ by \eqref{eq:nested-two} and induction, and is
+absent for $j=0$. For the endomorphism bundle use $\RR p_*\OO$ for
+the factor $V_n$ and filter the remaining $p^*V_n^\vee$. We get
+\[
+ E'_j(V')^\vee,\quad E'_j L^{-1},\quad
+ E'_{j-1}(V')^\vee L^{-1},\quad E'_{j-1}L^{-2}.
+\]
+For nonzero terms the upper bounds on cohomology are respectively
+$j,0,j-1,j$, by the same formulas. Finally dualize the tangent
+complex and tensor with $E_{n,j}$. The first two lines of the lemma
+give the upper bound $j+1$ on total degree.
+\end{proof}
+
+\begin{corollary}\label{cor:higher}
+On the family of nonzero polynomials in Section~\ref{sec:plane},
+\[
+ R^i\nu_{n*}\OO_{H_n}=0\quad(i>0),\qquad
+ \cH^i\RR\nu_{n*}L_{H_n/B^\circ}=0\quad(i>1).
+\]
+\end{corollary}
+
+\begin{proof}
+Since $S^{(n)}$ is affine, the vanishings in
+Lemma~\ref{lem:one-forms} hold for the corresponding higher images
+under the surface cycle map. They persist after product with the
+coefficient base. We may test the assertions after the closed
+immersion $X_n\to S^{(n)}\times B^\circ$. The Koszul resolution of
+the tautological equation has $E_{n,j}$ in degree $-j$, up to
+characters. Applying the lemma gives the first assertion, and bounds
+the direct image of the restricted ambient one-forms above by one.
+For the restricted conormal bundle $V_n^\vee$ the bound is zero,
+even before its shift by one. The cotangent triangle proves the
+second assertion.
+\end{proof}

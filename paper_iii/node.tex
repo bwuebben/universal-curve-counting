@@ -1,0 +1,162 @@
+\section{The two branches of a node}\label{sec:node}
+
+The filtration of Section~\ref{sec:assembly} reduces the index
+to symmetric powers of local contributions. Before computing the
+universal character, we calculate the quotient by the normalization
+at a node. It also supplies the smoothing used to normalize the
+identification in Theorem~\ref{thm:first-degree}.
+
+Consider the affine curve $Y=(uv=0)$ with the action of the two-dimensional
+torus scaling the coordinates independently. Denote the characters of the
+\emph{functions} $u,v$ by $a,b$. In the smoothing $uv=s$ the function
+$s$ has character $p=ab$. We shall calculate the contribution of the
+origin relative to the two affine lines in the normalization.
+
+\subsection{The local index}
+For a torus representation $E$ put
+$\lambda_z(E)=\sum_{r\geq0}z^r[\Lambda^r E]$ and extend to differences
+by division. On a smooth scheme the local contribution at an isolated
+fixed point with cotangent weights $w$ to the index of
+$\lambda_{-\kappa}\Omega^1$ is the product of
+\[
+ \phi(w)=\frac{1-\kappa w}{1-w}.
+\]
+For a zero scheme of a regular section we include the reciprocal factors
+for the conormal weights. Indeed the Koszul resolution supplies the
+numerators $1-w$ of these reciprocals, and the conormal term of the
+cotangent complex supplies the denominators $1-\kappa w$.
+We use the sum of these fixed point expressions to define the index on
+the nonproper affine models. All identities at independent characters
+may be read in $\QQ(a,b,\kappa)[[q]]$, or expanded first in $\kappa$.
+
+For the line with coordinate of weight $a$ the Hilbert scheme is the
+space of monic polynomials. Its unique fixed point in length $i$ has
+cotangent weights $a,\ldots,a^i$. Thus the series of local indices is
+\[
+ S_a(q)=\sum_{i\geq0} A_iq^i,\qquad
+ A_i=\prod_{r=1}^i\phi(a^r).
+\]
+Use $S_b$ and $B_j$ for the other line. Denote the series for $Y$ by
+$Z_{a,b}(q)$, with constant coefficient one.
+
+\begin{proposition}\label{prop:node}
+The quotient of the index of the node by the index of its normalization is
+\begin{equation}\label{eq:node-factor}
+ \frac{Z_{a,b}(q)}{S_a(q)S_b(q)}
+ =H_p(q),\qquad
+ H_p(q)=1-\frac{1-\kappa^2p}{1-\kappa p}q+\kappa q^2 .
+\end{equation}
+In particular the two branch characters enter this quotient only
+through the character of the smoothing parameter.
+\end{proposition}
+
+\subsection{The fixed ideals}
+Let $\mathcal V$ be the rank $n$ tautological algebra on
+$(\AAff^2)^{[n]}$. The equation $uv$ cuts out $Y^{[n]}$ by a section
+of $p^{-1}\mathcal V$. In particular its conormal term is
+$p\mathcal V^\vee$. We give the dimension check for regularity.
+
+We recall the punctual classification at the node
+\cite[Theorem~1]{ran}. In a length $l$ quotient supported at the origin let $i,j$ be the largest
+exponents for which $u^i,v^j$ survive. The positive powers in either
+variable form an independent string, by nilpotence and minimality of the
+first vanishing power. Their two spans intersect in a space annihilated
+by both variables, hence in at most one line. If this line occurs, the
+last powers agree up to a nonzero scalar. These data determine the ideal.
+In particular the punctual scheme has dimension at most one for $l\geq2$,
+and dimension zero for $l=1$. Moving the other $n-l$ points on the smooth
+locus gives dimension at most $n$ in every stratum. The surface Hilbert
+scheme is smooth of dimension $2n$ by Fogarty's theorem \cite[Theorem~2.4]{fogarty}.
+The $n$ equations therefore form a regular sequence.
+
+The isolated fixed ideals are the monomial ideals
+\[
+ J_{i,j}=(u^{i+1},uv,v^{j+1}),\qquad i+j=n-1 .
+\]
+Indeed the monomials outside such an ideal are $1$ and the two strings.
+In the corresponding Young diagram they form a hook. The two cotangent
+weights outside the strings in the surface Hilbert scheme are
+\[
+ z=a^{i+1}b^{-j},\qquad p/z=a^{-i}b^{j+1}.
+\]
+The other weights occur in pairs
+\begin{equation}\label{eq:hook-weights}
+ \bigl(a^r,b/a^{r-1}\bigr)\quad(1\leq r\leq i),\qquad
+ \bigl(b^s,a/b^{s-1}\bigr)\quad(1\leq s\leq j).
+\end{equation}
+For a direct verification put $R=\CC[u,v]$ and compute the tangent
+$\Hom_R(J_{i,j},R/J_{i,j})$. When $i,j>0$, the images $A,B,C$ of
+the three displayed generators satisfy
+$vA=u^i B$ and $uC=v^j B$. These relations generate the syzygies,
+as is seen by taking least common multiples of pairs of monomials.
+Both sides in each relation must vanish. Thus $A$ ranges over the
+positive $u$-string and the last $v$-power, and $C$ over the positive
+$v$-string and the last $u$-power. The image $B$ ranges over both
+positive strings. Dividing each generator weight by the corresponding
+image weight gives precisely the cotangent weights above. When $i=0$
+the two generators $u,v^{j+1}$ have arbitrary images. This gives the
+same list, and the case $j=0$ follows by exchange.
+
+The second weights in \eqref{eq:hook-weights} cancel the nonconstant
+monomials of $p\mathcal V^\vee$. The constant monomial has conormal
+weight $p$. Consequently, for $n>0$,
+\begin{equation}\label{eq:node-hooks}
+ [q^n]Z_{a,b}
+  =\sum_{i+j=n-1} A_iB_j
+       \frac{\phi(a^{i+1}b^{-j})\phi(a^{-i}b^{j+1})}{\phi(p)} .
+\end{equation}
+
+\subsection{Cancellation between successive ideals}
+\begin{proof}[Proof of Proposition~\ref{prop:node}]
+Put $C_n=\sum_{i+j=n}A_iB_j$ and set each sequence equal to zero at
+negative indices. In \eqref{eq:node-hooks} write
+\begin{equation}\label{eq:node-poles}
+ \frac{\phi(z)\phi(p/z)}{\phi(p)}
+ =\frac{\kappa}{\phi(p)}+(1-\kappa)
+  \left(\frac{1}{1-z}+\frac{1}{1-p/z}-1\right).
+\end{equation}
+The first two fractions in parentheses have poles at the same character
+in \emph{different} summands. For $I+J=n$ pair the first fraction at
+$(I-1,J)$ with the second at $(I,J-1)$. After taking out $A_I B_J$
+and putting $x=a^I$, $y=b^J$, their sum becomes
+\[
+ \frac{y/\phi(x)-x/\phi(y)}{y-x}
+ =1+\frac{\kappa(1-\kappa)xy}{(1-\kappa x)(1-\kappa y)} .
+\]
+This includes $I=0$ or $J=0$ since $1/\phi(1)=0$. The factor $y-x$
+has disappeared.
+
+The recurrence
+\[
+ (1-\kappa)\frac{a^I A_I}{1-\kappa a^I}=A_I-A_{I-1}
+\]
+holds also at $I=0$. Applying it on both branches shows that the two
+fractions with their common prefactor contribute
+\[
+ (1-\kappa)C_n+\kappa(C_n-2C_{n-1}+C_{n-2}).
+\]
+The remaining terms in \eqref{eq:node-poles} contribute
+$(\kappa/\phi(p)-1+\kappa)C_{n-1}$. Adding gives
+\[
+ [q^n]Z_{a,b}=C_n-\frac{1-\kappa^2p}{1-\kappa p}C_{n-1}
+                     +\kappa C_{n-2},
+\]
+which proves \eqref{eq:node-factor}.
+\end{proof}
+
+The answer can be written in the form
+\begin{equation}\label{eq:node-smoothing}
+ H_p(q)=(1-q)(1-\kappa q)+\frac{\kappa(1-p)}{1-\kappa p}q .
+\end{equation}
+If the smoothing parameter is fixed, only the first term survives.
+If one branch is fixed pointwise and the other is reversed, the quotient
+is regular after putting $p=-1$, even though the separate affine indices
+have a pole. The coefficient of $q$ is then $-(1+\kappa^2)/(1+\kappa)$.
+In particular a polynomial of degree two in the number of points
+can require infinitely many exterior degrees.
+
+The calculation has taken place on a single affine chart. To use the
+factor on a projective curve we need to compare the direct images
+with the smooth contribution \emph{on the symmetric powers}. This will
+also distinguish an ordinary node from a family in which several nodes
+specialize to one point.

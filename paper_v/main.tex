@@ -1,0 +1,938 @@
+\pdfoutput=1
+\documentclass[11pt]{amsart}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[margin=1.2in]{geometry}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\hypersetup{pdfauthor={Bernd Johannes Wuebben},
+ pdftitle={Integral Hilbert-Chow decomposition for multiple curves}}
+\setlength{\emergencystretch}{2em}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\ZZ}{\mathbb Z}
+\newcommand{\CC}{\mathbb C}
+\newcommand{\PP}{\mathbb P}
+\newcommand{\HH}{\mathcal H}
+\newcommand{\II}{\mathcal I}
+\newcommand{\cO}{\mathcal O}
+\newcommand{\Hilb}{\operatorname{Hilb}}
+\newcommand{\rk}{\operatorname{rk}}
+\newcommand{\Sym}{\operatorname{Sym}}
+\newcommand{\coker}{\operatorname{coker}}
+\newcommand{\gr}{\operatorname{gr}}
+\newcommand{\cD}{\mathrm D}
+\newcommand{\id}{\mathrm{id}}
+\newcommand{\extp}{\mathbin{\boxtimes}}
+
+\title[Integral Hilbert--Chow decomposition]{Integral Hilbert--Chow decomposition\\
+for multiple curves}
+\author{Bernd Johannes Wuebben}
+\subjclass[2020]{14C05 (primary); 14F08, 14F45, 14H10 (secondary)}
+\keywords{Hilbert scheme of points, multiple curve, symmetric product,
+integral cohomology, monodromy}
+\date{December 13, 2026}
+
+\begin{document}
+\begin{abstract}
+Let $C$ be a smooth curve on a smooth complex surface and let $mC$
+be its $m$-fold thickening. We decompose the Hilbert--Chow direct
+image of the constant integral sheaf on the Hilbert scheme of points
+of $mC$. The summands are shifted finite direct images from products
+of symmetric powers of $C$, indexed by partitions with parts at most
+$m$. Complex orientations normalize the canonical splitting of the
+filtration by the rank of the curve ideal on the tautological
+algebra. It commutes with restriction
+to smaller thickenings, disjoint union and base change in smooth
+families. For a transverse smoothing of a proper integral curve whose only
+singularity is an ordinary node, we apply this decomposition to the
+monodromy $T$ on the integral cohomology of the Hilbert schemes
+of points on the $m$-fold thickenings of the nearby smooth fibres
+in a family of smooth surfaces over the punctured disk. We determine
+the elementary divisors of every positive power of $T-1$. For a prime power $q>1$, the coinvariants in
+length $n$ contain an element of order $q$ precisely when
+$m\ge 2q-1$ and $n\ge q(2q-1)$.
+\end{abstract}
+\maketitle
+
+\section{Introduction}\label{sec:intro}
+
+Consider the Hilbert scheme of points on the double of a smooth curve
+$C$. Over the cycle $2p$ the length-two subschemes form a projective
+line. Over $2p+2q$, with $p\ne q$, the length-four fibre is a product of two
+projective lines. As the points exchange places, so do the two classes
+in degree two. When the points coincide there is just one class in
+that degree. To describe the direct image over the space of cycles
+one must determine how classes on the open strata extend across such
+collisions. There is a second issue over the integers. Even on a
+smooth surface the Hilbert--Chow direct image need not split with
+integral coefficients.
+
+We show that over a smooth curve the integral splitting holds at
+every thickness. A single rank on the Hilbert scheme determines a
+filtration which separates the cohomological degrees. In each
+degree $2d$, local sections of the cohomology sheaf are determined by
+restriction to cycles with the maximal number of support points
+for that degree.
+These two properties have different proofs. Together they determine
+the splitting and its behavior under addition of disjoint cycles.
+
+\subsection{The decomposition}
+Let $S$ be a smooth quasi-projective complex surface, $C\subset S$
+a smooth closed curve and $\II$ its ideal. For $m\ge1$ let $mC$
+be defined by $\II^m$. Write $C^{(b)}=\Sym^b C$, with $C^{(0)}$
+a point. We use the underlying analytic spaces and the bounded
+constructible derived category with coefficients in $\ZZ$.
+Hilbert--Chow gives a proper map
+\[
+ p\colon X=\Hilb^n(mC)\longrightarrow C^{(n)} .
+\]
+Indeed $X$ is closed in the surface Hilbert scheme and its cycles
+belong to $C^{(n)}$. All schemes in such topological assertions may
+be replaced by their reductions. Write
+\begin{equation}\label{eq:lists}
+ \sum_{i=1}^m i a_i=n,\qquad
+ b(a)=\sum_i a_i,\qquad r(a)=n-b(a)
+\end{equation}
+for a partition $a=(a_1,\ldots,a_m)$ in multiplicity notation. Put
+\[
+ B_a=\prod_{i=1}^m C^{(a_i)},\qquad
+ \rho_a\colon B_a\longrightarrow C^{(n)},\qquad
+ (D_i)_i\longmapsto\sum_i iD_i .
+\]
+This map is finite. In fact it is induced by repeating coordinates
+in an ordered product and passing to finite quotients.
+
+For a subscheme $Z$ let $Q_Z=H^0(Z,\cO_Z)$. The rank of the curve
+ideal at $Z$ means $\dim_\CC H^0(Z,\II\cO_Z)$. Write $X_d$ for the
+closed locus where this rank is at most $d$ and $p_d=p|_{X_d}$.
+The restriction maps give a tower from $Rp_*\ZZ_X$ to the complexes
+$R(p_d)_*\ZZ_{X_d}$. By a splitting of the tower we mean compatible
+isomorphisms at every stage, with the projections between the
+corresponding partial sums.
+
+\begin{theorem}\label{thm:main}
+There is a unique splitting of the tower
+\begin{equation}\label{eq:split}
+ R(p_d)_*\ZZ_{X_d}\ \simeq\
+ \bigoplus_{r(a)\le d}(\rho_a)_*\ZZ_{B_a}[-2r(a)]
+\end{equation}
+with the following normalization. In degree $2r(a)$ over cycles
+$\sum_{j=1}^{b(a)} i_j p_j$ with the $p_j$ distinct and $a_i$
+occurrences of $i$, the map to the indicated copy of $\ZZ$ is
+integration over the rank-$r(a)$ stratum with its complex orientation.
+In particular taking $d=n$ gives the decomposition of $Rp_*\ZZ_X$.
+
+Restriction to $\Hilb^n(m'C)$ for $m'\le m$ keeps precisely the
+summands with $a_i=0$ for $i>m'$. Over disjoint open sets the
+splitting agrees with the external product of the splittings, with
+ranks added. The theorem holds relatively for smooth families of
+surface--curve pairs over a smooth complex base, compatibly with
+base change between such families.
+\end{theorem}
+
+The normalization has a concrete meaning. In the fibre in the
+statement, each of the $b(a)$ distinct points requires at least one
+Jordan block for a local equation of the curve. The specified rank
+is the maximum. Its locus is an affine space of complex dimension
+$r(a)$, and extension by zero identifies its top compactly supported
+cohomology with the top cohomology of the fibre. There is no choice
+of an ordering of the support points. Uniqueness in Theorem~\ref{thm:main}
+refers throughout to the tower. Arbitrary unfiltered automorphisms
+of a sum of shifted sheaves are a different matter.
+
+\subsection{Integral monodromy}
+Let $C$ be a smooth connected nearby fibre of a proper family over
+a disk. Suppose the central curve is integral, smooth away from one
+ordinary node and has local smoothing equation $xy=t$ for a
+coordinate $t$ on the disk. Write $T$ for positive monodromy. Assume that the nearby curves
+are embedded in a smooth family of surfaces over the punctured
+disk. The description below is independent of that embedding.
+
+\begin{theorem}\label{thm:coinv}
+Let $q$ be a power of a prime, $q>1$. The coinvariants of $T$ on
+$H^*(\Hilb^n(mC),\ZZ)$ contain an element of order $q$ if and only if
+\begin{equation}\label{eq:threshold}
+              m\ge 2q-1,\qquad n\ge q(2q-1).
+\end{equation}
+At the first such length the elementary divisor $q$ occurs once,
+in cohomological degree $(2q-1)^2$.
+\end{theorem}
+
+For instance the first torsion occurs at length six on a curve
+of multiplicity at least three. It is a single $\ZZ/2$ in degree
+nine. Already at length three on a double curve the square of
+$T-1$ has an elementary divisor two. The distinction comes from the
+simultaneous action of a single transvection at several different
+part sizes. The matrices on the resulting tensor powers were studied by
+Aslaksen, Lee and Packer \cite{ALP} in the $K$-theory of integer
+Heisenberg groups. The point here is to determine which of these
+matrices occur in each length and cohomological degree.
+
+The transverse parameter matters. After the base change $t=z^e$
+with $e>1$ the transvection on $H^1(C,\ZZ)$ adds $e$ times the
+vanishing class to a dual class. Its coinvariants already contain
+$\ZZ/e$ for $m=n=1$.
+
+\subsection{Previous results}
+Bejleri \cite[Theorems~1.1 and 4.2]{Bej} stated the motivic
+product for a uniformly thickened smooth curve. With $\mathbb L$
+the class of the affine line, it reads
+\[
+ \sum_{n\ge0}[\Hilb^n(mC)]u^n
+   =\prod_{i=1}^m\left(\sum_{b\ge0}[C^{(b)}]
+                  \mathbb L^{(i-1)b}u^{ib}\right).
+\]
+The exponents in this formula already predict the shifts
+in~\eqref{eq:split}. The punctual cells of \cite[Lemma~3.1]{Bej}
+are indexed by diagrams of height at most $m$, with column lengths
+as parts. Huang, Jiang and Oblomkov \cite[Theorems~4.1 and 4.5,
+Proposition~4.4 and Example~4.8]{HJO} construct successive affine bundles by
+elementary modifications in families of punctual ideals. We need a
+description over moving divisors, including the loci where their
+points collide. In particular we do not assume local triviality
+over unordered multiplicity strata. The exchange of the two classes
+over $2p+2q$ precludes Zariski local triviality there.
+
+For the zero section of a line bundle, Nakajima
+\cite[(4.4), Remark~4.5, (4.12)--(4.13) and Proposition~4.14]{Nak}
+describes the fixed loci as products of symmetric powers and
+studies the strata defined by the powers of the curve ideal. Luan \cite{Lua}
+studied irreducible components and their scheme multiplicities for
+nonreduced plane curves. The constant sheaf in our theorem does
+not measure generic scheme multiplicities.
+
+For $m\ge n$, the underlying space of $X$ is the inverse image of
+$C^{(n)}$ under the surface Hilbert--Chow morphism. Indeed the
+maximal ideal of a local algebra of length at most $n$ has zero
+$n$th power. In this range the unfiltered decomposition with rational
+coefficients follows by proper base change from G\"ottsche and
+Soergel \cite[\S3]{GS}. For complex coefficients see also
+de Cataldo and Migliorini \cite[Theorem~4.1.1]{dCM}. The inverse image of
+$C^{(n)}$ under each finite addition map for the surface is
+topologically the corresponding $B_a$. Jindal, Kaushik, Monavari,
+Ricolfi and Schlegel Mejia \cite[Theorem~B and Example~5.9]{JKMRS}
+treat the Quot schemes of locally free sheaves on a smooth surface.
+The sheaf $\cO_{mC}$ on the surface is not locally free.
+
+The integral issue can be seen on the plane. Braden and Mautner
+\cite[Theorem~1.7]{BM} identify the endomorphism algebra of the
+shifted surface Hilbert--Chow sheaf over a field with the complex
+representation ring of the symmetric group tensored with that
+field. At length two in characteristic two this algebra is
+$\mathbb F_2[e]/(e^2)$, with $e$ the sign character minus the
+unit. It has no nontrivial idempotent. Thus even the two summands
+predicted by the characteristic-zero formula cannot split
+integrally over the whole plane, since derived reduction modulo
+two would give such a splitting. On restriction to the symmetric
+square of a smooth curve our construction separates the two
+summands integrally.
+
+The proof works directly on the possibly nonreduced curve. Its
+geometric input is a description of the strata of fixed Jordan type over
+products of symmetric powers, valid across their diagonals.
+We then determine the integral extensions on the base, including
+those between different partitions of the same rank. No
+trivialization of the formal neighbourhood of $C$ is required.
+
+
+\section{Strata defined by the curve ideal}\label{sec:strata}
+
+\subsection{Divisors on the curve}
+Let $\mathcal Z$ be the universal finite subscheme over $X$.
+On its tautological algebra $Q$ let $F^j$ be the image of
+$\II^j\cO_{\mathcal Z}$ under the finite projection to $X$,
+so $F^0=Q$ and $F^m=0$. We use fibrewise images when specifying
+ranks. Locally at a subscheme with support in a coordinate box
+where $C$ has equation $x=0$, the ranks are those of the powers
+of the multiplication matrix of $x$. One can use disjoint boxes
+and take sums of ranks for an arbitrary support. The loci given
+by upper bounds on these ranks are closed.
+
+On each reduced locally closed set where all ranks are constant,
+form the images $F^j$ anew in the restricted tautological bundle.
+They are subbundles by the constant-rank criterion. Pullback of the
+ambient image sheaves alone would not suffice. For instance on
+$\Hilb^1(2C)=2C$ the ideal of $C$ pulls back to $\II/\II^2$ on
+$C$, whereas its image in $\cO_C$ is zero. Write
+\[
+        l_j=\rk F^j-\rk F^{j+1}\quad (0\le j<m),
+        \qquad l_m=0 .
+\]
+In a fibre, $l_j$ counts the Jordan blocks of size greater than
+$j$. In particular $a_i=l_{i-1}-l_i$ counts the blocks of size
+$i$. The ranks and this partition determine each other. Let $Y_a$
+be the reduced locally closed set of the given type. In this
+notation
+\begin{equation}\label{eq:rank}
+   \rk F^1=\sum_{j=1}^{m-1}l_j=\sum_{i=1}^m(i-1)a_i=r(a).
+\end{equation}
+
+Viewed on $C\times Y_a$, the successive quotients of the ideal
+filtration are flat quotients of the line bundles
+$\II^j/\II^{j+1}$. After tensoring by the inverse line bundle
+we get families of structure sheaves of length $l_j$ on $C$.
+They determine effective divisors $L_j$ of degree $l_j$.
+Multiplication by the conormal line induces a surjection to
+the next quotient. Thus
+\[
+     L_0\ge L_1\ge\cdots\ge L_{m-1}\ge L_m=0 .
+\]
+These are inclusions of relative effective divisors. Locally the
+ideals of two consecutive divisors are generated by monic
+polynomials, one dividing the other. The quotients of the
+polynomials define the differences in families. We obtain a map
+\begin{equation}\label{eq:g}
+  g_a\colon Y_a\longrightarrow B_a,\qquad D_i=L_{i-1}-L_i .
+\end{equation}
+The cycle of the finite algebra is the sum of the cycles of its
+successive quotients, whence $p|_{Y_a}=\rho_a g_a$.
+
+\begin{proposition}\label{prop:aff}
+The map $g_a$ is locally a product in the analytic topology with
+fibre $\CC^{r(a)}$. The product charts exist also along the
+diagonals of $B_a$.
+\end{proposition}
+
+\begin{proof}
+Take coordinates $(x,y)$ on a bidisk with $C=(x=0)$. We first
+work over divisors supported in this disk on $C$. For given
+$(D_i)_i$ write $h_j(y)$ for the monic equation of
+$L_j=\sum_{i>j}D_i$. Thus $\deg h_j=l_j$ and $h_{j+1}$ divides
+$h_j$. The coefficients of the $h_j$ are holomorphic in the
+symmetric product coordinates.
+
+It suffices to use ideals of $\CC[y][x]/(x^m)$. In fact the
+product $\prod_{j=0}^{m-1} h_j$ annihilates the algebra, since each
+successive factor takes one step down the filtration. The resulting
+finite quotient has the same analytic and polynomial description
+by division in $y$. Conversely an ideal with this annihilator has
+support in the given box. This argument also works locally in the
+parameters by monic division.
+
+There is a unique triangular system of generators of the ideal
+as a $\CC[y]$-module
+\begin{equation}\label{eq:tri}
+ G_j=x^j h_j+\sum_{b=j+1}^{m-1}x^b c_{jb}(y),\qquad
+          \deg c_{jb}<l_b,\quad 0\le j<m .
+\end{equation}
+A coefficient with bound zero is zero. In the $j$th graded
+quotient the leading ideal is $(h_j)$. Starting at the last
+column, lift its generator at each stage and reduce the higher
+columns successively by the rows already constructed. Any
+difference of two reduced lifts would have a first nonzero
+coefficient of degree less than $l_b$ divisible by $h_b$.
+Reduction also proves that the residues
+\[
+             x^j y^d,\qquad 0\le j<m,\quad 0\le d<l_j
+\]
+are a basis of the quotient. In families this is a frame since
+it induces a frame on every graded quotient. Expressing
+$x^j h_j$ in it recovers the coefficients of~\eqref{eq:tri}
+holomorphically.
+
+It remains to impose stability under $x$. Suppose the rows
+strictly below row $j$ have been constructed and their span is
+stable. To reduce $xG_j$ first subtract
+$(h_j/h_{j+1})G_{j+1}$ if $j+1<m$. In each column $b\ge j+2$
+the coefficient before reduction has the form
+\[
+                  c_{j,b-1}+A_b ,
+\]
+where $A_b$ is known from the lower rows and the preceding
+columns of this row. The remainder modulo $h_b$ must vanish.
+Consequently the remainder of $c_{j,b-1}$ is determined and its
+quotient by $h_b$ is free of degree less than $l_{b-1}-l_b$.
+Proceeding in increasing order of $b$ imposes every condition.
+For $j<m-1$ the last coefficient $c_{j,m-1}$ is arbitrary of
+degree less than $l_{m-1}$. The number of free parameters in row
+$j$ is therefore
+\[
+             \sum_{b=j+2}^{m-1}(l_{b-1}-l_b)+l_{m-1}
+                   =l_{j+1}.
+\]
+There are none in the last row. The inverse construction gives
+a flat quotient with the displayed frame, since the triangular
+span is now an ideal. All the changes of coordinates involve
+only division by monic polynomials. No difference of roots has
+been inverted.
+
+For several support points choose disjoint bidisks. In a small
+neighbourhood in $B_a$ the degree of each $D_i$ in each disk
+is fixed. The construction is the product of the preceding ones,
+and the dimensions add by~\eqref{eq:rank}. This proves the claim.
+\end{proof}
+
+\begin{example}\label{ex:rows}
+At thickness three take the partition $(3,1)$, written here by its
+parts. The degrees $(l_0,l_1,l_2)$ are $(2,1,1)$. The rows are
+\[
+ h_0+xc_{01}+x^2c_{02},\qquad xh_1+x^2c_{12},\qquad x^2h_2 .
+\]
+The three $c$'s are scalars and $h_1=h_2$. The only equation is
+$c_{01}=(h_0/h_1)c_{12}\bmod h_2$. When the two points coincide
+it becomes $c_{01}=0$. The parameters $c_{02},c_{12}$ remain
+free. For $(2,2)$ the degrees are $(2,2,0)$ and the only
+parameter is a polynomial of degree less than two. Thus both
+types give affine planes over the cycle $4p$. The fact that
+their classes extend separately will follow in the next section.
+\end{example}
+
+The complex orientation on the fibres of $g_a$ is preserved
+by the transition functions. The trace in top compactly supported
+cohomology therefore gives a canonical isomorphism
+\begin{equation}\label{eq:strpush}
+        R(p|_{Y_a})_!\ZZ_{Y_a}
+              \simeq (\rho_a)_*\ZZ_{B_a}[-2r(a)] .
+\end{equation}
+Here $R!$ denotes direct image with proper support. The higher
+direct images of a finite map vanish by proper base change.
+Use of proper supports on the strata is essential even when
+the curve is projective.
+
+\section{Extension across collisions}\label{sec:split}
+
+Put $X_{-1}=\varnothing$, $Y_d=X_d\setminus X_{d-1}$, and write
+$K_d=R(p_d)_*\ZZ_{X_d}$. We first keep $d$ fixed. Let
+$G_a=(\rho_a)_*\ZZ_{B_a}$.
+
+\begin{lemma}\label{lem:equal}
+The complex $R(p|_{Y_d})_!\ZZ_{Y_d}$ has a single possible
+cohomology sheaf, in degree $2d$. This sheaf $F_d$ has a finite
+filtration with successive quotients $G_a$, one for each $a$
+with $r(a)=d$.
+\end{lemma}
+
+\begin{proof}
+Partially order the remaining rank vectors by coordinatewise
+comparison. A lower ideal in this finite set of vectors defines a
+closed subset of $Y_d$, since it is a finite union of simultaneous
+upper-bound conditions. Choose an order adding one vector at a
+time to such a lower ideal. At each step the new stratum is open
+in the enlarged closed set. The open--closed triangle for proper
+supports and~\eqref{eq:strpush} give the assertion by induction.
+In degree $2d$ the new term occurs as a subsheaf and the old term
+as its quotient.
+\end{proof}
+
+For a partition $a$ of rank $d$, let $U_a$ be the locus of cycles
+with $n-d$ distinct points and multiplicities given by $a$.
+Let $j_a\colon U_a\hookrightarrow C^{(n)}$ denote the inclusion.
+The $U_a$ are the disjoint open pieces of the maximal-support
+locus in the closed set of cycles with at most $n-d$ points.
+Only $G_a$ among the sheaves of this rank meets $U_a$, and there
+it is the constant sheaf of rank one. The orientation of the rank-$d$ piece over $U_a$ in
+Proposition~\ref{prop:aff} identifies $j_a^*F_d$ canonically
+with $\ZZ$.
+
+\begin{lemma}\label{lem:ord}
+The ordinary adjunction map
+\begin{equation}\label{eq:ord}
+          F_d\longrightarrow\bigoplus_{r(a)=d}(j_a)_*j_a^*F_d
+\end{equation}
+is an isomorphism. Its target is canonically $\bigoplus_{r(a)=d}G_a$.
+\end{lemma}
+
+\begin{proof}
+First take a single $G_a$. The inverse image of $U_a$ is the
+open set of $B_a$ where all individual points are distinct.
+The finite map is a homeomorphism from this open set to $U_a$.
+In $B_a$, a smooth complex manifold, the omitted set consists
+of the diagonals within and between the divisors. At every point
+of a diagonal, sufficiently
+small coordinate balls meet the distinct-point locus in a
+nonempty connected set. Indeed a proper complex analytic subset
+has real codimension at least two and paths in a ball can be
+perturbed off its strata. Hence the constant sheaf on $B_a$ is
+the ordinary direct image of its restriction to that open set.
+Composition of ordinary direct images gives the assertion for
+$G_a$.
+
+Ordinary open direct image need not be exact. In each short
+exact sequence in Lemma~\ref{lem:equal}, however, restriction
+to a fixed $U_a$ kills at least one of the two end terms.
+The sequence there is thus split, and stays exact under
+$(j_a)_*$. Apply the natural map~\eqref{eq:ord} to each such
+sequence. Induction proves the lemma.
+\end{proof}
+
+\begin{proof}[Proof of the splitting in Theorem~\ref{thm:main}]
+The open--closed triangle for $Y_d\subset X_d$ is
+\begin{equation}\label{eq:triang}
+ F_d[-2d]\longrightarrow K_d\longrightarrow K_{d-1}
+                    \longrightarrow F_d[1-2d].
+\end{equation}
+By induction $K_{d-1}\in\cD^{\le 2d-2}$. The last term belongs
+to $\cD^{\ge 2d-1}$, so the connecting morphism is zero.
+Moreover
+$\operatorname{Hom}(K_{d-1},F_d[-2d])=0$. The projection to
+$K_{d-1}$ has a unique section, and this splits the triangle
+with both end terms fixed. Start with $K_{-1}=0$. Using
+Lemma~\ref{lem:ord} for its first term at each step
+gives~\eqref{eq:split}.
+
+For uniqueness, compatibility with restriction fixes the
+projection onto the lower ranks. On the top sheaf the
+normalization fixes the map on every $U_a$ and hence everywhere
+by Lemma~\ref{lem:ord}. The possible difference in the projection
+to the top term factors through $K_{d-1}$ and is therefore zero.
+\end{proof}
+
+\begin{corollary}\label{cor:fib}
+Over $\xi=\sum_{\nu=1}^e n_\nu p_\nu$ with the $p_\nu$ distinct,
+the fibre has free integral cohomology in even degrees. A basis
+in degree $2d$ is indexed by tuples of partitions of the $n_\nu$
+with parts at most $m$ and with $n-d$ parts in total.
+\end{corollary}
+
+\begin{proof}
+Apply proper base change. A point of $\rho_a^{-1}(\xi)$ assigns
+the parts to the support points with the indicated totals. The stalk of
+$G_a$ has its canonical basis of characteristic functions of
+these points.
+\end{proof}
+
+For example, the two classes over $4p$ in degree four in
+Example~\ref{ex:rows} are the extensions from the two strata
+$3p+q$ and $2p+2q$. In degree two and thickness two, the
+summand for $(2,1,1)$ has two lifts of $2p+2q$ when $p\ne q$,
+according to which point carries the part of size two. The
+monodromy around the interchange acts by permutation. There is
+one lift of $4p$. Thus the integral extension is specified even
+when points of equal multiplicity are interchanged.
+
+
+\section{Restriction, disjoint union and families}\label{sec:funct}
+
+\subsection{Smaller thickenings}
+The inclusion $\Hilb^n(m'C)\subset\Hilb^n(mC)$ for $1\le m'\le m$
+preserves all ranks, with trailing zeros understood. It gives a
+map of towers by restriction and, by proper base change for the
+closed inclusion, the corresponding restriction on the open
+pieces in~\eqref{eq:triang}. At rank $d$ the map on $F_d$ is
+determined on the $U_a$ by Lemma~\ref{lem:ord}. There it is
+the identity with the indicated orientations if each block has
+size at most $m'$, and zero otherwise. Indeed the condition is
+exactly $x^{m'}Q_Z=0$ in each box. There is no component from
+lower ranks to this top term by the same vanishing of Hom as in
+the proof of~\eqref{eq:triang}. Induction gives the claimed
+projection on the whole tower.
+
+\subsection{Disjoint union}
+Consider two disjoint coordinate opens and fix the lengths in
+them. Over the product of their cycle spaces the Hilbert scheme
+is the product of the two Hilbert schemes. Write $X_i,X'_j$
+for the closed rank stages in the factors and $W_d$ for the
+closed total rank stage. Then
+\[
+                  W_d=\bigcup_{i+j\le d}X_i\times X'_j .
+\]
+We denote by $K(W_d)$ the proper direct image to this product
+of cycle spaces. On the right of~\eqref{eq:split}, distributing
+each divisor between the two opens gives exactly the corresponding
+summands of the tensor product with total rank at most $d$.
+To compare the isomorphisms one must also compare the projections
+to these summands.
+
+For every $i+j\le d$ form the map
+\begin{equation}\label{eq:rect}
+ K(W_d)\longrightarrow K_i\extp K'_j
+       \longrightarrow (F_i\extp F'_j)[-2(i+j)] .
+\end{equation}
+The first arrow is restriction to the closed rectangle followed
+by the proper K\"unneth isomorphism. The latter can be checked on
+stalks by the cohomological cross product on the compact fibres.
+These have free cohomology by~\eqref{eq:split} at the indicated
+stages. The second arrow uses the projections of the two
+splittings. These maps for successive $d$ agree on all previously
+included rectangles by transitivity of restriction.
+
+On the locus of total rank $d$, each pair of ranks with sum $d$
+specifies an open and closed piece. Indeed both ranks are lower
+semicontinuous and their sum is constant there. For $i+j=d$
+the restriction of the first arrow of~\eqref{eq:rect} on the
+open part of the triangle is precisely projection to the piece
+$Y_i\times Y'_j$. The top classes there are taken to the product
+orientation classes. This can also be checked over the locus of distinct
+support points of each type, where it is the compactly supported cross
+product for complex affine spaces. Lemma~\ref{lem:ord} then
+determines it everywhere. It follows by induction on $d$ that
+the sum of~\eqref{eq:rect} gives a normalized splitting of
+the tower. Uniqueness identifies it with~\eqref{eq:split}.
+At the largest cutoff it is the product splitting. The same
+argument applies to arbitrary disjoint opens and to any finite
+number of them. The identifications agree on iteration and
+permutation by the corresponding properties of the cross
+product and the uniqueness just proved.
+
+\subsection{Families}
+Let $S\to A$ be a smooth family of surfaces and let $C\subset S$
+be a relative smooth Cartier divisor over a smooth complex
+variety $A$. Use relative Hilbert schemes, relative symmetric
+powers and products over $A$. Locally around each support point
+there are coordinates $(x,y)$ along the fibres with $x=0$
+defining $C$, together with base coordinates. Shrinking around
+the base point permits disjoint such boxes for a finite support.
+The relative cycle maps are proper over the relative symmetric
+powers. This follows locally from the same surface Hilbert--Chow
+map in these boxes, or by restriction of the projective relative
+Hilbert--Chow morphism.
+
+All monic divisions in Proposition~\ref{prop:aff} are holomorphic
+with the parameters present. The relative $B_a$ are smooth,
+and their relative diagonals again have positive complex
+codimension. Thus the proofs of both extension lemmas apply to
+the total spaces, and~\eqref{eq:triang} splits there. On pullback
+to another such family by base change, the underlying spaces of
+the rank stages pull back, as the rank conditions are fibrewise.
+The proper base change isomorphisms for the closed stages and
+the finite maps identify the two towers and their proposed
+summands. The pulled-back splitting has the required orientation
+on each distinct-point locus. Uniqueness proves its compatibility
+with base change. This completes the proof of
+Theorem~\ref{thm:main}.
+
+\begin{remark}
+The argument for families also applies over a complex manifold
+in an analytic family of pairs with the indicated relative
+spaces. In particular it applies on a punctured smoothing disk.
+The proof used a coordinate along the smooth curve in an
+essential way. We make no splitting assertion for the Hilbert
+scheme of a singular central fibre.
+\end{remark}
+
+\section{Cohomology and the addition of a handle}\label{sec:handle}
+
+Let $C$ now be smooth, proper and connected. Put
+$H=H^1(C,\ZZ)$. We will use two gradings, the length of a
+subscheme and ordinary cohomological degree. If $M$ is a lattice,
+$M[i,d]_{\mathrm{gr}}$ below denotes a copy assigned length $i$
+and degree $d$. This notation only records gradings.
+
+\begin{proposition}\label{prop:lattice}
+There is an isomorphism of bigraded abelian groups, natural for
+transport in smooth proper families,
+\begin{equation}\label{eq:lattice}
+ \bigoplus_{n\ge0} H^*(\Hilb^n(mC),\ZZ)
+ \ \simeq\
+ \bigotimes_{i=1}^m
+ \left(\ZZ[P_i,Q_i]\otimes
+              \Lambda^*\bigl(H[i,2i-1]_{\mathrm{gr}}\bigr)\right).
+\end{equation}
+On the left the length is $n$. The variables $P_i,Q_i$ have
+length $i$ and degrees $2i-2,2i$, respectively. The polynomial
+and exterior algebras specify the additive groups and the
+transport action.
+\end{proposition}
+
+\begin{proof}
+We spell out the integral basis on $C^{(b)}$. A class
+$\alpha\in H$ defines a class $\alpha^{(b)}$ in degree one by
+representing it by a map to the circle and multiplying the
+$b$ images. This construction respects homotopies and is
+additive under addition of divisors. Let $\eta$ be the degree-two
+class of the divisor of cycles containing a fixed point, independent
+of the point by connectedness. For $b=0$ only the unit is needed.
+For $b>0$ and an integral basis $(\alpha_i)$ of $H$, take
+\begin{equation}\label{eq:basis}
+  \alpha_{i_1}^{(b)}\cdots\alpha_{i_p}^{(b)}\eta^j,
+ \qquad i_1<\cdots<i_p,\qquad p+j\le b .
+\end{equation}
+The cellular description of symmetric products of orientable
+surfaces in Kallel and Salvatore \cite[Theorem~6, example~(4)
+and Corollary~12]{KS} gives torsion-free homology with these
+ranks in every degree. The cellular differential is zero for
+the surface with one two-cell attached by a product of
+commutators. The generators use $p$ different one-cells and
+the $j$th divided power of the two-cell, with $p+j\le b$.
+
+To see that~\eqref{eq:basis} gives the integral lattice, use
+cycles obtained by adding $p'$ loops dual to basis elements,
+a variable divisor in $C^{(j')}$ and $b-p'-j'$ fixed points.
+Pair in equal total degree. Represent the $j$ point conditions
+by distinct points away from the loops and fixed points. If
+$j>j'$ the intersection is empty. If $j=j'$ it fixes the
+variable divisor at one reduced configuration with multiplicity
+one, since the point coordinates there are independent. The
+remaining pairing on the loops is the exterior pairing by the
+addition rule for $\alpha^{(b)}$. Thus the matrix is triangular
+in blocks with unimodular diagonal. This proves the basis
+assertion. The classes defining the resulting map from exterior
+powers are natural for orientation-preserving transport.
+
+Now apply Theorem~\ref{thm:main} and integral K\"unneth.
+For $b=a_i$ every factor in length $b$ on $C^{(b)}$ acquires
+a total shift in degree of $2(i-1)b$. A monomial
+in~\eqref{eq:basis} corresponds to $p$ exterior generators,
+$j$ copies of $Q_i$ and $b-p-j$ copies of $P_i$. The same
+description works in families since the splittings exist over
+the base and the cohomology of the relative symmetric powers
+forms local systems. This proves~\eqref{eq:lattice}.
+\end{proof}
+
+\subsection{Smoothing a node}
+Let $Y$ denote the normalization of the integral one-nodal
+central curve of Theorem~\ref{thm:coinv}. Locally the smoothing
+has equation $xy=t$ in a disk with coordinate $t$. Let
+$V=\ZZ a\oplus\ZZ b$ with
+\begin{equation}\label{eq:T}
+                 T a=a,\qquad T b=b+a .
+\end{equation}
+After a choice of basis, the lattice $H$ with monodromy is
+$H^1(Y,\ZZ)\oplus V$, with trivial action on the first summand.
+Indeed, remove disks about the two preimages of the node and
+join the boundary circles by the annulus of the smoothing.
+Transport once around $t=0$ turns one end of the annulus by
+one turn relative to the other, since the angular coordinates
+sum to $\arg t$. Off the annulus the family with boundary
+is smoothly trivial over the disk. The waist circle is primitive
+and a crossing closed up by a path in the complement intersects
+it once. The twist fixes the waist and adds it, up to sign, to
+the crossing. Taking the dual basis and choosing signs gives
+\eqref{eq:T}. One may take the other cycles outside a regular
+neighbourhood of the two disks and the joining path on $Y$.
+Intrinsically the primitive vanishing line $L$ gives
+$L\subset L^\perp\subset H$ and $L^\perp/L\simeq H^1(Y,\ZZ)$.
+The splitting used above need not be canonical.
+
+Consequently the change in~\eqref{eq:lattice} from $Y$ to $C$
+is tensor product with
+\begin{equation}\label{eq:handle}
+              \bigotimes_{i=1}^m
+                 \Lambda^*(V[i,2i-1]_{\mathrm{gr}}).
+\end{equation}
+One can use any smooth surface containing $Y$ to form its
+multiple curve. With several nodes on an integral curve and
+independent local parameters the same construction uses disjoint
+joining paths and gives one such factor for each node, with its
+own local transport.
+
+Taking the alternating sum in ordinary degree and recording
+length by $u$ gives for a genus $g$ curve
+\[
+       \sum_{n\ge0}\chi(\Hilb^n(mC))u^n
+                   =\prod_{i=1}^m (1-u^i)^{2g-2}.
+\]
+The contribution of one handle is $\prod_{i=1}^m(1-u^i)^2$.
+In genus one all positive-length Euler characteristics vanish.
+The lattice~\eqref{eq:lattice} still contains a copy of the unit
+in degree zero at every length. The exponents $i$ in the handle
+factor arise from the lengths of the blocks of the curve ideal.
+The calculation concerns the ordinary nearby cohomology of a
+prescribed multiple curve.
+
+
+\section{Integral elementary divisors of monodromy}\label{sec:divisors}
+
+We distinguish an integral diagonal form, obtained by unimodular
+row and column operations, from Smith normal form, where the
+nonzero entries are ordered by divisibility. The prime-power
+elementary divisors may be read from either form by taking the
+positive prime valuations of its nonzero entries.
+
+\subsection{The simultaneous action}
+In~\eqref{eq:handle} isolate the sizes where the exterior degree
+in $V$ is one. The exterior degrees zero and two give trivial
+actions. After choosing bases in the fixed factors,
+the monodromy representation at a given length and cohomological
+degree is a direct sum of copies of $V^{\otimes s}$ for varying
+$s$, one tensor factor for each of the chosen sizes. All
+multiplicities here are specified by~\eqref{eq:lattice} and
+\eqref{eq:handle}. Write $D=T-1$.
+
+In the tensor basis the matrix of $D$ is the proper inclusion
+matrix of Aslaksen, Lee and Packer \cite[Definition~1.1]{ALP}.
+The following diagonal form is their calculation
+\cite[(2.7), Proposition~2.6 and the discussion before
+Theorem~2.7]{ALP} combined with Wilson's theorem
+\cite[Theorem~2]{Wil}. We give a proof using a triangular change
+of variables.
+
+\begin{proposition}[Aslaksen--Lee--Packer, Wilson]\label{prop:diag}
+On a copy of $V^{\otimes s}$, for $1\le h\le s$, a diagonal
+form of $D^h$ has the following nonzero entries. For each
+$0\le j\le s-h$ let $t=\min(j,s-j-h)$. Include
+\begin{equation}\label{eq:diag}
+  h!\binom{t+h-i}{h}
+  \quad\text{with multiplicity}\quad
+  \binom{s}{i}-\binom{s}{i-1},\qquad 0\le i\le t ,
+\end{equation}
+where $\binom{s}{-1}=0$. For $h>s$ the power vanishes.
+\end{proposition}
+
+\begin{proof}
+Identify the underlying lattice with
+\[
+           A=\ZZ[x_1,\ldots,x_s]/(x_1^2,\ldots,x_s^2)
+\]
+by sending $b$ in the $i$th copy to $1$ and $a$ to $x_i$.
+Then $D$ is multiplication by $\prod_i(1+x_i)-1$.
+The substitution
+\begin{equation}\label{eq:change}
+                  y_i=x_i\prod_{\nu<i}(1+x_\nu)
+\end{equation}
+preserves the square-zero relations. The square-free monomials
+in the $y_i$ are a basis, since their expansion in the $x_i$ is
+unitriangular in order of increasing degree. Telescoping gives
+$\prod_i(1+x_i)-1=\sum_i y_i$. Thus in this basis $D^h$ acts
+from degree $j$ to degree $j+h$ by $h!$ times the subset
+inclusion matrix. Here degree counts variables in a monomial,
+independently of the cohomological grading. Complementation and
+transposition reduce this matrix to the inclusion from $t$-subsets
+to $(t+h)$-subsets, with $2t+h\le s$.
+
+The required integral diagonalization is Wilson's theorem
+\cite[Theorem~2]{Wil}. We recall the basis argument
+\cite{Bier} to keep track of integrality. Let $M_k$ be free on the
+$k$-subsets of $\{1,\ldots,s\}$. For $A_0=\{a_1<\cdots<a_i\}$
+call $A_0$ admissible if $a_\nu\ge 2\nu$ for all $\nu$. Write
+\[
+       v_k(A_0)=\sum_{B\supseteq A_0,\ |B|=k} B .
+\]
+The vectors for admissible $A_0$ with $|A_0|\le\min(k,s-k)$
+are a basis of $M_k$. To prove this, induct on $s$, starting
+with $k=0$ or $s=0$. For $1\le k\le s/2$ first project onto
+the subsets omitting $s$. The vectors with $s\notin A_0$
+project to the basis for $k$ on $s-1$ letters. When $2k=s$
+there is no admissible $k$-subset omitting $s$, as required.
+Those with $s\in A_0$ are a basis of the kernel by deleting
+$s$ and using the assertion for $k-1$ on $s-1$ letters. For
+$k>s/2$, complementation sends $v_k(A_0)$ to
+\[
+            \sum_{B\subseteq A_0}(-1)^{|B|}v_{s-k}(B)
+\]
+by inclusion-exclusion. Every such $B$ is admissible.
+This change is triangular with diagonal entries $\pm1$, proving
+the basis assertion for the remaining $k$.
+
+The map summing over supersets of size $t+h$ now takes
+$v_t(A_0)$ to
+$\binom{t+h-i}{h}v_{t+h}(A_0)$ by counting intermediate
+$t$-subsets. All these target vectors belong to the basis since
+$t\le s-t-h$. The number of admissible sets of size $i\le s/2$
+is $\binom{s}{i}-\binom{s}{i-1}$ by subtracting the basis counts
+for $i$ and $i-1$. This proves~\eqref{eq:diag} including the
+factor $h!$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:coinv}]
+For $h=1$ the entries on a summand indexed by $s\ge1$ include
+all integers between $1$ and $\lfloor(s+1)/2\rfloor$ and no
+others. Indeed $t$ ranges up to $\lfloor(s-1)/2\rfloor$.
+The cokernel on this summand contains an element of order the
+prime power $q$ exactly when some entry is divisible by $q$,
+or equivalently $s\ge2q-1$. Such a summand requires $s$
+different sizes, hence $m\ge s$ and $n\ge s(s+1)/2$. Conversely
+choose sizes $1,\ldots,s$ and fill any excess length by powers
+of $P_1$. This proves~\eqref{eq:threshold}.
+
+At $n=q(2q-1)$ the only possible term giving this order uses
+these first $s=2q-1$ sizes, each once, with no other factors
+of positive length. Its cohomological degree is
+$\sum_{\nu=1}^s(2\nu-1)=s^2$. Only $j=q-1$ and $i=0$ give
+a multiple of $q$ in~\eqref{eq:diag}, and this entry is $q$
+with multiplicity one.
+\end{proof}
+
+\begin{example}\label{ex:six}
+At length three with $m\ge2$, the two sizes $1,2$ give $V\otimes V$.
+Here $D^2(b\otimes b)=2a\otimes a$ and the other three basis
+vectors are killed by $D^2$. The image of $D$ itself is generated
+by $a\otimes a$ and $a\otimes b+b\otimes a$ and is saturated.
+At length six with $m\ge3$, consider the three sizes $1,2,3$.
+In the coordinates~\eqref{eq:change} the map from monomials of
+degree one to those of degree two has matrix
+\[
+                  \begin{pmatrix}
+                     1&1&0\\
+                     1&0&1\\
+                     0&1&1
+                  \end{pmatrix}.
+\]
+Its determinant is $-2$. The element of order two in the
+coinvariants involves all three sizes and survives the addition
+of further trivial summands.
+\end{example}
+
+More generally the largest possible $s$ in length $n$ is
+$d=\max\{s\le m:s(s+1)/2\le n\}$, with $s\ge0$.
+For $n>0$ we have $D^{d+1}=0$ and every nonzero Smith factor of
+$D^d$ is $d!$. These divisibilities concern the integral local
+system on the smooth fibres. They do not require a splitting of
+nearby cycles on the singular fibre.
+
+\begin{thebibliography}{JKMRS}
+
+\bibitem[ALP99]{ALP}
+H.~Aslaksen, S.~T.~Lee and J.~Packer, \emph{$K$-theory for the
+integer Heisenberg groups}, $K$-Theory \textbf{16} (1999), 201--227,
+\href{https://doi.org/10.1023/A:1007785106768}{doi:10.1023/A:1007785106768}.
+
+\bibitem[Bej]{Bej}
+D.~Bejleri, \emph{The motivic Hilbert zeta function of a planar
+$n$-fold thickening of a smooth curve}, preliminary draft, September 13, 2023,
+\href{https://math.umd.edu/~dbejleri/non_reduced_hilbert_zeta.pdf}{author's manuscript}.
+
+\bibitem[Bie93]{Bier}
+T.~Bier, \emph{Remarks on recent formulas of Wilson and Frankl},
+European J. Combin. \textbf{14} (1993), 1--8,
+\href{https://doi.org/10.1006/eujc.1993.1001}{doi:10.1006/eujc.1993.1001}.
+
+\bibitem[BM]{BM}
+T.~Braden and C.~Mautner, \emph{Perverse sheaves on symmetric
+products of the plane}, preprint (2024),
+\href{https://arxiv.org/abs/2208.14351v3}{arXiv:2208.14351v3}.
+
+\bibitem[dCM00]{dCM}
+M.~A.~A.~de Cataldo and L.~Migliorini, \emph{The Douady space
+of a complex surface}, Adv. Math. \textbf{151} (2000), 283--312,
+\href{https://doi.org/10.1006/aima.1999.1896}{doi:10.1006/aima.1999.1896}.
+
+\bibitem[GS93]{GS}
+L.~G\"ottsche and W.~Soergel, \emph{Perverse sheaves and the
+cohomology of Hilbert schemes of smooth algebraic surfaces},
+Math. Ann. \textbf{296} (1993), 235--245,
+\href{https://doi.org/10.1007/BF01445104}{doi:10.1007/BF01445104}.
+
+\bibitem[HJO]{HJO}
+Y.~Huang, R.~Jiang and A.~Oblomkov, \emph{Sheaves on nodal
+singularities I}, \href{https://arxiv.org/abs/2610.34676}{arXiv:2610.34676}.
+
+\bibitem[JKMRS]{JKMRS}
+S.~Jindal, A.~Kaushik, S.~Monavari, A.~T.~Ricolfi and
+S.~Schlegel Mejia, \emph{Purity and Quot schemes on surfaces},
+\href{https://arxiv.org/abs/2611.37716}{arXiv:2611.37716}.
+
+\bibitem[KS06]{KS}
+S.~Kallel and P.~Salvatore, \emph{Symmetric products of two
+dimensional complexes}, in \emph{Recent Developments in Algebraic
+Topology}, Contemp. Math. \textbf{407}, Amer. Math. Soc.,
+Providence, RI, 2006, 147--161,
+\href{https://doi.org/10.1090/conm/407/07675}{doi:10.1090/conm/407/07675}.
+
+\bibitem[Lua26]{Lua}
+Y.~Luan, \emph{Irreducible components of Hilbert scheme of points
+on non-reduced curves}, J. Singul. \textbf{29} (2026), 199--216,
+\href{https://doi.org/10.5427/jsing.2026.29h}{doi:10.5427/jsing.2026.29h}.
+
+\bibitem[Nak]{Nak}
+H.~Nakajima, \emph{Jack polynomials and Hilbert schemes of points
+on surfaces},
+\href{https://arxiv.org/abs/alg-geom/9610021}{arXiv:alg-geom/9610021}.
+
+\bibitem[Wil90]{Wil}
+R.~M.~Wilson, \emph{A diagonal form for the incidence matrices of
+$t$-subsets vs.\ $k$-subsets}, European J. Combin. \textbf{11}
+(1990), 609--615,
+\href{https://doi.org/10.1016/S0195-6698(13)80046-7}{doi:10.1016/S0195-6698(13)80046-7}.
+
+\end{thebibliography}
+\end{document}

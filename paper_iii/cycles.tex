@@ -1,0 +1,245 @@
+\section{The logarithm with support}\label{sec:cycles}
+
+The integral formula uses symmetric powers of the singular
+contributions. Passing to the ordinary logarithm retains the terms
+in which one contribution occurs several times. We describe these
+terms on the support, including the excess from a nontransverse
+intersection. The repetition of a single point must be distinguished from
+an orbit of distinct points under a group action.
+
+The diagonal calculation is related to tensor-power
+Riemann--Roch \cite[\S3]{kock}. For symmetric products a formula
+in homology for the Todd transformation is given in
+\cite[Theorem~1.7(b)]{cms}. We keep the coherent class with
+support and the Koszul factor from the equations defining it.
+
+\subsection{A cycle of equal factors}
+Let $R_0\to T_0$ be a smooth morphism of smooth quasi-projective
+varieties and $R=R_0\times_{T_0}T$, with $T$ smooth and
+$G$-quasi-projective. As before $G$ is complex reductive. Assume
+that $G$ acts on $T$ over $T_0$ and trivially on $R_0$. This
+condition on the action ensures that no element can permute
+different positions in a fibre. Let $D\subset R$ be invariant and
+closed. On $R^{(n)}_T$ use coherent classes with support on the
+cycles in $D$, that is, on $D^{(n)}_T$. This is a closed subscheme
+by exactness of finite invariants. D\'evissage identifies the group
+with $G_0^G(D^{(n)}_T)$. Form all convolutions by derived exterior
+products on the ambient spaces over $T$. We require no flatness
+of $D$.
+
+For a bundle $V$ set
+\[
+ [k]_w=1+w+\cdots+w^{k-1},\qquad
+ \theta_k(V)=\prod_{w}[k]_w ,
+\]
+where $w$ runs over the multiplicative roots of $V$. In particular
+$\theta_k(\Omega^1_{R/T})$ is invertible over $\QQ$, since it comes
+from an ordinary bundle of positive rank on $R_0$. Here we use
+nilpotence of the rank-zero ideal on a smooth quasi-projective
+variety, which also follows by the dimension filtration on coherent
+classes. Tensoring by a line minus one lowers support dimension by
+trivializing at the generic points. The splitting principle gives
+the general assertion.
+
+Suppose $D$ is the zero scheme of an invariant section $s$ of a
+bundle $V$ on $R$. Let $\mathcal K$ be its Koszul complex, with
+last term $\OO_R$ in degree zero. Write $\delta_j$ for repetition
+of a point $j$ times. For virtual bundles $B_j$ on $R$, possibly
+series in $\kappa$, put
+\[
+ \mathcal Z=\Sym_\star
+        \left(\sum_{j\geq1}q^j\delta_{j*}([\mathcal K]_D B_j)\right).
+\]
+Restrictions to $D$ of classes acting on $G_0^G(D)$ will be understood.
+
+\begin{proposition}\label{prop:cycle}
+With the indicated supports, in rational equivariant coherent theory,
+\begin{equation}\label{eq:cycle}
+ [q^n]\log_\star\mathcal Z
+   =\delta_{n*}\left([\mathcal K]_D
+       \sum_{k\mid n}
+        \frac{\theta_k(V^\vee)}{k\,\theta_k(\Omega^1_{R/T})}
+                         \psi^k B_{n/k}\right).
+\end{equation}
+The Adams operation acts also on $\kappa$. For $D=R$ take $V=0$.
+\end{proposition}
+
+\begin{proof}
+The projector onto invariants averages the permutation traces, taken
+after finite pushforward from the ordered product. For a permutation
+with several cycles the trace is the convolution of the traces of
+its cycles, since the action and the exterior products separate into
+these groups before addition. Grouping permutations with $m_k$
+cycles of size $k$ gives the factors $1/(k^{m_k}m_k!)$. Thus
+the logarithm retains a single cycle, of multiplicity $1/k$.
+We may compute separately for each generator length $j$.
+
+Let $\sigma$ be a $k$-cycle, $H=\langle\sigma\rangle$, and
+$\Delta:R\to R^k_T$ the diagonal. After evaluating the $H$-character
+at $\sigma$, pushforward by $\Delta$ from classes supported on $D$
+to classes supported on $D^k_T$ is an isomorphism. We give the
+argument because of the other group action. Use complex coefficients
+and the idempotent of $\sigma$ in the complexified representation
+ring of $H$. Off the diagonal stratify the ordered power by the
+proper stabilizers $H'\subsetneq H$. On each stratum a nontrivial
+character of $H/H'$ acts by tensoring by a line pulled back from
+the quotient of the corresponding stratum of $(R_0)^k_{T_0}$.
+Indeed $H/H'$ acts freely there, and the $G$-action is trivial
+on this quotient. The character line descends along the finite
+\'etale torsor. Tensoring by the line minus one is nilpotent also
+on the equivariant group with support, by filtering the quotient
+into finitely many pieces on which the line trivializes and using
+localization. Its value at $\sigma$ is nonzero after subtracting
+one. Thus these strata contribute zero. Localization with support
+now gives surjectivity. By self-intersection the composite
+$\LL\Delta^*\Delta_*$ is multiplication, at $\sigma$, by
+\[
+ \prod_{\substack{\zeta^k=1\\\zeta\ne1}}
+    \lambda_{-1}(\zeta\Omega^1_{R/T})
+                 =\theta_k(\Omega^1_{R/T}),
+\]
+which gives injectivity and the inverse. All pullbacks here have
+finite Tor dimension. Equivalently one tensors the diagonal
+resolution with the supported complex and takes the class with
+the resulting support.
+
+On restriction to the diagonal the $k$ identical Koszul equations
+split into one with section $s$ and $k-1$ zero sections with the
+nontrivial eigencharacters. They give
+$[\mathcal K]_D\theta_k(V^\vee)$, with no regularity hypothesis
+on $s$. The graded trace on the remaining $k$ factors gives
+$\psi^k B_j$. For a sum of lines only constant choices along the
+cycle contribute. An odd line contributes the product of the sign
+$(-1)^{k-1}$ of the permutation and $(-1)^k$ of the shift, hence
+one minus sign. Filtration by the splitting principle gives the
+same rule for virtual bundles.
+
+Finally the support map from the ordered product sends the diagonal
+to $\delta_{kj}$. The target has trivial $H$-action, so evaluating
+its character is precisely taking the trace. This proves
+\eqref{eq:cycle} over $\CC$. The formula is rational and scalar
+extension from $\QQ$ is faithful.
+\end{proof}
+
+\subsection{The first jet of the equation}
+For example, take the surface $S/T$ of Theorem~\ref{thm:cartier}
+with trivial group, or with the action just specified for $R$.
+Push \eqref{eq:all-weights} along the inclusion into the symmetric
+powers of $S/T$. For the singular factors use \eqref{eq:incidence} and the
+filtrations of the tensor powers with support, so that these
+factors retain their classes on cycles in $\Sigma$.
+On the surface, take $V$ to be the bundle of first principal parts
+of $M$ relative to $T$ and $s$ the first jet of $f$. Its zero
+scheme is $\Sigma$. The Koszul complex of this jet is the push
+of $\cJ_{Y/T}$ with support. Indeed the quotient line $M$ of
+$V$ gives the regular equation $f$ and the kernel
+$\Omega^1_{S/T}\otimes M$ gives its two derivatives modulo $f$.
+The comparison is reduction modulo $f$ followed by restriction of
+the exterior generators to the kernel. It is a quasi-isomorphism
+in every local splitting.
+
+Let $a,b$ be the cotangent roots of $S/T$, $e=M^{-1}$ and
+$U_j=\sum_r\kappa^r U_{j,r}(a,b,e)$. It follows that the length
+$n$ coefficient of the logarithm of the singular factor, with
+support on cycles in $\Sigma$, is the diagonal push of
+\begin{equation}\label{eq:jet-log}
+ [\cJ_{Y/T}]_\Sigma\sum_{k\mid n}
+ \frac{[k]_e[k]_{e/a}[k]_{e/b}}{k[k]_a[k]_b}\,\psi^k U_{n/k}.
+\end{equation}
+In this formula every bundle acts by its restriction to $\Sigma$,
+so the displayed class on the singular scheme uses only the
+intrinsic data of Theorem~\ref{thm:incidence}. In particular the formula retains the Koszul class at a zero
+scheme of excess dimension.
+
+\subsection{The intrinsic formula}
+The same logarithm has a meaning in the absence of a global surface.
+
+\begin{theorem}\label{thm:intrinsic-log}
+Let $Y/T$ be a projective family as in Theorem~\ref{thm:transfer}.
+In ordinary rational coherent theory on $X_n$ with support on
+$\Sigma^{(n)}_T$, the coefficient of $q^n$ in
+$\log_\star[\Sym_\star(\cP)]$ is the diagonal push of
+\eqref{eq:jet-log}, with $a,b$ the roots of $V$ on $\Sigma$ and
+$e=E$ as in Theorem~\ref{thm:incidence}.
+\end{theorem}
+
+The inverses here act on the coherent group. A bundle of constant
+rank differs from its rank by an operator lowering support dimension,
+by trivialization on dense opens. In particular the inverses used in
+the theorem act also on a singular scheme.
+
+\begin{proof}
+Pass first to the simultaneous family over $B$ in the proof of
+Theorem~\ref{thm:incidence}. For this paragraph write $Y$ for
+the universal curve in the projective bundle $Z/B$, and
+$j:\Sigma\hookrightarrow Z$ for its smooth singular incidence.
+Closed push to the symmetric powers of $Z$ identifies the two
+groups with support on cycles in $\Sigma$, since both are identified
+by d\'evissage with the same group. It preserves the exterior
+products over $B$, by flatness of the symmetric powers of $Y$
+and $Z$ over $B$ and the projection formula for the base diagonal.
+Thus we may work on the smooth $Z/B$ with the generators
+$j_* U_l(V,E)$ on $Z$ before repetition, by \eqref{eq:incidence}.
+
+For a regular immersion $j$ and a bundle $A$ on its source the
+$k$-cycle in the proof of Proposition~\ref{prop:cycle} has numerator
+$\theta_k(N_j^\vee)\psi^k A$ on $\Sigma$. To see this, derived
+restriction to the diagonal gives the derived tensor power of
+$j_* A$ over $\OO_Z$. Its cohomology in degree $-i$ is
+\[
+  j_*\left(A^{\otimes k}\otimes
+     \Lambda^i\big(N_j^\vee\otimes(\CC^k/\CC)\big)\right),
+\]
+where $\CC$ denotes the diagonal line. Indeed use $k$ copies of
+a local Koszul resolution. Differences of the generators are
+cycles, and their classes in degree $-1$ transform by the change
+of generators modulo the ideal. They span the kernel of summation,
+identified by averaging with $\CC^k/\CC$. Exterior multiplication
+gives the stated identification, which is therefore global. The
+bundle factors transform by their restrictions to $\Sigma$.
+The cyclic trace on these cohomology sheaves gives the numerator
+even when the tensor power does not split.
+
+Let $N^\vee$ be the conormal of $Y$ in $Z$. On $\Sigma$ the
+two-term presentation gives
+\[
+ [N^\vee|_\Sigma]=[\Omega^1_{Z/B}|_\Sigma]-[V]+[E].
+\]
+The conormal of $\Sigma$ in $Y$ is $V^\vee E$. Indeed the first
+variation, modulo the square of its ideal, of the conormal map
+$N^\vee\to\Omega^1_{Z/B}|_Y$ takes its kernel $E$ to its cokernel
+$V$ tensored by the conormal of $\Sigma$ in $Y$. Lift an element
+of the kernel locally and project its image modulo the ideal
+squared to the cokernel. Changing the lift contributes zero there.
+The resulting map from $V^\vee E$ is an isomorphism, since after
+elimination of the smooth equations it gives the two partial
+derivatives, a regular sequence in the simultaneous family.
+The conormal sequence for the two regular immersions thus gives
+\[
+ \frac{\theta_k(N_j^\vee)}
+      {\theta_k(\Omega^1_{Z/B}|_\Sigma)}
+    =\frac{\theta_k(E)\theta_k(V^\vee E)}{\theta_k(V)} .
+\]
+This proves the formula on the simultaneous family. Finally
+specialize along $T\to B$ as at the end of
+Section~\ref{sec:incidence}. The exterior products on the ambient
+symmetric powers, the finite pushes and the invariant projectors
+commute with this pullback. The terms supported on the diagonal
+restrict by the same Tor calculation as in \eqref{eq:incidence}.
+It replaces $[\OO_\Sigma]$ on the universal incidence by
+$[\cJ_{Y/T}]_\Sigma$ on the given incidence. Inverses commute with
+this calculation by the projection formula. This proves the theorem.
+\end{proof}
+
+\begin{example}\label{ex:cycle-orbit}
+The assertion about the small diagonal can fail for a group acting
+on the positions. Take $R$ to consist of two points interchanged
+by a group of order two. Put one trivial even generator at each
+point in length one with the exchange action. At the cycle using
+both points the second symmetric power is the trivial line.
+The convolution square of the generator there is the regular
+representation, since the two orders are interchanged. Thus the
+quadratic logarithm contains half the difference of the trivial
+and sign characters on this mixed cycle. The symmetric algebra
+itself always keeps the permutation, as in \eqref{eq:node-orbits}.
+\end{example}

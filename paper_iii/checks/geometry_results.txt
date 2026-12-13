@@ -1,0 +1,11 @@
+PASS direct multiplier reduction m=3..14,25. Old m=3 coefficient fails.
+PASS two differentials, flip and associator on the finite sign range.
+PASS cubic overlap, moving nonlinear change and nonconstant frame. Missing frame fails.
+m = 2 even and odd (rank, nilpotency index) [(2, 2), (3, 3)]
+m = 3 even and odd (rank, nilpotency index) [(8, 5), (10, 6)]
+m = 4 even and odd (rank, nilpotency index) [(18, 8), (21, 9)]
+m = 5 even and odd (rank, nilpotency index) [(32, 11), (36, 12)]
+m = 6 even and odd (rank, nilpotency index) [(50, 14), (55, 15)]
+m = 7 even and odd (rank, nilpotency index) [(72, 17), (78, 18)]
+m = 8 even and odd (rank, nilpotency index) [(98, 20), (105, 21)]
+PASS direct bottom differential and moment action for 7 mergers.

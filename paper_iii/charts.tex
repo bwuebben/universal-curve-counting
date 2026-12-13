@@ -1,0 +1,220 @@
+\section{Hilbert schemes in a simultaneous deformation}\label{sec:charts}
+
+We work with flat proper families $Y\to T$ of geometrically reduced
+curves of pure dimension one, locally planar in every geometric fibre.
+The base is a smooth quasi-projective complex variety. The construction
+is local on the base, so we also use smooth scheme charts locally of finite
+type. We put
+\[
+ H_n=Y^{[n]}_T,\qquad X_n=Y^{(n)}_T,\qquad
+ \nu_n:H_n\longrightarrow X_n,\qquad H_0=X_0=T .
+\]
+These are the relative Hilbert scheme of points, symmetric power and
+cycle morphism. We use their formation on scheme charts and descent for
+algebraic spaces. In characteristic zero the cycle of a finite locally
+free algebra is given by the determinant of multiplication, viewed as
+a multiplicative polynomial law. It gives an ordinary symmetric power
+\cite[Definition~3.1 and \S6]{rydh2},
+\cite[Definition~4.3.1]{rydh3}, \cite[Corollary~4.2.5]{rydh}.
+The map $\nu_n$ is proper. Indeed, on projective charts the
+Hilbert scheme is projective over the base and the symmetric
+power is separated. Such charts suffice by the local projectivity
+used in Section~\ref{sec:descent}. We also use it for
+open curves obtained by restricting the support in a projective
+compactification. Addition of cycles is finite, as is seen on the
+ordered powers by taking the quotient by a subgroup of the symmetric
+group and then by the full group.
+
+\subsection{The product to be constructed}
+Use the derived category of quasi-coherent complexes with its mapping
+spaces, so that algebra structures include their coherence data. Write
+$D^b_{\rm coh}$ for its bounded coherent subcategory. On sequences of
+complexes on the $X_n$ the convolution of terms in lengths $i,j$ is
+\[
+ F\star G=\RR{\rm add}_*(F\boxtimes_T^{\LL}G)
+       \quad\text{on }X_{i+j}.
+\]
+The ordinary product $X_i\times_T X_j$ suffices since the $X_i$ are
+flat over $T$, by finite group averaging. A second grading will be
+added under convolution, with the cohomological signs specified below.
+All direct sums in the sequel are taken in a fixed bidegree before any
+completion. On a smooth base the derived exterior product of two
+bounded coherent complexes is bounded coherent, by the regularity of
+the base diagonal.
+
+Set
+\[
+ \cC_{n,r}(Y/T)=\RR\nu_{n*}(\LL\Lambda^r L_{H_n/T})[r].
+\]
+Its unit is $\cC_{0,0}=\OO_T$. The following result concerns actual
+multiplications of these complexes. We first describe the desired
+normalization. For an ordered partition of the length into positive
+parts $n_1,\ldots,n_k$, over the open of distinct points the product of
+the Hilbert schemes is the finite \'etale cover parametrizing ordered
+subdivisions. Pull the forms from the blocks, take their wedge product
+in block order and sum over all the subdivisions. We include each
+subdivision once. In particular the product of $n$ units of exterior
+degree zero in length one has value $n!$ there.
+
+\begin{theorem}\label{thm:transfer}
+The complexes $\cC_{n,r}(Y/T)$ carry a natural unital commutative
+algebra structure for convolution, with the preceding normalization.
+For a cycle separated into disjoint groups, the direct images
+identify with the exterior products of the complexes of the groups,
+summed over the distributions of exterior degree. Under this
+identification the product on each summand of the source is the
+product of the corresponding subdivision maps in the separate groups.
+The construction commutes with isomorphisms of families and derived
+base change between the indicated bases.
+\end{theorem}
+
+The proof occupies this section and the next two. We shall construct
+the operations first on the \emph{absolute} forms on the Hilbert schemes
+of an auxiliary family. On that family a strict dimension estimate
+allows us to verify all identities where the marked points are distinct.
+Only then do we pass to relative forms and specialize to $Y/T$.
+Uniqueness on the distinct locus is asserted for the absolute operations
+on the auxiliary family.
+
+\subsection{The dimension estimate}
+Write $B$ for a smooth auxiliary base of pure dimension $d$.
+For a subdivision $\lambda=(n_1,\ldots,n_k)$ let
+\[
+ H_\lambda=H_{n_1}\times_B\cdots\times_B H_{n_k},\qquad
+ p_\lambda:H_\lambda\longrightarrow X_n
+\]
+be the product of the cycle morphisms followed by addition. Let
+$D_n\subset X_n$ denote the closed locus of cycles having a repeated
+point. Fix a bound $N$ on the lengths under consideration. The needed
+conditions for $1\leq n\leq N$ are
+\begin{align}
+ &H_n\text{ is smooth over }\CC,\text{ of pure dimension }d+n,
+             \text{ and flat over }B, \label{eq:chart-smooth}\\
+ &\dim\bigl((H_\lambda\times_{X_n}H_n)|_{D_n}\bigr)<d+n
+                  \quad\text{for every }\lambda . \label{eq:inc-bound}
+\end{align}
+In the second line $H_n$ maps by $\nu_n$. This includes the one-part
+subdivision, with two potentially different ideals on the same cycle.
+These conditions are imposed on the auxiliary family only.
+
+We use local plane presentations. Such a presentation exists \'etale
+locally for a flat family with planar fibres. Embed an affine
+neighbourhood in a smooth relative affine space. In the fibre choose
+equations with independent differentials eliminating all but two
+coordinates, adding a variable at a smooth point if necessary. These
+equations lift to elements of the ideal of the family by flatness.
+They cut out a smooth relative surface near the point. In this surface
+a lift of the remaining plane equation generates the ideal by Nakayama's
+lemma, and is a relative nonzerodivisor by flatness. We may work in
+separate charts at different points of a finite support. Under an
+\'etale map of curves we restrict to the open where the map is injective
+on the whole geometric support. The induced chart on symmetric powers
+is \'etale \cite[Propositions~3.3.6 and 3.3.15]{rydh}. On Artin local tests the idempotents of a finite
+algebra split it according to the support of its special fibre.
+Formal \'etaleness lifts each factor uniquely once its support point
+has been lifted. The resulting cycle agrees with the prescribed lift,
+by the open diagonal of the \'etale map on cycles. The comparison
+with the pullback of the Hilbert scheme to the support chart is
+therefore formally \'etale, bijective on geometric points and locally
+of finite presentation, hence an isomorphism. The same condition on the whole
+support applies at once to every subdivision.
+
+At points $P$ in a fibre over $s\in B$ let $f_P$ be the local
+equations, with parameters $x,y$ on the ambient surface in each chart.
+Denote its local ring in the fibre by $R_P$ with maximal ideal
+$\mathfrak m_P$. A tangent vector to $B$ differentiates the equations
+modulo their Jacobian ideals and the equations themselves. The
+resulting map
+\begin{equation}\label{eq:jets}
+ T_s B\longrightarrow
+ \bigoplus_P R_P/(f_P,\partial_x f_P,\partial_y f_P,
+                         \mathfrak m_P^{m_P})
+\end{equation}
+is the first-order deformation map followed by truncation. Its
+surjectivity is independent of the coordinates and of multiplication
+of an equation by a unit.
+
+\begin{lemma}\label{lem:jets}
+For a flat family of locally planar curves the schemes $H_n$ are flat
+local complete intersections over the base, of relative dimension $n$.
+If \eqref{eq:jets} is surjective for all configurations of distinct points
+with $m_P\geq1$ and $\sum m_P\leq N$, then
+\eqref{eq:chart-smooth} and \eqref{eq:inc-bound} hold through length $N$.
+For this assertion the plane equations may have nonreduced Cartier fibres.
+\end{lemma}
+
+\begin{proof}
+We use the bound $m-1$ on the dimension of the punctual Hilbert scheme
+of a smooth surface in length $m$. To recall a proof, choose formal
+coordinates and frame the length $m$ quotient. It is given by two
+commuting nilpotent matrices and a cyclic vector. Fix the Jordan type
+of the first matrix and let $c$ be the dimension of its centralizer.
+Its orbit has dimension $m^2-c$. The second matrix lies in the
+trace-zero hyperplane of that centralizer, since the identity has
+nonzero trace. The vector adds at most $m$ dimensions. Removing the
+frame subtracts $m^2$, giving the bound. This dimension calculation
+may be made on the reduction. Indeed the $m$th power of the ideal of
+the origin kills every geometric quotient and hence the locally free
+universal quotient over the reduced punctual scheme.
+
+In a fixed curve fibre the distinct support points contribute at
+most one dimension each. Adding the punctual bounds gives at most $n$.
+The relative surface Hilbert schemes are smooth of relative
+dimension $2n$. Indeed, disjoint \'etale coordinate neighbourhoods
+of the support reduce the assertion to products of Hilbert schemes of
+the plane over the base, by Fogarty's theorem \cite[Theorem~2.4]{fogarty}.
+On these schemes the equations that the
+subscheme lie on the curve are the $n$ components of the tautological
+section. The fibre dimension bound makes them a regular sequence in
+every fibre. The fibrewise flatness criterion applied successively
+gives the relative complete intersection and flatness assertions.
+This also identifies the relative cotangent complex with the two-term
+complex of the presentation.
+
+For absolute smoothness consider the differential of the tautological
+section. In a quotient of length $m_P$ at $P$, every multiple of
+$\partial_x f_P$ or $\partial_y f_P$ is supplied by varying the ideal
+by an infinitesimal vector field. The choices are independent at
+distinct supports. As $f_P$ and $\mathfrak m_P^{m_P}$ vanish in this
+quotient, \eqref{eq:jets} supplies the remaining values. The differential
+is onto, proving \eqref{eq:chart-smooth}.
+
+It remains to control the incidence of a source tuple and a target
+ideal. Label the distinct support points and fix the lengths assigned
+to each source factor there. At one such point of multiplicity $m$
+suppose there are $k$ nonempty source ideals of lengths $e_j$ with
+$\sum e_j=m$, and one target ideal of length $m$. We first justify
+counting linear conditions in the space of abstract equation jets.
+
+On the product of the ambient surface charts over $B$ take the
+$(m-1)$-jet at each moving point in coordinates centred at that
+point, using the multiplicity at that point. Allow independent
+invertible coordinate jets fixing the origin and independent units
+multiplying the equations. The map to the product of the vector spaces
+of jets is smooth near the configurations in question. Indeed the
+motion of a point supplies constant vector fields. The coordinate jets
+supply the remaining vector fields, and the units supply the multiples
+of the equations. Their simultaneous cokernel is covered by
+\eqref{eq:jets}. This gives a surjective differential between smooth
+spaces. For order zero only translations and units are needed. Change
+the punctual ideals by the same coordinate jets. This is an
+isomorphism on the product with the auxiliary groups. Membership of the
+jets in all these ideals can now be counted before pulling back by the
+smooth map. Upon returning to the original incidence we subtract the
+dimensions of the auxiliary groups.
+
+For fixed ideals the target imposes $m$ independent linear conditions.
+The source ideals have at most $\sum_j(e_j-1)=m-k$ parameters and
+the target at most $m-1$. Including the position in the ambient surface
+gives an upper bound
+\[
+                 2+(m-1)+(m-k)-m=m+1-k
+\]
+on the contribution of this point beyond the base dimension.
+If $k\geq2$ this is strictly less than $m$. If $k=1$ and the two
+length $m$ ideals differ, their distinct kernels impose at least
+$m+1$ conditions together. If they agree, there is only one punctual
+factor, giving the bound $2+(m-1)-m=1$. Thus every repeated point
+contributes strictly less than its multiplicity, and each simple point
+contributes at most one. Summing proves \eqref{eq:inc-bound}.
+\end{proof}

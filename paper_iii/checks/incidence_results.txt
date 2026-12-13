@@ -1,0 +1,8 @@
+n = 1 Laurent monomial counts at weights 0..5 [0, 1, 1, 1, 1, 1]
+n = 2 Laurent monomial counts at weights 0..5 [0, 1, 5, 12, 22, 35]
+n = 3 Laurent monomial counts at weights 0..5 [0, 1, 12, 39, 88, 155]
+n = 4 Laurent monomial counts at weights 0..5 [0, 1, 22, 88, 208, 390]
+n = 5 Laurent monomial counts at weights 0..5 [0, 1, 35, 155, 390, 756]
+PASS determinant-corrected exchange in 10 off-diagonal pairs. Untwisted fails throughout.
+PASS 30 symmetric integral Laurent tests, all first weights and the pair formula.
+Omitting the graded repeated-copy correction introduced a nonmonomial denominator.
