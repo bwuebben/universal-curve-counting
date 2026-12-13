@@ -1,0 +1,210 @@
+\section{The integral localization morphism}\label{sec:attachment}
+
+We now prove Theorem~\ref{thm:attach}. Euler integration over the
+punctured multiplier loses exactly the distinction between
+restriction and corestriction that is important here. We first
+prove a local assertion about the actual restriction map for
+nearby cycles. It applies both to the multiplier and to the
+transverse cubic.
+
+\subsection{Restriction to a meridian}
+Let $P$ be a nonconstant weighted homogeneous polynomial with
+positive integer weights and degree $d>0$, and put
+$G(w,v)=w^a P(v)$, $a>0$. Let $\iota$ be the inclusion of
+the $w$-axis in the central fibre and $j$ the punctured axis.
+
+\begin{lemma}\label{lem:angle}
+The adjunction
+\[
+       \iota^*\psi_G\ZZ\longrightarrow
+               \RR j_*j^*\iota^*\psi_G\ZZ
+\]
+is an isomorphism near the origin. On the punctured axis the
+fibre is the cohomology complex of $P^{-1}(1)$ with transport
+given by the inverse $a$th power of the Milnor monodromy of $P$.
+\end{lemma}
+\begin{proof}
+Use the exponential cover in the definition of nearby cycles.
+On the complement of $G=0$ the covering space is
+\[
+       \mathcal T=\{(w,v,l): w^aP(v)=\exp(l)\},\qquad l\in\CC .
+\]
+Write $\lambda\cdot v$ for weighted dilation. The inverse image
+in $\mathcal T$ of a product of balls centred at zero includes
+by a homotopy equivalence. Indeed simultaneous dilations
+\[
+ (w,v,l)\longmapsto
+       (\lambda w,\lambda\cdot v,l+(a+d)\log\lambda),
+                         \qquad 0<\lambda\le1,
+\]
+shrink into those balls using a continuous positive choice of
+$\lambda$ depending on the radii of the point. Interpolation
+to one preserves the smaller domain on it. These products
+are cofinal neighbourhoods of the origin, so the stalk is
+computed by cochains on $\mathcal T$.
+
+On the punctured axis a small circle computes cohomology on
+the punctured disk by local constancy. To compute on the circle
+take a cofinal family of neighbourhoods consisting of thin
+open annuli times transverse balls. This gives the cohomology
+of the restriction by continuity of sheaf cohomology on a
+compact subset, applied to the derived direct image from the
+cover. For each such neighbourhood its inverse image includes
+into $\mathcal T$ by a homotopy equivalence. First allow all
+$v$, using the preceding shrinkage with $w$ fixed and the
+translation $l\mapsto l+d\log\lambda$. Then retract the
+$w$-radius to the circle while translating $l$ by $a$ times
+the logarithm of the radial ratio. In particular the restrictions
+from small product neighbourhoods of the origin to these annular
+neighbourhoods are quasi-isomorphisms. This is the map defining
+adjunction, with the circle taken inside each smaller disk.
+It proves the first assertion.
+
+For $w\ne0$ a local logarithm identifies the fibres with
+$\CC\times P^{-1}(1)$ by the dilation parameter
+$\exp((l-a\log w)/d)$. Going around $w=0$ gives the stated
+transport. The same positive dilation argument for $P$ alone
+identifies the cohomology of its affine unit fibre with that
+of the local Milnor fibre.
+\end{proof}
+
+\subsection{Removing the multiplier}
+Let $H=H_{\ell+1}$ in a sufficiently small chart at a finite
+slope. Use $\rho$ for forgetting the multiplier, $i_0$ for its
+zero section and $b=b_{\ell+1}$. In this paragraph duality
+is on the whole relevant zero fibre of the function, with
+the critical complexes extended by zero from their supports.
+
+\begin{lemma}\label{lem:dual}
+Locally on this chart there are isomorphisms
+\begin{equation}\label{eq:dual}
+       \RR\rho_!\cV\simeq \Phi_f\ZZ_H[b],
+       \qquad
+       i_0^*\cV\simeq \DD\big(\Phi_f\ZZ_H[b]\big).
+\end{equation}
+\end{lemma}
+\begin{proof}
+The first calculation is an integral special case of dimensional
+reduction, with an additional function. For the general
+shifted-cotangent comparison see \cite[Theorem~4.14]{kinjo}.
+We give the argument to keep track of the second operation.
+
+Before introducing $f$, take the transverse quadratic coordinates
+of Proposition~\ref{prop:finite} for $F_*$. In the triangle
+$\Phi_{\tau F_*}\to i^*\to\psi_{\tau F_*}$ on the ambient
+constant sheaf shifted by $b+2$, restrict to $H\times\CC$.
+The first term is supported there. On each multiplier line the
+nearby term is the ordinary derived direct image of its restriction
+to the punctured line by Lemma~\ref{lem:angle} with $a=1$,
+using a quadratic form or a coordinate according as the base
+point is singular or regular. Its compactly supported cohomology
+on the line vanishes. Indeed ordinary cohomology of the extension
+by zero of any local system from the punctured line vanishes
+by the restriction equivalence from the punctured line to a
+punctured disk. Dualize this assertion, also for complexes
+of local systems. Thus the compactly supported direct image
+of the first term is $\ZZ_H[b]$.
+
+To apply $\Phi_f$, compactify the multiplier to a projective line.
+Off zero on the finite multiplier chart the first complex is
+a shifted local system on $\Sigma\times\CC^*$ by the transverse
+quadratic equation. Locally in the base it is pulled back from
+the punctured line, and the function is pulled back from
+$\Sigma$. Hence taking shifted cycles commutes with extension
+by zero at infinity by the external product formula. Proper
+commutation proves the first isomorphism of \eqref{eq:dual}.
+
+Ordinary direct image of $\cV$ agrees with $i_0^*\cV$ by the
+open--closed triangle in the multiplier. On the punctured part
+the second complex is locally an external product of a base
+complex and a local system from the punctured line. Its extension
+by zero has zero ordinary direct image as above. Finally
+$\cV$ is self-dual by the oriented critical sheaf and duality
+for shifted cycles \cite[Theorem~3.1]{dual}. Dualizing the first
+isomorphism gives the second. This is duality of complexes on a
+space, prior to taking a stalk.
+\end{proof}
+
+We also need suspension in the equation. Suppose $B$ is smooth
+of dimension $d$ with a coordinate $s$, $L_0=(G=0)$ on $B$
+and $Y_0=(XY=G)$ on $\CC^2\times B$. Then
+\begin{equation}\label{eq:suspend}
+               \Phi_s\ZZ_{Y_0}[d+1]\simeq
+                        \Phi_s\ZZ_{L_0}[d-1]
+\end{equation}
+under closed push from $X=Y=0$. Indeed the cycles on the left
+are supported there. Compactify to $XY=GZ^2$ in
+$\PP^2\times B$. The function is a submersion near infinity.
+By proper base change the only direct image sheaves of the
+constant sheaf are in degrees zero and two. The former is constant.
+The latter has a constant primitive subline given by the first
+Chern class of one section at infinity, of degree one on the
+smooth conic and of multidegree $(1,0)$ on the two lines.
+The quotient is the constant sheaf on $L_0$ extended by zero
+since the two lines are fixed over $L_0$. Apply $\Phi_s$ to
+the truncation and quotient triangles and use proper commutation.
+This proves \eqref{eq:suspend} with its stated support.
+
+\subsection{Proof of Theorem~\ref{thm:attach}}
+Apply Sebastiani--Thom to the function squares of
+\eqref{eq:finite}, then \eqref{eq:suspend} to the $2h$ hyperbolic
+pairs. All isomorphisms are given by closed push from the
+remaining variables. In the first formula of \eqref{eq:dual}
+we are left with
+\[
+          w(s-w^2Q)=0,\qquad s,\qquad
+                  b-2k-4h=r+1 .
+\]
+The term on $w=0$ of the open--closed triangle has zero shifted
+cycles. What remains is the closed push from the smooth graph
+of $\Phi_{w^2Q} j_{g!}\ZZ[r+1]$, with $j_g$ denoting $w\ne0$
+on that graph. Its dimension is $r+1$. By the second formula
+of \eqref{eq:dual} and proper duality for the closed inclusions,
+the zero-field complex is the closed push of
+\begin{equation}\label{eq:actual}
+                  \Phi_{g_0}\RR j_{g*}\ZZ[r+1]
+\end{equation}
+in the coordinates of Proposition~\ref{prop:cube}.
+
+Restrict its defining triangle to the surface $S'$ given by the
+axis of \eqref{eq:cube} and the free slope coordinate.
+The restriction of $\RR j_{g*}\ZZ$ is the ordinary direct image
+from the punctured axis by the product description. Nearby
+cycles see only $w\ne0$ on a nonzero fibre. Thus the nearby
+term is also the ordinary direct image of its restriction to
+the punctured axis, by Lemma~\ref{lem:angle} with $a=2$.
+Naturality gives the claimed adjunction isomorphism on the
+third term. In particular this calculation determines the
+attaching map, even though other components of the support
+may occur away from this axis.
+
+Write $m=r-2$. The reduced cohomology of $Q_0^{-1}(1)$ is
+concentrated in degree $m$ and is the lattice
+$\Lambda=\ZZ^3/\ZZ(1,1,1)$. Indeed the cube gives three points
+and the $m$ squares suspend their reduced cohomology. Positive
+monodromy acts by a three-cycle times $(-1)^m$, by the monodromy
+form of Sebastiani--Thom \cite{st}. Inverse square transport
+therefore acts by a three-cycle $\sigma$. The shift in
+\eqref{eq:actual} places the lattice in degree $m-r=-2$ on
+the punctured surface. In a basis given by the first two
+coordinate classes the matrix of $\sigma-1$ is
+\[
+                    \begin{pmatrix}-1&-1\\1&-2\end{pmatrix}.
+\]
+Its Smith factors are $1,3$. Cohomology on the punctured disk
+thus gives $(\ZZ/3)[1]$ on the line.
+
+Finally set $C_0=i_*i^*M$. Since $M\simeq\RR j_*j^*M$,
+$\Hom(C_0,M[a])=0$ for every $a$ by adjunction. The localization
+triangle induces an isomorphism
+\[
+  \End(C_0)\xrightarrow{\ \sim\ }\Hom(C_0,j_!j^*M[1])
+\]
+sending the identity to the boundary. Locally the left hand
+side is $\ZZ/3$ by full faithfulness of closed push and the
+stalk calculation on a connected disk of slopes. At each point
+one of the two stalks of the boundary is zero. The adjunction
+isomorphism passes to direct summands, so a summand zero on the
+open branch must be zero on the whole surface. This proves
+Theorem~\ref{thm:attach} and its asserted consequence.
+\qed

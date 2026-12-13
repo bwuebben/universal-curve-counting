@@ -1,0 +1,199 @@
+\section{A family of critical points and its third tangent}\label{sec:contacts}
+
+We need a surface of critical points on the smooth locus of
+the incidence approaching each of the two types of exceptional
+marks. Throughout, regularity refers to the incidence, allowing
+the critical points of the restricted function to be degenerate. The tangent space of this
+surface supplies only two of the three directions that will force
+a triple root. We construct the third by deforming the direction
+of a double structure inside a triple structure.
+
+\subsection{A surface of quotients}
+Work for now in the translated neighbourhood of
+\S\ref{sec:geometry}. Write $I'$ for the ideal of the lifted
+curve $D$. Let $J_A$ be the inverse image of $B^{-1}$ in
+$I'$ under $I'\to I'/I'^2=A^{-1}\oplus B^{-1}$.
+In adapted normal coordinates $X_0,Y_0$ we have
+$J_A=(X_0^2,Y_0)$. There is a rank-two bundle
+\begin{equation}\label{eq:pa}
+   P_A=J_A/I'J_A,\qquad
+   0\longrightarrow A^{-2}\longrightarrow P_A
+                      \longrightarrow B^{-1}\longrightarrow0 .
+\end{equation}
+The normal splitting alone need not split this sequence.
+
+Vary a line $M$ of degree $1-t$ and a nonzero map
+$q_M:P_A\to M$ up to scalar. Write $u=q_M|_{A^{-2}}$.
+Push out the last ideal in $\OO/I'J_A$ to obtain the framed module
+\begin{equation}\label{eq:push}
+     F_M=(\OO/I'J_A\oplus M)/
+              \{(w,-q_M(w)):w\in P_A\}.
+\end{equation}
+It is an extension of $\OO/J_A$ by $M$, so is pure of Euler
+characteristic $-5t+1$. When $u$ is not identically zero it
+is generated generically even in projection, as the next calculation
+shows. The boundary $u=0$ consists of $M=B^{-1}(p)$ with the
+map through $B^{-1}$ given by the canonical section of $\OO_D(p)$.
+
+\begin{lemma}\label{lem:quot}
+Near this boundary the parameter space is a smooth surface.
+The boundary is a smooth copy of $D$ with local equation $\tau=0$.
+We have $u=\tau u_M$ with $u_M$ generating $H^0(A^2M)$ and
+$u_{B^{-1}(p)}(p)\ne0$ in the pole frame. Off the boundary and
+sufficiently close to it, $q_M$ is surjective everywhere.
+\end{lemma}
+
+\begin{proof}
+Use a Poincar\'e line on $\Pic^{1-t}D$ and represent sections
+of $P_A^\vee M$ by the kernel of evaluation on a sufficiently large
+effective divisor after twisting by it. At the boundary
+$A^2M=T(p)$ has one section and no first cohomology by acyclicity
+of $T$. The derivative of the evaluation equation has cokernel
+$H^1(P_A^\vee M)$ modulo the classes obtained by multiplying $q_M$
+by $H^1(\OO_D)$, as follows by varying the transition functions
+of $M$. By \eqref{eq:pa} the former group is a quotient of
+$H^1(\OO_D(p))$, covered by these variations. This proves
+smoothness, and the dimension is $g+\chi(P_A^\vee M)-1=2$.
+The same surjection to $H^1(\OO_D(p))$ cancels the obstruction
+to prescribing an arbitrary first variation of $u$: lift the
+given section of $A^2M$ locally and cancel the differences of
+the lifts in $BM$ by varying the line. Thus $u$ cuts out the
+boundary simply in the line bundle of sections of $A^2M$.
+At the boundary the generator has nonzero value at $p$ since
+$H^0(T)=0$. Away from a small disk at $p$ the original map is
+already surjective. This proves the last assertion.
+\end{proof}
+
+\subsection{The projected ideals}
+Choose lifts of curve coordinates from the surface. Locally write
+$q_M(Y_0)=v$, $q_M(X_0^2)=u$ in a frame $e$ of $M$.
+Modulo $I'J_A$ the pullback of $d$ has form
+$a X_0+b Y_0+c_0 X_0^2$. Thus with $w_0=bv+c_0u$ the action
+in the basis $1,X_0,e$ is
+\[
+          d1=aX_0+w_0e,\qquad dX_0=au e,\qquad de=0.
+\]
+Generically $e=d^2/(a^2u)$ and $X_0=d/a-w_0d^2/(a^3u)$.
+Testing a multiplier against both fractions in $\OO_{3D}$ gives
+the ideal of marks
+\begin{equation}\label{eq:projideal}
+                     (d^2,ad,a^2u+w_0 d).
+\end{equation}
+In fact the constant coefficient must be $a^2u$ times a scalar,
+and the coefficient of $d$ is congruent to that scalar times $w_0$
+modulo $a$. The lengths are $(2k+t+1,k,0)$ since
+$\deg(A^2M)=t+1$. By \eqref{eq:fieldbound} the twisted
+endomorphisms vanish. The incidence is regular and the projected
+point with zero field is critical by Lemma~\ref{lem:mult}.
+Its support is $3D$, so the critical value is zero.
+
+The map from the parameter surface off the boundary has
+zero-dimensional fibres near that boundary. The projected pair
+determines the translated lift by the vanishing of twisted
+endomorphisms. The section is surjective upstairs by
+Lemma~\ref{lem:quot}. The resulting quotient algebra recovers
+the map \eqref{eq:pa} up to the scalar of the target, by taking
+the image of $J_A$. Thus the projected map has rank two on a
+dense open in every such neighbourhood.
+
+\begin{proposition}\label{prop:limits}
+The image of this regular surface approaches the complete family
+\begin{equation}\label{eq:contacts}
+             p\longmapsto 3 Z_A+\operatorname{div}(u_p),
+                  \qquad 0\ne u_p\in H^0(T(p)),
+\end{equation}
+in $X_v$. At each $p\in Z_A$ it also approaches every finite
+slope above the radical line of Corollary~\ref{cor:radical}.
+The same assertions hold for $B$. The two curves in $X_v$
+are disjoint.
+\end{proposition}
+
+\begin{proof}
+Multiplying the last generator of \eqref{eq:projideal} by $a$
+and using $ad$ gives $a^3u_M$ after division by $\tau$. At
+$\tau=0$ the value of $w_0$ at each projection zero is the
+product of $b$ with the section of $\OO_D(p)$. When $p\notin Z_A$
+the limit therefore contains $(d,a^3 u_p)$, already of the
+required colength. Away from projection zeros use $ad$ directly.
+This argument allows collisions of the other marks.
+
+At $p\in Z_A$ use $a$ as local parameter and put $w_*=w_0\bmod a$.
+On the parameter surface $\tau,w_*$ are coordinates since the
+boundary section vanishes simply at its moving point. Blowing up
+their common zero gives, on the charts $w_*=\tau\gamma$ and
+$\tau=w_*\rho$, the respective ideals
+\[
+      (d^2,ad,a^2 u_M+\gamma d),\qquad
+      (d^2,ad,a^3u_M,\rho a^2 u_M+d).
+\]
+Here $u_M$ is a unit near the projection zero. The bases
+$1,a,d$ and $1,a,a^2$ give flat limits. Thus the exceptional
+line gives the full pencil claimed, including its endpoint
+in \eqref{eq:contacts}. The old divisor is the one in
+Corollary~\ref{cor:radical}. Each curve \eqref{eq:contacts}
+is embedded by composition with the translated Abel map.
+A common divisor would contain $3Z_A+3Z_B$ of degree $6k$,
+exceeding $\ell+1$.
+\end{proof}
+
+\subsection{The transverse infinitesimal motion}
+The following bound will be used at both sorts of limits. It
+concerns the Hessian on the regular incidence, with all support
+directions allowed.
+
+\begin{proposition}\label{prop:third}
+At the regular points constructed above near the boundary,
+the Hessian of the restricted support function has kernel of
+dimension at least three.
+\end{proposition}
+\begin{proof}
+Write $F_M=\OO/\cond$ by surjectivity and put
+$P'=\ker q_M$. Thus $I'^3\subset I'J_A\subset\cond$
+and $0\to M\to I'F_M\to A^{-1}\to0$. Consider the sheaf of
+embedded motions
+\[
+         \mathcal G=\cHom_{\OO/I'^3}(\cond/I'^3,I'F_M).
+\]
+There is an exact sequence on the thickening, with end terms
+supported on $D$,
+\begin{equation}\label{eq:extra}
+ 0\to (P')^\vee M\to\mathcal G\to(P')^\vee A^{-1}\to0 .
+\end{equation}
+Indeed composition with the quotient to $A^{-1}$ kills $I'J_A$.
+This can be checked generically since the target is torsion free
+on $D$. Where $u$ is a unit the ideal modulo $I'^3$ is generated
+by $Y_0-\rho X_0^2$ with relations from $I'^2$, and its products
+by $X_0,Y_0$ generate $I'J_A$ modulo cubes. The kernel of the
+displayed map takes values in $M$ and kills these products, giving
+the first term. Surjectivity there follows by sending the generator
+to a multiple of $X_0$. Where $v$ is a unit, write $\beta=u/v$.
+A basis of the ideal modulo cubes over the parameter disk is
+\[
+                X_0^2-\beta Y_0,\quad X_0Y_0,\quad Y_0^2.
+\]
+Send these vectors to $\alpha X_0,-\alpha Y_0,0$. The relations
+hold since $X_0^2=\beta Y_0$ in the quotient and the other two
+products vanish. This proves surjectivity even at a multiple
+zero of $u$.
+
+By the determinant of \eqref{eq:pa},
+$(P')^\vee M=A^2 B M^2$ specializes as a line bundle to $T(2p)$
+at the boundary and has no $H^1$ nearby. The other line is $KM$
+and $H^0(M^{-1})=0$ by specialization to $B(-p)$. Their degrees
+are $t+2,t+1$. Riemann--Roch in \eqref{eq:extra} gives
+$h^0(\mathcal G)=2+1=3$.
+
+These motions give embedded deformations over the dual numbers
+inside the third power neighbourhood. Finite projection preserves
+flatness and the projected section factors through $\OO_{3D}$
+because $I'^3$ still acts by zero. Its injection and flat finite
+cokernel follow by reduction and flatness. Thus the support
+remains $3D$, also infinitesimally, by generic equality of the
+Cartier equations away from the marks. The differential of the
+forgetful map is injective. A deformation above a constant framed
+projection would vary only the affine action, by a twisted
+endomorphism, and these vanish. There are no infinitesimal
+automorphisms of the framed projection by purity. The lifted
+section recovers its ideal. Lemma~\ref{lem:mult} now puts all
+three motions in the Hessian kernel.
+\end{proof}

@@ -1,0 +1,390 @@
+\section{The complete linear systems at zero field}\label{sec:vertical}
+
+For a point $x_0=(p,Z)$ of $X_v$ let $\mathcal A_{x_0}$ denote
+the affine line of normal velocities modulo sections in
+\S\ref{sub:cubic}. The issue is to pass from the stationary
+polynomial on this line to the ordered vanishing cycles. The
+line is only one chart of a projective line. Moreover, a zero
+of the leading coefficient of a function $w^2Q$ need not
+determine the Euler number of its Milnor fibre. Both issues
+occur here.
+
+\begin{proposition}\label{prop:vertical}
+On $X_v$ at zero field one has
+\begin{equation}\label{eq:vertical}
+       \omega(x_0)=2(-1)^r\,
+          \chi_c\{c\in\mathcal A_{x_0}:P(c)\ne0\}.
+\end{equation}
+\end{proposition}
+
+\subsection{Retaining the support value}
+The following change of coordinate keeps the support parameter
+$s$ fixed. Absorbing a unit depending on $s$ in the variable $w$
+alone could reintroduce $s$ in the root.
+
+\begin{lemma}\label{lem:relative}
+Let $H_0(w,s,y)=w h_0(w,s,y)$ be a holomorphic germ with
+$h_0(0)=0$ and $\partial_s h_0(0)=1$. There is a coordinate
+$w'$ equal to $w$ times a unit of value one, preserving $s,y$,
+in which
+\[
+                  H_0=w'(s-\varphi(w',y)).
+\]
+Here $\varphi(0,y)$ is the root of $h_0(0,s,y)=0$.
+If $dh_0=ds$ at the origin, then $d\varphi=0$ there.
+\end{lemma}
+\begin{proof}
+Solve $\partial_w H_0=0$ for $s=S(w,y)$, possible since the
+mixed derivative is one. Put
+\[
+        W=\partial_s H_0(w,S(w,y),y),\qquad
+        K_0(W,y)=W S(w,y)-H_0(w,S(w,y),y).
+\]
+Then $W$ is a coordinate equal to $w$ times a unit, independent
+of $s$. In this coordinate write $S=S(W,y)$. Differentiation
+gives $\partial_W K_0=S$ and $K_0(0,y)=0$.
+Viewed in the new coordinates, $H_0-(Ws-K_0)$ and its
+$s$ derivative vanish on $s=S$. The difference also vanishes
+at $W=0$, so is $W(s-S)^2 J$ for a holomorphic $J$.
+
+Set $w'=W+W(s-S)B$. Expanding $w's-K_0(w',y)$ about $W$
+and subtracting $Ws-K_0(W,y)$ gives
+\[
+         W(s-S)^2\big(B+WB^2 J_1(W,s,y,B)\big)
+\]
+with $J_1$ holomorphic near $B=J(0)$. Equating the
+parenthesis to $J$ determines $B$ by the implicit function
+theorem. This yields the assertion with
+$\varphi(w',y)=K_0(w',y)/w'$. Its value at zero is $S(0,y)$
+and its $w'$ derivative there is $\partial_W S(0,y)/2$.
+If $dh_0=ds$, the differential of $S$ at the origin vanishes
+by the defining equation for $S$.
+\end{proof}
+
+Use variables $x=(x',R)$ for the $2k$ curve motions and $T_0$
+for the parameters of the vertical system, including $p$.
+Near $X_v^0$ write $T_0=(\delta,T_1)$, with $T_1=(p,[u])$
+in a trivialization over the curve motions. At a vanishing
+evaluation $\sigma=u(p)$ use it as one of these coordinates.
+We write $f_0(x,p)$ for the function of \eqref{eq:f0} in
+coordinates with $R$ as relative value.
+
+In \eqref{eq:vertF} choose one hyperbolic pair $w,P'$ with
+$dP'=df$ along $x=z=0$ and the quadratic variables zero.
+This is possible by \eqref{eq:vel}. Use $s=f$ in place of $P'$
+and split off the other $2h-1$ pairs from the equation with
+$s$ fixed. Their stationary coordinates are divisible by $w$.
+The result before suppressing those pairs is their sum plus
+$w$ times a function with unit $s$ derivative, plus
+$z^2\delta R$. On the reference family the differential of
+the factor of $w$ is $ds$. Indeed $dP'=df$ there, so the
+other quadratic variables have zero linear stationary terms.
+Apply Lemma~\ref{lem:relative} with parameters $(x,z,T_0)$,
+keeping $z^2\delta R$ fixed. Renaming $w'$ as $w$, we obtain
+\begin{equation}\label{eq:both}
+                 w(s-\varphi(w,x,z,T_0))+z^2\delta R=0 .
+\end{equation}
+The differential of $\varphi$ vanishes at $w=x=z=0$ for every
+$T_0$. Two identities follow from the coordinates retained on
+the two families in Lemma~\ref{lem:verticalform}:
+\begin{equation}\label{eq:bothrest}
+ \begin{aligned}
+       \varphi(0,x,0,T_0)&=f_0(x,p),\\
+       \varphi(0,(x',0),z,(0,T_1))&=f_0((x',z\sigma),p).
+ \end{aligned}
+\end{equation}
+Indeed at $w=0$ the other stationary coordinates are zero and
+$s=\varphi$ sets $P'=0$. We use $\delta=1$ locally away from
+the hyperplane. In using regular critical points of the original
+incidence we always reinstate the suppressed pairs. The multiplier
+equation in $s$ forces $w\ne0$ there and then all those pairs
+vanish. Solving for $s$ gives a nonsingular Hessian in them.
+
+\subsection{The first graph correction}
+Take the closure of the graph of $[w:z]$ in \eqref{eq:both}.
+Its two charts are
+\begin{align}
+ z=cw:\quad &s=\varphi(w,x,cw,T_0)-w c^2\delta R ,
+                                                      \label{eq:first}\\
+ w=bz:\quad &b(s-\varphi(bz,x,z,T_0))+z\delta R=0 .
+                                                      \label{eq:second}
+\end{align}
+After cancelling the indicated factors no component lies in
+the cancelled divisor. The modification is proper. Over the
+centre $w=z=0$ the fibre consists of a single point unless
+$s=f_0(x,p)$, when it is a projective line. Thus the push of
+the constant Euler function adds the graph of $f_0$ on the
+centre. Its shifted weight is one by \eqref{eq:f0}. In computing
+$\nu_s$ downstairs we must subtract one from the integral
+over the projective line.
+
+Eliminate the $2k$ Morse variables $x$ in \eqref{eq:first}.
+The critical value in these variables takes the form
+\begin{equation}\label{eq:qopen}
+                 w^2Q(w,c,T_0),\qquad Q(0,c,T_0)=-P(c)
+\end{equation}
+up to an invertible factor and an affine change of $c$.
+Here is the identification. The stationary $x$ is $O(w)$.
+Setting $x=w\dot x$ gives in degree two the negative of
+\eqref{eq:cubic} with $\dot w=1$ and $\dot z=c$, by expanding
+\eqref{eq:both} on the arc. The $r+1$ longitudinal motions
+in the radical are exhausted by $p,[u']$, by the Abel immersion
+and the complete system. The other $2k$ motions of the first
+family give precisely the support coefficient and the normal
+section: in the conventions $d_i=d+\widetilde\alpha_i$ the
+map is
+\[
+             (\alpha_1,\alpha_2)\longmapsto
+                         (2\alpha_1+\alpha_2,-\alpha_1).
+\]
+It is invertible, including at colliding marks. The remaining
+normal motion modulo regular sections is therefore the line
+\eqref{eq:vp}. This proves \eqref{eq:qopen} by stationarity
+and the normalization rule after \eqref{eq:vel}.
+
+\subsection{The finite velocities}\label{sub:vel}
+We claim that the integral of $\nu_s$ on the chart
+\eqref{eq:first} of the exceptional line is
+\begin{equation}\label{eq:affweight}
+                   1-2\chi_c\{c:P(c)\ne0\}.
+\end{equation}
+At $P\ne0$ the two sheets give weight $-1$. At a smooth
+zero in $(c,T_0)$ the annulus gives weight one. This already
+handles $X_v^0$, since on the hyperplane $P=q(u)$ has smooth
+projective zero set.
+
+Off the hyperplane use Proposition~\ref{prop:pole}. Remove the
+$r$ nonsingular squares in $Q$ by the Morse lemma with parameters,
+keeping their common prefactor $w^2$. At a zero of $\eta_A$
+away from the pure directions the remaining scalar has simple
+derivative. Near a pure direction projecting nontrivially, take
+a velocity coordinate $y$ vanishing on that direction. The
+remaining germ satisfies
+\[
+                G(0,p,y)=\text{unit}\cdot\eta_A(p)y^3 .
+\]
+Suppose first $\eta_A(p)d_N(p)\ne0$. Prepare in $y$ over
+$(w,p)$. At the pure $A$ direction the projected $u_e$ has
+divisor $3Z_A+\operatorname{div}(u_p)$, exactly the limit
+\eqref{eq:contacts}. We verify that the regular surface approaches
+this finite velocity in the modification.
+
+It cannot escape to $b=0$ in \eqref{eq:second}. Indeed, with
+$\delta=1$, eliminate $z,R$ as a hyperbolic pair in the equation
+near $b=0$. The result is $b(s-\psi(b,x',T_0))=0$, where at
+$b=0$ the function $\psi$ is $f_0|_{R=0}$. The inverse Hessian
+of $f_0$ on $dR$ is a nonzero multiple of $d_N(p)$, by
+\eqref{eq:f0} and the difference of the two evaluations.
+Consequently $\psi$ has nonsingular Hessian in $x'$ for small
+$b$. Its stationary section is $x'=0$, with $z=R=0$ by
+$d\varphi=0$ along the reference family. Hence a regular critical
+point approaching $b=0$ would have $w=0$, a contradiction.
+By properness there is a finite limit. At it $Q$ and its
+derivatives in $c,T_0$ vanish by criticality and value zero
+on $w\ne0$. Formula \eqref{eq:pole} forces a pure direction,
+and the two contact curves are disjoint. This identifies the
+limit, also for the other summand.
+
+The regular surface therefore lifts near the proposed root, with
+rank two generically and discrete fibres over $(w,p)$ by
+preparation. The cubic argument of \S\ref{sec:finite} and
+Proposition~\ref{prop:third} give an identically triple root.
+The coefficient identities continue through the zeros of $d_N$
+where $\eta_A\ne0$.
+
+At a simple zero of $\eta_A$ prepare $G_p$, the derivative in
+a point coordinate, instead of $G$. At the centre it has order
+three in $y$. On the neighbouring open set the triple root of
+$G$ gives a repeated root of $G_p$ by differentiation. Thus
+the prepared cubic of $G_p$ has identically vanishing discriminant.
+Its unique repeated root is holomorphic in $(w,p)$: it is
+rational over the meromorphic field by the gcd with the derivative,
+or by the trace in the triple case, and is integral over the
+normal base. The equalities $G=G_y=G_{yy}=0$ at this root
+continue across the exceptional set. At $w=0$ the root is
+zero since $G_p(0,p,y)$ is $y^3$ times a unit nearby.
+After translation the result is $G=y^3J$, where $J$ is a unit
+or has nonzero point derivative. In the latter case use $J$
+as a parameter. In the former absorb it in $y$.
+
+At the remaining zeros we have thus reduced the function to
+\[
+                 w^2\left(\sum_{i=1}^r V_i^2+y^3 J\right),
+           \qquad J=1\ \text{or a free coordinate}.
+\]
+The circle with weights $-3,3,2$ on $w,V_i,y$ and zero on the
+other parameters acts without fixed points on a nonzero nearby
+fibre. This proves \eqref{eq:affweight}.
+
+\subsection{The point at infinity}
+It remains to compute the shifted weight at $b=0$ of
+\eqref{eq:second}. Denote by $\theta_0$ the weight of
+$f_0|_{R=0}$ with $p$ free at the reference point. We have
+\begin{equation}\label{eq:theta0}
+                    \theta_0=1-2\one_{\{d_N(p)\ne0\}} .
+\end{equation}
+Indeed the restricted Hessian has rank $2k-1$ at nonisotropic
+evaluations. At a zero of $d_N$ split off $2k-2$ squares.
+The remaining function is $y^2 h_0(y,p)$ since the zero section
+stays critical with value zero. The cofactor formula shows that
+$h_0(0,p)$ has a simple zero, giving the annulus. This argument
+is unchanged by additional parameters preserving the critical
+section and recovering the original function on their zero slice.
+
+Where $\delta$ is a unit the elimination of $z,R$ in
+\S\ref{sub:vel} gives a component $b=0$ with weight zero,
+a graph of weight $\theta_0$, and an intersection of the same
+weight, by \eqref{eq:theta0}. Their combination gives zero.
+In detail the stationary coordinates are divisible by $b$ and
+vanish at $x'=0$ for all $b$ by the first derivative condition
+on $\varphi$. Thus the parameter assertion after \eqref{eq:theta0}
+applies even when $d_N=0$.
+
+At $\delta=0$ take the closure of the graph of $[b:\delta]$
+in \eqref{eq:second}. The chart $b=d'\delta$ has equation
+\[
+         d'(s-\varphi(d'\delta z,x,z,T_0))+zR=0 .
+\]
+At its missing direction $d'=0$ the same pair elimination applies,
+with $\delta$ among the parameters. Its weight is zero.
+Over $b=\delta=0$ the extra projective fibre occurs precisely on
+\[
+                   zR=0,\qquad s=\varphi(0,x,z,(0,T_1)).
+\]
+By \eqref{eq:bothrest} this correction has weight
+$1+\rho_0-\theta_0$, where $\rho_0$ is the weight of
+$f_0((x',z\sigma),p)$. If $\sigma\ne0$ then $\rho_0=1$
+by changing $z$ to the relative value. If $\sigma=0$ then
+$\rho_0=\theta_0$ by opposite circle weights on $z,\sigma$.
+Thus the required subtraction is
+\begin{equation}\label{eq:excess}
+                        1+2\one_{\{d_N(p)\sigma\ne0\}} .
+\end{equation}
+
+The affine chart $\delta=bc$ of the second modification is
+smooth with function
+\begin{equation}\label{eq:secondg}
+              g_1=\varphi(bz,x,z,(bc,T_1))-zcR .
+\end{equation}
+The letter $c$ here is a new affine coordinate. Elimination of
+the $2k$ Morse variables $x$ leaves $z^2 Q_\infty$. To calculate
+it at $b=0$, use \eqref{eq:bothrest} to write
+\[
+ \varphi(0,x,z,(0,T_1))=f_0((x',R+z\sigma),p)+zR h_1(x,z,T_1).
+\]
+The difference vanishes on both coordinate hyperplanes. Translate
+$c$ to $C_1=c-h_1$ before eliminating $x$. At $b=0$ change
+$R$ to $R+z\sigma$. The stationary calculation is then for
+$f_0-zC_1 R+z^2 C_1\sigma$, whence
+\begin{equation}\label{eq:infty}
+     Q_\infty(z,0,C_1,T_1)=C_1\sigma+C_1^2 H_1(zC_1,p),
+           \qquad H_1(0,p)=\text{unit}\cdot d_N(p)
+\end{equation}
+by the inverse Hessian. At $z=b=0$ the right hand side has two
+distinct roots when $d_N\sigma\ne0$, one when just one vanishes,
+and is identically zero when both vanish. Nonzero values give
+weight $-1$. Smooth zeros give weight one, including $C_1\ne0$
+at a simultaneous zero by varying $\sigma$. We prove that at
+$C_1=\sigma=0$ the weight is one as well.
+
+\subsection{The intersection of the two boundary divisors}
+At $C_1=\sigma=0$ the Hessian in these two variables in
+\eqref{eq:infty} has determinant $-1$. With $z,b$ and the other
+parameters $T'$ fixed, split them off in $Q_\infty$. We claim
+the resulting function has form
+\begin{equation}\label{eq:corner}
+        z^2\big(U_1 U_2+b^2 A_0(z,b,T')\big),\qquad
+        A_0(0,0,T')=\text{unit}\cdot q(u)|_{u(p)=0}.
+\end{equation}
+For $b=0$ the stationary point is $C_1=\sigma=0$ for all $z$,
+with value zero. To prove divisibility by $b^2$ work first at
+small $z\ne0$. There the point $x=0$, $\delta=w=\sigma=0$
+is a finite slope by \eqref{eq:relative}. Write $\dot s$ for
+the increment of $s$. The nontrivial part of the quadratic
+equation in \eqref{eq:both} is
+\[
+           w(\dot s-\varphi_w w-\varphi_\delta\delta
+                        -\varphi_R R)+z^2\delta R .
+\]
+Isotropy of $ds$ in Proposition~\ref{prop:finite} gives
+$\varphi_w+\varphi_\delta\varphi_R/z^2=0$. Since
+$\varphi_R=zh_1$ there, the $b$ derivative of
+\eqref{eq:secondg} at the stationary point is
+$z\varphi_w+h_1\varphi_\delta=0$. This proves the asserted
+divisibility also at $z=0$.
+
+For the coefficient, keep $z\ne0$ fixed. Solving \eqref{eq:both}
+at $w\ne0$ gives $\varphi-z^2\delta R/w$. First eliminate
+$\delta,R$ by
+\[
+                 R=w\varphi_\delta/z^2,\qquad
+                 \delta=w\varphi_R/z^2 .
+\]
+These solutions are analytic at $w=0$. For $b\ne0$ this
+elimination is equivalent to eliminating $c,R$ in
+\eqref{eq:secondg}. At $w=0$ the residual function is
+$f_0((x',z\sigma),p)$ with $2k$ squares. Hence elimination of
+$x',\sigma$ gives the same stationary germ as above by uniqueness.
+Its $w^2$ coefficient is the constrained value in
+Proposition~\ref{prop:finite}. Explicitly, at $\dot w=1$ the
+solutions have $\dot\delta=\varphi_R/z^2$ and
+$\dot R=\varphi_\delta/z^2$. The second coefficient is the
+stationary value of
+\[
+                \varphi_2(\dot v)-2z\dot z\,\dot\delta\,\dot R
+\]
+where $\varphi_2$ is the quadratic Taylor term at this point
+and $\dot v$ denotes the velocity. The terms in the free
+$\dot z,\dot T'$ cancel by differentiating the isotropy identity
+along the slope family. Since $w^2=z^2 b^2$ the coefficient
+is $A_0(z,0,T')$.
+
+There is no loss of a power of $z$ in this comparison. The
+cokernel functional at finite slope restricts first to the old
+divisor. In the family $(x^2,sx,su,zu-x)$ of \S\ref{sec:exceptional}
+this restriction is a surjection of finite algebras also at
+$z=0$. The residue there is exactly \eqref{eq:res} with
+$u'=s_p u$. Thus the normalization extends as a frame.
+The ratio with the functional used for \eqref{eq:both} is a
+unit, by using the same complementary solved equations, and
+the coefficient of $w\,\dot s$ stays one. The rescaling rule
+of \S\ref{sub:cubic} and analytic continuation prove
+\eqref{eq:corner}.
+
+Now fix $U_1=U_2=0$ for Euler computation by opposite circle
+weights. If $A_0$ is a unit or has a simple zero in $T'$, absorb
+it in $z$ or use it as a coordinate. Opposite weights on $z,b$
+give nearby Euler number zero. The only remaining possibility
+is a radical line at a triple zero of $d_L$. Here
+Corollary~\ref{cor:radical} splits $r-2$ squares in $A_0$,
+with a residual cube in the point parameter at $z=b=0$.
+Prepare this residual function in that parameter over $(z,b)$.
+
+Choose a small nonzero $z$ on the central pencil, $b=0$.
+The regular family of Proposition~\ref{prop:limits} approaches
+this finite slope. Its regular critical points have $w\ne0$
+and lift to the present chart since the stationary equations
+give $\delta/b=\varphi_R/z$, tending to $h_1$.
+Near such a slope the projection to $(z,b)$ has discrete fibres
+on the regular critical surface by preparation and uniqueness
+of the stationary coordinates. At $zb\ne0$ all eliminated
+blocks are nonsingular. Hence Proposition~\ref{prop:third}
+forces a triple root on an open image, as in the proof of
+Proposition~\ref{prop:cube}. The two coefficient identities
+hold throughout the parameter germ, including $z=b=0$.
+Translate the root and remove the unit of preparation by
+rescaling the square variables and the cube variable.
+Inside the factor $z^2 b^2$ the remaining sum of squares and
+a cube is independent of $z,b$. The same circle action gives
+nearby Euler number zero. This proves the required weight one
+at the intersection.
+
+\begin{proof}[Completion of the proof of Proposition~\ref{prop:vertical}]
+Integrating over $C_1$ in \eqref{eq:infty}, the shifted weight
+is three when there are two distinct roots and one in every
+other case. It cancels \eqref{eq:excess}. Thus the missing point
+of the first modification contributes zero in all cases.
+Subtract the original graph weight one from \eqref{eq:affweight}
+and multiply by $(-1)^{b_{\ell+1}}=(-1)^{r+1}$ as in
+\eqref{eq:surfaceweight}. This gives \eqref{eq:vertical}.
+\end{proof}

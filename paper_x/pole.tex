@@ -1,0 +1,112 @@
+\section{A moving pole and a translated quadric}\label{sec:pole}
+
+We return to the affine line of velocities in \eqref{eq:P}.
+Off $X_v^0$ the answer is particularly simple when the velocity
+and the divisor vary together. We compute it before making any
+further changes to the incidence.
+
+Fix $p$ and use the pole frame to normalize $u'$ to have principal
+coefficient one. Write $u$ for the resulting meromorphic section
+of $L$, and $Z$ for its zeros. A change of $u$ at fixed $p$
+is addition of an element of $U$. Choose a vector $e$ of $E_p$
+projecting to one in the chosen frame of $N_p$. In a local
+splitting of \eqref{eq:split} write $e=(1,c)$ and in the split
+summands write $e=\alpha X_A+\beta X_B$, with
+$a(p)\alpha+b(p)\beta=1$. The three canonical line factors
+in a cube and the pole parameter will always be expressed in
+the frames of \S\ref{sec:residue}.
+
+\begin{proposition}\label{prop:pole}
+Let $M_e$ be the unique meromorphic section of $W$ with simple
+principal part $e^3$ at $p$ and no other pole, and let $u_e$
+be its projection to $L$. The line of choices of $e$ parametrizes
+the affine velocity line, and in this parametrization
+\begin{equation}\label{eq:pole}
+           P(u,e)=q(u-u_e)+\gamma\,(\alpha\beta)^3\eta_A(p)
+\end{equation}
+where $\gamma$ is a unit depending on frames.
+\end{proposition}
+
+\begin{proof}
+Existence and uniqueness follow from acyclicity of $W$.
+Put $v=u-u_e\in U$. Lift $v$ regularly modulo the last line
+$KL^{-1}$ by acyclicity of the middle block. Complete the lift
+to a meromorphic section $V$ by allowing extra poles only in
+the last line, away from $p$. This is possible by twisting
+that line by a sufficiently large divisor. Write
+$(u,J,H,D_3)$ for the entries of $M_e+V$ in
+\eqref{eq:triangular}. Their polar coefficients at $p$ are
+$(1,c,c^2,c^3)$.
+
+The section $J|_Z$ satisfies the first equation of
+\eqref{eq:center} with $\xi$ in place of $\res_u$: the local
+quotient $J/u$ is regular at $p$ and its splitting differences
+are the extension cocycle. It satisfies the centring equation
+as well. Indeed $J^2/u-H$ is global by \eqref{eq:triangular}
+and regular at $p$ by cancellation of the simple principal
+parts. Multiply by a section of $N$ and sum residues. The
+expression $J^2-uH$ itself need not be regular at $p$.
+For fixed $u$ changing $c$ by a scalar changes $J$ by a
+meromorphic section of $N$ with that scalar as pole coefficient,
+since the splitting differences cancel. Modulo regular sections
+this is exactly the line of \eqref{eq:vp}. Thus the centred
+representatives give the required stationary values once for
+each velocity.
+
+Consider the meromorphic differential
+\begin{equation}\label{eq:diff}
+                  -2J^3/u+3JH-uD_3 .
+\end{equation}
+The triangular transitions make it global. Residues of its
+first term at $Z$ sum to $-2P$. Extra poles of the last
+coordinate contribute $-\sum_*\res(uD_{3,V})$, also when they
+coincide with points of $Z$, by additivity of residues. At $p$
+the double coefficient vanishes and the residue, with subscripts
+zero for finite parts, is
+\[
+              c^3u_0-3c^2J_0+3cH_0-D_{3,0}.
+\]
+The part linear in $V$ is minus the residue of
+$\langle M_e,V\rangle$ in \eqref{eq:alt}. Its only other
+residues are those of $u_eD_{3,V}$ at the extra poles. Thus
+the cross terms cancel in the total sum. Applying \eqref{eq:diff}
+to $V$ alone gives $-\sum_*\res(vD_{3,V})=2q(v)$, also true
+for $v=0$ by choosing the zero lift. This proves the quadratic
+term in \eqref{eq:pole}.
+
+The remaining residue is minus the pairing of the principal
+and finite parts of $M_e$. Any first derivative of the frames
+contributes a vector tangent to the cone of pure cubes, which
+pairs to zero with the cube by \eqref{eq:alt}. In the split
+frames the four finite parts are the principal coefficients
+multiplied by $c_T,c_A,-c_A,-c_T$, respectively. Their pairing
+with the cube gives the second term of \eqref{eq:pole}, by
+the calculation of Proposition~\ref{prop:generic}.
+\end{proof}
+
+The translation in \eqref{eq:pole} depends on the velocity.
+Consequently one should integrate over $u$ first. For example,
+at fixed $u$, writing $y=m+cv_p$ in \eqref{eq:P} gives a
+polynomial of degree at most four. Its leading coefficient is
+$-3\delta^2 d_N(p)/4$, since $\xi(v_p^2 a)=-\delta a(p)$
+by residues. It need not have degree four at an isotropic
+evaluation. The translated form instead has a scalar term of
+degree six at a general point. The cancellation of high powers
+at fixed $u$ is built into the translation.
+
+\begin{corollary}\label{cor:poleintegral}
+At a fixed $p$, over all divisors in $X_v-X_v^0$ and all
+velocities, the Euler characteristic of $\{P\ne0\}$ is
+$-(-1)^r$ off $\Delta$ and zero on $\Delta$.
+\end{corollary}
+\begin{proof}
+At fixed $e$ translate by $u_e$. A nonzero level of the
+affine quadric retracts to $S^{r-1}$, so its complement has
+Euler characteristic $(-1)^r$. The complement at level zero
+has Euler characteristic zero by scaling. These statements
+use compact supports, with the same Euler numbers as ordinary
+cohomology for complex algebraic sets. When $\eta_A(p)\ne0$
+the line of $e$ loses two points unless one projection vanishes,
+when it loses one. The complements have Euler characteristics
+$-1$ and zero. At a zero of $\eta_A$ every scalar term vanishes.
+\end{proof}

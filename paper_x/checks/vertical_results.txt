@@ -1,0 +1,6 @@
+Two-dimensional sections, all six multiplicities at the mark: 18
+Isotropic evaluation, inverse norm: 0
+Pure cube, a = 1 first variation: 3*c
+Pure cube, a = 2 first variation: 24*c
+Pure cube, a = 3 first variation: 81*c
+Negative control: freezing the boundary polynomial misses the variation.

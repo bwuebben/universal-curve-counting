@@ -1,0 +1,8 @@
+both charts over F5, multiplicities 1..9
+residue at collisions, 891 exact cases
+ranks 4..80 and adjacent odd ranks
+kernel coefficients and triple cancellation, 15625 tests
+residual root after division, 14641 tests
+9300 plane substitutions over F31, triple and split double
+jet kernels over F7, eight truncations, u of orders 0..8
+both meridian conventions give integral factors 1,1,3

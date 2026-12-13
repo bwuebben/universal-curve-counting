@@ -1,0 +1,111 @@
+\section{Integration over \texorpdfstring{$D$}{D}}\label{sec:integration}
+
+We give the calculation over each $p\in D$. The order matters:
+all nearby fibres used in computing $\omega$ allow the point
+to move. Only the resulting constructible function is integrated
+with the point fixed. In particular the derivative of the
+differential $\eta_A$ at a simple zero has already entered
+the calculation.
+
+\begin{proof}[Proof of Theorem~\ref{thm:weight}]
+Put $\epsilon=(-1)^r$ and $a(m)=(1-(-1)^m)/2$.
+The complement of a quadric of positive rank $m$ in projective
+space has Euler characteristic $a(m)$. Projecting off the radical
+gives affine fibres, and in the nonsingular case the unit affine
+quadric is a double cover of the complement and retracts to
+$S^{m-1}$.
+
+At the lower grading the noncyclic point gives $\epsilon$
+by Corollary~\ref{cor:noncyc}. The zero-field part gives
+$-2\epsilon a(r)$ by Corollary~\ref{cor:slopeweight}.
+All punctured field lines integrate to zero. Thus the sum
+is one.
+
+At the upper grading the noncyclic pairs over $p$ form a
+projective line by \eqref{eq:noncyclic}. On $X_v^0$ the
+polynomial in \eqref{eq:vertical} is constant $q(u)$ on the
+velocity line. On $X_f$ the slope line has Euler number one
+and the rank of the quadratic form on the hyperplane is given
+by Corollary~\ref{cor:radical}. This includes the zero Euler
+weight on the distinguished pencils. Finally apply
+Corollary~\ref{cor:poleintegral} to \eqref{eq:vertical}.
+The four contributions are therefore
+\begin{equation}\label{eq:table}
+\begin{array}{c|r}
+  \text{locus} &\text{Euler integral over }p\\ \hline
+  \mathcal N & -2\epsilon\\
+  X_v^0 & 2\epsilon\,a(r)\\
+  X_f & 2\epsilon\,a(r-1-\one_\Delta(p))\\
+  X_v-X_v^0 & -2\,\one_{D-\Delta}(p).
+\end{array}
+\end{equation}
+The last three rows refer to zero field. Nonzero fields over
+these strata again integrate to zero with $p$ fixed.
+By Lemma~\ref{lem:enlarge} the first three rows account for
+all enlargements. Off $\Delta$ their sum vanishes because
+$a(r)+a(r-1)=1$. On $\Delta$ their sum is
+$2\epsilon(2a(r)-1)=-2$. Adding the last row proves both
+equalities, and $\chi(D)=-2t$ gives the total.
+\end{proof}
+
+\begin{example}\label{ex:values}
+At zero field the open $X_v-X_v^0$ contributes $4k+8t$ and
+the hyperplane $X_v^0$ contributes $4t$ in odd rank and zero
+in even rank. The complete systems therefore contribute
+$4k+10t-2t(-1)^r$. In the first two genera the two parities
+give the following different distributions.
+\begin{center}
+\begin{tabular}{crrrrr}
+\toprule
+$g$ & $X_v-X_v^0$ & $X_v^0$ & $X_f$ & $\mathcal N$ & Total\\
+\midrule
+2 & 52 & 4 & $-48$ & $-4$ & 4\\
+3 & 72 & 0 & $-72$ & 8 & 8\\
+\bottomrule
+\end{tabular}
+\end{center}
+The point at infinity of each distinguished pencil belongs only
+to $X_v^0$. Its weight is zero since the radical line is isotropic.
+\end{example}
+
+\subsection{Comparison with ordinary enlargement}
+There is a second way to obtain the first term of
+\eqref{eq:pieces}, despite failure of a comparison of stalks.
+Take the old Euler function shifted by one and pull it back
+to the correspondence remembering the old pair and the
+enlargement. At $[\alpha:u]$ over $p$ the Euler characteristic
+of choices is $1+\one_{\{u(p)=0\}}$ by Lemma~\ref{lem:enlarge}.
+The old integral is one. The additional integral on the
+evaluation hyperplane, including $o$, is
+\[
+       \epsilon-2\epsilon\,a(r-1-\one_\Delta(p)).
+\]
+Indeed off $o$ and the zero-field divisor the dilation orbits
+are punctured lines. Negating the sum gives $-2\,\one_\Delta(p)$.
+The missing pole open accounts for the entire discrepancy from
+the constant function.
+
+For a pointwise comparison take a vertical enlargement at
+$[\alpha:u]$ with $\alpha\ne0$, $u(p)\ne0$, $d_N(p)\ne0$.
+The shifted old weight is $-\epsilon$, since the old pair lies
+on the smooth family \eqref{eq:old} after dilation.
+The new weight is $-3\epsilon$. In fact in the potential
+$z^2\delta R$ of Lemma~\ref{lem:verticalform} the reference
+point has $\delta=R=z=0$, but now $\sigma$ is a unit. The two
+nearby contributions on $\mathcal S_1$ still vanish as in
+Corollary~\ref{cor:noncyc}. On $\mathcal S_2$ the relative
+coordinate is free, so the nearby Euler number is zero. Removing
+$z=0$ subtracts the nearby Euler number two of $f_0|_{R=0}$
+by \eqref{eq:theta0}. The shifted operation therefore multiplies
+the first weight $-\epsilon$ by three. Dilation allows the
+section parameters to be taken arbitrarily small in this
+calculation.
+
+The equality over each point of $D$ already involves
+cancellation on the enlargement correspondence. At zero field
+there is a further distinction. The integral localization
+morphism of Theorem~\ref{thm:attach} survives even on a germ
+where its source stalk has Euler characteristic zero.
+Thus the agreement with the first two coefficients of the
+$(2,1)$ factor holds for a restriction which cannot be realized
+by a direct summand supported on $\cE$.

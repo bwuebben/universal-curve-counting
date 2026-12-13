@@ -1,0 +1,269 @@
+\section{The compact model and the support function}\label{sec:geometry}
+
+\subsection{Projection and orientation}
+Write $H=K_S^{-1}$. In the projective bundle of lines in
+$\OO_S\oplus H^2\oplus H^3$ use coordinates $z,x,y$ of respective
+twists $\OO_S,H^2,H^3$. Take
+\[
+     X=(y^2z=x^3+f_4xz^2+f_6z^3),\qquad f_i\in H^0(S,H^i)
+\]
+with general coefficients. The linear system is base point free
+on $z\ne0$, and the derivative in $z$ is nonzero at infinity.
+Bertini and adjunction give a smooth threefold with trivial
+canonical bundle. The divisor sequence in the projective bundle
+and Serre duality give $H^1(\OO_X)=H^2(\OO_X)=0$.
+We identify $S$ with $z=x=0$ and write $\rho:X\to S$.
+
+The class $S+\rho^*H$ restricts trivially to the section and is
+positive on every other irreducible curve. For horizontal curves
+this follows from ampleness and for vertical curves from the
+irreducibility of the cubic fibres, since the monic cubic in $x$
+cannot be a square. Hence all the pairs under consideration have
+set-theoretic support in the section. This observation also applies
+to the projective completion of $Y=\Tot_S K_S$ using the analogous
+divisor. In the chart $y\ne0$ put $w=x/y$ and $v=z/y$. The equation
+\[
+                    v=w^3+f_4wv^2+f_6v^3
+\]
+identifies every infinitesimal neighbourhood of the section with
+the corresponding neighbourhood in $Y$ by projection to $w$.
+Indeed the map is \'etale near the section and induces an
+isomorphism on the inverse image of the zero section after deleting
+the other components of $w=0$.
+
+This identifies the classical stable-pair schemes over the two
+targets, with their projected sheaves. To see this in families
+it suffices to work over Noetherian affine bases. The sheaf of a
+family is killed by some power of the section ideal, by coherence.
+Transfer it and its section on that neighbourhood. The transfers
+commute with enlarging the neighbourhood and preserve flatness,
+purity on fibres and the finite cokernel condition. They are inverse
+also on the universal families. Projection is finite on the support.
+Its direct image is pure since the maximal subsheaf of finite
+length would be preserved by the field. The zeroth Fitting ideal
+on $S$ cuts out a relative Cartier divisor. Indeed a local square
+presentation of the pure sheaf on a smooth surface lifts to the
+family by flatness and the local criterion for freeness of the
+kernel. Taking determinants commutes with base change. This
+gives $\pi$, since $H^1(\OO_S)=0$.
+
+We specify the oriented structure used on this compact space.
+On the canonical bundle model take the Calabi--Yau critical structure
+with the determinant orientation of \cite[Theorem~A.3]{zhao}.
+For the pair with projected sheaf $F$ the line is
+\[
+                \det\RR\Hom_S(F,F)\otimes\det\RR\Gamma(S,F)^{-1}.
+\]
+Transport both by the isomorphism just constructed. The complex
+$\cP$ is the self-dual complex of
+\cite[Theorem~6.9]{bb}. Locally in the analytic topology, in an
+oriented critical chart with potential $W$ on a smooth $d$-fold,
+it is $\Phi_W\ZZ[d]$, up to the orientation line. All local
+trivializations below can be made on contractible charts.
+When a whole vector space of fields is used the chart can be
+contracted onto the zero section. We use this transported convention
+throughout, without identifying it with another choice of orientation
+on a compact pair space.
+
+\subsection{Divisors and translations}
+We use the following notation for the rest of the paper:
+\begin{equation}\label{eq:data}
+\begin{gathered}
+  K=\omega_D,\quad N=\OO_D(D),\quad C=K_S|_D=KN^{-1},\quad
+  L=N^2 C^{-1},\quad U=H^0(D,L),\\
+  t=g-1,\quad h=D^2=4g+4,\quad k=h-t,\quad r=3k,\quad
+  \ell=3h-2t=r+t .
+\end{gathered}
+\end{equation}
+Thus $\deg C=2t-h<0$, $h^0(N)=k$, $h^0(N^2)=2k+t$ and
+$\dim U=r$. Write $d$ for an equation of $D$. Normalize equations
+in the linear systems at a fixed point off $D$, choosing compatible
+frames for their products.
+
+Let $\lambda\in H^1(KN^{-2})=H^0(N^2)^*$ be the class of
+\eqref{eq:split}. Choose a lift $\theta\in H^1(K_S|_{6D})$ by
+lifting $\lambda$ through the ideal of $D$ on $6D$ twisted by $K_S$.
+This is possible by the vanishing of second cohomology on the
+successive thickenings. Use representatives vanishing on $D$.
+Write $G_0=d^3$ and put
+\begin{equation}\label{eq:log}
+ f(G_0+v)=\Tr\,\partial\left[\theta\left(
+           \frac{v}{G_0}-\frac{v^2}{2G_0^2}\right)\right]+O(v^3).
+\end{equation}
+Here the brackets mean principal parts modulo $K_S$, $\partial$
+is the boundary to $H^2(K_S)$, and $\Tr$ is the Serre trace.
+The remainder can be any holomorphic germ of order at least three.
+In particular, for $G=G_0+\epsilon v$ over the dual numbers,
+\begin{equation}\label{eq:logd}
+        df_G(a)=\Tr\,\partial[\theta a/G]
+                    =\langle\theta|_{G=0},a|_{G=0}\rangle .
+\end{equation}
+This follows by expansion of the fraction and adjunction.
+The first derivative on $d^2\widetilde a$ is zero and on
+$d\widetilde b$ is $\lambda(b)$, where tildes denote lifts of
+sections on $D$. The quadratic term on $d^2\widetilde a$ is
+$-\lambda(a^2)/2$. All the lifts needed here exist by
+$H^1(S,\OO_S(jD))=0$ for $j\ge0$. Put
+\[
+                   B_\lambda(a,b)=\lambda(ab)
+                  \qquad(a,b\in H^0(N)).
+\]
+On the family of equations $d_1^2 d_2$ write $f_0=f(d_1^2 d_2)$.
+Its quadratic term at $(D,D)$ in the two curve velocities is
+\begin{equation}\label{eq:f0}
+                  -B_\lambda(\alpha_1,\alpha_1)
+                      -B_\lambda(\alpha_2,\alpha_2)/2 .
+\end{equation}
+Indeed the logarithm adds on products through second order.
+The connecting map of \eqref{eq:split} makes $B_\lambda$ perfect
+as soon as $E$ is acyclic.
+
+The class $\theta$ also gives affine translations of the canonical
+coordinate on the formal neighbourhood of $D$ in $S$. We may lift
+compatibly to higher orders by the same vanishing. Choose the sign
+of translation so that the normal extension of $D$ in the resulting
+formal threefold is \eqref{eq:split}. Only finite neighbourhoods
+will be used. We call this the translated neighbourhood. Its purpose
+is to describe the critical equations on the original surface.
+
+\subsection{The multiplier criterion}\label{sub:multiplier}
+For a divisor $G$ write $D_G=(G=0)$. On the cyclic open the underlying
+surface pair is given by a point of the incidence
+\[
+       H_m=\{(G,Z): Z\subset D_G\}
+                 \subset |3D|\times\Hilb^m S,\qquad
+       F=J^\vee,\quad J=I_{Z/D_G}.
+\]
+Here duality is on $D_G$. This is the surface pair correspondence of
+\cite[Proposition~B.8]{pt}. Since $\chi(\OO_{3D})=-3t-3h$, we
+need $m=\ell,\ell+1$. The tautological equation $\mathrm{ev}$
+has value bundle with fibre $H^0(\OO_Z(3D))$. The expected dimension
+of $H_m$ is
+\[
+             b_m=9h-5t+(m-\ell).
+\]
+We use the following framed version of the differential calculation.
+Compare the deformation complex in \cite[Appendix~A]{kt}.
+
+\begin{lemma}\label{lem:mult}
+At a point over $3D$ there is an identification
+\[
+      (\operatorname{coker}d\mathrm{ev})^*
+                       \simeq \Hom_S(F,F\otimes K_S).
+\]
+Over $\CC$ or the dual numbers at such a point, the equation
+$\xi\,d\mathrm{ev}=df$ for a functional on the value bundle is
+solvable precisely when the framed sheaf lifts to the translated
+neighbourhood with the given projection. At a regular zero of
+the incidence equation such an infinitesimal lift gives a tangent
+in the kernel of the Hessian of $f|_{H_m}$.
+\end{lemma}
+
+\begin{proof}
+Write $R$ for the coefficient ring and $G$ also for the divisor
+where convenient. By relative finite duality the dual value bundle
+is the space of sections of the last term in
+\begin{equation}\label{eq:value}
+       0\to K_S|_G\to F K_S\to\omega_{Z/R}(-G)\to0 .
+\end{equation}
+The boundary is dual to restriction of divisor variations, by
+Serre duality and $H^1(\OO_S)=0$. The submodule killing variations
+of $Z$ is the space of sections of
+\[
+                  (\cHom_G(F,F)/\OO_G)K_S
+                    \ \subset\ \omega_{Z/R}(-G).
+\]
+Here evaluation on the framing embeds the endomorphism sheaf in
+$F$ by generic generation. We give the local verification, as
+the marks need not be reduced.
+
+Write $P=R[[s,x]]$, $T=P/I_Z$ and $P'=P/(G)$. Use a free
+presentation of the mark ideal with syzygy matrix $B_0$, and
+write its element $G$ as a column $v_0$ in the generators.
+Such a presentation lifts from the residue field since the
+successive kernels are base flat. The mark motions are the kernel
+of $B_0^t$ over $T$, and their evaluations on $G$ are given by
+$v_0^t$ up to sign. Duality over $R$ is exact, also for the
+Frobenius ring of dual numbers. Thus a functional $u$ kills these
+motions just when $v_0u$ is in the image of $B_0$ on copies of
+$T^\vee_R$. Equivalently it is the last coordinate of a vector
+killed by $(B_0,v_0)$ on these duals.
+
+The matrix $(B_0,v_0)$ presents $J$ over $P$ and is injective
+because $G$ is regular. Its transpose presents
+$\Ext^1_P(J,P)=F$ in local frames, with the last generator the
+section, by the boundary of $0\to P\xrightarrow{G}P\to P'\to0$.
+In these frames $\Ext^2_P(T,P)=T_R^\vee$ identifies with $F/P'$.
+Our condition therefore says that $u$ is the image of the section
+under a homomorphism $F\to F/P'$. Every such map lifts locally
+to an endomorphism because $\Ext^1_{P'}(F,P')=0$ by maximal
+Cohen--Macaulay duality over the one-dimensional Gorenstein ring
+$P'$. The kernel after evaluation modulo $P'$ is the scalars.
+For the generic generation argument over $R$, one can invert a
+parameter vanishing on the finite marks. It remains regular on
+the flat sheaf, so endomorphisms are multiplication in the
+localized ring.
+
+Now $H^0(K_S|_{3D})=0$ by the negative degrees on its three layers.
+Thus the kernel of the boundary on the indicated submodule is
+exactly the space of fields, proving the first assertion. By
+\eqref{eq:logd} the inhomogeneous equation asks for vanishing of
+the translated class in $H^1(\cHom_G(F,F)K_S)$. This is precisely
+the condition for local actions of the affine coordinate to glue
+with the prescribed translations. One variable imposes no further
+commutation condition. Its scalar part along $D$ extends regularly
+by integrality over the smooth curve, and vanishes by negativity
+of $C$. Hence the action is supported in a finite neighbourhood,
+also on an infinitesimal lift. The section and purity are preserved
+by finite projection and generic generation. Finally at a regular
+zero the multiplier equation is criticality, also over $R$.
+Differentiating gives the Hessian assertion.
+\end{proof}
+
+\subsection{The local potential}\label{sub:potential}
+Near a cyclic point where elimination leaves one nonzero equation
+$F_*=0$ in a smooth space of dimension $b_m+1$, the critical
+presentation of the pair space is
+\begin{equation}\label{eq:tau}
+                       W=\tau F_*
+\end{equation}
+on the product with the full multiplier line. At a regular
+incidence point the pair space is smooth locally with zero field.
+
+On this open the derived stack of arrows has tangent
+complex $\RR\Hom_S([\OO_S\to F],F)$. It has cohomology in degrees
+zero and one by the cone sequence, purity and generic generation.
+Its Euler characteristic is $\chi(F)-\chi(F,F)=b_m$.
+The derived space is classical where the incidence has expected
+codimension, since the Koszul equations in a quasi-smooth chart
+then form a regular sequence. By \cite[Lemma~A.1 and Theorem~A.3]{zhao}
+the threefold chart is the shifted cotangent model with its
+cotangent orientation. For clarity, the fibre of the classical
+cone is the dual obstruction space. The normal field gives a
+covector by composition
+\[
+          F\otimes K_S^{-1}\to F\to [\OO_S\to F][1]
+\]
+in the reconstruction of \cite[Appendix~A]{zhao}. This map is
+injective since $\Hom_S(F\otimes K_S^{-1},\OO_S)=0$.
+The dimension of the dual obstruction space is $\dim T H_m-b_m$,
+equal to the field dimension by Lemma~\ref{lem:mult} and the
+same calculation with $H^0(K_S|_{D_G})=0$ nearby. All fields
+give stable pairs by generic generation. Thus the stable open
+contains the whole cone here. The Koszul model of the shifted
+cotangent of a hypersurface gives \eqref{eq:tau}, with the
+support map pulled back from $H_m$.
+
+We will use two elementary rules for Euler functions. The shifted
+cycles of a constant sheaf in degree zero have weight
+$\nu_s=1-\chi(\MF_s)$, where $\MF_s$ denotes the local Milnor
+fibre of $s$. More generally one subtracts the Euler integral of
+the original stalk function on that fibre. Proper push commutes
+with this operation by proper base change. Adding an even number
+of nonsingular quadratic variables to a function preserves
+$\nu_s$ by Sebastiani--Thom \cite{st}. A pair $XY$ added to an
+equation with $s$ independent of $X,Y$ can be suppressed in Euler
+calculations by the circle acting with opposite weights. We apply
+the Euler fixed point formula on invariant small balls, or,
+equivalently, stratify by the nonzero coordinates and use that
+each nontrivial circle orbit has Euler characteristic zero.

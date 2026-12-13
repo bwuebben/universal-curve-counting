@@ -1,0 +1,220 @@
+\section{Introduction}\label{sec:intro}
+
+A stable pair on a threefold consists of a pure one-dimensional sheaf
+and a section with finite cokernel. When the supporting cycle is a
+multiple of a smooth curve, one can try to separate the contributions
+of the different thickenings of the curve. Even for a triple curve
+there are two difficulties. Increasing the Euler characteristic by
+one need not amount to adjoining a point to one of the thickenings
+already present. Moreover, a locus with a well-defined contribution
+to the Euler characteristic may be attached to the rest of the pair
+space by a morphism that disappears over the rationals.
+
+We give an example in which one can compute both effects. The
+thickening in question is the first infinitesimal neighbourhood of
+a smooth curve $D$ in a threefold. Its transverse algebra has basis
+$1,x,y$ with all quadratic products of $x,y$ zero. In particular it
+has a two-dimensional socle. Adjoining a simple pole in a socle
+line gives a projective line of pairs at every point of $D$.
+There are also pairs whose section generates generically after
+projection to a surface. Some of these admit a nonzero action of
+the normal coordinate, even when we take the pair with action zero.
+They are essential to the calculation.
+
+\subsection{The exceptional locus}
+Let $S=\PP^1\times\PP^1$ be the section of the smooth Weierstrass
+threefold $X$ of \S\ref{sec:geometry}. Take a smooth connected
+$D\subset S$ of bidegree $(2,g+1)$, $g\ge2$, and put $t=g-1$.
+Write $I$ for its ideal in $X$. We have
+$\chi(\OO_X/I^2)=-5t$. Consider the compact stable-pair space in
+class $3[D]$ with sheaf Euler characteristic
+\[
+                         n=-5t+1.
+\]
+We write $\pi$ for the morphism to $|3D|$ taking the Fitting divisor
+of the projected sheaf and work over $3D$. The projection to $S$
+gives a framed sheaf $(F,s)$ together with a field
+$F\to F\otimes K_S$. We call the projection cyclic if $s$ generates
+$F$ at the generic point of $D$.
+
+\begin{definition}\label{def:E}
+Let $\cE\subset\pi^{-1}(3D)$ consist of the pairs with noncyclic
+projection together with the cyclic projections for which
+$\Hom_S(F,F\otimes K_S)\ne0$. We include every field over these
+projected pairs. Let $\cE_0$ have the same definition at $n=-5t$.
+Let $\cE_{\rm en}\subset\cE$ consist of enlargements of members of
+$\cE_0$ by a length-one quotient, with the section unchanged.
+\end{definition}
+
+For cyclic projections the Hom condition detects failure of
+surjectivity of the linearized surface incidence equation.
+There is a constructible map $\mu:\cE\to D$. On noncyclic
+projections it records the point added to $\OO_X/I^2$. For a
+cyclic projection let $Z\subset 3D$ be the finite subscheme
+corresponding to the projected surface pair, so that
+$F=I_{Z/3D}^\vee$. We refer to this subscheme, with its full
+scheme structure, as the marks. Put
+$L=\OO_D(2D-K_S)$. If $Z$ lies on $D$, its line bundle is
+$L(p)$ for a unique $p$, and $\mu=p$. Otherwise the ideal of $D$
+in $\OO_Z$ has length one and $\mu$ is its support. We prove these
+assertions in \S\ref{sec:exceptional}. The points missed by
+enlargement have $Z\subset D$ and $p\notin Z$. Such divisors are
+cut out by meromorphic sections of $L$ with an actual simple pole
+at $p$.
+
+\subsection{Vanishing cycles and the Euler integral}
+Use the integral perverse sheaf of vanishing cycles $\cP$ on
+the stable-pair space with oriented structure transported from the
+canonical bundle of $S$ as in \S\ref{sec:geometry}. For a function
+$f$ near $3D$ in the linear system set
+\[
+           \cV=\Phi_{f\circ\pi}\cP,\qquad
+           \Phi=\phi[-1],\qquad
+           \omega(q)=\sum_i(-1)^i\rk_\ZZ H^i(\cV_q).
+\]
+Thus the first vanishing cycles are those defining the stable-pair
+complex. The second are taken on the total space before restriction
+to any locus in the fibre. We forget the Milnor automorphism of the
+output. We use $\mu_!$ for fibrewise integration of constructible
+functions with compact supports.
+
+Here is the choice of $f$. Write $K=\omega_D$ and $N=\OO_D(D)$.
+Choose an extension
+\begin{equation}\label{eq:split}
+       0\longrightarrow KN^{-1}\longrightarrow E=A\oplus B
+                  \xrightarrow{(a,b)} N\longrightarrow0
+\end{equation}
+with $AB=K$ and $\deg A=\deg B=t$. Throughout the paper the
+generality conditions are those of Proposition~\ref{prop:generic}.
+They hold on a nonempty open set for every such $D$.
+The extension class prescribes the first normal derivative of
+a translation of the canonical bundle. Pairing this translation
+with the second jet of the logarithm of the divisor equation
+gives $f$ in \eqref{eq:log}. Higher terms are arbitrary.
+The class of the extension enters the support function alone.
+
+\begin{theorem}\label{thm:weight}
+With these choices there is a reduced divisor $\Delta$ of $2k+2t$
+points on $D$, where $k=3g+5$, such that
+\begin{align}
+  \mu_!(\omega\one_{\cE_{\rm en}})&=-2\,\one_\Delta,\qquad
+  \mu_!(\omega\one_{\cE-\cE_{\rm en}})=-2\,\one_{D-\Delta},
+       \label{eq:pieces}\\
+  \mu_!(\omega|_{\cE})&=-2\,\one_D.                              \label{eq:const}
+\end{align}
+In particular $\chi_c(\cE,\cV)=4(g-1)$. At $n=-5t$ the corresponding
+Euler characteristic of $\cE_0$ is one.
+\end{theorem}
+
+The divisor $\Delta$ is intrinsic to a quadratic form on $H^0(L)$.
+One takes the isotropic evaluations for its inverse form.
+The two projection divisors $(a=0)$ and $(b=0)$ account for $2k$
+points, each of multiplicity three before reduction. A canonical
+differential supplies the remaining $2t$ simple zeros.
+
+For example, in genus two there are $24$ exceptional points of
+$D$. The enlargement locus contributes $-48$. The complement of
+those points in $D$ has Euler characteristic $-26$, so the divisors
+with a pole contribute $52$. Their sum is $4$. Viewed instead as
+a sum over the complete systems $|L(p)|$ at zero field, the
+contribution is $56$, of which $4$ comes from the hyperplanes
+$|L|+p$. The other terms in this decomposition give $-52$.
+The distinction between the two decompositions will be useful
+in \S\ref{sec:integration}.
+
+\subsection{An integral attaching map}
+Above each of the $2k$ projection zeros there is a distinguished
+affine line of cyclic projections at zero field. The local ideal of $Z$ is
+\[
+                 (x^2,sx,u-cx),\qquad c\in\CC,
+\]
+where $D=(x=0)$, $s$ is a parameter at $p$ and the section $u$ of
+$L$ spans the radical of the quadratic form restricted to
+sections vanishing at $p$ in Corollary~\ref{cor:radical}.
+The projective completion adds one divisor on $D$.
+We call $c$ the slope. Let $D_G$ denote a variable divisor in $|3D|$.
+Consider the critical points of the support function on the
+locus where the incidence $Z\subset D_G$ is cut out transversely.
+Among them take those over $3D$ for which the successive
+quotients of the $x$-adic filtration of $\OO_Z$ have lengths
+$(2k+t+1,k,0)$. We take their closure at zero field.
+
+\begin{theorem}\label{thm:attach}
+At every finite slope of each distinguished line this closure
+has a smooth surface germ $S'$ meeting $\cE$ along the line.
+Let $j:S'^\circ\hookrightarrow S'$ be the complement of the line,
+$i$ the closed inclusion, and $M=\cV|_{S'}$. The natural adjunction
+and the restriction to the open satisfy
+\[
+    M\xrightarrow{\ \sim\ }\RR j_*j^*M,\qquad
+    j^*M\simeq\mathcal L[2],
+\]
+where $\mathcal L$ has fibre $\ZZ^3/\ZZ(1,1,1)$ and cyclic
+permutation transport around the line. Locally
+$i^*M\simeq(\ZZ/3)[1]$. The boundary
+\[
+                i_*i^*M\longrightarrow j_!j^*M[1]
+\]
+has exact order three. All its stalk maps vanish.
+\end{theorem}
+
+Consequently a direct summand of $\cV$ on the support fibre which
+vanishes off $\cE$ must have zero stalk at each of these finite
+slopes. In particular it cannot account for the entire restriction
+to $\cE$. This obstruction is local, before cohomology of the
+projective pencil is taken. The Euler weight at every one of the
+finite slopes is zero.
+
+\subsection{Relation to curve counting}
+The antidiagonal local curve formulas of Bryan and Pandharipande
+\cite[Corollary~7.3]{bp} and Monavari \cite[Theorems~8.1 and 8.2]{mon}
+organize the answer by Young diagrams. In degree three the diagram
+$(2,1)$ has hook lengths $1,1,3$. In the equal-degree Calabi--Yau
+case its factor after removal of the leading monomial is
+$(1-u)^{4t}(1-u^3)^{2t}$ in the signed variable $u$.
+With $u$ the negative of the variable recording increments in $n$,
+Theorem~\ref{thm:weight} gives the first two terms $1-4tu$
+of this expression from the specified compact restriction.
+The calculation neither assigns a diagram to an arbitrary
+stable pair nor separates a primitive summand of the full series.
+
+Pandharipande and Thomas identify stable pairs on a surface with
+a relative Hilbert scheme \cite[Proposition~B.8]{pt}.
+Maulik and Toda \cite[Theorem~1.3]{mt} prove a local correspondence
+for irreducible projected cycles. For the local plane and quadric,
+Zhao \cite[Theorems~1.1 and 1.4]{zhao} determines the strict supports
+of the perverse constituents and gives a correspondence for
+semisimplified direct images, including multiple classes.
+We use the orientation comparison in Appendix~A of \cite{zhao}.
+Here we restrict to part of a fibre over a nonreduced divisor
+after applying a further vanishing-cycle functor.
+The description of strict supports does not give the two
+contributions in \eqref{eq:pieces} or the integral attaching
+morphism in Theorem~\ref{thm:attach}.
+
+\subsection{Idea of the proofs}
+There are two uses of the same surface of critical points.
+On its smooth open a deformation changing the tangent direction
+of a curvilinear triple gives a third vector in the Hessian kernel.
+A double root in a transverse cubic would leave room for only two.
+This forces a triple root, including in families where the marks
+collide. At finite slope the resulting function, after removing
+quadratic variables and retaining the equation of the incidence,
+is $w^2(\xi^3+\sum Z_i^2)$ on one branch. The meridian in $w$
+acts by the inverse square of the transverse monodromy.
+To obtain the attaching morphism we compare the actual restriction
+to an annulus with the full Milnor fibre.
+
+At a divisor on $D$ a variable in the incidence equation occurs
+also in the support function. We retain the support value as a
+coordinate and make two modifications. A graph over each centre
+has to be subtracted. The second graph accounts for exactly the
+contribution of the omitted direction in the first modification.
+What remains is an Euler integral over an affine line of velocities.
+A meromorphic lift to $\Sym^3 E\otimes K^{-1}$ translates the
+stationary polynomial to a nonsingular quadratic form plus a scalar.
+At a zero of the canonical differential contributing to $\Delta$
+the scalar vanishes identically. Elsewhere its zeros correspond to the summands
+of $E$ projecting nontrivially to $N_p$. There are two such
+summands off the projection divisors and one on them. This gives
+the complementary terms in \eqref{eq:pieces}.

@@ -85,6 +85,8 @@ The [shared supplement](supplementary_calculations/README.md) contains the calcu
 
 **Integral relations in Hilbert schemes of nodal curves and compact stable-pair spaces**. The integral image of the intersection map for a nodal curve splits on a transverse slice. In a compact stable-pair example with interchangeable components, a squared factorial obstructs splitting over the stratum. The surviving relations distinguish ordered from unordered products. [PDF](paper_ix/main.pdf) · [Source and calculations](paper_ix/) · [Paper page](https://bwuebben.github.io/papers/integral-relations-nodal-curves/) · [Zenodo](https://doi.org/10.5281/zenodo.25159338).
 
+**Stable pairs over a triple curve and an obstruction to integral splitting**. For stable pairs over a triple curve in a compact elliptic Calabi–Yau threefold, two complementary loci give a constant Euler integral of −2 along the reduced curve. Cubic monodromy produces a localization boundary of order three. It obstructs an integral direct summand carrying the full exceptional restriction. [PDF](paper_x/main.pdf) · [Source and calculations](paper_x/) · [Paper page](https://bwuebben.github.io/papers/stable-pairs-triple-curve/).
+
 ## Reproduce the calculations
 
 The computations use Python 3, SymPy 1.14.0 and SageMath (verified with 10.9).
@@ -114,7 +116,7 @@ These checks establish finite rational identities, toric data and table entries.
 The geometric support arguments, stable-pair moduli identification and imported
 comparison theorems are given in the papers.
 
-The standalone articles in `paper_iii/` through `paper_ix/` each have a separate README and verification script. From any of these directories, run `python3 verify.py --render` to check the calculations, rebuild the article and compare the rendered pages with the supplied PDF.
+The standalone articles in `paper_iii/` through `paper_x/` each have a separate README and verification script. From any of these directories, run `python3 verify.py --render` to check the calculations, rebuild the article and compare the rendered pages with the supplied PDF.
 
 ## Build the manuscripts
 

@@ -1,0 +1,198 @@
+\section{Finite slopes and persistence of the triple root}\label{sec:finite}
+
+We first reduce the incidence to a quadratic equation with one
+distinguished pair of variables. This works at the lower grading
+and at all finite slopes of the higher one. The subsequent analysis
+of the vertical family requires a different equation.
+
+\begin{proposition}\label{prop:finite}
+At $[u]\in\PP U$ in grading $-5t$, or at a finite slope
+over $(p,[u])$ in grading $-5t+1$, there are local analytic
+coordinates in which the incidence equation and support function
+are
+\begin{equation}\label{eq:finite}
+   \sum_{\nu=1}^{2h}X_\nu Y_\nu+
+                  w\big(s-w^2 Q(w,T_0)\big)=0,\qquad
+                   f=s+\sum_{j=1}^{2k} a_j^2 .
+\end{equation}
+Here $T_0$ is a parameter on $\PP U$ or $X_f$, respectively,
+and $Q(0,T_0)=-q(u)$ in compatible frames.
+\end{proposition}
+
+\begin{proof}
+At a finite slope the derivative of the incidence has
+one-dimensional cokernel by Lemma~\ref{lem:mult}. A normalized
+functional is restriction of the evaluation to the old divisor
+$(x,u)$ followed by $\res_u$. It kills all support variations.
+It kills mark variations too, since in the mark ideal $x^2$
+occurs and the variation of $x^3$ takes values divisible by $x$.
+The functional is nonzero by the surjection of finite algebras.
+
+At a simple zero of $u$ at $p$ the higher incidence is locally
+the product of the lower one with a disk, over the support space.
+Indeed the new marks at $p$ have basis $1,x$. Write the graph
+in the form $s_0=s_1+c'x$ in a coordinate along the curve and
+divide the varying support equation on it by $x^2-vx-w_0$.
+The quotient has a unique simple root $x_*$ near zero since at
+the reference point the division is $x^3/x^2=x$. Set the linear
+remainder to zero first. The constant remainder is then the
+original equation at $(s_1+c'x_*,x_*)$. For $x^3$ the quotient
+is $x+v$ and the linear remainder $v^2+w_0$. Thus replacing
+$v,w_0$ by the residual root and linear remainder is invertible,
+with the support retained. The parameter $c'$ is free and the
+constant remainder has precisely the old residue normalization.
+This argument permits arbitrary collisions at the other marks.
+
+The residual equation $F_*$ is nonzero also at multiple zeros by
+density of this open in the smooth slope bundle. Now
+\eqref{eq:tau} applies. On the nonzero multiplier open the
+critical scheme is the singular scheme of the hypersurface
+times the punctured multiplier. It is smooth of dimension $5k+1$
+by Lemma~\ref{lem:families} and dilation. Hence the singular
+scheme $\Sigma$ is smooth of dimension $5k$ with the transverse
+Hessian of rank $b_{\ell+1}+1-5k=4h+2$. To see the rank directly
+the tangent to $(F_*,dF_*)=0$ is the Hessian radical. On
+$\Sigma$ the function has the $2k$ nonsingular curve directions
+of \eqref{eq:f0}, since the finite line equation eliminates a
+section value. Its critical locus there is the slope bundle.
+At the lower grading the corresponding statements were proved
+after Lemma~\ref{lem:hess} with $\dim\Sigma=5k-1$.
+
+On the ambient at finite slope $df$ is nonzero. One can vary
+the support by $x\widetilde b$ with $b(p)=0$ and $\lambda(b)\ne0$,
+since otherwise $B_\lambda$ would have rank at most one. This is
+an allowed tangent by \eqref{eq:slope}. Isotropy on the transverse
+block holds on the simple-zero open by the product description
+and \eqref{eq:vel}, hence throughout by constant rank.
+
+Put $F_*$ in transverse quadratic form by the Morse lemma with
+parameters. Split the $2k$ curve variables out of $f$ with
+the transverse variables and $T_0$ fixed. This leaves the equation
+unchanged. In the transverse block choose a hyperbolic pair $w,P'$
+such that $dP'=df$ at the reference family, possible holomorphically
+by isotropy. Replace $P'$ by the remaining function coordinate $s$.
+The stationary variables of the other hyperbolic pairs in the
+equation are divisible by $w$. Splitting them off leaves $w$
+times a function with unit derivative in $s$. Factor out that
+unit, absorbing it in the quadratic pairs after rescaling the
+equation. The remaining root in $s$ vanishes to order at least
+two in $w$ by isotropy and the critical value on $\Sigma$.
+
+Its second coefficient is the stationary value of
+$f_2-F_{*,3}$ on \eqref{eq:vel}. Indeed in the transverse
+quadratic chart the cubic term of the equation vanishes and
+the coefficient is that of the function along the $w$ direction
+after stationarity in the curve variables. The free directions
+in $T_0$ make no contribution by differentiation of isotropy
+along the family. The intrinsic description in \S\ref{sub:cubic}
+therefore gives $-q(u)$ at the lower grading and by the product
+description on the simple-zero open at finite slope.
+
+For the extension of this coefficient, two eliminations of
+independent equations identify smooth ambients by projection
+along the solved variables of the second chart. The differential
+is invertible since both tangent spaces are the kernel of the
+same linearized evaluation. The defining equations differ by
+a unit of value one when both functionals are normalized as above:
+their Hessians are the same nonzero second variation against
+this functional. Support functions differ at most by a multiple
+of the residual equation. Since restriction to the old divisor
+gives a holomorphic frame even at a collision, the coefficient
+extends with the same normalization. This proves
+\eqref{eq:finite}.
+\end{proof}
+
+\subsection{The singular hyperplane sections}
+Let $Y_{\rm exc}\subset X_f$ be the union of the $2k$
+distinguished affine lines of Theorem~\ref{thm:attach}.
+The family $q(u)=0$ on the hyperplanes $u(p)=0$ is smooth
+except at their radical lines over multiple zeros of $d_L$.
+This follows from Corollary~\ref{cor:radical}, since a simple
+zero supplies the missing point derivative. Thus $Y_{\rm exc}$
+is exactly the singular locus after adding the slope.
+
+We record an elementary observation about families of cubics.
+Suppose a holomorphic function on a smooth open has the form,
+after nonsingular variables have been removed,
+\[
+                        \text{unit}\cdot G(y,\alpha,\beta)
+\]
+where $G$ is prepared as a monic cubic in $y$ up to a unit.
+Suppose a two-dimensional family of critical points of value zero
+has generically two-dimensional image and the Hessian kernel
+has dimension at least three along it. Its projection to
+$(\alpha,\beta)$ has discrete fibres because $G$ is monic and
+the eliminated variables are uniquely stationary. The projection
+has open image somewhere by the rank theorem. The critical
+point gives a multiple root. If the second derivative in $y$
+were nonzero the kernel would have dimension at most two.
+Hence the cubic has a triple root on an open set and therefore
+identically on the connected parameter germ. Indeed for the
+coefficients of $y^2,y,1$ the two identities are $3b=a^2$ and
+$27c=a^3$. This reasoning still works if a common prefactor
+vanishes on the boundary, provided it is a unit at the regular
+points in question.
+
+\begin{proposition}\label{prop:cube}
+At every point of $Y_{\rm exc}$ the graph branch of
+\eqref{eq:finite}, after suppression of the hyperbolic pairs
+and the squares, has function
+\begin{equation}\label{eq:cube}
+             g_0=w^2Q_0,\qquad
+             Q_0=\xi^3+\sum_{\nu=1}^{r-2} Z_\nu^2 ,
+\end{equation}
+with one free variable $c$. The reduced closure of the regular
+critical surface is the axis $\xi=Z=0$ in these coordinates.
+\end{proposition}
+\begin{proof}
+By Corollary~\ref{cor:radical} split off $r-2$ squares in $Q$.
+The remaining germ at $w=0$ is a unit times the cube of a point
+parameter. Prepare it as a cubic over $(w,c)$. At a smooth
+critical point of the original incidence the Lagrange equation
+in $s$ forces $w\ne0$. Then the hyperbolic variables and the
+$a_j$ vanish and the critical point is one for $w^2Q$ of value
+zero if it lies over $3D$. All these eliminations remove only
+nonsingular blocks at $w\ne0$. Proposition~\ref{prop:limits}
+supplies the required two-dimensional image approaching every
+finite slope. Proposition~\ref{prop:third} and the preceding
+observation force the triple root.
+
+Translate by that root and rescale the square variables by
+a square root of the unit of preparation. The remaining unit
+can be absorbed in $w$ by a square root, preserving its zero
+divisor. The regular critical axis in the graph lifts uniquely
+to the original chart, with eliminated coordinates stationary.
+The rank-two projected family contains an open subset there.
+By the identity theorem on this axis the support is $3D$.
+The successive lengths are determined by the ranks of
+multiplication by $d$ and $d^2$ on the tautological bundle of
+marks. The minors giving the upper bounds on these ranks
+vanish on that open set, hence on the axis. Further rank drops
+lie in a proper analytic subset. Thus the closure of the
+prescribed locus is the entire smooth axis germ including $w=0$.
+Conversely any regular critical point near the line has to lie
+on that axis by \eqref{eq:cube}. The closure in the statement of
+Theorem~\ref{thm:attach} is therefore this germ.
+\end{proof}
+
+\begin{corollary}\label{cor:slopeweight}
+On $X_f$ at zero field one has $\omega=2(-1)^r\one_{\{q(u)\ne0\}}$.
+At zero field on $\PP U$ in the lower grading the analogous
+formula is $2(-1)^{r-1}\one_{\{q(u)\ne0\}}$.
+\end{corollary}
+\begin{proof}
+Use \eqref{eq:surfaceweight}, also valid for the transverse
+quadratic equation of Proposition~\ref{prop:finite}.
+Remove the even squares of the function and the hyperbolic
+pairs of the equation. The component $w=0$ contributes zero
+shifted cycles for the coordinate $s$. The graph of $w^2 Q$
+contributes its shifted weight minus that of its intersection
+with $w=0$. The intersection has identically zero function, so
+the difference equals $-\chi(\MF_{w^2Q})$ before the dimension
+sign. This nearby Euler number is two at a nonzero value of
+$Q|_{w=0}$ and zero at a smooth zero, by the annulus of
+$w^2v=\ve$. At a singular zero use \eqref{eq:cube}. The circle
+with weights $-3,2,3$ on $w,\xi,Z_\nu$ has no fixed point on
+the nearby fibre. Finally $b_{\ell+1}\equiv r+1$ and
+$b_\ell\equiv r$ modulo two.
+\end{proof}

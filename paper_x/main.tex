@@ -1,0 +1,108 @@
+\pdfoutput=1
+\documentclass[11pt]{amsart}
+
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[margin=1.2in]{geometry}
+\usepackage{booktabs}
+
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\hypersetup{pdfauthor={Bernd Johannes Wuebben},
+  pdftitle={Stable pairs over a triple curve and an obstruction to integral splitting}}
+\setlength{\emergencystretch}{2em}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{question}[theorem]{Question}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\CC}{\mathbb C}
+\newcommand{\ZZ}{\mathbb Z}
+\newcommand{\PP}{\mathbb P}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\RR}{\mathbf R}
+\newcommand{\DD}{\mathbb D}
+\newcommand{\cV}{\mathcal V}
+\newcommand{\cP}{\mathcal P}
+\newcommand{\cE}{\mathcal E}
+\newcommand{\cH}{\mathcal H}
+\newcommand{\cI}{\mathcal I}
+\newcommand{\cA}{\mathcal A}
+\newcommand{\cF}{\mathcal F}
+\newcommand{\cO}{\mathcal O}
+\newcommand{\cHom}{\mathcal Hom}
+\newcommand{\Hom}{\operatorname{Hom}}
+\newcommand{\Ext}{\operatorname{Ext}}
+\newcommand{\End}{\operatorname{End}}
+\newcommand{\Sym}{\operatorname{Sym}}
+\newcommand{\Tot}{\operatorname{Tot}}
+\newcommand{\Pic}{\operatorname{Pic}}
+\newcommand{\Hilb}{\operatorname{Hilb}}
+\newcommand{\ev}{\operatorname{ev}}
+\newcommand{\res}{\operatorname{res}}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\rk}{\operatorname{rk}}
+\newcommand{\Hess}{\operatorname{Hess}}
+\newcommand{\MF}{\operatorname{MF}}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\id}{\mathrm{id}}
+\newcommand{\lies}{\subseteq}
+\newcommand{\Gr}{\operatorname{gr}}
+\newcommand{\cond}{\mathfrak a}
+\newcommand{\red}{\mathrm{red}}
+\newcommand{\pr}{\operatorname{pr}}
+\newcommand{\ve}{\varepsilon}
+\newcommand{\A}{\mathbb A}
+\newcommand{\cQ}{\mathcal Q}
+\newcommand{\cW}{\mathcal W}
+
+\title[Stable pairs over a triple curve]{Stable pairs over a triple curve and an obstruction to integral splitting}
+\author{Bernd Johannes Wuebben}
+\subjclass[2020]{14N35 (primary); 14F43, 14C05, 14J32 (secondary)}
+\keywords{Stable pairs, multiple curves, vanishing cycles, Calabi--Yau
+threefolds, integral monodromy}
+\date{December 13, 2026}
+\begin{document}
+
+\begin{abstract}
+We obtain the constant function $-2$ on a smooth connected curve
+$D$ by Euler integration over an exceptional locus of stable pairs
+over $3D$.
+The curve has bidegree $(2,g+1)$, $g\ge2$, on the quadric section
+$S$ of a general Weierstrass Calabi--Yau threefold. The sheaf Euler
+characteristic is $1-5(g-1)$. Before restriction to the fibre we take
+shifted vanishing cycles of the stable-pair perverse sheaf with
+orientation transported from $\Tot K_S$. To second order the function
+on $|3D|$ pairs the logarithm of the divisor equation with a lift
+of the extension class of a general surjection
+$A\oplus\omega_D A^{-1}\to N_{D/S}$ for general $A\in\Pic^{g-1}D$.
+The exceptional locus consists of pairs whose projected section fails
+to generate generically or whose projected sheaf admits a nonzero
+$K_S$-valued endomorphism. The map to $D$ records the added point
+or simple pole. One-point enlargements contribute on a finite
+discriminant. Elsewhere the contribution comes from moving poles.
+On a surface germ, cubic monodromy gives a localization boundary
+of order three. Thus the iterated vanishing cycles on the fibre have
+no integral direct summand supported on the exceptional locus
+realizing their full restriction there.
+\end{abstract}
+\maketitle
+\input{introduction}
+\input{geometry}
+\input{residue}
+\input{exceptional}
+\input{contacts}
+\input{incidence}
+\input{finite}
+\input{attachment}
+\input{pole}
+\input{vertical}
+\input{integration}
+\input{references}
+\end{document}

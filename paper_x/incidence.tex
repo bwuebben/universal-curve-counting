@@ -1,0 +1,277 @@
+\section{The incidence equation and its constrained cubic}
+\label{sec:incidence}
+
+We compare the equation of the surface pair space and the
+support function at the same time. Two residue calculations
+will be needed. The first describes the transverse Hessian of
+the equation. The second computes a cubic on an affine space
+of velocities. Although the equation depends on the choice of
+a cokernel functional, its zero condition on that affine space
+will be independent of the normalization after the corresponding
+change of velocity.
+
+\subsection{Divisors on the smooth curve}
+Use $e=0,1$ for the two gradings. On the family of projected
+pairs with
+\[
+    G=d_1^2d_2,\qquad Z\in|L_1(ep)|\quad\text{on }D_1
+\]
+omit $p$ when $e=0$. A section defining $Z$ will be written $u'$.
+Suppress the subscript $1$ on bundles in the calculation. The
+linearized evaluation is restriction from the supporting system
+since $G$ vanishes doubly on $D_1$. It has corank one by
+$N^3(-Z)=K(-ep)$ and surjectivity of restriction to $D_1$.
+Eliminate the independent equations, using as last functional
+\begin{equation}\label{eq:res}
+            \xi(b)=\sum_Z\res\frac{s_p^e b}{u'} ,
+\end{equation}
+where $s_p$ is the canonical section of $\OO_D(p)$. Choose any
+holomorphic extension of the functional in local frames. Call
+the residual equation $F_*=0$.
+
+\begin{lemma}\label{lem:hess}
+At $D_1=D_2=D$ the Hessian ranks of $F_*$ are $4h+2$ at
+$e=0$ and $4h$ at $e=1$. In the latter case, after eliminating
+a nonsingular block of size $4h$, the last normal Hessian entry
+along the displayed family is a unit times $\delta R$, with
+the conventions of \S\ref{sub:two}.
+\end{lemma}
+
+\begin{proof}
+Use a monic equation in a curve parameter at each cluster of
+marks and the remainder of the normal graph in that parameter.
+These are surface Hilbert coordinates by the open basis
+condition, including at repeated points. Write $v\in H^0(N|_Z)$
+for the normal velocity. On the kernel of evaluation the support
+velocities are
+\[
+           d_1^2\widetilde a+d_1\widetilde b+
+                     \widetilde{u'\gamma},
+ \qquad
+ a\in H^0(N),\quad b\in H^0(N^2),\quad \gamma\in H^0(K(-ep)).
+\]
+Here a multiple of $d_1^2$ is taken modulo the defining equation,
+using $d_2$ to choose its representative. There is no
+support--support term in the quadratic part of $F_*$.
+The longitudinal motions of $Z$ pair with $\gamma$ by the Abel
+differential against $s_p^e\gamma$, giving rank $g-e$. Indeed
+a first variation of the local monic equation changes the value
+of $u'\gamma$ by minus that variation times the unit and $\gamma$.
+Pairing by \eqref{eq:res} is the residue description of the
+boundary for $\OO_D(Z)$. The Abel differential is onto by degree.
+Any pairing of $v$ with $\gamma$ can be removed by shifting the
+longitudinal variables.
+
+The other mixed block is $\xi(vb)$ of rank $2k+t=h^0(N^2)$.
+By finite duality a $b$ in its kernel would have $s_p^e b$
+vanishing on $Z$, impossible by degree. Finally the quadratic
+term in mark motions alone is
+\[
+                        \xi((d_2|_{D_1})v^2).
+\]
+These formulas result from evaluation of the normal graph in
+the three support velocities and in $d_1^2d_2$. Changing the
+residue frame has no effect since the linear evaluation on
+this kernel vanishes. Complementary solved velocities likewise
+give no second variation after applying the cokernel functional.
+
+The annihilator of the $b$ block has dimension $k+e$. It contains
+the restrictions of $H^0(N)$, in the radical of the last quadratic
+term on that annihilator by setting $b=(d_2|_{D_1})a$.
+When $e=1$ choose $n_p$ meromorphic in $N$ with principal
+part $1/s$ at $p$ and no other poles, possible locally in the
+parameters by $H^1(N)=0$. Write $u'=U(s)/s$ meromorphically
+at $p$, $\delta=U(0)$. A complementary vector $v_p$ is
+\begin{equation}\label{eq:vp}
+        \delta n_p\ \text{away from }p,\qquad
+        \delta n_p-U(s)/s\ \text{near }p
+\end{equation}
+restricted to $Z$ in matched frames. The pole cancels and the
+restrictions agree. For $\delta\ne0$ the pairing with $b$
+vanishes by residues, so it does so identically. Independence
+modulo regular sections follows by degree for $\delta\ne0$.
+At $\delta=0$ this vector is nonzero on the last length at $p$
+and vanishes on $Z-p$, which is impossible for a nonzero
+global section. The quadratic term on it is
+$-\delta\, d_2|_{D_1}(p)$ by taking the negative residue at
+$p$ for $\delta\ne0$. The formula continues across $\delta=0$.
+Since $d_2|_{D_1}(p)$ is a unit times $R$, this proves the lemma.
+\end{proof}
+
+\subsection{The two critical families}
+The nonzero Hessian guarantees expected codimension, so that
+\eqref{eq:tau} applies. At $e=0$ the singular locus is smooth
+of dimension $5k-1$ and the equation is a transverse nonsingular
+quadratic form. Indeed the family of $d_1^2d_2$ and $Z\in|L_1|$
+is immersed, since the normal motion of the marks detects $D_1$
+by degree, then the support detects $D_2$. It consists of
+singular points and exhausts the radical. Use the holomorphic
+Morse lemma with parameters.
+
+\begin{lemma}\label{lem:verticalform}
+On the higher surface incidence at $X_v$ one can write the
+equation as
+\begin{equation}\label{eq:vertF}
+               F_*=\sum_{i=1}^{2h} X_iY_i+z^2\delta R .
+\end{equation}
+With the quadratic variables zero the sliced families
+$\mathcal S_1,\mathcal S_2$ have equations $z=0$ and
+$\delta=R=0$, respectively. The coordinate $R$ on $\mathcal S_1$
+is the relative value. On $\mathcal S_2$ the actual relative
+value is $z\sigma$. Away from the pole hyperplane one can set
+$\delta=1$ in \eqref{eq:vertF}.
+At the vertical line of $\mathcal N$ the pair potential in a
+minimal critical chart of dimension $5k+3$ is $z^2\delta R$.
+\end{lemma}
+
+\begin{proof}
+First split off the $4h$ nonsingular variables of $F_*$.
+For $u'\ne0$ the two families after slicing are in the singular
+scheme, by the nonzero multiplier in \eqref{eq:tau}.
+Their dimensions and intersection from Lemma~\ref{lem:families}
+exhaust the residual tangent space at the intersection. In
+particular we can prescribe coordinates on both families agreeing
+on the intersection. In coordinates straightening two cleanly
+intersecting submanifolds, functions extend by adding the two
+extensions and subtracting the common restriction. Keep $z$ of
+\eqref{eq:relative} on the second family. Keep the curve variables
+other than $R$, the point, and the section coordinates compatible
+on both families. At $\sigma=0$ the evaluation $\sigma$ is one
+of the section coordinates by generation. Where nonzero we can
+normalize it to one.
+
+On the residual space the first family is a hypersurface of
+critical points, so the function has form $z^2 H_0$.
+By Lemma~\ref{lem:hess}, $H_0|_{z=0}$ is a unit times
+$\delta R$. Absorb the unit in $\delta$ on the first family.
+Moreover $H_0\in(\delta,R)^2$ since its value and derivatives
+vanish on the second family off $z=0$. Thus
+$H_0=\delta R+z(\delta,R)M_0(\delta,R)^t$ for an analytic
+symmetric matrix $M_0$. The analytic matrix square root near
+the identity relative to the invertible matrix of $\delta R$
+gives the desired congruence, fixing both families pointwise.
+Where $\delta$ is a unit use $H_0$ divided by a unit as the
+coordinate $R$ and absorb the unit into $z$.
+
+At the vertical line of $\mathcal N$ take a minimal chart for
+the oriented pair space, removing all nonsingular variables
+of a local critical potential. Its dimension is the tangent
+dimension. The same two-family argument applies once the divisor
+of $H_0|_{\mathcal S_1}$ is known. Its ideal is intrinsic:
+it is generated by the Hessian minors of size one in the minimal
+chart restricted to the smooth family, hence is the Fitting
+ideal of index $5k+2$ of the differentials of the critical
+scheme there. In a larger chart one takes minors of size the
+ambient dimension minus $5k+2$. Over $u'\ne0$ these give
+precisely the ideal $(\delta R)$ by \eqref{eq:tau} and
+Lemma~\ref{lem:hess}, since the multiplier is a unit. The
+complement has codimension $r+1$ in the first family. The ratio
+of the two local generators and its inverse extend by Hartogs.
+This proves the required multiplicities also at $u'=0$.
+\end{proof}
+
+\begin{corollary}\label{cor:noncyc}
+The weight $\omega$ on $\mathcal N$ is $(-1)^{r+1}$ everywhere.
+The unmarked weight at $o$ is $(-1)^r$.
+\end{corollary}
+\begin{proof}
+At the smooth points use Lemma~\ref{lem:families} and the $2k$
+squares of \eqref{eq:f0}. At a nonvertical line the two curve
+motions are free since the line equation eliminates a section
+value. At the vertical line put $\epsilon=(-1)^{5k+3}$. By
+Lemma~\ref{lem:verticalform} the Euler function of $\cP$ is
+\[
+ \epsilon\big(\one_{\mathcal S_1}
+       -2\one_{\mathcal S_1\cap\{\delta R\ne0\}}
+       +\one_{\mathcal S_2-\mathcal S_1}\big).
+\]
+Indeed the Milnor fibre of a single double factor consists of
+two disks up to homotopy and that of a monomial with at least
+two vanishing factors has Euler characteristic zero.
+For the second nearby operation the first term contributes
+zero by \eqref{eq:f0}, the second by the free punctured
+$\delta$ parameter. On $\mathcal S_2$ the variables $z,\sigma$
+both vanish at the reference pair and enter the function through
+$z\sigma$ alone. The circle scaling them oppositely acts freely
+off $z=0$, giving zero for the last nearby term. The remaining
+stalk weight is $\epsilon=(-1)^{r+1}$.
+\end{proof}
+
+For later use, at zero multiplier on either surface hypersurface
+the Euler weight is
+\begin{equation}\label{eq:surfaceweight}
+                     \omega=(-1)^{b_m}\nu_f(H_m).
+\end{equation}
+Indeed the Milnor fibre of $\tau F_*$ at zero multiplier has
+Euler characteristic zero. In \eqref{eq:vertF} give the
+quadratic variables weight two, $z,\delta,R$ weight one and
+$\tau$ weight minus four. Where a factor is a unit absorb it
+in another variable and choose weights of the same total degree.
+At a regular point use $F_*$ as coordinate. In each case the
+circle on a nonzero nearby fibre has no fixed points. The
+first Euler function along the zero section is therefore
+$(-1)^{b_m+2}$. Off that section the multiplier is a free
+punctured parameter over the singular locus. Its Euler function
+is independent of the multiplier and the support value comes
+from the base, so the punctured part contributes zero to the
+second nearby calculation on a product neighbourhood. This
+proves \eqref{eq:surfaceweight} without exchanging the operations.
+
+\subsection{A stationary cubic}\label{sub:cubic}
+At $D_1=D_2=D$ consider velocities $v$ on the smooth ambient
+space of $F_*$ with
+\begin{equation}\label{eq:vel}
+              \Hess F_*(v,-)=df,\qquad df(v)=0 .
+\end{equation}
+Write $F_{*,i}, f_i$ for homogeneous Taylor terms of degree $i$.
+The scalar $F_{*,3}(v)-f_2(v)$ is the cubic of the equation on
+the level $f=0$ in this direction. In fact on an arc with second
+coefficient $v_2$ the additional cubic term is
+$\Hess F_*(v,v_2)=df(v_2)=-f_2(v)$. Thus the scalar is independent
+of the choice of coordinates and acceleration. A change of ambient
+extension of $f$ by a multiple of $F_*$ has no effect since
+$F_{*,2}(v)=0$. If $F_*$ is multiplied by a unit $\alpha$,
+the velocity rescales inversely and the scalar by $\alpha^{-2}$
+at the point.
+
+Write $y_0$ for the normal velocity of the marks. Testing
+\eqref{eq:vel} against mark motions in Lemma~\ref{lem:hess}
+forces $\gamma=b=0$ in the support velocity. Testing against
+$b$ gives $\xi(y_0 b)=\lambda(b)$. The equations against $\gamma$
+can always be solved by a longitudinal motion. Thus $df$ is
+nonzero, kills the radical and is isotropic for the transverse
+inverse form. The remaining support velocity is $d^2\widetilde a$.
+Direct evaluation on the normal graph gives
+\begin{equation}\label{eq:cubic}
+     F_{*,3}(v)-f_2(v)
+          =\xi(y_0^3+a y_0^2)+B_\lambda(a,a)/2 .
+\end{equation}
+Indeed $d^3$ and the first variation $d^2\widetilde a$ times
+the arc parameter both start in degree three on this graph.
+The complementary solved support coefficients start in degree
+three as well and their linear evaluation is killed by $\xi$.
+Movement of the monic divisor and of the residue frame contributes
+only in higher degree. This argument uses remainders in the
+monic chart and so applies to nonreduced divisors.
+
+The possible $y_0$ form a torsor under $H^0(N)$ for $e=0$,
+with the extra direction $v_p$ of \eqref{eq:vp} for $e=1$.
+Fix a representative $y$ modulo regular sections and write
+$y_0=y+\alpha$, $A_y(b)=\xi(y^2 b)$ for $b\in H^0(N)$.
+The Hessian in $(\alpha,a)$ in \eqref{eq:cubic} is
+\[
+              \begin{pmatrix}6&2\\2&1\end{pmatrix}
+                                   \otimes B_\lambda .
+\]
+The stationary point is $a=0$, $\alpha=-B_\lambda^{-1}A_y/2$.
+The value is
+\begin{equation}\label{eq:P}
+           P(y)=\xi(y^3)-\tfrac34 B_\lambda^{-1}(A_y,A_y).
+\end{equation}
+For $e=0$ this is $q(u)$. For $e=1$ it is a polynomial on
+an affine line. When $\delta=0$, $Z=Z_u+p$ with
+$Z_u=\operatorname{div}(u)$, the functional factors through
+$Z_u$ and $v_p$ restricts to zero there. Hence $P$ is identically
+$q(u)$ on this line. Rescaling $u'$ by $\rho$ rescales the
+velocities by $\rho$ and $P$ by $\rho^2$. In particular its
+zero set in the affine line is intrinsic.
