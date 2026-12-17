@@ -1,0 +1,134 @@
+\section{Uniform mass on moving covers}\label{sec:comparison}
+
+We need a holomorphic field which retains a positive fraction of its
+mass after a specified bundle map. The covers on which we take roots
+can degenerate. We will take limits on a different family of smooth
+curves before extracting roots.
+
+\begin{lemma}\label{lem:mass}
+Let $G_t$ be a smooth family of holomorphic structures on a fixed
+rank-two bundle, with $G_0$ an extension of $\theta$ by $\theta$ for a theta
+characteristic $\theta$. Let $A_t$ be smooth bundle maps to a fixed
+Hermitian bundle converging smoothly to $A_0$, whose kernel is the
+distinguished subline of the extension. For all small $t$ there are
+a cover $f$ of degree at most $45$ and a nonzero holomorphic section
+$u$ of $f^*G_t$ with
+\[
+                         \|A_tu\|_f\ge c\|u\|_f
+\]
+for a fixed $c>0$. It suffices that the maps converge along the
+sequence of parameters considered.
+\end{lemma}
+
+\begin{proof}
+Choose $D$ of degree $g+1$ with $H^1(D(-p))=0$ for every $p$.
+The excluded lines have the form $K_C(p)(-Z)$ for effective $Z$
+of degree $g-2$. They have dimension at most $g-1$ in the
+$g$-dimensional Picard variety. Put $A=\theta^5D$.
+On $\pi:\PP(G_0)\to C$ consider $\OO(5)\otimes\pi^*A$.
+Its direct image $\Sym^5G_0^\vee\otimes A$ has a filtration with
+six quotients $D$. Thus its first cohomology vanishes even after
+subtracting any point. The system restricts to the complete
+quintic system on every fibre.
+
+The class $\eta=\xi+bF$ is nef. Indeed on the normalization of
+a horizontal curve the tautological line maps nontrivially to
+the pullback of either the quotient or the subline $\theta$.
+Its degree is therefore at most $b$ times the covering degree.
+The class $5\eta+(b+2)F$ has positive square and positive
+intersection with every curve, so is ample. Bertini's theorem
+and connectedness of ample divisors give a smooth connected
+member $Z_0$, finite of degree five over $C$.
+
+The defining section extends to a smooth family of holomorphic
+sections for $G_t$. On the base the direct image Dolbeault
+operator at zero is surjective. A right inverse between fixed
+Sobolev spaces persists by a Neumann series. Subtract from the
+initial smooth section the right inverse applied to its new
+Dolbeault derivative. Elliptic regularity, also after parameter
+differentiation, gives smooth dependence. The zero sets $Z_t$
+remain smooth and connected by transversality and compactness.
+Write $\pi_t:Z_t\to C$ and $M_t=\OO(-1)|_{Z_t}\subset\pi_t^*G_t$.
+Since $\eta^2=0$ and $K_{\PP(G_t)}\equiv-2\eta+2bF$, one obtains
+\begin{equation}\label{eq:quintic}
+ \deg M_t=4b-2,\qquad g(Z_t)=9b+9,\qquad
+ 9\deg M_t-g(Z_t)=27(b-1)\ge0 .
+\end{equation}
+
+Choose any holomorphic $s_t\in H^0(Z_t,M_t^9)$ of supremum norm
+one, possible by Riemann--Roch. Take the entire normalization of
+$e^9=s_t$ and denote its composite projection by $f_t$. The root
+curve is finite flat of degree nine before normalization and
+generically \'etale, even when reducible. The tautological root $e$
+is a holomorphic field. Put $r_t=|A_t e'|^2$ for a unit generator
+$e'$ of $M_t$. Changing variables off the branch sets gives
+\begin{equation}\label{eq:mass}
+ \frac{\|A_t e\|_{f_t}^2}{\|e\|_{f_t}^2}=
+ \frac{\int_{Z_t} r_t|s_t|^{2/9}\pi_t^*dA_C}
+      {\int_{Z_t} |s_t|^{2/9}\pi_t^*dA_C}.
+\end{equation}
+Both integrals acquire the same factor nine. Identify the smooth
+curves and their line bundles differentiably over the parameter
+interval. On any sequence tending to zero uniform elliptic estimates
+give a subsequence with $s_t$ converging smoothly to a holomorphic
+section of supremum norm one. The tautological line on $Z_0$ equals
+$\Ker A_0$ at only finitely many points. Otherwise the irreducible
+quintic would lie in the section of distinguished lines. The limit
+section and $d\pi_0$ likewise have only finitely many zeros. Both
+limiting integrals are positive. This proves a uniform positive
+lower bound in \eqref{eq:mass}. A connected component has ratio at
+least that of the sum and degree at most $45$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:comparison}]
+The first inequality follows from \eqref{eq:squares} and the second
+from the definition. Proposition~\ref{prop:row} deals with singular
+pairings. Suppose the upper bound fails on a sequence tending to
+zero with nonsingular $Q_t$. Normalize the holomorphic determinant
+identifications $\Omega_t$ to have supremum norm one. After passage
+to a subsequence they converge smoothly by ellipticity. The limit
+is nowhere zero because it is a nonzero holomorphic section of a
+degree-zero line.
+
+Write $Q_t(u,v)=\Omega_t(S_tu,v)$ and set
+$s_t=\|S_t\|_\infty$, $U_t=S_t/s_t$ using the operator norm.
+Again a subsequence converges smoothly to a holomorphic traceless
+endomorphism $U$ of norm one. The two singular values of $S_t$
+have product $|\det S_t|$, constant on $C$. The uniform bounds on
+$\Omega_t$ and its inverse give
+\[
+      m(t)\asymp |\det S_t|/s_t,\qquad
+      Q_t(U_tu,w)=-\frac{\det S_t}{s_t}\Omega_t(u,w).
+\]
+The second equality is Cayley--Hamilton. By symmetry and
+\eqref{eq:dual} it gives $|B_t U_tu|\le C m(t)|u|$.
+
+If $U$ is invertible, take any field given by
+Lemma~\ref{lem:eight}. Then $\|U_tu\|_f\ge c\|u\|_f$. Otherwise
+$U$ is nilpotent and $E$ is an extension as in Lemma~\ref{lem:mass}.
+Apply that lemma with $G_t=E_t$, $A_t=U_t$. In either case the
+holomorphic field $U_tu$ has quotient at most $C' m(t)^2$ by
+\eqref{eq:squares}. This contradicts failure of the bound.
+\end{proof}
+
+There is a comparison with a measurement on one copy of $C$.
+For the reference $\db_t$, let $\rho_{E_t}(B_t)$ be the uniform
+distance to smooth antilinear changes failing the area recovery
+condition of \cite[\S9]{cuts}. That condition uses graph pieces on
+subdivisions with weakly cancelling boundaries in a common compact
+subset of a small tube. The bundles $E_t$ are acyclic for small $t$
+by openness. In the notation of \cite[\S9]{cuts}, the metric dual
+$P_Q$ of a nonsingular holomorphic symmetric pairing $Q$ gives
+the quantity
+\[
+       \min_{x\in C,\ |v|=1}
+       \frac{\langle P_Qv,B_tv\rangle_{\RR}}{|P_Qv|}.
+\]
+The radius is the supremum of these quantities and zero.
+Each is at most $m(t)$ by Cauchy--Schwarz at a minimizing vector.
+If $m(t)>0$, then \eqref{eq:dual} gives $P_{Q_t}=B_t$ and
+attains $m(t)$. If $m(t)=0$ the upper bound suffices. Thus
+$\rho_{E_t}(B_t)=m(t)$ in both cases. Inequality
+\eqref{eq:comparison} compares the square of this distance with the
+least second variation. The reference in this comparison moves with
+$t$.

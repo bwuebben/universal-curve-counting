@@ -1,0 +1,223 @@
+\section{The lowest possible Euler characteristic}\label{sec:pairs}
+
+\subsection{The filtration of the finite algebra}
+Let the image of a stable pair be $\OO_Y$ and the length of its
+cokernel be $n$. Projection is finite on the support, being proper
+with affine fibres. Purity implies that $\mathcal A=\pi_*\OO_Y$ is a
+vector bundle of rank $m$. Indeed torsion over $C$ would give a
+zero-dimensional subsheaf. Filter $\mathcal A$ by the images
+$\mathcal A_i$ of polynomials of degree at most $i$ in the fibre
+coordinates, starting with $\mathcal A_{-1}=0$.
+
+\begin{lemma}\label{lem:bound}
+For every stable pair of degree $m$,
+$\chi(F)\ge -b\binom{m+1}{2}+n$. For $m\ge2$ equality with $n=0$
+is equivalent to the pair being the quotient onto the structure
+sheaf of a monic divisor in a degree-$b$ line $L\subset E$, of equation
+\begin{equation}\label{eq:monic}
+ w^m+q_2w^{m-2}+\cdots+q_m=0,\qquad q_i\in H^0(C,L^i).
+\end{equation}
+Here $w$ is the tautological section of the pullback of $L$.
+\end{lemma}
+\begin{proof}
+The bundle $E$ is semistable by \eqref{eq:hyp} and Riemann--Roch.
+The graded piece $G_i=\mathcal A_i/\mathcal A_{i-1}$ is a quotient of
+$\Sym^i E^\vee$, semistable of slope $-ib$ by semistability of tensor
+products in characteristic zero \cite{rr}. Thus
+$\deg G_i\ge-ib h_i$ for $h_i=\rank G_i$, including any torsion.
+Over a field the spans of polynomials of increasing degree in a
+generated algebra grow strictly until they exhaust it. Equality of two
+successive spans makes the first stable under the generators.
+Fibrewise, degree $m-1$ therefore suffices. Nakayama's lemma gives
+$\mathcal A_{m-1}=\mathcal A$. At the generic point the ordered list of
+degrees with multiplicities $h_i$ is bounded term by term by
+$0,1,\ldots,m-1$. Consequently
+\[
+ \chi(F)=-mb+\sum_i\deg G_i+n
+          \ \ge\ -mb-b\sum_i i h_i+n
+          \ \ge\ -mb-b\binom m2+n .
+\]
+Since $b>0$, equality forces all $m$ ranks to be one. Each quotient
+is torsion free, since removing torsion still gives the same slope
+bound. For $m=1$ the algebra consists of constants, and the trace argument
+below identifies the section with zero. Assume now $m\ge2$.
+In particular $G_1=L^\vee$ for a subbundle $L$ of degree $b$.
+
+Trace divided by $m$ splits off the constants. The trace of the linear
+coordinates in this splitting is a section of $E$ and vanishes by
+\eqref{eq:hyp}. Hence the linear coordinates in $\mathcal A_1$ factor
+through $L^\vee$, so $Y$ lies in $\Tot(L)$. Each multiplication
+$(L^\vee)^i\to G_i$ is surjective between lines and is an isomorphism.
+The power basis gives a unique relation \eqref{eq:monic}, whose
+coefficient of $w^{m-1}$ is zero by trace. The converse follows by
+taking this basis and summing the degrees.
+\end{proof}
+
+In degree one $P_1(E)$ is a reduced point of weight $+1$.
+Indeed over a local Artin base the cokernel still vanishes by
+Nakayama's lemma. The finite algebra is locally free of rank one
+by flatness and reduction to the closed fibre, so its unit identifies
+it with the structure sheaf. The resulting graph is zero since
+$H^0(C,E)=0$ also after extension of scalars.
+
+Assume henceforth that $m\ge2$. Then the cycle is $m[C]$ precisely when every $q_i$ vanishes, since all roots
+in the generic fibre must be zero. Sending $L$ to its $m$th thickening
+defines a morphism from the projective scheme $\mathcal L(E)$ to
+$P_m(E)$, bijective on geometric points onto $Z_m(E)$. This is a
+homeomorphism onto that locus in the classical topology by compactness
+and separatedness. We need no assertion about a scheme structure on a
+fibre of the cycle map.
+
+\subsection{Subbundles and deformations}
+Two distinct degree-$b$ sublines give a determinant with no zeros and
+therefore split $E$. For nonisomorphic summands the only such lines
+are the two summands, since any nonzero map between lines of equal
+degree is an isomorphism. For a repeated line $H$ they are the
+constant lines in $H\otimes\CC^2$. At a line $L$ the tangent to the
+Quot scheme is $H^0((E/L)L^{-1})$, by the graph description of a
+first-order variation. This gives the points
+and tangent spaces in the table of the introduction. In particular a
+single line with nonisomorphic quotient is a reduced point by
+Nakayama's lemma.
+For the repeated summand the graph charts are affine lines also on
+Artin bases since holomorphic functions on $C$ are constant. The
+double point assertion is proved below. The underlying spaces prove the remaining
+equivalences in Theorem~\ref{thm:equiv}.
+
+\subsection{The ambient scheme in families}
+The homeomorphism above determines the ordinary Euler characteristic.
+For the weights we need the local scheme structure in the ambient
+moduli space, including deformations that move the cycle. For a family of lines $\mathcal L$
+on $C$ over a base $T$ we use the section functor of
+$\mathcal L^i$, whose value on $T'\to T$ is
+$H^0(C\times T',\mathcal L_{T'}^i)$. Locally on $T$ this is the
+kernel scheme of a map of vector bundles. Indeed one can twist by a
+large fixed effective divisor on $C$ and impose vanishing on the
+divisor by restriction. This description includes nonreduced bases
+and does not presume constancy of $h^0$.
+
+\begin{proposition}\label{prop:scheme}
+For $m\ge2$, $P_m(E)$ is the fibre product over $\mathcal L(E)$ of
+the section schemes for the powers $2,\ldots,m$ of the tautological
+line on $C\times\mathcal L(E)$.
+\end{proposition}
+\begin{proof}
+The monic equation defines a map from this product. For the inverse,
+the section of every pair is surjective by Lemma~\ref{lem:bound},
+also in families by Nakayama's lemma. The universal quotient gives a
+finite algebra over the curve times the parameter scheme, locally free
+by flatness over the parameter and the fibrewise flatness criterion.
+Its trace on linear coordinates vanishes in families since
+$H^0(C,E)=0$ and the bundle $E$ is fixed. Indeed over any affine parameter
+$\operatorname{Spec}R$ the space of such traces is
+$H^0(C,E)\otimes_\CC R$ by flat base change over $\CC$.
+This rules out traces supported only in nilpotent directions.
+
+We show that the family lies in a line over the curve. Locally choose
+linear coordinates $x,y$ with $1,x,\ldots,x^{m-1}$ a basis on the
+closed fibre near the point in question. This remains a basis on a
+neighbourhood. The coefficients of $x^i$ for $i\ge2$ in the unique
+expression for $y$ cut out collinearity. For a small extension of
+local Artin bases with kernel $J$ killed by the maximal ideal, suppose
+the family is collinear modulo $J$. Its unique affine line there can
+be lifted locally. Restrict a lifted affine equation to the algebra
+and reduce the result modulo affine functions on the central curve.
+The result is independent of the lift because its changes are affine
+functions with coefficients in $J$. Multiplication by a unit changes
+the local defining equation by its central transition function in this
+calculation. More explicitly, the kernel of reduction on the finite algebra
+is its central fibre tensored with $J$, by flatness. On an overlap
+choose a lift of the unit relating the two affine equations modulo
+$J$. The difference after multiplication is an affine equation
+with coefficients in $J$, hence disappears in the indicated quotient.
+The linear parts of the equations span $(E/L)^\vee$.
+Thus the obstruction so obtained is a global section of
+\[
+             (E/L)\otimes(\mathcal A/\mathcal A_1)\otimes_\CC J
+\]
+on the closed fibre. In the chosen basis it is exactly the list of
+coefficients of degrees $2,\ldots,m-1$. The filtration of the middle
+factor gives line bundles $(E/L)L^{-i}$ after tensoring, of degree
+$(1-i)b<0$. The section vanishes. Induction proves collinearity on
+all such Artin bases.
+
+Apply this to every infinitesimal neighbourhood of each closed
+parameter in the universal family. The unwanted coefficients vanish
+in the local rings by Krull intersection for the extended parameter
+ideal. Trace forces the constant term of the affine expression to be
+zero. The resulting lines glue by uniqueness, and the power basis
+recovers the coefficients of \eqref{eq:monic} in families. This gives
+the inverse morphism. The power basis and the normalized trace
+commute with pullback. The section schemes impose the restriction
+equations after twisting by the large divisor, whose two bundles
+of sections commute with base change. Thus the inverse also applies
+at a jump in the dimension of $H^0(C,L^2)$.
+\end{proof}
+
+\subsection{The self-extension}
+Suppose $0\to H\to E\to H\to0$ is nonsplit, so $H^2=K_C$. In a
+smooth splitting the Dolbeault operator has upper entry a nonzero
+harmonic representative $\eta$ of the extension in $H^1(\OO_C)$.
+A line reducing to the first summand is a graph $(1,f)$ with
+$\db f=\eta f^2$. This calculation over a complex Artin base uses
+smooth functions with values in its finite-dimensional algebra,
+and the usual Dolbeault resolution tensored with that algebra.
+If $f$ is constant modulo the $k$th power of the maximal ideal,
+then $f^2$ is constant modulo the next power since $f$ reduces to
+zero. Harmonic projection forces that square to vanish to this
+order. The graph equation makes $f$ constant to the next order.
+Inductively the functor is $f=x$ with $x^2=0$. This identifies
+$\mathcal L(E)$ with $\operatorname{Spec}\CC[x]/(x^2)$, since the
+scheme is supported at a single point. The induced operator on its
+tautological line is $\db_H+x\eta$.
+
+For $i\ge3$ the section functors are vector bundles of ranks
+$(i-1)b$ by duality. The square deforms $K_C$ in direction $2\eta$.
+After splitting off invertible blocks in the two-term presentation of
+its sections, the remaining differential has source of rank $g$,
+target of rank one and entries divisible by $x$. Its linear part is
+the connecting homomorphism
+\[
+           H^0(K_C)\longrightarrow H^1(K_C),\qquad
+                          s\longmapsto 2[\eta s],
+\]
+nonzero by Serre duality. The row reduces to $(x,0,\ldots,0)$.
+Writing $r=\binom m2$, a neighbourhood of the homogeneous thickening
+in the ambient pair scheme is therefore
+\begin{equation}\label{eq:crit}
+           \mathbb A^{rb}\times\{x^2=xy=0\}\ \subset\
+                          \mathbb A^{rb}\times\mathbb A^2.
+\end{equation}
+
+\begin{proof}[Proof of \eqref{eq:weighted}]
+At a reduced isolated line $L$ the quotient differs from $L$, so
+$L^2\not\simeq K_C$. The section spaces have dimensions $(i-1)b$ for
+$i\ge2$, giving a smooth scheme of dimension $rb$. For a repeated
+summand the line scheme is smooth of dimension one and the quadratic
+coefficient gains one dimension. The ambient dimension is $rb+2$.
+At a smooth point of dimension $d$ the intrinsic function is
+$(-1)^d$ \cite{beh}.
+
+In \eqref{eq:crit} the singular factor is the critical scheme of
+$x^2y$. Its Milnor fibre at zero has Euler characteristic zero.
+Indeed for a small nonzero value $\delta$ it is given by
+$y=\delta/x^2$ and $|x|^2+|\delta|^2/|x|^4$ bounded by a small fixed
+squared radius, an annulus. The critical locus formula
+\cite[\S1, (4)]{beh} and the smooth factor give the value $(-1)^{rb+2}$
+along $y=0$. For $y\ne0$ the equation $xy=0$ cuts out
+$x=0$ smoothly, giving weight $(-1)^{rb+1}$. The cycle locus in
+this case consists of the origin alone. The weight uses the ambient scheme and does not multiply
+by the length of the subline scheme. This proves the formula.
+\end{proof}
+
+\begin{example}\label{ex:extension}
+Take distinct acyclic lines $L,M$ of degree $b$ with $LM=K_C$.
+For a nonzero extension class of $M$ by $L$, multiply the class
+by a scalar $t$. Such classes exist since $h^1(LM^{-1})=b$.
+Acyclicity holds throughout. At $t=0$ the Euler characteristic of
+$Z_m$ is two. For $t\ne0$ it is one and the subline scheme is reduced.
+This also distinguishes the nonsplit example from the self-extension,
+where the same Euler characteristic occurs with a different tangent
+space. If $L$ and $M$ coincide the same construction uses
+$H^1(\OO_C)$ instead.
+\end{example}

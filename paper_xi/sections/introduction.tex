@@ -1,0 +1,358 @@
+\section{Introduction}
+
+Can one distinguish two copies of an acyclic theta characteristic from a
+nonsplit extension of one copy by the other by measuring area on
+a single copy of the curve? Both bundles contain a line of degree
+$g-1$, where $g$ is the genus. In the extension this line is unique
+but admits a first-order deformation. That infinitesimal freedom
+allows the extension to pass the same area test as the direct sum.
+
+The test uses one graph on each patch of a subdivision. Each graph
+solves either the original Dolbeault equation or a perturbation of
+it. We ask whether cancellation of the oriented boundaries in the
+limit determines the limiting area. We shall apply this test twice,
+keeping the original equation fixed and rotating the output of the
+perturbation on a disk. The two derivatives of the rotation at
+the centre exclude a common invariant line. This gives a criterion
+for splitting on every semistable rank-two bundle of canonical
+determinant (Theorem~\ref{thm:rotate}).
+
+For acyclic bundles a second description comes from stable pairs.
+At the least possible Euler characteristic in degree two, the
+double structures on the zero section record the scheme of maximal
+sublines. Its length-two subschemes govern a single area test.
+Its topological Euler characteristic governs the two tests together.
+
+\subsection{The normal bundle and its maximal sublines}
+Let $C$ be a smooth connected projective complex curve of genus $g\ge2$,
+and put $b=g-1$. Except where stated otherwise, $E$ is a holomorphic vector bundle
+of rank two on $C$ satisfying
+\begin{equation}\label{eq:hyp}
+             \det E\simeq K_C,\qquad H^0(C,E)=0.
+\end{equation}
+These are the adjunction and regularity conditions for the normal
+bundle of an infinitesimally rigid curve in a Calabi--Yau threefold.
+Riemann--Roch gives $\chi(E)=0$, so $E$ is acyclic. A line subbundle
+of degree greater than $b$ would have a section. We call $E$
+\emph{balanced} if it splits as a sum of two lines of degree $b$.
+Either summand then attains the largest degree allowed by regularity.
+
+Two different features of the normal geometry lead to the same
+question about lines. First, a reduced irreducible curve in
+$X=\Tot(E)$ finite of degree one over $C$ is a graph, by normality
+of the base. Only the zero section occurs.
+In higher degrees any nonvertical complex tangent line away from the
+zero section occurs on a branch of a compact holomorphic multisection
+(Lemma~\ref{lem:jets}). A holomorphic map to $X$ over a cover of $C$
+is a section of the pulled-back bundle. Thus the absence of sections
+on $C$ gives little control over solutions on covers. In local
+curve counting one can instead vary the normal equation and ask
+for injectivity after every pullback.
+
+Second, a line $L\subset E$ determines a double structure on the
+zero section, given by the square of the fibre coordinate in
+$\Tot(L)$. Its algebra on $C$ is $\OO_C\oplus L^{-1}$, with the
+second summand square-zero. Its Euler characteristic is
+$-2b-\deg L$, smallest when $\deg L=b$. We shall see that these
+ribbons account for the entire locus of stable pairs with cycle
+$2[C]$ at the lowest possible grading. Here the doubled curve is
+an embedded nonreduced scheme. The covers used to test injectivity
+have smooth domains.
+
+Compare nonsplit extensions of the form
+\[
+ 0\longrightarrow L\longrightarrow E\longrightarrow K_C L^{-1}
+       \longrightarrow0,\qquad \deg L=b,\quad H^0(C,L)=0.
+\]
+Take $L^2\not\simeq K_C$ in the first case and $L^2\simeq K_C$ in the second.
+In each case the only subline of degree $b$ is $L$, since a different
+one would split the extension. In the first case the point of the
+subline scheme is reduced. In the second it has a single infinitesimal
+direction obstructed at second order. Both give the same ordinary
+Euler characteristic for the extremal ribbons. The distinction will
+decide whether a local perturbation can preserve a least-area property
+under subdivision, even though neither bundle admits the uniform
+estimate below.
+
+\subsection{The boundary estimate}
+Denote the bundle projection by $\pi:X\to C$. Put $D_0=\db_E$ and
+\[
+ D=D_0+B,\qquad B:E\longrightarrow\overline K_C\otimes E
+\]
+for a smooth real-linear perturbation of order zero. If $D$ alone is given,
+its complex-linear part $(D-iDi)/2$ is a possible reference, in which case
+$B$ is antilinear. We allow an arbitrary fixed reference satisfying
+\eqref{eq:hyp}. Let $v$ denote the tautological vector. Fix a Hermitian
+metric on $E$ and a positive area form $\omega$ on $C$.
+
+A graph disk is the graph over a closed coordinate disk of a solution
+defined on a neighbourhood of that disk. It has the orientation of the
+base. In an open disk bundle $U$ about $C$ let $T_0,T_1$ be finite sums,
+with positive integral multiplicities, of integration currents of graph
+disks for $D_0,D$, respectively. Empty sums are allowed. Write
+\[
+ M(T_1)=T_1(|v|^2\pi^*\omega),\qquad
+ \partial T(\lambda)=T(d\lambda).
+\]
+
+\begin{definition}\label{def:estimate}
+The pair $(D_0,D)$ satisfies the \emph{uniform boundary estimate} if, on
+some $U$, there are finitely many smooth real one-forms $\lambda_j$ and
+a constant $c>0$ such that for all these sums
+\begin{equation}\label{eq:estimate}
+       M(T_1)\le c\max_j|\partial(T_0+T_1)(\lambda_j)|.
+\end{equation}
+\end{definition}
+
+Equivalently, zero is outside the weak closure of the boundary currents
+divided by $M(T_1)>0$, with tests all smooth one-forms. Changing the
+metric and area form makes a bounded change in the estimate. For a
+bilinear form with values in $K_C$ we interpret
+$\Rea Q(v,Bv)$ as a density. In $z=x+iy$ take the real part of the
+coefficient of $dz\otimes d\bar z$ times $dx\,dy$.
+
+\begin{theorem}\label{thm:fixed}
+For a given $B$, the uniform boundary estimate holds if and only if there
+is a holomorphic symmetric form $Q:E\otimes E\to K_C$ such that
+\begin{equation}\label{eq:positive}
+               \Rea Q(v,Bv)>0\qquad(v\ne0).
+\end{equation}
+Such a form is nondegenerate. Its two null lines split $E$, and both
+have degree $g-1$.
+\end{theorem}
+
+\subsection{Stable pairs}
+A stable pair on $X$ consists of a pure one-dimensional coherent sheaf
+$F$ with proper support and a section $\OO_X\to F$ with
+zero-dimensional cokernel \cite{pt}. Its cycle is the sum of its support
+curves with their generic lengths. Let $P_m(E)$ be the classical scheme
+of these pairs of degree $m$ over $C$ and Euler characteristic
+\begin{equation}\label{eq:edge}
+                   \chi(F)=-b\binom{m+1}{2}.
+\end{equation}
+One may take the open locus of pairs with support in $X$ in the
+projective completion. Let $Z_m(E)$ be the locus with cycle $m[C]$,
+with its classical topology. We allow it to be empty. We write $\chi_c$
+for topological Euler characteristic with compact supports.
+
+\begin{theorem}\label{thm:equiv}
+The following conditions are equivalent.
+\begin{enumerate}
+\item Some $B$ satisfies the uniform boundary estimate.
+\item $E\simeq L\oplus K_C L^{-1}$ with $\deg L=b$.
+\item $\chi_c(Z_2(E))=2$.
+\item $\chi_c(Z_m(E))=2$ for every $m\ge2$.
+\end{enumerate}
+The first condition is unchanged if one requires $B$ to be antilinear.
+No stable pair of degree $m$ has sheaf Euler characteristic below
+the bound in equation~\eqref{eq:edge}. For $m\ge2$ the intrinsic Behrend function of the
+ambient scheme satisfies
+\begin{equation}\label{eq:weighted}
+ \int_{Z_m(E)}\nu_{P_m(E)}\,d\chi_c
+             =(-1)^{b\binom m2}\chi_c(Z_m(E)).
+\end{equation}
+\end{theorem}
+
+When the summands are distinct the two extremal double structures
+are the ribbons in the two null directions of Theorem~\ref{thm:fixed}.
+For a repeated summand there is a projective line of ribbons. Each
+nondegenerate form selects an unordered pair of them.
+
+\subsection{Closed sums of positive currents}
+The operator $D$ determines an almost complex structure $J_1$ on $X$
+with complex fibres and holomorphic projection. In a holomorphic frame
+a nonvertical complex tangent plane at $(z,v)$ is the graph of a real
+linear map with antiholomorphic derivative $-B_z(v)$ and arbitrary
+complex derivative, where $B=B_z\,d\bar z$. This description is
+invariant under holomorphic changes of frame. Write $J_0$ for the
+original complex structure. A positive two-current for $J_i$ is an
+integral of oriented unit $J_i$-complex tangent bivectors against a
+nonnegative Radon measure. The definition is independent of the metric
+used for normalization.
+
+\begin{definition}\label{def:closed}
+We say that $(D_0,D)$ satisfies the \emph{closed current condition} if
+for compactly supported positive two-currents $T_i$ for $J_i$ on $X$,
+\begin{equation}\label{eq:closed}
+              \partial(T_0+T_1)=0\quad\Longrightarrow\quad M(T_1)=0 .
+\end{equation}
+\end{definition}
+
+By a cover we mean a nonconstant holomorphic map from a smooth connected
+compact curve to $C$, with arbitrary ramification. Positive real
+dilations preserve both sets of complex planes. Thus any
+counterexample can be placed in an arbitrarily small tube. The condition
+allows the two currents to have nonzero opposite boundaries. It implies
+injectivity of the pullback of $D$ to every cover, by taking $T_0=0$ and using
+the graph of a kernel section. It allows closed holomorphic multisections
+in the unperturbed part.
+
+Let $\mathcal L(E)$ be the Quot scheme of line subbundles of $E$ of
+degree $b$. Since a line of higher degree would have a section, every
+rank-one quotient of degree $b$ is locally free.
+\begin{theorem}\label{thm:weak}
+There exists a perturbation satisfying the closed current condition
+if and only if $\mathcal L(E)$ contains a subscheme of length two.
+Equivalently, $E$ is balanced split or a nonsplit self-extension of
+a line $L$ with $L^2=K_C$. One may again require $B$ to be antilinear.
+A perturbation satisfying the uniform estimate exists precisely when
+$\mathcal L(E)$ has two distinct geometric points.
+\end{theorem}
+
+Here is the classification. The Euler characteristic column is
+valid at \eqref{eq:edge} for every $m\ge2$. The last two columns
+ask for the existence of some perturbation satisfying
+\eqref{eq:estimate} and \eqref{eq:closed}, respectively.
+\begin{center}
+\begin{adjustbox}{max width=\textwidth,center}
+\begin{tabular}{lllcc}
+\toprule
+$E$ & $\mathcal L(E)$ & $\chi_c(Z_m(E))$ & Uniform & Closed\\
+\midrule
+Stable & $\varnothing$ & $0$ & no & no\\
+Nonsplit, distinct factors & one reduced point & $1$ & no & no\\
+Nonsplit self-extension & a double point & $1$ & no & yes\\
+Distinct summands & two reduced points & $2$ & yes & yes\\
+Repeated summand & $\PP^1$ & $2$ & yes & yes\\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{center}
+In particular the weaker requirement detects an infinitesimal direction
+in the subline scheme that the integer in \eqref{eq:weighted} does not
+detect. For any operator passing \eqref{eq:closed} we also obtain a path
+to a balanced split model along which the pullbacks to all covers stay
+injective (Proposition~\ref{prop:path}).
+
+The current condition records which pieces of a sum came from $D$.
+There is another formulation that asks only whether allowing both
+kinds of pieces creates any new closed positive current. If one requires
+injectivity on all covers separately, this gives the same existence
+criterion and allows perturbations supported over any given
+disk in $C$ (Theorem~\ref{thm:local}).
+
+\subsection{One copy of the curve}
+The unlabelled condition has a geometric interpretation.
+Give a small tube about the zero section a K\"ahler metric for the
+original complex structure. Cut the base into patches and choose on
+each patch one graph solving either equation. The graphs may jump
+at the cuts but must remain in a common compact subset of the tube. The oriented boundaries of all pieces together are
+required to tend to zero against each fixed smooth one-form as the
+mesh tends to zero. Does the sum of the Riemannian areas then tend
+to the area of the zero section?
+
+For holomorphic pieces the answer follows from calibration and
+Stokes' theorem. For a changed equation the integral of the
+K\"ahler form still has the prescribed limit, but the Riemannian
+area can be larger. Theorem~\ref{thm:area} shows that some antilinear
+change, invertible on at least one fibre, preserves this area law
+if and only if $\mathcal L(E)$ contains a subscheme of length two.
+Injectivity on every cover follows from the
+experiment. No cover enters its definition.
+
+The topology on boundaries matters. If cancellation is required
+in flat norm, every sufficiently small change preserves the area
+law on every bundle satisfying \eqref{eq:hyp}. We exhibit a single
+operator, injective on all covers, for which the two conclusions
+differ. The proof of the distinction requires realizing a closed
+current by genuine subdivisions of one copy of $C$, even when its
+vertical part projects to an atom.
+
+\subsection{Two perturbations of the same pointwise norm}
+Fix a unitary frame on a coordinate disk with centre $p$, coordinates
+$x,y$ vanishing at $p$, and a real cutoff $\chi$ supported there,
+equal to one near $p$. Extend by the identity the rotation
+\begin{equation}\label{eq:rotate}
+ U=\exp\left(\epsilon\chi\left[
+ x\begin{pmatrix}i&0\\0&-i\end{pmatrix}
+ +y\begin{pmatrix}0&1\\-1&0\end{pmatrix}\right]\right),
+ \qquad 0<|\epsilon|,\quad
+ |\epsilon\chi|\sqrt{x^2+y^2}<\pi/2 .
+\end{equation}
+Use the same reference equation and metric in the two experiments.
+The perturbations $B$ and $UB$ have identical $B^*B$. The two
+derivatives of $U$ at the centre have no common eigenline. This
+will exclude the invariant subline of a nonsplit self-extension.
+
+\begin{theorem}\label{thm:rotate}
+Let $E$ be semistable of rank two with $\det E\simeq K_C$, allowing
+$H^0(C,E)\ne0$. Then $E$ splits into two lines of degree $b$ if and
+only if there exists a smooth antilinear $B$, invertible at $p$,
+such that area recovery \eqref{eq:recovery} holds for both $B$ and $UB$. One may require
+$B$ to be supported in the prescribed disk.
+\end{theorem}
+
+Thus in the acyclic case the second experiment distinguishes the
+double point in the table from the two split cases. Another way to
+make the distinction is to require area recovery to persist under
+small uniform errors in $B$. We prove that this is precisely the
+uniform boundary estimate and compute the largest admissible error
+in Theorem~\ref{thm:radius}.
+
+\subsection{Inside the ambient threefold}
+Suppose now that $C$ is embedded in a compact K\"ahler threefold
+with normal bundle $E$. Can one recognize the length-two condition
+in a neighbourhood of the curve without identifying that neighbourhood
+holomorphically with a vector bundle? Consider compatible changes of
+the complex structure, keeping its value along $C$. Ask for a closed
+two-form vanishing as a tensor on $C$ whose value on $(w,Jw)$ is at
+least a positive constant times the squared distance to $C$ for
+every unit vector $w$. The form is exact on a tube, so it excludes
+every other compact curve there by Stokes' theorem.
+
+Theorem~\ref{thm:tube} shows that such changes exist arbitrarily
+close to the original structure precisely when $\mathcal L(E)$
+contains a subscheme of length two. The lower bound may deteriorate
+as the change tends to zero. This explains how the nonsplit spin
+extension can occur even though it fails the uniform boundary
+estimate. To prove the converse we recover a smooth pairing for
+each changed equation. A bound on its derivative allows us to
+make that pairing holomorphic by a small change of Dolbeault
+operator even when its null lines nearly coincide.
+
+\subsection{Relation to earlier work}
+Bryan and Pandharipande \cite[\S4]{bp} use a positive subline after
+passage to a cover to produce sections. Here we need interpolation of
+a specified tangent in the total space, including its radial derivative.
+The separation argument is related to Sullivan's structure currents
+\cite{sul}. Ionel and Parker \cite[Definition~3.1 and Proposition~3.2]{ip}
+use two copies of a spin line to construct elementary clusters.
+Their balance condition on the operator requires identical summands.
+Here balance of the degrees allows distinct lines.
+Symmetric forms and their isotropic directions also enter the
+spin calculation in \cite{spin}. Our converse starts from the boundary
+measurements and recovers the symmetric form by dilation.
+
+Gillam \cite[Theorem~5.3]{gil} describes the scalar-fixed degree-two
+stable pairs by Quot schemes and symmetric products. For split bundles
+Monavari \cite[Proposition~3.1]{mon} treats the two-torus fixed loci by double nested Hilbert
+schemes. See also \cite{mark} for balanced local curves. We determine the full
+classical scheme at the extremal grading for every $m\ge2$, including a nonsplit
+bundle where the subline scheme is nonreduced. The analytic and algebraic
+criteria concern a fixed complex background. Neither is required in the
+definition of an isolated closed curve. In particular the comparison
+does not identify a stable-pair invariant with a Gromov--Witten invariant.
+
+\subsection{How the criteria are proved}
+Two arguments recover a symmetric form with values in $K_C$.
+The uniform estimate gives a nondegenerate form by testing tangents
+to compact multisections and dilating in the fibres
+(Section~\ref{sec:boundary}). Weak cancellation loses strict
+positivity. Separation of currents, followed by a compactly
+supported correction, then gives a form which can have a radical
+(Section~\ref{sec:currents}). The radical is precisely the issue
+for a nonsplit self-extension (Section~\ref{sec:def}).
+
+To use the second argument one has to realize the currents by cuts
+of a single copy of the curve. In Sections~\ref{sec:local}
+and~\ref{sec:area} we allow steep graphs on small sets to account
+for vertical mass, even over an atom. Section~\ref{sec:compact}
+passes to the ambient threefold. Section~\ref{sec:stability}
+eliminates the radical by the rotation and computes the largest
+uniform error in the perturbation in terms of the angles between
+summands.
+
+The calculation of stable pairs in Section~\ref{sec:pairs} is
+independent of the current arguments. It determines the extremal
+schemes for every multiplicity $m\ge2$ and the Behrend weights
+along the locus of cycle $m[C]$.

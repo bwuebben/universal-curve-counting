@@ -1,0 +1,262 @@
+\section{From the Euler number to nearby images}\label{sec:maps}
+
+Consider the marked family $J_t$ of the introduction. The normal
+operator $D_t$ is induced by the linearization of the map equation
+at the inclusion, on the quotient by $TC$. We write $L_y$ for
+\eqref{eq:coeff} at $y\in Y$.
+
+\begin{theorem}\label{thm:boundary}
+Suppose $D_t\oplus L_y(D_t)$ is injective for all $y$ at both
+$t=0$ and $t=1$. If $E_r(D_0)\ne E_r(D_1)$, there are maps with
+image different from $C$ in arbitrarily small tubes, at parameters
+in a compact subinterval of $(0,1)$. The maps have connected smooth
+closed domains, degree one or two, and genus at most $2g-1+r$.
+\end{theorem}
+
+The difficulty is that the projection of a nearby curve to $C$
+need not be holomorphic. Nor do the smooth domains of the covers
+extend as a smooth family across the diagonals of $Y$. We shall
+construct enough maps on their normalizations to detect a nonzero
+degree. We will have no need for a converse parametrization of all
+nearby maps.
+
+\subsection{A quadratic correction on a disk}
+Choose a complex splitting $T_X|_C=TC\oplus N$ and denote this bundle
+by $W$. Use a smooth local addition $p_x$ at $x\in C$, with derivative
+the identity, mapping tangent vectors of $C$ into $C$. For instance
+use the exponential map of a metric making $C$ totally geodesic.
+Our variables are small sections
+\[
+       U\in W^{1,p}(W),\qquad V\in W^{1,p}(W\otimes T_y^{-1}).
+\]
+Put $P=p_x(U)$ and transport $W_x$ complex linearly to $T_P X$
+by $R$, equal to the identity at $U=0$. Use a complex connection
+for $J_t$ preserving $TC$ along $C$, and the radial path of the
+local addition. These data may be chosen smoothly in $t$.
+
+In an exponential chart at $P$ with the same submanifold property
+and complex tangent space $(T_P X,J_t(P))$, write the disk equation
+as
+\[
+          h_{\bar w}+A_P(h)\overline{h_w}=0,\qquad A_P(0)=0 .
+\]
+This is the graph description of the varying $(0,1)$-planes over
+the constant ones. Its error is the intrinsic antilinear derivative
+up to a smooth invertible identification. Write the linear term
+of $A_P$ as $A'_P(Z)+A''_P(\bar Z)$, complex linear in the
+respective variables, and define
+\begin{equation}\label{eq:jetdisk}
+       B_P(Z)=Z-A'_P(Z)\bar Z-\tfrac12 A''_P(\bar Z)\bar Z .
+\end{equation}
+The formula respects complex-linear changes of basis. At points
+of $C$ it preserves the tangent line, since the graph coefficient
+along this line takes conjugate tangent vectors into the tangent
+line. Compose with the chart map into the target to obtain $\Phi_P$.
+
+Holding $P$ and a vector $Z$ fixed, set $h(w)=B_P(wZ)$. Then
+\[
+ \begin{aligned}
+ h_{\bar w}&=-w A'_P(Z)\bar Z-\bar w A''_P(\bar Z)\bar Z,\\
+ A_P(h)\overline{h_w}
+      &=w A'_P(Z)\bar Z+\bar w A''_P(\bar Z)\bar Z+O(|w|^2).
+ \end{aligned}
+\]
+Thus the intrinsic disk error of $\Phi_P(wZ)$ is of order two in
+$w$, also after differentiation in $P,Z,t$ on compact sets.
+It vanishes to at least second order in $Z$ at zero. Both estimates
+follow from Taylor's formula with parameters.
+
+For $e^2=s_y$ take on the two sheets
+\begin{equation}\label{eq:sheets}
+                    H_\pm(x)=\Phi_P(\pm e R V).
+\end{equation}
+Here the root contracts the inverse root in $V$. At a fixed $x$
+the derivative with respect to $(U,eV)$ at zero is
+$(u,v)\mapsto(u+v,u-v)$. It is invertible and restricts to an
+isomorphism of the tangent pairs. The inverse function theorem,
+also on those pairs, proves that both images lie in $C$ precisely
+when both variables are tangent, in a uniform neighbourhood of zero.
+Consequently a solution entirely supported on $C$ has both normal
+variables zero, first off the divisor and then everywhere.
+
+\subsection{The source variables}
+For $L=\OO_C,T_y^{-1}$ let $\HH_L$ be the harmonic $(0,1)$-forms
+valued in $TC\otimes L$. These spaces form smooth bundles using
+smooth metrics, since the degrees are negative and $h^1$ is constant.
+Choose a nonnegative smooth cutoff $\chi$ of $|s_y|^2$, zero below
+a fixed positive threshold and positive on an open set in every
+fibre. This is possible by compactness and nonvanishing of every
+$s_y$ as a section. For $\lambda_+\in\HH_{\OO_C}$,
+$\lambda_-\in\HH_{T_y^{-1}}$, prescribe the Beltrami tensors
+\[
+                  \mu_\pm=\chi(\lambda_+\pm e\lambda_-)
+\]
+using the projection off the divisor, and zero near it. In a
+coordinate $x$ the new $(0,1)$-line has generator
+$\partial_{\bar x}-\mu_\pm\partial_x$. Small parameters therefore
+give a smooth complex structure on the normalization. The prescription
+commutes with interchanging the sheets.
+
+Take the errors $\db_{J_t}H_\pm-\mu_\pm\partial_{J_t}H_\pm$ in base
+coordinates. Here the two terms use the target $(1,0)$ projections
+of the derivatives in $\bar x$ and $x$, respectively. Transport both
+errors back to $W_x$ by the same smooth rule, complex linear and
+the identity at the inclusion. Call the resulting errors $F_\pm$.
+Use the two equations
+\begin{equation}\label{eq:evenodd}
+          F^+=(F_++F_-)/2,\qquad F^-=(F_+-F_-)/(2e).
+\end{equation}
+They are independent of the sheet labelling and are forms with
+values in $W$ and $W\otimes T_y^{-1}$, respectively.
+
+\begin{lemma}\label{lem:uniform}
+The map \eqref{eq:evenodd} is jointly continuous into $L^p$ on
+a uniform small ball over $Y\times[0,1]$. It is twice differentiable
+in each fibre with uniformly bounded first and second derivatives.
+The derivative at the origin is continuous in operator norm in
+the parameters.
+\end{lemma}
+\begin{proof}
+Use local holomorphic root frames. Differentiate \eqref{eq:sheets}
+first holding the scalar $e$ fixed. The coefficients of these
+terms are smooth in the undifferentiated variables and in $e$
+and the expressions are affine in the derivatives of $U,V$.
+The frozen difference in \eqref{eq:evenodd} vanishes at $e=0$
+before division, using the common transport rule. In particular
+the two target projections are evaluated at their respective
+images, then identified with the same space $W_x$. Their difference
+at frozen $e$ is a smooth coefficient vanishing at $e=0$.
+The mean value
+estimate in the two real variables of $e$ bounds the coefficients
+after division, including their derivatives in the unknowns.
+
+All terms obtained by differentiating $e$ in the unmodified error
+combine by the chain rule to give the disk error times
+$\overline{\partial_x e}$ with the appropriate sign. In the odd
+quotient the bound from \eqref{eq:jetdisk} is a constant times
+\[
+           |e|^2|\partial_x e|/|e|=|\partial_x s_y|/2 .
+\]
+It holds also after differentiation in the unknowns. The terms
+involving $\mu_\pm$ are supported where $|e|$ is bounded below.
+There is no dependence on a minimum separation of the branch
+values.
+
+There is at most one first derivative in total in each term after
+differentiating in the unknowns. The uniform estimates now follow
+from $W^{1,p}\hookrightarrow C^0$. To check continuity, choose
+converging signs off the limiting divisor pointwise, since the
+combined expression is independent of that choice. For a changing
+bounded coefficient times a first derivative, first fix the
+limiting derivative and apply dominated convergence to its product.
+The remaining error is bounded by the $L^p$ norm of the derivative
+difference times a uniform constant. At the origin the derivative
+of the sheets is $U\pm eV$. The only nonsmooth phases left after
+division multiply zeroth-order terms. Their $L^p$ continuity gives
+operator norm continuity there. We require no such assertion for
+coefficients of first derivatives at nonzero unknowns.
+\end{proof}
+
+\subsection{Linearization and reduction}
+The derivative at zero is block upper triangular in tangent and
+normal variables. In fact the linearization of the inclusion
+preserves $TC$, inducing $\db_{TC}$ there by linearization of maps
+into $C$. For each $L$ the tangent block with its source variable is
+\[
+ W^{1,p}(TC\otimes L)\oplus\HH_L\longrightarrow
+ L^p(\overline K\otimes TC\otimes L),\qquad
+               (u,\lambda)\longmapsto \db u-\chi\lambda .
+\]
+It is invertible. The line has no holomorphic section, and the
+harmonic projection of multiplication by $\chi$ on $\HH_L$ is
+positive definite by unique continuation. The normal block is
+\begin{equation}\label{eq:block}
+                         D_t\oplus L_y(D_t)
+\end{equation}
+since $\db e=0$ off the divisor and the antilinear term acquires
+the phase $\bar e/e$. The off-diagonal is zeroth order. The index
+is $-4r$, and we use the determinant orientation of \eqref{eq:block}
+with the complex tangent isomorphisms.
+
+Over $P_0=Y\times[0,1]$ add a trivial real supplement $\RR^l$,
+$l>4r+1$, to the source, mapping by $A$ to the target to make
+the derivative surjective. Local lists of spanning vectors and
+parameter cutoffs give such a supplement. Its augmented kernel
+$\mathcal K$ has rank $l-4r$ and inherits an orientation.
+Continuous projections onto $\mathcal K$ obtained by patching
+local projections give complements, with uniformly bounded
+continuous inverses $B$ of the augmented derivative on them.
+
+Write the augmented unknown as $w+h$, $w\in\mathcal K$, $h$ in
+the complement, and denote the nonlinear remainder by $R$.
+By Lemma~\ref{lem:uniform} the equation $h=-BR(w+h)$ is a
+uniform contraction on a fixed small ball for all sufficiently
+small $w$. Its iterates are continuous, so the unique solution
+is continuous and $h=O(\|w\|^2)$ uniformly. Let $c(w)$ be the
+supplement coordinate of $w+h$. It equals the linear projection
+of $w$ to $\RR^l$ up to this quadratic error. If $c(w)=0$ we
+have actual solutions of \eqref{eq:evenodd}. For $w\ne0$ the
+two normal variables cannot both vanish. Otherwise the tangent
+equations with the source variables force everything to vanish by
+the uniform inverse and quadratic estimate, hence $w=0$ by
+projection.
+
+\subsection{The boundary degree}
+\begin{proof}[Proof of Theorem~\ref{thm:boundary}]
+At either end of the interval the projection $i:\mathcal K\to
+\RR^l$ is injective. Its quotient, with the determinant orientation,
+is the cokernel of \eqref{eq:block}, by the exact sequence
+\[
+ 0\longrightarrow\mathcal K\xrightarrow{i}\underline{\RR}^l
+        \xrightarrow{[A]}\coker(D_t\oplus L_y(D_t))\longrightarrow0 .
+\]
+The tangent isomorphisms have been eliminated. In particular the
+base sign enters the quotient orientation. On fixed collars of
+both ends the original derivatives are uniformly bounded below
+by compactness. Thus no sufficiently small nontrivial solution
+occurs there.
+
+On the unit sphere bundle of $\mathcal K$ consider
+$c(\rho w)/\rho$ for $\rho>0$ small. On its boundary this map
+is homotopic through nonzero vectors to $i(w)$ by the quadratic
+estimate. For an oriented bundle injection over a closed oriented
+base of dimension equal to the quotient rank, the normalized map
+of unit spheres to $S^{l-1}$ has degree equal up to a fixed sign
+to the Euler number of the quotient. Indeed project a regular
+constant target vector to the quotient. Its zeros are transverse
+for a generic vector since constants span each fibre. Each zero
+gives one unit preimage. In a local splitting the vertical derivative
+preserves the image sphere orientation, and the other derivatives
+induce the negative derivative of the projected vector. The sign
+convention is the same at both ends. This computation for smooth
+bundles applies by approximation to continuous injections, since
+uniformly close injections are homotopic and their quotients
+isomorphic.
+
+The two copies of $Y$ carry opposite boundary orientations.
+The sign comparing the sphere degree with the Euler number is
+common to them, since the determinant orientation extends over
+the stabilized family even at parameters with kernel. The absolute
+boundary degree is consequently
+\[
+             m!n^{m-1}|E_r(D_1)-E_r(D_0)|.
+\]
+If nonzero, the normalized map cannot extend over the compact
+oriented $l$-dimensional sphere bundle. Hence there is an interior
+zero for every sufficiently small $\rho$. These zeros stay off
+the two end collars. They give genuine maps on the normalization.
+Indeed pullback by a fixed holomorphic branched cover preserves
+$W^{1,p}$ for $p>2$, by change of variables with bounded derivative
+weight $|df|^{p-2}$ and continuity of the values. The tautological
+root is holomorphic on the normalization. Near each exceptional
+point the source structure is unchanged, so the equation holds
+weakly and the maps are smooth by elliptic regularity.
+
+The topology of the normalization gives genus at most $2g-1+r$
+if connected, by Riemann--Hurwitz, or two copies of genus $g$
+otherwise. The varied complex structure need no longer make the
+projection holomorphic. Tube degrees are unchanged by the small
+homotopy of \eqref{eq:sheets}. At least one component leaves $C$
+by the tangent-pair argument, while the maps converge uniformly
+in distance to $C$ as $\rho\downarrow0$. This proves the theorem.
+\end{proof}

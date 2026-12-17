@@ -1,0 +1,171 @@
+\section{An Euler number for branched double covers}\label{sec:doubles}
+
+Fix a real Cauchy--Riemann operator $D=\db_E+B$ on $N$, with
+$B$ complex antilinear. Write $K=K_C$, $b=g-1$ and $\deg N=2b$.
+All the parameter spaces below refer to the fixed marked curve.
+We use a family over an ordinary product of curves to keep track
+of the integral degree in the nonlinear argument.
+
+\subsection{The equation on the base}
+For an integer $r\ge1$ put $m=2r$. A smooth double branched at
+$m$ points has equation $e^2=s$ with $s$ a section of $T^2$
+for a holomorphic line $T$ of degree $r$. Indeed the direct image
+of its structure sheaf splits into the two eigensheaves
+$\OO_C\oplus T^{-1}$, with multiplication on the second given
+by $s$. In a local root frame put $\rho_s=\bar s/|s|$, assigning
+arbitrary bounded values at the zeros. The following operator also
+makes sense at multiple zeros,
+\begin{equation}\label{eq:coeff}
+ L_{T,s}(D)v=\db_{E\otimes T^{-1}}v+\rho_s Bv,\qquad
+ W^{1,p}(N\otimes T^{-1})\longrightarrow
+ L^p(\overline K\otimes N\otimes T^{-1}),\quad p>2.
+\end{equation}
+Here $B$ acts on the vector coefficient. If the frame of $T$ is
+multiplied by $c$, that coefficient is multiplied by $c$ and the
+phase by $c/\bar c$, as required. Changing the section by a nonzero
+constant gives an isomorphic equation by a constant phase change.
+
+On a smooth double an even solution descends to the base, by
+boundedness and removability. Write an odd solution as $e v$.
+At a ramification point the solution vanishes and is $O(|e|)$
+in a local coordinate, so $v$ is bounded. Away from the zeros
+it solves \eqref{eq:coeff} since $\bar e/e=\rho_s$. The equation
+extends distributionally across the zeros by the vanishing of
+the integrals over shrinking circles, and elliptic regularity gives
+$W^{1,p}$ for every finite $p$. Conversely multiply a kernel vector
+of \eqref{eq:coeff} by $e$ on the normalization. This argument
+works also for repeated zeros. At a point of multiplicity $k$ one
+removes a factor of order $\lfloor k/2\rfloor$ from the equation
+of the cover, leaving ramification exactly for odd $k$. The product
+$e v$ is bounded, so the pullback equation extends weakly and
+then smoothly. A nonzero vector gives a nonzero solution on some
+component. The normalization could be an unramified double or two
+copies of the base. This proves the implication we need at collisions,
+without identifying the full deformation space of a singular map.
+
+\subsection{An ordered family and its orientation}
+Let $\pi_0:\widehat C\to C$ be the connected cover given by the
+kernel of $\pi_1(C)\to H_1(C;\ZZ/2)$ and let $n=4^g$ be its degree.
+On $C\times Y$, $Y=\widehat C^m$, take the sum $\Gamma$ of the
+graphs which impose $x=\pi_0(y_i)$. Its integral class is even.
+The pure terms have coefficients $m,n$ and the mixed terms are even
+because $\pi_0^*$ takes integral one-classes to twice integral classes,
+as is seen by evaluation on loops. Choose a smooth square root
+$T$ of $\OO(\Gamma)$. Correct any relative Dolbeault operator by
+half the discrepancy on the square, and denote the divisor section
+of $T^2$ by $s$. Locally one can use holomorphic frames in the
+curve direction depending smoothly on the parameters, by solving
+the scalar Dolbeault equation on disks.
+
+The pairs $(T_y,[s_y])$ range over the rooted divisors. The space
+of such divisors is the pullback of squaring on the Picard variety
+along $\Sym^m C\to\Pic^m C$. It is connected since moving one point
+round loops gives every translation modulo two. Our map lifts the
+ordered divisor map through this finite covering. In local charts
+it is the unique lift with specified initial value. Hence its degree
+is $m!n^{m-1}$, the degree $m!n^m$ to the symmetric product divided
+by the degree $n$ of squaring. This also explains the normalization
+below.
+
+In smooth local identifications of the bundles, the phases converge
+almost everywhere off a finite divisor and are bounded, so they
+converge in $L^p$. The compact embedding of $W^{1,p}$ into $C^0$
+makes their zeroth-order terms compact and continuous in operator
+norm, even at simultaneous collisions. The family has real index
+$-4r$ by Riemann--Roch. Wherever it is injective its cokernels form
+a continuous real bundle $V_r$, by local finite-dimensional
+supplements to the range.
+
+Orient the determinant lines of real Cauchy--Riemann operators by
+continuation from their complex-linear parts, using the straight
+contraction of the antilinear term. If $D$ is invertible denote
+its resulting sign by $\epsilon(D)$. Orient $V_r$ first by the
+coefficient determinant line and multiply this orientation by
+$\epsilon(D)$. This is the orientation from the direct sum of
+the base and coefficient equations, which we call the full
+orientation. Whenever both are injective on the entire family put
+\begin{equation}\label{eq:euler}
+                E_r(D)=\frac{1}{m!n^{m-1}}\int_Y e(V_r).
+\end{equation}
+The integral is an integer. The normalized number is rational and
+there is no further division by deck transformations. For $r=1$
+this is twice the integral with the order-two stabilizer weight
+in \cite{double}. More explicitly, writing $F_2$ for that integral
+with the full orientation, we have $E_1=2F_2$. For example,
+\eqref{eq:split} below gives $E_1^{\rm s}(a)=-4^{g-1}(b+2a^2)$.
+The number $E_r$ is constant on paths of such operators.
+Injectivity through $r$ pairs of branch values suffices by the
+normalization argument above.
+
+\subsection{Two evaluations}
+\begin{proposition}\label{prop:eval}
+For an acyclic complex operator with injective coefficient family
+and for a positive split model of difference $2a$ the respective
+values are
+\begin{align}
+ E_r^{\rm c}&=4^{g-r}\binom{g-1}{2r},\label{eq:complex}\\
+ E_r^{\rm s}(a)&=(-1)^r4^{g-r}[z^{2r}]\,
+             (1-z^2)^{r-g}\left(\frac{1+z}{1-z}\right)^a .
+             \label{eq:split}
+\end{align}
+The first formula also computes the normalized top Chern number
+of the negative complex family index when kernels occur.
+\end{proposition}
+\begin{proof}
+Work in rational cohomology. Write $x$ for the sum of point classes
+on $C^m$, $\Theta$ for the principal polarization pulled back by
+addition to the Jacobian, and use the same notation on $Y$. Let
+$X=x/2$. For a line $L$ of degree $b+c$ put
+$W_c=-\operatorname{Ind}_{\CC}\db_{L\otimes T^{-1}}$. We have
+\begin{equation}\label{eq:ch}
+                   \ch(W_c)=e^{-X}(r-c+\Theta/4).
+\end{equation}
+Indeed, with $P$ the point class on the curve factor and $\zeta$
+the mixed part of the graph sum,
+$c_1(T)=rP+X+\zeta/2$. Integrating $\zeta^2$ over the curve gives
+$-2\Theta$, by a symplectic basis of one-classes and the sign of
+interchanging the two middle degree-one factors. The family index
+formula \cite{as} gives the negative fibre integral of
+$(1+cP)e^{-rP-X-\zeta/2}$, proving \eqref{eq:ch}.
+
+A virtual class of character $e^{-X}(h+U)$, $\deg U=2$, has total
+Chern class $(1-X)^h\exp(U/(1-X))$ by expanding the logarithm.
+For the complex plane the sum of two line indices depends only on
+its rank and degree, giving
+\[
+             (1-X)^{2r}\exp\left(\frac{\Theta}{2(1-X)}\right).
+\]
+In the split model the complex structure $(i,-i)$ commutes with
+the coefficient equation throughout contraction of $B$ to zero.
+Hence the stable complex cokernel class for this structure is
+$W_a+\overline{W_{-a}}$ with total Chern class
+\[
+ (1-X)^{r-a}(1+X)^{r+a}
+            \exp\left(\frac{\Theta X}{2(1-X^2)}\right).
+\]
+Conjugation on the second summand changes the determinant orientation
+by the parity of its complex index at zero strength. The indices
+are $-a$ on the base and $-a-r$ in the coefficient equation.
+Their product of signs is $(-1)^r$. This calculation takes place
+in the determinant line even if kernels occur at zero strength.
+
+For $0\le j\le\min(g,m)$ we use
+\[
+           \frac1{m!n^m}\int_Y x^{m-j}\frac{\Theta^j}{j!}
+                           =\binom gj .
+\]
+Indeed in a symplectic basis $\alpha_i,\beta_i$ write $\Theta$
+as the sum over $i$ of the products of the two sums of $\alpha_i$
+and $\beta_i$ over the factors. Choose $j$ distinct indices.
+The $m-j$ point classes occupy distinct factors. Each remaining
+pair must occupy a single factor, by symplectic orthogonality.
+There are $m!$ assignments with the expansion multiplicities.
+
+The complex expression therefore gives $4^{g-r}$ times
+$\sum_{j=0}^{\min(g,2r)}(-1)^j\binom gj=\binom{g-1}{2r}$.
+In the split expression the $j$th term instead contributes
+$\binom gj$ times the coefficient of $z^{2r-2j}$ in
+$(1-z)^{r-a-j}(1+z)^{r+a-j}$, with the same common power of four
+before the sign. Terms with $j>r$ give zero. Summing by
+$1+z^2/(1-z^2)=(1-z^2)^{-1}$ gives \eqref{eq:split}.
+\end{proof}

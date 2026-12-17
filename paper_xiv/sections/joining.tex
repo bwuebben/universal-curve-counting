@@ -1,0 +1,143 @@
+\section{Joining the two lines and returning to a split model}\label{sec:join}
+
+For the moment the determinant is free. We show that the segment of
+Section~\ref{sec:open} continues in $\UU_2$ to a positive model on
+$F\oplus G$. The arc of $\lambda$ ends on the positive real axis
+near zero. Both the strength and the separation of the two line
+operators can now be small. A Taylor expansion at fixed separation
+would give no estimate for this part of the path.
+
+\subsection{Approaching the repeated line}
+For all sufficiently small real $\lambda>0$ we claim that
+\eqref{eq:pert} is in $\UU_2$ for the entire range $0<t\le\lambda$.
+Suppose there are failures with $\lambda\to0$. By
+\eqref{eq:large} and the unramified tests for $F$ the only possible
+limit is the root $F$ at degree one. Before dividing by a phase
+normalize the two means $a,b$ by $|a|^2+|b|^2=1$, possible since
+the limiting kernel consists of constant pairs. In this section
+norms of functions are $W^{1,p}$ and those of forms are $L^p$.
+The mean-zero estimate and projection to $H^1(\OO_C)$ give
+\begin{equation}\label{eq:corner}
+         |z|+\|u-a\|+\|v-b\|=O(\lambda+t).
+\end{equation}
+Indeed the deviations are first $O(|z|+\lambda+t)$ by absorption.
+In the projection, $(-za,-zb)$ has norm $|z|$ and the error beyond
+$O(\lambda+t)$ is $O(|z|(|z|+\lambda+t))$, which can be absorbed
+again.
+
+Pass to limits $t/\lambda\to\sigma$ and $z/\lambda\to Z$.
+Identifying the two forms with their cohomology classes, the
+projected equations become
+\[
+           Za=\beta b,\qquad Zb=\eta b-\sigma\eta\bar a .
+\]
+Thus $-\beta b^2+\eta(ab-\sigma|a|^2)=0$. For $\sigma>0$ this
+contradicts normalization. For $\sigma=0$ we have $b\to0$,
+$|a|\to1$, $z=o(\lambda)$ in the original sequence.
+
+Normalize now as in \eqref{eq:normalized}, writing $u=1+U$,
+$v=b+W$ with new mean $b$ and both deviations mean zero. For a
+mean-zero function $w$,
+\[
+ |c|+\|w\|\le C\|\db w+c\eta\|_p ,
+\]
+by projection and the mean-zero estimate. The same holds with
+both basis coefficients. Apply the first estimate to the lower
+equation with $c=\lambda b$, absorbing $|z||b|$ since
+$z=o(\lambda)$. Apply the second to the upper equation with
+cohomology term $-z+\lambda b\beta$. We get successively
+\[
+       \lambda |b|+\|W\|=O(t),\qquad |z|+\|U\|=O(t).
+\]
+Repeating with $c=\lambda b-t\xi$ and using $r_z=1+O(|z|)$ on
+the support gives
+\[
+ |\lambda b-t\xi|+\|W\|=O(t^2/\lambda),\qquad
+ |z-\lambda b\beta|+\|U\|=O(t^2).
+\]
+Here $|z||b|=O(t^2/\lambda)$ in the lower equation and
+$\lambda\|W\|=O(t^2)$ in the upper. Take the $\beta$ coordinate
+of the lower projection. The coefficient of $\eta$ drops out,
+and $\lambda\eta W$, the phase error and the quadratic term are
+$O(t^2)$. Also $zW=O(t^3/\lambda)=o(t^2)$. Consequently
+\[
+ 0=-z_2 b+O(t^2)=-\frac{t^2}{\lambda}(\xi^2+o(1))+O(t^2),
+\]
+an impossibility. This proves the claim. At a sufficiently small
+fixed $\lambda$ we may therefore increase the strength to $\lambda$.
+
+\subsection{Crossing at comparable strengths}
+Set $\eps=t=\lambda$. We describe the leading terms on the constant
+pair $(a,b)$ after division by $\eps$, omitting $-Z(a,b)$.
+Call the two resulting cohomology vectors $P,Q$. A sufficient
+condition on a compact family of such terms is
+\begin{equation}\label{eq:wedge}
+                     aQ-bP\ne0\quad\text{for }(a,b)\ne0 .
+\end{equation}
+Indeed \eqref{eq:corner} holds with right side $O(\eps)$ for
+all the coefficients below. A limiting failed pair would satisfy
+$P=Za,Q=Zb$. Each conjugate variable is realized by the indicated
+$R_\omega$ and each linear variable by ordinary multiplication.
+The diagonal background at scale zero is two copies of $\db_F$.
+Discard the order-$\eps^2$ term by linear interpolation.
+
+Start with $(P,Q)=(\beta b,\eta b-\eta\bar a)$ and add
+$u\eta\bar b$ to $P$, $0\le u\le1$. The $\beta$ coordinate of
+\eqref{eq:wedge} is $-b^2$, and when $b=0$ the other coordinate
+is $-|a|^2$. Next multiply the two complex-linear terms by $c$
+decreasing from one to zero. The wedge becomes
+\[
+               -c\beta b^2+\eta(cab-|a|^2-|b|^2),
+\]
+which still never vanishes. Move $(\eta\bar b,-\eta\bar a)$ to
+$(\beta\bar b,-\beta\bar a)$ along any path of nonzero cohomology
+vectors in place of $\eta$. Finally restore $\eta b$ in $Q$ by
+linear interpolation. The $\beta$ coordinate stays $-|a|^2-|b|^2$.
+We have reached the split background $F\oplus G_\eps$ with
+off-diagonal terms $\eps R_\beta,-\eps R_\beta$.
+
+\subsection{The split path}
+On this side one can again use all $0<t\le\lambda$ for small
+positive $\lambda$, now with entries $tR_\beta,-tR_\beta$.
+For a positive limit $\sigma$ the $\beta$ component of the wedge
+is $-\sigma(|a|^2+|b|^2)$. For $\sigma=0$ the limiting equations
+are $Za=0$, $(Z-\eta)b=0$. If $Z=0$ and $|a|=1$, use
+\[
+                   \db v+(\lambda\eta-z)v=t r_z\beta\bar u .
+\]
+As before $\lambda|b|+\|v-b\|=O(t)$. Project to the $\beta$
+coordinate and divide by $t$. The left side tends to zero since
+$z=o(\lambda)$, whereas the right tends to $\bar a$.
+For $Z=\eta$, $|b|=1$, the upper equation
+$\db u-zu=-t r_z\beta\bar v$ gives
+$\lambda|a|+\|u-a\|=O(t)$ and the same contradiction using
+$z=\lambda\eta+o(\lambda)$. We may reduce the strength at fixed
+$\lambda=\eps$ to any sufficiently small positive value.
+
+Reverse the arc to $1$ on split backgrounds. Now there are two
+different exceptional roots for the complex equation. At each root
+the other diagonal operator is injective with a one-dimensional
+complex cokernel. Require the projected off-diagonal antilinear
+term on the kernel generator to be nonzero in this cokernel.
+At $\eps$ these tests are the classes of $\beta$ for
+$\db+\eps\eta$ and $r_{(\eps,0)}\beta$ for $\db-\eps\eta$,
+up to sign. They pass by the independent leading columns near zero
+in Section~\ref{sec:open}. At $1$ use the positive dual of the
+symmetric product on $F\oplus G$. Its pairing with the dual test
+section of the square is the integral of its absolute value against
+a positive density, in the corresponding metric.
+
+Each test excludes a proper complex hyperplane of coefficients,
+as is seen using a bump where the dual test is nonzero.
+The tests vary continuously. Choose a smooth family with the stated
+ends by taking constant good choices on small intervals and joining
+them in the overlaps. At an overlap point a complex affine line
+through the two choices loses at most two points. A compact joining
+arc stays good on a smaller overlap. For this family all sufficiently
+small positive strengths work uniformly. Otherwise pass to a limit
+at one of the two roots as the strength tends to zero, project the
+other equation to its moving scalar cokernel and divide by the
+strength. This contradicts the nonzero test. The unramified
+conditions and \eqref{eq:large} hold throughout. This completes
+the required path with free determinant, smooth after reparametrizing
+the joins.

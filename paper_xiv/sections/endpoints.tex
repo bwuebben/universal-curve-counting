@@ -1,0 +1,86 @@
+\section{What continuation forces at the two ends}\label{sec:ends}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+For $r=g$ the coefficient equation at the complex end is injective.
+Indeed a nonzero map $T_y\to E$ would saturate to a line of
+degree at least $g$, which has a section by Riemann--Roch.
+At the other end the prescribed comparison ensures injectivity,
+including on all the collision strata. By Theorem~\ref{thm:boundary}
+the two values of $E_g$ must agree. By Proposition~\ref{prop:eval}
+the complex value is zero and the split value is
+\[
+                (-1)^g[z^{2g}]
+                         \left(\frac{1+z}{1-z}\right)^a .
+\]
+For $a>0$ the coefficient is positive since the ratio is
+$1+2z+2z^2+\cdots$. Thus $a=0$.
+
+Independently take $r=b=g-1$. If there were no degree-$b$
+subline, the same saturation argument would give injectivity at
+the complex end, since larger degrees are already excluded.
+Its number would again be zero. But the other end has number
+\[
+             4(-1)^b[z^{2b}]\frac1{1-z^2}
+                             \left(\frac{1+z}{1-z}\right)^a ,
+\]
+which never vanishes, even at balance. This contradiction proves
+the assertion about the subline using only the smaller genus bound
+and its corresponding comparison. The quotient has degree $b$.
+The subline has no sections and index zero, hence is acyclic.
+The exact sequence gives acyclicity of the quotient as well.
+\end{proof}
+
+Thus the complex endpoint is strictly semistable. Its two graded
+factors are intrinsic as an unordered pair. Any second degree-$b$
+subline must map isomorphically to the quotient, splitting the
+sequence. On a split pair every such line is isomorphic to a
+factor by projection. For holomorphic determinant $K$ the graded
+bundle is $F\oplus KF^{-1}$. The theorem supplies no splitting
+of the extension or choice of an order on the factors.
+
+\subsection{The first infinitesimal neighbourhood}
+Suppose the initial target is a smooth projective threefold with
+its complex structure. A ribbon on $C$ is a double structure with
+square-zero ideal a line bundle on $C$. With $I$ the ideal of
+$C$, a degree-$b$ subline gives a quotient
+$I/I^2=E^\vee\to F^{-1}$. The preimage of its kernel in $I$
+defines a ribbon $Z$ with
+\[
+ 0\longrightarrow F^{-1}\longrightarrow\OO_Z\longrightarrow
+       \OO_C\longrightarrow0,\qquad \chi(\OO_Z)=-3b .
+\]
+It is pure, as the sequence shows. The surjection onto its
+structure sheaf is a stable pair, in the sense of a section of
+a pure one-dimensional sheaf with zero-dimensional cokernel.
+
+This is the least possible Euler characteristic for such a pair
+of cycle $2[C]$. Indeed its image is a pure quotient $\OO_Z$ of
+generic length two. The maximal ideal of its generic Artin ring
+has square zero, so $I^2\OO_Z$ has finite support and vanishes
+by purity. The kernel of $\OO_Z\to\OO_C$ is a torsion-free
+rank-one quotient of $I/I^2$, thus the inverse of a subline of
+degree at most $b$. Add the length of the pair cokernel to obtain
+the assertion. This argument takes place in the actual target.
+It gives no assertion about the ambient Behrend function.
+
+\subsection{A comparison with persistent linear injectivity}
+There is an additional consequence of the same calculation for
+a limit which can have sections. Suppose a sequence of operators
+converges smoothly to $\db_E$ and each is joined to a positive
+split model of the same $a>0$ through injectivity on the base and
+all doubles. At $r=b+a$ the power series in \eqref{eq:split}
+becomes $(1+z)^{2a-1}/(1-z)$, and the absolute normalized value
+is two. If $E$ had no subline of degree at least $b+a$, its
+coefficient family would be everywhere injective. In a neighbourhood
+of this compact family the Euler integral with the coefficient
+orientation alone is constant, hence zero by \eqref{eq:complex}.
+Multiplication by any base sign still gives zero, a contradiction.
+Thus $h^0(E)\ge a$ by Riemann--Roch on the subline.
+
+The bound is attained. Take a general line of degree $b-a$ with
+no sections, and its canonical complement of degree $b+a$ with
+exactly $a$ sections. Decrease a positive dual on the split pair to
+zero. The same construction at $a=0$ with an acyclic pair gives
+a path from an acyclic complex equation. This observation concerns
+linear pullbacks. In Theorem~\ref{thm:main} the interior equations
+can instead have kernels of arbitrary dimension.

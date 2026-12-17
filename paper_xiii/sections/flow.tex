@@ -1,0 +1,143 @@
+\section{Numerical comparisons}\label{sec:flow}
+
+\subsection{The Euler number of the double family}
+To compare conventions with \cite{double}, write $e_{\rm full}$ for
+the Euler class with the full orientation and put
+\[
+                   F_2=\frac1{4n}\int_W e_{\rm full}(\mathcal F).
+\]
+To see the factor, the space of unordered pairs together with an
+isomorphism class of square root is a degree-$n$ cover of
+$\Sym^2 C$. It is connected because moving one point around loops
+acts on the roots by the full group $H_1(C;\ZZ/2)$ of translations
+of the Picard cover. The chosen $R$ gives a lift from $W$ to this
+surface of degree $2n$, since the degree to $\Sym^2 C$ is $2n^2$.
+The further factor $1/2$ is the weight of the two automorphisms
+of a root with fixed square. Both act trivially on the orientation.
+We use the Euler number of the coefficient family, without any
+identification with a virtual integral.
+
+For completeness let $m=c_1(R)$ and let $\pi_*$ integrate over $C$.
+The underlying real family index gives
+\[
+             p_1(\mathcal F)=\tfrac23\pi_*(m^3).
+\]
+Indeed the real bundle represents the negative realification of the
+Dolbeault index after contraction of $B$. In the family index formula
+\cite{as}, $\ch(E)\operatorname{td}(TC)=2$ by the degree assumption.
+The degree-four part of $-\pi_*(2e^{-m})$ is $\pi_*(m^3)/3$ and
+realification doubles it for $p_1$. On $C\times C\times C$ the pure
+graph cubes vanish. Each mixed triple has integral $-2b$ by the
+normal bundle of the diagonal. Passing to $W$ multiplies the
+integral by $n^2$. Since $2m=[\Gamma]$, this gives
+$\int_W p_1(\mathcal F)=-bn^2$. The identity
+$p_1(\Lambda^-\mathcal F^*)=p_1(\mathcal F)-2e_{\rm full}(\mathcal F)$
+follows by splitting an oriented four-plane into two oriented planes.
+Consequently
+\begin{equation}\label{eq:F2}
+      \nu=-\frac b2-\frac4n F_2,\qquad
+      F_2=-\frac n8(b+2a^2)\quad\text{if }Y\ne\varnothing .
+\end{equation}
+In particular the orientation on the base is essential for comparing
+components of opposite sign.
+
+\subsection{An ordered circle operator}
+The absolute value in \eqref{eq:min} has a simple interpretation
+when the lines have been ordered. Give $L\oplus M$ a diagonal metric
+with the canonical product metric. Use the alternating adjunction
+pairing $\Omega$ to define the antilinear isomorphism
+$R_0:\overline K_C\otimes E\to E$ by
+\[
+         h(u,R_0\eta)\,dA=2\Omega(u,\eta).
+\]
+On the right the two form slots are contracted by taking
+$dz\otimes d\bar z$ to $dx\,dy$. The expression is coordinate
+independent. Put $H=R_0\db_E$ and let $S_0$ act by $+1,-1$ on
+$L,M$. Integration by parts and skew symmetry of $\Omega$ give
+$H^*=H$ over the reals. The elliptic operator $H$ with domain
+$W^{1,2}$ in real $L^2$ anticommutes with both $I$ and $S_0$,
+hence commutes with $IS_0$.
+
+On a circle of length $T_0$ impose the return condition
+$v(t+T_0)=\exp(\theta IS_0)v(t)$ and consider $H-I\partial_t$.
+Transfer to the periodic domain by writing
+$v(t)=\exp(t\theta IS_0/T_0)w(t)$. This gives the self-adjoint
+elliptic family on the fixed periodic $W^{1,2}$ domain
+\[
+                  H-I\partial_t+\theta S_0/T_0 .
+\]
+Count an upward crossing as positive and take $\theta$ through one
+positive turn with endpoints off $2\pi\ZZ$.
+
+\begin{proposition}
+The real spectral flow of this family is $2a$. Its absolute value
+times $\pi$ is the minimum in \eqref{eq:min} for the corresponding
+component.
+\end{proposition}
+\begin{proof}
+Fourier expansion using the complex structure $IS_0$ gives labelled
+blocks $H+(2\pi j+\theta)S_0/T_0$, $j\in\ZZ$. Their squares are
+$H^2+(2\pi j+\theta)^2/T_0^2$. Thus only $\ker H$ contributes, and
+exactly one frequency passes through zero. The slopes have opposite
+signs on $H^0(L)$ and $H^0(M)$. With real multiplicities the flow is
+\[
+             2h^0(L)-2h^0(M)=2a
+\]
+by Serre duality and Riemann--Roch. Apply Proposition~\ref{prop:nu}.
+\end{proof}
+
+For genus three, ordering the higher line first gives the following
+values. The minimum refers to the whole indicated subset $Y$ within
+the component of a positive symmetric example.
+\begin{center}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{cccccc}
+\toprule
+$(\deg L,\deg M)$ & $\epsilon$ & $\nu$ & $\min_Y\D$ & $F_2$ & $\SF_{\RR}$\\
+\midrule
+$(2,2)$ & $+$ & $0$ & $0$ & $-16$ & $0$\\
+$(3,1)$ & $-$ & $1$ & $2\pi$ & $-32$ & $2$\\
+$(4,0)$ & $+$ & $4$ & $4\pi$ & $-80$ & $4$\\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{center}
+Reversing the lines reverses the flow. In particular zero flow
+allows simultaneous upward and downward crossings. The circle
+operator uses an ordered splitting chosen after the geometric
+argument. An intrinsic reason for a given compact curve to admit a
+representative with both a complex-linear Hessian and scalar potential
+would imply balance under the hypotheses of Theorem~\ref{thm:min}.
+The scalar potential alone leaves all three rows possible.
+
+\subsection{The disconnected degree-two residue}
+For a holomorphic splitting of degrees $b+a,b-a$ with canonical
+product let $E_{g,a}(q,u)$ be its antidiagonal local
+Gromov--Witten residue series. Here $q$ records curve degree and
+$u$ is the Gromov--Witten variable. We allow disconnected sources
+and exclude wholly contracted connected components.
+
+\begin{corollary}\label{cor:residue}
+For the component $\mathcal C$ of the corresponding split model
+with $k=0$, $m>0$ in Section~\ref{sec:examples}, the quotient in $\QQ((u))$ satisfies
+\[
+ \frac{[q^2]E_{g,a}}{[q^2]E_{g,0}}
+ =\cos\bigl(u\sqrt{\nu(\mathcal C)}\bigr)
+ =\cos\left(\frac{u}{2\pi}\min_Y\D\right).
+\]
+In particular the quotient belongs to $\QQ[[u^2]]$, and its
+negative second derivative at zero is $\nu(\mathcal C)$.
+\end{corollary}
+\begin{proof}
+The two partitions of two have identical hook lengths and total
+contents $1,-1$. In \cite[Corollary~7.2]{bp} their equal balanced
+contributions acquire factors $e^{iau},e^{-iau}$, with common sign
+$(-1)^{2a}=1$. The balanced coefficient is
+$2(2\sin(u/2)\,2\sin u)^{2g-2}\ne0$. Thus the quotient is
+$\cos(au)$, as in \cite[(5)]{anti}. Apply
+Proposition~\ref{prop:nu} and Theorem~\ref{thm:min}.
+\end{proof}
+
+The comparison uses the degrees of the same split model in two
+numerical formulas. It does not assign a residue series to an
+arbitrary real normal equation.

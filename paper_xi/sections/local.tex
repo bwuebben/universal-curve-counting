@@ -1,0 +1,118 @@
+\section{Perturbations supported over a disk}\label{sec:local}
+
+For $i=0,1$ let $\mathcal P_i$ be the cone of compactly supported
+positive two-currents for $J_i$ on $X$. For a cone $\mathcal P$ write
+$Z(\mathcal P)$ for its closed currents. Consider the equality
+\begin{equation}\label{eq:unchanged}
+              Z(\mathcal P_0+\mathcal P_1)=Z(\mathcal P_0).
+\end{equation}
+It asks about the total current alone. It follows from \eqref{eq:closed}
+since a $J_1$-positive current with $M=0$ uses only vertical planes
+off the zero section, and $J_1=J_0$ along the zero section. The
+converse for a given perturbation fails even if $D$ is injective on
+all covers.
+
+\begin{theorem}\label{thm:local}
+The following are equivalent under \eqref{eq:hyp}.
+\begin{enumerate}
+\item There exists a perturbation satisfying \eqref{eq:unchanged}
+such that the pullback of $D$ to every cover is injective.
+\item For every nonempty coordinate disk in $C$ there exists such
+a perturbation, antilinear and supported in that disk.
+\item The scheme $\mathcal L(E)$ contains a subscheme of length two.
+\end{enumerate}
+For each operator in the first assertion the path conclusion of
+Proposition~\ref{prop:path} holds.
+\end{theorem}
+
+\begin{proof}
+We first recover the conclusion of Proposition~\ref{prop:semi}
+under the first assertion. The perturbation cannot vanish identically,
+since a compact multisection in Lemma~\ref{lem:jets} would give
+a nonzero kernel section on its normalization. For a positive line
+the same argument uses the spectral cover of a nonzero section of
+a high power.
+
+Suppose there were no nonzero form satisfying \eqref{eq:semi}.
+In the construction of Section~\ref{sec:currents}, reserve a positive
+multiple of a smooth graph density near a point with $B_z(v)\ne0$.
+It can have finite weights by the same circle averaging. Make the
+multiple sufficiently small. The convex hull of the other smoothed
+evaluations contains a neighbourhood of zero, so a positive combination
+still cancels its moments. When there are no moment conditions use
+the reserved density alone. The resulting current $T_1$ has positive
+horizontal density near a point where some component $(B_z(v))_j$
+is nonzero. On the corresponding graph planes normalized to give
+area one for $dx\wedge dy$ the test
+\[
+                      dz\wedge dv_j
+\]
+takes the value $2i(B_z(v))_j$, independently of the complex slope.
+Multiply by a constant phase and a nonnegative smooth cutoff supported
+near that point. The real part of this test integrates positively
+against $T_1$ and vanishes on every $J_0$-complex line.
+The compact correction and domination in Section~\ref{sec:currents}
+give a $T_0\in\mathcal P_0$ making the sum closed. The test shows
+that the sum is outside $\mathcal P_0$, contradicting
+\eqref{eq:unchanged}.
+
+If $Q$ has rank two, it gives a splitting. If it has rank one,
+it gives an invariant spin line as in Section~\ref{sec:def}, even
+if the resulting extension splits. In this case injectivity on covers and
+\eqref{eq:unchanged} restrict to the invariant line. Indeed push a
+closed sum on the line into $X$. If the image is $J_0$-positive,
+evaluation on the area of the normal quotient shows that every
+plane in its positive decomposition is tangent to the line bundle
+almost everywhere. Thus it is positive there. Repeating the argument
+in rank one provides the second semidefinite form on the subline.
+The path proof now applies without change, since initial injectivity
+is assumed. This proves necessity and the path assertion.
+
+Conversely let $\chi$ be a smooth nonnegative function supported
+in the given disk and positive on a smaller open set. For a split
+bundle take $B=\chi R$ with $R$ as in \eqref{eq:dual}. On a closed
+sum the exact form of \eqref{eq:density} has integral zero and
+measures $\chi |v|^2$ times horizontal area on the second current.
+Almost every plane contributing to it is vertical, based at a zero
+vector or at a point where the equations agree. Thus the sum belongs
+to $\mathcal P_0$. On a cover a kernel section vanishes over the
+positive set away from ramification. Hence $\chi R$ vanishes on
+the section everywhere and the section is holomorphic. Vanishing
+on an open set gives global vanishing.
+
+For a spin self-extension use the same function on both positive
+diagonal terms in a smooth splitting. On a cover the preceding argument
+applies first to the quotient and then to the subline. For currents,
+projection to the quotient shows that off the subline the sum is
+$J_0$-positive. There every contributing plane of the perturbed
+current is vertical or lies where $\chi=0$. The extension and
+restriction argument of Lemma~\ref{lem:tri} reduces the remaining
+current to the subline. Its sum is positive there by the line
+calculation. This proves the second assertion, which implies the first.
+\end{proof}
+
+To see the difference from \eqref{eq:closed}, choose $\chi$ supported
+in a small disk as in the split example. Take a compact holomorphic
+multisection with a displaced unramified branch over the exterior of
+the support. Declare a small disk of that branch to be $T_1$ and
+take the remainder as $T_0$. The equations agree there. The sum is
+closed, but $M(T_1)>0$.
+
+There is also a distinction from injectivity on all covers alone.
+In Example~\ref{ex:extension} with distinct factors let $A$ be a
+Dolbeault representative of the extension class in the upper
+off-diagonal entry. Keep the positive antilinear perturbation $R$
+of the split pairing while varying the Dolbeault term $tA$.
+Relative to the original split reference,
+$R+tA$ still satisfies \eqref{eq:positive} for all small $t$ by
+compactness of the unit sphere bundle. Every pullback therefore remains
+injective. Relative to the actual complex-linear part at $t\ne0$,
+the subline scheme is a reduced singleton. Theorem~\ref{thm:local}
+excludes \eqref{eq:unchanged} for this reference.
+
+In the two constructions supported over a disk, $\chi$ can be
+chosen positive at a prescribed point of the disk. There the
+antilinear change is an isomorphism, also for the spin extension
+since both diagonal entries are invertible. Multiplying $\chi$ by
+any positive constant preserves the argument. We use this freedom
+to formulate a test on one copy of the base.

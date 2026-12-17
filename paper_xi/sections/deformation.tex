@@ -1,0 +1,139 @@
+\section{A spin extension and deformations on covers}\label{sec:def}
+
+\subsection{The rank of the semidefinite pairing}
+Take $Q$ given by Proposition~\ref{prop:semi} and use a determinant
+identification $\tau$ to write $Q(v,w)=\tau(Sv,w)$ as before.
+If $\det S\ne0$, the eigenlines split $E$ into two acyclic lines
+of degree $b$. For the other case $\det S=0$ everywhere since it
+is a holomorphic function on $C$. Cayley--Hamilton gives $S^2=0$. Let $L$ be its saturated kernel.
+The induced nonzero map $M=E/L\to L$ implies $\deg L\ge b$.
+Regularity gives the other inequality. Thus $M\simeq L$ and
+$L^2=K_C$. The map is everywhere an isomorphism, and $Q$ descends
+to a nondegenerate symmetric form on $M$.
+
+\subsection{The quotient and the invariant line}
+In the nilpotent case the pairing on the quotient is already
+available, but it gives no information on vectors of the kernel.
+We first show that the perturbed equation preserves the kernel.
+We can then test that equation on the kernel itself.
+
+The real quadratic form in \eqref{eq:semi} vanishes on $L$.
+Polarization at $v\in L$ gives $\Rea Q(w,Bv)=0$ for every $w$.
+Replacing $w$ by $iw$ shows $Bv\in\overline K_C\otimes L$.
+Both equations therefore preserve $L$ and descend to $M$.
+On $M$ we have \eqref{eq:semi} for the descended form. On $L$
+condition \eqref{eq:closed} follows by inclusion of currents.
+The rank-one case of Proposition~\ref{prop:semi} gives a nonzero form
+on $L$, necessarily nondegenerate since $L^2=K_C$. Thus each diagonal
+equation has a semidefinite inequality for its own nondegenerate form.
+
+\begin{lemma}\label{lem:tri}
+Suppose both equations preserve a holomorphic subline and both the
+subline and quotient equations have a strict inequality
+\eqref{eq:positive} for holomorphic forms on their respective lines.
+Then \eqref{eq:closed} holds.
+\end{lemma}
+\begin{proof}
+Let the sum $T=T_0+T_1$ be closed. Pull the exact form
+$\Rea\alpha_Q$ for the quotient line back by the bundle projection
+to that line. Both projections of graph planes are graph planes for
+the corresponding quotient equations, and vertical planes contribute
+zero. Integration shows that off the submanifold $Y=\Tot(L)$ all
+the perturbed mass is vertical. There both kinds of vertical planes
+are complex for $J_0$. Thus $T|_{X\setminus Y}$ is closed and
+positive for $J_0$. Since $Y$ is analytic and the mass is locally
+finite across it, the Skoda--El Mir extension theorem
+\cite[III, Theorem~2.3]{dem} shows that its extension by zero across
+$Y$ is closed.
+
+The remaining current is the sum of the restrictions as measures
+to $Y$, and is closed. Testing against $d(f\lambda)$ for functions
+vanishing on $Y$ shows that its bivectors are tangent to $Y$.
+Both structures preserve $TY$ and give the same complex structure
+on the normal quotient along $Y$. The area form of that quotient
+evaluates nonnegatively on each plane of either current, strictly
+positively unless its projection is zero. Since the sum is tangent,
+the two parts are separately tangent. More explicitly, in a
+local trivialization integrate the quotient area form against
+the restricted plane measures with any nonnegative cutoff. The
+sum of the two integrals is zero. This forces zero projection
+almost everywhere for each positive measure. They therefore give a closed
+sum on $Y$. The exact form for the subline and its strict inequality
+now force $M(T_1)=0$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:weak}]
+The two ranks above give necessity. In the split case use
+\eqref{eq:dual}. In a nonsplit self-extension take a smooth
+splitting and on each diagonal use \eqref{eq:dual} for the square
+form $L^2\simeq K_C$, leaving
+the upper Dolbeault extension term unchanged. Lemma~\ref{lem:tri}
+applies. Both choices are antilinear perturbations. The description
+of $\mathcal L(E)$ in Section~\ref{sec:pairs} gives the equivalence
+with length two, and Theorem~\ref{thm:equiv} gives the assertion
+about two distinct points.
+\end{proof}
+
+For example an acyclic theta characteristic on a genus-two curve is
+obtained by choosing a square root of the canonical line outside the
+six Weierstrass points. There are sixteen roots and an effective root
+would be a point whose double is canonical. A nonsplit self-extension
+of such a line satisfies \eqref{eq:hyp} and admits the perturbation
+of Lemma~\ref{lem:tri}, but no perturbation giving the uniform
+estimate.
+
+\subsection{The operators on covers}
+\begin{proposition}\label{prop:path}
+If $(D_0,D)$ satisfies \eqref{eq:closed}, then $D$ can be joined by
+a path of real Cauchy--Riemann operators on the same smooth complex
+bundle to a Dolbeault operator on a balanced splitting plus a positive
+dual as in \eqref{eq:dual} with diagonal metric in the null lines.
+Every operator on this path is injective after pullback by every
+nonconstant holomorphic map from a smooth connected compact curve.
+\end{proposition}
+\begin{proof}
+At the initial endpoint the graph of a nonzero kernel section on
+a cover, mapped to $X$, would be a closed positive current with
+$M>0$. Away from the finitely many branch points this is just the
+graph equation on each sheet. At the branch points positivity
+continues by continuity.
+
+For nondegenerate $Q$ interpolate $B$ linearly to \eqref{eq:dual}
+with a diagonal metric in the null lines. For each positive path
+parameter \eqref{eq:semi} becomes strict. On a cover $f$, the
+pullback of \eqref{eq:density} for a kernel section includes the
+area factor $|f'|^2$. Stokes forces vanishing off ramification and
+hence everywhere. In the nilpotent case take a smooth splitting
+of the extension. Interpolate the diagonal perturbations to the
+two positive duals obtained above, keeping the upper terms fixed.
+At every positive parameter the same integration works first on the
+quotient, then on the subline. With both inequalities strict, scale
+all upper terms to zero, including the Dolbeault extension term.
+The argument is unchanged. The two positive line models now form
+the positive dual of a nondegenerate diagonal form on $L\oplus L$.
+Interpolate its metric to one diagonal in the null lines.
+At each point of this last segment define the perturbation by
+\eqref{eq:dual} for the fixed form and the interpolated positive
+metric. The strict inequality then holds on the whole rank-two
+bundle. The same Stokes argument works on every cover.
+\end{proof}
+
+The terminal pairing is invariant under reciprocal scalings of its
+two null lines. The unitary circle in this torus commutes with the
+terminal operator. There need be no such symmetry of the initial
+operator. For instance, on a sum of distinct acyclic complementary
+lines, add a small nonzero antilinear diagonal entry supported in a
+coordinate ball to the off-diagonal positive dual. Strictness persists.
+A complex bundle automorphism over the identity commuting with the
+operator commutes also with its complex-linear part. It is therefore
+holomorphic and diagonal with constant entries. The new entry makes
+one scalar real, and the two off-diagonal entries force the other to
+be the same scalar. There is no nontrivial connected compact group
+of such automorphisms.
+
+The degree assertion uses the bound $\deg L\le b$ on sublines.
+Semistability gives this bound, and acyclicity implies it by
+Riemann--Roch. Without the bound the product form and its positive
+dual give the boundary estimate on $L\oplus K_C L^{-1}$ for
+arbitrary $\deg L$. The estimate by itself cannot distinguish
+these degrees.

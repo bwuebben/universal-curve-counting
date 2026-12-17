@@ -1,0 +1,187 @@
+\section{Introduction}
+
+On a hyperbolic curve of genus three, the holomorphic normal
+degrees $2,2$ and $4,0$ can give the very same potential in the
+second variation of area. In Example~\ref{ex:three} it is
+$\tfrac{223}{64}$ times the identity in both cases. Both normal
+equations have positive sign and are injective on every cover.
+Where does the difference of the degrees appear?
+
+Write the area Hessian as a connection Laplacian plus a potential.
+If multiplication of a normal field by $i$ preserves the second
+variation, the connection preserves the complex structure as well.
+Then, for a positive potential, the integral of half the difference
+of its eigenvalues is at least $4\pi$ for degrees $4,0$. For degrees
+$2,2$ it can vanish. In the scalar example with unequal degrees
+the connection accounts for the entire $4\pi$.
+
+We recover the two lines as the null directions of a holomorphic
+symmetric form determined by the normal equation. Applying the
+curvature formula for a subline to both directions gives a sharp
+inequality even when they are not orthogonal. We then minimize
+the resulting expression within a path component of operators
+injective on all covers. The paths may pass through operators for
+which the two lines are no longer defined.
+
+\subsection{The normal equation}
+Let $C$ be a closed connected embedded $J$-holomorphic curve of genus
+$g\ge2$ in a compact symplectic six-manifold $(X,\omega)$, with $J$
+compatible with $\omega$. Use the metric $\omega(\cdot,J\cdot)$, let $j$
+be the complex structure of $C$, and write $I$ for the restriction of $J$
+to the orthogonal normal bundle $N$. The normal linearization of
+$\db_J$ has the form
+\[
+ D=\db_E+B:\Gamma(N)\longrightarrow\Omega^{0,1}(C,N).
+\]
+Here $\db_E$ is the complex-linear part of $D$, which defines the
+holomorphic plane bundle $E$, and $B$ is complex antilinear of order zero.
+We assume $c_1(TX)[C]=0$ and put $b=g-1$, so $\deg E=2b$.
+Our additional assumption of \emph{holomorphic adjunction} is
+\begin{equation}\label{eq:adj}
+                         \det E\simeq K_C
+\end{equation}
+as holomorphic line bundles. The Chern number gives only the degree.
+
+A cover means a nonconstant holomorphic map $f:\Sigma\to C$ from a
+closed connected smooth Riemann surface. Ramification is unrestricted.
+The pullback equation has Dolbeault part $\db_{f^*E}$, and its order-zero
+term includes pullback on the form slot. We call $D$ \emph{super-rigid}
+if $f^*D$ is injective for every such $f$, including the identity.
+An invertible $D$ has a sign $\epsilon(D)$ obtained by continuing the
+complex orientation in the real determinant line from $\db_E$ to $D$.
+On the base the real index is zero.
+
+With the full tensor metric on forms and real formal adjoints the
+second derivative of area on normal fields has operator
+\begin{equation}\label{eq:jac}
+                   P=2D^*D=\A^*\A+V .
+\end{equation}
+The first-order coefficients determine the real metric connection
+$\A$ uniquely. The symmetric endomorphism $V$ is therefore determined
+as well. For $[V,I]=0$ let $\lambda_1\le\lambda_2$ be its two complex
+eigenvalues, counted with multiplicity, and set
+\begin{equation}\label{eq:data}
+ \calL=2\pi b+\int_C\lambda_1\,dA,\qquad
+ \D=\tfrac12\int_C(\lambda_2-\lambda_1)\,dA .
+\end{equation}
+We use $dA$ throughout, often suppressing it. The equality
+$\|D(Iu)\|_{L^2}=\|Du\|_{L^2}$ for every smooth $u$ is equivalent by
+real polarization to $[P,I]=0$. It implies $[V,I]=0$.
+
+\begin{theorem}\label{thm:main}
+Assume \eqref{eq:adj}, $[P,I]=0$ and $\calL>0$. Then $E$ splits
+holomorphically as $L\oplus M$ with $L\otimes M\simeq K_C$. The
+operator $D$ is super-rigid. Writing $\deg L=b+a$, $\deg M=b-a$, one has
+\begin{equation}\label{eq:main}
+        \D\ \ge\ \pi|\deg L-\deg M|=2\pi|a|,
+        \qquad \epsilon(D)=(-1)^a .
+\end{equation}
+Every prescribed pair of holomorphic lines with canonical product
+occurs with equality on a compact compatible target. The potential can
+be chosen positive definite.
+\end{theorem}
+
+Thus $\D<2\pi$ forces equal degrees, which we call \emph{balance}.
+For positive sign the sufficient bound is $\D<4\pi$. Neither strict
+inequality can be replaced by a weak one. No assumption on holomorphic
+sections of either line is required. At $\calL=0$ even the existence
+of the nondegenerate pairing used to obtain the lines can fail.
+
+\subsection{What the connection contributes}
+To measure the failure of $\A$ to preserve $I$, let $e_1,e_2$ be a
+local orthonormal tangent frame and put
+\[
+        \J=\tfrac18\int_C\sum_{j=1}^2
+                  \| \A_{e_j} I\|_{\op}^2\,dA .
+\]
+Here the connection acts on endomorphisms. The integrand is independent
+of the frame, as will follow from the rank-two calculation below.
+
+\begin{theorem}\label{thm:skew}
+Assume \eqref{eq:adj}, $[V,I]=0$ and $\calL>0$. The bundle $E$ again
+splits into holomorphic lines of degrees $b\pm a$, and
+\begin{equation}\label{eq:bound}
+      2\pi|a|\le \D+2\sqrt{\J(\calL+\D+\J)} .
+\end{equation}
+For every such pair, every $\ell>0$ and every $0\le s\le 2\pi|a|$,
+equality is attainable with $\calL=\ell$ and $\D=s$ on a compact
+target, for any prescribed compatible metric on $C$. If $V$ is scalar, the two lines are orthogonal and parallel
+for the unitary part of $\A$.
+\end{theorem}
+
+In particular, at scalar potential the least possible $\J$ is
+\[
+              \tfrac12\big(\sqrt{\calL^2+4\pi^2a^2}-\calL\big).
+\]
+For unequal degrees this is positive at fixed $\calL$ and tends to
+zero as $\calL$ tends to infinity. A small defect of the connection
+therefore has different consequences at different sizes of the potential.
+
+\subsection{A minimum on a component}
+Fix the curve, its metric and the Hermitian rank-two bundle $N$. Allow
+all real Cauchy--Riemann operators with the given symbol in the smooth
+topology, including variations of $\db_E$. Let $\mathcal C$ be a path
+component of the super-rigid operators. Consider its subsets
+\[
+ \begin{aligned}
+ Y&=\{D\in\mathcal C:\ \det E\simeq K_C,\ [P,I]=0\},\\
+ Z&=\{D\in\mathcal C:\ \det E\simeq K_C,\ [V,I]=0,\ V\ge0\}.
+ \end{aligned}
+\]
+Here $P$ is defined by the square in \eqref{eq:jac}. Paths in
+$\mathcal C$ need preserve neither the determinant nor the symmetry.
+
+\begin{theorem}\label{thm:min}
+Every operator with holomorphic adjunction and a nonnegative
+complex-linear potential is super-rigid. The sets $Y$ and $Z$ are
+simultaneously empty or nonempty. If nonempty, there is a nonnegative
+integer $\nu(\mathcal C)$, defined by double covers in
+Section~\ref{sec:min}, such that
+\begin{equation}\label{eq:min}
+ \min_Y\D
+   =\min_Z\bigl(\D+2\sqrt{\J(\calL+\D+\J)}\bigr)
+   =2\pi\sqrt{\nu(\mathcal C)} .
+\end{equation}
+Both minima are attained at a common operator with $V>0$. In contrast,
+$\min_Z\D=0$ in every such component. At every
+member of either set the splitting has $a^2=\nu(\mathcal C)$.
+\end{theorem}
+
+The existence hypothesis matters. The theorem supplies a numerical
+test for balance within the indicated components. It gives no
+classification of the components having a prescribed number. In
+particular it does not assert that the space of minimizers is connected.
+
+\subsection{Background and method}
+In the study of multiple covers in symplectic six-manifolds, one
+encounters both the contribution of a neighbourhood of a curve and
+the deformation theory of its normal equation. Ionel and Parker
+\cite{ip} study local clusters in their proof of the Gopakumar--Vafa
+formula. Wendl \cite{wen} proves generic super-rigidity results.
+The work of Bai and Swaminathan \cite{bs} on bifurcations and of
+Doan and Walpuski \cite{dw} on chambered invariants concerns the
+behaviour of counts under deformations. Here we start with a specified
+operator and ask which normal degrees are compatible with its area
+Hessian. The degree estimates require no virtual curve count.
+
+The classical second variation formula \cite{sim} gives a curvature
+description of $V$. We first compare it with the normal equation,
+including at branch points. Completing the square then separates the
+symmetric and skew parts of $B$. Commutation of the potential with $I$
+makes the symmetric part dual to a holomorphic quadratic form. The
+lower integral in \eqref{eq:data} excludes both deficient ranks. Applying
+the curvature formula to a null line gives an identity in which its
+second fundamental form and the failure of orthogonality of the lines
+occur with the same sign.
+
+The component argument uses the family of double covers studied in
+\cite{double}. We give a proof on an ordinary product of curves.
+The key is to keep a continuous family of operators when the two
+branch points coincide. A Pontryagin number of its cokernel determines
+the square of the degree difference up to a fixed factor. Finally we
+give a second description of the optimal bound by the spectral flow
+of a circle operator associated to an ordering of the two lines.
+Corollary~\ref{cor:tori} realizes independent homology classes by
+families minimizing the connection defect at fixed scalar potential.
+For the split model, Corollary~\ref{cor:residue} expresses the
+normalized degree-two residue in terms of \eqref{eq:min}.

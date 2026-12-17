@@ -1,0 +1,233 @@
+\section{The minimum within a path component}\label{sec:min}
+
+Two difficulties arise in passing from Theorem~\ref{thm:main} to
+Theorem~\ref{thm:min}. A member of $Y$ need not have $\calL>0$,
+and the null lines available at two members of $Y$ may be lost
+on a path between them. We deal with these issues separately.
+
+\subsection{Replacing the lower integral by injectivity}
+
+\begin{lemma}\label{lem:Y}
+At every $D\in Y$ the symmetric form $Q$ is nondegenerate.
+\end{lemma}
+\begin{proof}
+Recall that a positive-degree line on a closed curve acquires a
+nonzero section on a cover. Take a nonzero section of a sufficiently
+high power by Riemann--Roch, form the finite cover of its roots, and
+normalize a horizontal component. Its tautological root is the
+required section. In generic rank one the saturated kernel of $Q$
+has degree at least $b$, as before. A section on a cover of this
+kernel solves the full equation because $K=0$.
+
+If $Q=0$, we have the Dolbeault equation. We produce a positive-degree
+subline after a finite pullback. On the bundle $\pi:\PP(E)\to C$
+of lines put $\xi=c_1(\OO(1))$. Choose a line $A$ of degree $4b+1$.
+Then $\chi(\Sym^3 E^\vee\otimes A)=4$, since the rank is four
+and $\deg\Sym^3 E^\vee=-12b$. A nonzero section defines a divisor
+of class $3\xi+\pi^*c_1(A)$. As $\int\xi^2=-2b$, the tautological
+subline has degree
+\[
+       \int_{\PP(E)}(-\xi)(3\xi+\pi^*c_1(A))=2b-1>0
+\]
+on this divisor. It has negative degree on vertical components.
+The normalization of some horizontal component therefore carries
+a positive-degree subline of the pullback of $E$. The preceding
+root construction contradicts super-rigidity. The remaining case
+is nondegenerate by \eqref{eq:adj}.
+\end{proof}
+
+Thus every member of $Y$ has two null lines, and the degree estimate
+\eqref{eq:identity} holds without the lower integral. Scaling the
+symmetric term upward makes $V$ positive by compactness, preserving
+injectivity by Lemma~\ref{lem:stokes}. Together with
+Proposition~\ref{prop:nonneg} this proves the assertion about
+nonemptiness.
+
+\subsection{A compact parameter surface}
+We recall the coefficient construction of \cite{double} in a form
+which needs only one implication about solutions on a singular cover.
+Let $n=2^{2g}$ and let $\tau:\widehat C\to C$ be the connected
+unramified cover corresponding to the kernel of
+$\pi_1(C)\to H_1(C;\ZZ/2)$. Its degree is $n$. On
+$C\times W$, where $W=\widehat C\times\widehat C$, let
+$\Gamma_i$ be the graph of $\tau$ on the $i$th factor and put
+$\Gamma=\Gamma_1+\Gamma_2$. The integral class of $\Gamma$ is even.
+Indeed the degree on $C$ is two, each pure parameter term has
+coefficient $n$, and $\tau^*H^1(C;\ZZ)$ consists of even classes
+by evaluation on loops. These are all the K\"unneth terms.
+
+Fix a smooth complex line $R$ with $R^2\simeq\OO(\Gamma)$. There is
+a relative Dolbeault operator on it inducing the given one on the
+square, obtained by correcting any such operator by half the
+discrepancy. Write $\sigma$ for the divisor section in this square.
+For $w\in W$ use the equation on $C$ with coefficients in
+$E\otimes R_w^{-1}$,
+\begin{equation}\label{eq:coef}
+           L_w v=\db_{E\otimes R_w^{-1}}v+
+                       (\bar\sigma/|\sigma|)Bv .
+\end{equation}
+In a root frame $B$ acts on the column of coefficients. Changing
+that frame by a function $c$ replaces $v$ by $cv$ and multiplies
+the phase by $c/\bar c$, exactly compensating antilinearity.
+Values of the phase at the divisor are immaterial.
+
+\begin{lemma}\label{lem:coef}
+For $D\in\mathcal C$ the cokernels of \eqref{eq:coef} form a
+continuous real rank-four bundle $\mathcal F$ over $W$, also in
+families along paths in $\mathcal C$.
+\end{lemma}
+\begin{proof}
+Use $W^{1,p}\to L^p$ for $2<p<\infty$. In local smooth
+trivializations the phase is bounded and continuous into $L^p$ by
+dominated convergence, also when the two points coincide. Compact
+embedding into continuous sections makes the order-zero term compact
+and gives continuity in operator norm. The complex Dolbeault index
+is $2b-2-2b=-2$, hence the real index is $-4$.
+
+Suppose a kernel vector exists. On the double cover $e^2=\sigma$
+multiply its pullback by $e$, viewed as the tautological root.
+Off the divisor the result solves the pulled-back normal equation
+because $\bar e/e=\bar\sigma/|\sigma|$. It is bounded. On the
+normalization it extends as a weak solution across each exceptional
+point, since integration by parts on punctured disks has a boundary
+term bounded by a constant times their radii. Elliptic regularity
+gives a smooth solution. At a collision the normalization is an
+unramified double, possibly disconnected. A nonzero coefficient
+would give a nonzero solution on some component in all cases.
+This proves injectivity. Locally supplement the range by four
+vectors so that the augmented operator is invertible. Invertibility
+persists nearby and identifies the supplement with the varying
+cokernel. This gives the asserted bundle.
+\end{proof}
+
+\subsection{Orientation and evaluation}
+Use the determinant orientation of the coefficient operator continued
+from its Dolbeault part, multiplied by $\epsilon(D)$ from the base.
+We call this the full orientation. For an auxiliary bundle metric
+let $\Lambda^-\mathcal F^*$ denote anti-self-dual two-forms with this
+orientation. Set
+\begin{equation}\label{eq:nu}
+   \nu(\mathcal C)=\frac{1}{2n^2}
+                \int_W p_1(\Lambda^-\mathcal F^*).
+\end{equation}
+The classes are ordinary characteristic classes on the complex-oriented
+surface $W$, with rational coefficients after normalization. The number
+is constant on a path by Lemma~\ref{lem:coef} and independence of the
+metric. We fix the choice of $R$ once. The following computation shows
+independence of this choice on the components at issue.
+
+\begin{proposition}\label{prop:nu}
+At an operator of $Y$ with null lines of degrees $b\pm a$, one has
+$\nu(\mathcal C)=a^2$.
+\end{proposition}
+\begin{proof}
+Pass to an orthogonal metric by the path of Section~\ref{sec:degree}
+and Remark~\ref{rem:transfer}. The complex structure $J'=(i,-i)$
+commutes with both the base and the coefficient operator, including
+during contraction of $B$ to zero. On the second summand the complex
+Dolbeault indices are $-a$ and $-a-1$, respectively. Conjugating
+therefore gives total sign $(-1)^{-2a-1}=-1$. The full orientation
+is opposite to the complex orientation of $(\mathcal F,J')$.
+Consequently its anti-self-dual forms are the self-dual
+forms for the complex orientation, the sum of a real trivial line and the underlying real plane
+of the complex determinant dual. We obtain
+\[
+             p_1(\Lambda^-\mathcal F^*)=c_1(\mathcal F,J')^2 .
+\]
+
+For the index calculation at zero perturbation, deform the two
+holomorphic lines to $T(ax),T(-ax)$, where $\deg T=b$ and $x\in C$
+is fixed. Only their individual degrees matter along this deformation.
+The complex cokernel class at the original injective operator equals
+minus the sum of the first Dolbeault index and the conjugate of the
+second, by homotopy of the family index \cite{as}. Each addition of
+$x$ increases a Dolbeault index by the evaluation line with first
+Chern class $-m_x$, where $m_x=c_1(R|_{\{x\}\times W})$. This follows
+from the exact sequence for adding a point, or by twisting all the
+lines by a common large divisor and subtracting the restriction
+bundles. The common index cancels in the first Chern class. Thus
+\[
+        c_1(\mathcal F,J')=2a m_x=an(u_1+u_2)
+\]
+for the point classes $u_i$ of the two factors of $W$. Squaring
+and integrating gives $2n^2a^2$, as claimed.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:min}]
+By Lemma~\ref{lem:Y} and Proposition~\ref{prop:nu}, the absolute
+degree difference on $Y$ is fixed. Proposition~\ref{prop:nonneg}
+transports it from each member of $Z$ to $Y$. Thus
+\eqref{eq:identity} and \eqref{eq:inter} give both lower bounds.
+
+Start at any member of $Y$. Vary the metric to the orthogonal one
+in \eqref{eq:curv}, keeping the holomorphic form fixed up to a
+nonzero constant. In the null splitting the form is a constant
+multiple of the symmetric product by compactness. One can therefore
+choose its final scale to realize \eqref{eq:mk} with $s=p$ and
+$\ell$ arbitrarily large, adjusting a constant phase if necessary.
+Use Lemma~\ref{lem:stokes} and Remark~\ref{rem:transfer} throughout.
+This attains both bounds in the original component. Finally, for the
+same large $\ell$, vary $s$ continuously from $p$ to zero in
+\eqref{eq:mk}. By \eqref{eq:lambda} the potential stays positive,
+so Proposition~\ref{prop:nonneg} keeps the path in $Z$. At its
+endpoint $\D=0$.
+\end{proof}
+
+\subsection{Families attaining the minimum at scalar potential}
+Fix an isometric identification of the determinant with $K_C$ and
+require the induced Dolbeault operator to be the canonical one.
+Use a square root $\theta$ of $K_C$ with its induced metric and a
+line $T$ of degree $a\ge0$, taking the trivial Hermitian line
+for $a=0$. Write $X(a)$ for the unrestricted
+super-rigid component of the model of Section~\ref{sec:examples}
+with $k=0$, $m>0$ on
+$\theta T\oplus\theta T^{-1}$, and $X_0(a)$ for its determinant-fixed
+component, as in \cite{double}. Use a determinant-preserving unitary
+identification with the marked bundle.
+
+\begin{corollary}\label{cor:tori}
+Fix a constant $h>0$ and impose $V=(\kappa/2+h)\id$ in $X_0(a)$.
+Writing $\ell=A_C h$ and $p=2\pi a$, the minimum of $\J$ is
+\[
+                     j_a=\tfrac12(\sqrt{\ell^2+p^2}-\ell).
+\]
+For $1\le d\le g$, if $a>0$ or $d$ is even, maps from $d$-tori
+to the minimizing locus represent at least
+$\binom{2g}{d}-\binom{2g}{d-2}$ independent classes in
+$H_d(X(a);\QQ)$, with the second term zero for $d=1$.
+\end{corollary}
+\begin{proof}
+Here $\calL=\ell$ by Gauss--Bonnet. Theorem~\ref{thm:skew} gives
+parallel orthogonal null lines for the Chern connection. In the
+adapted frames of Section~\ref{sec:examples} let $c,k$ be the
+off-diagonal entries of $S,K$. Since
+$\Tr_{\CC}(I\Lambda F)=-\kappa$, equation~\eqref{eq:qr} gives
+$|c|^2-|k|^2=h$. Thus for $0\le t\le1$,
+\[
+       (Sv,(S+tK)v)_{\RR}\ge |c|(|c|-|k|)|v|^2 .
+\]
+The Stokes identity of Lemma~\ref{lem:stokes} applied to the symmetric
+part excludes kernels on every cover throughout contraction of the
+skew part. This joins the given operator to $Y$ in $X_0(a)$ even
+where the scalar potential changes sign. Proposition~\ref{prop:nu}
+fixes the absolute half-difference of the degrees at $a$.
+Equation~\eqref{eq:bound} with $\D=0$ gives $\J\ge j_a$.
+
+Take the independent tori of \cite[Theorem~1.1]{double}, obtained by
+twisting the ordered lines reciprocally by flat unitary lines $U$
+in isotropic integral directions. Choose the metric of $T$ with
+$i\Lambda F_T=p/A_C$. On $\theta TU\oplus\theta T^{-1}U^{-1}$ the
+curvatures are then \eqref{eq:curv} throughout. Use a single unitary
+identification over each torus as in \cite[Lemma~4.1]{double},
+transporting the entire connection, including the derivative of the
+identification. This conjugates the potential and preserves $\J$.
+
+First scale the positive symmetric coefficient at $k=0$ to
+$m=\sqrt{(\ell+p)/A_C}$. Follow \eqref{eq:mk} from $s=p$ to $s=0$.
+The initial scaling is super-rigid by Stokes, and $m^2-k^2>0$ on
+the remaining path gives the same strict pairing as above. The
+homotopy preserves the determinant. At the endpoint
+\eqref{eq:lambda} gives the prescribed scalar and $\J=j_a$.
+The images of the fundamental classes in the unrestricted component
+are unchanged. All spaces here precede division by gauge transformations.
+\end{proof}

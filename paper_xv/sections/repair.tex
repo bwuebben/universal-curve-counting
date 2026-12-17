@@ -1,0 +1,163 @@
+\section{From a covered kernel to an embedded curve}\label{sec:repair}
+
+We now allow smooth compatible perturbations without imposing
+\eqref{eq:sym}. We first work at one fixed structure. No constant
+in the local construction below has to be uniform over covers.
+
+\begin{proposition}\label{prop:repair}
+Let $C$ be an embedded closed connected $J$-holomorphic curve in
+a symplectic six-manifold with compatible $J$. Suppose the normal
+equation has a nonzero kernel on a cover of degree $k$. In any
+prescribed tube and for any $\epsilon>0$ there is a compatible
+$J'$ with $\|J'-J\|_{C^1}<\epsilon$, equal to $J$ near $C$ and
+outside the tube, admitting a closed connected embedded $J'$-curve
+in the tube disjoint from $C$ of degree at most $k$ under retraction.
+If $c_1(TX)[C]=0$ the new curve may be taken regular.
+\end{proposition}
+
+\begin{proof}
+\emph{Reduction to finitely many exceptional values.}
+Write $(f,u)$ for the cover and kernel field in the normal bundle.
+Over regular values identify sheets with identical solution germs.
+Unique continuation makes these classes a finite covering there.
+Fill its punctures by the power maps for the monodromy cycles.
+The descended field is bounded and satisfies the pulled-back
+equation weakly across the added points by integration on punctured
+disks. It extends smoothly by elliptic regularity. Use this
+connected cover of degree at most $k$ henceforth.
+
+A nonzero solution of the local linear real Cauchy--Riemann
+equation has isolated zeros. Indeed on that solution the lower
+order term can be written as a bounded complex matrix times the
+solution, using the orthogonal projection onto its span away
+from the zeros and setting the matrix zero at the zeros.
+The Cauchy integral on a sufficiently small rescaled disk yields
+an invertible $W^{1,p}$ frame for this matrix equation, $p>2$,
+by contraction about the identity. In this frame the solution
+is holomorphic. Apply this also to differences on the normalization
+of the closure of the off-diagonal fibre product over regular values.
+No difference is identically zero on a component after the
+identifications. Thus branch values, zeros and coincidences of
+distinct sheets lie over a finite set.
+
+\emph{Local separation.}
+Use tubular coordinates with the complex normal splitting on $C$.
+Pull $J$ back by fibre dilation $n\mapsto s n$. On bounded sets
+$J^{(s)}$ converges smoothly as $s\downarrow0$ to the homogeneous
+structure of the normal equation. In blocks the lower left entry
+is $J_{21}(x,sn)/s$, which extends smoothly since $J_{21}(x,0)=0$.
+The upper right entry is multiplied by $s$, and the diagonal
+entries limit to $j,I$. Differentiating the graph equation at
+zero identifies the limiting lower left entry with the normal
+linearization. Thus $(f,u)$ is holomorphic for this limit.
+
+Choose disjoint base disks around the exceptional values. On
+slightly larger disks each component of the preimage is a disk
+with map $z\mapsto z^j$ in suitable coordinates. Fix nested
+smaller disks with collars of positive width. We first perturb
+the limiting solutions by at most $\delta$ in a fixed high
+interior norm so that the graphs over the inner disks are
+embedded and avoid the zero section.
+
+For this assertion, on each preimage disk add solutions of the
+linear normal equation with affine holomorphic inputs $a+bz$,
+$a,b\in\CC^2$. Rescale the disks to unit size. The lower order
+coefficients become small in every fixed smooth norm. Solving
+by the Cauchy inverse and a Neumann series, followed by interior
+estimates, gives a real linear family differing in $C^1$ on a
+smaller disk from its inputs by $o(1)(|a|+|b|)$ as the disks
+shrink. Hence values and first holomorphic derivatives at zero can
+be varied freely. At points $z,\zeta z$ with $z\ne0$,
+$\zeta^j=1$, $\zeta\ne1$, the difference divided by $(1-\zeta)z$
+is submersive in $b$, by the derivative estimate along the segment.
+For two different disks vary independent constants. Vanishing or
+equality of two values therefore imposes four real conditions
+over a two-real-dimensional domain or fibre product. The projections
+of these incidence manifolds to parameter space have measure zero,
+using a countable exhaustion off the centres. At the centres require
+distinct nonzero values and a nonzero vertical derivative where
+$j>1$. These are finitely many further proper conditions.
+Such parameters exist arbitrarily close to zero. On the outer
+collars the original sheets were already separated from each other
+and from zero.
+
+\emph{Exact disks for positive dilation.}
+Fix this choice. On slightly smaller disks solve the actual
+$J^{(s)}$ equation with an $O_\delta(s)$ change in high interior
+norms. In a complex frame along the limiting disk the linearization
+is $\db$ plus a real order-zero term. On sufficiently small
+rescaled disks the term is small because the original maps were
+smooth at the centres, and the added solutions can be taken
+arbitrarily small after fixing the disks. There is a bounded right
+inverse $L^p\to W^{1,p}$ without boundary conditions by the same
+Cauchy construction. Restrict to its image in the implicit function
+theorem and apply interior elliptic estimates. This permits the
+projection of the map to change by $O_\delta(s)$. Embeddedness
+and separation persist on the inner closed disks for small $s$.
+
+Interpolate to the original maps on annuli in the fixed rescaled
+coordinates. The maps change by $O(\delta)+O_\delta(s)$ in $C^2$
+there. On the annuli and exterior they are locally graphs over
+the actual base after reparametrization, since the projection was
+unramified. The fixed nested collars ensure that, for small $s$
+after choosing $\delta$, every point over the support of the
+interpolation belongs to a fixed compact regular region. On this
+region all original separations have a positive lower bound
+independent of $\delta$. Inner images away from the collars
+cannot meet the exterior by the bound on projection displacement.
+This gives a closed embedded surface avoiding $C$, homotopic in
+the tube to the scaled original map.
+
+\emph{Correcting the tangent planes.}
+On the inner disks the tangent planes are already invariant.
+Elsewhere return to actual coordinates and write a sheet as
+$n=s u_s(x)$. Its defect in the quotient by the tangent graph is
+\[
+     J_{21}+J_{22}\,dn-dn(J_{11}+J_{12}\,dn).
+\]
+This expression is exactly $s$ times its rescaled counterpart.
+The limiting graph was holomorphic and the rescaled structure
+changes by $O(s)$. The $C^1$ norm of the defect on the regular
+region is therefore
+\begin{equation}\label{eq:defect}
+                       O(s\delta)+O_\delta(s^2).
+\end{equation}
+The constant in the first term uses only the fixed regular region.
+
+The tangent planes $P$ are symplectic for small $s$. Along the
+surface take the block diagonal part of the metric for
+$P\oplus P^\omega$ and form its compatible polar structure $J'$.
+Explicitly, if the new metric is $g'$ and $g'(A\cdot,\cdot)=\omega$,
+take $J'=A(-A^2)^{-1/2}$. It preserves $P$ and equals $J$ where
+$P$ was invariant. The removed block is measured by
+$\omega(P^\omega,JP)$, hence by the graph defect in uniformly
+bounded frames with one derivative. Smooth dependence gives
+\eqref{eq:defect} for $J'-J$ along the surface. The infinitesimal
+symplectic field $H=\tfrac12\log(-J'J)$ has the same bound.
+Indeed the product is symplectic near the identity and conjugation
+by $J$ takes it to its inverse, so $e^HJe^{-H}=J'$.
+
+Extend $H$ using symplectic transport and cutoffs in fibre disks
+of radius $\epsilon_0 s$ about the graphs. The constant $\epsilon_0$
+can be fixed independently of $\delta,s$ on the regular region.
+The field is zero on an inner collar, and a partition of unity in
+the regular region combines the local extensions. As $dn=O(s)$,
+one derivative costs at most a factor $O(1/s)$ from the cutoffs.
+The support misses $C$. Exponentiating gives a compatible change
+of $C^1$ size $O(\delta)+O_\delta(s)$. First choose $\delta$ and
+then $s$. If there were no exceptional values, the same construction
+uses only the exterior estimate. The invariant surface acquires
+its induced complex structure.
+
+\emph{Regularity.}
+The normal operator of the new embedding has real index zero when
+$c_1(TX)[C]=0$ by Riemann--Roch and its degree under retraction.
+If its kernel is nonzero, take kernel and adjoint kernel elements
+nonzero on a common disk by unique continuation. A smooth real
+order-zero change there pairs them nontrivially. Use
+Lemma~\ref{lem:jet} on the new surface away from $C$.
+After eliminating the invertible complement, the resulting matrix
+from kernel to cokernel has derivative of positive rank at zero.
+An arbitrarily small change therefore decreases the kernel dimension.
+Iterate finitely often within the remaining budget.
+\end{proof}

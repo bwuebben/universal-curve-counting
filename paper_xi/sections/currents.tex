@@ -1,0 +1,249 @@
+\section{Closed positive currents and holomorphic moments}\label{sec:currents}
+
+We give a converse for \eqref{eq:closed} which allows a singular form.
+In this section only, we also allow $E$ to be an acyclic line with
+$E^2\simeq K_C$. Put $n=\dim_\CC X$.
+
+\begin{proposition}\label{prop:semi}
+If \eqref{eq:closed} holds, some nonzero holomorphic
+$Q\in H^0(C,K_C\otimes\Sym^2 E^\vee)$ satisfies
+\begin{equation}\label{eq:semi}
+                     \Rea Q(v,Bv)\ge0
+\end{equation}
+at every vector of $E$.
+\end{proposition}
+
+The proof is by contraposition. First we construct a positive current
+for $J_1$ annihilating the closed holomorphic two-forms. We then
+complete it to a closed current by a compactly supported correction
+of bidimension $(1,1)$ for $J_0$. The correction may have either sign.
+A family of compact analytic curves supplies the required positivity.
+There are two separate finiteness issues. The holomorphic two-forms
+on the total space impose only finitely many conditions, but a
+solution of the correction equation must also have compact support.
+We arrange finite Fourier expansions in the circle acting by scalar
+multiplication to control the horizontal equations on $C$.
+The resulting pairing need only be nonzero. Its radical is the
+reason that the two nonsplit examples in the introduction differ.
+
+\subsection{Holomorphic forms}
+In rank two a nonzero section of $\Sym^j E^\vee\otimes A$, for a
+line $A$ on $C$, requires $\deg A\ge jb$ by intersecting the divisor
+class $j\xi+\deg(A)F$ with the nef class $\nu$ of
+Section~\ref{sec:boundary}. In particular the vertical restriction
+of any holomorphic two-form on $X$ vanishes. Its fibre Taylor
+coefficients would have $A=\det E^\vee$. With the vertical
+restriction zero, the form is a horizontal one-form times a
+vertical covector. In fibre degree $j$ its coefficients are in
+\[
+                  H^0(K_C\otimes E^\vee\otimes\Sym^j E^\vee).
+\]
+For $j=0$ this is $H^0(E)=0$. For $j\ge1$ the coefficient bundle
+decomposes by symmetrization and exterior product into
+$K_C\otimes\Sym^{j+1}E^\vee$ and $\Sym^{j-1}E^\vee$.
+Only $j=1$ survives. The Taylor series determines the form
+everywhere by holomorphicity on the fibres. For a line the same
+conclusion follows from $H^0(K_C E^{-1-j})$.
+
+The symmetric coefficients give precisely the forms $\alpha_Q$ in
+Section~\ref{sec:boundary}. In rank two the skew coefficient gives
+one further form, locally in determinant frames
+\[
+                  \beta=dz\wedge(v_1\,dv_2-v_2\,dv_1).
+\]
+This expression is global since derivatives of transition matrices
+contribute only horizontal differentials. Its derivative is nowhere
+zero. Thus the closed holomorphic two-forms are exactly the $\alpha_Q$.
+
+\subsection{Displaced positive mass}
+Consider the real dual of the space of $Q$ in
+Proposition~\ref{prop:semi}. If no nonzero $Q$ satisfies
+\eqref{eq:semi}, the convex hull of the evaluations
+$Q\mapsto\Rea Q(v,Bv)/\omega$ at unit vectors contains zero in its
+interior by separation. The statement remains true for finitely many
+evaluations by writing the vertices of a small cross-polytope as
+convex combinations. If the dual has dimension zero take one evaluation.
+
+At each such vector take a local field of $J_1$ graph planes with
+horizontal area one. One can prescribe zero complex slope in a fixed
+local holomorphic frame. Their values on $\Rea\alpha_Q$ are the
+specified evaluations by \eqref{eq:density}. Integrate their
+bivectors against smooth probability densities close to the point
+masses, supported off the zero section. We may take densities with
+finitely many Fourier weights for the scalar circle action in the
+fibres. Indeed smooth the scalar density relative to an invariant
+volume by nonnegative Fej\'er kernels on the circle. The whole circle
+over the base chart stays in the chart. Use the graph field at the
+new point after this averaging. The bivectors themselves are polynomial
+in the real fibre coordinates, so the resulting currents also have
+finitely many weights. The interior condition persists under sufficiently
+small changes of the finite list. A convex combination therefore gives
+a smooth compactly supported $J_1$-positive current $T_1$ with
+$M(T_1)>0$ annihilating every $\Rea\alpha_Q$. Using $iQ$ gives
+$T_1(\alpha_Q)=0$.
+
+\subsection{A compactly supported equation}
+We include a support argument since approximation of a closed current
+would not yield \eqref{eq:closed}.
+
+\begin{lemma}\label{lem:dbar}
+Let $S$ be a compactly supported smooth $(n-2,n)$-form on $X$ with
+finitely many scalar circle weights. If
+$\int_X\gamma\wedge S=0$ for all holomorphic two-forms $\gamma$,
+then $S=\db V$ for a compactly supported smooth $(n-2,n-1)$-form $V$.
+\end{lemma}
+\begin{proof}
+First consider a smooth compactly supported $(0,n)$-form with values
+in $\pi^*G$, for a vector bundle $G$ on $C$, with finite weights.
+Assume vanishing against holomorphic top forms valued in $\pi^*G^\vee$.
+We show that it has a compactly supported primitive for $\db$.
+Let $r=n-1$ and take fibre moments against monomials of degree $j$
+in $w$ times $dw_1\wedge\cdots\wedge dw_r$. They give $(0,1)$-forms
+on $C$ with values in $G\otimes\det E\otimes\Sym^j E$.
+This transition rule also follows by pairing with the degree-$j$
+top-form tests, whose coefficient bundle is
+$K_C\otimes G^\vee\otimes\det E^\vee\otimes\Sym^j E^\vee$.
+Only finitely many moments occur since the homogeneous tests have
+weights $r+j$. Serre duality on $C$ solves the $\db$ equations
+for those moments.
+
+The primitives lift to compact smooth $(0,r)$-forms using a
+partition of unity on the base. In coordinates, normalized
+holomorphic derivatives
+$(-1)^{|\gamma|}\partial_w^\gamma\rho/\gamma!$ of a product of
+radial bumps of integral one have moments $\delta_{\gamma\mu}$
+against $w^\mu$, by integration by parts. Use the corresponding
+fixed volume factor for complex differentials. Fibre integration
+of the test times the lifted form commutes with $\db$ up to the
+fixed wedge sign, which we absorb in the lift. Subtract the derivative
+of the lift. The remaining fibre moments all vanish.
+
+Localize on the base again. Keeping the $d\bar z$ factor in the
+primitive leaves only a vertical equation. In one fibre variable
+use the Cauchy transform. It has compact support because its Laurent
+series outside a supporting disk vanishes. In two variables write
+$f$ for the scalar coefficient supported in a polydisk of radius
+$R$ and set
+\[
+        m_k(w_2)=\int_{\CC} w_1^k f(w_1,w_2)\,dA(w_1).
+\]
+Every $m_k$ has vanishing moments in $w_2$. Its Cauchy primitive
+$h_k$ is supported in $|w_2|\le R$ and has each fixed $C^a$ norm
+bounded by $C_a R^k$, including derivatives in the base parameters.
+This follows by moving derivatives onto the input of convolution
+with the locally integrable Cauchy kernel. Take a radial bump $\rho$
+of integral one in a fixed annulus of inner radius $A>R$.
+Then $\chi_k=w_1^{-k}\rho$ has moments $\delta_{kj}$ and norms
+bounded by $C'_a(1+k)^a A^{-k}$. Thus
+$h=\sum_{k\ge0}\chi_k h_k$ converges smoothly with compact support,
+and $f-\partial_{\bar w_2}h$ has all $w_1$ moments zero for each
+$w_2$. Write it as $\partial_{\bar w_1}u$ by the one-variable
+solution. The vertical primitive is $u\,d\bar w_2-h\,d\bar w_1$.
+In particular all mixed derivatives converge in the construction
+of $h$, by summability of $(1+k)^a(R/A)^k$ for every fixed $a$.
+The last Cauchy transform vanishes outside a disk containing both
+the original support and the annulus in $w_1$, and preserves the
+bound on the support in $w_2$. The base cutoffs have support in
+relatively compact frame charts. Extension by zero and summation
+therefore give a compactly supported primitive on $X$. Projecting the primitive
+to the original finite set of weights preserves compact support.
+
+For $n=2$ this proves the lemma with $G=\OO_C$. For $n=3$ use
+\[
+ 0\longrightarrow\pi^*K_C\longrightarrow\Omega_X^1
+               \longrightarrow\pi^*E^\vee\longrightarrow0 .
+\]
+Project $S$ to the quotient. Its dual holomorphic tests inject into
+the holomorphic two-forms, by the canonical identification
+$K_X\otimes TX=\Omega_X^2$. The preceding result solves the quotient
+equation. Lift by an invariant smooth splitting and subtract the
+derivative. The remaining horizontal equation has $G=K_C$ and
+finite weights. All its dual tests vanish since
+$H^0(\det E^\vee\otimes\Sym^j E^\vee)=0$ for every $j$.
+The same result solves this last equation.
+\end{proof}
+
+In rank two choose a compact smooth real three-current $U$ with
+$U(d\beta)=T_1(\beta)$. This is possible on a coordinate ball since
+the volume form $d\beta$ takes real-linearly independent values on
+real three-vectors. Keep only the two weights of absolute value two.
+In rank one set $U=0$. Now $T'=T_1-\partial U$ annihilates all
+holomorphic two-forms. A smooth two-current acts by integration of
+the test form wedged with a smooth form of degree $2n-2$.
+The $(n-2,n)$ part $S$ of this representative of $T'$ satisfies
+Lemma~\ref{lem:dbar}. With the primitive there, let $W$ be the sum
+of $\partial U$ and the current represented by $d(V+\bar V)$.
+It is real, closed and compactly supported. Its components testing
+$(2,0)$ and $(0,2)$ agree pointwise with those of $T_1$. Hence
+$W-T_1$ is smooth of bidimension $(1,1)$ for $J_0$.
+
+\subsection{Positive domination}
+
+\begin{lemma}\label{lem:domination}
+For any compact $K\subset X$ there is a compactly supported closed
+positive current of bidimension $(1,1)$ for $J_0$ dominating a smooth
+strictly positive density on a neighbourhood of $K$.
+\end{lemma}
+\begin{proof}
+In rank one work on $X$ itself. In rank two first work on the
+blowup $\widehat X=\Tot(\OO_{\PP E}(-1))$ of the zero section.
+At any point upstairs prescribe a complex line in the tangent space
+projecting nontrivially to $C$. In rank two first choose the smooth
+curve $Z$ through the projective direction with the prescribed
+projected tangent as in Lemma~\ref{lem:jets}. Denote by $L$ the
+positive tautological subline on $Z$. In rank one take $Z=C$ and
+$L=E$. For large $j$ use the compact spectral curves
+\[
+       w^j+a w+s=0,\qquad
+       a\in H^0(Z,L^{j-1}),\quad s\in H^0(Z,L^j).
+\]
+Choose $a$ so that the derivative in $w$ is nonzero at the given
+point and prescribe the value and first derivative of $s$.
+This produces the required tangent even at $w=0$.
+
+Vary the parameters in a small ball and average the integration
+currents against a smooth nonnegative density of compact support,
+positive near the chosen parameter. In rank two let $Z$ vary also
+in its linear system. The coefficient spaces form bundles in this
+family by vanishing of $H^1$ for both high powers and base change.
+The local graph with marked point persists, using the base coordinate
+as the parameter on the branch. Evaluation of this graph is a
+submersion. In rank two variation of the defining section of $Z$
+moves the projective direction freely at fixed base coordinate.
+In either rank the value of $s$ moves the remaining line coordinate
+freely. These assertions hold over an open product neighbourhood.
+The universal spectral equation is smooth there and also along
+the other branches of the universal divisor since evaluation of $s$
+is surjective everywhere. The divisors are compact, uniformly over
+a compact parameter set, by the monic equation. Almost every fibre
+is smooth by Sard's theorem. Averaging gives a closed positive
+current of finite mass, equivalently by integration on this proper
+family with the pulled-back parameter density.
+
+Use $n$ such families with independent prescribed tangent vectors.
+In local submersion coordinates integrate over a smaller parameter
+box on the fibres of evaluation. The Jacobian factor and density are
+bounded below there. The corresponding unit tangent vectors are
+close to the prescribed ones, so the sum of their rank-one Hermitian
+matrices is bounded below by a positive multiple of the identity.
+This gives domination with respect to smooth coordinate volume.
+A finite sum suffices on the required compact set, taking its full
+inverse image in rank two.
+
+Finally push forward by the blowdown. Off the exceptional divisor
+the derivative matrix $A$ transforms a lower bound $c\,\mathrm{Id}$
+for the matrix density into $cAA^*/|\det_\CC A|^2$. Its smallest
+eigenvalue is bounded below by $c/\|A\|^{2(n-1)}$, since it is
+$c$ divided by the product of the squares of the largest $n-1$
+singular values. Those values are uniformly bounded on the finite
+collection of relatively compact charts over $K$. This suffices
+since the zero section has
+smooth volume zero and any additional measure there is positive.
+\end{proof}
+
+\begin{proof}[Conclusion of the proof of Proposition~\ref{prop:semi}]
+Use Lemma~\ref{lem:domination} on the support of $W-T_1$ to obtain
+a positive closed current $P_0$. For large $c$ the current
+$T_0=W-T_1+cP_0$ is positive for $J_0$. Then $T_0+T_1$ is closed
+and $M(T_1)>0$, contrary to \eqref{eq:closed}.
+\end{proof}

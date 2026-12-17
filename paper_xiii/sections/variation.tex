@@ -1,0 +1,88 @@
+\section{The second variation on a cover}\label{sec:area}
+
+Use Hermitian products linear in the first argument. On a conformal
+chart with metric $\rho|dz|^2$ we have $|d\bar z|^2=2/\rho$. Our
+convention for the Cauchy--Riemann equation of a map $u$ is
+$\db_J u=(du+J\,du\,j)/2$. In particular the pointwise defect of
+the energy density relative to the symplectic density is
+$|\db_J u|^2$ times the domain area form.
+
+\begin{proposition}\label{prop:area}
+Let $u_t$ be a smooth variation of the composite of a cover $f$
+with the embedding, with velocity $v\in\Gamma(f^*N)$. Its parametric
+area satisfies
+\[
+ \operatorname{Area}(u_t)-\operatorname{Area}(u_0)
+     =t^2\int_\Sigma |(f^*D)v|^2\,dA_\Sigma+o(t^2)
+\]
+for any smooth compatible metric on $\Sigma$.
+\end{proposition}
+\begin{proof}
+The integral of $u_t^*\omega$ is independent of $t$, and agrees with
+the initial area. At a regular point of $f$, use the conformal
+structure $j_t$ of the induced metric. The area density then equals
+the energy density. On an oriented two-plane the tangential block of
+$J$ is positive rotation by a right angle multiplied by the value
+of $\omega$ on an oriented orthonormal basis. This value has maximum
+one at the initial complex plane. Its first derivative is zero.
+Consequently the tangential part of
+$(du_t+J\,du_t\,j_t)/2$ vanishes to first order. Variation of $j_t$
+itself contributes tangentially to the derivative. The normal
+derivative is the normal linearization for fixed domain structure,
+which by the chain rule is $(f^*D)v$. For example the coefficient of
+$B$ acquires the factor $\overline{f'}$ in holomorphic coordinates.
+The squared norm density of a one-form is conformally invariant in
+dimension two. This proves the asserted pointwise limit off the
+branch set.
+
+Everywhere the difference between the area density and $u_t^*\omega$
+is nonnegative and bounded by the corresponding difference for the
+fixed-domain energy. The latter divided by $t^2$ is uniformly bounded
+since $\db_Ju_0=0$ and the variation is smooth. Dominated convergence
+now gives the result, including at covers with ramification.
+\end{proof}
+
+For the embedding this gives the first equality in \eqref{eq:jac}.
+For any real Cauchy--Riemann operator the square $2D^*D$ has scalar
+principal symbol $|\xi|^2$. Relative to a metric connection the
+first-order coefficients of the difference from its Laplacian are
+skew-adjoint by formal self-adjointness. Adding a skew-adjoint
+one-form $U$ to the connection changes these coefficients of the
+Laplacian by $-2U$ in an orthonormal frame. This proves existence
+and uniqueness of the second decomposition in \eqref{eq:jac}.
+Conjugating it by $I$ proves that $[P,I]=0$ is equivalent to
+$\A I=0$ and $[V,I]=0$ together.
+
+For clarity we identify the geometric terms. Let $\mathrm{II}$ be
+the second fundamental form, and use the convention that
+$\langle R(v,e)e,v\rangle>0$ for an orthonormal pair on the unit
+sphere. Then $\A$ is the real normal connection and
+\begin{equation}\label{eq:geom}
+ \langle Vv,v\rangle
+ =-\sum_j\langle R(v,e_j)e_j,v\rangle
+     -\sum_{j,k}\langle\mathrm{II}(e_j,e_k),v\rangle^2 .
+\end{equation}
+Indeed, use the geodesic variation with initial normal field $v$.
+In an orthonormal tangent frame the first derivative of the induced
+metric is the matrix $-2h$, where $h_{jk}=\langle\mathrm{II}(e_j,e_k),v\rangle$.
+Its trace vanishes by minimality. The Jacobi equation for the varied
+tangent vectors gives half the trace of the second derivative as
+$\sum_j(|\nabla^X_{e_j}v|^2-\langle R(v,e_j)e_j,v\rangle)$.
+Differentiating the square root of the determinant subtracts
+$2|h|^2$. The tangential derivatives contribute $|h|^2$ to the
+first sum. The remaining terms give \eqref{eq:geom} and the normal
+Dirichlet integral. Uniqueness identifies both coefficients.
+
+\begin{lemma}\label{lem:pull}
+Put $\gamma=f^*dA/dA_\Sigma$. The square for $f^*D$ has connection
+$f^*\A$ and potential $\gamma f^*V$.
+\end{lemma}
+\begin{proof}
+Off ramification use the metric $f^*g_C$, so the formula is local
+isometry invariance. Changing the metric to $g_\Sigma$ leaves both the
+norm integral for the equation and the Dirichlet integral of the
+connection unchanged. The potential term acquires the area ratio.
+Test on sections supported in a regular disk and polarize. Both
+resulting differential operators are smooth across ramification,
+so the identity extends there.
+\end{proof}

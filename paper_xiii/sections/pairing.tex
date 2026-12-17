@@ -1,0 +1,118 @@
+\section{The holomorphic form determined by the equation}\label{sec:pair}
+
+Let $\nabla$ be the Chern connection of $E$, let $F$ be its curvature
+and let $\Lambda$ denote contraction with the area form. In an oriented
+orthonormal tangent frame set
+\[
+       T=2B(e_1),\qquad S=\tfrac12(T+T^*),\qquad
+       K=\tfrac12(T-T^*).
+\]
+All three maps are antilinear. In a unitary normal frame the real
+adjoint of $v\mapsto A\bar v$ is $v\mapsto A^t\bar v$. Thus $S$ and
+$K$ correspond to symmetric and skew matrices. Rotation of $e_1$ by
+$\phi$ multiplies each by $e^{-I\phi}$ on the left. In particular
+$S$ defines an antilinear form $B_s$ by $2B_s(e_1)=S$.
+
+\begin{lemma}\label{lem:square}
+The unitary part of $\A$ is $\nabla$. At a point in a geodesic
+tangent frame the two coefficients in \eqref{eq:jac} are
+\begin{equation}\label{eq:square}
+ \begin{aligned}
+       \A &=\nabla+(K,-IK),\\
+       V &=-I\Lambda F+(-\nabla_1S+I\nabla_2 S)+T^*T-2K^*K .
+ \end{aligned}
+\end{equation}
+The potential commutes with $I$ exactly when the symmetric form
+\begin{equation}\label{eq:Q}
+ Q(u,v)=h(u,(B_s)_zv)\,dz,\qquad B_s=(B_s)_z\,d\bar z ,
+\end{equation}
+is a holomorphic section of $\Sym^2 E^\vee\otimes K_C$.
+The entire square commutes with $I$ exactly when this holds and $K=0$.
+\end{lemma}
+\begin{proof}
+With the stated tensor norm the local expression to square is
+$\nabla_1+I\nabla_2+T$. The unperturbed product with
+$-\nabla_1+I\nabla_2$ gives $\nabla^*\nabla-I\Lambda F$.
+The added first derivatives have coefficients $-2K,2IK$.
+Completing the connection Laplacian absorbs
+$-\nabla_1K+I\nabla_2K$ and adds $2K^*K$ to that Laplacian.
+This proves \eqref{eq:square}. Both connection shifts anticommute
+with $I$, which identifies the unitary part.
+
+The term in parentheses in the second line is the entire antilinear
+part of $V$. In \eqref{eq:Q} the coefficient of $B_s$ gains
+$\overline{dz/dw}$ in a coordinate $w$, and conjugate linearity in
+the second metric slot gives the required differential. At the point
+choose a conformal coordinate in which the metric is Euclidean to
+first order and a holomorphic frame normal for $h$. Write $S v=s\bar v$
+there, using the unit tangent vector in the $x$-direction. Then
+$-\nabla_1 S+I\nabla_2 S$ has matrix $-2\partial_z s$ acting on
+conjugates, and the matrix of $Q$ is $\bar s/2$ to first order.
+This gives the equivalence. The last assertion follows from uniqueness
+of the connection.
+\end{proof}
+
+For later use write
+\begin{equation}\label{eq:qr}
+ q^2=\tfrac18\sum_j\|\A_{e_j}I\|_{\op}^2,\qquad
+ r^2=\tfrac12\Tr_{\CC}(V+I\Lambda F)+q^2
+\end{equation}
+when $[V,I]=0$. If $k$ is the upper off-diagonal entry of the skew
+matrix then $K^*K=|k|^2\id$. The two shifts have commutators with
+$I$ of norm $2|k|$, so $q=|k|$ is intrinsic. Symmetric and skew
+matrices are orthogonal in the Hilbert--Schmidt product. Consequently
+$r^2=\Tr_{\CC}(S^*S)/2$ and we take $q,r\ge0$.
+
+\begin{lemma}\label{lem:rank}
+Under the hypotheses of Theorem~\ref{thm:skew}, the form $Q$ is
+everywhere nondegenerate and its null directions are two holomorphic
+line subbundles giving a direct sum decomposition of $E$.
+\end{lemma}
+\begin{proof}
+If $S$ vanishes identically, then $V=-I\Lambda F-K^*K$. By
+Chern--Weil theory $\int_C\Tr_{\CC}V\le-4\pi b$, contrary to
+$\calL>0$. In generic rank one let $H$ be the saturated kernel of $Q$.
+The nonzero map $(E/H)^2\to K_C$ gives $\deg H\ge b$. For a local
+unit section $u$ of a holomorphic subline $H$ and its second
+fundamental form $\alpha$ for $\nabla$ one has
+\begin{equation}\label{eq:sub}
+ 2\pi\deg H=\int_C\big(\langle I\Lambda F u,u\rangle-|\alpha|^2\big).
+\end{equation}
+Indeed the off-diagonal entries of the connection are $\alpha$ and
+$-\alpha^*$, with $\alpha$ of type $(1,0)$. The first curvature block
+is the line curvature minus $\alpha^*\wedge\alpha$, giving the
+displayed sign. For the kernel line $Tu=Ku$. Substitution gives
+\[
+ 2\pi\deg H=\int_C(-\langle Vu,u\rangle-q^2-|\alpha|^2)
+                   \le-\int_C\lambda_1<2\pi b ,
+\]
+a contradiction.
+
+The determinant of $Q$ is now a nonzero section of
+$K_C^2(\det E)^{-2}\simeq\OO_C$, hence nowhere zero. Let $\Omega$
+be the alternating form given by \eqref{eq:adj}. The endomorphism
+$A$ defined by $\Omega(Au,v)=Q(u,v)$ is trace free, with nonzero
+constant determinant. It has two distinct constant eigenvalues, and
+$Q(u,u)=0$ for $u\ne0$ precisely when $Au$ is proportional to $u$.
+The two eigenbundles give the assertion.
+\end{proof}
+
+\begin{lemma}\label{lem:stokes}
+If $K=0$ and $Q$ is holomorphic, then on every cover
+\[
+  \|(f^*D)v\|^2_{L^2}=
+       \|\db_{f^*E}v\|^2_{L^2}+\|(f^*B)v\|^2_{L^2}.
+\]
+If in addition $Q$ is nondegenerate, $D$ is super-rigid.
+\end{lemma}
+\begin{proof}
+Compose the pullback of the canonical factor of $Q$ with
+$df:f^*K_C\to K_\Sigma$, in the sense of pullback of forms.
+The resulting holomorphic pairing $Q_f$ is dual to $f^*B$.
+In a holomorphic frame the mixed integral is a constant real multiple
+of the real part of $\int_\Sigma i\,d(Q_f(v,v))$, since
+$\partial_{\bar z}(Q_f(v,v)_z)=2Q_f(\partial_{\bar z}v,v)_z$
+and $|d\bar z|^2dA_\Sigma=2\,dx\,dy$. It vanishes by Stokes.
+Nondegeneracy makes $f^*B$ invertible off ramification, which
+excludes any nonzero solution.
+\end{proof}

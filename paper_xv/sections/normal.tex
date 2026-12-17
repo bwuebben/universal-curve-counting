@@ -1,0 +1,144 @@
+\section{The normal equation and holomorphic test fields}\label{sec:normal}
+
+\subsection{Normalization at ramification}
+Fix $t$ and omit it from the notation. The target metric is
+$\omega(\cdot,J\cdot)$ and $\db_Ju=(du+J\,du\,j_\Sigma)/2$.
+We use $|d\bar z|^2=2/\rho$ for a metric $\rho|dz|^2$.
+
+\begin{lemma}\label{lem:area}
+For a smooth variation $u_s$ of the composite of $f$ with the
+embedding, with normal velocity $v$, one has
+\[
+      \Area(u_s)-\Area(u_0)=s^2\|(f^*D)v\|_2^2+o(s^2).
+\]
+\end{lemma}
+\begin{proof}
+Subtract the constant integral of $u_s^*\omega$ from the area.
+Off the branch set use the conformal structure of the induced metric,
+so the remaining density is $|\db_Ju_s|^2$ times the domain area
+form in that metric. The tangential projection of $J$ on an oriented
+two-plane is rotation by a right angle times the value of $\omega$
+on its oriented orthonormal basis. This factor starts at its maximum
+one, so its first derivative vanishes. Thus the tangential part
+of $\db_Ju_s$ has zero derivative at zero. The change of domain
+structure contributes only tangentially, and the normal derivative
+is $(f^*D)v$ by the chain rule. At zero the induced metric is conformal
+to the fixed domain metric there. This gives the pointwise limit
+after division by $s^2$.
+
+Everywhere the difference of area and symplectic densities is
+nonnegative and bounded by the difference for the energy in the
+fixed domain metric. The latter is the squared norm density of
+$\db_Ju_s$ in that metric, uniformly $O(s^2)$ by smoothness.
+Dominated convergence proves the assertion.
+\end{proof}
+
+\subsection{Symmetry and the mixed term}
+Use a Hermitian metric $h$ linear in the first variable and put
+\begin{equation}\label{eq:dual}
+             Q(w,v)=h(w,B_z v)\,dz,\qquad B=B_z\,d\bar z.
+\end{equation}
+Antilinearity of $B$ makes this a complex bilinear form. The metric
+in the second slot conjugates the coordinate factor.
+
+\begin{lemma}\label{lem:sym}
+The equality $[2D^*D,I]=0$ holds precisely when $Q$ is symmetric
+and holomorphic for the Dolbeault part of $D$. In this case
+\begin{equation}\label{eq:squares}
+  \|(f^*D)v\|_2^2=\|\db_{f^*E_t}v\|_2^2+
+                         \int_\Sigma |Bv|_C^2 f^*dA_C .
+\end{equation}
+At $B_0=0$, the equality $[\dot P_0,I]=0$ implies that $\dot Q_0$
+is symmetric and holomorphic for $E$.
+\end{lemma}
+\begin{proof}
+In a geodesic tangent frame $e_1,e_2=je_1$ write
+$T=2B(e_1)$, $S=(T+T^*)/2$, $K=(T-T^*)/2$ with real adjoint.
+The adjoint of $v\mapsto A\bar v$ in unitary coordinates has
+matrix $A^t$. Using the Chern connection of the Dolbeault part,
+the expression to square at the centre of the frame is
+$\nabla_1+I\nabla_2+T$. In the product with its adjoint the added
+first derivative coefficients are $-2K,2IK$. These anticommute
+with $I$, hence must vanish. When $K=0$ the only antilinear part
+left is $-\nabla_1S+I\nabla_2S$. In a holomorphic frame normal
+for the metric and a conformal coordinate Euclidean to first order,
+write $Sv=A\bar v$. The last expression has matrix $-2\partial_z A$
+and $Q$ has matrix $\bar A/2$ to first order. This proves the
+criterion, as well as its linearization since terms differentiating
+the connection against $B_0$ vanish.
+
+The real cross integral in the square is zero. Indeed the
+$\db$ derivative of the one-form $Q(v,v)$, with canonical factor
+pulled back by $df$, has coefficient twice the contraction of
+$Q(v,\db v)$, and we apply Stokes' theorem. The squared norm of
+the pulled-back form multiplied by domain area equals its base
+squared norm times $f^*dA_C$, including at ramification.
+\end{proof}
+
+Write $Q(u,v)=\Omega(Su,v)$ for a holomorphic determinant
+identification $\Omega:\det E_t\to K_C$. Here and below $S$ denotes
+the resulting complex endomorphism. It has trace zero and constant
+determinant. A nonsingular $S$ has two distinct constant eigenvalues
+and its eigenlines are the two null lines of $Q$. If $S$ is nonzero
+and nilpotent, its saturated kernel $L$ receives a nonzero map
+$E_t/L\to L$, so $\deg L\ge b$. At $t=0$ every subline has degree
+at most $b$ by \eqref{eq:initial} and Riemann--Roch. Thus a
+nilpotent endomorphism there gives $E/L\simeq L$ and $L^2\simeq K_C$.
+The degree bound persists for small $t$ by openness of acyclicity.
+
+\subsection{A uniform degree bound for one section}
+We write $\PP(G)$ for the ruled surface of lines in $G$ and $F$ for
+a fibre. With $\xi=c_1(\OO(1))$ and $\deg G=2b$ one has
+$\xi^2=-2b$, $\xi F=1$ and $K_{\PP(G)}\equiv-2\xi$.
+
+\begin{lemma}\label{lem:eight}
+Every holomorphic rank-two bundle $G$ of degree $2b$ on $C$ acquires a nonzero
+holomorphic section on a cover of degree at most eight.
+\end{lemma}
+\begin{proof}
+Choose $A_0$ of degree $3b-1$. The bundle
+$W=\Sym^2 G^\vee\otimes A_0$ has Euler characteristic $-3$.
+If $H^0(W)=0$, the bundle $K_C\otimes W^\vee$ has three independent
+sections. Their determinant has degree $3(b+1)>0$ and vanishes
+at some point $p$, possibly identically. A nonzero linear
+combination vanishes there. Serre duality and $\chi(W(p))=0$
+give $H^0(W(p))\ne0$. If $W$ already had a section take any $p$.
+
+The resulting divisor of class $2\xi+3bF$ has total tautological
+subline degree $b$, with negative contribution from each vertical
+component. Counting multiplicities, the horizontal degrees sum
+to two. Some integral horizontal component of degree $d\le2$
+therefore has tautological degree $k\ge db/2$. Its class is
+$d\xi+(2bd-k)F$. Its normalization has genus at most
+\[
+                   1+bd^2-(d-1)k\le 4k
+\]
+by adjunction, using $b\ge1$. The fourth power of the tautological
+line on the normalization has a nonzero section by Riemann--Roch.
+Normalize a component of the curve of its fourth roots. The
+tautological root is the desired section.
+\end{proof}
+
+\begin{proposition}\label{prop:row}
+If $Q_t$ is singular then $\gamma_8(t)=0$ with a kernel field.
+Otherwise
+\[
+                    \gamma_2(t)\le C\|\det Q_t\|_\infty .
+\]
+Here the determinant norm is taken in the fixed smooth metrics.
+\end{proposition}
+\begin{proof}
+For $Q_t=0$ apply Lemma~\ref{lem:eight}. In rank one take the
+saturated kernel line, and in rank two take a null line $H$ of
+degree at least $b$. In either case $H^2$ has a section, so the
+square-root construction gives a nonzero holomorphic field on a
+cover of degree at most two. The rank-one field is killed by $B_t$.
+In rank two use a unitary frame beginning with a generator of $H$.
+The matrix of the pairing in a unit canonical frame has the form
+\[
+                     \begin{pmatrix}0&z\\z&w\end{pmatrix}.
+\]
+Its first row has squared norm $|z|^2=|\det Q_t|$. Apply
+\eqref{eq:squares}. This estimate does not involve the angle
+between the two null lines.
+\end{proof}

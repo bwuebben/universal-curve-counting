@@ -1,0 +1,130 @@
+\section{Sharpness on compact targets}\label{sec:examples}
+
+\subsection{Prescribing the two eigenvalues}
+Order the given lines so that $a\ge0$. Put $p=2\pi a$, and let
+$A_C$ and $\kappa$ be the area and Gaussian curvature of any prescribed
+compatible metric on $C$. Choose orthogonal metrics on $L,M$ inducing
+the canonical metric on $L\otimes M\simeq K_C$ and satisfying
+\begin{equation}\label{eq:curv}
+       i\Lambda F_L=-\kappa/2+p/A_C,\qquad
+       i\Lambda F_M=-\kappa/2-p/A_C .
+\end{equation}
+Indeed the sum is the curvature contraction of the canonical bundle.
+Gauss--Bonnet gives the required integrals separately. Starting with
+the prescribed product, change the two log metrics by opposite
+functions. The first equation is then a Poisson equation with
+zero-mean source, and the second follows by addition.
+
+In the preceding matrices take $d=0$, $c=m>0$ and $k\le0$ constant
+in adapted frames. To specify the frames, take $e_2=je_1$ and require
+the product of the two unit normal vectors to be the unit canonical
+form taking a positive value on $e_1$. Under rotation of $e_1$ through
+$\phi$, the product of the two normal phases is $e^{-i\phi}$.
+It cancels the change of the coefficients under evaluation on the
+rotated vector. Thus these matrices give global tensors. Equivalently
+the symmetric and alternating forms are constant multiples of the
+symmetric product and the determinant with values in $K_C$. In
+particular $Q$ is holomorphic.
+
+For prescribed $\ell>0$ and $0\le s\le p$ choose
+\begin{equation}\label{eq:mk}
+ A_C(m^2-k^2)=\ell+s,\qquad 2A_Cmk=s-p .
+\end{equation}
+There is a unique solution with $m>0$ since
+$2A_Cm^2=\sqrt{(\ell+s)^2+(p-s)^2}+\ell+s$. The first entry of $V$
+is $\kappa/2-p/A_C+(m-k)^2-2k^2$ and the second is
+$\kappa/2+p/A_C+(m+k)^2-2k^2$. Hence
+\begin{equation}\label{eq:lambda}
+   \lambda_1=\kappa/2+\ell/A_C,\qquad
+   \lambda_2=\kappa/2+(\ell+2s)/A_C .
+\end{equation}
+We obtain $\calL=\ell$, $\D=s$ and
+\[
+        \J=A_C k^2=
+         \tfrac12\big(\sqrt{(\ell+s)^2+(p-s)^2}-(\ell+s)\big).
+\]
+Both inequalities in \eqref{eq:inter} are equalities. At $s=p$ we
+have $K=0$, and taking $\ell$ large makes $V$ positive. At $s=0$
+the scalar function in \eqref{eq:lambda} is independent of $a$.
+The choice $\ell=8A_C$ gives exactly the potential
+$(\kappa/2+8)\id$ of the equal-degree families of \cite{double}.
+
+\begin{example}\label{ex:three}
+Take the genus-three curve of the introduction with $\kappa=-1$ and
+$A_C=8\pi$. For degrees $4,0$ take $m=2$ and $k=-1/8$. For degrees
+$2,2$ take $m=\sqrt{255}/8$ and $k=0$. In both cases
+\[
+          V=\tfrac{223}{64}\id,\qquad
+          \calL=\tfrac{255\pi}{8},\qquad \D=0 .
+\]
+In the first example $\J=\pi/8$, so the correction in
+\eqref{eq:bound} is exactly $4\pi$. In the second $\J=0$.
+Proposition~\ref{prop:nonneg} below joins each operator to one
+with complex-linear Hessian and the same null lines, preserving
+super-rigidity. Thus both signs are positive by \eqref{eq:main}.
+\end{example}
+
+\subsection{Realization of the normal equation}
+We give the compact construction since the examples use the connection
+and the potential of the same metric.
+
+\begin{lemma}\label{lem:realize}
+Given $E$ on $C$, prescribed Hermitian metrics on the curve and
+bundle, and an order-zero antilinear term $B$, one can realize
+$\db_E+B$ as the normal equation of an embedded curve in a compact
+symplectic six-manifold with compatible almost complex structure.
+The induced metrics agree with the given ones under a complex
+isometry of normal bundles.
+\end{lemma}
+\begin{proof}
+Use the projective bundle of lines in $\OO_C\oplus E$ with the
+zero section in the affine chart $E$. The curvature form of the
+relative hyperplane metric is fibrewise positive and in the chart
+has potential $\log(1+|v|_h^2)$. Add a small positive multiple of
+this form to the pullback of the prescribed base form. Positivity
+follows by compactness, first on the fibres and then by taking the
+Schur complement on the base. At the zero section the mixed
+derivatives vanish, the horizontal metric is the given metric, and
+the vertical metric is a constant multiple of $h$. A constant
+rescaling identifies the latter isometrically and holomorphically
+with $E$. Transport $B$ by this identification. Initially the normal
+equation is $\db_E$.
+
+Write $J_0$ for the initial complex structure. Along $C$, in normal
+direction $v$, prescribe an infinitesimal change $H_v$ of $J_0$
+with zero diagonal blocks, tangent-to-normal block
+$-2(Bv)j$ and opposite block its real adjoint. The endomorphism $H_v$
+is symmetric and anticommutes with $J_0$ because $Bv$ has type
+$(0,1)$. Thus $G_v=-H_vJ_0/2$ is infinitesimally symplectic and
+$[G_v,J_0]=H_v$. Extend the fibre-linear prescription $v\mapsto G_v$
+to a section of the symplectic Lie algebra bundle in a tubular
+neighbourhood, by symplectic parallel transport along radial segments
+and a cutoff equal to one near $C$. Call the resulting global section
+$G$. It vanishes on $C$ and has the prescribed first normal derivative.
+The compatible structure $\exp(G)J_0\exp(-G)$ agrees with $J_0$
+there. The change in the normal linearization is
+$\tfrac12(-2(Bv)j)j=Bv$. Neither induced metric changes.
+\end{proof}
+
+Since $\deg E=2b$, the resulting ambient first Chern class evaluates
+to zero on $C$. The construction makes no further assertion about
+the ambient first Chern class. It completes the proofs of
+Theorems~\ref{thm:main} and \ref{thm:skew}, including the equality
+examples for $a=1,2$.
+
+\subsection{Boundary cases}
+Let $\theta^2=K_C$. With $E=\theta\oplus\theta$ and $B=0$ use the
+square-root metric. Then $V=(\kappa/2)\id$, $\calL=0$ and $\D=0$.
+In this example $Q=0$. A section of $K_C$ gives a square-root cover
+with a nonzero section of the pulled-back $\theta$, so super-rigidity
+can fail at the endpoint.
+
+For the role of \eqref{eq:adj} take a nontrivial line $\eta$ of order
+two and $E=\theta\oplus\theta\eta$. The two squares define a
+nondegenerate diagonal form with values in $K_C$. With the flat
+metric on $\eta$, increasing its common coefficient gives $[P,I]=0$
+and $\calL>0$ as before. A null line would project isomorphically
+onto each summand, since neither summand contains a nonzero null
+vector. This would trivialize $\eta$. Thus the two local null
+directions need not admit a global ordering under the numerical
+Chern condition alone.

@@ -1,0 +1,79 @@
+\section{Prescribing the scalar potential}\label{sec:potential}
+
+The equal-degree families have a common feature at the level of the
+second-order equation. Give $C$ a compatible metric with area form
+$\omega$ and Gaussian curvature $\kappa$. Equip $\theta$ with the
+square-root metric under $\theta^2\simeq K_C$ and use its orthogonal
+sum on $N$. Use these choices also in \eqref{eq:mass}. Write $i_N$
+for the original multiplication by $i$ on $N$.
+
+Use the real adjoint and the full tensor metric on $(0,1)$-forms.
+The operator $2D^*D$ has scalar principal symbol $|\xi|^2$ and
+can be written uniquely as
+\[
+                 2D^*D=\nabla_D^*\nabla_D+V_D
+\]
+with $\nabla_D$ a real metric connection and $V_D$ a symmetric
+endomorphism. Indeed, relative to any metric connection the
+first-order coefficients of the difference from its Laplacian
+are skew-adjoint by formal self-adjointness. In an orthonormal
+frame adding a skew-adjoint one-form to the connection changes
+those coefficients by minus twice its entries. This determines
+the connection, leaving a zeroth-order difference.
+
+\begin{corollary}\label{cor:potential}
+Let $Z\subset X_0$ consist of the operators for which
+\[
+      \|D(i_Nu)\|_{L^2}=\|Du\|_{L^2}\quad\text{for all }u,
+      \qquad V_D=(\kappa/2+8)\operatorname{Id}_N .
+\]
+For every even $2\le k\le g$,
+\[
+   \rank_{\QQ}\big(H_k(Z;\QQ)\longrightarrow H_k(X;\QQ)\big)
+                 \ge \binom{2g}{k}-\binom{2g}{k-2}.
+\]
+\end{corollary}
+\begin{proof}
+Work on $\theta U\oplus\theta U^{-1}$ before applying the
+trivialization of Lemma~\ref{lem:fixed}. In a holomorphic spin
+frame whose square is $dz$ and dual unitary flat frames, let $h_0$
+be the squared norm of the spin frame and $\omega=\rho\,dx\,dy$.
+Since $|dz|^2=|d\bar z|^2=2/\rho$, we have $\rho h_0^2=2$.
+In the null basis obtained by a constant unitary change on the two
+copies, $Q$ has exchange matrix $J$. Write
+$Rv=R_zv\,d\bar z$. Equation~\eqref{eq:mass} gives
+\[
+           R_zv=\rho h_0J\bar v,\qquad
+           R^*R=\frac{2}{\rho}(\rho h_0)^2\operatorname{Id}
+                =4\operatorname{Id}.
+\]
+With the Hermitian product linear in the first argument,
+$h(u,R_zv)\,dz=2Q(u,v)$. Thus the cross term in the squared
+norm of $(\db_E+R)u$, for $E=\theta U\oplus\theta U^{-1}$,
+integrates to zero. Indeed in these frames its integral is a
+constant real multiple of the real part of the integral of
+$i\,d(Q(u,u))$, since $Q$ is symmetric and holomorphic and the
+factor $\rho$ cancels against the squared form norm.
+
+Polarization over the reals gives
+\[
+       2D^*D=2\db_E^*\db_E+8\operatorname{Id}
+            =\nabla_E^*\nabla_E-i_N\Lambda F_E+8\operatorname{Id}
+\]
+for the Chern connection of $E$, with $\Lambda$ contraction by
+$\omega$. For the second equality expand
+$(-\nabla_1+i_N\nabla_2)(\nabla_1+i_N\nabla_2)$ at an oriented
+geodesic frame. The two twists are flat and
+$i\Lambda F_{K_C}=-\kappa$. Thus the operator commutes with $i_N$
+and its potential has the stated value. A unitary identification
+with $N$ transports the entire connection, including derivatives
+of the identification, and leaves the scalar term unchanged.
+The particular tori selected in the proof of Theorem~\ref{thm:top}
+therefore factor through $Z$. Their images in $X$ remain independent.
+\end{proof}
+
+In particular the integral of half the difference of the two
+eigenvalues of $V_D$ vanishes on these tori. The potential is
+fixed as a function on $C$, while the connection can vary.
+The proof imposes no vanishing of holomorphic sections of the
+individual twisted spin lines.

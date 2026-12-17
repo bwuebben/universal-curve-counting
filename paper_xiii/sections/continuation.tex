@@ -1,0 +1,67 @@
+\section{Continuation to a complex-linear Hessian}\label{sec:path}
+
+\begin{proposition}\label{prop:nonneg}
+Suppose \eqref{eq:adj} holds, $[V,I]=0$ and $V\ge0$. Then $D$ is
+super-rigid. There is a path through operators satisfying these same
+conditions, keeping $\db_E$ fixed, to one with $[P,I]=0$ and $V>0$.
+The two null lines remain fixed along this path.
+\end{proposition}
+\begin{proof}
+Since $b>0$, the inequality $\calL>0$ is automatic and
+Lemma~\ref{lem:rank} applies. If $(f^*D)v=0$, Lemma~\ref{lem:pull}
+and nonnegativity show that $v$ is parallel for $f^*\A$. Suppose
+its constant length is positive. On a regular disk identify the cover
+locally with the base. By \eqref{eq:square},
+\[
+ \nabla_1v=-Kv,\qquad \nabla_2v=IKv,\qquad
+      0=(\nabla_1+I\nabla_2+T)v=(S-K)v .
+\]
+The skew matrix gives $h(v,Kv)=0$. Hence $Q(v,v)=0$, so $v$ lies
+locally in one of the two holomorphic null lines. Its Dolbeault
+derivative takes values in the same line. But
+$(\nabla_1+I\nabla_2)v=-2Kv$ is Hermitian orthogonal to $v$.
+Thus $Kv=Sv=0$, contrary to nondegeneracy. This treats even an
+identically singular potential.
+
+For $\rho\ge1$ replace $T$ by $\rho S+\rho^{-1}K$. The symmetric
+pairing is multiplied by $\rho$, and the mixed quadratic terms stay
+fixed. Formula \eqref{eq:square} gives
+\[
+        V_\rho=V+(\rho^2-1)S^*S+(1-\rho^{-2})K^*K .
+\]
+For $\rho$ large, remove $\rho^{-1}K$ linearly. The leading positive
+term $\rho^2S^*S$ has a uniform lower bound growing like $\rho^2$,
+whereas the other terms on this last interval are uniformly bounded.
+The potential stays positive and complex linear. Throughout, the
+first part of the proof ensures super-rigidity.
+\end{proof}
+
+There is also a useful sufficient condition comparing two curvatures
+of the given embedding. It allows potentials which are negative in
+some directions.
+
+\begin{corollary}\label{cor:curv}
+Suppose \eqref{eq:adj} holds and the unitary part of the normal
+connection has $-I\Lambda F=(\kappa/2)\id$. Suppose $[V,I]=0$ and
+$V\ge(\kappa/2)\id$, with positive definite difference somewhere.
+Then the two null lines are parallel for the unitary connection and
+have equal degrees. The equation is super-rigid and remains so on
+replacing $K$ by $tK$ for $0\le t\le1$.
+\end{corollary}
+\begin{proof}
+Integration gives $\calL>0$ by Gauss--Bonnet. Lemma~\ref{lem:rank}
+gives the splitting, and \eqref{eq:sub} bounds both degrees by $b$,
+with equality only for parallel lines. The curvature comparison says
+$|Tv|^2\ge2|Kv|^2$. This persists along the path since
+$|Sv+tKv|^2-2t^2|Kv|^2$ is concave in $t$ and nonnegative at
+both endpoints. Write $T_t=S+tK$. It has no kernel since a kernel
+vector must also be killed by $S$. Moreover
+\[
+ \langle Sv,T_tv\rangle_{\RR}\ge(1-1/\sqrt2)|T_tv|^2 .
+\]
+For a solution on a cover pair the equation with the pulled-back
+symmetric term $B_s v$ and integrate over the domain. The Dolbeault
+term pairs to zero by the Stokes calculation of Lemma~\ref{lem:stokes}.
+The remaining integrand is positive wherever the section is nonzero
+and the cover is regular, proving the claim.
+\end{proof}

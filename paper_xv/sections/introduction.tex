@@ -1,0 +1,177 @@
+\section{Introduction}
+
+Consider two normal bundles on the same curve, the direct sum of
+two copies of an acyclic theta characteristic and a nonsplit
+extension of one copy by the other. In both cases one can deform
+the normal equation so that the second variation of area is
+strictly positive, uniformly over all branched covers at each
+positive parameter. In both cases the deformed holomorphic bundles
+can split into lines of equal degree. How fast must the lower
+bound tend to zero as the parameter returns to zero?
+
+Under the symmetry and adjunction assumptions below, the best
+orders are quadratic for the direct sum and quartic for the
+extension. Even the order can depend on which covers are tested.
+For the extension on a genus-two curve, one family gives cubic
+order on covers of degree at most two in all but six projective
+extension directions. In those six directions the double covers
+already give quartic order.
+
+The all-cover problem reduces to minimizing a pointwise singular
+value on the original curve. The lower bound follows by integration.
+For the reverse inequality we construct holomorphic fields on
+covers of bounded degree that approach the minimizing direction
+in a weighted integral. The bound on the degree is independent
+of the genus and of the rate of degeneration.
+
+\subsection{The least second variation}
+Let $C$ be a smooth connected compact complex curve of genus $g\ge2$
+embedded in a compact K\"ahler threefold $(X,\omega,J_0)$. Put $b=g-1$.
+Assume that its holomorphic normal bundle $E$ satisfies
+\begin{equation}\label{eq:initial}
+                 \det E\simeq K_C,\qquad H^0(C,E)=0 .
+\end{equation}
+Consider smooth families of $\omega$-compatible almost complex
+structures $J_t$, $0\le t<t_0$, agreeing with $J_0$ as tensors along
+$C$. The Hermitian metrics along $C$ and multiplication $I$ by $i$
+on its normal plane are fixed. Write
+\[
+       D_t=\db_t+B_t,\qquad \db_0=\db_E,\quad B_0=0,
+       \qquad P_t=2D_t^*D_t
+\]
+for the normal Cauchy--Riemann operator and its real square with the
+indicated normalization. The complex-linear part $\db_t$ defines
+a holomorphic bundle $E_t$ and $B_t$ is antilinear of order zero
+with values in $\overline K_C\otimes E$. We assume
+\begin{equation}\label{eq:sym}
+                  [P_t,I]=0,\qquad \det E_t\simeq K_C
+                    \quad\text{holomorphically}.
+\end{equation}
+In particular $\db_t$ may vary. The first condition produces a
+holomorphic symmetric pairing $Q_t$ with values in $K_C$ by
+Lemma~\ref{lem:sym}.
+
+A cover is a nonconstant holomorphic map $f:\Sigma\to C$ from a
+smooth closed connected curve. There is no bound on its ramification.
+For a normal field $v$ along this map write
+\[
+   \|v\|_f^2=\int_\Sigma |v|^2 f^*dA_C,\qquad
+   R_t(f,v)=\frac{\delta^2 A_{t,f}(v)}{\|v\|_f^2}
+           =\frac{2\|(f^*D_t)v\|_2^2}{\|v\|_f^2}\quad (v\ne0).
+\]
+Here $t$ is fixed in taking the second variation. At branch points
+we use twice the quadratic coefficient of parametric area. We prove
+the formula in Section~\ref{sec:normal}. Form norms are full tensor
+norms and their squared integrals are conformally invariant.
+Define
+\[
+ \gamma(t)=\inf_{f,v}R_t(f,v),\qquad
+ \gamma_d(t)=\inf_{\deg f\le d,\,v\ne0}R_t(f,v),\qquad
+ m(t)=\min_{x\in C,\ |v|=1}|B_t(x)v|_C .
+\]
+All fields are smooth. The identity is included in every infimum.
+
+\begin{theorem}\label{thm:comparison}
+For each family satisfying \eqref{eq:sym} there is a constant $K$
+such that for all sufficiently small $t>0$,
+\begin{equation}\label{eq:comparison}
+        2m(t)^2\ \le\ \gamma(t)\ \le\ \gamma_{45}(t)\
+                     \le\ K m(t)^2 .
+\end{equation}
+\end{theorem}
+
+The lower bound follows from a sum of squares. For the upper bound,
+a pointwise minimizing direction need have no holomorphic continuation.
+Even the holomorphic null lines of $Q_t$ can give the wrong order.
+We construct holomorphic fields on covers using quintic divisors
+on ruled surfaces. A uniform estimate on the mass projected away
+from one line is the essential point. This argument also applies
+when $B_t$ vanishes to infinite order at zero.
+
+\subsection{Orders and splitting}
+We write $u(t)\asymp v(t)$ for two-sided comparison by positive
+constants for small positive $t$. A theta characteristic is a line
+$\theta$ with $\theta^2\simeq K_C$.
+
+\begin{theorem}\label{thm:orders}
+For a fixed family satisfying \eqref{eq:sym}, the following conditions
+are equivalent.
+\begin{enumerate}
+\item $\dot Q_0$ is nonsingular.
+\item $\gamma(t)\ge c t^2$ for some $c>0$ and all small $t>0$.
+\item $\limsup_{t\downarrow0}t^{-2}\gamma_8(t)>0$.
+\end{enumerate}
+Otherwise $\gamma_8(t)=O(t^3)$ and $\gamma_{45}(t)=O(t^4)$.
+The best attainable bounds on the given embedding are as follows.
+\begin{enumerate}
+\item[(i)] If $E$ splits, both degrees are $b$ and some family has
+$\gamma(t)\asymp t^2$. Every family has $\gamma(t)=O(t^2)$.
+\item[(ii)] If $E$ is a nonsplit self-extension of a theta
+characteristic, some family has $\gamma(t)\asymp t^4$ and every
+family has $\gamma(t)=O(t^4)$.
+\item[(iii)] In every other case, for each sufficiently small $t>0$
+there is a cover of degree at most eight with a nonzero kernel field.
+\end{enumerate}
+\end{theorem}
+
+The orders in the theorem refer to smooth parameters at zero.
+The comparison \eqref{eq:comparison} measures the size of the
+operator directly. We give sufficient covering degrees throughout.
+The proof of the quartic obstruction uses only $[\dot P_0,I]=0$
+and adjunction at zero.
+
+\subsection{Double covers and nearby curves}
+In case (ii), write $[\beta]\in H^1(C,\OO_C)$ for the extension
+class. In a smooth splitting of the extension we use the family
+\begin{equation}\label{eq:spin}
+ \db_t=\begin{pmatrix}\db_\theta&\beta\\ t\beta&\db_\theta\end{pmatrix},
+ \qquad Q_t=\begin{pmatrix}-t^2&0\\0&t\end{pmatrix}
+\end{equation}
+using $\theta^2=K_C$ and a smooth representative $\beta$.
+The antilinear term is the metric dual of $Q_t$ for the original
+metric. Projectivize $[\beta]$ in $\PP H^0(K_C)^\vee$ by Serre
+duality.
+
+\begin{theorem}\label{thm:low}
+In genus two let $F$ be the six branch values of the canonical
+map. On a smooth plane quartic let $F$ be the union of the canonical
+curve and its bitangent lines, including hyperflex tangents.
+For \eqref{eq:spin} in these cases,
+\[
+ \gamma_2(t)\asymp
+ \begin{cases}
+   t^4 & \text{if the projective extension class belongs to }F,\\
+   t^3 & \text{otherwise}.
+ \end{cases}
+\]
+\end{theorem}
+
+We obtain the obstruction by taking limits of products of odd
+fields on the fixed curve. For the upper bound at exceptional classes
+we move the branch divisor. Sections~\ref{sec:double}
+and~\ref{sec:move} give the two implications in higher genus with
+their respective hypotheses.
+
+The quadratic estimate also has a formulation involving actual curves.
+By Theorem~\ref{thm:iso} it is equivalent to excluding displaced
+embedded curves of degree at most eight in a tube of radius
+proportional to $t$, uniformly for compatible structures within
+a sufficiently small multiple of $t$ in $C^1$ and fixed along $C$.
+Only the central family is required to satisfy \eqref{eq:sym}.
+
+\subsection{Relation to earlier work}
+Wendl \cite{wen} studies generic super-rigidity, the injectivity
+of normal operators on covers. Doan and Walpuski \cite[\S3]{dw}
+use normal rescaling to relate nearby curves to solutions of the
+normal equation. We will also need to pass in the other direction,
+allowing a small compatible perturbation. The question here concerns
+a specified deformation and a quantitative lower bound uniform in
+both degree and genus. For a single operator with complex-linear
+Hessian and holomorphic adjunction, \cite[Theorem~1.1]{degrees}
+bounds the difference of the null-line degrees under a lower bound
+on the integral of the smaller eigenvalue of the potential.
+We impose no such lower bound here. That degree difference vanishes at
+every positive parameter in both sharp examples of
+Theorem~\ref{thm:orders}. We recall the local square calculation
+below and give an interpretation of \eqref{eq:comparison} in terms
+of the area criterion of \cite{cuts} after its proof.

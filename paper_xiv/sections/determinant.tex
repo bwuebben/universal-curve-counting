@@ -1,0 +1,166 @@
+\section{Fixing the determinant away from a kernel}\label{sec:det}
+
+This section concerns arbitrary smooth real Cauchy--Riemann operators
+on the fixed plane $N$. We first give an estimate which allows us to
+change their principal part slightly in the course of a proof. The
+operators in the resulting homotopies will all have the prescribed
+symbol.
+
+\subsection{Compactness using the square of a section}
+
+For the $2$-rigid locus and its openness see
+\cite[Definition~3.17 and Proposition~3.42]{dw}. The use of the
+square to control zeros is related to \cite[Proposition~4.11]{dw}.
+Here the equation has an error involving a first derivative, and
+we need estimates uniform in the number and location of branch
+values.
+
+Use any smooth connection and metrics. Away from the branch values
+write a solution on a double as two sections on a disk of the base.
+The derivative in the following estimate is taken in this coordinate.
+
+\begin{lemma}\label{lem:square}
+Let $D_j\to D$ in smooth coefficients. On smooth doubles, allow
+nonzero odd smooth sections $v_j$ satisfying, on the sheets,
+\begin{equation}\label{eq:close}
+       |D_j v_j|\le \eps_j (|\nabla v_j|+|v_j|),\qquad
+                      \eps_j\longrightarrow0 .
+\end{equation}
+There is no bound on the number of branch points. After positive
+constant rescaling and passage to a subsequence the tensors
+$v_j\otimes v_j$ converge uniformly on $C$ to a nonzero tensor $S$.
+It is the square of a solution of $D$ on the base or on a smooth
+double. The same alternative holds for sections on the base.
+\end{lemma}
+\begin{proof}
+The tensor $S_j=v_j\otimes v_j$ is single valued down on $C$.
+Near a branch value write $x=w^2$. Oddness gives $v_j=O(|w|)$
+and the first derivatives of $S_j$ in $x$ are bounded on the
+punctured disk for each $j$. Thus $S_j$ belongs to $W^{1,p}$ there
+for each finite $p$. No uniform bound has yet been used.
+
+Fix a Dolbeault operator on $N$ and use the induced operator on
+$\Sym^2 N$. Write $D_j=\db+A_j+B_j$ with $A_j$ complex linear and
+$B_j$ antilinear. In the formula
+\[
+  \db S_j+(A_jv_j+B_jv_j)\otimes v_j+
+                     v_j\otimes(A_jv_j+B_jv_j)
+\]
+the last two terms give a continuous function of the square, including
+at zero. Indeed the two choices of sign give the same result, of
+norm at most a constant times $|S_j|$. Moreover
+$|v||\nabla v|\le |\nabla(v\otimes v)|$ for the induced connection,
+by expanding the squared norm in each real direction. Consequently
+\[
+       |\db S_j|\le C |S_j|+C\eps_j|\nabla S_j| .
+\]
+Normalize the supremum of $S_j$ to one. The fixed elliptic estimate
+from $L^p$ to $W^{1,p}$, $p>2$, absorbs the last term for large $j$.
+We obtain uniform convergence along a subsequence and weak convergence
+in $W^{1,p}$. The displayed expression with $D$ and the limiting
+square is zero since its error tends to zero in $L^p$. In particular
+$|\db S|\le C|S|$ and $\|S\|_\infty=1$.
+
+Here are details of the zero set and the lift. Locally write
+$\db S=M S$ using a bounded matrix $M$, set to zero on the zero
+set. On a small disk solve $\db H=MH$ for a continuous invertible
+matrix in $W^{1,p}$. Indeed the Cauchy transform on the disk maps
+bounded functions to continuous functions with supremum norm bounded
+by a constant times the radius times the input norm. Iterate
+$H=1+\mathrm{Cauchy}(MH)$ close to the identity and use interior
+elliptic regularity. Then $H^{-1}S$ is holomorphic. Thus the zeros
+are isolated and finite, by connectedness and nonvanishing somewhere.
+
+Off these zeros $S$ is a nonzero rank-one square. Its two roots
+form an unramified double there. In local branches the derivative
+of $v\mapsto v\otimes v$ is injective, so the limiting equation gives
+$Dv=0$. Fill each puncture by one simple branch or two disks according
+to the sign monodromy. The bounded roots solve the pullback equation
+weakly across the filled points by integration over shrinking circles,
+and hence smoothly. A disconnected cover gives a solution on the
+base. For a sequence on the base one may also absorb the error
+directly in the elliptic estimate on $N$.
+\end{proof}
+
+This proof explains why compactness for a fixed number of branch
+values alone would be inconvenient. Oscillatory coefficients below
+grow in supremum norm before the change of variables. An estimate
+based on their original size would require testing increasingly
+many branch values.
+
+\subsection{Changing a trace by an antilinear term}
+Let $P$ be projection onto the second coordinate in a fixed smooth
+frame on a disk, and $K_2(v_1,v_2)=(0,\bar v_2)$ in that frame.
+Products with cutoffs supported inside the disk are extended by
+zero. For a real affine phase $\phi$ in a holomorphic coordinate,
+a real smooth compactly supported $a$ and an integer $n>0$, put
+\begin{equation}\label{eq:wave}
+  H_n=n^{-1/2}a e^{in\phi}K_2,\qquad
+  B_n=-i\sqrt n\,(\db\phi)a e^{in\phi}K_2,\qquad
+  \delta=-i(\db\phi)a^2 .
+\end{equation}
+For $0\le u\le1$ consider
+\[
+         D_{n,u}=D-u^2\delta P+u B_n .
+\]
+The complex-linear part changes its determinant operator by
+$-u^2\delta$. Substitute $v=(1+uH_n)w$. On each sheet,
+\begin{equation}\label{eq:osc}
+ D_{n,u}(1+uH_n)w=Dw+R_{n,u}w,\qquad
+ |R_{n,u}w|\le C n^{-1/2}(|\nabla w|+|w|).
+\end{equation}
+In fact differentiating the exponential cancels $u B_n w$.
+The product $B_nH_n=\delta P$ cancels the prescribed change,
+since $K_2$ conjugates the exponential. Every remaining new term
+has a factor $n^{-1/2}$ or smaller. The derivative of $\bar w$
+is allowed in the remainder. The substitution is invertible
+for $n$ sufficiently large. These statements hold uniformly on
+compact families of coefficients and amplitudes.
+
+Write $\UU_2$ for the space in Theorem~\ref{thm:det}. If the
+original compact family lies in $\UU_2$, then so does the whole
+homotopy for all sufficiently large $n$. Otherwise take a converging
+sequence of original parameters. Pull back the substitution to each
+offending cover. It commutes with the deck involution, and even
+solutions descend to the base. The base estimate and
+Lemma~\ref{lem:square} contradict injectivity at the limiting
+parameter. In particular $\UU_2$ itself is open in the smooth
+topology by the same argument with zero error.
+
+\begin{proof}[Proof of Theorem~\ref{thm:det}]
+Let a compact metrizable parameter space carry a continuous family
+in $\UU_2$ with the prescribed determinant on a closed subset.
+Write $\Delta$ for its determinant operator minus the desired one,
+a scalar $(0,1)$-form. First arrange that $\Delta=0$ in a
+neighbourhood of the subset. Subtract half the discrepancy times
+the identity with a parameter cutoff supported where the discrepancy
+is small. The straight homotopy stays in $\UU_2$ by openness and
+compactness and is stationary on the subset.
+
+Write the remaining discrepancy as a finite sum of forms $\delta$
+in \eqref{eq:wave}. To see this, localize with a partition of unity.
+Two affine phases give a real basis of the scalar $(0,1)$-forms in
+each coordinate chart. For a real coefficient $f$ use
+\[
+              f=\left(\frac{f+\chi}{2}\right)^2-
+                \left(\frac{f-\chi}{2}\right)^2 ,
+\]
+where $\chi$ has compact spatial support, is one on the support
+of $f$, and vanishes on the prescribed parameter subset. Such
+cutoffs exist by the preliminary change. Use opposite phases for
+opposite signs. The amplitudes vary continuously in the smooth
+topology. Apply \eqref{eq:osc} successively, choosing the next
+frequency only after fixing the previous ones. Each new input is
+a compact family, so finitely many steps give a homotopy relative
+to the subset with exactly the required determinant at its end.
+For smooth families on disks or intervals the cutoffs and homotopies
+may be chosen smooth, with flat reparametrizations at joins.
+
+Apply this construction to points, based spheres and disks relative
+to their boundaries. It gives the asserted bijection of path
+components and isomorphisms of homotopy groups.
+\end{proof}
+
+The argument has no bound on the size of the intermediate zeroth-order
+terms. It does not preserve a prescribed potential, any positivity
+inequality on disks, or injectivity in degrees greater than two.

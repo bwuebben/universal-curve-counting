@@ -1,0 +1,352 @@
+\section{Least area after cutting one copy of the curve}\label{sec:area}
+
+\subsection{The experiment}
+Use $D_0=\db_E$ and an antilinear $B$. Give a disk bundle $U$ about
+the zero section a K\"ahler metric for $J_0$, with form $\Omega$.
+For example, one can add a positive multiple of $i\partial\db |v|^2$
+to $\pi^*\omega$ and shrink $U$. Write $A(C)$ for the induced area
+of the zero section. The zero section is the unique smooth graph of
+least area in $U$. Indeed, radial homotopy fixes the integral of
+$\Omega$ on any graph, and equality in the calibration inequality
+requires a holomorphic section. Conversely any nonzero holomorphic
+section scales into $U$ and gives another minimizer. Thus uniqueness
+is exactly the acyclicity assumption in \eqref{eq:hyp}.
+
+Subdivide $C$ into finitely many closed patches with piecewise smooth
+edges and disjoint interiors. On a neighbourhood of each patch choose
+a solution of $D_0u=0$ or $Du=0$ and take its graph on the patch,
+oriented by the base. There is one graph per patch and no agreement
+is imposed along the cuts. Denote the sum of the graph currents by
+$T$ and the sum of their Riemannian areas by $A(T)$. We say that the
+equations satisfy \emph{area recovery} if
+\begin{equation}\label{eq:recovery}
+ \partial T_j(\lambda)\longrightarrow0
+       \ \text{for every smooth compactly supported one-form }\lambda
+ \quad\Longrightarrow\quad A(T_j)\longrightarrow A(C)
+\end{equation}
+for every sequence with mesh tending to zero and supports in a
+common compact subset of $U$. We impose no bound on the mass of
+the combined boundary.
+
+The common compact set is necessary. For example, take a tube
+of radius $R$ with metric smooth past its closure. In a finite
+system of holomorphic charts choose affine holomorphic graphs
+of fixed large slope $M$, with value of norm $R-\delta$ at a
+point of each patch. For mesh $o(\delta/M)$ these graphs lie
+in the tube and escape every compact subset as $\delta\to0$.
+All compactly supported boundary tests eventually vanish, while
+uniform metric comparison gives a total area at least $cM^2$,
+with $c>0$ independent of $M$.
+
+\begin{theorem}\label{thm:area}
+For a fixed change $B$, on a sufficiently small tube, area recovery
+is equivalent to the equality of closed current cones
+\eqref{eq:unchanged}. If area recovery holds and $B$ is invertible
+at one point of $C$, then $D$ is injective on every cover.
+
+There exists such a change, invertible at one point and satisfying
+area recovery, if and only if $\mathcal L(E)$ contains a subscheme
+of length two. One may prescribe the point and any disk containing
+it, and take an arbitrarily small change supported over that disk.
+\end{theorem}
+
+The first assertion makes the test independent of the choice of
+K\"ahler metric after shrinking the tube. Its main issue is that an
+arbitrary sum of graph disks may project with multiplicity, whereas
+each subdivision projects exactly once onto $C$.
+
+\subsection{Approximating a current by subdivisions}
+For $0\le t\le1$ let $J_t$ correspond to $D_0+tB$. These structures
+agree with $J_0$ on the zero section. After shrinking $U$, compactness
+gives a constant $c>0$ with $\Omega(\xi)\ge c$ for every oriented
+unit $J_t$-complex bivector $\xi$. We first use only $t=0,1$.
+Set $\omega_C=\Omega|_C$. Radial homotopy gives a smooth one-form
+$\lambda_0$ on $U$ with $\Omega-\pi^*\omega_C=d\lambda_0$.
+Cutting it off outside a neighbourhood of the common support yields
+\begin{equation}\label{eq:mass-area}
+       c A(T_j)\le T_j(\Omega)
+              = A(C)+\partial T_j(\lambda_0).
+\end{equation}
+Thus the hypotheses on the left of \eqref{eq:recovery} bound the
+areas. Keeping the labels $t$ and the unit tangent bivectors in the
+area measures, we can pass to a weakly convergent subsequence. The
+limiting measure represents a closed current in
+$\mathcal P_0+\mathcal P_1$ with projection $[C]$.
+
+\begin{lemma}\label{lem:subdivide}
+Let a finite positive measure $\mu$ on labelled unit complex
+bivectors for $J_0,J_1$ have compact support over $U$. Suppose its
+current $T$ projects to $[C]$. There are subdivisions as above,
+of mesh tending to zero, for which the labelled area measures
+converge weakly to $\mu$. The graphs lie in a common compact subset
+of $U$. In particular if $T$ is closed their combined boundaries
+converge weakly to zero.
+\end{lemma}
+\begin{proof}
+Put $h(\xi)=\pi^*\omega_C(\xi)$. It is nonnegative and vanishes
+precisely on vertical planes. On $h>0$ the measure $h\mu$ projects
+to $\omega_C$. The graph vector per unit base area is $\xi/h$,
+whose norm is integrable against $h\mu$. In particular a continuous
+test $\phi$ on labelled unit bivectors has integral
+$\int(\phi/h)\,d(h\mu)$ on this part.
+
+Fix finitely many continuous tests including $1$, and an error
+tolerance. Enlarge the support in $U$ slightly to a compact
+neighbourhood, on which we take the tests. First choose $\delta>0$
+so small that the mass of $0<h<\delta$ is arbitrarily small.
+On this set replace the graph data by the zero graph with the same
+projected measure. The cost for the discarded planes is bounded by
+their mass times the test norm, and the new area is at most $\delta$
+times that mass. The remaining graph data have bounded slopes in
+a finite collection of relatively compact holomorphic frames.
+
+Divide the base into small coordinate cells, assigning boundary
+points measurably to one cell each. In each cell use the restriction
+of $h\mu$ after the replacement. Its mass is the area of the cell.
+Approximate the averages of all $\phi/h$ there by a finite convex
+combination of sample values, with error as small as desired.
+This is possible by partitioning the bounded range of the vector of
+test values into small boxes. Each sample records a point, a label,
+a fibre value and a complex slope. The antiholomorphic slope is
+prescribed by the label and value. Reserve a fraction $\eta>0$ of
+each cell's area, and apportion the rest according to these convex
+coefficients. For bounded tests the cost of reserving this area is
+at most a constant times $\eta$ times the total approximated mass.
+The test $1$ bounds this mass uniformly.
+
+The restriction of $\mu$ to $h=0$ may have atoms over the base.
+Approximate its integrals in each cell by finitely many vertical
+samples of masses $w_j$, assigning each atom to its chosen cell.
+Approximate each vertical unit plane by a graph plane at the same
+point with the same label and a large complex slope along the
+given vertical line. If the new unit bivector is $\xi_j$ and
+$h_j=h(\xi_j)$, allocate base area $w_j h_j$ to it. Its contribution
+to the integral of $\phi$ is then $w_j\phi(\xi_j)$. Since $h_j$
+tends to zero, finitely many slopes can be chosen so that these
+allocations fit inside each reserved region, irrespective of the
+ratio of vertical mass to cell area. Use zero graphs on the rest,
+at total area cost at most $\eta A(C)$.
+
+We justify moving the samples within a cell. Keep the complex
+slope and fibre coordinates fixed in its frame. For $h\ge\delta$
+the oscillations of $\phi/h$ are uniformly small in sufficiently
+small cells. For the steep samples we need small oscillation of
+the unit bivector and small \emph{relative} change of $h$.
+In coordinates the unnormalized graph vector with slope $R p$,
+$|p|=1$, is
+\[
+                   R^2 p\wedge ip+O(R+1)
+\]
+with $p$ vertical and with uniformly bounded coefficients after
+division by $R^2$ for $R\ge1$. The leading vector has norm bounded
+below. The horizontal evaluation of the graph before division is the coordinate
+area density of $\omega_C$, independent of $R$. Thus the unit
+bivector and $R^2h$ extend continuously to $1/R=0$, the latter
+with a strictly positive limit. This proves the two uniform
+oscillation bounds. Consequently the total error on the steep
+samples is bounded by the small oscillation error times their
+total mass. We may choose the cells small enough for these bounds
+before choosing the steep slopes. Prescribed areas can be cut out
+by successive parallel slices of coordinate triangles.
+
+Finally realize the assigned data by solutions. At this stage all
+slopes are finite. Refine each allocated region into small patches.
+In a disk about a new centre $z_0$, with $z=z_0+r\zeta$, the required
+solution with approximate value $v$ and complex slope $p$ has
+expansion
+\[
+     v+r\big(p\zeta-tB_{z_0}(v)\bar\zeta\big)+O(r^2)
+\]
+in $C^1$ on the half disk in $\zeta$. Indeed the displayed affine
+expression has residual $O(r^2)$ in $C^{0,\alpha}$ for the rescaled
+equation $\db_\zeta u+rtB_{z_0+r\zeta}(u)=0$, with $0<\alpha<1$.
+Apply a right inverse of $\db$ on the unit disk to the negative
+residual and solve for the correction by contraction since the
+remaining coefficient is $O(r)$. One can equally use the Cauchy
+transform in $L^p$, $p>2$, and the interior estimate after one
+differentiation \cite[\S\S2.6--2.7]{wendl}. The bounds are uniform
+for the data at this finite stage. Returning to the base coordinate
+gives $O(r)$ derivative error. Choose each disk so its half disk
+contains the patch, reducing the final mesh as necessary. This
+keeps all graphs in the chosen compact neighbourhood and makes the
+last error on every test arbitrarily small.
+
+Use decreasing tolerances and increasing finite sets from a countable
+dense set of continuous tests on the compact plane bundle, always
+including $1$. The area bound gives convergence on every continuous
+test. In particular testing the current against $d\lambda$ gives
+the last assertion.
+\end{proof}
+
+\subsection{Calibration and the two equations}
+\begin{proof}[Proof of Theorem~\ref{thm:area}]
+For a subsequential limiting measure $\mu$ in \eqref{eq:mass-area}
+the limiting excess of area over $A(C)$ is
+\[
+                         \int (1-\Omega(\xi))\,d\mu .
+\]
+This quantity is nonnegative. It vanishes precisely when almost
+every plane is a positively oriented $J_0$-complex line.
+We claim that this last condition is equivalent to $J_0$-positivity
+of the current represented by $\mu$. One direction follows from
+the definition. For the other, the sum could a priori admit a
+different representation by calibrated planes. In a holomorphic
+frame use the identity
+\begin{equation}\label{eq:phase-test}
+ (dz\wedge dv_j)(\xi)
+     =2i\,t(B_z(v))_j\,(dx\wedge dy)(\xi).
+\end{equation}
+It follows from the graph equation and holds also on vertical
+planes. If the sum is $J_0$-positive it annihilates tests of type
+$(2,0)$. Multiply \eqref{eq:phase-test} by the conjugate of
+$(B_z(v))_j$ times any nonnegative cutoff, and sum over $j$.
+After division by $2i$ the integral is a sum of nonnegative terms.
+Almost every plane is therefore vertical, has $t=0$, or lies where
+$B_z(v)=0$. In each case it is calibrated. This proves the claim
+and gives area recovery from \eqref{eq:unchanged}, since it applies
+to every subsequential limit.
+
+Conversely, let $T$ be a closed sum as in \eqref{eq:unchanged}.
+Its projection is a closed positive current of top dimension on
+the connected base, hence a constant multiple of $[C]$. If the
+constant vanishes, all planes are vertical. The exact form
+$i\partial\db |v|^2$ is strictly positive on vertical lines, so
+$T=0$. Otherwise divide by the constant and dilate the fibres by
+a small positive real number. This puts the support inside $U$
+and preserves both sets of complex planes. Apply
+Lemma~\ref{lem:subdivide} to a representing measure. By area
+recovery the limiting excess vanishes. Reversing the dilation
+and normalization gives $J_0$-positivity of $T$.
+
+Now push the graph of a kernel section on a cover down to $X$.
+It gives a closed $J_1$-positive current. By \eqref{eq:unchanged}
+it is $J_0$-positive. Formula~\eqref{eq:phase-test} applied to the
+graph measure shows that $B$ kills the section on every unramified
+sheet, hence everywhere by continuity. The section is holomorphic.
+If $B$ is invertible at one point, it is invertible on a disk,
+so the section vanishes on the preimage of that disk and therefore
+on the connected cover. This proves the separate injectivity
+hypothesis of Theorem~\ref{thm:local}. That theorem and the localized
+constructions at the end of Section~\ref{sec:local} now give the
+existence assertion in both directions.
+\end{proof}
+
+The conclusion about a changed equation used on the entire curve
+also holds for diffuse currents. Let $T$ be closed and $J_1$-positive
+with compact support, under the hypotheses of area recovery and
+invertibility at one point. By \eqref{eq:unchanged} it is
+$J_0$-positive. Extend its restriction off the zero section by zero
+as in Lemma~\ref{lem:tri}. The extension is closed, and its
+projection is zero over the disk of invertibility by
+\eqref{eq:phase-test}. Thus its projection vanishes everywhere,
+and the vertical argument above kills the extension. The remaining
+current on the zero section is a nonnegative multiple of $[C]$.
+
+The same area test results if one smooth function $t:C\to[0,1]$
+is allowed per subdivision, with equation $D_0+tB$ on each patch.
+For a graph plane the unnormalized bivector depends quadratically
+on $t$. With a common complex slope, the convex combination of
+the endpoint bivectors has an extra vertical term of negative
+complex orientation, since the varying slope is antilinear.
+More explicitly, write the vectors as $X+tq,J_0(X-tq)$ with
+$q=-B_z(v)$ vertical. Their wedge is the linear interpolation
+of the two endpoint wedges plus $t(1-t)q\wedge J_0q$.
+Thus every such plane belongs to the sum of the endpoint cones.
+Equation~\eqref{eq:phase-test} and the proof of sufficiency still
+apply. Conversely, in any finite binary subdivision shrink the
+patches slightly, fill the gaps by zero graphs and interpolate
+the labels smoothly in the gaps. At each finite stage the area
+discarded and added can be made arbitrarily small. The current
+errors on each fixed $d\lambda$ then tend to zero as well.
+
+\subsection{The effect of the boundary topology}
+For a real current $S$ of dimension one in the tube use the flat
+norm
+\[
+ \mathcal F(S)=\inf_{S=R+\partial Q}
+                 \big(\mathbf M(R)+\mathbf M(Q)\big),
+\]
+where $\mathbf M$ is mass and the currents in the decomposition
+have finite mass. Thus $|S(\lambda)|$ is at most $\mathcal F(S)$
+times the larger of the supremum norms of $\lambda$ and $d\lambda$
+in comass. This follows by testing any decomposition, also for
+complex forms by first taking a constant phase.
+
+\begin{proposition}\label{prop:flat}
+Under \eqref{eq:hyp}, for $\|B\|_\infty$ sufficiently small and
+graphs in a fixed compact subset of the tube,
+\[
+                   |A(T)-A(C)|\le c'\mathcal F(\partial T).
+\]
+For the same small changes, weak convergence of the boundaries to
+zero suffices if their masses are uniformly bounded.
+\end{proposition}
+\begin{proof}
+Write $v$ for the piecewise section and $a$ for its labels.
+On each patch $\db_E v=-aBv$. With $q=-aB_z(v)$ the graph vectors
+in the preceding calculation are $X+q,J_0(X-q)$. The arithmetic
+mean of their squared lengths is $|X|^2+|q|^2$, whereas their
+K\"ahler evaluation is $|X|^2-|q|^2$. The area density is bounded
+above by the arithmetic mean. Thus, using fixed base and bundle
+norms and a finite atlas,
+\begin{equation}\label{eq:excess}
+           0\le A(T)-T(\Omega)\le c_1\|aBv\|_{L^2(C)}^2.
+\end{equation}
+There is no dependence on the complex slopes.
+
+For a smooth $E^\vee$-valued top form $h$ on $C$ solve
+$\db\eta=h$ with $\eta$ an $E^\vee$-valued $(1,0)$-form.
+Indeed $K_C\otimes E^\vee\simeq E$ is acyclic. For fixed $p>2$,
+elliptic estimates and Sobolev embedding give
+\[
+                 \|\eta\|_{C^0}\le c_2\|\eta\|_{W^{1,p}}
+                        \le c_3\|h\|_\infty
+\]
+by invertibility of this Dolbeault operator
+\cite[\S\S2.6 and 3.3--3.4]{wendl}. On the tube take
+$\lambda_\eta=\eta(v_{\rm taut})$ with a fixed compact cutoff
+equal to one near the graphs. In holomorphic coordinates where
+the cutoff is one,
+\[
+        d\lambda_\eta=h(v_{\rm taut})
+                   +\sum_j(\eta_z)_j\,dv_j\wedge dz .
+\]
+No $z$-derivative of $\eta_z$ occurs, so both comass norms are
+bounded by $c_4\|h\|_\infty$ even with the cutoff. Thus
+\[
+ \partial T(\lambda_\eta)=
+       \int_C h(v)-\int_C \eta_z(aB_z(v))\,d\bar z\wedge dz ,
+\]
+in local notation. Taking the supremum over $\|h\|_\infty\le1$ gives
+\[
+         \|v\|_1\le c_4\mathcal F(\partial T)
+                    +c_5\|B\|_\infty\|v\|_1 .
+\]
+Here $c_5$ uses only the base inverse estimate and the base and
+bundle metrics. Absorb the last term. Since the compact support
+bounds $|v|$, \eqref{eq:excess} and \eqref{eq:mass-area} prove
+the flat estimate.
+
+For $\|h\|_\infty\le1$ the forms $\lambda_\eta$ are precompact
+in $C^0$ by the $W^{1,p}$ bound. Weakly vanishing boundaries of
+bounded mass converge uniformly on these forms by a finite net
+argument. Absorption again gives $\|v\|_1\to0$ and area recovery.
+\end{proof}
+
+\begin{example}\label{ex:topology}
+Take the nonsplit extensions of distinct lines in
+Example~\ref{ex:extension}, with $D_{0,\tau}=D_{0,0}+\tau A$
+as in Section~\ref{sec:local}. Continuity of inversion gives a
+uniform $c_5$ near $\tau=0$. First take a small multiple
+$\delta R$ of the split positive dual for which the flat estimate
+holds throughout this neighbourhood. Then take $\tau\ne0$ so
+small that $\delta R+s\tau A$ is strictly positive against the
+split pairing for $0\le s\le1$. This uses compactness of the unit
+sphere bundle. Stokes gives injectivity on every cover throughout.
+
+Relative to $D_{0,\tau}$, the endpoint change $\delta R$ is invertible
+on each fibre and satisfies the flat estimate. The subline scheme
+is a reduced point, so Theorem~\ref{thm:area} excludes weak area
+recovery. For any weakly cancelling sequence with excess bounded
+away from zero the boundary masses must tend to infinity.
+\end{example}

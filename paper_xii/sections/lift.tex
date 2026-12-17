@@ -1,0 +1,118 @@
+\section{The class on the coarse surface}\label{sec:lift}
+
+\subsection{Lifting the structure group}
+For the repeated operator $D_*$ the odd obstruction bundle is
+$V_*\oplus V_*$ for an oriented real plane bundle on $\mathcal H$.
+The line equation is injective on every cover by the computation
+in Section~\ref{sec:flat}, and its real odd index is $-2$.
+The product orientation is the odd orientation by continuation from
+the complex reference. Use matching oriented orthonormal coframes
+$e^1,e^2$ and $e^3,e^4$ on the two copies. The anti-self-dual forms
+\[
+        e^{12}-e^{34},\qquad e^{13}+e^{24},\qquad e^{14}-e^{23}
+\]
+in exterior product notation are fixed under simultaneous rotations
+of the coframes and the deck sign. They give a frame on $B$.
+
+\begin{lemma}\label{lem:spin}
+For every operator of Theorem~\ref{thm:individual} one has
+$w_2(P)=0$ in $H^2(B;\ZZ/2)$.
+\end{lemma}
+\begin{proof}
+Interpolate from $D_*$ to $D$ in the full affine space. The odd
+operators need not remain injective. Over the gerbe times the
+interval choose a finite real supplement bundle $A'$ mapping to
+the target of \eqref{eq:coefficient} so that the augmented operators
+are onto. One can use copies of the underlying real plane of the
+sign line $M|_{\{c_0\}\times\mathcal H}$ at a fixed $c_0\in C$.
+In a root chart both this line and the target carry the sign,
+so real maps supplying any given local supplement vectors are
+equivariant. A finite cover of the compact parameter space and
+cutoffs on the coarse base supply the global supplement.
+
+Let $K'$ be the augmented kernel bundle. Its real rank is
+$\rank_\RR A'-4$. At either endpoint the projection $K'\to A'$ is
+injective with quotient $F$. The bundle of real homomorphisms
+$\Hom(K',A')$ descends over $B\times[0,1]$ since both bundles carry
+the sign. In it the fibre of injections retracts to a Stiefel
+manifold which is $3$-connected. Indeed successively choosing
+orthonormal vectors uses spheres of dimension at least four.
+Over $B^{(2)}\times[0,1]$, where $B^{(2)}$ is the two-skeleton
+of a triangulation of $B$,
+we can therefore extend the two prescribed endpoint injections
+through injections, since all relative cells have dimension at
+most three. The fibre is a point if $K'$ has rank zero. These need not
+be projections of the original kernels. Their quotients on the
+gerbe have coherent orientations from the determinant of the
+stabilized problem, using the same order of factors as at both
+endpoints. Their bundles of anti-self-dual forms descend to a
+homotopy on the coarse two-skeleton. There $P$ has the same second
+Stiefel--Whitney class as the framed reference. Restriction to the
+two-skeleton is injective on $H^2(B;\ZZ/2)$, as required.
+\end{proof}
+
+\subsection{The constant term}
+For an oriented four-plane bundle with Euler roots $x,y$, the
+nonzero rotation weight of its anti-self-dual forms is $x-y$.
+The splitting principle therefore gives
+\begin{equation}\label{eq:minus}
+                  \rho^*p_1(P)=p_1(F)-2e(F).
+\end{equation}
+We compute the first term by contracting to the Dolbeault problem.
+If $m=c_1(M)$ and $\pi$ denotes projection from the product with $C$,
+then
+\begin{equation}\label{eq:p1}
+                   p_1(F)=\tfrac23\pi_*(m^3)
+                   \quad\text{in }H^4(\mathcal H;\QQ).
+\end{equation}
+Indeed the real stable class of $F$ is the negative index of
+\eqref{eq:coefficient}, invariant under deletion of the order-zero
+terms by stabilization. For a complex virtual bundle its realification
+has $p_1=2\ch_2$. On the curve,
+$\ch(N)\operatorname{Td}(C)=2$ since $\deg N=2g-2$.
+The index formula \cite{as} now gives
+$-2[\pi_*(2\exp(-m))]_4=\tfrac23\pi_*(m^3)$, where the subscript
+denotes real cohomological degree. To apply the ordinary family
+formula, divide $M$ by its restriction at $c_0$. The quotient
+descends to $C\times B$. Tensoring the index by the inverse of
+the removed line restores the displayed formula by the projection
+formula. This computation only uses rational cohomology on the gerbe.
+
+Order the branch points by pulling back to $C\times C$ over $C^{(2)}$.
+On the product with the curve let $\Gamma_x,\Gamma_y$ denote the
+two graph divisors for the variable points. Twice the root class
+pulls back from $\Gamma_x+\Gamma_y$. Each graph has cube zero,
+and each of the two mixed products $\Gamma_x^2\Gamma_y$ and
+$\Gamma_x\Gamma_y^2$ has degree $2-2g=-2b$. Indeed the intersection
+of the two graphs is the small diagonal and the normal line of a
+graph restricted there is $TC$. The ordered root surface has degree
+$n$ over $C\times C$. Ordering and the gerbe weight each contribute
+a division by two. Hence
+\begin{equation}\label{eq:constant}
+        \int_{\mathcal H}p_1(F)
+               =\frac23\,\frac n4\,\frac{3(-2b)+3(-2b)}8
+               =-\frac{nb}4 .
+\end{equation}
+
+\begin{proof}[Proof of Theorem~\ref{thm:individual}]
+Lemma~\ref{lem:spin} lifts the oriented frame bundle through
+$\SU(2)\to\SO(3)$. With roots $u,-u$ of its associated two-plane
+$W$, the adjoint representation has weights $0,2u,-2u$ after
+complexification. Thus $p_1(P)=-4c_2(W)$. By
+\eqref{eq:orientation}, \eqref{eq:minus} and \eqref{eq:constant},
+\[
+ \tfrac12\langle p_1(P),[B]\rangle
+                  =-\frac{nb}4-2\epsilon(D)F_2(D).
+\]
+This proves the formula. Since $B$ is a connected closed oriented
+four-manifold, the integral determines the class $c_2(W)$.
+It is precisely the obstruction to a unit section of $W$ over a
+four-complex, by the sphere fibre $S^3$. Such a section completes
+to a special unitary frame and hence frames $P$. Conversely a
+frame of $P$ forces $p_1(P)=0$.
+\end{proof}
+
+At the repeated operator the frame above and \eqref{eq:constant}
+give $\int_{\mathcal H}e(F)=-nb/8$. The sign here uses the odd
+orientation. In a family the same index calculation fixes the
+stable real class without fixing the Euler class, as we now show.

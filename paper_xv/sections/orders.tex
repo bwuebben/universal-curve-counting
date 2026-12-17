@@ -1,0 +1,106 @@
+\section{Orders of vanishing and sharp examples}\label{sec:orders}
+
+\subsection{An obstruction from the first derivative}
+Since $Q_0=0$, the derivative $\dot Q_0$ is holomorphic for $E$
+by Lemma~\ref{lem:sym}. If nonsingular, it gives a splitting
+and $m(t)\ge ct$ by Taylor expansion. If singular, its determinant
+vanishes identically, so $\|\det Q_t\|_\infty=O(t^3)$.
+Proposition~\ref{prop:row} then gives $\gamma_8(t)=O(t^3)$.
+This proves the three equivalent conditions in
+Theorem~\ref{thm:orders}. The following refinement does not require
+the whole family to satisfy \eqref{eq:sym}.
+
+\begin{proposition}\label{prop:quartic}
+Assume \eqref{eq:initial} and $[\dot P_0,I]=0$. If $\dot Q_0$
+is singular, then $\gamma_{45}(t)=O(t^4)$.
+\end{proposition}
+\begin{proof}
+If $\dot Q_0=0$, use Lemma~\ref{lem:eight} for $E_t$ and the bound
+$\|B_t\|_\infty=O(t^2)$. Otherwise $E$ is an extension of a theta
+characteristic by itself. In a smooth splitting with first line
+$\Ker\dot Q_0$ write
+\[
+ \db_t=\begin{pmatrix}\db_\theta+a_t&\beta_t\\
+              c_t&\db_\theta+d_t\end{pmatrix},\qquad
+                    a_0=c_0=d_0=0.
+\]
+Set $T_t(u,w)=(u,tw)$. The following operators extend smoothly to zero,
+\[
+       \db_{G_t}=T_t^{-1}\db_tT_t=
+       \begin{pmatrix}\db_\theta+a_t&t\beta_t\\
+                  c_t/t&\db_\theta+d_t\end{pmatrix}.
+\]
+The distinguished subline at zero is now the second coordinate.
+Apply Lemma~\ref{lem:mass} to the first projection and a fixed
+product metric. For the resulting field $(u,w)$ the holomorphic
+field $v=T_t(u,w)$ of $f^*E_t$ has $\|v\|_f\ge c\|(u,w)\|_f$.
+Since $\dot B_0$ kills the first coordinate,
+\[
+                     |B_tT_t(u,w)|_C\le C t^2|(u,w)|.
+\]
+The metrics are uniformly equivalent and the equation on $v$
+has only this last term. This proves the claim.
+\end{proof}
+
+\subsection{The first normal derivative}
+We record the cost of realizing an equation on the given target.
+The construction works at any compatible $J$ and embedded
+$J$-curve with its orthogonal complex normal bundle.
+
+\begin{lemma}\label{lem:jet}
+Any smooth real zeroth-order change $A$ of the normal equation is
+induced by a compatible change fixing $J$ along the curve, supported
+in any prescribed tube. For small $\|A\|_\infty$ its $C^1$ cost
+is at most $K\|A\|_\infty$, uniformly for $J$ in a smooth compact
+family. Smooth families of changes can also be realized smoothly
+using a fixed tube.
+\end{lemma}
+\begin{proof}
+In normal direction $v$ prescribe the derivative of the change of
+$J$ to have lower left block $-2(Av)j$, upper right block its
+real metric transpose and zero diagonal blocks. This endomorphism
+$H_v$ is symmetric and anticommutes with $J$ since $Av$ is a
+$(0,1)$-form on the tangent plane. Thus $-H_vJ/2$ is infinitesimally
+symplectic and its commutator with $J$ is $H_v$. Extend it by
+symplectic transport along normal radii and cut off. Conjugate $J$
+by the exponential of this field. The normal linearization gains
+exactly $\tfrac12(-2(Av)j)j=Av$.
+
+For the cost bound take a cutoff at radius $r$ with
+$r\|\nabla A\|_\infty\le\|A\|_\infty$ and $r\|A\|_\infty\le1$.
+The field is $O(r\|A\|_\infty)$, so differentiation of the cutoff
+costs only $O(\|A\|_\infty)$. The same bound holds for all remaining
+first derivatives. A fixed cutoff instead gives the smooth family
+assertion.
+\end{proof}
+
+\begin{proof}[Completion of the proof of Theorem~\ref{thm:orders}]
+On a fixed cover carrying a nonzero holomorphic section of $E$
+the original field has quotient $O(t^2)$ by smoothness.
+For a splitting take $\db_t=\db_E$ and $Q_t$ equal to $t$ times
+the symmetric product pairing. This realizes quadratic order.
+
+For a nonsplit self-extension use \eqref{eq:spin}. The change of
+the diagonal Dolbeault operator is $\beta U_t$ with
+$U_t=\left(\begin{smallmatrix}0&1\\t&0\end{smallmatrix}\right)$.
+Its trace is zero and $U_t^\top Q_t+Q_tU_t=0$. Thus adjunction is fixed and $Q_t$
+holomorphic. Its two singular values in product metrics have orders
+$t,t^2$. Taking its dual in the fixed ambient metric preserves
+these orders up to constants. Lemma~\ref{lem:sym} gives the lower
+bound of order $t^4$, and Proposition~\ref{prop:quartic} gives
+the upper bound for every family starting at this bundle.
+Lemma~\ref{lem:jet} realizes both constructions by applying it to
+$D_t-\db_E$.
+
+In the remaining cases $H^0(K_C\otimes\Sym^2E^\vee)=0$ by the
+endomorphism alternatives following Lemma~\ref{lem:sym}.
+This vanishing persists for small $t$, since normalized holomorphic
+sections on a sequence would have a nonzero smooth limit.
+Now $Q_t=0$ and Lemma~\ref{lem:eight} applies.
+\end{proof}
+
+In \eqref{eq:spin} the nearby null lines have slopes $\pm\sqrt t$.
+They have degree $b$ and the form on either line paired against
+the ambient plane has norm of order $t^{3/2}$ on unit vectors.
+The corresponding holomorphic fields therefore give cubic
+quotients. We next determine when a double cover can do better.

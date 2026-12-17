@@ -1,0 +1,235 @@
+\section{The fixed determinant at the singular endpoint}\label{sec:fixed}
+
+We replace the small segment \eqref{eq:scales} by a path starting
+at the same operator and keeping the same determinant. Applying
+Theorem~\ref{thm:det} directly to the closed interval would be
+invalid. At $d=0$ there is a kernel. Even on the open interval
+the error in \eqref{eq:osc} need not be smaller than $d^8$.
+
+\subsection{A change in the quotient}
+Use the disks of \eqref{eq:eta} and sum the disjoint terms $H_n,B_n$
+of \eqref{eq:wave} in frames common to both copies of $F$. Their
+product is $-\eta P$. Let $L$ be a smooth antilinear coefficient
+on the second copy supported in a fixed open set with closure
+disjoint from $D$, containing the supports of the bumps. Choose
+a scalar form $\gamma$ away from $D$ representing a generator of
+the cokernel of $\db+\eta$. We allow two complex coefficients
+$q=(q_0,q_1)$ in the lower left entry. With $\lambda=1-d^2$ set
+\begin{equation}\label{eq:actual}
+  \mathcal P_n(d,t,q,L)=D_{\lambda,t}+d^2\eta P+d(B_n+L)
+       +t\begin{pmatrix}0&0\\q_0\gamma+q_1R_\gamma&0\end{pmatrix}.
+\end{equation}
+The trace of the change in the complex-linear part from $D_1^0$
+is identically zero. We shall take $L=L_n$ tending rapidly to zero
+and $q=q_n(d)$ tending to zero with $n$. All supports here and in
+\eqref{eq:pert} avoid fixed small disks about the two points of $D$.
+
+Consider the chart of \eqref{eq:normalized} near $T=F$. Make
+the substitution $1+dH_n$ on the sheets, using the phase of the
+root in its antilinear entry downstairs. In the normalized variables
+this entry has also the factor $\xi$. The first component and its
+mean are unchanged. In the twisted equation the product of the two
+antilinear entries still gives $-\eta P$ since the phase times its
+conjugate is one. Differentiating the phase costs a bounded factor
+on the support. Thus in this chart the substituted operators with
+$L=0$ differ from $D_{\lambda,t}$ with the same $q$ correction by
+$O(n^{-1/2})$ from $W^{1,p}$ to $L^p$. This estimate holds also
+after any fixed number of derivatives in $d,t,z,q,\xi$. Indeed
+the frequencies in this chart are independent of these parameters.
+No spatial derivative of an oscillating remainder is required.
+
+Use a fixed projection along $\CC\gamma$ onto the range of
+$\db+\eta$ in the second equation. Solve this projection and the
+first equation as in Section~\ref{sec:open}. Write
+$F_n(d,t,\xi,q,L)$ for the coefficient of $\gamma$ left over.
+In the absence of the entire change $d^2\eta P+d(B_n+L)$
+denote the result by $F_\infty(d,t,\xi,q)$. With $L$ rapidly
+decreasing in smooth norms, $F_n\to F_\infty$ smoothly in the
+finite parameters on a common small closed neighbourhood and
+the whole phase circle. This follows from the operator estimate
+and the implicit function theorem, or by differentiating with the
+uniformly bounded inverse of the projected derivative. The fixed
+projection is permissible since $\gamma$ still complements the
+range of $\db+\lambda\eta$ there. In particular
+\eqref{eq:residual} uses the trivialization by $[\gamma]$.
+For each fixed $n$ the substitution changes only the unknown in
+the second component. It leaves the projected equations and the
+output coordinate unchanged as equations on the original variables.
+Thus the same germ of $F_n$ is obtained without the substitution.
+
+\subsection{Removal of the linear term}
+At $t=0$ the projected solution is $(u,v,z)=(1,0,0)$.
+Its second equation to first order in $t$ involves only the
+derivative of $v$ and the prescribed lower column. In the
+unnormalized equations this is real linear in the original
+constant $w$. The projection is complex linear, and the real
+operator to invert in this lower block is independent of $w$.
+Equivalently multiply the normalized first variation back by $w$
+and use $w\xi=\bar w$. Therefore
+\[
+         \partial_t F_n(d,0,\xi,q,L)=c_0+c_1\xi ,
+\]
+where the pair is real affine in $q$. At $d=0$ the map $q\mapsto
+(c_0,c_1)$ is the identity, since $[\eta]_{\db+\eta}=0$.
+It remains invertible on a common interval for large $n$.
+Choose $q_n(d)$ to make both entries zero. It is smooth and
+$q_n(0)=0$. The limiting choice is identically zero by the
+first variation in \eqref{eq:normalized}, so $q_n\to0$ smoothly
+on the interval. In the following formulas use this choice, with
+its dependence on $L$ understood. We get
+\begin{equation}\label{eq:jet}
+    F_n(d,t,\xi,q_n(d),L)
+           =t^2 A_n(d,\xi)+O(t^3),\qquad A_n(0,\xi)=0 .
+\end{equation}
+The last equality uses the canonical determinant cancellation at
+$d=0$. For the limiting problem the simple zero gives
+\[
+           A_\infty(d,\xi)=c\,d^2\xi^2+O(d^4),\qquad c\ne0 .
+\]
+Smooth convergence alone does not imply that the derivative of
+$A_n$ at zero vanishes. We arrange that equality exactly.
+
+\begin{lemma}\label{lem:moments}
+One can choose $L_n$ in a fixed finite-dimensional space of
+smooth antilinear coefficients of the indicated support so that
+$L_n=O(n^{-k})$ in every smooth norm for every $k$ and
+$\partial_d A_n(0,\xi)=0$ for every $\xi$.
+\end{lemma}
+\begin{proof}
+Compute the germ in the original variables, before substitution.
+All terms involving $\lambda$ or $d^2\eta P$ have zero derivative
+in $d$ at zero. Thus the derivative in the assertion is a fixed
+real-linear function $\mathcal M$ of $B_n+L$, independent of $n$
+except for its argument. This includes the derivative of the
+choice of $q_n$, obtained by solving the two coefficient equations
+above with identity derivative in $q$.
+
+We compute $\mathcal M$ explicitly. Write $D'=\db+\eta$,
+let $\pi$ annihilate its image with $\pi\gamma=1$, and put
+$b'=\rho_{s_0}(B_n+L)$ in the common quotient frame, acting on
+conjugate scalars. Write $R=(dr)_0$ for the real differential
+in \eqref{eq:phasejet}. At $d=0$ the coefficients of $t$ in
+$(u,v,z)$ are $(0,\xi,\xi\beta)$ and the coefficient of $t^2$
+in $v$ is $\xi^2 V$, where
+\[
+                     D' V=\beta-f\eta .
+\]
+The right side is in the image by the cancellation at $\lambda=1$.
+The added quotient term in the normalized equation is
+$d\xi r_z b'\bar v$. Its coefficient of $dt$ is $b'$, so
+$q_0'(0)=-\pi b'$ and $q_1'(0)=0$. If $(U,W,Z)$ are the
+coefficients of $dt$ in $(u,v,z)$, they are independent of $\xi$
+and solve
+\[
+ D'W=-b'+\gamma\pi b',\qquad \db U-Z+\beta W=0,\qquad
+                         \operatorname{mean} U=0 .
+\]
+Taking the coefficient of $dt^2$ in the remaining equation gives
+\[
+ \begin{aligned}
+ \partial_d A_n(0,\xi)
+   ={}&\xi^{-1}\pi\bigl(b'(\bar V+\bar f)\bigr)\\
+      &-\xi\pi\bigl(Z+\beta W+b'f+\eta(\bar U+R(Z))\bigr).
+ \end{aligned}
+\]
+Indeed $-zv$ gives $-\xi(Z+\beta W)$, and differentiation of
+$-t\xi r_z\eta\bar u$ gives $-\xi\eta(R(Z)+\bar U)$.
+The remaining terms come from the added quotient term using
+$R(\xi\beta)=-\xi f+\xi^{-1}\bar f$. The $q_0'$ term has no
+contribution here since $[t]u=0$ at $d=0$. Thus at most four
+real linear conditions are required.
+
+Each resulting real scalar functional is integration against a
+smooth test on the support. Indeed move the fixed inverses to
+the other side of the pairing in reverse order. The adjoints
+of the supplemented Dolbeault inverses preserve smooth inputs by
+elliptic regularity, since means, cohomology projections and
+supplements can all be taken with smooth tests. This also proves
+the assertion for the finite scalar operations used to find
+$q_n'(0)$. In particular there is no evaluation of the oscillation
+at a moving zero of $s_z$.
+
+Repeated integration by parts along each nonzero constant phase
+gradient gives $\mathcal M(B_n)=O(n^{-k})$ for all $k$, despite
+the factor $\sqrt n$. In the space of allowed smooth coefficients
+choose finitely many whose images are a real basis of the image of
+$\mathcal M$. Apply the resulting fixed right inverse on the image
+to $-\mathcal M(B_n)$. This gives $L_n$ as asserted.
+\end{proof}
+
+With this choice $A_n\to A_\infty$ in $C^2$ and the values and
+first $d$ derivatives at zero agree exactly. Taylor's integral
+remainder now gives
+\[
+       |A_n(d,\xi)-A_\infty(d,\xi)|\le o_n(1)d^2
+\]
+uniformly. In particular, for $t=d^3$ we have
+\[
+ \left|d^{-8}F_n(d,d^3,\xi,q_n(d),L_n)-c\xi^2\right|
+                 \le C d^2+o_n(1)+C d .
+\]
+The last term comes from the uniform cubic remainder in
+\eqref{eq:jet}. First choose $d_0>0$ with $C(d_0^2+d_0)<|c|/4$,
+then choose $n$ large enough to make the middle term smaller
+than $|c|/4$. A single frequency now gives a lower bound
+$|c|d^8/2$ for the modulus of the residual on the whole interval
+$0<d\le d_0$.
+
+\subsection{Excluding all other roots}
+We justify that no failures escape the preceding chart. Suppose
+otherwise for a sequence $n\to\infty$ and $0<d\le d_0$. Undo the
+change of unknown on the sheets. By \eqref{eq:osc} the new sections
+satisfy \eqref{eq:close} relative to $D_{\lambda,t}$, since the
+additional coefficients $q_n,L_n$ tend uniformly to zero. A positive
+limit of $d$ is impossible by Lemma~\ref{lem:square} and
+Section~\ref{sec:open}. If $d\to0$ the base is still excluded by
+acyclicity. For odd solutions the limiting square must be a nonzero
+constant multiple of the square arising from the unique exceptional
+double of $E$, hence of $s_0$ in the subline $F^2$. Indeed the
+section upstairs is the tautological root times a constant in
+$F/T$. The untransformed squares have the same uniform limit since
+the substitution is uniformly close to the identity.
+
+Every branch value is a zero of the square. Outside the two small
+disks about $D$ there are none for large $n$. Inside these disks
+all changes as well as $\eta,\beta$ vanish, so in a holomorphic
+frame the square of the first component of the original section
+is holomorphic downstairs. Uniform convergence and the argument
+principle give exactly one simple zero on each disk. Such a zero
+must be a branch value since elsewhere the component is locally
+a square. Thus there are exactly two branch values, each approaching
+the corresponding point of $D$.
+
+The root tends to $F$ as well. On the complement of the disks the
+two values of the first component are the two square roots of a
+nowhere-zero section of $F^2$ uniformly close to a constant times
+$s_0$. The ratio has a single-valued square root there. This
+identifies the sign covers on the complement, and each has the
+unique simple branched filling on the disks. Equivalently take a
+limit in the finite cover of the divisor space parametrizing the
+roots. The limiting divisor is simple and this monodromy identifies
+its root with $F$. In the resulting chart the substituted coefficient
+operators converge in norm to the initial operator, by the estimates
+after \eqref{eq:actual}. Normalize the coefficient sections in
+$W^{1,p}$. A subsequence converges in this norm to a nonzero vector
+in the initial kernel, by the elliptic estimate on a complement of
+that kernel. Its first mean is nonzero, so the normalized solutions
+lie in the implicit chart. This contradicts \eqref{eq:jet} with
+the lower bound just proved.
+
+\subsection{Completing the path}
+At $d=d_0$ alone join \eqref{eq:actual} back to
+$D_{\lambda,t}$, temporarily allowing the determinant to move.
+Multiply $d(B_n+L_n)$ by $u$, $d^2\eta P$ by $u^2$ and the
+$q_n$ correction by $u$, decreasing $u$ from one to zero.
+The substitution $1+udH_n$ and Lemma~\ref{lem:square} work
+uniformly on this compact segment since the limiting operator
+is now a fixed member of $\UU_2$. Choose one sufficiently large
+finite $n$ for both arguments. Continue by Section~\ref{sec:join}
+to the balanced model. The path from the end of the initial
+fixed-determinant segment to that model lies wholly in $\UU_2$,
+with both ends inducing the same determinant. Apply
+Theorem~\ref{thm:det} to this compact path relative to its ends.
+After smooth reparametrizations at the joins the whole path is
+smooth, also at zero since the initial frequency is fixed.
+This proves the operator assertion in Theorem~\ref{thm:example}.

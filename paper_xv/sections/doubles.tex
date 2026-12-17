@@ -1,0 +1,132 @@
+\section{Products of odd fields on double covers}\label{sec:double}
+
+Fix the family \eqref{eq:spin} with $[\beta]\ne0$.
+Acyclicity implies $H^0(\theta)=0$. For a nonzero holomorphic
+differential $s$ write its divisor uniquely as
+\[
+             (s)=2D+R,\qquad R\ \text{reduced}.
+\]
+The effective divisors $D,R$ can meet, and $R=0$ is allowed.
+Use the Serre pairing to put
+\[
+       \mathcal E_C=\bigcup_{s\ne0}
+             \PP\Ann H^0(K_C(-D))\subset\PP H^1(C,\OO_C).
+\]
+An empty projectivization contributes nothing. We use the condition
+\begin{equation}\label{eq:pencil}
+          h^0(\OO_C(D))=1\qquad\text{for every such }s .
+\end{equation}
+
+\begin{theorem}\label{thm:generic}
+Under \eqref{eq:pencil}, $\mathcal E_C$ is a closed algebraic set
+of dimension at most $g-2$. Outside this set $\gamma_2(t)\asymp t^3$.
+\end{theorem}
+
+\begin{proof}[Dimension and closedness]
+On each multiplicity stratum of projective differentials mark the
+zeros on a finite cover. At a general smooth point tangent
+differentials vanish to order at least $m-1$ at a zero of order
+$m$, by differentiating the local factorization with moving zero.
+In particular they lie in $H^0(K_C(-D))$, of dimension $g-d$
+for $d=\deg D$ by \eqref{eq:pencil}. Modulo scaling the dimension
+bound is $g-d-1$. The projective annihilator has dimension $d-1$
+when nonempty. There are finitely many multiplicity patterns.
+
+For closedness, for each $1\le j\le g-1$ use the projective
+incidence of $([s],D')$ with $\deg D'=j$ and $2D'\le(s)$.
+Then $D'\le D$, so $h^0(\OO_C(D'))=1$. The annihilators have
+constant rank $j$ and form a vector bundle by restriction of
+differentials to $D'$. Their projectivization has closed image.
+The union of these images equals $\mathcal E_C$ by inclusion of
+the smaller annihilators in the larger ones.
+\end{proof}
+
+\subsection{Compactness on the fixed curve}
+Use product metrics on the two copies of $\theta$, with the
+metric induced from $K_C$. We suppress pullbacks of the coefficients.
+The squared norm of the equation is uniformly comparable by
+\eqref{eq:squares} to
+\begin{equation}\label{eq:energy}
+  \|\db u+\beta w\|_2^2+\|\db w+t\beta u\|_2^2
+             +t^4\|u\|_f^2+t^2\|w\|_f^2 .
+\end{equation}
+Here $\db$ on each component is the pulled-back spin operator.
+The constants are independent of the cover. The preceding section
+gives $\gamma_2(t)\le Ct^3$.
+
+Suppose there are fields of product norm one along a sequence
+$t\downarrow0$ for which \eqref{eq:energy} is $o(t^3)$.
+On a connected double the even and odd parts for the involution
+are orthogonal for both expressions. Even fields descend in
+$W^{1,2}$ on the base by conformal invariance of Dirichlet energy
+and removal at the finitely many branch values. The triangular
+Dolbeault operator on the base at zero is invertible by acyclicity
+and index zero. The base quotient is bounded below uniformly.
+Discarding the even part and normalizing, we obtain odd fields
+satisfying
+\begin{equation}\label{eq:odd}
+ \begin{aligned}
+  \|u\|_f&\longrightarrow1,&\quad \|w\|_f&=o(\sqrt t),\\
+  \db u&=-\beta w+o_{L^2}(t^{3/2}),&
+  \db w&=-t\beta u+o_{L^2}(t^{3/2}).
+ \end{aligned}
+\end{equation}
+
+\begin{lemma}\label{lem:products}
+On any sequence of connected doubles let $u,v$ be odd fields in
+the pulled-back spin line with bounded weighted norms and bounded
+$L^2$ norms of their Dolbeault derivatives. The products $u^2,uv,v^2$
+descend to sections of $K_C$ precompact in every finite $L^q$,
+$1\le q<\infty$.
+\end{lemma}
+\begin{proof}
+The Chern identity on the smooth source gives
+\[
+         \|\nabla u\|_2^2\le 2\|\db u\|_2^2+C\|u\|_f^2
+\]
+since the curvature is pulled back. The norm of $u$ is single-valued
+on $C$. The derivative inequality for the norm and conformal
+invariance give a bounded $W^{1,2}$ norm there, hence bounded
+norms in all finite $L^q$. The product rule and H\"older's inequality
+give bounded $W^{1,p}$ norms of the products for $1<p<2$.
+The estimates off the branch set extend over it. For each cover
+separately the fields are bounded upstairs, so the boundary terms
+on small circles tend to zero. All bounds after removal use only
+the integrals, independently of the number of circles. Compact
+Sobolev embedding on $C$ proves the lemma.
+\end{proof}
+
+After passage to a subsequence $u^2$ converges to a holomorphic
+differential $s$ by \eqref{eq:odd} and the product rule in
+distributions. The limit is nonzero since
+$\|u^2\|_{L^1(C)}=\|u\|_f^2/2$. There is no sequence of odd unit
+fields $v$ complex orthogonal to $u$ with $\db v\to0$ in $L^2$.
+Indeed the product limits $h,k$ of $uv,v^2$ would be holomorphic
+and satisfy $h^2=sk$, $k\ne0$. Thus $h/s$ is meromorphic with
+poles bounded by $D$ and is constant, say $c$, by \eqref{eq:pencil}.
+Now $(v-cu)^2\to k-2ch+c^2s=0$ in $L^1$, contradicting orthogonality.
+
+\begin{proof}[Completion of the proof of Theorem~\ref{thm:generic}]
+Project $w=c_tu+z$ with $z$ complex orthogonal to $u$. We have
+$|c_t|=o(\sqrt t)$ and
+\[
+                        \db z=-t\beta u+o_{L^2}(t)
+\]
+since $c_t\beta w=o_{L^2}(t)$. If $\|z\|_f/t$ were unbounded,
+normalizing $z$ along a subsequence would give the excluded second
+field. Thus $\|z\|_f=O(t)$. Apply Lemma~\ref{lem:products} to
+$u,v=z/t$. The limits of $uv,v^2$ now satisfy
+\[
+          \db h=-\beta s,\qquad \db k=-2\beta h,\qquad h^2=sk.
+\]
+The equations pass to distributions by the product rule and the
+bounds in the lemma. Elliptic regularity gives smoothness.
+Locally take $\db a=\beta$. Both $h+as$ and $k+2ah+a^2s$ are
+holomorphic, and the square of the first is $s$ times the second.
+It follows that $h/s+a$ has poles bounded by $D$. Hence $h/s$
+extends as a smooth section of $\OO_C(D)$ with derivative $-\beta$
+under the natural inclusion $\OO_C\to\OO_C(D)$. The class $[\beta]$
+dies in $H^1(\OO_C(D))$, or equivalently annihilates
+$H^0(K_C(-D))$. This excludes every sequence with quotient $o(t^3)$
+outside $\mathcal E_C$ and proves the required uniform lower bound.
+\end{proof}

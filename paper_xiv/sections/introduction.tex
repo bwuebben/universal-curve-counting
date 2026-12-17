@@ -1,0 +1,240 @@
+\section{Introduction}
+
+Can the degrees of two normal lines at the end of a deformation
+be read from the images of curves along the way? Consider a
+genus-three curve $C$ in a complex threefold with trivial canonical
+bundle. Suppose its normal bundle has no sections. Keep $C$
+pseudoholomorphic while deforming the almost complex structure,
+fixed along $C$, until the normal equation couples two lines
+of canonical product by the positive term in \eqref{eq:positive}.
+For degrees $2,2$ and $4,0$ alike, the final equation has zero
+kernel on every cover. Even the signs of the two base operators
+agree.
+
+For degrees $4,0$, other images must approach $C$ at an interior
+parameter. Maps of degree at most two and genus at most eight
+already suffice. For degrees $2,2$ the image can remain isolated,
+as one sees by turning on the coupling on a split acyclic bundle.
+If it does, the original normal bundle must contain a line of
+degree two. Whether that line has a holomorphic complement is a
+different question.
+
+The obstruction comes from letting the branch values of double
+covers vary. We compute the degree of a normal equation on
+a small neighbourhood of the covers of $C$. Isolation excludes
+zeros on the boundary and keeps the degree constant even as the kernel of the linearization jumps.
+Two consecutive choices of the number of branch values then
+constrain the initial bundle and the final degrees separately.
+
+\subsection{Continuation of an isolated image}
+Let $C$ now be a closed connected Riemann surface of genus $g\ge2$,
+embedded in a compact smooth six-manifold $X$. Put $b=g-1$ and
+$K=K_C$. Let $J_t$, $0\le t\le1$, be a smooth family of almost
+complex structures making $C$ pseudoholomorphic, with fixed
+restriction to $TX|_C$. Assume $\langle c_1(TX),[C]\rangle=0$.
+It suffices that the family be defined near $C$. The complex
+normal bundle $N$ has degree $2b$. Denote the induced real
+Cauchy--Riemann operators by $D_t$. Their complex-linear parts
+are Dolbeault operators and their antilinear parts have order zero.
+
+A map into a tube has degree $k$ if its homology class there
+is $k[C]$. This uses only the retraction in homology. We say
+that $C$ \emph{remains isolated through genus $H$ in degrees one
+and two} if on each closed subinterval of $(0,1]$ there is a
+common tube in which every $J_t$-holomorphic map of degree one
+or two from a smooth connected closed curve of genus at most $H$
+has image $C$. The source complex structure can vary. Multiple
+covers of $C$ are allowed. There is no uniform radius condition
+as $t$ tends to zero.
+
+For comparison we use holomorphic lines $L,M$ with $LM=K$ and
+degrees $b+a,b-a$, $a\ge0$. Products of lines denote tensor products.
+Let $Q$ be their symmetric product, $Q((u,v),(u',v'))=uv'+u'v$.
+Take an orthogonal Hermitian metric $h$, linear in the first
+variable, and a positive area form $\omega$ on $C$. A \emph{positive
+split model} on $N$, identified smoothly with $L\oplus M$, is
+\begin{equation}\label{eq:positive}
+         \db_{L\oplus M}+R,\qquad Q(w,Rv)=h(w,v)\omega .
+\end{equation}
+We identify $dz\otimes d\bar z$ with $dx\,dy$ for $z=x+iy$.
+The coefficient $R$ is antilinear. For any nonconstant holomorphic
+cover $f$ and any solution $v$ of the pullback equation,
+$d\operatorname{Re}(iQ(v,v)/4)=|v|^2f^*\omega$ using $df$ on the
+canonical factor. This follows by differentiation away from
+ramification and extends by continuity. Integration proves
+injectivity, for every choice of the degrees. We call the degrees
+\emph{balanced} when $a=0$.
+
+We allow a path of normal operators from $D_1$ to
+\eqref{eq:positive}. For an integer $r$ the required comparison
+through $r$ pairs of branch values means that along this path the
+operator is injective on the base, on every connected unramified
+double and on every smooth connected double with at most $2r$
+simple branch values. All paths of operators have fixed symbol
+and are continuous in smooth coefficients. A constant path is
+allowed. This hypothesis concerns only the comparison beyond $D_1$.
+
+\begin{theorem}\label{thm:main}
+Suppose $D_0=\db_E$ for an acyclic holomorphic bundle $E$.
+Suppose $C$ remains isolated in degrees one and two through genus
+$3g-1$ and $D_1$ admits comparison through $g$ pairs of branch
+values with a positive split model of degrees $b\pm a$. Then
+$a=0$ and there is an exact sequence of acyclic holomorphic lines
+\[
+           0\longrightarrow F\longrightarrow E\longrightarrow G
+                         \longrightarrow0,\qquad \deg F=\deg G=b .
+\]
+The assertion about $E$ already holds with genus bound $3g-2$
+and comparison through $g-1$ pairs.
+\end{theorem}
+
+Here acyclic means that both cohomology groups vanish. No
+injectivity is required of the normal equations for $0<t<1$.
+The genus bounds refer to domains, including the possibility that
+a degree-one image moves. The conclusions concern different ends.
+The first identifies the degrees of the comparison model. The
+second identifies the degrees in the graded bundle of the original
+complex equation. In particular it excludes a stable initial bundle
+even for a balanced comparison. Under holomorphic adjunction
+$G=KF^{-1}$. If the initial embedding is holomorphic in a complex
+threefold, the quotient of the conormal bundle onto $F^{-1}$
+defines a ribbon, a double structure on $C$ with square-zero
+ideal $F^{-1}$. In the projective case its structure sheaf
+realizes the smallest Euler characteristic of a stable pair of
+cycle $2[C]$.
+
+\subsection{What the determinant can constrain}
+One might hope for a splitting theorem by imposing adjunction
+along the whole deformation. To formulate this question precisely
+fix a smooth determinant identification and prescribe a Dolbeault
+operator $\Delta$ on $\det N$. For a real operator $D$ we constrain
+the determinant operator induced by its complex-linear part
+$(D-iDi)/2$. This specifies an operator on a marked line, a stronger
+condition than fixing its isomorphism class.
+
+Let $\UU_2$ be the space of smooth real Cauchy--Riemann operators
+on $N$ injective on the base and on every smooth connected double,
+with no bound on ramification. Use the smooth topology and take
+no quotient by gauge transformations. Let $\UU_2(\Delta)$ be
+the subspace with the prescribed determinant.
+
+\begin{theorem}\label{thm:det}
+For every $\Delta$ the inclusion
+$\UU_2(\Delta)\longrightarrow\UU_2$ is a weak homotopy equivalence.
+More precisely, every continuous family in $\UU_2$ over a compact
+metrizable space can be deformed into $\UU_2(\Delta)$ relative
+to a closed subset on which it already has determinant $\Delta$.
+\end{theorem}
+
+The deformation inserts a rapidly oscillating antilinear coefficient.
+After a small real change of the unknown, its product with the
+change of variable has a prescribed complex-linear part. The
+remaining error is small in a first-order estimate. The square
+of an odd section gives a compactness argument on the base which
+is uniform in the number of branch values. This result concerns
+degree at most two. We do not know if the inclusion has the same
+property for operators injective on all finite covers.
+
+Theorem~\ref{thm:det} cannot by itself handle an initial equation
+with a kernel on a double. Such a kernel is unavoidable for the
+extension in Theorem~\ref{thm:main}, since $F^2$ has a nonzero
+section by Riemann--Roch. Taking a square root of this section
+on the normalization gives a kernel, and acyclicity excludes
+the disconnected case. We next address this endpoint directly.
+
+\subsection{A nonsplit bundle with a unique maximal subline}
+A sufficient condition for an isolated image in every degree
+is a smooth closed real two-form on a tube satisfying
+\begin{equation}\label{eq:twoform}
+ \Omega_x=0\quad(x\in C),\qquad
+ \Omega_x(w,Jw)\ge c\,\operatorname{dist}(x,C)^2|w|^2,\qquad c>0 .
+\end{equation}
+The first condition means tensor vanishing. Indeed $\Omega$ is
+exact since the tube retracts onto $C$, so its integral over a
+closed curve vanishes. The inequality forces the required support.
+The existence of such forms for compatible structures approaching
+a complex embedding is related to the scheme of maximal sublines
+in \cite{boundary}. Two distinct sublines and one nonreduced
+subline can both occur there. The following example has just one
+reduced point.
+
+\begin{theorem}\label{thm:example}
+Let $C$ have genus two, $F$ be a general line of degree one,
+and $E$ a nonsplit extension of $KF^{-1}$ by $F$. There is a
+smooth path from $\db_E$ to a positive split model on
+$F\oplus KF^{-1}$ with the determinant Dolbeault operator fixed
+and with $D_t\in\UU_2$ for every $t>0$.
+
+One can realize $C$ with normal bundle $E$ on a smooth quintic
+threefold and the path by compatible almost complex structures
+with fixed K\"ahler form and fixed restriction to $TX|_C$.
+The image remains isolated in degrees one and two through each
+fixed genus bound. Yet no sequence of compatible structures
+fixed along $C$ and converging smoothly to the original complex
+structure admits \eqref{eq:twoform}, even allowing the tubes,
+forms and positive constants to vary.
+\end{theorem}
+
+The difficulty in this example can be seen already at the unique
+exceptional double. After solving for the root and the range
+variables there remains one complex equation. An ordinary
+first-order perturbation gives a translated circle when the
+phase of the kernel vector varies modulo sign. Our construction makes the single root supply the combined
+winding of the two roots of a split pair.
+We cancel the first variation and construct a second variation
+with twice the winding. At the canonical determinant its leading
+coefficient vanishes by a residue identity. To keep the determinant
+fixed we must control the error of the oscillatory construction
+to higher order than this cancellation. A finite list of moment
+conditions suffices. We then exhibit a path all the way to the
+split model, without assuming that a numerical invariant classifies
+the components.
+
+\subsection{Relation to curve counting and plan of proof}
+Local contributions of multiple covers enter the cluster method
+of Ionel and Parker \cite{ip}. Generic super-rigidity is studied
+by Wendl \cite{wen}, and the relation between rigidity and nearby
+images by Doan and Walpuski \cite{rigid}. Bifurcations of embedded
+curves in Calabi--Yau threefolds are studied by Bai and Swaminathan
+\cite{bs}. Chambered invariants of real Cauchy--Riemann operators
+\cite{dw} concern the dependence on the component of the equation.
+Our question is what follows if the same embedded image stays
+isolated during one specified deformation. In particular we do
+not assume that every local contribution admits such a deformation.
+A collection of curves could stay in a common neighbourhood while
+the individual images separate or merge.
+
+Section~\ref{sec:doubles} computes the Euler numbers of families
+of odd equations on the base. The construction for two branch
+values in \cite{double} is extended here to any even number.
+For example in genus three the values are
+\begin{center}
+\begin{tabular}{lrrr}
+\toprule
+Branch values & $2$ & $4$ & $6$\\
+\midrule
+Complex index & $16$ & $0$ & $0$\\
+Positive model of degrees $(2,2)$ & $-32$ & $4$ & $0$\\
+Positive model of degrees $(4,0)$ & $-160$ & $100$ & $-24$\\
+\bottomrule
+\end{tabular}
+\end{center}
+The complex index row computes an Euler number of a cokernel
+bundle only when the corresponding family is injective.
+For six branch values acyclicity on the base guarantees this.
+For four, the absence of a degree-two subline would guarantee
+it. These are the two comparisons used in the proof.
+
+To turn the comparison into a statement about images we must
+divide the odd part of a nonlinear equation by the square root
+$e$ of the branch section. Differentiating the two sheets first
+would introduce an uncontrolled logarithmic derivative of $e$.
+In Section~\ref{sec:maps} we correct a disk tangent to the odd
+field to second order before dividing. The resulting equation
+extends continuously through simultaneous branch collisions. The degree is an obstruction to isolation and
+has no interpretation here as a count of distinct curves.
+Section~\ref{sec:ends} proves Theorem~\ref{thm:main}.
+Section~\ref{sec:det} proves Theorem~\ref{thm:det} independently.
+Sections~\ref{sec:open}--\ref{sec:fixed} construct the path in
+Theorem~\ref{thm:example}, and Section~\ref{sec:compact} gives
+its projective realization and the obstruction to \eqref{eq:twoform}.

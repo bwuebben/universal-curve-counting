@@ -1,0 +1,218 @@
+\section{Stability of area recovery}\label{sec:stability}
+
+Throughout this section we assume only semistability and
+$\det E\simeq K_C$. We use \eqref{eq:recovery} without requiring
+uniqueness of the minimizing graph. Denote by $\mathcal A$ the set
+of smooth antilinear $B$ satisfying \eqref{eq:recovery} on some tube.
+Each sequence of subdivisions uses a single fixed $B$.
+
+\subsection{A necessary inequality}
+Give $C$ and $E$ Hermitian metrics. Use the full tensor norm on forms,
+the real metric product $(\ ,\ )$, and the complex metric $h$ linear
+in its first argument. For
+$Q\in V=H^0(C,K_C\otimes\Sym^2 E^\vee)$ define its metric dual $P_Q$
+by
+\[
+       Q(w,v)=h(w,(P_Q)_zv)\,dz,\qquad P_Q=(P_Q)_z\,d\bar z .
+\]
+This convention differs from \eqref{eq:dual}. It makes sense also
+for singular $Q$. In a conformal coordinate with $Q=q_z\,dz$,
+\[
+              (P_Qv,Bv)\,dA=2\Rea q_z(v,B_zv)\,dx\,dy .
+\]
+
+\begin{lemma}\label{lem:weaktest}
+If $0\ne B\in\mathcal A$, some nonzero $Q\in V$ satisfies
+$(P_Qv,Bv)\ge0$ for every $v$. Conversely, if the product is
+strictly positive whenever $Bv\ne0$, then $B\in\mathcal A$.
+\end{lemma}
+
+\begin{proof}
+The equivalence of \eqref{eq:recovery} and \eqref{eq:unchanged}
+in Theorem~\ref{thm:area} uses the subdivision lemma and calibration.
+Neither uses the vanishing of $H^0(C,E)$. We spell out the change
+to the proof of Theorem~\ref{thm:local} which extracts the inequality
+from \eqref{eq:unchanged}.
+
+The nefness used in Section~\ref{sec:boundary} still holds. On sections
+it is the degree bound for sublines, and the adjunction argument on
+multisections is unchanged. Thus the interpolation, domination and
+higher weight vanishings of Section~\ref{sec:currents} still apply.
+The additional holomorphic two-forms in the moment calculation have
+weight one, with coefficients in $H^0(K_C\otimes E^\vee)\simeq H^0(E)$.
+They change sign under $\iota(x,v)=(x,-v)$.
+
+Suppose the asserted $Q$ did not exist. Form the smooth positive
+density $T_1$ as in Section~\ref{sec:local}, reserving a positive
+density near a point where $(B_zv)_j\ne0$ and cancelling the symmetric
+moments. Replace it by $(T_1+\iota_*T_1)/2$. Fibre negation preserves
+the graph equations. This kills the weight-one moments and preserves
+the weight-two moments. The local test with $dz\wedge dv_j$ still
+detects the reserved density. Indeed its value per unit horizontal
+area depends only on $B_zv$ at the point, so a constant phase and a
+small nonnegative cutoff work for both summands. The skew correction
+and Lemmas~\ref{lem:dbar} and~\ref{lem:domination} now complete the
+density to a closed sum. The local test vanishes on the added old
+current. This contradicts \eqref{eq:unchanged}.
+
+For the converse integrate the exact form of \eqref{eq:density}
+on a closed sum, cutting off its primitive outside a neighbourhood
+of the support. The changed planes can occur only where $Bv=0$ or
+where they are vertical. All these planes are old complex planes.
+This gives \eqref{eq:unchanged}.
+\end{proof}
+
+Write $Q(v,w)=\tau(Sv,w)$ using adjunction as in
+Section~\ref{sec:boundary}. A nonzero $S$ with zero determinant is
+nilpotent. Its saturated kernel $L$ receives a nonzero map $E/L\to L$.
+Semistability forces both degrees to be $b$, so the map is an
+isomorphism and $L^2\simeq K_C$. In particular $Q$ has rank one
+everywhere. Otherwise the determinant is a nonzero constant and
+the two null lines split $E$. Consequently evaluation of $V$ at
+any one point is injective and $d=\dim_{\RR}V\le6$.
+
+\begin{proof}[Proof of Theorem~\ref{thm:rotate}]
+On a nonsplit bundle the two forms supplied by
+Lemma~\ref{lem:weaktest} must have the same radical $L$, since
+a second degree-$b$ line would split the extension. The nonnegative
+quadratic form $(P_Qv,Bv)$ vanishes on $L$. Polarization at $u\in L$
+gives $(P_Qw,Bu)=0$ for every $w$. Using $iw$ as well shows that
+$Bu$ takes values in $L$ in the bundle factor. The same holds for
+$UB$. Since $B$ is invertible near $p$, $U$ preserves $L$ there.
+Differentiate $U\ell=\lambda\ell$ at $p$ for a local generator of
+$L$. As $U(p)=1$, both matrices in \eqref{eq:rotate} must preserve
+$L_p$. They have no common eigenline.
+
+Conversely take the symmetric product pairing on a splitting.
+Put $B=\eta P_Q$ for a nonnegative cutoff in the disk positive at
+$p$. The Hermitian part of $U$ is positive definite by
+\eqref{eq:rotate}. The sufficient condition of
+Lemma~\ref{lem:weaktest} holds in both experiments.
+\end{proof}
+
+One can dispense with semistability in the input by adding a condition
+on the first infinitesimal neighbourhood. Require each ribbon there
+with reduced curve $C$ to have $\chi(\OO_{\rm ribbon})\ge-3b$.
+The line quotients of the conormal bundle are the duals of saturated
+sublines $L\subset E$. They give precisely these square-zero
+extensions, with Euler characteristic $-2b-\deg L$. Thus the
+additional condition is semistability. An unequal direct sum passes
+the two area tests by the same product pairing and fails this
+ribbon condition.
+
+\subsection{The error in the equation}
+Use the uniform operator norm and set
+\[
+ \rho(B)=\inf_{B'\notin\mathcal A}\|B'-B\|_\infty,\qquad
+ \mu_Q(B)=\min_{x\in C,\ |v|=1}\frac{(P_Qv,Bv)}{|P_Qv|}
+\]
+where $Q$ in the second expression is nonsingular.
+
+\begin{theorem}\label{thm:radius}
+For smooth antilinear perturbations,
+\[
+ \rho(B)=\sup\bigl(\{0\}\cup
+     \{\mu_Q(B): Q\in V\ \text{nonsingular}\}\bigr).
+\]
+A positive supremum is attained. The infimum defining $\rho$ is
+unchanged if the error is required to be supported in at most seven
+disjoint disks of arbitrarily small total area. The interior of
+$\mathcal A$ in the uniform topology consists precisely of the
+perturbations satisfying \eqref{eq:estimate}.
+\end{theorem}
+
+\begin{proof}
+The lower bound follows from Cauchy--Schwarz and
+Lemma~\ref{lem:weaktest}. For $r>0$ consider the real linear
+functionals on $V$
+\[
+          Q\longmapsto (P_Qv,(B_x+H)v),\qquad
+          x\in C,\quad |v|=1,\quad \|H\|_{\mathrm{op}}<r,
+\]
+where $H$ is antilinear. A common nonzero $Q$ nonnegative on these
+tests satisfies
+\begin{equation}\label{eq:margin}
+          (P_Qv,Bv)\ge r\,|P_Qv|\,|v|.
+\end{equation}
+Indeed one can prescribe $Hv$ on a unit vector by a rank-one map.
+If $0\ne u$ is in a rank-one radical, apply \eqref{eq:margin} to
+$u\pm s w$ with $P_Qw\ne0$. Add and divide by $s>0$. The left
+side tends to zero and the right side has a positive limit.
+Thus $Q$ is nonsingular and $\mu_Q(B)\ge r$. The same argument for
+a limit of normalized forms as $r$ increases proves attainment of
+any positive supremum.
+
+In the absence of such a $Q$, a finite collection of the tests has
+zero in the interior of its convex hull. Indeed the strict negative
+hemispheres cover the unit sphere of $V$, and one applies separation
+to a finite subcover. Suppose $d>0$. We may arrange by arbitrarily
+small variations of $v,H$ that any at most $d$ tests are linearly
+independent. To see this, at a fixed $x$ any nonzero $Q$ has
+$Q_x\ne0$. In every open set of parameters one can move $v$ off
+its radical and vary $Hv$ freely. Thus the inverse image of each
+proper hyperplane is closed with empty interior. Choose the tests
+successively avoiding the spans of subsets of at most $d-1$ earlier
+tests. The interior property is open. By Carath\'eodory's theorem
+$d+1$ tests now suffice, with zero interior to their simplex.
+
+Move their base points slightly apart, using smooth unitary frames.
+Extend each $H$ by a cutoff on a separate small disk. The resulting
+single coefficient $B'$ differs from $B$ by less than $r$, is
+nonzero, and violates the necessary condition of
+Lemma~\ref{lem:weaktest}. If $d=0$, any nonzero $B'$ works and
+one disk suffices. This proves both the upper bound and the support
+assertion. Finally the proof of Theorem~\ref{thm:fixed} uses only
+semistability for the subline bound and interpolation. Hence
+\eqref{eq:estimate} is equivalent to positive radius.
+\end{proof}
+
+\subsection{The angle of the summands}
+For lines in a Hermitian plane let $\phi$ denote the angle whose
+cosine is the absolute inner product of unit generators.
+
+\begin{corollary}\label{cor:angles}
+With value zero in the absence of a splitting,
+\[
+ \sup_{\|B\|_\infty\le1}\rho(B)=
+     \max_{E=L\oplus M}\min_{x\in C}\sin\phi(L_x,M_x)
+\]
+where the maximum is over holomorphic splittings.
+\end{corollary}
+
+\begin{proof}
+For fixed nonsingular $Q$ write $P_Q=UH$ in polar form, with $U$
+antiunitary and $H$ positive. At one point let $a,c$ be the eigenvalues
+of $H$. In an orthonormal eigenbasis take unit vectors with squared
+coordinates $c/(a+c),a/(a+c)$ and average over relative phase.
+The denominator in $\mu_Q$ is $\sqrt{ac}$. The off-diagonal terms
+in $(Hv,U^{-1}Bv)$ average to zero, and the real diagonal entries
+of $U^{-1}B$ are at most one. Thus the pointwise minimum is at most
+$2\sqrt{ac}/(a+c)$. Taking $B=U$ attains it, by minimizing
+\[
+          \frac{ax+c(1-x)}{\sqrt{a^2x+c^2(1-x)}},\qquad 0\le x\le1.
+\]
+This choice is smooth even at repeated singular values. In a unitary
+frame diagonalizing $Q$ by congruence, the two null directions are
+$(\sqrt c,\pm i\sqrt a)$. The bound is the sine of their angle.
+Every splitting occurs in this way. Apply Theorem~\ref{thm:radius}
+and take the supremum over $Q$. A sequence normalized in $V$
+approaching a rank-one form has the sine tending to zero at any
+fixed point. Compactness therefore gives a maximum when the
+supremum is positive.
+\end{proof}
+
+The error radius gives a bound on closed covers. Take a maximizing $Q$ for
+$\rho(B)>0$ and let $a_Q,A_Q$ be the global least and greatest
+singular values of $P_Q$. For every holomorphic cover $f:\Sigma\to C$
+and $t>0$,
+\[
+ \|f^*(D_0+tB)v\|_2
+ \ge t\rho(B)\frac{a_Q}{A_Q}
+       \left(\int_\Sigma |v|^2 f^*dA\right)^{1/2}.
+\]
+Indeed pair with $(f^*P_Q)v$. The mixed integral vanishes by Stokes'
+theorem applied to $Q(v,v)$ with its canonical factor pulled back
+by $df$. Use \eqref{eq:margin} and Cauchy--Schwarz, noting that the
+squared form norm times area pulls back even through the branch
+points. For $B=P_Q$ the radius itself equals the least singular
+value by Theorem~\ref{thm:radius} and Cauchy--Schwarz.

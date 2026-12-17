@@ -1,0 +1,177 @@
+\section{An odd Fredholm family over the root surface}\label{sec:covers}
+
+\subsection{The finite double}
+Put $b=g-1$ and $n=2^{2g}$. Squaring on the Picard variety is
+\'etale of degree $n$, so $B$ is a smooth compact oriented real
+four-manifold. It is connected since moving one point of the divisor
+realizes all translations modulo two. A point of $\mathcal H$
+includes an isomorphism $M^2\simeq\OO_C(D_{\rm br})$. Locally on $B$
+one can choose the root with this isomorphism. Two choices have
+isomorphisms locally unique up to sign. On $C\times\mathcal H$ there
+is a universal root, also denoted by $M$. Let $\mathfrak s$ be the
+section of $M^2$ with the prescribed divisor obtained from the
+canonical section. The algebra of the finite double is
+$\OO_C\oplus M^{-1}$ with multiplication on the second summand
+defined by $\mathfrak s$.
+
+At a divisor $2x$ the normalization is the unramified double for the
+two-torsion line $M(-x)$, possibly two copies of $C$. Identifying
+its two distinct points over $x$ gives the nodal fibre.
+In a coordinate $z$ the local equation
+is $e^2=z^2$ up to a holomorphic unit. The two branches have
+$e=\pm z$ and are exchanged by the deck involution. The real
+Cauchy--Riemann operator at the node has domain consisting of
+sections on the normalization with equal values at these two
+points. Its target consists of forms on the normalization. In the
+odd summand the common value must vanish.
+
+\subsection{Smooth covers and the parameter topology}\label{sec:smooth}
+Over any local choice of a smooth family of these covers one can
+trivialize the smooth domains and bundles, using the eigenspaces
+of the involution for the odd part. For $p>2$ the operators from
+$W^{1,p}$ to $L^p$ then depend continuously in operator norm,
+including in the smooth topology of $D$. The complex index of the
+odd Dolbeault problem is
+\[
+        \chi(N\otimes M^{-1})=(2g-2)-2+2(1-g)=-2
+\]
+by the finite direct image. Thus the real index is $-4$. A finite
+supplement to the range making the augmented operator invertible
+at an injective operator does so on a neighbourhood. Restricting to
+the given parameter space produces the continuous rank-four odd
+cokernel bundle $F$, irrespective of openness of $\mathcal U$.
+The determinant orientation comes by contraction of real operators
+to their complex-linear parts. This prescription also applies to
+families, as all the Dolbeault operators give the complex orientation.
+The stabilizer acts by minus the identity on $F$ and trivially on
+$\Lambda^-F^*$. The metric may be chosen locally and patched by
+partitions of unity on the coarse base. This proves the bundle
+assertion on the product with $\mathcal U$ used in Theorem~\ref{thm:top}.
+The base sign is locally constant there, so the same construction
+works with the full orientation.
+All spaces here carry their usual classical topologies, with singular
+cohomology for the characteristic classes.
+
+\subsection{A fixed domain for the collision}
+Take a Dolbeault reference on $N$ and write $D=\db_N+A+R$ with
+$A$ complex linear and $R$ antilinear of order zero. The root has its
+own Dolbeault operator. Locally write $\mathfrak s=s$ in a square
+frame. Away from branching, an odd section is $ev$ in the polynomial
+coordinate $e^2=s$, with $v$ a coefficient in $N\otimes M^{-1}$.
+Dividing the equation by $e$ gives the operator on $C$
+\begin{equation}\label{eq:coefficient}
+ \begin{split}
+ W^{1,p}(N\otimes M^{-1})&\longrightarrow
+           L^p(\overline K_C\otimes N\otimes M^{-1}),\\
+ v&\longmapsto \db_{N\otimes M^{-1}}v+A v+(\bar s/|s|)R v .
+ \end{split}
+\end{equation}
+In the last term $R$ acts on the column of coefficients
+antilinearly. The factor is $\bar e/e$ and the expression transforms
+as required under change of frame. Values at the zeros of $s$ are
+immaterial. For example, replacing the root frame by $a$ times
+itself replaces $e$ by $e/a$ and $v$ by $av$. The phase gains
+$a/\bar a$, cancelling the conjugation of the frame change in $R$.
+This bounded factor is continuous as a function of the
+parameters into every finite $L^p$ by dominated convergence in local
+trivializations. Sobolev embedding into continuous functions gives
+operator norm continuity. The order-zero term is compact by the
+compact embedding into continuous functions. Thus
+\eqref{eq:coefficient} gives a continuous Fredholm family of the
+same index over the full surface.
+
+\begin{lemma}\label{lem:node}
+The odd kernel and cokernel of \eqref{eq:coefficient} identify with
+those of the pullback problem, with the matching condition at a node.
+The identifications preserve the determinant orientations and give
+the topology obtained by finite-dimensional stabilization away from
+the nodes.
+\end{lemma}
+\begin{proof}
+At a parameter choose finitely many smooth coefficient forms
+supported off small neighbourhoods of the branch values to make
+the operator onto after adjoining their real span. Such forms suffice
+by density on deleting the finite set, followed by shrinking the
+neighbourhoods. Extend them locally in the parameters, keeping their
+support away from the moving branch values. On the double use their
+pullbacks times $e$ in local frames. One can first partition the
+forms into coordinate patches. These are smooth odd supplements
+supported in the smooth part of the family.
+
+A solution of the augmented coefficient equation lifts by
+multiplication by $e$. The lift is bounded and satisfies the smooth
+pullback equation off the special points. At a missing point the
+boundary term of integration by parts on a circle tends to zero by
+boundedness. Distributional removability and elliptic regularity
+therefore extend the solution smoothly. At a node its two values
+are zero. Conversely at a simple branch point with $z=y^2$ an odd
+smooth solution vanishes at $y=0$ and is $O(|y|)$. At a node it
+vanishes by odd matching and is $O(|z|)$ on either branch.
+Dividing by $e$ gives a bounded single-valued coefficient in each
+case. The same integration by parts gives \eqref{eq:coefficient}
+distributionally. The right hand side after moving the order-zero
+terms is in $L^p$, so the coefficient is in $W^{1,p}$. The supplements
+were zero near these points. This proves the claimed identifications
+of augmented kernels, also with zero supplement.
+
+The odd indices on both sides agree by deforming to Dolbeault
+operators. At a node the matching condition computes the normalization
+exact sequence, and finite pushforward again has odd sheaf
+$N\otimes M^{-1}$. Equality of indices and of augmented kernels
+implies surjectivity upstairs. Taking the quotient of the supplement
+by the image of the augmented kernel gives the asserted cokernel
+identification. This argument avoids dividing arbitrary $L^p$ forms
+by a ramification coordinate.
+
+For continuous parameter spaces use the coefficient charts above
+to topologize the stabilized kernels. Changing supplements gives
+compatible charts by adjoining their union and setting the extra
+coordinates to zero. We compare these charts with the construction by
+forms on the smooth part in \cite[Appendix~B, (B.5)--(B.10)]{bs}.
+At the central parameter the augmented kernel is finite dimensional.
+Finitely many evaluations away from the special points, together with
+the supplement coordinates, give an injective linear map on this kernel.
+These data are continuous in the stabilized topology and remain
+injective locally by constant rank of the augmented kernel and
+openness of a nonzero minor. In the coefficient description the
+same evaluations after multiplying by $e$ are continuous by Sobolev
+embedding. The images in the finite-dimensional coordinate space
+agree fibrewise, proving continuity of the identification. At the Dolbeault
+operator the comparison with complex supplements is complex linear.
+Continuation along the real affine homotopy preserves this
+determinant comparison.
+\end{proof}
+
+For the even summand bounded descent works without division, with
+automatic matching at the node. More explicitly, an invariant
+solution is single-valued away from the branch locus, bounded and
+removable, and any downstairs solution pulls back. Supplements off
+the branch points and the even index give the same determinant
+comparison. Thus the even determinant is that of $D$ on $C$. This argument only requires
+a local stabilization. In particular the comparison of determinant
+lines does not require constant kernel dimension on a homotopy.
+
+\subsection{Orientation and integration}
+Under the hypotheses of Theorem~\ref{thm:individual} the entire
+nodal operator is injective by restriction to the normalization.
+For a disconnected normalization this uses invertibility on $C$
+twice, and for a connected one it uses invertibility on an
+unramified double. Thus the extension argument requires only the
+double-cover hypotheses in the introduction.
+On all doubles the even cokernel vanishes and the odd one has
+dimension four. Orient the latter by its odd determinant, without
+an even factor. For a Fredholm operator we use
+$\det\ker\otimes(\det\operatorname{coker})^*$, with dual
+orientation on dualization. The even and odd splittings are complex
+at a complex-linear operator and therefore preserve the product
+orientation by continuation. The sign of the invertible even
+summand relative to the canonical orientation of the zero spaces
+is $\epsilon(D)$. Consequently the full integral satisfies
+\begin{equation}\label{eq:orientation}
+       F_2(D)=\epsilon(D)\int_{\mathcal H}e(F).
+\end{equation}
+All integrals over $\mathcal H$ use the stabilizer weight $1/2$,
+so $\int_{\mathcal H}\rho^*a=\tfrac12\int_B a$ in top degree.
+Rational pullback by $\rho$ is an isomorphism since the positive
+rational cohomology of the finite stabilizer vanishes. Integral
+descent of a spin lift will be proved directly on $B$.

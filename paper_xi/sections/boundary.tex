@@ -1,0 +1,159 @@
+\section{Recovering the symmetric form}\label{sec:boundary}
+
+The unchanged disks in Definition~\ref{def:estimate} are essential to
+the converse. They contribute nothing to the left side of the
+estimate and may occur with arbitrarily large multiplicities on
+the right. Separation gives a single boundary functional that
+must accommodate every such addition. Its differential is then
+nonnegative on all the original complex lines. Integrating over
+compact multisections will force equality on enough lines to
+recover a holomorphic form from the quadratic term of this
+differential.
+
+\subsection{A single test form}
+Repeating two disk collections of positive masses $m,m'$ with
+multiplicities $a,a'$ gives the convex combination of their normalized
+boundaries with first coefficient $am/(am+a'm')$. These coefficients are
+dense in $[0,1]$. Thus the closure of the normalized boundaries is convex.
+Under \eqref{eq:estimate} its image by the specified finite evaluations
+has closure a positive distance from the origin. Separation in this
+finite-dimensional space gives a single smooth real one-form $\lambda$
+with
+\begin{equation}\label{eq:sep}
+             (T_0+T_1)(d\lambda)\ge M(T_1).
+\end{equation}
+Initially this holds for positive mass. Append $k$ copies of
+any collection of zero mass to a fixed collection of positive mass.
+The right side is independent of $k$, hence the value of the left
+side on the added collection must be nonnegative.
+
+We record the local existence needed here. In a holomorphic frame over
+a small disk of radius $r$ the integral equation
+$u=c-\mathcal T(B_z u)$, with $\mathcal T$ the Cauchy--Green operator,
+is a contraction in the uniform norm. Indeed the integral of the
+absolute kernel is $O(r)$. The central value as a real-linear function
+of $c$ differs from the identity by $O(r)$ and hence is invertible.
+Interior elliptic regularity gives smooth solutions, which may be
+restricted to smaller closed disks. This supplies graph disks of
+positive mass and solutions through each prescribed interior point.
+
+Put $\Omega=d\lambda$. Shrinking disks in \eqref{eq:sep} gives
+$\Omega(X,J_0X)\ge0$ for every tangent vector $X$, since affine graphs in
+a holomorphic frame realize all nonvertical complex lines and the
+vertical lines are limits. Along each solution $u$ of $Du=0$ we have
+\begin{equation}\label{eq:graph}
+                   u^*\Omega\ge |u|^2\omega .
+\end{equation}
+
+\subsection{Interpolation by compact curves}
+Use the convention that $P=\PP_C(E)$ parametrizes lines. Let $F$ be
+the fibre class, $\xi=c_1(\OO_P(1))$ and $\nu=\xi+bF$. The tautological
+sequence and relative tangent line give
+\[
+       \xi^2=-2b,\qquad \nu^2=0,\qquad \nu F=1,\qquad
+       K_P\equiv -2\nu+2bF.
+\]
+The class $\nu$ is nef. On a section corresponding to $L\subset E$
+this follows from $\deg L\le b$. For an integral curve $Z$ of degree
+$d>1$ over $C$ write $Z\equiv d\nu+cF$. Adjunction gives
+$p_a(Z)-1=bd+(d-1)c$. Riemann--Hurwitz on its normalization gives
+$p_a(Z)-1\ge bd$. Therefore $\nu Z=c\ge0$. The fibre case is immediate.
+By the Nakai--Moishezon criterion $H=\nu+\varepsilon F$ is ample for
+rational $0<\varepsilon<b$.
+
+\begin{lemma}\label{lem:jets}
+At every nonzero vector in $X$, each complex tangent line projecting
+nontrivially to $C$ is the tangent of an immersed branch of a compact
+holomorphic curve finite over $C$.
+\end{lemma}
+\begin{proof}
+Project the given point and tangent to $P$. Choose a smooth member
+$Z$ of a sufficiently high integral multiple $kH$ through the projected
+point with the prescribed tangent. High powers of a very ample line
+separate first jets and, after prescribing the jet, have no base point
+elsewhere. This follows by multiplying hyperplanes vanishing at the point
+by further hyperplanes in a projective embedding. Bertini gives smoothness
+away from the point. The divisor is connected by ampleness, since two
+disjoint effective parts would both have positive square, contrary to
+the index theorem. The projection of $Z$ is finite and unramified at the
+chosen point.
+
+The line $L=\OO_P(-1)|_Z$ has degree $k(b-\varepsilon)>0$.
+The projective tangent prescribes the change in direction of a local
+section of $L$. Its radial derivative may be chosen to lift the original
+tangent. For large $j$, $L^j$ separates first jets by Serre duality.
+Take a section $s$ of $L^j$ with the first jet of the $j$th power of
+this local section. The curve $w^j=s$ in $L$ is finite over $Z$ and
+has an unramified branch at the specified nonzero root. Mapping its
+normalization to $X$ proves the assertion.
+\end{proof}
+
+\subsection{The quadratic coefficient}
+Let $\delta_r$ be multiplication by the real scalar $r$ in the fibres.
+For each fixed branch in Lemma~\ref{lem:jets}, its whole compact curve
+lies in $U$ after multiplication by all sufficiently small $r>0$.
+The integral of $\Omega$ on the rescaled normalization is zero by
+exactness. Nonnegativity forces it to vanish on the chosen branch.
+Thus for every fixed nonvertical vector off the zero section,
+\[
+             (\delta_r^*\Omega)(X,J_0X)=0\qquad (0<r\ll1).
+\]
+The interval may depend on the vector. Taking Taylor coefficients
+separately and using continuity proves that every coefficient is
+$J_0$-anti-invariant everywhere. Each is closed.
+
+Let $\Omega_2$ be the coefficient of $r^2$. Its fibrewise polynomial
+expression defines it on the whole total space. Apply \eqref{eq:graph}
+to $ru$ and $-ru$, average and divide by $r^2$. The constant term
+vanishes since the pullback to the zero section vanishes, and the odd
+terms cancel. Passing to zero gives
+\begin{equation}\label{eq:second}
+                      u^*\Omega_2\ge |u|^2\omega .
+\end{equation}
+A closed real anti-invariant form is the real part of a closed
+holomorphic two-form $\alpha$. Indeed only types $(2,0)$ and $(0,2)$
+occur, and the $(2,1)$ part of the differential gives holomorphicity.
+Here $\alpha$ has weight two. Indeed
+$\delta_s^*\Omega_2=s^2\Omega_2$ for real $s>0$ by the Taylor
+expansion. Holomorphicity extends the scaling identity for
+$\alpha$ to complex $s$. Its vertical restriction would be a
+section of $\det E^*$ and hence is zero. For the holomorphic Euler
+field $\mathcal E$, Cartan's identity gives
+$\alpha=d(\iota_{\mathcal E}\alpha/2)$. The primitive is horizontal
+and quadratic. Thus for a holomorphic symmetric $Q$ we have
+\[
+                  \alpha=\alpha_Q=d\big(\tfrac i4 Q(v,v)\big),
+\]
+where $Q(v,v)$ is viewed as a horizontal one-form. In a frame write
+$Q(v,v)=q_z(v,v)dz$. Since $d\bar z\wedge dz=2i\,dx\wedge dy$,
+a graph with $u_{\bar z}=-B_z(u)$ satisfies
+\begin{equation}\label{eq:density}
+           u^*\Rea\alpha_Q=\Rea q_z(u,B_z(u))\,dx\wedge dy .
+\end{equation}
+This formula is independent of the complex slope. Arbitrary central
+values in \eqref{eq:second} give \eqref{eq:positive}. Conversely,
+strict positivity is uniform on the unit sphere bundle. The real part of
+the primitive, multiplied by a positive constant, gives \eqref{eq:sep}
+since \eqref{eq:density} vanishes on unperturbed graphs. It also proves
+\eqref{eq:closed} by evaluation on tangent planes, including vertical
+planes on which both sides vanish.
+
+\begin{proof}[Conclusion of the proof of Theorem~\ref{thm:fixed}]
+Fix $\tau:\bigwedge^2 E\to K_C$ and write $Q(v,w)=\tau(Sv,w)$.
+Symmetry is equivalent to $\Tr S=0$. A nonzero vector $v$
+in a fibre radical would give $Q(v,Bv)=0$ irrespective of $B$,
+contradicting \eqref{eq:positive}. Thus $\det S$ is a nonzero constant. The endomorphism has distinct
+constant eigenvalues, with holomorphic eigenlines precisely the null
+lines. Both have degree at most $b$ and their degrees sum to $2b$.
+\end{proof}
+
+Conversely, on any balanced splitting take the symmetric product
+pairing with the two summands null. Using a Hermitian metric $h$ linear
+in the first variable define an antilinear $R$ by
+\begin{equation}\label{eq:dual}
+                    Q(w,Rv)=h(w,v)\omega ,
+\end{equation}
+using the density convention of the introduction before taking real
+parts. This proves the equivalence of the first two assertions in
+Theorem~\ref{thm:equiv}. In particular it is an existence statement.
+The zero perturbation on that very splitting fails the estimate.

@@ -1,0 +1,220 @@
+\section{A two-form near an embedded curve}\label{sec:compact}
+
+We now work on a neighbourhood of $C$ in a compact K\"ahler
+threefold $(Y,\omega_Y,J_0)$, with holomorphic normal bundle $E$
+satisfying \eqref{eq:hyp}. Keep the symplectic form fixed. For a
+compatible almost complex structure $J$ agreeing with $J_0$ as a
+tensor along $C$, ask whether some smooth closed real two-form
+$\Omega$ on a tube of $C$ satisfies
+\begin{equation}\label{eq:tube}
+ \Omega_x=0\quad(x\in C),\qquad
+ \Omega_x(w,Jw)\ge c\,\operatorname{dist}(x,C)^2|w|^2,\quad c>0 .
+\end{equation}
+At a point of the curve the first condition tests all ambient
+vectors. The metric used for the distance and norm is immaterial.
+The tube retracts onto $C$, so $\Omega$ is exact there. Integrating
+over a closed pseudoholomorphic curve shows that its image must
+lie in $C$. The same primitive estimates the integral of squared
+distance against area on a disk by an integral on its boundary.
+
+\begin{theorem}\label{thm:tube}
+The following conditions are equivalent.
+\begin{enumerate}
+\item The scheme $\mathcal L(E)$ contains a subscheme of length two.
+\item There is a smooth compatible family $J_t$, $0\le t\le1$,
+starting at $J_0$, fixed along $C$, such that \eqref{eq:tube} holds
+for every $t>0$.
+\item There is a sequence of compatible structures fixed along $C$
+converging smoothly to $J_0$ for which \eqref{eq:tube} holds.
+\end{enumerate}
+The forms, constants and tubes may depend on the parameter. For
+any family in the second assertion the normal operator at every
+positive parameter can be joined to a balanced split operator with
+positive dual as in Proposition~\ref{prop:path}, through operators
+injective after pullback to every cover.
+\end{theorem}
+
+Here $\mathcal L(E)$ is also the scheme of degree-$-b$ line
+quotients of $\mathcal I_C/\mathcal I_C^2$ in $Y$, by duality.
+Taking the inverse image of the kernel of such a quotient in
+$\mathcal I_C$ gives the ideal of a ribbon on $C$. Its square-zero
+ideal on $C$ has degree $-b$, so its structure sheaf has Euler
+characteristic $-3b$. This construction uses only the first
+infinitesimal neighbourhood. The description of the ambient
+stable-pair scheme in Section~\ref{sec:pairs} concerns $\Tot(E)$.
+
+\subsection{The second-order term}
+Use a tubular chart complex linear along the zero section, with
+vertical tangent identified with the symplectic normal. The
+normal linearization is $D=\db_E+B$, with $B$ real linear. We
+recall the local calculation relating it to dilation. Write $J$
+in base and fibre blocks at $(z,v)$. Under pullback by
+$\delta_s(z,v)=(z,sv)$ the upper right block is multiplied by
+$s$ and the lower left becomes $s^{-1}J_{21}(z,sv)$. The latter
+has a smooth limit since $J_{21}(z,0)=0$. The limiting structure
+has diagonal blocks $j,i$ and lower left block
+$\partial_v J_{21}(z,0)[v]$. Differentiating the graph equation
+at zero gives precisely the graph structure of $D$. In particular
+$B$ tends uniformly to zero as $J$ tends smoothly to $J_0$.
+
+Let $\mathcal E$ denote the real radial vector field. The primitive
+\[
+          \int_0^1 \delta_s^*(\iota_{\mathcal E}\Omega)\,\frac{ds}{s}
+\]
+has coefficients $O(|v|^2)$ in both the base and fibre directions,
+by tensor vanishing. After dilation and division by $s^2$ the
+vertical differential contributes one extra factor of $s$.
+Consequently $s^{-2}\delta_s^*\Omega$ converges smoothly on compact
+sets to $d\lambda$, for a horizontal one-form $\lambda$ quadratic
+over $\RR$ in $v$. On a graph plane of $D$ the limit bounds
+$|v|^2$ times base area from below up to a positive constant,
+by \eqref{eq:tube}.
+
+In a local holomorphic frame write
+$\lambda=\Rea(\tfrac i4 f(z,v)\,dz)$. On a graph plane
+$v_{\bar z}=-B_zv$ the term involving the free complex slope $v_z$
+in the density of $d\lambda$ is
+$-\tfrac12\Rea(f_{\bar v}\overline{v_z})$. The lower bound for all
+slopes forces $f_{\bar v}=0$. Thus $f$ is a complex quadratic form
+in $v$, defining a \emph{smooth} symmetric pairing $Q$ with values
+in $K_C$. In contrast with \eqref{eq:density}, differentiation
+in the base may now contribute. With $T=\db_E Q$ in the induced
+Dolbeault structure and the density convention of Section~1, we get
+\begin{equation}\label{eq:rowpositive}
+          \Rea\big(Q(v,Bv)-\tfrac12 T(v,v)\big)\ge c'|v|^2
+          \qquad(c'>0).
+\end{equation}
+Write $B=B^++B^-$ for its linear and antilinear parts. Varying
+the phase of $v$ gives
+\begin{equation}\label{eq:row}
+ \left|Q(v,B^+v)-\tfrac12 T(v,v)\right|
+           \le\Rea Q(v,B^-v)-c'|v|^2 .
+\end{equation}
+In particular $Q$ is nondegenerate and in fixed metrics
+\begin{equation}\label{eq:rowbound}
+      |T(v,v)|\le c_1\|B\|_\infty |Q(v,\cdot)|\,|v|.
+\end{equation}
+The constant $c_1$ is independent of $Q$ and $c'$. The row norm
+on the right will allow the two null directions to approach one
+another.
+
+\subsection{A nearby holomorphic structure}
+Consider first a sequence as in the third assertion. Normalize
+each $Q$ to have supremum norm one. Polarization in
+\eqref{eq:rowbound} gives $\|\db_E Q\|_\infty\to0$. The elliptic
+estimate for the fixed Dolbeault operator in $W^{1,p}$, $p>2$,
+and compactness into $C^0$ give a subsequence converging to a
+nonzero holomorphic symmetric form. The rank argument at the
+beginning of Section~\ref{sec:def} shows that $E$ splits or is
+a self-extension of a theta characteristic. This proves the
+first assertion. The limiting form need not be nondegenerate.
+
+To control the operators before passing to the limit, we need a
+uniform estimate. The obvious correction $\tfrac12 Q^{-1}T$ may
+involve a large inverse. Instead solve
+\begin{equation}\label{eq:mincorr}
+            Q(Av,w)+Q(v,Aw)=T(v,w)
+\end{equation}
+for a complex-linear endomorphism-valued $(0,1)$-form $A$, taking
+the pointwise solution of least Hilbert--Schmidt norm. The map on
+the left is surjective by nondegeneracy, so this solution is smooth.
+At any one point choose a unitary basis diagonalizing $Q$ by
+congruence, with $|q_1|\ge |q_2|>0$. Such a basis is obtained by
+maximizing $|Q(v,v)|$ on the unit sphere and varying in both real
+directions of the complex orthogonal complement. By
+\eqref{eq:rowbound} the diagonal entries satisfy
+$|T_{jj}|\le c_1\|B\|_\infty |q_j|$, and polarization bounds
+$|T_{12}|$ by $c_2\|B\|_\infty|q_1|$. A solution in this frame is
+\[
+       A_{jj}=T_{jj}/(2q_j),\qquad A_{12}=T_{12}/q_1,\qquad A_{21}=0 .
+\]
+This comparison proves $\|A\|_\infty\le c_3\|B\|_\infty$ for the
+smooth least-norm solution without any smooth choice of diagonal
+basis.
+
+The operator $\db'=\db_E+A$ makes $Q$ holomorphic. For small
+$\|B\|_\infty$ it is an isomorphism from $W^{1,p}$ to $L^p$ by the
+bounded inverse of $\db_E$. The new determinant divided by $K_C$
+is two-torsion by $Q$. Its class in $\Pic^0(C)$ is represented
+by $\Tr A$, whose harmonic projection tends to zero. Since there
+are finitely many two-torsion points, the new determinant is
+isomorphic to $K_C$ for all sufficiently small changes.
+Now \eqref{eq:mincorr} makes \eqref{eq:rowpositive} exactly
+\eqref{eq:positive} for $\db'$ and $B-A$. Theorem~\ref{thm:fixed}
+applies to this new acyclic bundle, and the metric interpolation
+of Proposition~\ref{prop:path} joins $D$ to the required model.
+
+For any other positive parameter the homogeneous inequality for
+$d\lambda$ already implies injectivity on every cover. Pull the
+primitive back along a kernel graph over the cover and integrate.
+The lower bound contains the squared absolute derivative of the
+cover, so the section vanishes away from ramification and hence
+everywhere. Following the given normal operators to a small positive
+parameter proves the path assertion.
+
+\subsection{Realization on the given threefold}
+We prove the second assertion from the first. To add any prescribed
+real zeroth-order term $B$ to the normal equation, in normal
+direction $v$ prescribe the first derivative of the change in $J$
+to be the symmetric endomorphism $H_v$ with lower left block
+$-2(Bv)j$, transposed upper right block and zero diagonal blocks.
+It anticommutes with $J_0$, since $Bv$ is antilinear on tangent
+vectors. The infinitesimal symplectic endomorphism $-H_vJ_0/2$ has
+commutator $H_v$ with $J_0$. Extend this linear prescription by
+symplectic parallel transport along the normal radii and use a
+cutoff. Conjugation of $J_0$ by the exponential of the resulting
+field times $t$ preserves compatibility and the value on $C$.
+The normal linearization gains
+$\tfrac t2(-2(Bv)j)j=tBv$.
+
+On a balanced splitting use the dual of the product pairing.
+In the nonsplit case choose a smooth splitting into two copies of
+the spin line and write $\beta$ for the upper extension term.
+Add $tR$ on both diagonals, using the positive spin dual. Relative
+to the \emph{split} Dolbeault equation the change is
+\[
+                      \begin{pmatrix}tR&\beta\\0&tR\end{pmatrix}.
+\]
+For each $t>0$ use the diagonal square pairing with weights
+$\varepsilon,1$. Its real contraction with this change on a
+vector $(u,v)$ is at least
+\[
+          c_4t(\varepsilon |u|^2+|v|^2)-c_5\varepsilon|u||v|.
+\]
+It is positive for nonzero vectors when $\varepsilon>0$ is small
+enough compared with $t^2$. In either case we now have, for each
+fixed positive parameter, a holomorphic pairing relative to a
+Dolbeault reference with strict inequality \eqref{eq:positive}.
+
+We finish by passing from the normal equation to the actual germ.
+Put $r=|v|$ and split tangent vectors $W=(h,w)$ into horizontal
+and vertical parts by a Hermitian connection on the normal bundle.
+Write $J_D$ for the homogeneous structure and $\lambda$ for the
+real primitive of \eqref{eq:density} using the chosen pairing.
+The dilation calculation gives
+\[
+ ((J-J_D)W)_H=O(r)(|h|+|w|),\qquad
+ ((J-J_D)W)_V=O(r^2)|h|+O(r)|w|.
+\]
+The horizontal, mixed and vertical blocks of $d\lambda$ are
+$O(r^2),O(r),0$, respectively. Since the complex slope cancels
+on a graph plane, for some $c_6>0$ and $M>0$,
+\[
+ d\lambda(W,JW)\ge c_6 r^2|h|^2-
+     M(r^3|h|^2+r^2|h||w|+r^2|w|^2).
+\]
+For the missing vertical bound put
+$\xi(W)=\tfrac12\langle iv,w\rangle_{\RR}$.
+The mixed block of $d(r^2\xi)$ vanishes by metric compatibility,
+the horizontal block is a curvature term of order $r^4$, and the
+vertical block on $(w,iw)$ is at least $r^2|w|^2$ by differentiation.
+As $(JW)_V=iw+O(r)(|w|+|h|)$, we obtain on a smaller tube
+\[
+        d(r^2\xi)(W,JW)\ge \tfrac12 r^2|w|^2-M' r^4|h|^2.
+\]
+Absorb the mixed term in the previous bound by
+$(c_6/4)r^2|h|^2$ and a multiple of $r^2|w|^2$.
+Choose a sufficiently large constant $K$ and then shrink the tube.
+The form $d(\lambda+Kr^2\xi)$ satisfies \eqref{eq:tube}, including
+tensor vanishing. The second assertion implies the third by taking
+a sequence, completing the proof of Theorem~\ref{thm:tube}.

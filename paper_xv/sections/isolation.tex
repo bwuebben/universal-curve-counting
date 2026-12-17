@@ -1,0 +1,116 @@
+\section{Isolation under compatible perturbations}\label{sec:iso}
+
+Return to the families in the introduction. Fix a smooth tubular
+retraction, a distance to the zero section and a $C^1$ norm on
+the compact target. For a positive integer $d$ consider the
+following condition. There exist $a,b'>0$ such that for every small
+$t>0$ and every smooth $\omega$-compatible $\widetilde J$ with
+\begin{equation}\label{eq:ball}
+       \widetilde J|_C=J_0|_C,\qquad
+       \|\widetilde J-J_t\|_{C^1}<at ,
+\end{equation}
+the tube of radius $b't$ contains no closed connected embedded
+$\widetilde J$-curve disjoint from $C$ of positive degree at most
+$d$ under retraction. The constants are common to all the tested
+structures. No genus bound is imposed.
+
+\begin{theorem}\label{thm:iso}
+For a family satisfying \eqref{eq:sym}, isolation in this sense
+through degree eight is equivalent to the quadratic lower bound
+in Theorem~\ref{thm:orders}. It suffices to test regular embeddings.
+When the bound holds, the constants can be chosen so that every
+nonconstant $\widetilde J$-holomorphic map from a closed connected
+curve into the tube has image $C$, in every degree.
+\end{theorem}
+
+\begin{proof}
+Suppose $\dot Q_0$ is singular. If $Q_t$ is singular then
+Proposition~\ref{prop:row} gives a kernel through degree eight.
+Otherwise take a holomorphic null line $H_t$ of degree at least $b$.
+The same row calculation gives
+\[
+       \|B_t|_{H_t}\|_\infty\le C\|\det Q_t\|_\infty^{1/2}
+                              =O(t^{3/2}).
+\]
+Subtract $B_t$ composed with orthogonal projection onto $H_t$.
+There is now a kernel on the square-root cover used in that proof.
+Lemma~\ref{lem:jet} realizes this change at $C^1$ cost $O(t^{3/2})$.
+Here $c_1(TX)[C]=0$ by adjunction. At the resulting fixed structure
+apply Proposition~\ref{prop:repair} in any smaller tube with an
+arbitrarily small additional budget. For small $t$ the total change
+can be made less than $at$ for every prescribed $a>0$, contradicting
+even the condition on regular embeddings.
+
+Conversely suppose $\dot Q_0$ is nonsingular. Work in tubular
+coordinates given by the orthogonal normal bundle, with differential
+the orthogonal splitting at $C$. This makes the vertical tangent
+space complex along $C$ for every structure in \eqref{eq:ball}.
+On a smaller tube the two retractions are homotopic relative to
+$C$ and the two distances are uniformly comparable. Thus the degree
+is unchanged and we may decrease $b'$ by a fixed factor. Use the Chern
+horizontal lift for $E_t$ and write $n$ for the tautological normal
+vector, $r=|n|$ and $W=(h,v)$ in horizontal and vertical components.
+We use the real one-forms
+\[
+    \lambda_t=\Rea\bigl(i(Q_t/t)(n,n)/4\bigr),\qquad
+    \alpha_t(W)=\tfrac12(In,v)_{\RR}.
+\]
+The first form is evaluated on the projection to the base.
+Its coefficients after dividing $Q_t$ by $t$ are uniformly smooth.
+For the homogeneous structure $J_{D_t}$ obtained by dilation,
+\[
+        d\lambda_t(W,J_{D_t}W)\ge c t r^2 |h|^2 .
+\]
+Indeed in a holomorphic frame of $E_t$ a nonvertical complex
+plane is the graph of $dn=n_z\,dz-(B_t)_zn\,d\bar z$ at the point.
+The slope cancels in the exterior derivative. Since
+$d\bar z\wedge dz=2i\,dx\wedge dy$, the result per unit coordinate
+area is the real contraction of $Q_t/t$ with $B_t$ on $n$.
+The bound follows from \eqref{eq:dual} and $m(t)\ge c_0t$.
+For vertical planes both sides vanish.
+
+We give the error estimates because \eqref{eq:ball} gives no
+uniform control of second derivatives. The horizontal, mixed and
+vertical blocks of $d\lambda_t$ have sizes $O(r^2),O(r),0$.
+For $J_t-J_{D_t}$ the lower left block is $O(r^2)$ by the
+definition of the homogeneous structure and the other blocks are
+$O(r)$ by Taylor expansion of the smooth central family.
+All blocks of $\widetilde J-J_t$ are $O(at r)$ by agreement along
+$C$. Consequently
+\begin{align*}
+ d\lambda_t(W,\widetilde JW)
+   &\ge (c-Ca)t r^2|h|^2
+     -C(r^3|h|^2+r^2|h||v|+r^2|v|^2),\\
+ d\alpha_t(W,\widetilde JW)
+   &\ge \tfrac12|v|^2-Cr^2|h|^2 .
+\end{align*}
+For the second estimate the vertical block is the fibre symplectic
+form, the mixed block vanishes for the unitary connection, and
+the horizontal curvature term is $O(r^2)$. Absorb the term
+$O(r)|h||v|$ by the vertical square.
+
+Choose $a$ small, then $\eta>0$ small and fixed. On $r<b't$
+use $2r^2|h||v|\le r(r^2|h|^2+|v|^2)$. For sufficiently small
+$b'$ the exact form $d(\lambda_t+\eta t\alpha_t)$ has value at least
+$c't(r^2|h|^2+|v|^2)$ on $(W,\widetilde JW)$. Its integral on a
+closed holomorphic map is zero. Thus the map is constant on each
+open part off $C$, and by connectedness a nonconstant map has
+image in $C$. It is then onto $C$.
+\end{proof}
+
+\begin{corollary}
+Suppose $J_t=e^{tH}J_0e^{-tH}$ for a smooth infinitesimally
+symplectic field $H$ vanishing on $C$, and assume \eqref{eq:sym}.
+If at one small positive parameter a single tube excludes displaced
+regular embeddings through degree eight for every compatible
+structure in some $C^1$ neighbourhood fixed along $C$, then $E$
+splits. Every split $E$ admits such a family.
+\end{corollary}
+\begin{proof}
+The first spatial derivative on $C$ is affine in $t$, hence
+$Q_t=t\dot Q_0$. A singular derivative gives an actual kernel at
+that parameter by Proposition~\ref{prop:row}, contrary to
+Proposition~\ref{prop:repair}. For the converse the split
+construction in Section~\ref{sec:orders} uses a single field $H$.
+Apply Theorem~\ref{thm:iso}.
+\end{proof}

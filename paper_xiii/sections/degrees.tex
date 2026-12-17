@@ -1,0 +1,100 @@
+\section{The degree identity and the sign}\label{sec:degree}
+
+Let $H$ be either null line, with local unit vector $u$. Complete $u$
+to a unitary frame of $E$. In this frame the matrices of $S$ and $K$
+acting on conjugate vectors are
+\[
+         \begin{pmatrix}0&c\\ c&d\end{pmatrix},
+          \qquad \begin{pmatrix}0&k\\-k&0\end{pmatrix}.
+\]
+The orthogonal complement of $H$ need not be the other null line.
+The coefficient $d$ measures this discrepancy. In particular
+$r^2=|c|^2+|d|^2/2$. Write $V_0=V-\tfrac12\Tr_{\CC}(V)\id$.
+
+\begin{proposition}\label{prop:identity}
+Under the hypotheses of Theorem~\ref{thm:skew}, for either null
+line one has
+\begin{equation}\label{eq:identity}
+ 2\pi(\deg H-b)+\int_C\left(|\alpha|^2+\tfrac12|d|^2\right)
+    =-\int_C\langle V_0u,u\rangle-2\int_C\Rea(c\bar k).
+\end{equation}
+Here $\alpha$ is the second fundamental form used in \eqref{eq:sub}.
+\end{proposition}
+\begin{proof}
+The squared column norms of $T$ are $|c-k|^2$ and
+$|c+k|^2+|d|^2$. Their half-difference is
+$-2\Rea(c\bar k)-|d|^2/2$. The two coefficients $c,k$ gain the same
+phase under a change of adapted frame, so their product with one
+conjugated is global. Subtract half the trace integral
+$\tfrac12\int_C\Tr_{\CC}(I\Lambda F)=2\pi b$ from \eqref{eq:sub}.
+Equation \eqref{eq:square} and the scalar nature of $K^*K$ give
+\eqref{eq:identity}.
+\end{proof}
+
+The calculation uses $\calL>0$ only to obtain a nonsingular
+symmetric form. Once such a form is given by the symmetric part
+of the equation and $[V,I]=0$, the identity and the estimate
+below apply without that bound. We use this observation in
+Section~\ref{sec:min}.
+
+For the larger degree the first term on the left is $2\pi|a|$.
+The operator norm of $V_0$ is $(\lambda_2-\lambda_1)/2$. Since
+$|c|\le r$ and $\int_C r^2=\calL+\D+\J$ by \eqref{eq:qr}, we obtain
+\begin{equation}\label{eq:inter}
+       2\pi|a|\le\D+2\int_C qr
+             \le\D+2\sqrt{\J(\calL+\D+\J)}.
+\end{equation}
+For $[P,I]=0$ we have $k=0$. In this case equality in \eqref{eq:main}
+holds precisely when the higher line is parallel, its orthogonal
+complement is null, and the higher line realizes the smaller eigenvalue
+wherever the eigenvalues differ. If the degrees agree one can use
+either line. All these requirements follow from integrating continuous
+nonnegative functions in \eqref{eq:identity}.
+
+For a scalar $V$ we can still use \eqref{eq:identity} twice. In the
+first frame the other null line is spanned by $(z,1)$ with
+$z=-\bar d/(2\bar c)$. The unitary change of frame
+\[
+       U=(1+|z|^2)^{-1/2}
+              \begin{pmatrix}z&-1\\1&\bar z\end{pmatrix}
+\]
+acts on the coefficient matrices by $A\mapsto U^*A\bar U$.
+It fixes $k$ and replaces $c$ by $-c$. Invariance of the matrix
+norm then preserves $|d|$. Adding the two identities gives
+\[
+          \int_C(|\alpha_L|^2+|\alpha_M|^2+|d|^2)=0 .
+\]
+This proves orthogonality and parallelism even when $K\ne0$.
+
+\subsection{Orientation}
+For $[P,I]=0$, Lemmas~\ref{lem:rank} and \ref{lem:stokes} give
+super-rigidity. Keep the holomorphic form $Q$ and vary $h$ through
+positive Hermitian metrics to one making $L$ and $M$ orthogonal.
+For each metric use \eqref{eq:Q} to define the new $B=B_s$.
+Lemma~\ref{lem:stokes} applies throughout. In particular the sign is
+unchanged. At the orthogonal endpoint the operator is complex linear
+for the complex structure
+\[
+                         J'= (i,-i)\quad\text{on }L\oplus M .
+\]
+Indeed the antilinear part exchanges the lines. The same is true
+when $B$ is scaled to zero. At zero the orientation induced by $J'$
+differs from the original complex orientation by conjugation of the
+kernel and cokernel on $M$. The sign is
+$(-1)^{h^0(M)+h^1(M)}=(-1)^{-a}$. The comparison extends in the
+determinant line, allowing a kernel at zero. At the invertible
+endpoint the $J'$-complex orientation is positive. This proves the
+sign in \eqref{eq:main}. It remains to attain both estimates.
+
+\begin{remark}\label{rem:transfer}
+When working on a fixed Hermitian plane, for a metric path $h_t$
+use smooth complex-linear isometries $U_t:(N,h_0)\to(N,h_t)$
+starting at the identity, obtained from the positive square root of
+the metric change. Transport the operators to $U_t^{-1}D_tU_t$,
+where $U_t$ acts also on the bundle factor of the forms. This
+conjugation includes the derivative of $U_t$ in the Dolbeault term.
+The new connection is the transferred connection and the potential
+is conjugate to the old one. This preserves the measured integrals,
+the holomorphic isomorphism type at each parameter and injectivity
+on all covers.
+\end{remark}

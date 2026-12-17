@@ -1,0 +1,208 @@
+\section{A single maximal subline in genus two}\label{sec:open}
+
+We begin the construction for Theorem~\ref{thm:example}. The
+initial operator is outside $\UU_2$. We shall first let its
+determinant vary. Section~\ref{sec:fixed} will replace the beginning
+of this path by one with fixed determinant. The distinction matters
+because the first nonzero obstruction in the calculation below
+has a coefficient which vanishes at the canonical determinant.
+
+\subsection{The complex curve and its exceptional double}
+Let $g=2$, $K=K_C$, and let $F$ be a general line of degree one.
+Put $G=KF^{-1}$. Require $F\ne G$ and acyclicity of all two-torsion
+twists of both lines. These are open dense conditions since the
+effective locus in $\Pic^1(C)$ is a curve. For either line $L$,
+$L^2\ne K$, so $h^0(L^2)=1$ by Riemann--Roch. The divisor of its
+section is simple, since a double point would give an effective
+two-torsion twist of $L$. We shall use these same conditions on
+individual degree-one lines along a path.
+
+Let $E$ be a nonsplit extension
+\begin{equation}\label{eq:extension}
+             0\longrightarrow F\longrightarrow E
+                    \longrightarrow G\longrightarrow0 .
+\end{equation}
+It is acyclic. Since $h^1(FG^{-1})=1$, all such middle terms are
+isomorphic. A degree-one subline other than $F$ would map
+isomorphically to $G$, splitting the sequence. The tangent space
+to the subline scheme at $F$ is $H^0(GF^{-1})=0$, by writing
+first-order subbundles as graphs. Thus the scheme is one reduced
+point.
+
+For the twisted equation of Section~\ref{sec:doubles} at root
+degree one the only kernel occurs at $T=F$ and is the constant
+section of $FT^{-1}$. The branch divisor is $D=\operatorname{div}s_0$
+for $0\ne s_0\in H^0(F^2)$. The projection from rooted divisors
+to the root is a local isomorphism there, since $H^1(F^2)=0$.
+There are no unramified failures by the condition on the twists.
+An elementary estimate will handle the infinitely many degrees
+$r\ge2$. Give $L,T$ metrics of constant curvature contraction
+relative to a fixed area form of area $A$. The integrated curvature
+identity for $LT^{-1}$ is
+\begin{equation}\label{eq:large}
+ \|\db_{LT^{-1}}v\|_2^2=\|\partial_{LT^{-1}}v\|_2^2+
+                         \frac{2\pi(r-1)}{A}\|v\|_2^2 .
+\end{equation}
+This follows by integration by parts with the Chern connection.
+On compact paths the metrics on $L$ can be chosen uniformly
+equivalent to the given ones by solving the scalar Poisson equation.
+Apply the estimate first to the quotient and then to the subline
+of an upper triangular operator with bounded upper entry. We obtain
+a uniform $L^2$ lower bound. The phase in the twisted equation has
+unit norm, so small zeroth-order perturbations preserve injectivity
+for all $r\ge2$ at once.
+
+\subsection{Two forms away from the branch values}
+Identify the smooth plane with $F\oplus F$ and write $\db_F+\eta$
+for the quotient operator. We choose the representative $\eta$
+of its prescribed class in $H^1(\OO_C)$ of the form
+\begin{equation}\label{eq:eta}
+                     \eta=\sum_j i(\db\phi_j)a_j^2
+\end{equation}
+on disjoint coordinate disks away from $D$. Here $\phi_j$ are
+nonconstant real affine functions and $a_j$ are real smooth bumps.
+Indeed choose two points where evaluation of the two holomorphic
+differentials gives independent functionals, possible by the
+nonconstant canonical map. Choose small radial bumps there.
+Pairing each squared bump times $d\bar z$ with a differential
+is a nonzero constant times evaluation in the coordinate, by
+the mean value property. The complex coefficient $i\db\phi_j$
+is arbitrary, omitting zero terms. Serre duality gives
+\eqref{eq:eta}. The class is nonzero because $G\ne F$.
+A smooth change of frame realizes the chosen representative.
+Use the induced determinant identification with $K$ throughout.
+
+Take a second smooth scalar $(0,1)$-form $\beta$ supported away
+from $D$ such that $[\eta],[\beta]$ are a basis of $H^1(\OO_C)$
+and $[\beta]$ is nonzero for $\db-\eta$ on functions.
+The latter condition makes it a nonsplit extension class.
+These conditions exclude two proper complex hyperplanes by
+duality, even with the support restriction. We impose one further
+open condition below. Put
+\[
+ G_\lambda=(F,\db_F+\lambda\eta),\qquad
+ D_\lambda^0=
+ \begin{pmatrix}\db_F&\lambda\beta\\0&\db_F+\lambda\eta\end{pmatrix}
+                      \qquad(\lambda\in\CC).
+\]
+Identify $D_1^0$ with $\db_E$ by \eqref{eq:extension}. In local
+Picard coordinates near $F$ take $T_z=(F,\db_F+z)$,
+$z=z_1\eta+z_2\beta$. Choose $s_z\in H^0(T_z^2)$ holomorphically,
+with value $s_0$ at zero, by adjoining one linear normalization
+to the surjective Dolbeault operator. On the supports in use put
+\begin{equation}\label{eq:phasejet}
+ f=\frac{\partial_{z_2}s_z|_0}{2s_0},\quad
+ r_z=\frac{\rho_{s_z}}{\rho_{s_0}},\qquad
+ r_{(0,w)}=1-wf+\bar w\bar f+O(|w|^2).
+\end{equation}
+Only the products of these functions with forms supported off $D$
+will be used. For such a form $\omega$ let $R_\omega$ be the
+antilinear coefficient whose twisted action at $T=F$ is multiplication
+of the conjugate by $\omega$. In a common frame its coefficient
+is $\rho_{s_0}^{-1}\omega$, extended by zero. At $T_z$ its twisted
+coefficient is $r_z\omega$.
+
+\subsection{A simple zero from adjunction}
+We need an arc of $\lambda$ from $1$ towards $0$, real near its
+ends, on which $G_\lambda$ has the line properties above, differs
+from $F$, and
+\begin{equation}\label{eq:arc}
+  [\beta]_{\db-\lambda\eta}\ne0,\qquad
+  [\beta-\lambda f\eta]_{\db+\lambda\eta}\ne0 .
+\end{equation}
+The second condition is for interior parameters only. The excluded
+line conditions form a discrete set away from zero by holomorphic
+dependence in the Picard variety. Off the discrete locus
+$G_\lambda=F$ the two cokernels in \eqref{eq:arc} are holomorphic
+lines, as one sees by adding a fixed column locally to obtain an
+isomorphism. The two sections are nonzero near zero on a punctured
+disk. Indeed eliminate the mean-zero functions against the range of
+$\db$, leaving a column $\mp\lambda[\eta]+O(\lambda^2)$ in
+$H^1(\OO_C)$ for the constants. The tested column is
+$[\beta]+O(\lambda)$ in each case. Independence proves the assertion.
+Thus any further zeros are isolated on the complement of
+$G_\lambda=F$. We can choose the arc there by detouring around
+the exceptional values, including any points where a two-torsion
+twist becomes effective.
+
+We now check the order of vanishing at $1$. Take local holomorphic
+dual tests $\tau_\lambda\in H^0(KF G_\lambda^{-1})$, nonzero and
+smoothly identified as differentials. Then
+$\db\tau_\lambda=\lambda\eta\wedge\tau_\lambda$ and
+$\db f=-\beta$ off $D$. Thus
+\[
+       (\beta-\lambda f\eta)\wedge\tau_\lambda
+                      =-\db(f\tau_\lambda).
+\]
+The pairing is a fixed nonzero multiple of the sum of the residues
+at $D$. At $\lambda=1$ the test is a section of $F^2$ with simple
+zeros at $D$. As $f$ has at most simple poles, the sum vanishes.
+Differentiate and write $h=(\partial_\lambda\tau_\lambda|_1)/\tau_1$.
+The derivative is the corresponding sum for $f h\tau_1$, with
+$\db h=\eta$ off $D$. Both functions are meromorphic near $D$.
+The connecting map from the two simple principal parts to
+$H^1(\OO_C)$ is an isomorphism, by $h^0(\OO(D))=1$ and
+$h^1(\OO(D))=0$. The principal parts of $f,h$ correspond up to sign
+to $[\beta],[\eta]$. The residue pairing between the two lists
+is diagonal with two nonzero entries, the leading coefficients
+of $\tau_1$ at its simple zeros. Since $[\eta]\ne0$, we can and
+do avoid the third proper hyperplane in the choice of $\beta$.
+This proves a simple zero. Changing the normalization of $s_z$
+adds a constant to $f$ and has no effect on this calculation.
+
+\subsection{A second-order obstruction}
+For real $t>0$ set
+\begin{equation}\label{eq:pert}
+       D_{\lambda,t}=D^0_\lambda+
+         \begin{pmatrix}0&0\\-tR_\eta+t^2\bar f\eta&0\end{pmatrix}.
+\end{equation}
+The quadratic term is complex linear. For a fixed interior $\lambda$
+the only failed root at $t=0$ is $F$. At $G_\lambda$ the quotient
+section cannot lift by \eqref{eq:arc}. Near $F$ divide a prospective
+solution by the complex mean $w$ of its first component, writing
+$\xi=\bar w/w$. The normalized equations on functions with
+$\operatorname{mean}u=1$ are
+\begin{equation}\label{eq:normalized}
+ \begin{aligned}
+  \db u-zu+\lambda\beta v&=0,\\
+  (\db+\lambda\eta-z)v-t\xi r_z\eta\bar u+t^2\bar f\eta u&=0 .
+ \end{aligned}
+\end{equation}
+For small $t$ all possible kernels are in this chart, by compactness
+of the root family, norm continuity and the elliptic estimate at a
+limiting kernel. In particular $w\ne0$ after a fixed positive real
+normalization.
+
+Solve the first equation and the projection of the second to the
+range of $\db+\lambda\eta$. The derivative in $(u-1,v,z)$ is an
+isomorphism at $(1,0,0)$ for $t=0$. First recover $v$ from the
+second block and then the mean-zero function and two cohomology
+coordinates from the first. All phase functions used here are
+smooth in this chart by their support. The unique first terms are
+\[
+      v=t\xi/\lambda+O(t^2),\quad z=t\xi\beta+O(t^2),
+                  \quad u=1+O(t^2).
+\]
+In the remaining complex line the error is
+\begin{equation}\label{eq:residual}
+       -\frac{t^2\xi^2}{\lambda}
+          [\beta-\lambda f\eta]_{\db+\lambda\eta}+O(t^3).
+\end{equation}
+Indeed $-zv$ contributes $-t^2\xi^2\beta/\lambda$ and the phase in
+\eqref{eq:phasejet} contributes $t^2\xi^2 f\eta-t^2\bar f\eta$.
+The last term cancels the quadratic correction. The remainder
+is uniform over the phase circle and compact subarcs including $1$,
+where the implicit inverse is still bounded.
+
+Near $1$ choose
+\begin{equation}\label{eq:scales}
+                \lambda=1-d^2,\qquad t=d^3,\qquad d>0 .
+\end{equation}
+The leading term has size bounded below by a positive constant
+times $d^8$, and the error is $O(d^9)$. The phase $\xi^2$ gives
+two turns as the kernel direction $w$ varies modulo real scale.
+A nonzero first-order response of the form $c+\xi c'$ could give
+at most one. Away from $1$ take a small positive strength on compact
+subarcs, using \eqref{eq:arc} and \eqref{eq:large}. The two remaining
+issues are to pass the collision of the lines at $\lambda=0$ and to
+retain this opening with fixed determinant.

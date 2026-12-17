@@ -1,0 +1,142 @@
+\section{Moving the branch divisor}\label{sec:move}
+
+Membership in the exceptional set gives the first of two
+inhomogeneous Dolbeault equations. The second one depends on how
+the odd line on the double cover is allowed to vary.
+
+\begin{theorem}\label{thm:exceptional}
+Suppose $[\beta]$ annihilates $H^0(K_C(-D))$ for a nonzero $s$
+with $(s)=2D+R$ and
+\begin{equation}\label{eq:overlap}
+                    h^0(\OO_C(D+\gcd(D,R)))=1 .
+\end{equation}
+Then $\gamma_2(t)\asymp t^4$.
+\end{theorem}
+\begin{proof}
+Write $L=\OO_C(D)$ with canonical section $\sigma$ and put
+$T=\theta L^{-1}$. The section $s/\sigma^2$ of $T^2$ has reduced
+divisor $R$. Its square-root cover is smooth and connected. Indeed
+if unramified it is connected since $T$ cannot be trivial, as
+$H^0(\theta)=0$. By duality the assumed annihilation gives a smooth
+section $\psi$ of $L$ with $\db_L\psi=-\beta\sigma$.
+
+We seek a variation $\eta$ of the Dolbeault operator on $L$ and
+a section $u_1$ such that
+\begin{equation}\label{eq:second}
+                   \db_Lu_1=-\eta\sigma-\beta\psi .
+\end{equation}
+Vary $R$ through reduced divisors, varying $T$ as a local square
+root of $\OO_C(R)$ and $L$ as $\theta T^{-1}$. The available
+classes $[\eta]$ are $\Ann H^0(K_C(-R))$. Indeed the differential
+of the divisor map to the Picard variety is the connecting map
+from $\OO_C(R)|_R$ for the inclusion $\OO_C\to\OO_C(R)$, as seen
+by differentiating local defining functions on overlaps. Passing
+to $L$ multiplies it by $-1/2$. For $R=0$ the available space is zero.
+
+By Serre duality \eqref{eq:second} prescribes $[\eta]$ on
+$H^0(K_C(-D))=\sigma H^0(K_CL^{-1})$ by
+\[
+              \langle[\eta],\sigma\ell\rangle
+                          =-\int_C\beta\psi\ell .
+\]
+The intersection with $H^0(K_C(-R))$ is
+$H^0(K_C(-\max(D,R)))$. Its dimension is the left side of
+\eqref{eq:overlap} since $(s)=2D+R$. Thus it is spanned by $s$.
+For $\ell=s/\sigma$ the prescribed value vanishes by Stokes, using
+\[
+                  \db(\psi^2s/\sigma^2)=-2\beta\psi\,s/\sigma .
+\]
+Extend the resulting functional on the sum of the two subspaces.
+Choose an arc $R_t$ with the required derivative in the Picard
+variety, together with its nearby roots $T_t$ and defining sections
+of $T_t^2$ starting at $s/\sigma^2$. In smooth identifications
+$\db_{L_t}=\db_L+t\eta+O(t^2)$ for $L_t=\theta T_t^{-1}$.
+An exact change of representative is absorbed in $u_1$.
+Equation~\eqref{eq:second} is therefore solvable.
+
+Use $(\sigma+t u_1,t\psi)$ as coefficients in $L_t\oplus L_t$.
+In the twisted Dolbeault equation of \eqref{eq:spin} both rows
+have residual $O(t^2)$ by the equations for $\psi,u_1$. Multiply
+upstairs by the tautological root $e_t$. In a root frame the
+antilinear term on coefficients acquires a factor $\bar e_t/e_t$
+of modulus one almost everywhere. It too is $O(t^2)$ since the
+second coefficient is $O(t)$ and the first column of $B_t$ is
+$O(t^2)$. Both squared integrals downstairs acquire the weight
+$|e_t|^2$ and common factor two. The weight is the norm of the
+defining section and converges uniformly. The denominator tends
+to a positive number since the limiting product is nonzero on
+an open set. This proves the upper bound. The lower bound follows
+from \eqref{eq:squares} for \eqref{eq:spin}.
+\end{proof}
+
+Theorem~\ref{thm:exceptional} only needs \eqref{eq:overlap} for
+one witness. Theorem~\ref{thm:generic} uses \eqref{eq:pencil}
+for every differential. These statements leave open the case
+of exceptional directions for which all witnesses fail
+\eqref{eq:overlap}.
+
+\begin{proof}[Proof of Theorem~\ref{thm:low}]
+In genus two a repeated point of a canonical divisor gives $2p$
+at a ramification point of the canonical double cover of $\PP^1$.
+Here $D=p$, $R=0$, and the annihilator is evaluation at $p$.
+Riemann--Hurwitz gives six distinct branch values. Other canonical
+divisors have $D=0$.
+
+On a smooth plane quartic canonical divisors are line sections.
+Both $D$ and $D+\gcd(D,R)$ have degree at most two by the possible
+multiplicities in degree four. There is no pencil of degree two,
+so both hypotheses hold. For $D=p$ the projective annihilator
+is the canonical point $p$. In degree two it is the line spanned
+by the length-two divisor $D$, either a bitangent through the
+contacts or the tangent at a hyperflex. Taking the tangent at
+each point of the quartic includes every point in this list.
+Apply Theorems~\ref{thm:generic} and~\ref{thm:exceptional}.
+\end{proof}
+
+\subsection{Distance to an equation with a kernel}
+Let $\Delta_2(t)$ be the infimum of $\|A\|_\infty$ over smooth
+real order-zero changes for which $D_t+A$ has a kernel on some
+cover of degree at most two. The changed equation need not satisfy
+\eqref{eq:sym}.
+
+\begin{corollary}\label{cor:distance}
+Under the hypotheses of Theorem~\ref{thm:generic} outside
+$\mathcal E_C$, $\Delta_2(t)\asymp t^{3/2}$. Under the hypotheses
+of Theorem~\ref{thm:exceptional}, $\Delta_2(t)\asymp t^2$.
+The same orders hold for the $C^1$ distance from $J_t$ to compatible
+structures fixed along $C$ with such a normal kernel.
+\end{corollary}
+\begin{proof}
+Evaluation on a kernel gives $\Delta_2(t)\ge\sqrt{\gamma_2(t)/2}$.
+Subtract $B_t$ composed with orthogonal projection onto a null
+line. By Proposition~\ref{prop:row} and \eqref{eq:spin} this costs
+$O(t^{3/2})$ and gives a kernel on a square-root cover.
+
+For the sharper bound take the odd coefficient equation on $C$
+along the arc from Theorem~\ref{thm:exceptional}, in
+$W^{1,p}\to L^p$ for $p>2$. In smooth identifications it converges
+in operator norm to the triangular Dolbeault operator $L_0$ on
+$L\oplus L$. The bounded phase multiplies a term of size $O(t)$.
+The trial coefficients have residual $O(t^2)$ in $L^p$.
+Choose smooth complex-linear order-zero changes $A_j$ of the
+original plane, supported in a disk away from $(s)$, such that
+$A_j(\sigma,0)$ project to a real basis of the cokernel of $L_0$.
+Arbitrary local values are possible there. An annihilating adjoint
+solution would vanish on that disk and hence everywhere by unique
+continuation.
+
+Vary the coefficients in a fixed closed complement of $\Ker L_0$
+and add $\sum_j a_j A_j$ with real $a_j$ to the operator. The
+linearization at the trial coefficients and $a_j=0$ converges
+to an isomorphism by construction. The remainder is bilinear in
+the two changes with a uniform bound. Applying the uniformly bounded
+inverse gives a contraction on a ball of radius $Ct^2$ for fixed
+large $C$ and small $t$. Multiplication of the resulting nonzero
+solution by the root gives a weak solution upstairs, smooth by
+elliptic regularity. This argument takes no derivative of the phase.
+
+Finally the normal equation depends on the first derivative of
+the compatible structure along $C$, with its value fixed. Its
+uniform change is bounded by the $C^1$ change times a constant.
+Lemma~\ref{lem:jet} gives the reverse bound for the infima.
+\end{proof}

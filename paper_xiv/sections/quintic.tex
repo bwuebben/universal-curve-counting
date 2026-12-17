@@ -1,0 +1,153 @@
+\section{The compact example and the quadratic inequality}\label{sec:compact}
+
+\subsection{The initial embedding}
+We realize \eqref{eq:extension} on a smooth quintic threefold.
+Embed $C$ in $Q=\PP^1\times\PP^1$ by a general degree-three
+pencil and the canonical pencil. A general degree-three line
+is generated since a base point would give $K(p)$ for some $p$.
+The product map is birational onto its image by coprimality.
+The bidegree-$(2,3)$ image has arithmetic genus two, so normalization
+is an isomorphism. Put the Segre quadric in a hyperplane of $\PP^4$
+and let $L=\OO_C(1,1)$, of degree five. The successive normal
+sequences give $U=N_{C/\PP^4}$ a filtration with factors
+$\OO_C(2,3), L^2, L$ of degrees $12,10,5$.
+
+For any point $p$ all line factors of $E^\vee\otimes U(-p)$ have
+degree at least three, so their first cohomology vanishes.
+Thus $\Hom(E,U)$ is generated. Rank drop of a three-by-two matrix
+has codimension two. Incidence over the curve gives a map of
+full rank everywhere. Its quotient is $\det U/\det E=L^5$ by
+adjunction. The resulting surjection $U\to L^5$ restricts nontrivially
+to $\OO_C(2,3)$ since $E$ has no degree-twelve subline.
+
+Realize this surjection as the normal derivative of a quintic.
+Lift its restriction on the first factor to $\OO_Q(3,2)$, using
+$H^1(\OO_Q(1,-1))=0$. Multiply by the equation of $C$ in $Q$
+and lift to a quintic using the Segre embedding. The remaining
+difference factors through the two normal directions of $Q$
+in $\PP^4$, given by the quadric and hyperplane equations. Add
+multiples of these equations by a cubic and a quartic. Their
+restrictions supply arbitrary sections of $L^3,L^4$, since the
+restriction kernels on $Q$ are $\OO_Q(k-2,k-3)$ for $k=3,4$,
+with vanishing first cohomology.
+
+The quintic is smooth along $C$. Vary it by forms vanishing to
+second order there. Off $Q$ this system has no base points, using
+squares of the hyperplane or quadric equation. On $Q$ the residual
+zero locus outside $C$ has dimension at most one. At each such
+point a cubic through $C$ can be chosen nonzero by lifting the
+equation of $C$ times a section of $\OO_Q(1,0)$. Its products with
+the quadric equation and with the hyperplane equation times a
+suitable linear form vary both transverse derivatives independently.
+Singularity there imposes at least two conditions. Incidence and
+Bertini give a smooth quintic $X$ with the desired normal bundle.
+It has trivial canonical bundle by adjunction. Acyclicity makes
+the curve a regular isolated embedded curve. Its degree is five,
+and no primitivity of its class is needed.
+
+\subsection{Compatible realization and isolation}
+Fix a K\"ahler form on $X$ and let $J_0$ be its complex structure.
+Use the symplectic normal bundle for the splitting along $C$.
+For the difference $A$ between any desired normal operator and
+the initial one prescribe a variation $H_v$ in normal direction
+$v$, with zero diagonal blocks, tangent-to-normal block $-2(Av)j$
+and the real adjoint in the opposite block. Here $j$ is the
+complex structure on $C$. Since $Av$ is a $(0,1)$-form,
+$H_v$ anticommutes with $J_0$ and is symmetric. Consequently
+$-H_vJ_0/2$ is infinitesimally symplectic and its commutator
+with $J_0$ is $H_v$. Use symplectic parallel transport on normal
+radii and a cutoff to extend the fibre-linear prescription to
+a section $G$ of the infinitesimal symplectic endomorphisms.
+The structure $\exp(G)J_0\exp(-G)$ is compatible, agrees with
+$J_0$ along $C$, and changes the normal linearization by
+$\tfrac12(-2(Av)j)j=Av$. This works smoothly on the path, including
+the original $A=0$.
+
+For completeness, consider a compact positive parameter interval
+and a fixed genus bound. Suppose maps of the indicated degrees
+leave $C$ in successively smaller tubes. Pass to a convergent
+parameter subsequence and rescale the normal coordinate by the
+inverse maximum height of each map. The resulting structures
+converge smoothly on the radius-two tube to the homogeneous
+normal structure of the limiting operator, as in the normal
+rescaling of \cite[Lemmas~3.6 and~3.10]{rigid}. In base and normal blocks
+the upper right block tends to zero, the diagonals tend to $j,i$,
+and the lower left is obtained by dividing a block vanishing
+on $C$ by the height. Taylor's formula gives its first normal
+derivative. Thus projection is holomorphic in the limit and the
+vertical equation over a holomorphic map is precisely the pullback
+normal equation.
+
+A fixed small dilation pulls the ambient symplectic form back
+to one taming the limit on this tube, by dilation invariance
+and agreement along the zero section. It tames the sequence
+uniformly on the closed unit tube. Its integral on each map is
+bounded by twice its integral on $C$ by homology. Bounded-genus
+Gromov compactness \cite[Theorem~1.1]{is} gives a stable limit reaching height
+one. No nonconstant component lies in a fibre, a complex vector
+space. Constant components transmit their values at the nodes,
+so a positive component has nonzero vertical section. Its projection
+has degree one or two, contradicting membership in $\UU_2$.
+This gives the common tube as asserted. The same construction
+and rescaling apply when one starts with a split acyclic pair
+and turns on a positive dual with coefficient $t$. For example
+one can take the zero section in the projective bundle of lines
+in $\OO_C\oplus E$, with its initial K\"ahler structure.
+
+\subsection{Why the quadratic inequality fails}
+We include the necessary implication of \cite[Theorem~8.1]{boundary}
+to make the separation independent of any converse there.
+Suppose compatible structures approaching $J_0$ admit forms as
+in \eqref{eq:twoform}. Use a tubular chart complex linear along
+$C$ and write $\delta_s$ for normal dilation. With $\mathcal R$
+the radial vector field, a primitive of each form $\Omega$ is
+\[
+            \int_0^1\delta_s^*(\iota_{\mathcal R}\Omega)
+                              \,\frac{ds}{s}.
+\]
+Its coefficients are $O(|v|^2)$ since $\Omega$ vanishes as a
+tensor on $C$. Dilate by a further factor $s$ and divide by $s^2$.
+The limit of the primitive is a horizontal one-form $\alpha$
+quadratic over $\RR$ in $v$, since vertical differentials acquire
+one more factor of $s$. On every graph plane of the corresponding
+normal equation, $d\alpha$ bounds $|v|^2$ times base area below
+by a positive multiple, by taking the same limit in the inequality.
+Indeed a vector projecting to a unit base vector has length bounded
+below after dilation, and the complex partner converges in the
+rescaled coordinates by the block calculation above.
+
+In a holomorphic frame write $\alpha=\operatorname{Re}(i f(z,v)
+\,dz/4)$ and the normal equation as $v_{\bar z}=-A_z v$.
+The coefficient of the free slope in the density of $d\alpha$
+is $-\tfrac12\operatorname{Re}(f_{\bar v}\overline{v_z})$.
+The lower bound for all slopes forces $f_{\bar v}=0$. Thus $f$
+gives a smooth symmetric pairing $Q$ into $K$. The remaining
+density is
+\[
+       \operatorname{Re}\big(Q(v,A_z v)
+                          -\tfrac12(\db_E Q)_z(v,v)\big)
+\]
+in the frame convention of the introduction. In particular $Q$
+is nonzero, and varying the phase of $v$ bounds
+$|(\db_E Q)(v,v)|$ by a constant times
+$\|A\|_\infty\|Q\|_\infty |v|^2$. Indeed the complex-linear
+part of $A$ contributes with phase twice the argument of $v$,
+and the antilinear part contributes a constant. Normalize
+$\|Q\|_\infty=1$. By polarization and the elliptic estimate
+with $p>2$ a subsequence converges uniformly to a nonzero
+holomorphic symmetric pairing, since $A\to0$.
+
+But $\det E=K$ identifies $\Sym^2 E^\vee\otimes K$ with the
+traceless endomorphisms via the alternating product. Every
+endomorphism of \eqref{eq:extension} preserves $F$ since
+$\Hom(F,G)$ has no sections. Its two scalar actions must coincide
+by the nonzero extension class, and the difference from that
+scalar factors through a map $G\to F$, also zero. There is no
+nonzero holomorphic traceless endomorphism. This contradiction
+proves the last assertion of Theorem~\ref{thm:example}.
+
+The example permits large zeroth-order coefficients between the
+two endpoints. It concerns compatible almost complex structures
+and maps of degree at most two. Whether the scheme of maximal
+sublines can be a single reduced point under continuation with
+control of every covering degree remains open.
