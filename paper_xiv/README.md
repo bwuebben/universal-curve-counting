@@ -2,7 +2,7 @@
 
 Bernd Johannes Wuebben · December 16, 2026 · Revised December 17, 2026 · Preprint
 
-[Article](main.pdf) · [LaTeX](main.tex) · [Abstract and citation](https://bwuebben.github.io/papers/isolated-curves-normal-degrees/) · [Rights](../RIGHTS.md)
+[Article](main.pdf) · [LaTeX](main.tex) · [Abstract and citation](https://bwuebben.github.io/papers/isolated-curves-normal-degrees/) · [Zenodo](https://doi.org/10.5281/zenodo.25322709) · [Rights](../RIGHTS.md)
 
 Follow one pseudoholomorphic curve through a deformation from an acyclic Dolbeault normal operator. Isolation in degrees one and two through source genus $3g-1$, locally uniform at positive parameters, forces equal degrees in the positive comparison model of Theorem 1.1. The initial bundle is an extension of lines of those degrees. On a smooth quintic threefold that extension can be nonsplit even with fixed determinant.
 

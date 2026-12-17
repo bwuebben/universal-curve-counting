@@ -2,7 +2,7 @@
 
 Bernd Johannes Wuebben · December 16, 2026 · Revised December 17, 2026 · Preprint
 
-[Article](main.pdf) · [LaTeX](main.tex) · [Abstract and citation](https://bwuebben.github.io/papers/least-second-variation-covers/) · [Rights](../RIGHTS.md)
+[Article](main.pdf) · [LaTeX](main.tex) · [Abstract and citation](https://bwuebben.github.io/papers/least-second-variation-covers/) · [Zenodo](https://doi.org/10.5281/zenodo.25322598) · [Rights](../RIGHTS.md)
 
 Minimize the normal second variation of area over branched covers with the pullback area measure. For the smooth compatible deformations with holomorphic adjunction and complex-linear Hessian in Theorems 1.1 and 1.2, the best attainable order is quadratic for a split initial bundle and quartic for a nonsplit self-extension of a theta characteristic. In every other case, each sufficiently small positive parameter admits a cover of degree at most eight with a nonzero kernel.
 
