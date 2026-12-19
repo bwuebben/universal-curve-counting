@@ -430,17 +430,17 @@
       "author": "Bernd Johannes Wuebben",
       "orcid": "0009-0002-4588-3284",
       "date": "2026-12-16",
-      "revision_date": "2026-12-17",
+      "revision_date": "2026-12-19",
       "status": "Preprint",
       "pdf": "paper_xii/main.pdf",
-      "pages": 15,
-      "sha256": "378a2bd2df310c8fa04d063071234cd65b7c3de3d04163220f24b4ef567ffb77",
+      "pages": 18,
+      "sha256": "4bc36706df9ac0ba5b5b2b95e5dfc43f11b160e8ba571af5173b486b18a8a0a6",
       "doi": "10.5281/zenodo.25322587",
       "concept_doi": "10.5281/zenodo.25322587",
-      "version_doi": "10.5281/zenodo.25322588",
+      "version_doi": "10.5281/zenodo.25419067",
       "archive_url": "https://doi.org/10.5281/zenodo.25322587",
       "website_url": "https://bwuebben.github.io/papers/homology-super-rigid-operators/",
-      "version": "1.0"
+      "version": "2.0"
     },
     {
       "slug": "normal-degrees-area",

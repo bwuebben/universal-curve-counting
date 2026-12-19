@@ -1,7 +1,16 @@
-\section{The class on the coarse surface}\label{sec:lift}
+\section{The obstruction to a frame over the space of double covers}\label{sec:lift}
+
+We prove Theorem~\ref{thm:individual}. The structure group of $P_D$
+is $\SO(3)$. To lift it to $\SU(2)$ we must show that its second
+Stiefel--Whitney class vanishes. We first construct a frame for
+the reference operator $D_*$. We then use a homotopy of Fredholm
+operators to compare $P_D$ with $P_{D_*}$ on a two-skeleton of $B$.
+The homotopy may have kernels, so it need not give a homotopy of
+the four-dimensional cokernels over the entire surface.
 
 \subsection{Lifting the structure group}
-For the repeated operator $D_*$ the odd obstruction bundle is
+Write $D_*$ as a direct sum of two identical line operators as in
+Section~\ref{sec:models}. Its odd cokernel bundle is
 $V_*\oplus V_*$ for an oriented real plane bundle on $\mathcal H$.
 The line equation is injective on every cover by the computation
 in Section~\ref{sec:flat}, and its real odd index is $-2$.
@@ -15,8 +24,8 @@ in exterior product notation are fixed under simultaneous rotations
 of the coframes and the deck sign. They give a frame on $B$.
 
 \begin{lemma}\label{lem:spin}
-For every operator of Theorem~\ref{thm:individual} one has
-$w_2(P)=0$ in $H^2(B;\ZZ/2)$.
+For every operator $D$ of Theorem~\ref{thm:individual} one has
+$w_2(P_D)=0$ in $H^2(B;\ZZ/2)$.
 \end{lemma}
 \begin{proof}
 Interpolate from $D_*$ to $D$ in the full affine space. The odd
@@ -31,27 +40,34 @@ equivariant. A finite cover of the compact parameter space and
 cutoffs on the coarse base supply the global supplement.
 
 Let $K'$ be the augmented kernel bundle. Its real rank is
-$\rank_\RR A'-4$. At either endpoint the projection $K'\to A'$ is
+$\rank_\RR A'-4$. Projection of an augmented kernel to the supplement can fail to
+be injective precisely when the original operator has a kernel.
+At either endpoint the projection $K'\to A'$ is
 injective with quotient $F$. The bundle of real homomorphisms
 $\Hom(K',A')$ descends over $B\times[0,1]$ since both bundles carry
 the sign. In it the fibre of injections retracts to a Stiefel
 manifold which is $3$-connected. Indeed successively choosing
 orthonormal vectors uses spheres of dimension at least four.
-Over $B^{(2)}\times[0,1]$, where $B^{(2)}$ is the two-skeleton
+Over $B_{\le2}\times[0,1]$, where $B_{\le2}$ is the two-skeleton
 of a triangulation of $B$,
 we can therefore extend the two prescribed endpoint injections
 through injections, since all relative cells have dimension at
-most three. The fibre is a point if $K'$ has rank zero. These need not
-be projections of the original kernels. Their quotients on the
+most three. The fibre is a point if $K'$ has rank zero. The intermediate injections need not
+be projections of augmented kernels. Their quotients on the
 gerbe have coherent orientations from the determinant of the
 stabilized problem, using the same order of factors as at both
 endpoints. Their bundles of anti-self-dual forms descend to a
 homotopy on the coarse two-skeleton. There $P$ has the same second
-Stiefel--Whitney class as the framed reference. Restriction to the
+Stiefel--Whitney class as the framed reference. Restriction from $B$ to its
 two-skeleton is injective on $H^2(B;\ZZ/2)$, as required.
 \end{proof}
 
-\subsection{The constant term}
+\subsection{The Pontryagin number of the odd cokernel}
+In this section $D$ is fixed and we write $P=P_D$. The two terms
+in the following calculation play different roles. The Pontryagin
+number of $F$ is independent of $D$ by stability of the family index.
+Its Euler number can vary between components.
+
 For an oriented four-plane bundle with Euler roots $x,y$, the
 nonzero rotation weight of its anti-self-dual forms is $x-y$.
 The splitting principle therefore gives
@@ -70,6 +86,8 @@ Indeed the real stable class of $F$ is the negative index of
 terms by stabilization. For a complex virtual bundle its realification
 has $p_1=2\ch_2$. On the curve,
 $\ch(N)\operatorname{Td}(C)=2$ since $\deg N=2g-2$.
+The factor from $M^{-1}$ is $\exp(-m)$ and taking the cokernel
+contributes the minus sign.
 The index formula \cite{as} now gives
 $-2[\pi_*(2\exp(-m))]_4=\tfrac23\pi_*(m^3)$, where the subscript
 denotes real cohomological degree. To apply the ordinary family
@@ -86,8 +104,9 @@ and each of the two mixed products $\Gamma_x^2\Gamma_y$ and
 $\Gamma_x\Gamma_y^2$ has degree $2-2g=-2b$. Indeed the intersection
 of the two graphs is the small diagonal and the normal line of a
 graph restricted there is $TC$. The ordered root surface has degree
-$n$ over $C\times C$. Ordering and the gerbe weight each contribute
-a division by two. Hence
+$n$ over $C\times C$. Passing from ordered to unordered branch values divides
+the integral by two. Integration over the gerbe introduces a
+second factor of $1/2$. Hence
 \begin{equation}\label{eq:constant}
         \int_{\mathcal H}p_1(F)
                =\frac23\,\frac n4\,\frac{3(-2b)+3(-2b)}8
@@ -112,7 +131,7 @@ to a special unitary frame and hence frames $P$. Conversely a
 frame of $P$ forces $p_1(P)=0$.
 \end{proof}
 
-At the repeated operator the frame above and \eqref{eq:constant}
+At $D_*$ the frame above and \eqref{eq:constant}
 give $\int_{\mathcal H}e(F)=-nb/8$. The sign here uses the odd
 orientation. In a family the same index calculation fixes the
 stable real class without fixing the Euler class, as we now show.

@@ -1,20 +1,32 @@
-\section{An odd Fredholm family over the root surface}\label{sec:covers}
+\section{The cokernel on a family of double covers}\label{sec:covers}
 
-\subsection{The finite double}
+The construction of the cohomology classes on $\mathcal U$ requires
+a bundle on the product $B\times\mathcal U$ for the pairings
+involving the diagonal. We first describe it over the smooth covers. At a
+collision we replace the equation on the varying source by an
+equation on $C$. The coefficient of its antilinear term has a
+singularity of bounded magnitude, which is harmless in the operator
+topology used below.
+
+\subsection{Double covers with two branch values}
 Put $b=g-1$ and $n=2^{2g}$. Squaring on the Picard variety is
 \'etale of degree $n$, so $B$ is a smooth compact oriented real
-four-manifold. It is connected since moving one point of the divisor
-realizes all translations modulo two. A point of $\mathcal H$
-includes an isomorphism $M^2\simeq\OO_C(D_{\rm br})$. Locally on $B$
+four-manifold. It is connected. Indeed the loops obtained by moving one point of the
+divisor surject onto the integral first homology of the Jacobian
+under the Abel map. Their monodromy therefore acts transitively on
+the $n$ square roots. Write $D_{\rm br}=x+y$ for the branch divisor.
+A point of $\mathcal H$ includes an isomorphism $M^2\simeq\OO_C(D_{\rm br})$. Locally on $B$
 one can choose the root with this isomorphism. Two choices have
 isomorphisms locally unique up to sign. On $C\times\mathcal H$ there
 is a universal root, also denoted by $M$. Let $\mathfrak s$ be the
 section of $M^2$ with the prescribed divisor obtained from the
-canonical section. The algebra of the finite double is
+canonical section. The algebra of the double cover is
 $\OO_C\oplus M^{-1}$ with multiplication on the second summand
 defined by $\mathfrak s$.
 
-At a divisor $2x$ the normalization is the unramified double for the
+In a local frame of $M$, write the equation of the cover as $e^2=s$,
+where $s$ represents $\mathfrak s$. The deck involution sends $e$ to
+$-e$. At a divisor $2x$ the normalization is the unramified double for the
 two-torsion line $M(-x)$, possibly two copies of $C$. Identifying
 its two distinct points over $x$ gives the nodal fibre.
 In a coordinate $z$ the local equation
@@ -23,23 +35,28 @@ $e=\pm z$ and are exchanged by the deck involution. The real
 Cauchy--Riemann operator at the node has domain consisting of
 sections on the normalization with equal values at these two
 points. Its target consists of forms on the normalization. In the
-odd summand the common value must vanish.
+odd summand the two values are negatives of one another, so matching
+imposes vanishing at both points.
 
 \subsection{Smooth covers and the parameter topology}\label{sec:smooth}
 Over any local choice of a smooth family of these covers one can
 trivialize the smooth domains and bundles, using the eigenspaces
-of the involution for the odd part. For $p>2$ the operators from
+of the deck involution. For $p>2$ the operators from
 $W^{1,p}$ to $L^p$ then depend continuously in operator norm,
-including in the smooth topology of $D$. The complex index of the
-odd Dolbeault problem is
+including in the smooth topology of $D$. The direct image of the structure sheaf splits as
+$\OO_C\oplus M^{-1}$, with the second summand odd. The complex
+index of the odd Dolbeault problem is
 \[
         \chi(N\otimes M^{-1})=(2g-2)-2+2(1-g)=-2
 \]
-by the finite direct image. Thus the real index is $-4$. A finite
-supplement to the range making the augmented operator invertible
-at an injective operator does so on a neighbourhood. Restricting to
-the given parameter space produces the continuous rank-four odd
-cokernel bundle $F$, irrespective of openness of $\mathcal U$.
+by Riemann--Roch. Adding the real zeroth-order term leaves the
+real index equal to $-4$. At an injective odd operator choose four smooth forms
+whose images form a basis of the cokernel. Adjoining their span
+to the domain gives an isomorphism, which remains an isomorphism
+on a neighbourhood. Thus the four forms give a local frame for
+the rank-four odd cokernel bundle $F$ on
+$\rho^{-1}(B^\circ)\times\mathcal U$.
+This argument uses only the subspace topology on $\mathcal U$.
 The determinant orientation comes by contraction of real operators
 to their complex-linear parts. This prescription also applies to
 families, as all the Dolbeault operators give the complex orientation.
@@ -52,13 +69,19 @@ works with the full orientation.
 All spaces here carry their usual classical topologies, with singular
 cohomology for the characteristic classes.
 
-\subsection{A fixed domain for the collision}
+\subsection{A fixed domain as the branch values coalesce}\label{sec:collision}
+The nodal source cannot be identified smoothly with a nearby
+smooth source. The projection of every double cover to $C$ gives
+another way to compare the odd equations.
 Take a Dolbeault reference on $N$ and write $D=\db_N+A+R$ with
 $A$ complex linear and $R$ antilinear of order zero. The root has its
 own Dolbeault operator. Locally write $\mathfrak s=s$ in a square
 frame. Away from branching, an odd section is $ev$ in the polynomial
 coordinate $e^2=s$, with $v$ a coefficient in $N\otimes M^{-1}$.
-Dividing the equation by $e$ gives the operator on $C$
+The linear part commutes with multiplication by the holomorphic
+function $e$, while $R(ev)=\bar e R(v)$ in the chosen frame.
+Dividing by $e$ away from its zeros gives the operator on $C$
+(with $p>2$)
 \begin{equation}\label{eq:coefficient}
  \begin{split}
  W^{1,p}(N\otimes M^{-1})&\longrightarrow
@@ -78,11 +101,17 @@ trivializations. Sobolev embedding into continuous functions gives
 operator norm continuity. The order-zero term is compact by the
 compact embedding into continuous functions. Thus
 \eqref{eq:coefficient} gives a continuous Fredholm family of the
-same index over the full surface.
+same real index $-4$ over the full surface.
+
+The difficulty in using this formula is that dividing an arbitrary
+odd $L^p$ form by $e$ need not give an $L^p$ form downstairs.
+We instead compare solutions of the equations after adding a
+finite-dimensional space of smooth right hand sides supported away
+from the branch values.
 
 \begin{lemma}\label{lem:node}
-The odd kernel and cokernel of \eqref{eq:coefficient} identify with
-those of the pullback problem, with the matching condition at a node.
+The kernel and cokernel of \eqref{eq:coefficient} identify with
+the odd parts of the kernel and cokernel on the double cover, with the matching condition at a node.
 The identifications preserve the determinant orientations and give
 the topology obtained by finite-dimensional stabilization away from
 the nodes.
@@ -95,8 +124,13 @@ by density on deleting the finite set, followed by shrinking the
 neighbourhoods. Extend them locally in the parameters, keeping their
 support away from the moving branch values. On the double use their
 pullbacks times $e$ in local frames. One can first partition the
-forms into coordinate patches. These are smooth odd supplements
+forms into coordinate patches. These are smooth odd forms
 supported in the smooth part of the family.
+
+Write $L$ for \eqref{eq:coefficient} and $\iota:E\to L^p$ for
+the chosen finite-dimensional supplement. The augmented kernel
+consists of pairs $(v,\xi)$ satisfying $Lv=\iota(\xi)$. We compare
+the kernels of these augmented equations on the base and the cover.
 
 A solution of the augmented coefficient equation lifts by
 multiplication by $e$. The lift is bounded and satisfies the smooth
@@ -114,14 +148,18 @@ terms is in $L^p$, so the coefficient is in $W^{1,p}$. The supplements
 were zero near these points. This proves the claimed identifications
 of augmented kernels, also with zero supplement.
 
-The odd indices on both sides agree by deforming to Dolbeault
-operators. At a node the matching condition computes the normalization
+The index of $L$ agrees with the odd index upstairs by deformation
+to Dolbeault operators. At a node the matching condition computes the normalization
 exact sequence, and finite pushforward again has odd sheaf
 $N\otimes M^{-1}$. Equality of indices and of augmented kernels
-implies surjectivity upstairs. Taking the quotient of the supplement
-by the image of the augmented kernel gives the asserted cokernel
-identification. This argument avoids dividing arbitrary $L^p$ forms
-by a ramification coordinate.
+implies surjectivity upstairs. Indeed the augmented indices also agree, since we added
+the same parameter space $E$ on each side. The exact sequence
+\[
+  0\longrightarrow\ker L\longrightarrow\ker(L,-\iota)
+     \longrightarrow E\longrightarrow\operatorname{coker} L
+     \longrightarrow 0
+\]
+and its counterpart upstairs now identify the cokernels as well.
 
 For continuous parameter spaces use the coefficient charts above
 to topologize the stabilized kernels. Changing supplements gives
@@ -151,22 +189,26 @@ comparison. Thus the even determinant is that of $D$ on $C$. This argument only 
 a local stabilization. In particular the comparison of determinant
 lines does not require constant kernel dimension on a homotopy.
 
-\subsection{Orientation and integration}
+\subsection{The two orientations of the cokernel}\label{sec:signs}
 Under the hypotheses of Theorem~\ref{thm:individual} the entire
 nodal operator is injective by restriction to the normalization.
 For a disconnected normalization this uses invertibility on $C$
 twice, and for a connected one it uses invertibility on an
 unramified double. Thus the extension argument requires only the
 double-cover hypotheses in the introduction.
-On all doubles the even cokernel vanishes and the odd one has
-dimension four. Orient the latter by its odd determinant, without
-an even factor. For a Fredholm operator we use
+For the covers parametrized by $B$, the even cokernel vanishes
+and the odd one has real dimension four. There are two ways to
+orient this same four-dimensional space. Use $F$ for the bundle oriented
+by the odd determinant alone. For a Fredholm operator we use
 $\det\ker\otimes(\det\operatorname{coker})^*$, with dual
 orientation on dualization. The even and odd splittings are complex
 at a complex-linear operator and therefore preserve the product
 orientation by continuation. The sign of the invertible even
 summand relative to the canonical orientation of the zero spaces
-is $\epsilon(D)$. Consequently the full integral satisfies
+is $\epsilon(D)$. In other words, the orientation from the full
+operator agrees with that from its odd part exactly when the
+invertible base operator has positive sign. Consequently the full
+Euler integral satisfies
 \begin{equation}\label{eq:orientation}
        F_2(D)=\epsilon(D)\int_{\mathcal H}e(F).
 \end{equation}

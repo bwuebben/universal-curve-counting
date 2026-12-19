@@ -1,10 +1,10 @@
 # The homology of the space of super-rigid Cauchy–Riemann operators
 
-Bernd Johannes Wuebben · December 16, 2026 · Revised December 17, 2026 · Preprint
+Bernd Johannes Wuebben · December 16, 2026 · Revised December 19, 2026 · Preprint
 
 [Article](main.pdf) · [LaTeX](main.tex) · [Abstract and citation](https://bwuebben.github.io/papers/homology-super-rigid-operators/) · [Zenodo](https://doi.org/10.5281/zenodo.25322587) · [Rights](../RIGHTS.md)
 
-A family can twist two normal lines in opposite directions while leaving the determinant equation fixed. A Pontryagin class of the cokernels on double covers detects the resulting rational homology classes in the space of operators injective on all covers, before taking a gauge quotient. In genus four, degrees $(4,2)$ give lower bounds $8,27,48,42$ in dimensions one through four. For $(3,3)$ the even bounds persist and the particular odd tori vanish rationally.
+Cut the curve along disjoint circles and reglue the two lines by opposite phases. Varying one phase per cut gives a torus of super-rigid operators on a fixed bundle. These families keep the determinant operator fixed. Their homology classes can remain independent even when the determinant operator is allowed to vary. In genus four, degrees $(4,2)$ give rational Betti number lower bounds $8,27,48,42$ in degrees one through four. For two copies of the same square root of the canonical bundle, the even bounds persist. Inverting all phases reverses orientation in odd dimensions, so these particular odd classes vanish rationally.
 
 ## Reproduction
 

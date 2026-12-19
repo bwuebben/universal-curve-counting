@@ -1,280 +1,354 @@
 \section{Introduction}
 
-Which cycles of real Cauchy--Riemann operators survive if we
-require injectivity on every cover? On a genus-four curve take
-two holomorphic lines with canonical product and couple them by
-the positive antilinear term \eqref{eq:mass}. Twist one line by a
-varying unitary flat line and the other by its inverse. The
-determinant equation stays fixed. We ask whether the resulting
-cycles bound when the splitting and determinant are allowed to vary.
+Fix a closed connected Riemann surface $C$ of genus $g\ge2$ and a
+smooth complex vector bundle $N\to C$ of rank two and degree $2g-2$.
+A real Cauchy--Riemann operator $D$ on $N$ is \emph{super-rigid} if
+$f^*D$ is injective for every nonconstant holomorphic map
+$f:\Sigma\to C$ from a smooth connected closed Riemann surface.
+Write $\mathcal U$ for the space of these operators, with the
+$C^\infty$ topology. We take no quotient by gauge transformations.
 
-Starting with two copies of a square root of the canonical bundle,
-we obtain at least $27$ independent rational two-cycles and
-at least $42$ independent rational four-cycles in a single component. Each loop used to
-form these tori is rationally null-homologous. Starting instead
-with degrees $4,2$, we obtain the same even bounds together with
-eight independent one-cycles and $48$ independent three-cycles.
-The two families lie in different components. Both the distinction
-between components and the appearance of the one-cycles can be
-seen by letting the two branch values of a double cover coalesce.
+Can a loop in $\mathcal U$ represent a nonzero rational homology
+class? Split $N$ smoothly as the sum of two holomorphic lines whose
+tensor product is the canonical
+bundle $K_C$. Couple their Dolbeault operators by an antilinear term
+interchanging the summands. The choice in \eqref{eq:mass} below makes
+the resulting operator super-rigid. Cut $C$ along a nonseparating
+circle. For $z\in S^1$ reglue the first line by $z$ and the second by
+$z^{-1}$, relative to their original identifications. The product
+remains unchanged. To get a loop of operators on $N$ one must identify
+the resulting bundles with $N$ continuously around the circle of
+parameters. This is possible because
+$\operatorname{diag}(z,z^{-1})$ is a contractible loop in $\SU(2)$.
+A contraction to the identity, based at $z=1$, gives a change of
+frame on a collar of the cut, equal to the gluing matrix at one
+end and to the identity at the other. This removes the transition
+simultaneously for all $z$ and preserves the determinant.
 
-\subsection{The operator space}
-A reason to study this space comes from multiple covers of a
-pseudoholomorphic curve in a symplectic six-manifold. Along an
-embedded curve the linearized equation in the normal directions
-is a real Cauchy--Riemann operator. Pulling it back to a cover
-tests for infinitesimal normal deformations of the covered map.
-When the first Chern number of the ambient tangent bundle on the
-curve vanishes, the normal operator on the base has real index
-zero. On a cover of total ramification order $r$, Riemann--Hurwitz
-gives index $-2r$. Thus even when the kernel always vanishes,
-branched covers leave obstruction spaces of positive dimension.
-We use the variation of these spaces to study families of equations.
+When the degrees of the two lines differ, the loop just described
+has nonzero rational homology class. By varying the cut we get
+$2g$ independent classes in a single path component of $\mathcal U$.
+When we start with two copies of the same square root of $K_C$,
+the loops constructed below are rationally null-homologous.
+Yet two disjoint cuts with independently varying phases can give
+a two-torus whose fundamental class has nonzero image in rational
+homology. We will compute a characteristic number of absolute value
+eight on such a family.
 
-Let $C$ be a closed connected Riemann surface of arbitrary genus $g\ge2$.
-Fix a smooth complex vector bundle $N$ of rank two and degree $2g-2$.
-We consider the affine space of smooth real Cauchy--Riemann operators
+\subsection{The space of operators}\label{sec:space}
+An embedded pseudoholomorphic curve in a symplectic six-manifold
+has a real Cauchy--Riemann operator in the normal directions.
+The kernel of its pullback to a cover describes infinitesimal
+normal deformations of the covered map. When the ambient first
+Chern number on the curve is zero, the normal bundle has degree
+$2g-2$. The normal operator then has real index zero. On a cover
+of total ramification order $r$, Riemann--Hurwitz gives index
+$-2r$. Thus super-rigidity leaves a real cokernel of dimension
+$2r$. We use the variation of these cokernels as both the operator
+and the cover move.
+
+Wendl's generic super-rigidity theorem \cite{wen} concerns the
+normal operators arising from pseudoholomorphic curves. Here we
+fix the curve and its smooth bundle and allow the operator to vary
+abstractly. Doan and Walpuski \cite[\S\S1.2--1.3]{dw} study
+the wall of operators whose pullback to some double cover has a
+nonzero kernel. For example, the invariant of
+\cite[Theorem~1.4]{dw} is constant along paths in the complement
+of that wall. Our space $\mathcal U$
+lies in this complement. We use double covers both to distinguish
+components by a characteristic number and to construct cohomology
+classes of positive degree \emph{within} a component.
+
+More precisely, in the affine space of smooth real Cauchy--Riemann
+operators
 \[
-           D:\Gamma(N)\longrightarrow\Omega^{0,1}(C,N)
+             D:\Gamma(N)\longrightarrow\Omega^{0,1}(C,N)
 \]
-with the Dolbeault symbol, in the smooth topology on the zeroth-order
-coefficients. The pullback by a holomorphic map $f$ is defined by
-pulling back the Dolbeault operator and the zeroth-order term, including
-the differential on $(0,1)$-forms. This is independent of the choice of
-Dolbeault reference.
+with the Dolbeault symbol, write
+\[
+ D=\db_D+R_D,\qquad
+ \db_D=\tfrac12(D-iDi),\qquad R_D=\tfrac12(D+iDi).
+\]
+The complex-linear part $\db_D$ is a Dolbeault operator and $R_D$
+is an antilinear bundle map. By the \emph{determinant operator}
+of $D$ we mean the Dolbeault operator on $\det N$ induced by
+$\db_D$. The topology on the affine space is smooth convergence of
+the zeroth-order coefficients relative to any Dolbeault reference.
+Pullback uses the pulled-back holomorphic structure and the pullback
+of $R_D$ as a form, including the differential of $f$.
 
-Let $\mathcal U$ be the subspace on which $f^*D$ is injective for every
-nonconstant holomorphic map $f$ from a smooth connected closed Riemann
-surface to $C$. In particular $D$ is invertible, by its index. There is
-no restriction on branching or degree. We keep the bundle and the
-marking of the curve fixed and take no gauge quotient.
-We call the operators in $\mathcal U$ \emph{super-rigid}, referring
-to the normal injectivity condition for multiple covers
-\cite{wen,bs}. In the geometric application a kernel section
-on a nodal domain restricts to zero on every nonconstant component
-under this hypothesis. On contracted components the sections are
-constant, and matching at the nodes forces them to vanish as well.
+The definition of $\mathcal U$ allows all degrees and all branching,
+including the identity map, so $D$ itself is invertible. For a
+connected nodal domain of positive degree the same injectivity
+follows by restriction to the normalization. A kernel section vanishes
+on each nonconstant component and is constant on each contracted
+component. Matching at the nodes forces all these constants to vanish.
 
-Chambered invariants of real Cauchy--Riemann operators
-\cite{dw} give a reason to distinguish equations in different
-components. A number constant along paths cannot distinguish the
-tori in a given component. For each choice of degrees all our tori
-pass through one operator, and even their determinant equations agree. Do these cycles bound in the full space of super-rigid operators?
-To answer this question we construct characteristic classes on
-that space, allowing the determinant to vary.
+\subsection{The operators and their path components}\label{sec:models}
+Choose a theta characteristic $\theta$, a holomorphic line with a
+specified isomorphism $\theta^2\simeq K_C$. Fix an identification
+$\det N\simeq K_C$ of smooth line bundles. For each integer $a\ge0$
+choose a holomorphic line $T$ of degree $a$, taking $T=\OO_C$ when
+$a=0$. Write
+\[
+       L_+=\theta T,\qquad L_-=\theta T^{-1},\qquad
+       E_a=L_+\oplus L_- .
+\]
+The degrees are $g-1+a$ and $g-1-a$. Identify $E_a$ smoothly with $N$
+respecting the given determinant identification. Indeed a complex
+plane bundle on a surface has a nowhere zero section, and a
+complementary line is then identified with its determinant.
 
-\subsection{The component and the homology bound}
-Choose a theta characteristic $\theta$, that is, a line with
-$\theta^2\simeq K_C$, and an identification of $N$ with
-$\theta\oplus\theta$ as smooth complex bundles. Let $Q$ be the sum of
-the two square forms with values in $K_C$. Choose the same Hermitian
-metric on the summands and a positive area form $\omega$. With the metric
-$h$ linear in its first argument define $R$ by
+There is a symmetric holomorphic pairing with values in $K_C$,
+\[
+            Q((u,v),(u',v'))=uv'+u'v .
+\]
+Choose Hermitian metrics on $\theta$ and $T$, using the unit metric on
+$\OO_C$ at $a=0$. Let $h$ be the orthogonal sum of the product metrics,
+linear in the first argument, and choose a positive area form $\omega$
+on $C$. Define $R$ and $D_a$ by
 \begin{equation}\label{eq:mass}
-           Q(w,Rv)=h(w,v)\omega,\qquad
-           R:N\longrightarrow \overline K_C\otimes N .
+ Q(w,Rv)=h(w,v)\omega,\qquad
+ R:E_a\longrightarrow\overline K_C\otimes E_a,\qquad
+ D_a=\db_{E_a}+R .
 \end{equation}
-Here we identify $dz\otimes d\bar z$ with $dx\,dy$ for $z=x+iy$.
-The map $R$ is antilinear. The operator
-$D_*=\db_{\theta\oplus\theta}+R$ belongs to $\mathcal U$
-by the integration argument in Section~\ref{sec:flat}.
-Let $X$ be the path component of $D_*$ in $\mathcal U$. Fix the
-Dolbeault operator induced by $D_*$ on $\det N$. Let $X_0$ be the
-path component of $D_*$ in the subspace of $\mathcal U$ for which
-the complex-linear part $(D-iDi)/2$ induces this same determinant
-operator.
+We identify $dz\otimes d\bar z$ with $dx\,dy$ in a coordinate
+$z=x+iy$. Nondegeneracy of $Q$ determines $R$, which is antilinear
+and interchanges the two summands. The integration argument in
+Section~\ref{sec:cuts} proves $D_a\in\mathcal U$.
 
-Pass by a constant unitary change of coordinates to the two null
-lines of $Q$. In these coordinates $Q$ is the symmetric product
-pairing $Q((u,v),(u',v'))=uv'+u'v$. Use these ordered null
-coordinates for the determinant identification. The constant
-change of phase leaves its Dolbeault operator unchanged. Put $b=g-1$. For $a\ge0$
-choose a holomorphic line $T$ of degree $a$, taking $T=\OO_C$
-with its unit metric when $a=0$, and put
+All $D_a$ have the canonical Dolbeault operator on $K_C$ as their
+determinant operator. Let $\mathcal U_0\subset\mathcal U$ denote
+the subspace with this determinant operator, and write
 \[
-                     E_a=\theta T\oplus\theta T^{-1}.
+ \begin{aligned}
+ X_0(a)&=\text{path component of }D_a\text{ in }\mathcal U_0,\\
+ X(a)&=\text{path component of }D_a\text{ in }\mathcal U .
+ \end{aligned}
 \]
-Use the product pairing, the orthogonal sum of the product metrics
-and \eqref{eq:mass} to form $D_a=\db_{E_a}+R$. Identify $E_a$
-smoothly with $N$ respecting the given determinant identification.
-Such an identification exists since a complex plane bundle on a
-surface has a nowhere zero section and the second factor is then
-determined by the determinant. Write $X(a),X_0(a)$ for the components
-of $D_a$ in the unrestricted and determinant-fixed spaces,
-respectively. Thus $X(0)=X$ and $X_0(0)=X_0$ using the specified null coordinates at $a=0$.
+A path in $X(a)$ may change the determinant operator and need not
+respect any splitting. In the case $a=0$ we abbreviate $D_0,X(0),X_0(0)$
+to $D_*,X,X_0$, respectively. In a constant unitary basis of the two
+copies of $\theta$, the pairing $Q$ becomes the sum of two squares.
+In that basis $D_*$ is the direct sum of two identical real
+Cauchy--Riemann operators on $\theta$.
 
-Our tori tensor the two summands with a unitary flat line and its
-inverse. The directions in $H^1(C;\ZZ)$ have pairwise zero
-intersection. We specify the simultaneous trivialization of these
-families in Section~\ref{sec:flat}. In particular the maps are
-defined before passing to any quotient.
+\subsection{Tori of operators and the homology bound}
+Perform the construction of the opening example along $k$ disjoint
+circles. Equivalently, twist $L_+$ by a varying flat unitary line
+$U_t$ and $L_-$ by its inverse. The $k$ directions
+$\alpha_1,\ldots,\alpha_k$ in $H^1(C;\ZZ)$ are Poincar\'e dual
+to the cuts and have pairwise zero intersection. More generally
+we allow any integral directions with pairwise zero intersection.
+Lemma~\ref{lem:fixed} identifies the whole family of plane bundles
+with the pullback of $N$, preserving the determinant. This gives
+a based map
+\[
+ f_{\boldsymbol\alpha}:(S^1)^k\longrightarrow X_0(a),\qquad
+                  (1,\ldots,1)\longmapsto D_a .
+\]
+When $a=0$ we use the identification in Lemma~\ref{lem:fixed}
+for which inverting all the parameters corresponds to interchanging
+the two copies of $\theta$. We call the image of the fundamental
+class under $f_{\boldsymbol\alpha}$ a \emph{torus class}. The map need not be an embedding. We ask
+which of these classes survive under the inclusion
+$X_0(a)\hookrightarrow X(a)$.
 
 \begin{theorem}\label{thm:top}
-The components $X(a)$ are distinct. For $1\le k\le g$ we have
+The operators $D_a$, $a\ge0$, belong to pairwise distinct path
+components of the space $\mathcal U$ of super-rigid operators on $N$.
+For $1\le k\le g$ and either $a>0$ or $k$ even, the inclusion induces
+a map satisfying
 \begin{equation}\label{eq:rank}
  \rank_{\QQ}\big(H_k(X_0(a);\QQ)\longrightarrow H_k(X(a);\QQ)\big)
-             \ \ge\ \binom{2g}{k}-\binom{2g}{k-2}
+             \ \ge\ \binom{2g}{k}-\binom{2g}{k-2},
+ \qquad \binom{2g}{-1}=0 .
 \end{equation}
-if $a>0$ or $k$ is even, with $\binom{2g}{-1}=0$. Tori of
-reciprocal twists represent this many independent classes.
-For even $k$ the detecting classes can be constructed using only
-smooth double covers with two distinct branch values.
-For $a=0$ the odd-dimensional tori of Section~\ref{sec:flat}
-have zero rational class already in $X_0$.
+This many torus classes have linearly independent images. For even
+$k$ they can be detected using only smooth double covers with two
+distinct branch values.
+
+For $a=0$ and $k$ odd, the families on $\theta\oplus\theta$ with
+the equivariant identification of Lemma~\ref{lem:fixed} satisfy
+\[
+       2(f_{\boldsymbol\alpha})_*[(S^1)^k]=0
+                          \quad\text{in } H_k(X_0;\ZZ).
+\]
+In particular these torus classes vanish in $H_k(X_0;\QQ)$.
 \end{theorem}
 
-The last assertion concerns the indicated families and gives no
-upper bound on the odd Betti numbers of $X$.
-In degree two the bound is $\binom{2g}{2}-1$, beginning with
-$5,14,27,44$ in genera two through five.
-These lower bounds hold in each of the components. The proof gives
-cycles in a fixed bundle even in dimensions where the vanishing of the
-second Chern class would be insufficient to trivialize a general
-determinant-one bundle. For $a=0$ and the square-root metric on $\theta$ we
-can also prescribe the same scalar potential in the connection
-decomposition of $2D^*D$ on every torus
-(Corollary~\ref{cor:potential}).
+The last assertion leaves open whether other families give nonzero
+odd-dimensional rational homology in $X$. Likewise the theorem
+distinguishes the indicated components without classifying all of
+$\mathcal U$.
 
-\subsection{Why double covers suffice}
-There is a difficulty with using characteristic classes of the
-index bundle in the operator variable. The family of operators
-can be contracted in the full affine space by allowing kernels.
-Its stable index over any fixed family of covers therefore comes
-from the covers alone. On $\mathcal U$, however, the negative
-index is represented by an actual cokernel. For a double cover
-with two simple branch values it has real rank four. Its Euler
-class contains information that can disappear under stabilization.
-We describe a related class that can be used directly on the
-ordinary space of isomorphism classes of covers.
+For example, take $g=4$. Two copies of $\theta$ give at least
+$\binom82-1=27$ independent rational two-cycles and
+$\binom84-\binom82=42$ independent rational four-cycles.
+Replacing the degrees $(3,3)$ by $(4,2)$ gives the same even
+bounds in a different component, together with eight independent
+one-cycles and $\binom83-8=48$ independent three-cycles.
+Section~\ref{sec:potential} shows that in the equal-degree example
+one can even keep the potential in $2D^*D$ fixed throughout these
+families.
 
+\subsection{How double covers detect a cycle}\label{sec:strategy}
+There is a difficulty with using an index bundle to study the
+topology of $\mathcal U$. A family of operators on $N$ can be
+contracted to a single operator in the ambient affine space by
+allowing kernels. For any given family of covers, the index of the
+pullbacks therefore carries no information in the operator direction.
+On $\mathcal U$, however, the negative index is represented by an
+actual cokernel bundle. The Euler class of this bundle can retain
+information lost on stabilization.
 
-For an effective divisor $D_{\rm br}$ of degree two, a double cover is
-specified by a square root $M$ of $\OO_C(D_{\rm br})$ together with
-the square isomorphism. The surface
+Consider a double cover with two simple branch values $x,y$.
+Its cokernel has real dimension four. The deck involution acts
+as $-1$ on the cokernel since the invariant part of the equation
+is the invertible operator on $C$. We use the word \emph{odd}
+for the $(-1)$-eigenspace of the deck involution. The odd cokernel
+itself thus has a sign ambiguity over the space of isomorphism
+classes of covers. The sign disappears on two-forms.
+
+Here is the parameter space explicitly. A double cover is specified
+by a divisor $x+y$ and a line $M$ with an isomorphism
+$M^2\simeq\OO_C(x+y)$. Isomorphism classes form the complex surface
 \[
- B=C^{(2)}\times_{\Pic^2 C}\Pic^1 C
+       B=C^{(2)}\times_{\Pic^2 C}\Pic^1 C ,
 \]
-uses the Abel map and squaring. It parametrizes isomorphism classes.
-Remembering the square isomorphism gives a gerbe $\rho:\mathcal H\to B$
-with stabilizer $\{\pm1\}$. Indeed the cover is given in the line $M$ by the square root
-of the section with divisor $D_{\rm br}$. Its two sheets meet in
-a node at a doubled branch value.
-Write $B^\circ$ for the distinct-branch locus. The anti-invariant
-part of the normal cokernel on the double has real dimension four.
-It has an orientation from the odd real Fredholm determinant, fixed
-by the complex orientation at a Dolbeault operator. The deck involution
-acts by minus the identity. Hence the bundle of anti-self-dual two-forms
-of this oriented cokernel descends to an oriented three-plane bundle
-$P$ on $B^\circ\times\mathcal U$. Any choice of metric gives the same
-isomorphism class.
+where $C^{(2)}$ is the symmetric square and the maps are the Abel
+map and squaring. Write $B^\circ$ for the locus $x\ne y$. At
+$x=y$ the two sheets meet at a node. We retain the square
+isomorphism when working with the cokernel itself. Locally one
+can choose this isomorphism, and the two identifications between
+choices differ by the deck sign. In stack terminology the resulting
+space of covers is a gerbe $\rho:\mathcal H\to B$ with stabilizer
+$\{\pm1\}$.
 
-The even classes in $X$ are detected by slanting $p_1(P)$
-against two-cycles in the space of covers. The crucial calculation uses
-a varying flat line and its inverse on the null lines
-$(v,iv)$ and $(v,-iv)$ of $Q$. Taking multiplication by $i$ on
-one line and by $-i$ on the other makes the odd operator complex
-linear. In this complex structure $p_1(P)$
-becomes the square of a first Chern class. Its mixed term remembers
-two independent flat twists. The identity
-$\rho^*p_1(P)=p_1(F)-2e(F)$ for the oriented odd cokernel $F$
-explains why this computation also detects the Euler class.
-Only its Euler term can contribute in positive operator degree.
+Give the odd cokernel $F$ the orientation of the determinant line of
+the odd Fredholm operator, obtained by continuation from the complex
+orientation at a Dolbeault operator. Its anti-self-dual two-forms
+define an oriented real three-plane bundle $P$ on
+$B^\circ\times\mathcal U$, independent up to isomorphism of the
+metric used. The identity
+\[
+           \rho^*p_1(P)=p_1(F)-2e(F)
+\]
+explains how $p_1(P)$ can detect a cycle of operators. The stable
+class $p_1(F)$ comes from the cover variable alone, leaving only
+the Euler term in positive operator degree. Here and below we
+suppress identity maps on the other factors in pullbacks.
 
-To treat all $a$, orient the odd cokernel also by the determinant
-of the \emph{full} equation. The difference is the sign of the
-invertible base operator. We denote by $P_{\rm full}$ the resulting
-bundle of anti-self-dual forms. It agrees with $P$ on $X$.
-Put $n=2^{2g}$. Over the compact root surface we will show that
+There is a second orientation on the same cokernel, coming from
+the determinant line of the \emph{full} pullback operator.
+The two orientations differ by the sign $\epsilon(D)$ of the
+invertible operator on the base. Write $P_{\rm full}$ for the
+anti-self-dual forms in this second orientation. Section~\ref{sec:covers}
+extends both bundles across $x=y$. The full orientation lets us
+use one formula for all $a$, since $\epsilon(D_a)=(-1)^a$.
+
+To see how the detection works, pair $p_1(P_{\rm full})$ with a
+product of a cycle of covers and a cycle of operators of complementary
+dimension. We use three parts of this degree-four class, listing the
+degree on $B$ first. Put $n=2^{2g}$, the number of square roots of
+$\OO_C(x+y)$.
+\begin{itemize}
+\item In bidegree $(4,0)$ the characteristic number
 \begin{equation}\label{eq:nu}
-       \nu(D):=\frac1n\langle p_1(P_{\rm full}|_{B\times\{D\}}),[B]\rangle
-             =a^2\qquad(D\in X(a)).
+ \nu(D)=\frac{1}{n}
+ \langle p_1(P_{\rm full}|_{B\times\{D\}}),[B]\rangle
 \end{equation}
-The part of this Pontryagin class of degree three on the surface
-and degree one on the operator space contains a term linear in $a$.
-After ordering the two branch values, the relevant class on the
-product of curves is the pushforward of a one-class along the
-diagonal. Restriction to distinct branch values loses precisely
-this contribution. By contrast the part of bidegree $(2,2)$ used
-for the even classes is independent of $a$ on our tori.
+is constant along paths in $\mathcal U$. We find $\nu(D_a)=a^2$,
+which separates the components.
+\item In bidegree $(3,1)$ the evaluation on each of our twist
+loops is linear in $a$. For such a loop, after ordering the two
+branch values, the class in the cover variable is pulled back
+from a class supported on the diagonal in $C\times C$.
+It vanishes on restriction to distinct branch values. Allowing a
+collision gives all linear functionals on the twist directions
+when $a>0$.
+\item In bidegree $(2,2)$ one obtains alternating forms on the
+twist directions, independent of $a$. They can be measured on
+smooth covers alone. A product of $k/2$ such forms detects
+$k$-dimensional torus classes for even $k$.
+\end{itemize}
 
-The dimension in \eqref{eq:rank} has a symplectic interpretation.
-The wedges of $k$ pairwise orthogonal integral classes for the
-intersection form span the kernel of symplectic contraction on
-$\bigwedge^k H^1(C;\QQ)$. Orthogonality allows us to trivialize
-each family of plane bundles simultaneously over its entire twist
-torus. Slanting the class of bidegree $(2,2)$ against two-cycles
-of covers supplies alternating forms on the twist directions.
-Their products separate the wedges for even $k$. For odd $k$
-one further linear form is needed, and the diagonal term supplies
-it exactly when $a\ne0$.
+The calculation simplifies on the tori. Multiplication by $i$ on
+the first summand and by $-i$ on the second makes the coupled
+operator complex linear. With this complex structure the relevant
+Pontryagin class is the square of a first Chern class. Its expansion
+gives the three terms above. The binomial difference in
+\eqref{eq:rank} is the dimension of the space spanned by wedges
+of $k$ integral classes on $C$ with pairwise zero intersection.
+This condition allows the twists to be made on disjoint cuts.
+Section~\ref{sec:flat} computes the pairings and proves
+Theorem~\ref{thm:top}.
 
-\subsection{Framings and the compact surface}
-The smooth calculation leaves an integral question. For a
-single operator, can one choose an oriented orthonormal basis
-of the three-plane continuously over all covers, including the
-limit when the branch points coincide? The bundle extends across
-this collision. Over the compact surface its obstruction to a frame
-is an integer. In a family even a vanishing integer on each fibre
-can leave an obstruction involving both parameters. For the following
-single-operator statement it suffices to assume invertibility on $C$
-and on all unramified doubles, and injectivity on the smooth doubles
-with exactly two branch values. Write $F$ for the oriented odd
-cokernel on $\mathcal H$, $\epsilon(D)$ for the sign of the invertible
-base operator relative to the complex orientation, and $F_2(D)$ for
-the Euler integral of the full cokernel with its full Fredholm
-orientation over $\mathcal H$. These conventions are specified in
-Section~\ref{sec:covers}.
+\subsection{Framing the three-plane bundle}
+For a single operator $D$, can one choose an oriented orthonormal
+basis of $P$ continuously over the whole surface $B$? Write
+$P_D=P|_{B\times\{D\}}$. Let $F_2(D)$ denote the integral over
+$\mathcal H$ of the Euler class of the full cokernel with its
+full Fredholm orientation. The integral includes the weight $1/2$
+for the deck involution. We specify the orientation conventions
+in Section~\ref{sec:signs}.
 
 \begin{theorem}\label{thm:individual}
-Under these double-cover hypotheses $P$ on $B$ admits an $\SU(2)$
-lift. For the associated complex two-plane bundle $W$,
+Suppose $D$ is invertible on $C$, its pullbacks to unramified
+double covers are invertible, and its pullbacks to smooth double
+covers with two branch values are injective. Then the oriented
+frame bundle of $P_D$ admits an $\SU(2)$ lift. For the associated
+complex two-plane bundle $W$,
 \[
  \langle c_2(W),[B]\rangle
-  =-\tfrac14\langle p_1(P),[B]\rangle
+  =-\tfrac14\langle p_1(P_D),[B]\rangle
   =\epsilon(D)F_2(D)+\frac{2^{2g}(g-1)}8 .
 \]
-This integer vanishes precisely when $P$ has a frame.
+This integer vanishes precisely when $P_D$ has a frame.
 \end{theorem}
 
-For the component $X$ this integer is zero. Indeed the two copies
-of the spin line give two identical oriented real planes in the odd
-cokernel at $D_*$, and their simultaneous rotations fix a frame
-of the anti-self-dual forms. A path transports triviality to any
-other member of $X$. The following example explains why this
-argument does not give a continuous choice over a parameter torus.
+These hypotheses suffice to define $P_D$ even if $D$ has a kernel
+on some higher cover. At $D_*$ the odd cokernel is a sum of two
+identical oriented real planes. Their simultaneous rotations fix
+a frame of $P_{D_*}$. In Section~\ref{sec:lift} we compare any
+operator in Theorem~\ref{thm:individual} with $D_*$ on the
+two-skeleton of $B$ to obtain the lift. The families index theorem
+then gives the constant term in the formula.
+
+Every $D\in X$ inherits the existence of a frame by transport along
+a path from $D_*$. The next result illustrates the difference between
+choosing a frame for each parameter separately and choosing one
+continuously in the parameter.
 
 \begin{theorem}\label{thm:loops}
-There exists a based family $A=S^1\times S^1\to X_0$ for which
-$P$ on $B\times A$ is trivial over every individual parameter and
-pulls back to a trivial bundle over $B\times S^1$ along every loop
-in $A$. There is a parametrized torus $T'\to B^\circ$ such that
+There is a based map $f:A=S^1\times S^1\to X_0$ such that the bundle
+$P_f=(\operatorname{Id}_B\times f)^*P$ is trivial on each
+$B\times\{t\}$ and pulls back to a trivial bundle on $B\times S^1$
+along every loop in $A$. Yet there is a map $j:T'\to B^\circ$ from
+a two-torus such that
 \[
-              |\langle p_1(P),[T'\times A]\rangle|=8 .
+       \big|\langle (j\times\operatorname{Id}_A)^*p_1(P_f),
+                                  [T'\times A]\rangle\big|=8 .
 \]
-In particular, $P$ is not pulled back from $A$.
+In particular $P_f$ admits no frame over $B\times A$.
 \end{theorem}
 
-\subsection{Dependence on the collision}
-The construction over smooth covers in Section~\ref{sec:covers}
-through Section~\ref{sec:smooth} and the first three parts of
-Section~\ref{sec:flat} suffice for all the even bounds and for
-the common potential in Section~\ref{sec:potential}. The extension
-across the diagonal has two uses. It makes the integral lifting
-argument of Section~\ref{sec:lift} possible, and it permits the
-pairings with three- and four-cycles of the compact surface in
-Section~\ref{sec:flat}. The mixed number in
-Theorem~\ref{thm:loops} can itself be measured on smooth covers.
+In the proof, the two circles of $A$ vary the gluing phases on
+different handles of $C$. The two circles of $T'$ move the two
+branch values on those handles. The characteristic number pairs
+the two motions with the two twists. Its nonvanishing also rules
+out a bundle pulled back from $A$.
 
-\subsection{Background}
-Normal operators on covers arise in the construction of elementary
-clusters by Ionel and Parker, who compute the Euler square for
-two copies of an oriented plane in \cite[\S3, before (3.2)]{ip}, and in the study of
-super-rigidity by Wendl \cite{wen}. Bai and Swaminathan
-\cite[Appendix~B]{bs} construct families of obstruction spaces over
-nodal maps. For the double covers here one can work on the fixed base
-by taking the coefficient of the odd coordinate. This permits a
-direct comparison of orientations through a branch collision.
-The Euler square of a spin obstruction bundle and Pontryagin classes
-also occur in \cite{spin}. Here the operator and the cover vary
-independently. We use the part of the characteristic class with positive
-degree in both variables.
+\subsection{Relation to local curve counts}
+In the construction of elementary clusters, Ionel and Parker
+\cite[\S3, before (3.2)]{ip} express the Euler class for two copies
+of an oriented obstruction bundle as a square. The same relation
+between Euler squares and Pontryagin classes occurs for spin
+structures in \cite{spin}. Bai and Swaminathan \cite[Appendix~B]{bs}
+construct families of obstruction spaces over nodal maps.
+For the double covers used here, writing an odd section in terms
+of the square-root coordinate gives an operator on the fixed
+curve $C$ even at a node. This description lets us follow the
+orientations while the cover and the normal operator vary
+independently. It is the part of the characteristic class involving
+both variables that detects homology inside a component.

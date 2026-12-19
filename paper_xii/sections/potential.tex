@@ -1,10 +1,17 @@
 \section{Prescribing the scalar potential}\label{sec:potential}
 
-The equal-degree families have a common feature at the level of the
-second-order equation. Give $C$ a compatible metric with area form
+In the component $X$ of the operator on two copies of $\theta$,
+how much freedom do we need in the second-order operator $2D^*D$
+to realize the even-dimensional classes of Theorem~\ref{thm:top}?
+We show that its connection can carry the entire variation while
+its potential remains fixed.
+
+Give $C$ a compatible metric with area form
 $\omega$ and Gaussian curvature $\kappa$. Equip $\theta$ with the
 square-root metric under $\theta^2\simeq K_C$ and use its orthogonal
-sum on $N$. Use these choices also in \eqref{eq:mass}. Write $i_N$
+sum on $N$. Use these metrics in \eqref{eq:mass}
+at $a=0$. As before $X_0$ denotes the component of $D_*$ with
+the determinant operator fixed. Write $i_N$
 for the original multiplication by $i$ on $N$.
 
 Use the real adjoint and the full tensor metric on $(0,1)$-forms.
@@ -39,8 +46,8 @@ trivialization of Lemma~\ref{lem:fixed}. In a holomorphic spin
 frame whose square is $dz$ and dual unitary flat frames, let $h_0$
 be the squared norm of the spin frame and $\omega=\rho\,dx\,dy$.
 Since $|dz|^2=|d\bar z|^2=2/\rho$, we have $\rho h_0^2=2$.
-In the null basis obtained by a constant unitary change on the two
-copies, $Q$ has exchange matrix $J$. Write
+In the two summands the product pairing $Q$ has matrix
+$J=\left(\begin{smallmatrix}0&1\\1&0\end{smallmatrix}\right)$. Write
 $Rv=R_zv\,d\bar z$. Equation~\eqref{eq:mass} gives
 \[
            R_zv=\rho h_0J\bar v,\qquad
@@ -50,10 +57,15 @@ $Rv=R_zv\,d\bar z$. Equation~\eqref{eq:mass} gives
 With the Hermitian product linear in the first argument,
 $h(u,R_zv)\,dz=2Q(u,v)$. Thus the cross term in the squared
 norm of $(\db_E+R)u$, for $E=\theta U\oplus\theta U^{-1}$,
-integrates to zero. Indeed in these frames its integral is a
-constant real multiple of the real part of the integral of
-$i\,d(Q(u,u))$, since $Q$ is symmetric and holomorphic and the
-factor $\rho$ cancels against the squared form norm.
+integrates to zero. To see this, write $Q(u,u)=q\,dz$ in these
+holomorphic frames. Symmetry gives
+$h(\partial_{\bar z}u,R_z u)=\partial_{\bar z}q$. The cross term
+in the squared norm, multiplied by the area form, is therefore
+\[
+  4\Rea(\partial_{\bar z}q)\,dx\wedge dy
+         =\Rea\big(-2i\,d(Q(u,u))\big).
+\]
+The form on the right is exact on the closed surface.
 
 Polarization over the reals gives
 \[
@@ -64,7 +76,9 @@ for the Chern connection of $E$, with $\Lambda$ contraction by
 $\omega$. For the second equality expand
 $(-\nabla_1+i_N\nabla_2)(\nabla_1+i_N\nabla_2)$ at an oriented
 geodesic frame. The two twists are flat and
-$i\Lambda F_{K_C}=-\kappa$. Thus the operator commutes with $i_N$
+$i\Lambda F_{K_C}=-\kappa$. Since $\theta^2=K_C$, the curvature
+term $-i_N\Lambda F_E$ is $(\kappa/2)\operatorname{Id}$. Thus
+the operator commutes with $i_N$
 and its potential has the stated value. A unitary identification
 with $N$ transports the entire connection, including derivatives
 of the identification, and leaves the scalar term unchanged.
@@ -72,8 +86,6 @@ The particular tori selected in the proof of Theorem~\ref{thm:top}
 therefore factor through $Z$. Their images in $X$ remain independent.
 \end{proof}
 
-In particular the integral of half the difference of the two
-eigenvalues of $V_D$ vanishes on these tori. The potential is
-fixed as a function on $C$, while the connection can vary.
-The proof imposes no vanishing of holomorphic sections of the
-individual twisted spin lines.
+Thus one can prescribe the same scalar potential on all the
+tori used for the even bounds at $a=0$. No assumption on the
+holomorphic sections of the individual twisted lines is needed.
