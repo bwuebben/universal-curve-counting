@@ -1,0 +1,266 @@
+\section{Vanishing cycles on the divisor}\label{sec:cycles}
+
+Let $\mathcal P$ be the perverse sheaf of the oriented $d$-critical
+scheme $\mathcal C$, with complex coefficients. We use the gluing
+theorem of Brav, Bussi, Dupont, Joyce and Szendr\H oi
+\cite[Theorem~6.9]{BBDJS} and its analytic form. Write $\tau$ for
+the twisted monodromy of \cite[(2.7)]{BBDJS}, which is unchanged by
+quadratic stabilization. Set $T=-\tau$. In a chart of odd dimension
+$T$ is ordinary Milnor monodromy. We take pullback by positive
+geometric rotation, inverting all characters if the opposite
+generator is used. Locally in \eqref{chart} we have
+$\mathcal P=\varphi_W[-1]\CC[7]$ with unshifted vanishing cycles
+$\varphi_W$. Put
+\[
+       \mathcal A=(\mathcal P|_\Theta)[-4],\qquad
+       j_L:U_L\hookrightarrow\Theta,\quad j:U\hookrightarrow\Theta .
+\]
+Thus $\mathcal H^k(\mathcal A)$ has stalk the reduced Milnor
+cohomology in degree $k+2$. Restriction here and throughout is
+ordinary derived inverse image. For closed subsets we denote
+constant sheaves and their closed direct images by the same symbol.
+
+\begin{theorem}\label{thm:restriction}
+For the Calabi--Yau orientation, the restriction in
+$D^b_c(\Theta,\CC)$ with monodromy is the direct sum
+\begin{equation}\label{decomposition}
+\begin{aligned}
+ \mathcal A_1 &\simeq
+  [\,\CC_\Theta\longrightarrow\CC_{Z_H}\oplus\CC_{Z_M}\,],\\
+ \mathcal A_{\ne1}&\simeq
+   \bigoplus_{L=H,M}\ \bigoplus_{k=1}^{h_L-1}
+                         Rj_{L*}\mathscr L_L^{\otimes k},
+ \qquad h_H=p=2a+2,\quad h_M=q=2b+2 .
+\end{aligned}
+\end{equation}
+The first line has the two restrictions in degrees zero and one
+and $T=1$. On the summand indexed by $(L,k)$ the eigenvalue of
+$T$ is $\exp(2\pi\mathrm i k/h_L)$. Both summands are included
+when two eigenvalues agree. The first line has cohomology sheaves
+$j_!\CC_U$ and $\CC_J$. It does not split as the direct
+sum of its shifted cohomology sheaves on any neighbourhood of a
+point of $J$.
+\end{theorem}
+
+We prove the theorem in three steps. We first compute a map of
+complexes on a parameter disk. We then determine the continuation
+of the eigenvectors away from the two boundary divisors. Finally
+we show that the resulting identifications extend uniquely as
+derived morphisms.
+
+\subsection{A relative Milnor fibre}
+
+Work in \eqref{chart} over a small polydisk $D_0$ in $c$.
+Temporarily allow $t,x,y$ to range over their full affine spaces.
+Consider
+\[
+  \mathcal Y=\{(c,t,x,y,\ell'):\ W(c,t,x,y)=\exp(\ell')\},
+              \qquad \pi:\mathcal Y\to D_0 .
+\]
+The restriction of the nearby cycles to the parameter section
+is $R\pi_*\CC$. In fact restriction to neighbourhoods of the
+section gives a natural map by the universal covering definition
+of nearby cycles. To check it on stalks shrink to disks centred
+at the chosen parameter. Absorb factors $R,S$ nonzero there
+into the field coordinates and $t$. Give those boundary coordinates
+vanishing at the centre small positive weights, and constant
+factors weight zero. Take positive normal weights satisfying
+\[
+ m(w_R+2w_x)=n(w_S+2w_y)=w_t+w_x+w_y=1 .
+\]
+Positive real contraction by $\rho\le1$ translates $\ell'$ by
+$\log\rho$. It gives a homotopy equivalence with the preimage
+of arbitrarily small normal polydisks with any prescribed upper
+bound on $\Re\ell'$. Indeed choose a sufficiently small continuous
+positive scale depending on the coordinate norms and $\Re\ell'$,
+and interpolate to one. The smaller space is preserved throughout
+the homotopy, and the centred parameter disks are preserved as
+well. This proves the stalk assertion and hence the comparison
+of complexes.
+
+For the deck action use instead weights $1/p,1/q,1-1/p-1/q$
+on $x,y,t$, fixing all parameters. Multiplication of each coordinate
+of weight $w$ by $\exp(-w\ell')$ identifies the space with
+$W^{-1}(1)\times\CC$ over $D_0$. Projection off the logarithm
+plane is equivariant for the deck translation and the finite
+rotation on level one, up to inversion of the generator. We
+can therefore compute the nearby complex at level one with this
+finite action. The projection intertwines the maps from the
+constant sheaf, so we can also form the cone defining vanishing
+cycles in this equivariant model.
+
+\subsection{The residue map}
+
+On $xy\ne0$ we can solve for $t$, obtaining the product of
+$D_0$ with $(\CC^*)^2$. Its complement in $W^{-1}(1)$ consists
+of two disjoint smooth divisors. The first, $y=0$, has
+$(Rx^2)^m=1$ and $t$ arbitrary, and lies over $R\ne0$.
+The other has $x=0$, $(Sy^2)^n=1$. Let $P_H,P_M$ be the
+permutation local systems on the respective complements of the
+boundary, given by these $p,q$ roots. All sheaves in this
+calculation are restricted to $D_0$.
+
+The Gysin triangle for the two divisors, followed by ordinary
+direct image, expresses the nearby complex as the homotopy
+fibre of
+\begin{equation}\label{gysin}
+ \CC\oplus\CC^2[-1]\oplus\CC[-2]
+          \xrightarrow{\ \mathrm{res}\ }
+             \bigoplus_{L=H,M} Rj_{L*}P_L[-1] .
+\end{equation}
+Indeed the left side is the cohomology of the torus in the
+logarithmic frame. The rotation acts trivially on it and preserves
+the complex Thom orientations. Remove the first constant by
+passing to reduced nearby cycles, then shift by $[2]$ to obtain
+$\mathcal A$. For every nontrivial character the source vanishes,
+so the corresponding summand is the direct image of the Fourier
+line. Continuation around $R=0$ multiplies $x$ by $-1$ on
+the first divisor. Thus the $k$-th line has sign $(-1)^k$.
+The same holds on the second divisor with $S,y$.
+
+For the invariant character the residues of $d\log y,d\log x$
+are the two constant vectors on the corresponding divisors.
+We use a common $2\pi\mathrm i$ normalization of periods.
+The two residues of $d\log x\wedge d\log y$ are, up to opposite
+signs, $d\log x$ and $d\log y$. At level one these satisfy
+\[
+        d\log x=-\tfrac12 d\log R\quad(y=0),\qquad
+        d\log y=-\tfrac12 d\log S\quad(x=0).
+\]
+These are equalities on the varying divisors. In particular a
+residue with zero restriction to every single fibre has a
+nonzero period around a boundary parameter. To compute the
+morphism in \eqref{gysin} it suffices by adjunction to work on
+each complement, where morphisms from the shifted constants
+are determined by these cohomology classes.
+
+Cancel the one-form residues against the units
+$\CC\to Rj_{L*}\CC$. The cone of each unit is
+$\CC_{Z_L}[-1]$ by the normal circle calculation. Both units
+occur with shift $[-1]$ in \eqref{gysin}. Thus before shifting
+by $[2]$ the reduced invariant part is the homotopy fibre of
+\[
+          \CC[-2]\longrightarrow
+                    \CC_{Z_H}[-2]\oplus\CC_{Z_M}[-2].
+\]
+The components are the two restrictions multiplied by the
+nonzero periods computed above, wherever the boundary is present.
+Shift and rescale the target factors to get the first line of
+\eqref{decomposition}. This computation retains the map at a
+crossing, including the contribution from both meridians.
+
+\subsection{Continuation on the open set}
+
+On $U$ choose local field frames with normalized square as in
+\eqref{spectral}, and multiply by fixed constants to normalize
+the leading coefficients by \eqref{constants}. The unit roots
+in the construction of \eqref{chart} can be chosen with these
+prescribed values on $\Theta$. Thus the factors $\alpha,\beta$
+on the two field lines on overlaps are exactly the two spectral
+signs. By Proposition~\ref{prop:orientation} the chart roots
+introduce no further sign.
+
+Here is why higher terms of the transition cannot mix the Fourier
+lines, even at equal eigenvalues. Use the exact lifts of
+Lemma~\ref{lem:coefficients} and the weights $1/p,1/q,1-1/p-1/q$
+on $x,y,t$ with parameters unscaled. The maps $x',y'$ vanish
+on $B$ and are diagonal to first order along $\Theta$. All
+their nonlinear corrections in the normal variables have higher
+weight since $2/\max(p,q)>1/\min(p,q)$. Equality of the two
+functions forces $t'$ to have no term below its assigned weight.
+At that weight its term must be $(\alpha\beta)^{-1}t$ by
+cancellation of the pure powers. Conjugating the transition by
+weighted scalings therefore gives an isotopy to this diagonal
+action and the parameter change on $\Theta$. After clearing
+denominators the series have nonnegative scaling exponents and
+converge on a common smaller neighbourhood including scale zero.
+The isotopy preserves the function and acts constantly on stalk
+cohomology by homotopy on the lifted punctured neighbourhoods.
+The torus class is fixed and each family of roots rotates by
+its own sign. The Fourier lines consequently transform by
+$\mathscr L_L^{\otimes k}$.
+
+\subsection{Uniqueness of descent}
+
+Let $K$ denote the proposed right side of \eqref{decomposition}.
+On $U$ it is concentrated in degree zero. Fix its identification
+there with $\mathcal A$ by the torus generator and the ordered
+Fourier vectors just constructed. The local descriptions from
+\eqref{gysin} may be chosen to induce this identification.
+For nontrivial characters the vectors are the Gysin images of
+the reduced permutation modules, and for the invariant line
+restriction to the torus is an isomorphism in reduced degree two.
+The rescalings of boundary maps affect only their targets.
+We show that an endomorphism of $K$ commuting with $T$ is locally
+determined by its restriction to $U$.
+
+First, there are no negative cohomology sheaves of
+$R\mathcal Hom(K,K)$. The only possible one is controlled by
+$\mathcal Hom(\mathcal H^1K,\mathcal H^0K)$, zero since the
+target has no subsheaf supported on the boundary. Here odd powers
+give $Rj_{L*}\mathscr L_L=j_{L!}\mathscr L_L$, because the
+normal circle with sign coefficients is acyclic. A positive even
+power gives cohomology sheaves $\CC_\Theta,\CC_{Z_L}$ in degrees
+zero and one. Thus degree-zero derived morphisms form a sheaf,
+by the local-to-global spectral sequence. The same argument
+applies between our locally isomorphic objects.
+
+For the summands with $T$-eigenvalue different from one, the map
+$K_{\ne1}\to Rj_*j^*K_{\ne1}$ is injective on both cohomology
+sheaves. In degree zero this follows from the local systems. In
+degree one each even term on $Z_L$ maps to the meridian of that
+divisor with its labelled Fourier vector. These remain independent
+at a crossing. By naturality an endomorphism zero on $U$ acts
+by zero on both cohomology sheaves. The truncation triangle leaves
+only a possible map from $\mathcal H^1$ to $\mathcal H^0[1]$.
+But $\Ext^1(\CC_{Z_L},\CC_\Theta)=0$ by real codimension two.
+For an odd target $Rj_{L'*}\mathscr L_{L'}$ use adjunction.
+The source on the complement is either zero or supported on
+a smooth divisor, where the same codimension argument applies.
+
+For the invariant part, write $\iota:J\hookrightarrow\Theta$.
+Its two-term description gives $\mathcal H^0 K_1=j_!\CC_U$ and
+$\mathcal H^1 K_1=\CC_J$. We have
+$R\iota^! K_1\in D^{\ge3}$, since the constant term has real
+codimension four and each boundary term has codimension two with
+placement in degree one. Hence
+$\Hom(\CC_J[-1],K_1)=0$. An endomorphism zero on $U$ is zero
+on the truncation $j_!\CC_U$ by adjunction and so factors through
+$\CC_J[-1]$. It too is zero. This vanishing also precludes a
+splitting of the degree-one class at the crossing.
+
+Endomorphisms commuting with $T$ preserve the two parts. On any
+overlap the two local identifications therefore differ by the
+identity, by the preceding uniqueness and their agreement on $U$.
+The sheaf property gives the required global isomorphism. This
+proves Theorem~\ref{thm:restriction}.
+
+\subsection{The Behrend function}\label{sec:weight}
+
+The ranks in the two stalk degrees of $\mathcal A$ are
+\begin{equation}\label{ranks}
+\begin{array}{c|cc|c}
+ &\dim\mathcal H^0&\dim\mathcal H^1&\nu_{\mathcal M_X}\\ \hline
+ U&p+q-1&0&p+q-1\\
+ Z_H\setminus J&m+q-2&m-1&q-1\\
+ Z_M\setminus J&p+n-2&n-1&p-1\\
+ J&m+n-2&m+n-1&-1
+\end{array}
+\end{equation}
+Indeed each even exponent contributes in both degrees at its
+own boundary, and each odd exponent disappears there. The
+invariant term contributes once in degree zero on $U$ and once
+in degree one on $J$. The last column is the Euler characteristic
+by Behrend's Milnor fibre formula \cite[(4)]{Behrend}, since
+the shift by four is even. Alternatively, to use the algebraic
+formula pointwise, the polynomial model \eqref{chart} and the
+ambient scheme have isomorphic completed local rings. They admit
+a common \'etale neighbourhood by \cite[Tag 0CAV]{Stacks}, and
+the Behrend function pulls back under \'etale maps. On
+$B\setminus\Theta$ the moduli scheme is smooth of dimension five,
+with value $-1$. This proves the formula in
+Theorem~\ref{thm:weights}. Proposition~\ref{prop:ribbons}
+gives the claimed common embedded neighbourhood, and all the
+sheaves associated to a fixed $E$ push forward to the same
+sheaf on $\PP^4$. This completes the proof of that theorem.
+

@@ -513,6 +513,24 @@
       "archive_url": "https://doi.org/10.5281/zenodo.25418542",
       "website_url": "https://bwuebben.github.io/papers/quintic-double-covers/",
       "version": "1.0"
+    },
+    {
+      "slug": "behrend-four-quintics",
+      "title": "Behrend functions and vanishing cycles for one curve on four quintic threefolds",
+      "author": "Bernd Johannes Wuebben",
+      "orcid": "0009-0002-4588-3284",
+      "date": "2026-12-19",
+      "revision_date": "2026-12-19",
+      "status": "Preprint",
+      "pdf": "double_curve_vanishing_cycles/main.pdf",
+      "pages": 23,
+      "sha256": "adae35c57cf95994fd6b4d371444f5e8cef5cc38b36071807e61655b4bc64adf",
+      "doi": "10.5281/zenodo.25419678",
+      "concept_doi": "10.5281/zenodo.25419678",
+      "version_doi": "10.5281/zenodo.25419679",
+      "archive_url": "https://doi.org/10.5281/zenodo.25419678",
+      "website_url": "https://bwuebben.github.io/papers/behrend-four-quintics/",
+      "version": "1.0"
     }
   ]
 }

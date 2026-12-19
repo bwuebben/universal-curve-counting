@@ -1,0 +1,256 @@
+\section{Two ribbons on four quintics}\label{sec:ribbons}
+
+We give an embedded construction of the curves used in the proof. It
+uses the same two directions of variation as the stable-map construction
+in \cite[\S\S2--3]{maps}. Here the lengths that enter the argument are
+lengths in a Hilbert scheme. The calculation below obtains them directly
+and specifies a family of embedded curves for testing sheaf deformations.
+
+Let $D$ be a smooth divisor of bidegree $(2,3)$ on a smooth quadric
+$S\subset\PP^3\subset\PP^4$. Write $\ell,Q$ for the equations of the
+hyperplane and the quadric. Adjunction gives $g(D)=2$. Put
+$B_1=\mathcal O_D(1)$, $F=B_1^5$ and $V=N_{D/\PP^4}$. We have
+\begin{equation}\label{normal}
+  0\longrightarrow N_{D/S}=\mathcal O_D(D)=K_D B_1^2
+   \longrightarrow V\longrightarrow B_1\oplus B_1^2\longrightarrow0 ,
+  \qquad \det V=K_D F .
+\end{equation}
+Take $H$ general of
+degree one and $M=K_DH^{-1}$. In particular $H,M$ are distinct and
+acyclic. For $L=H,M$ choose a generator $r_L$ of $H^0(L^2)$.
+Its two zeros are simple. Indeed squaring is finite, and in degree two
+one need only avoid the canonical class and the image of $P\mapsto 2P$.
+In particular
+\begin{equation}\label{twotorsion}
+ H^0(L\eta)=0\qquad(\eta\in\Pic^0(D)[2]),
+\end{equation}
+since the square of a section would have even divisor.
+
+A line subbundle $L\subset V$ defines a ribbon $Y_L$, the double
+structure with ideal $\ker(I_D\to L^{-1})$. It has square-zero layer
+$L^{-1}$ and arithmetic genus four. A quintic through $D$ contains
+$Y_L$ if its normal derivative kills $L$.
+
+\begin{proposition}\label{prop:ribbons}
+There are fixed inclusions $H,M\subset V$ and smooth quintics
+$X_{ab}$ for $a,b\in\{1,2\}$ with common normal kernel $H\oplus M$,
+whose equations differ by multiples of $\ell^3$. The embedded Hilbert
+local rings at $Y_H,Y_M$ in $X_{ab}$ are $\CC[z]/(z^a)$ and
+$\CC[z]/(z^b)$.
+
+For either $L$, write $e$ for its length and $L'=K_D L^{-1}$.
+If $f$ defines the chosen quintic, there is a pencil $f+uG$
+through $D$ with
+\begin{equation}\label{pencil}
+ \partial_L(G_L)\ne0,\qquad
+ \partial_L:H^0(FL^{-1})\longrightarrow H^1(L'L^{-1})
+\end{equation}
+the boundary of $0\to L'\to V/L\to F\to0$ twisted by $L^{-1}$,
+and $G_L$ the derivative along $L$. Its relative Hilbert germ is a
+smooth disk, with $u$ of order $e$ in a local coordinate $z$.
+After $z=s^2$ there is a smooth proper family mapping finitely to
+the family of quintics pulled back to the $s$-disk. The map is
+a closed immersion over $s\ne0$. Its special map
+is the double cover $p_L:C_L\to D$ defined by $w^2=r_L$, followed
+by the inclusion. Its normal derivative in $s$ is $w$ in the
+$L$ direction.
+\end{proposition}
+
+\subsection{The two obstruction spaces}
+
+For now assume that $V\to F$ is the derivative of a smooth quintic
+with the indicated kernel. Treat $L=H$ and write $Y=Y_H$,
+$N= N_{Y/X}$, $W=N_{Y/\PP^4}$, with subscript $0$ for restriction
+to $D$. The ribbon is a local complete intersection. Its equations
+in $X$ are $x^2,y$ in coordinates adapted to the normal directions.
+The square in its restricted conormal is the subline $H^{-2}$.
+Consequently
+\begin{equation}\label{filtration}
+ 0\longrightarrow M\longrightarrow N_0\longrightarrow H^2\longrightarrow0,
+ \qquad 0\longrightarrow N_0 H^{-1}\longrightarrow N
+       \longrightarrow N_0\longrightarrow0 .
+\end{equation}
+Here and below line powers denote tensor powers.
+Acyclicity of $H,M$ gives
+\begin{equation}\label{boundary}
+ 0\to H^0(N)\to H^0(H^2)\xrightarrow{\ b_H\ } H^1(MH^{-1})
+    \to H^1(N)\to0 .
+\end{equation}
+Both middle spaces are one-dimensional and dual by Serre duality.
+
+For $W$ the same sequences hold with $V/H$ in place of $M$.
+By \eqref{normal}, $H^1(V)=H^1(VH^{-1})=0$, hence both
+$V/H$ and $(V/H)H^{-1}$ have zero first cohomology.
+It follows that $H^1(W)=0$. Also $H^1(\mathcal O_Y(5))=0$ by
+its two layers. Thus the projective Hilbert scheme is smooth at $Y$,
+and quintic containment is cut out by a section of a vector bundle
+with fibre $H^0(\mathcal O_Y(5))$. Its derivative is the map from
+$H^0(W)$ in the normal sequence
+\begin{equation}\label{hilbertnormal}
+ 0\longrightarrow N\longrightarrow W\longrightarrow
+                  \mathcal O_Y(5)\longrightarrow0 .
+\end{equation}
+Source and target have equal dimension since $\chi(N)=0$.
+If $b_H\ne0$ the Hilbert point is simple. When $b_H=0$ the
+tangent is one-dimensional and the cokernel in \eqref{hilbertnormal}
+on sections identifies with $H^1(MH^{-1})$.
+In this case the obstruction contributed by an error in the layer
+$H^0(FH^{-1})$ is precisely $\partial_H$ of that error. Indeed
+one can lift the error locally in $(V/H)H^{-1}\subset W_0H^{-1}$
+and take differences, then use \eqref{filtration}.
+
+\begin{lemma}\label{lem:perturb}
+Adding $\ell^3P_2$, for a quadric $P_2$, changes $b_H(r_H)$ by
+$\partial_H(h_1^3 P_2|_D\,r_H)$ up to a fixed sign, where $h_1$
+is the first projection of $H\to V$ in \eqref{normal}. Terms in
+$I_D^4$ leave $b_H$ unchanged. When $b_H=0$, adding $\mu\ell^5$
+changes the obstruction to lifting the tangent with smoothing
+section $r_H$ to order two by
+$\pm\mu\partial_H(h_1^5r_H^2)$.
+\end{lemma}
+
+\begin{proof}
+In local equations $(x^2,y,v)$ for $Y$ in projective space, a
+cubic change of equation acts on the conormal through $x\cdot x^2$.
+Modulo the square of the ribbon ideal the remaining cubic monomials
+vanish. Thus the change in $W\to\mathcal O_Y(5)$ factors through
+$W_0\to H^2$ followed by multiplication by $h_1^3P_2$ into the
+layer $FH^{-1}$. Correct local lifts of the smoothing section
+by lifting this layer error as above. Their differences compute the
+change in the boundary, with coefficient one.
+
+For the second assertion lift the tangent in projective space over
+$\CC[z]/z^3$, using $H^1(W)=0$. On the lift $x^2=zR$ with
+$R|_D=r_H$ at $z=0$, and $\ell=h_1x+O(z)$ using local lifts of
+coefficients. Hence
+\[
+               \ell^5=z^2 h_1^5 x r_H^2 \pmod {z^3}.
+\]
+The coefficient of $z^2$ is an error in the square-zero layer.
+Changing the second-order lift contributes the image of $H^0(W)$.
+Taking the cokernel gives the claim.
+\end{proof}
+
+\subsection{Simultaneous variation}
+
+Every map $V\to F$ occurs as a first normal derivative. On $S$ multiply
+the equation of $D$ by a residual section of $\mathcal O_S(3,2)$.
+Its restriction to $D$ can be prescribed since $H^1(\mathcal
+O_S(1,-1))=0$. Lift the product to projective space and correct the
+other two entries by $\ell$ times a quartic and $Q$ times a cubic.
+Both restriction maps to $D$ are onto, by subtracting $(2,3)$ on $S$.
+
+Write $h,m_0$ for inclusions of $H,M$ into $V$, with projections
+$(h_1,h_2),(m_1,m_2)$ as in \eqref{normal}. Choose the first entries
+with disjoint simple zeros avoiding both square divisors. Their line
+bundles of degree four are generated. We can prescribe
+\[
+                 d=h_1m_2-h_2m_1\in H^0(B_1^3K_D^{-1})
+\]
+arbitrarily, since the corresponding surjection from the two line
+bundles of second entries has kernel $B_1$ and $H^1(B_1)=0$.
+Choose two points $P,Q'$ away from the excluded zeros where
+\begin{equation}\label{ratio}
+                     (m_1/h_1)^4(r_M/r_H)^2
+\end{equation}
+takes different values. This rational function has a zero at any
+zero of $m_1$. Choose $d$ with thirteen simple zeros including
+$P,Q'$ and otherwise avoiding the exclusions, possible by degree.
+Lift the projected maps using $H^1(N_{D/S}L^{-1})=0$. At a zero $v$
+of $d$ set
+\[
+   c_v=m_0(v)-(m_1/h_1)(v)h(v)\in (N_{D/S}M^{-1})_v .
+\]
+Varying the lift of $m_0$ varies these values independently at any
+three points, since $\deg(N_{D/S}M^{-1})=11$. Choose all nonzero.
+The two inclusions now span a subbundle. Wedge with them to get the
+surjection $V\to F$, which restricts on $N_{D/S}$ to $d$ up to sign.
+
+For $j=3,5$, pairing the perturbation in Lemma~\ref{lem:perturb}
+with $r_H$ gives, up to sign, the residue sum
+\begin{equation}\label{residues}
+ \sum_{d(v)=0}\frac{h_1(v)^j P_{5-j}(v) r_H(v)^{(j+1)/2}}
+                      {d'(v)c_v},\qquad P_0=1 .
+\end{equation}
+Here $d'(v)$ denotes the differential at a simple zero. Indeed
+meromorphically lift the argument of $\partial_H$ through $N_{D/S}H^{-1}$
+by dividing by $d$. The principal part in the kernel is read in the
+$M$ frame by dividing by $c_v$ in $V/H$. Serre duality sums the
+resulting residues.
+
+For $M$ the second denominator changes to $-(h_1/m_1)(v)c_v$.
+For $j=3$ the ratios of the coefficients of evaluation in the two sums
+therefore equal \eqref{ratio} up to a common sign. Take two quadrics
+with independent evaluations at $P,Q'$. Allow $c_P,c_{Q'}$ to tend
+independently to zero, keeping the other eleven entries nonzero at
+the limit. Separation at three points ensures this is possible.
+The determinant on the two quadrics has nonzero coefficient of
+$1/(c_P c_{Q'})$. Thus the two cubic functionals are independent.
+For $j=5$ a single pole proves nonvanishing of each functional.
+All three open conditions hold simultaneously on the irreducible
+space of lifts.
+
+A general quintic inducing this derivative is smooth along $D$ by
+surjectivity and away from $S$ by Bertini, using multiples of
+$\ell^2,Q^2$. On $S$ the residual curve is fixed since
+$H^0(\mathcal O_S(1,-1))=0$. At each of its points outside $D$ a
+cubic $C_3$ through $D$ can be chosen nonzero there by generation
+of $\mathcal O_S(1,0)$. The perturbations $\ell C_3 P_1$ and
+$Q C_3$, with $P_1$ linear, vary both transverse derivatives.
+Singularity imposes at least two conditions at each point of this
+fixed curve, so a general choice avoids it.
+
+Use the two cubic variations to set both boundaries to zero.
+Smoothness on the hyperplane is unchanged. A further perturbation
+by $\ell^4$ times a general linear form ensures smoothness elsewhere.
+Finally add a general multiple of $\ell^5$. Both second obstructions
+are now nonzero. Since the embedding dimension is one at either
+ribbon, failure to lift the tangent to order two gives length two.
+Varying $\ell^3P_2$ again makes either or both boundaries nonzero,
+and a boundary kept zero still has nonzero second obstruction for
+small variations. Indeed along its zero locus the kernel and cokernel
+of the derivative are lines and the quadratic obstruction varies
+holomorphically by elimination of an invertible block. This gives
+all four length pairs while fixing the equation modulo $I_D^3$.
+
+\subsection{A transverse pencil and the rescaled curves}
+
+For either ribbon we can arrange \eqref{pencil}. Write $N_D=H\oplus M$ and let
+$\xi\in\Ext^1(F,N_D)$ be the class of $V$. The map
+$\Hom(N_D,F)\to H^1(\End N_D)$, $v\mapsto\xi v$, is onto by
+$H^1(N_D^\vee V)=0$ from \eqref{normal}. Choose $\xi v$ with a
+nonzero entry from $L$ to $L'$ and zero diagonal. Then
+$v\xi\in H^1(\mathcal O_D)$ is zero by the trace identity, so $v$
+extends to $V$. Its realization by a quintic $G$ has
+$\partial_L(G_L)\ne0$.
+
+Consider the pencil with this $G$. For length two its base
+direction maps nontrivially to the cokernel in
+\eqref{hilbertnormal}, so the relative germ is smooth of dimension
+one. For length one it is \'etale over the pencil. In both cases
+$u$ has order $e$ by the special fibre length. The smoothing section
+of a tangent generator is nonzero. This follows from
+\eqref{boundary} for length two. For length one, a zero smoothing
+section would give a projective normal displacement whose restriction
+to $D$ lies in $L'$ since $G|_D=0$. It would thus vanish on $D$.
+Lifting the layer error would then contradict \eqref{pencil}.
+Rescale the tangent generator to get $r_L$.
+
+In coordinates along $D$ in the varying threefold the universal
+curve has equations
+\[
+                  x^2=zR,\qquad y=zS_1 ,
+                  \qquad R|_{D,z=0}=r_L .
+\]
+They follow by lifting the central generators, using flatness and
+Nakayama's lemma. Put $z=s^2$ and take the strict transform in the
+blowup along $D$ over $s=0$. In the chart $x=sw$, $y=sw'$ the
+central equations become $w^2=r_L$, $w'=0$. These are smooth by
+simplicity of the zeros and connected by ramification. No point of
+the limit is lost, since on a finite collection of charts near $D$
+one has $x=O(|s|)$ and $y=O(|s|^2)$, and the original family is
+proper. The divided equations are smooth over the disk near the
+central fibre by the Jacobian criterion, hence give the strict
+transform. Its map is proper and quasi-finite, therefore finite.
+This proves Proposition~\ref{prop:ribbons}.
+

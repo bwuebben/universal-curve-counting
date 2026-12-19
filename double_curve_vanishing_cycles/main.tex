@@ -1,0 +1,465 @@
+\pdfoutput=1
+\documentclass[11pt]{amsart}
+\usepackage{amsmath,amssymb,amsthm,mathrsfs}
+\usepackage[margin=1.2in]{geometry}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\hypersetup{pdfauthor={Bernd Johannes Wuebben},
+ pdftitle={Behrend functions and vanishing cycles for one curve on four quintic threefolds},
+ pdfsubject={Stable sheaves with fixed second infinitesimal neighbourhood},
+ pdfkeywords={Behrend function, vanishing cycles, stable sheaves, quintic threefold, ribbon}}
+\setlength{\emergencystretch}{2em}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\CC}{\mathbb C}
+\newcommand{\PP}{\mathbb P}
+\newcommand{\HH}{\mathbb H}
+\DeclareMathOperator{\Ext}{Ext}
+\DeclareMathOperator{\Hom}{Hom}
+\DeclareMathOperator{\End}{End}
+\DeclareMathOperator{\tr}{tr}
+\DeclareMathOperator{\Pic}{Pic}
+\DeclareMathOperator{\Jac}{Jac}
+\title[One curve on four quintic threefolds]{Behrend functions and vanishing cycles for one curve on four quintic threefolds}
+\author{Bernd Johannes Wuebben}
+\subjclass[2020]{14N35 (primary); 14D20, 14J32, 14H60, 32S30 (secondary)}
+\keywords{Behrend function, perverse sheaf of vanishing cycles, stable sheaves,
+quintic threefold, ribbon, spectral curve}
+\date{December 19, 2026\protect\\This version: December 19, 2026}
+
+\begin{document}
+\begin{abstract}
+The second infinitesimal neighbourhood of a smooth curve in a
+Calabi--Yau threefold need not determine the Behrend function at
+the pushforward of a stable bundle. We construct four smooth quintic
+threefolds containing the same genus-two curve with the same embedded
+second neighbourhood. For a fixed bundle of rank two and degree three,
+the Behrend functions of the four moduli schemes of stable sheaves
+take the values $7,9,9,11$ at its pushforwards. A second bundle
+distinguishes the middle two cases. The normal bundle splits into
+two line bundles defining ribbons whose local Hilbert scheme
+lengths $(a,b)$ run through $\{1,2\}^2$. At a general point of
+the divisor of bundles
+admitting first-order normal deformations, the critical function
+in our analytic chart has orders $2a+2$ and $2b+2$ on the two
+normal axes. We compute the derived restriction of the vanishing
+cycles to the entire divisor. For $a=b=2$ and the Calabi--Yau
+orientation, the summand fixed by the cube of twisted monodromy
+consists of three copies of each of two sign local systems,
+extended by zero and placed in degree $-4$. Its hypercohomology
+on the compact component of sheaves with cycle twice the curve
+has dimension $768$.
+\end{abstract}
+\maketitle
+
+\section{Introduction}\label{sec:intro}
+
+Let $D$ be a smooth curve in a smooth projective Calabi--Yau
+threefold $X$ over $\CC$. Write $I$ for its ideal in $X$ and
+$D^{(r)}$ for the subscheme defined by $I^{r+1}$. Every pure
+one-dimensional sheaf $G$ of fundamental cycle $2D$ is already
+a sheaf on $D^{(1)}$. Indeed $G$ has length two at the generic
+point of $D$, so $I^2G$ is supported at finitely many points
+and vanishes by purity.
+
+How much of the embedding of $D$ is needed to count these sheaves?
+Consider a stable bundle $E$ of rank two on $D$ and its direct
+image under $i:D\hookrightarrow X$. The tangent space to the moduli
+of sheaves at $i_*E$, modulo deformations of $E$ on $D$, is
+\[
+                    H^0(D,\End E\otimes N_{D/X}).
+\]
+In particular the first neighbourhood determines both the isomorphism
+classes of sheaves on the doubled cycle and the available first-order normal directions
+at a bundle. The second neighbourhood also records products of
+normal functions through degree two. We show that even with these
+data fixed, the local weight of $i_*E$ in Donaldson--Thomas theory
+can change.
+
+The weight we consider is the value of the Behrend function of
+the ambient moduli scheme of stable sheaves. Its integral with
+respect to Euler characteristic gives the virtual count in the
+proper case with symmetric obstruction theory \cite[Theorem~4.18]{Behrend}.
+By \cite[(4)]{Behrend}, a critical chart of dimension $d$ with
+function $W$ and Milnor fibre $F_W$ gives the weight
+\begin{equation}\label{eq:milnor-intro}
+              (-1)^d\bigl(1-\chi(F_W)\bigr).
+\end{equation}
+Thus we
+can pose the question at one fixed sheaf, before integrating
+over the moduli space. In our examples the answer depends on how
+far two particular first-order deformations extend.
+
+\subsection{One curve and two ribbons}
+
+Fix a smooth curve $D$ of bidegree $(2,3)$ on a smooth quadric
+surface in a hyperplane of $\PP^4$. It has degree five and genus
+two. Choose a general line bundle $H$ of degree one and put
+$M=K_DH^{-1}$. Both lines are acyclic and they are distinct.
+We construct smooth quintics containing $D$ with
+\[
+                 N_{D/X}=H\oplus M\subset N_{D/\PP^4}
+\]
+as a fixed subbundle. In particular $D$ itself is an isolated
+reduced point of the Hilbert scheme of each threefold.
+
+Each summand $L=H,M$ defines a ribbon $Y_L$, a double structure
+on $D$ with square-zero ideal $L^{-1}$ on the reduced curve.
+Writing $I_D$ for the ideal in $\PP^4$, the ideal of $Y_L$ in
+$\PP^4$ is the kernel of $I_D\to L^{-1}$ induced by the inclusion
+of $L$ in the normal bundle. In local coordinates $h,k$ normal to
+$D$ in $X$, adapted to $H,M$, the equations of $Y_H$ are $h^2=k=0$.
+The two ribbons are fixed subschemes of the common first
+neighbourhood. Their points in the Hilbert scheme of $X$ will be
+isolated. Write $a,b$ for the lengths of the two local rings at
+$Y_H,Y_M$, respectively. The distinction between these lengths
+and the generic length two of each ribbon is essential.
+
+Let $B=U_D(2,3)$ be the smooth projective fivefold of stable
+rank-two bundles of degree three with determinant allowed to vary.
+For each $X$ let $\mathcal M_X$ be the moduli scheme of stable
+pure one-dimensional sheaves of Hilbert polynomial $10k+1$ for
+the hyperplane polarization. A bundle in $B$ has Euler characteristic
+one and degree of its fundamental cycle equal to ten after
+pushforward. This gives a closed embedding $B\hookrightarrow
+\mathcal M_X$. We evaluate the Behrend function $\nu_X$ of
+$\mathcal M_X$ along this embedding, leaving the cycle free to
+deform infinitesimally.
+
+For $L=H,M$ call an element of
+$V_L(E)=H^0(D,\End_0 E\otimes L)$ an $L$-field. Here $\End_0$
+denotes trace-free endomorphisms. All $L$-twisted endomorphisms
+are trace-free since $H^0(L)=0$. Serre duality and Euler
+characteristic zero give a common locus
+\[
+       \Theta=\{E\in B:V_H(E)\ne0\}=\{E\in B:V_M(E)\ne0\}.
+\]
+It is a smooth irreducible divisor. On $\Theta$ both field spaces
+are lines. The condition $\phi^2=0$ for a generator $\phi$ of
+$V_L(E)$ defines a smooth divisor $Z_L\subset\Theta$. The two
+divisors meet transversely (Proposition~\ref{prop:fields}).
+We write $U_L=\Theta\setminus Z_L$ and $U=U_H\cap U_M$.
+
+\begin{theorem}\label{thm:weights}
+There are four smooth quintic threefolds $X_{ab}$,
+$a,b\in\{1,2\}$, with the same embedded second infinitesimal
+neighbourhood of $D$ and the same normal subbundle $H\oplus M$
+in $N_{D/\PP^4}$. The local Hilbert scheme lengths at $Y_H,Y_M$
+are $a,b$. For $i_{ab}:D\hookrightarrow X_{ab}$ and every $E\in B$
+one has
+\begin{equation}\label{weights}
+ \nu_{X_{ab}}(i_{ab*}E)
+   =-1+(2a+2)\mathbf1_{U_H}(E)+(2b+2)\mathbf1_{U_M}(E).
+\end{equation}
+\end{theorem}
+
+More precisely, the ideals $(f_{ab})+I_D^3$ coincide in $\PP^4$,
+where $f_{ab}$ are the four quintic equations. For each fixed $E$
+the sheaves in the theorem have identical direct image on $\PP^4$.
+Choose $E_0\in U$ and $E_1\in Z_H\setminus Z_M$. The values are
+\[
+\begin{array}{c|rrrr}
+ (a,b)&(1,1)&(1,2)&(2,1)&(2,2)\\ \hline
+ E_0&7&9&9&11\\
+ E_1&3&5&3&5
+\end{array}
+\]
+The weight at $E_0$ determines the sum $a+b$. At $E_1$ the
+$H$-field is nilpotent and the weight determines $b$ alone. Thus
+the two evaluations recover the ordered pair of lengths.
+This variation is compatible with deformation invariance of
+virtual counts, which concerns the integral over a proper family
+and imposes no such constancy at a specified point.
+
+\subsection{Reading the weights from a critical chart}
+
+The local calculation underlying both main theorems is
+Theorem~\ref{thm:chart}. Near a point of $\Theta$ we obtain a
+holomorphic function in seven variables
+\begin{equation}\label{introW}
+                  W=txy+(Rx^2)^{a+1}+(Sy^2)^{b+1}.
+\end{equation}
+Here the four coordinates $c$ on $\Theta$ are supplemented by
+a coordinate $t$ transverse to $\Theta$ in $B$ and the two field
+coordinates $x,y$ normal to $B$ in the chart. For a chart centred outside $Z_H$
+we take $R=1$. At a centre on $Z_H$, $R$ is one of the four parameters
+$c$ and cuts out $Z_H$ on $\Theta$. The rule for $S,Z_M$ is
+the same, with independent coordinates at a crossing.
+
+One can see the numerical consequence immediately. Positive
+weights on the variables occurring in $W$ allow us to compute
+the Milnor cohomology at the centre on the affine level $W=1$
+(\S\ref{sec:cycles}). Where $xy\ne0$ we can solve uniquely
+for $t$. This part has a factor $(\CC^*)^2$ and contributes
+zero to the Euler characteristic. Where $y=0$ we have
+$(Rx^2)^{a+1}=1$. For $R=1$ this gives $2a+2$ disjoint affine
+spaces. When $R$ is a parameter there are instead $a+1$
+choices of $Rx^2$, each leaving $x\in\CC^*$ free. The Euler
+characteristic drops to zero. The other axis contributes
+$2b+2$ or zero by the same argument. The axes are disjoint on
+this level. Additivity of the complex algebraic Euler
+characteristic and \eqref{eq:milnor-intro} give \eqref{weights}
+on $\Theta$. Off $\Theta$ the moduli scheme is smooth of
+dimension five along $B$.
+
+This calculation also exhibits information lost by the weight.
+At a crossing of the nilpotent divisors and at a bundle outside
+$\Theta$ the value is $-1$. For $a=b=2$ the crossing has two
+nonzero reduced Milnor cohomology groups of dimensions four and
+five. At the smooth bundle point the vanishing-cycle stalk has
+only one dimension.
+
+\subsection{A summand on the compact component}
+
+To retain the cohomology of the Milnor fibres as the sheaf varies,
+we use the perverse sheaf of vanishing cycles of an oriented
+$d$-critical scheme \cite[Theorem~6.9]{BBDJS}. A choice of volume
+form on $X$ gives $\mathcal M_X$ its $d$-critical structure
+\cite[Theorem~3.3]{MT}. This specifies compatible local critical
+functions. An orientation, a square root of the virtual canonical
+line on the reduction, supplies the sign choices for gluing their
+vanishing cycles. All sheaf cohomology in this discussion has
+complex coefficients.
+
+The points of $\mathcal M_X$ with fundamental cycle $2D$ form the underlying set of
+a connected open and closed component $\mathcal C$ of $\mathcal M_X$.
+Its reduction is the union of $B$ and two projective plane bundles,
+one for each ribbon. The complement of $B$ consists of line bundles
+on the ribbons. The two families meet $B$ along $Z_H$ and $Z_M$,
+respectively. The virtual canonical line is trivial on the union
+(Propositions~\ref{prop:compact} and~\ref{prop:orientation}).
+Since the cycle morphism is constant on the reduction, the
+Calabi--Yau orientation of Maulik and Toda
+\cite[Definition~A.4]{MT} is the trivial square root.
+
+Let $\mathcal P$ be the resulting perverse sheaf on $\mathcal C$.
+There are two monodromy actions to distinguish. The Milnor
+monodromy at a sheaf comes from circling the critical value of
+a local function. Multiplication by $(-1)^d$ in chart dimension $d$
+gives the twisted monodromy $\tau$ on $\mathcal P$, independent
+of stabilization by a quadratic form. The second action is
+continuation of cohomology classes as the bundle moves in $U$.
+The first action singles out a summand. The second determines
+how its stalks fit together.
+
+For $L=H,M$ fix a generator $r_L\in H^0(D,L^2)$. Over $U_L$
+there are two choices of $L$-field satisfying
+$\phi^2=r_L\,\mathrm{id}_E$. They form a double cover of $U_L$.
+Write $\mathscr L_L$ for its sign local system, the line on which
+exchange of the choices acts by $-1$. Let $j_L:U_L\hookrightarrow
+\Theta$ and $i_\Theta:\Theta\hookrightarrow\mathcal C$ denote
+the inclusions.
+
+\begin{theorem}\label{thm:sector}
+On $X_{22}$, with the Calabi--Yau orientation, the generalized
+eigenvalue-one summand of $\tau^3$ on $\mathcal P$ is supported
+on $\Theta$. The action of $\tau^3$ on this summand is the
+identity, and the underlying perverse sheaf is isomorphic to
+\begin{equation}\label{introclosed}
+ i_{\Theta*}\big((j_{H!}\mathscr L_H)^{\oplus3}
+                    \oplus(j_{M!}\mathscr L_M)^{\oplus3}\big)[4].
+\end{equation}
+Its hypercohomology on $\mathcal C$ has dimensions
+$24,96,168,192,168,96,24$ in degrees $-3$ through $3$ and
+vanishes in all other degrees.
+\end{theorem}
+
+On $U$ a small loop around $Z_H$ negates the first three
+directions in \eqref{introclosed} and fixes the other three.
+A loop around $Z_M$ does the reverse. The rank-six local system
+therefore has no invariant vector. Each group of three extends
+by zero across its own divisor, so the ranks fall to three on
+either divisor away from the other and to zero at their intersection.
+
+One can also see where the dimension $768$ comes from. The
+spectral curve $p_L:C_L\to D$ given by $w^2=r_L$ is smooth of
+genus four. The double cover of $U_L$ parametrizing normalized
+fields identifies with
+\[
+                 \Pic^4(C_L)\setminus p_L^*\Pic^2(D).
+\]
+Thus the cohomology of the sign system is the anti-invariant
+cohomology of this open set. The deleted locus is fixed pointwise,
+so deletion leaves that part unchanged. In degree one on the
+Picard variety the involution has four positive and four negative
+directions. The anti-invariant part of its exterior algebra has
+dimension $2^4\bigl(\binom41+\binom43\bigr)=128$. All six copies
+contribute, giving $6\cdot128=768$. Section~\ref{sec:global}
+recovers the grading and shows how the answer changes under other
+orientations.
+
+\subsection{Relation to curve counting}
+
+Hilbert scheme multiplicities already enter local curve counting
+for contractible rational curves. Katz relates the genus-zero
+sheaf count to these multiplicities \cite[Proposition~3.3]{Katz}.
+An instructive example is a flopping curve of normal type
+$(0,-2)$ and width $e$. In the calculation of Davison
+\cite[p.~760]{Dav}, the potential is $z^{e+1}$. Its Milnor
+cohomology is the reduced cohomology of $e+1$ points permuted
+cyclically. In \eqref{introW} there are two powers to determine.
+They are coupled by $txy$, and either coefficient can vanish
+as the bundle varies. Even the gluing of the monodromy-invariant part of
+the Milnor cohomology then involves both directions.
+
+For local curves, Kinjo and Masuda
+\cite[Theorem~5.6 and Proposition~5.7]{KM} realize the derived
+moduli stack of compactly supported perfect complexes on the
+total space of a rank-two bundle with canonical determinant as
+a derived critical locus. Present the bundle as an extension
+of line bundles on a curve of genus $g$. When the quotient line
+has degree greater than $2g-2$, their function on Higgs bundles
+twisted by that line pairs the extension class with half the
+trace of the square of the field. Davison and Koseki
+\cite[Theorem~1.2]{DK} compute the degree-two Gopakumar--Vafa
+invariants in genus two for a general extension, and Xing
+\cite[Theorem~1]{Xing} gives the formula for general extensions
+in arbitrary genus at least two. In our examples the entire
+normal bundle stays fixed and split. We vary the embedding
+of $D$ by changing the quintic equation in orders three and higher. The fields on $D$ locate
+the divisor $\Theta$, but the embedding determines the powers
+in the potential.
+
+On a fixed ribbon the alternatives of a bundle on the reduced
+curve and a generalized line bundle on the ribbon are familiar
+from the compactified Jacobian \cite[Theorem~A]{CK}. See also
+\cite{SV} for the geometry of the strata of sheaves on ribbons.
+For our Hilbert polynomial stability forces the generalized line
+bundles that occur to be invertible. Their deformations in the
+threefold recover the local Hilbert scheme of the support. The
+same variations of the quintic equation enter the stable-map
+calculation of \cite[Theorem~1.1]{maps}. There the degrees
+$2,3,3,4$ are virtual degrees of components of finite double
+covers. The values in Theorem~\ref{thm:weights} are pointwise
+weights on a different moduli space.
+
+The construction of Maulik and Toda
+\cite[Definitions~3.7 and~3.9]{MT} uses the direct image of
+vanishing cycles by the cycle morphism. On our reduced component
+this morphism has image a single point, so the relevant direct
+image is the cohomology of the whole component. This explains
+the support assertion in Theorem~\ref{thm:sector}. Computing
+the restriction of a complex to $\Theta$ need not determine its
+global cohomology. A monodromy character absent everywhere off
+$\Theta$, however, gives a summand recovered by closed direct
+image from $\Theta$. We use this criterion for \eqref{introclosed}.
+The remaining characters can extend onto the bundle or ribbon
+opens. The full Gopakumar--Vafa invariant remains open here.
+
+\subsection{From the Hilbert scheme to the critical function}
+
+We explain why a ribbon of Hilbert scheme length $a$ gives the
+exponent $2a+2$. The construction in \S\ref{sec:ribbons} uses
+two kinds of variation. To choose the four threefolds we add
+$\ell^3 P_2$ to a quintic equation, where $\ell$ defines the
+hyperplane containing $D$ and $P_2$ is a quadric. Such a change
+is invisible on $D^{(2)}$. It is visible in the conormal of
+the ribbon. In the direction $H$ the cubic $h^3=h\cdot h^2$
+is a multiple of a ribbon equation by a nonzero function on the
+ribbon. This changes the obstruction to smoothing it. A residue
+calculation gives two independent variations of these obstructions
+as $P_2$ varies. A fifth-order term obstructs the next lift when
+the first obstruction vanishes.
+
+Now fix one of the four threefolds. To test deformations of a
+sheaf on it we use an auxiliary pencil $f+uG$ through $D$ which
+is allowed to change the normal bundle. Near $Y_H$ the relative
+Hilbert scheme is a smooth disk with coordinate $z$ and $u$ of
+order $a$. The leading smoothing equation is $h^2=z r_H$.
+After $z=s^2$ and $h=sw$ the limiting curve is $C_H$. All maps
+after this base change are to the family of quintics pulled back
+to the $s$-disk.
+
+At a bundle in $U_H$ the normalized $H$-field gives a line
+bundle on $C_H$. Extend it over the rescaled family and push it
+forward. Since $G$ vanishes on $D$, its action starts in order
+$s$. The fixed equation $f$ therefore acts first in order
+$s^{2a+1}$. The sheaf deforms on the fixed target through order
+$2a$. The issue is whether a change in the last coefficients of
+the deformation could remove the next obstruction.
+
+Proposition~\ref{prop:jet} compares the actions of two ideals.
+The ideal of the curve detects a possible correction in the
+other field direction. Commutativity forces that field to
+centralize the original one, and \S\ref{sec:fields} excludes
+such a correction. The ideal of the ribbon then detects a
+trace-free obstruction with nonzero Serre pairing. This proves
+that the first unavoidable term of the gradient along that
+direction has degree $2a+1$. Integration accounts for the last
+unit in the exponent $2a+2$.
+
+Two further steps turn this order calculation into
+\eqref{introW}. First the simple equation of $\Theta$ forces
+the mixed cubic $txy$. An analytic implicit function argument
+separates the remaining pure terms, despite the positive-dimensional
+critical locus. Second, on $Z_H$ the Serre pairing used above
+vanishes. The leading coefficient of the pure term is then
+controlled by the square of the field. Its order on $\Theta$
+alone would still allow its multiple zero to split away from
+$\Theta$. The family of line bundles on the actual ribbon
+prevents this splitting. Its transverse length is $a$, which
+forces the full power $R^{a+1}$ in \eqref{introW}.
+The argument applies along both divisors and at their crossings
+(\S\ref{sec:charts}).
+
+\subsection{From local cohomology to a global summand}
+
+Section~\ref{sec:component} describes the compact component and
+its orientation. Triviality of the virtual canonical line on
+each smooth piece also follows from Maulik--Toda
+\cite[Proposition~A.8]{MT} for families with constant cycle over
+a normal base. The union here is not normal. We check the gluing
+on its intersections and identify the root induced by the
+ordered field directions in the critical charts.
+
+In \S\ref{sec:cycles} we return to the level $W=1$, now in
+families over $\Theta$. For example, away from $Z_H$ the points
+of the equation $(Rx^2)^{a+1}=1$ undergo a cyclic permutation
+of order $2a+2$ under ordinary Milnor rotation. A circuit of
+$R=0$ instead sends $x$ to $-x$. On the $k$-th Fourier line
+of the cyclic permutation it therefore acts by $(-1)^k$.
+This is the origin of the sign systems in \eqref{introclosed}.
+
+The invariant character requires more information than the
+permutations. The residue of the logarithmic two-form on the
+torus along $y=0$ is, up to sign, $d\log x$. On that divisor
+$d\log x=-\tfrac12 d\log R$. The residue vanishes on each
+individual fibre but has a nonzero period around $R=0$.
+The two residues together give, after the shift in
+Theorem~\ref{thm:restriction}, the complex
+\[
+           [\,\CC_\Theta\longrightarrow
+                       \CC_{Z_H}\oplus\CC_{Z_M}\,]
+\]
+in degrees zero and one. Its degree-one cohomology is supported
+on $Z_H\cap Z_M$ and cannot be split off on any neighbourhood
+of a crossing. This is an assertion about continuation near
+the crossing, invisible in a calculation at one stalk.
+
+Finally, for $a=b=2$ the two permutations have order six.
+The odd Fourier exponents give exactly the six directions on
+which the cube of ordinary rotation acts by $-1$. In our
+seven-dimensional charts this is the eigenvalue $+1$ for
+$\tau^3$. On the complement of $\Theta$ the only models needed
+are a smooth fivefold and a fourfold with a transverse cubic
+potential. Neither has this eigenvalue for $\tau^3$.
+Section~\ref{sec:global} applies the support criterion and
+computes the cohomology. For unequal lengths one of the odd
+characters also occurs on a ribbon open. That case shows where
+the argument for the compact summand stops.
+
+\input{ribbons}
+\input{fields}
+\input{jets}
+\input{charts}
+\input{component}
+\input{cycles}
+\input{cohomology}
+\input{references}
+\end{document}

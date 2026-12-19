@@ -103,6 +103,8 @@ The product formula uses two normal directions of equal degree. What could force
 
 **Virtual classes of double covers of a genus-two curve on quintic threefolds**. Four smooth quintics agree through second order along the same genus-two curve. Changing the cubic terms doubles the multiplicity at either of two exceptional covers independently. The finite-cover components have virtual degrees 2, 3, 3 and 4, and even the two degree-three cycles can differ in rational Chow. Preprint, 24 pages. [PDF](double_cover_cohomology/main.pdf) · [Source and calculations](double_cover_cohomology/) · [Paper page](https://bwuebben.github.io/papers/quintic-double-covers/) · [Zenodo](https://doi.org/10.5281/zenodo.25418542).
 
+**Behrend functions and vanishing cycles for one curve on four quintic threefolds**. The same rank-two bundle on a genus-two curve has Behrend weights 7, 9, 9 and 11 on four smooth quintics with a common second infinitesimal neighbourhood. A second bundle distinguishes the two middle cases. On one compact component a summand of the vanishing cycles has 768-dimensional hypercohomology. Preprint, 23 pages. [PDF](double_curve_vanishing_cycles/main.pdf) · [Source and calculations](double_curve_vanishing_cycles/) · [Paper page](https://bwuebben.github.io/papers/behrend-four-quintics/) · [Zenodo](https://doi.org/10.5281/zenodo.25419678).
+
 ## Reproduce the calculations
 
 The computations use Python 3, SymPy 1.14.0 and SageMath (verified with 10.9).

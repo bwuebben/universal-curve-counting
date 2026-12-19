@@ -1,0 +1,222 @@
+\section{Cohomology of the monodromy summands}\label{sec:global}
+
+For a bounded constructible complex $K$ on a space $Y$ write
+\[
+           P(Y,K;v)=\sum_d \dim_\CC\HH^d(Y,K)\,v^d .
+\]
+We compute first the summands which extend from $\Theta$ by closed
+direct image. We then compare their cohomology with the
+hypercohomology of the entire restriction.
+
+\subsection{The sign systems}
+
+Write $A_L=\Pic^4(C_L)$ and $P_L'=p_L^*\Pic^2(D)$.
+The pullback of the Jacobian is injective by
+$p_{L*}\mathcal O_{C_L}=\mathcal O_D\oplus L^{-1}$ and the
+projection formula. Thus $P_L'$ is a subtorus after choosing a
+pullback origin. Put $J_D(v)=(1+v)^4$.
+
+\begin{lemma}\label{lem:odd}
+For a nonzero Fourier exponent $k$ the polynomial of the
+corresponding summand of $\mathcal A$ on $\Theta$ is
+\begin{equation}\label{odd}
+ P(\Theta,Rj_{L*}\mathscr L_L^{\otimes k};v)=
+ \begin{cases}
+ J_D(v)(4v+4v^3)& k\ \text{odd},\\
+ J_D(v)(1+6v^2)& k\ \text{even}.
+ \end{cases}
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+By \eqref{spectral} we seek the anti-invariant or invariant part of
+the cohomology of $A_L\setminus P_L'$ under the spectral involution.
+That involution fixes $P_L'$ pointwise and preserves its complex
+normal orientation. Hence deletion does not change the anti-invariant
+part by the Gysin sequence. In degree one on $A_L$ the two
+eigenspaces have dimension four each by transfer from the double
+cover of $D$. Taking exterior powers gives the first polynomial.
+For the invariant part, the Gysin maps from $P_L'$ are injective
+in every degree by duality, since restriction to a subtorus is
+onto in degree one and its cohomology is generated there.
+Thus deletion removes $v^4J_D(v)$ from
+$J_D(v)(1+6v^2+v^4)$, giving the second polynomial.
+\end{proof}
+
+\subsection{Support on the compact component}
+
+Let $i_\Theta:\Theta\hookrightarrow\mathcal C$. Suppose $a=b$,
+so $m=n$. On $B\setminus\Theta$ the smooth chart of dimension five
+has $T=1$. On $T_L\setminus Z_L$ the Picard description in
+Lemma~\ref{lem:pic} gives a smooth fourfold with transverse ring
+$\CC[z]/z^a$. For $a=2$ a minimal chart has function $z^3$
+after an analytic coordinate change. Indeed one can lift the scheme
+coordinates to the smooth five-dimensional chart, where the
+gradient ideal is $(z^2)$. The function is constant along $z=0$,
+and integration in $z$ gives $z^3$ times a unit since the gradient
+generates $(z^2)$. For $a=1$ add one quadratic variable to the
+smooth four-dimensional chart. In either case $T$ on this open
+has eigenvalues among the $m$-th roots of unity.
+
+Consequently the generalized $-1$ part of $T^m$ is supported on
+$\Theta$. For precision a power of $T^{2m}-1$ kills the
+cohomology sheaves by Theorem~\ref{thm:restriction} and the
+preceding local descriptions. A further power kills the complex.
+Indeed an endomorphism zero on cohomology factors through the
+truncation below the top degree, and successive powers factor
+through successively lower truncations by naturality. Coprimality
+of $(T^m-1)^N$ and $(T^m+1)^N$ gives complementary projectors for
+large $N$, which split in the category of perverse sheaves.
+The closed-open triangle identifies the second summand with the
+closed direct image of its restriction. Thus
+\begin{equation}\label{closed}
+ \mathcal P_{T^m=-1}\simeq
+ i_{\Theta*}\big((j_{H!}\mathscr L_H)^{\oplus m}
+                \oplus(j_{M!}\mathscr L_M)^{\oplus m}\big)[4].
+\end{equation}
+Here the action of $T$ is semisimple on this summand by
+\eqref{decomposition}, since it is supported on the divisor.
+There are $m$ odd exponents of each type. By Lemma~\ref{lem:odd}
+the polynomial is
+\begin{equation}\label{sector}
+         8m\,v^{-4}(1+v)^4(v+v^3).
+\end{equation}
+At $a=b=2$ this is the $+1$ part of $\tau^3$ since $T=-\tau$.
+Its ranks in degrees $-3$ through $3$ are
+$24,96,168,192,168,96,24$. This proves
+Theorem~\ref{thm:sector}. The independence of the two signs in
+\S\ref{sec:signs} shows that there is no invariant vector on $U$,
+although each of the six summands contributes $128$ dimensions.
+
+For unequal lengths the four eigenvalues
+$\mathrm i,-\mathrm i,\exp(\pi\mathrm i/3),\exp(-\pi\mathrm i/3)$
+do not occur off $\Theta$. The same argument gives two copies
+of each sign extension, of total dimension $512$ after taking
+cohomology. The odd exponent three of the length-two ribbon has
+eigenvalue $-1$, which also occurs on the smooth Picard locus of
+the length-one ribbon. The support argument gives no conclusion
+for that character.
+
+\subsection{The fixed-determinant surface}
+
+To compute the invariant term of \eqref{decomposition}, fix
+$\Lambda\in\Pic^3(D)$, let $\Sigma=\Theta_{\det=\Lambda}$
+and put $E_L=\Sigma\cap Z_L$. After base change by
+$\eta\mapsto\Lambda\eta^2$ from $\Jac(D)$ the determinant family
+is $\Sigma\times\Jac(D)$ by tensoring. The group
+$\Gamma=\Jac(D)[2]$ acts by simultaneous tensoring on $\Sigma$
+and translation on the Jacobian. In particular $\Sigma$ is smooth
+and each $E_L$ consists of sixteen disjoint projective lines,
+simply transitively permuted by $\Gamma$.
+
+\begin{lemma}\label{lem:surface}
+The surface $\Sigma$ is a resolution of the quotient of an abelian
+surface by inversion. It is simply connected. As $\Gamma$-modules
+\[
+ H^2(\Sigma,\CC)\simeq\CC[\Gamma]\oplus\CC^6,\qquad
+ H^0(\Sigma,\CC)=H^4(\Sigma,\CC)=\CC,\qquad H^1=H^3=0 ,
+\]
+with trivial action on $\CC^6$. The two total classes
+$[E_H],[E_M]$ are independent.
+\end{lemma}
+
+\begin{proof}
+The spectral description of $\Sigma\setminus E_L$ is the quotient
+of the norm fibre $\mathrm{Nm}^{-1}(\Lambda L)$ in $A_L$ with
+the sixteen pullback points removed, since
+$\det p_{L*}\mathcal O_{C_L}=L^{-1}$. The norm has connected
+kernel. On integral first homology it is pushforward, and any
+based loop avoiding the branch locus can be multiplied if necessary
+by a based meridian of a branch point to have a closed lift without
+changing its homology class. Thus the lattice map is onto.
+The fibre is an abelian surface torsor. With a pullback origin
+the involution is inversion by the norm identity. The sixteen
+pullback points, given by $A^2=\Lambda L$, are its fixed points.
+
+The branched double of $\Sigma$ defined by $d_L$ is smooth by
+Proposition~\ref{prop:fields}. Its rational map to the abelian
+surface extends everywhere. It extends in codimension one by
+properness, and at remaining points one can lift to the universal
+cover on a punctured ball and use Hartogs' theorem. The sixteen
+ramification curves are rational and hence contracted. By
+surjectivity they map bijectively onto the sixteen missing
+points. The extension is equivariant by density, so descends to
+the stated resolution.
+
+For simple connectivity the universal cover of the open quotient
+is real four-space minus a half-lattice, simply connected by
+general position. The group consists of translations by the
+lattice and their products with inversion. Links of the missing
+points give, up to conjugacy, $z\mapsto-z+\lambda$ as $\lambda$
+runs through lattice classes modulo twice the lattice. These
+elements normally generate the group. Their loops contract on
+$\Sigma$, because by properness sufficiently small links lie in
+tubular neighbourhoods of the simply connected exceptional curves.
+Every loop can be moved off those curves.
+
+The first cohomology of the open quotient is zero, and the second
+is the six-dimensional exterior square from the abelian surface,
+since deletion of the points leaves these degrees unchanged upstairs.
+The group $\Gamma$ acts trivially on that exterior square since it
+lifts to translations. The Gysin sequence for the sixteen curves
+of $E_H$ now gives the stated decomposition, using semisimplicity
+over $\CC$. The remaining degrees follow by duality. The class
+$[E_M]$ restricts nontrivially off $E_H$. Indeed its pullback to
+the punctured abelian surface has closure a nonempty effective
+divisor, with positive intersection with an ample class. Removing
+the points does not change $H^2$. This proves independence.
+\end{proof}
+
+\subsection{The full restriction and changes of orientation}
+
+For the invariant character of $\Gamma$ the restriction
+$H^*(\Sigma)\to H^*(E_H)\oplus H^*(E_M)$ has rank one in
+degree zero and rank two in degree two. The latter follows from
+Lemma~\ref{lem:surface} by duality and averaging. In degree four
+the target is zero. For each nontrivial character the degree-zero
+source vanishes and in degree two the map from dimension one to
+two has rank one, since its dual already surjects from $E_H$.
+The cohomology of the homotopy fibre therefore has polynomial
+$v+5v^2+v^4$ in the trivial character and $2v+v^3$ in each
+nontrivial character. Translation on the Jacobian acts trivially,
+so descent with the Calabi--Yau orientation uses the first answer
+times $J_D(v)$.
+
+Every sign system on $\Theta$ is pulled back from the determinant
+base, by the homotopy sequence of the locally trivial fibration
+with simply connected fibre $\Sigma$. These systems extend to
+$C$ using $\det$ on $B$ and $A\mapsto A^2L$ on $T_L$. The maps
+agree on the intersections by \eqref{kernel}. Tensoring the root
+by the corresponding two-torsion line changes the orientation
+and twists the perverse sheaf by that sign. A nontrivial change
+on $\Theta$ violates the Calabi--Yau condition.
+
+A nontrivial determinant sign selects the corresponding character
+of $\Gamma$ after the squaring base change. For the terms with
+$T$-eigenvalue different from one use the punctured abelian surface of Lemma~\ref{lem:surface}.
+Translations act trivially on the cohomology before puncturing.
+The Gysin sequence adds the augmentation representation of the
+sixteen points in degree three, as their sum maps onto top
+cohomology. This representation is invariant under inversion,
+since the points are fixed and their complex normal orientations
+are preserved. It contains each nontrivial $\Gamma$-character once.
+Thus an odd Fourier exponent contributes zero for this twist, and
+a positive even exponent contributes $J_D(v)v^3$.
+
+Combining these calculations with Lemma~\ref{lem:odd} yields
+\begin{equation}\label{all}
+\begin{aligned}
+ P(\Theta,\mathcal A;v)
+   &= J_D(v)\big[v+5v^2+v^4+(m+n-2)(1+6v^2)\\
+   &\hspace{38mm} +(m+n)(4v+4v^3)\big],\\
+ P(\Theta,\mathcal A\otimes\epsilon;v)
+   &= J_D(v)\big[2v+(m+n-1)v^3\big]
+\end{aligned}
+\end{equation}
+for every nontrivial sign system $\epsilon$ on $\Theta$.
+At $a=b=2$ the respective totals are $1328$ and $112$. Both
+are computed after restriction to $\Theta$. Equation~\eqref{closed} computes a summand on the whole compact component.
+For the remaining characters one must determine the extension
+maps to the bundle and ribbon loci outside $\Theta$ to recover
+the cohomology of $\mathcal P$ on $\mathcal C$.
+

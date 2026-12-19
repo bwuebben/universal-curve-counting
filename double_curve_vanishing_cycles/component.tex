@@ -1,0 +1,132 @@
+\section{The compact component and its orientation}\label{sec:component}
+
+For each $L$ let $T_L$ be the projective bundle of lines in the
+middle term of \eqref{ext} over $\Pic^1(D)$. It is a projective
+plane bundle with hyperplane subbundle $Z_L$. Write $C$ for
+the set of points of $\mathcal M_X$ with fundamental cycle $2D$,
+with its reduced structure.
+
+\begin{proposition}\label{prop:compact}
+The set $C$ supports a connected open and closed component
+$\mathcal C$ of $\mathcal M_X$. Its reduction is the union
+\begin{equation}\label{component}
+            C=B\ \cup_{Z_H} T_H\ \cup_{Z_M}T_M ,
+               \qquad T_H\cap T_M=J\subset B .
+\end{equation}
+The scheme structure on $\mathcal C$ is the ambient moduli
+scheme structure.
+\end{proposition}
+
+\begin{proof}
+Let $I$ be the ideal of $D$ in $X$. For a sheaf $G$ with cycle
+$2D$, the subsheaf $I^2G$ is zero by generic length two and purity.
+If $IG=0$, the sheaf lies in $B$. Otherwise $A=\mathrm{Ann}_G(I)$
+has generic rank one on $D$ and is torsion-free, hence a line
+bundle. The quotient $A'$ embeds in $A\otimes N_{D/X}$ by the
+first action, so is also a line bundle. We have
+\[
+ \deg A\le1,\qquad \deg A+\deg A'=3,\qquad
+ \deg A'\le\deg A+1 .
+\]
+These follow respectively from stability, Euler characteristic and
+the splitting. Equality follows throughout, so $A'=AL$ for exactly
+one $L$ and the map uses that summand alone. As in
+Lemma~\ref{lem:pic} this is an invertible module on $Y_L$.
+Conversely these modules are stable. A subsheaf of half multiplicity
+lies in $A$ by the generic length and purity, while a proper
+subsheaf of full multiplicity has smaller Euler characteristic.
+
+A Poincar\'e bundle and the tautological extension give a family
+over $T_L$ after tensoring the subobject by $\mathcal O(1)$.
+Indeed the relative Hom vanishes, so the tautological relative
+extension class lifts to an extension. Off the hyperplane the
+annihilator construction recovers this family functorially on
+the reduced Picard locus, since the ribbon ideal times an invertible
+module equals its annihilator by that ideal. At the hyperplane
+the embedded germs are those of Lemma~\ref{lem:pic}.
+
+The reduced critical locus of \eqref{chart} consists of $B$
+and, when present, the branches $t=y=R=0$ and $t=x=S=0$.
+The extension families fill the latter branches by dimension
+and the embedding just proved. These are coordinate subspaces.
+Their union has the indicated reduced gluing, since functions
+agreeing on pairwise intersections extend by inclusion-exclusion
+using the coordinate projections. This also gives the algebraic
+identification by faithful flatness of analytification, or by
+properness and GAGA. Away from $\Theta$ the tangent sequence
+\eqref{tangent} makes $B$ open locally, since it already fills
+the tangent space. Away from $B$ use the Picard description over
+an isolated Hilbert point. Thus $C$ is open as well as closed,
+and connected by \eqref{component}. This proves the proposition.
+\end{proof}
+
+\subsection{The virtual canonical line}
+
+For a $d$-critical scheme the virtual canonical line on the
+reduction is identified on a chart with the square of the canonical
+line of its smooth ambient space \cite[Theorem~2.28]{Joyce}.
+An orientation is a square root with its squaring isomorphism.
+For the cycle morphism we use the Calabi--Yau orientation in
+\cite[Definitions~A.2 and~A.4]{MT}, which requires the root to
+come from the Stein factor of the morphism on the reduction.
+
+\begin{proposition}\label{prop:orientation}
+The virtual canonical line on $C$ is trivial. There is a unique
+Calabi--Yau orientation up to isomorphism on this component.
+On $\Theta$ it agrees with the square root $K_\Theta$ given by
+the ordered normal directions in \eqref{chart}.
+\end{proposition}
+
+\begin{proof}
+By \cite[Theorem~3.3 and (3.3)]{MT} the line is the determinant
+of the derived self-Hom of the universal sheaf pushed down from
+$X$. Write $\lambda(W)=\det R\pi_*W$ for families on $D$ and
+suppress fixed one-dimensional factors. On $B$ the regular
+embedding filtration gives
+\[
+ \lambda(\End E)\,\lambda(\End E\otimes H)^{-1}
+  \lambda(\End E\otimes M)^{-1}\lambda(\End E\otimes K_D).
+\]
+All four lines are isomorphic. Indeed tensoring by a point changes
+the determinant by a fixed factor since the determinant of the
+endomorphism bundle of a vector space is canonically trivial.
+Write each fixed twist as a difference of effective divisors.
+Moreover $K_B=\lambda(\End E)$ up to constants by the tangent
+description and simplicity, and
+$\mathcal O_B(\Theta)=\lambda(\End E\otimes H)^{-1}$ by the
+simple determinant equation and acyclicity of $H$. Thus
+\begin{equation}\label{adjunction}
+                     K_\Theta=K_B(\Theta)|_\Theta\simeq\mathcal O_\Theta .
+\end{equation}
+
+On $T_L$ use the tautological extension in both arguments of
+derived Hom. By additivity the determinant is the product of
+the four pairwise determinants of the graded terms. In each
+pair the common Poincar\'e factor cancels, leaving only fixed
+ratios $\mathcal O_D,L,L^{-1}$ on the curve. The powers of
+the tautological line from the base cancel because the
+alternating Euler characteristic of any such ratio tensored
+with $\mathcal O_D-H-M+K_D$ is zero by rank and degree.
+This proves triviality on each $T_L$. Each $Z_L$ is connected
+and projective, so rescale the trivialization on $T_L$ to agree
+with that on $B$ along $Z_L$. They now agree also on $J$.
+The gluing in \eqref{component} proves triviality on $C$.
+
+The reduced cycle morphism is constant on the connected projective
+$C$, so its Stein factor is a point. The trivial root gives the
+Calabi--Yau orientation and is unique since nonzero constants have
+square roots. Equivalently one can restrict the Chow base around
+$2D$ by removing the projective image of the other components,
+which misses $2D$.
+
+Finally consider the chart identifications along $\Theta$.
+The function-preserving lifts in Lemma~\ref{lem:coefficients}
+have linear factors $\alpha,\beta$ on the two labelled field
+quotients. On the quotient of the bundle tangent by $T\Theta$
+the factor is $(\alpha\beta)^{-1}$ by the cubic term. Thus the
+ordered normal determinant is one. The chart canonical lines
+restrict compatibly to $K_\Theta$ with their prescribed squares.
+By \eqref{adjunction} and compact connectedness this root agrees
+up to isomorphism with the restriction of the trivial root.
+\end{proof}
+

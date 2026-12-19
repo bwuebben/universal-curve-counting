@@ -1,0 +1,118 @@
+\section{The order of a normal deformation of a sheaf}\label{sec:jets}
+
+Fix $X=X_{ab}$ and $i:D\to X$. Write $\mathcal M_X$ for the
+moduli scheme of stable pure sheaves of dimension one and Hilbert
+polynomial $10k+1$ for the hyperplane polarization. We work after
+rigidifying scalar automorphisms. Semistability equals stability by
+coprimality, so the moduli scheme is projective. A universal family
+can be obtained by descent. The tautological sheaf on the stable
+stack and its determinant of cohomology have the same scalar
+weight one because $\chi=1$. Tensoring by the inverse determinant
+kills that weight. In particular Artin points classify flat
+deformations up to base lines, which are trivial over local Artin
+rings.
+
+Each $i_*E$ for $E\in B$ has the specified polynomial, is stable
+by the correspondence of subobjects, and has cycle $2D$. The
+inclusion of $B$ is a closed embedding, given on families by
+annihilation by the ideal of $D$. The tangent sequence is
+\begin{equation}\label{tangent}
+ 0\to H^1(\End E)\to\Ext_X^1(i_*E,i_*E)
+                       \longrightarrow V_H(E)\oplus V_M(E)\to0 .
+\end{equation}
+Indeed the local Ext sheaves for the regular embedding are
+$\End E\otimes\Lambda^j N_{D/X}$ and the curve has no second
+cohomology. The quotient map reads the first action of the
+ideal. For a first-order family that action takes values in the
+first-order submodule identified by flatness with the central
+sheaf. In particular it kills the square of the ideal.
+
+We use a moving target to produce a jet on the fixed $X$. A lift
+of this jet on $X$ could change both the support and the bundle.
+The bound below allows both changes.
+
+\begin{proposition}\label{prop:jet}
+Suppose $E\in U_H$ and put $N=2a$. There is a flat sheaf over
+$\CC[s]/s^{N+1}$ on $X$ with central fibre $i_*E$ and first
+normal action a generator $\phi$ of $V_H(E)$. No flat sheaf on
+$X$ over $\CC[s]/s^{N+2}$ agrees with it modulo $s^N$. The
+corresponding assertion holds on $U_M$ with $N=2b$.
+\end{proposition}
+
+\begin{proof}
+Normalize $\phi$ by $d_H(\phi)=1$. Take its spectral line on $C_H$
+and extend it to the smooth family of Proposition~\ref{prop:ribbons}.
+For an analytic extension, represent the line by a divisor and
+extend each point by a holomorphic section of the smooth family.
+Finite direct image gives a flat family on $\PP^4$ whose first
+ideal action is $\phi$ in the $H$ direction by $x=sw$.
+Writing $f$ for the fixed quintic equation, the moving equation is
+\[
+           f_s=f+s^N G+O(s^{N+1}),\qquad
+           \partial_H(G_H)\ne0 ,
+\]
+where we have included the nonzero leading scalar in $G$.
+All varying coefficients vanish on $D$. Thus multiplication by $f$
+has order at least $N+1$, with coefficient $-G_H\phi$ at that
+order. Reduction modulo $s^{N+1}$ is the desired jet on $X$.
+
+Compare the moving family modulo $s^{N+2}$ with a putative flat
+family on $X$ agreeing modulo $s^N$, both viewed on $\PP^4$. Write
+$I=I_{D/\PP^4}$. Locally lift their identification modulo $s^N$
+as modules over the parameter and a coordinate on $D$. This is
+possible since projection to such a coordinate makes each a finite
+module, free of rank two by flatness over the parameter and freeness
+on the central fibre. For a local function $g$ write
+$A_g,B_g$ for its actions in these frames and $\Delta_g=A_g-B_g$.
+We will apply this notation also to local representatives of $f$.
+
+We record why the comparison is intrinsic. All differences have
+order at least $N$. Suppose on an ideal the actions start at
+order $r$ and their differences at order $N+r-1$. The coefficient
+of this last order is unchanged under conjugation of one lift by
+$1+O(s^N)$, since the resulting change has order at least $N+r$.
+This argument also applies to parameter-linear identifications
+from different projections. For $g$ in the ideal and $h$ arbitrary,
+\[
+  [\Delta_g,A_h]=-[B_g,\Delta_h],
+    \qquad
+  \Delta_{gh}=\Delta_g A_h+B_g\Delta_h .
+\]
+The first equality gives $\mathcal O_D$-linearity of the leading
+operator. The second gives linearity in $g$ over $\mathcal O_D$.
+Thus these coefficients glue independently of frames.
+
+First use $r=1$ on $I$. The difference kills $I^2$ at order $N$,
+giving a section of $\End E\otimes V$. The difference on the
+quintic equation vanishes at this order, so this is a pair of
+fields $\alpha,\beta$ of types $H,M$. Comparing commutativity
+of the two normal actions at order $N+1$ gives $[\phi,\beta]=0$,
+since the $M$ action is zero at first order. The centralizer
+calculation in Proposition~\ref{prop:fields} forces $\beta=0$.
+
+Next put $I_Y=I_{Y_H/\PP^4}$. Its action starts at order two and
+the difference just found vanishes on it at order $N$. Apply the
+comparison with $r=2$. On products of two elements of $I$ the
+difference at order $N+1$ is a scalar multiple of
+$\phi\alpha+\alpha\phi$, scalar as an endomorphism by the
+trace-free two-by-two identity. Its trace-free part therefore
+descends through $I_Y/I^2=(V/H)^\vee$. We obtain a section
+of $\End_0 E\otimes(V/H)$ mapping to $\pm G_H\phi$ in
+$\End_0 E\otimes F$.
+
+The obstruction to such a lift, paired with $\phi$ under Serre
+duality, is
+\[
+              \pm\big\langle\partial_H(G_H),\tr(\phi^2)\big\rangle .
+\]
+This is nonzero by \eqref{pencil} and $\tr(\phi^2)=2r_H$, since
+the spaces in the pairing are dual lines. This contradiction
+proves the assertion. Interchanging $H,M$ proves the other case.
+\end{proof}
+
+The pencil here is auxiliary. Its first derivative changes the
+normal kernel. All four reference equations in
+Proposition~\ref{prop:ribbons} agree modulo $I^3$. The use of
+two different ideals in the proof retains the obstruction even
+when the last two coefficients of the sheaf deformation are free.
+

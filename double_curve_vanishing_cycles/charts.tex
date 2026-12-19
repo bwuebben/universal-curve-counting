@@ -1,0 +1,246 @@
+\section{The analytic critical charts}\label{sec:charts}
+
+Choose a volume form on $X$. We use the resulting $d$-critical
+structure on $\mathcal M_X$ from \cite[Theorem~3.3]{MT}.
+Thus locally the scheme is the critical locus of a function on a
+smooth space. In a given embedding the structure specifies the
+function modulo the square of the ideal of the critical scheme
+\cite[Theorem~2.1 and Definition~2.5]{Joyce}. We will use this
+compatibility to compare leading coefficients as the bundle varies.
+
+Put $m=a+1$, $n=b+1$, $p=2m$, $q=2n$.
+
+\begin{theorem}\label{thm:chart}
+At every point of $\Theta$ the given structure admits a minimal
+analytic critical chart in coordinates $c=(c_1,\ldots,c_4),t,x,y$
+with function
+\begin{equation}\label{chart}
+                W=txy+(Rx^2)^m+(Sy^2)^n .
+\end{equation}
+The bundle locus is $x=y=0$, with $\Theta$ given there by $t=0$.
+The directions $x,y$ modulo the bundle tangent correspond to
+$V_H,V_M$, respectively. If the centre lies on $Z_H$, then $R$ is one
+of the $c_i$ defining $Z_H$ on $\Theta$. Otherwise $R=1$.
+The same holds for $S,Z_M$, with distinct parameters at a crossing.
+\end{theorem}
+
+\subsection{The cubic term}
+
+Remove nondegenerate squares by the holomorphic splitting lemma.
+By \eqref{tangent} the resulting chart has dimension seven. Straighten
+the nested smooth germs $\Theta\subset B$ and subtract the constant
+critical value. Then $W\in(x,y)^2$. Its normal Hessian vanishes
+on $\Theta$ by the tangent dimension.
+
+The derivative of this Hessian in the transverse bundle coordinate
+$t$ is invertible. Otherwise a vector in its kernel would give a
+normal tangent to the critical scheme over the first-order bundle
+$t=\epsilon$, reducing to a nonzero vector. In fact all mixed
+Hessian entries involving a bundle direction vanish along $B$,
+so the kernel condition holds for the full Hessian over the dual
+numbers. Introduce a second dual variable $\eta$ for this tangent.
+The ideal of $D$ acts into $\eta$ times the family. Flatness
+identifies that submodule with the bundle family over $\epsilon$.
+The ideal squared acts by zero, so the normal field lifts to a
+field over $\epsilon$. This contradicts the simple determinant
+derivative of Proposition~\ref{prop:fields}, since the last scalar
+in either cohomology matrix is $\epsilon$ times a unit.
+
+On $U$ both field lines are isotropic for the Hessian derivative.
+Indeed the order-two jets of Proposition~\ref{prop:jet} satisfy the
+$t$ equation to order two. Isotropy extends to $\Theta$ by density.
+Divide the quadratic part by $t$ and factor the resulting nonsingular
+binary form holomorphically, ordering the two axes by their field
+lines on $\Theta$. This gives the quadratic part $txy$. On the
+$H$ jet, $x$ has order one and $y$ order at least two, so the
+$x$ equation to order two forces the pure $x^3$ coefficient at
+$t=0$ to be zero. The same applies to $y^3$. Again use density.
+Translating $t$ by a linear form in $x,y$ absorbs the mixed cubics.
+We now have
+\[
+       W=txy+G,\qquad G\in (x,y)^3\cap(t,x,y)^4 .
+\]
+
+\begin{lemma}\label{lem:separation}
+There is a convergent change of $t,x,y$ over the parameters $c$,
+preserving $B$ and the first field directions, after which
+\begin{equation}\label{separation}
+                  W=txy+P(c,x)+Q(c,y)
+\end{equation}
+with $P,Q$ of order at least four in the last variable.
+\end{lemma}
+
+\begin{proof}
+Use the Banach algebra of series with absolutely summable Taylor
+coefficients weighted by polydisk radii. Shrink the $c$ disk and
+rescale $(t,x,y)$ by a common small number, dividing $W$ by its cube.
+The norm of the perturbation tends to zero on radius two in these
+three variables. Solve on radius one for
+\[
+      W(c,t+A,x+B_1',y+B_2')-txy-P(c,x)-Q(c,y)=0 .
+\]
+The target is the closed monomial subspace
+$(x,y)^3\cap(t,x,y)^4$. Partition its monomials as follows.
+Give those divisible by $xy$ to $xyA$. Of the rest give those
+containing $t,x$ to $txB_2'$ and those containing $t,y$ to
+$tyB_1'$. The remaining monomials belong to $-P,-Q$.
+For each unknown use exactly the corresponding quotient monomial
+space. Thus $A$ has a normal factor and order at least two,
+and both $B_i'$ have normal degree at least two.
+
+Substitution maps into the specified subspace. It is analytic near
+zero in these Banach spaces, since the outer perturbation converges
+on radius two and the unknown pure series enter without composition.
+At the cubic and zero unknowns the derivative in the five unknowns
+is precisely the indicated direct sum of monomial multiplications
+with signs. Its inverse is bounded, by division on the assigned
+summands at radius one. The analytic implicit function theorem now
+applies. The resulting change has invertible differential. Undoing
+the rescaling proves the assertion.
+\end{proof}
+
+\subsection{The orders along the axes}
+
+At any starting point of $U_H$ apply Proposition~\ref{prop:jet}
+with $N=2a$. In \eqref{separation} its jet has $x$ of order one
+and satisfies the gradient equations modulo $s^{N+1}$. The
+equations $xy=0$ and $tx+Q_y=0$ give successively
+$y=O(s^N)$ and $t=O(s^N)$. Hence $P_x=O(s^{N+1})$.
+Inducting on the degree in $x$ eliminates every coefficient below
+$p=N+2$. At each step the lower coefficients already vanish on
+the whole open, so motion of $c$ contributes nothing to the first
+remaining term. If the coefficient of degree $p$ vanished at one
+starting point, keep $x(s),c(s)$ there and set $t=y=0$. All
+derivatives would vanish modulo $s^{N+2}$, including those in $c$
+since they have a factor $x^p$. This would give the forbidden lift
+agreeing modulo $s^N$. Applying the same argument to $M$ and using
+density gives
+\begin{equation}\label{leading}
+         P=x^p A_H(c,x),\qquad Q=y^q A_M(c,y),
+         \qquad A_L(c,0)\ne0\ \text{on } U_L .
+\end{equation}
+
+\begin{lemma}\label{lem:coefficients}
+With the field frames determined by the chart, there are nonzero
+constants $k_H,k_M$ on $\Theta$ such that
+\begin{equation}\label{constants}
+      A_H(c,0)=k_H d_H^m,\qquad A_M(c,0)=k_M d_M^n .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Near a point of $\Theta$ lift the identity of critical schemes
+between two minimal charts to an ambient isomorphism. Lifting
+coordinate functions suffices since the tangent spaces are the
+whole ambient spaces. The functions in the same embedding agree
+modulo the square of the critical ideal, by the $d$-critical
+structure. In fact one can arrange exact equality. Write their
+difference $h$ as a quadratic expression in the gradient of $W$.
+Along $W_\lambda=W+\lambda h$, $0\le\lambda\le1$, the gradient
+is obtained from that of $W$ by a matrix equal to the identity at
+the centre since the Hessian vanishes there. On a smaller common
+neighbourhood the matrices are invertible. Express $-h$ as
+$dW_\lambda(v_\lambda)$ with coefficients of $v_\lambda$ in the
+gradient ideal. The time-dependent flow identifies the functions
+and fixes the critical scheme. Its differential on $\Theta$ is
+the identity.
+
+On the axis $t=y=0$ the gradient is $O(x^{p-1})$. In the other
+chart $x'$ has order one with linear coefficient the change of
+field coordinate, since the identity preserves the labelled
+quotients in \eqref{tangent}. From $x'y'$ and
+$t'x'+Q'_{y'}=O(x^{p-1})$ one obtains $y',t'=O(x^{p-2})$.
+Consequently $t'x'y'$ and $Q'$ have order strictly greater than
+$p$. Comparing order $p$ proves that the first coefficient is
+a section of $V_H^{-p}$, even where it vanishes. Likewise the
+second is a section of $V_M^{-q}$.
+
+By \eqref{leading} the first divisor is supported on the single
+irreducible $Z_H$. The section $d_H^m$ of the same line has divisor
+$mZ_H$. Intersecting with a general complete intersection curve
+in the projective $\Theta$ gives equality of multiplicities, since
+$Z_H$ has positive degree there. The ratio is constant by
+compactness and connectedness. The second assertion follows in
+the same way.
+\end{proof}
+
+\subsection{The order along the family of line bundles on a ribbon}
+
+We must still control $A_L$ away from the zero section. A leading
+coefficient with a multiple zero could split into several simple
+zeros under variation of the field coordinate.
+
+\begin{lemma}\label{lem:pic}
+At a line bundle on $Y_L$ the ambient sheaf germ is smooth of
+relative dimension four over the Hilbert germ of $Y_L$. Near a
+bundle \eqref{kernel} in $Z_L$ there is a smooth four-dimensional
+family in the critical locus, meeting $B$ cleanly along $Z_L$,
+whose complement of $Z_L$ consists of line bundles on $Y_L$.
+\end{lemma}
+
+\begin{proof}
+A deformation of an invertible module on its support stays locally
+cyclic by Nakayama's lemma. The annihilator quotient is locally
+the module, so is flat and gives the deformed embedded support.
+The module is a line bundle there. Conversely every such pair
+defines a deformation. Lifting a line bundle has obstruction in
+$H^2(\mathcal O)$, which vanishes, and the dimension is
+$h^1(\mathcal O_{Y_L})=4$ since $h^0(\mathcal O_{Y_L})=1$.
+This gives the relative Picard description, including over the
+nonreduced Hilbert germ.
+
+In $X$ the extension sequence is
+\begin{equation}\label{ext}
+ 0\to H^1(L^{-1})\to\Ext^1_X(i_*AL,i_*A)
+       \longrightarrow H^0(L^{-1}(H\oplus M))\to0 .
+\end{equation}
+The last space is a line and the map records the action of the
+ideal. These groups form vector bundles as $A$ varies by base
+change. Take a local chart of the projective extension space near
+\eqref{kernel}. There are two parameters for $A$, one for the
+projective kernel in \eqref{ext} and a coordinate $\lambda$ in
+the quotient direction. At $\lambda\ne0$ the first ideal action
+from the quotient to the subobject is everywhere an isomorphism
+after untwisting by $L$, and the other normal direction acts by
+zero. The ideal squared kills the extension. A lift of a generator
+of the quotient and its nilpotent multiple give the two local
+generators over the reduced curve, so the module is invertible
+on $Y_L$. Stability holds near the original point by openness.
+At $\lambda=0$ the three parameters in the kernel family identify
+$Z_L$ by Proposition~\ref{prop:fields}. The derivative in $\lambda$
+is the nonzero nilpotent $L$-field modulo the bundle tangent.
+This proves the embedding and the clean intersection.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:chart}]
+Take $L=H$ at a point of $Z_H$. The coordinate $x$ on the
+extension family of Lemma~\ref{lem:pic} is $\lambda$ times a unit.
+For $x\ne0$ the critical equations in \eqref{separation} give
+$y=t=0$ scheme-theoretically. By closure the extension germ lies
+in that plane. In $(c,x)$ it is a smooth hypersurface
+$R_0(c,x)=0$ with $R_0(c,0)$ a simple equation of $Z_H$.
+The remaining critical equations at $x\ne0$ are those of $P$.
+By Proposition~\ref{prop:ribbons} and Lemma~\ref{lem:pic} their
+scheme has transverse length $a$ along this hypersurface.
+
+The function $P$ vanishes on the extension germ since it is
+critical there and vanishes where the germ meets $B$. At a
+general point of the hypersurface its order along it is $a+1$,
+since differentiation in a transverse parameter lowers the order
+by one in characteristic zero. The smooth equation $R_0$ is prime
+and does not divide $x$. Thus $A_H=R_0^m$ times a holomorphic
+factor. That factor is a unit at the centre by
+Lemma~\ref{lem:coefficients} and the simplicity of $R_0(c,0)$.
+Absorb its $m$-th root into $R_0$. Off $Z_H$ instead absorb a
+$p$-th root of $A_H$ into $x$.
+
+Do the same for $M$. At a crossing the two new equations are
+independent coordinates by transversality on $\Theta$. The changes
+are simultaneous, since each nonconstant equation uses only $c$
+and its own field coordinate. Adjust $t$ by the reciprocal of the
+product of the field multipliers. This gives \eqref{chart}. In particular the axis
+$y=t=0$ with the parameters fixed in $Z_H$ is critical, whereas
+away from $Z_H$ its intersection with the critical scheme is
+supported at $x=0$.
+\end{proof}
+

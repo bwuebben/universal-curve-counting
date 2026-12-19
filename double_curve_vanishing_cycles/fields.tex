@@ -1,0 +1,138 @@
+\section{The divisor of bundles with a twisted endomorphism}\label{sec:fields}
+
+Let $B=U_D(2,3)$ be the smooth projective fivefold of stable bundles
+of rank two and degree three, with determinant allowed to vary.
+Write $\End_0$ for trace-free endomorphisms. We call an element of
+\[
+                 V_L(E)=H^0(D,\End_0 E\otimes L)
+\]
+an $L$-field. The full endomorphism bundle gives the same space
+since $H^0(L)=0$. For $L=H,M$ the complexes
+$R\Gamma(D,\End_0 E\otimes L)$ have Euler characteristic zero. Their determinant sections cut out the same
+locus $\Theta$ by Serre duality and trace. More explicitly, one
+can twist by a sufficiently positive divisor and evaluate on that
+divisor to represent each complex locally by a square matrix. The
+two complexes are dual up to shift, so their determinant ideals
+agree. The construction is independent of tensoring a universal
+bundle by a line from the base.
+
+\begin{proposition}\label{prop:fields}
+The locus $\Theta$ is smooth and irreducible of dimension four.
+The $V_L$ on $\Theta$ are line bundles. The quadratic functions
+\begin{equation}\label{square}
+               \phi^2=d_L(\phi)\,r_L\,\mathrm{id}_E
+\end{equation}
+define sections of $V_L^{-2}$. Their zero divisors $Z_H,Z_M$
+are smooth, irreducible and transverse, and
+\[
+                Z_L\simeq \Pic^1(D)\times\PP H^1(L^{-1}).
+\]
+Over each fixed determinant $Z_H\cap Z_M$ consists of $96$ reduced
+points.
+\end{proposition}
+
+\begin{proof}
+A nonzero nilpotent field has saturated kernel $A$. Stability
+gives $\deg A\le1$, while $E/A\to AL$ gives $\deg A\ge1$.
+Equality forces the map to be an isomorphism. Thus the field has
+rank one everywhere and gives a nonsplit extension
+\begin{equation}\label{kernel}
+                  0\longrightarrow A\longrightarrow E
+                       \longrightarrow AL\longrightarrow0 .
+\end{equation}
+Conversely each nonsplit extension of this form is stable, since a
+subline of degree at least two would split the projection. It has
+the indicated nilpotent field.
+
+A second nilpotent kernel $A'$ of the same type would satisfy
+$(A'A^{-1})^2=\mathcal O_D$ by determinant. Its map to $AL$
+vanishes by \eqref{twotorsion}, forcing equality of the kernels.
+The nilpotent field is unique up to scale. In fact every field
+preserving $A$ has zero diagonal and is a multiple of this field.
+An independent field would have a nonzero lower left entry in
+$H^0(L^2)$ in a local splitting of \eqref{kernel}. Hence the
+polarization of the quadratic \eqref{square} with the nilpotent
+would be nonzero. On their projective pencil the nilpotent would
+be a simple zero and there would be a second distinct zero.
+This is impossible. Since any pencil contains a nilpotent over
+$\CC$, both field spaces have dimension at most one.
+
+Every nonzero field is nowhere zero as a matrix. In the nonnilpotent
+case a zero would give a double zero of $r_L$. The trace-free
+centralizer of a nonzero $H$-field $\phi$ is therefore the subline
+$H^{-1}$ of $\End_0 E$, by the centralizer of a nonscalar
+two-by-two matrix. No nonzero $M$-field $\psi$ can commute with
+$\phi$, since $H^0(MH^{-1})=0$. At a point of $\Theta$ eliminate
+the invertible block from the cohomology matrix. The derivative
+of the remaining scalar on $\xi\in H^1(\End E)$ is the obstruction
+to lifting $\phi$. Varying transition matrices gives $[\xi,\phi]$,
+whose pairing with $\psi$ is, up to sign, the Serre pairing of
+$\xi$ with $[\phi,\psi]$. It is a nonzero functional. This proves
+smoothness and the line bundle assertion. Extensions \eqref{kernel}
+give nonemptiness.
+
+At a nilpotent, give the algebra $\mathcal O_D\oplus L^{-1}$
+over the dual numbers the multiplication specified by
+$\epsilon r_L$ on the second summand squared. The original module
+is invertible over the central algebra, by the constant rank of the
+nilpotent. It lifts as a line bundle by the sequence of units and
+vanishing of $H^2$ on a curve. Finite pushforward gives a deformation
+with a lifted field squaring to $\epsilon r_L$. It lies on
+$\Theta$ scheme-theoretically, since a generator of the kernel
+lifts and forces the remaining scalar in the matrix to vanish.
+Thus the zero of $d_L$ is simple. The natural morphism from
+$\Pic^1(D)\times\PP H^1(L^{-1})$ is proper with singleton fibres
+by \eqref{kernel} and uniqueness of the kernel. It is finite
+birational in characteristic zero, hence an isomorphism by smoothness.
+
+At a common zero let $A,A'$ be the $H,M$ kernels. They are distinct
+by $A^2H=(A')^2M$, so $A'\to AH$ is nonzero. The line
+$AH(A')^{-1}$ is an effective theta characteristic. For a tangent
+to both divisors, remove determinant variation by a first-order
+tensor twist, using that the determinant derivative is multiplication
+by two. The two kernels are then fixed by their square relations.
+The section $A'\to AH$ is unique up to scale. Its lift requires
+the class of \eqref{kernel} to lie in the kernel of
+\[
+                  H^1(H^{-1})\longrightarrow H^1(A(A')^{-1}).
+\]
+This is a surjection from dimension two to one by dual multiplication
+by the section. Thus the projective class cannot move infinitesimally.
+Only the two determinant tangents remain, giving transversality.
+For fixed determinant there are sixteen choices of $A$ and six of
+$AH(A')^{-1}$, corresponding to the Weierstrass points. Each pair
+gives one extension by the same kernel calculation. The lift of $A'$
+is saturated by stability and the quotient is $A'M$. This proves
+the count. Irreducibility of $\Theta$ follows from the description
+of its dense open in \S\ref{sec:signs}.
+\end{proof}
+
+\subsection{The two double covers}\label{sec:signs}
+Put $U_L=\Theta\setminus Z_L$, $U=U_H\cap U_M$ and
+$J=Z_H\cap Z_M$. The two choices $d_L(\phi)=1$ form an
+\'etale double cover of $U_L$. By the spectral correspondence
+\cite[Proposition~3.6 and Remark~3.8]{BNR} this cover is
+\begin{equation}\label{spectral}
+    A_L^\circ=\Pic^4(C_L)\setminus p_L^*\Pic^2(D)
+                       \longrightarrow U_L .
+\end{equation}
+Indeed the field makes $E$ a torsion-free rank-one module on the
+smooth integral spectral curve $C_L$, hence a line bundle there.
+Equality of Euler characteristics gives degree four since $g(C_L)=4$.
+Conversely the direct image of a line of degree four is unstable
+exactly when the line is pulled back from degree two, by adjunction
+applied to a destabilizing subline and comparison of degrees. The
+inverse constructions work in families by the finite algebra
+description and fibrewise local freeness, up to base lines.
+Deck exchange sends the field to its negative. This proves
+\eqref{spectral} and irreducibility, since $Z_L$ has smaller
+dimension and $\Theta$ is smooth of pure dimension four.
+
+Denote the sign local system of \eqref{spectral} by $\mathscr L_L$.
+The square root of the section $d_L$ of $V_L^{-2}$ gives the finite
+completion, by inversion of the normalized field in the dual line.
+It branches simply along $Z_L$. Thus a meridian of $Z_H$ at a
+general point has signs $(-1,1)$ for $\mathscr L_H,\mathscr L_M$,
+and one of $Z_M$ has signs $(1,-1)$. In particular the joint image
+on $U$ has order four.
+
