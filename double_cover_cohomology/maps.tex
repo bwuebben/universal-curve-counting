@@ -1,0 +1,182 @@
+\section{Deformations of a branched double cover}\label{sec:maps}
+
+Let $D$ be a smooth curve of type $(2,3)$ on a smooth quadric
+$S\subset\PP^3\subset\PP^4$. Put $B_1=\mathcal O_D(1)$,
+$F=B_1^5$ and $V=N_{D/\PP^4}$. Adjunction gives genus two and
+$\deg B_1=5$. We use a smooth quintic $X$ containing $D$ for which
+\begin{equation}\label{eq:normal}
+ N=N_{D/X}=H\oplus M,\qquad
+ \deg H=\deg M=1,\quad HM=K_D,\quad H\not\simeq M .
+\end{equation}
+Assume $H,M$ are ineffective and their squares have simple zero
+divisors. Neither square is canonical, so each has just one
+section up to scale. Denote these sections by $r_H,r_M$.
+Section~\ref{sec:existence} constructs such quintics, including
+the prescribed higher contact.
+
+\begin{lemma}\label{lem:exceptional}
+Among connected unmarked stable maps of arithmetic genus four with
+image cycle $2D$, exactly two have $H^0(Y,f^*N)\ne0$, where
+$f:Y\to D$ is the induced cover, allowing contracted components.
+They are the smooth covers defined by $r_H,r_M$. At every other
+map all infinitesimal deformations in the fixed $X$ factor through $D$.
+\end{lemma}
+\begin{proof}
+On a component of degree one the normalization maps isomorphically
+to $D$ and has no normal section. Constants on contracted pieces
+are fixed by their values at the attachments. A degree-two component
+has normalization of genus at least three. In genus three the cover
+is \'etale, with nontrivial two-torsion trace summand $\eta$.
+A section of $H\eta$ or $M\eta$ would give a double divisor on
+squaring. This excludes that case too. In genus four the source is
+smooth, since any remaining contracted rational tree would have
+an unstable leaf. Its trace algebra is
+$\mathcal O_D\oplus L^{-1}$ with $\deg L=1$. A nonzero map
+$L\to H$ or $L\to M$ is an isomorphism, giving exactly the two
+covers stated.
+
+For the last assertion pass through small extensions of local
+Artin rings. If the previous map factors through $D$, the image of
+the ideal of $D$ in the new source lies in the extension kernel
+tensored with $\mathcal O_Y$, by flatness. This image kills
+squares and defines a section of $f^*N$ with coefficients in the
+kernel. Its vanishing proves the induction.
+\end{proof}
+
+\subsection{The three odd equations}
+Let $U$ be the smooth parameter germ of quintics through the given
+embedded curve, with coordinate $\lambda$ and ring $R$.
+Write $N_\lambda$ for the varying normal bundle. At $L=H$ let
+\[
+ \delta_H:H^0(FH^{-1})\longrightarrow H^1(MH^{-1})
+\]
+be the boundary for
+$0\to MH^{-1}\to (V/H)H^{-1}\to FH^{-1}\to0$.
+Assume that the change in the derivative of the quintic in $U$
+induces a surjection to the two off-diagonal normal obstructions
+$H^1(MH^{-1})\oplus H^1(HM^{-1})$. This is proved below.
+
+\begin{proposition}\label{prop:chart}
+At either exceptional map the family, before the stabilizer quotient,
+has analytic equations
+\begin{equation}\label{eq:odd}
+             st_1=st_2=s g(\lambda,s^2)=0 .
+\end{equation}
+The involution negates $s$ and fixes the other variables. The map
+factors through $D$ precisely on $s=0$, scheme-theoretically.
+The two differentials of $g(\lambda,0)$ at the two covers are
+independent. If $g(0,z)$ has finite order $n_i$ at zero, write
+$f_i(z)$ for the corresponding monic Weierstrass polynomial over
+$R$. The coarse local ring is
+\begin{equation}\label{eq:coarse}
+ R\{t_1,t_2,z\}/(zt_1,zt_2,zf_i(z)).
+\end{equation}
+On the central fibre, where the order at zero is $n_i$, its subalgebra
+of functions algebraic over $\CC$ is $\CC[z]/(z^{n_i+1})$.
+\end{proposition}
+
+\begin{proof}
+Work at the cover with $L=H$. Use a local chart for stable maps
+to $\PP^4$ with the deck involution. Such charts follow from
+the local quotient theorem \cite[Thm.~1.1]{AHR}, or analytically
+from the \'etale groupoid by retaining the arrow germs over the
+point. The stabilizer is exactly the deck group. For maps from a
+smooth source to a smooth variety $Z$ write $\mathcal N_f^Z$ for
+the cokernel of $T_Y\to f^*T_Z$, using also $f$ for the composite
+map. The sheaf map is injective since it is so generically.
+The deformation complex allowing the domain to move consequently
+has tangent and obstruction spaces $H^0,H^1$ of this cokernel.
+For $Z$ containing $D$ we have
+\[
+ 0\to\mathcal N_f^D\to\mathcal N_f^Z\to f^*N_{D/Z}\to0 .
+\]
+The two branch skyscrapers on the left are invariant, as follows
+in the local coordinate $w\mapsto w^2$. The normal sequence
+\begin{equation}\label{eq:normalP}
+ 0\to T\to V\to B_1\oplus B_1^2\to0,\qquad
+ T=\mathcal O_D(D)=K_D B_1^2
+\end{equation}
+on the quadric has line degrees $12,5,10$. They are all greater
+than two even after twisting by $H^{-1}$. Thus the ambient chart
+is smooth by the trace splitting. The quintic gives a section
+of the bundle with fibre $H^0(f^*F)$.
+
+The derivative in the map variables has invariant kernel of
+dimension two, from the branch points, and odd kernel of dimension
+one, from $H^0(NH^{-1})$. Its cokernel is odd and equals
+\[
+             H^1(NH^{-1})=H^1(\mathcal O_D)\oplus H^1(MH^{-1}).
+\]
+These assertions follow by comparing the two normal sequences
+for $X$ and $\PP^4$ and using the acyclicity of $N$.
+Linearize the involution in analytic coordinates by averaging and
+choose equivariant frames in the same way. Solve the invertible
+part of the equations by the implicit function theorem. The three
+remaining equations are odd and hence are $s h_j(\lambda,t,s^2)$
+with $t=(t_1,t_2)$ invariant. At $s=0$ all three vanish. The
+family of double covers through $D$ fills this fixed locus as
+a germ. Indeed the branch section of $L^2$ is unique up to scale
+near $H$, and the square map to degree two followed by the inverse
+Abel map is locally \'etale there. Thus the two Picard coordinates
+give the full invariant tangent space at fixed target, and the
+claim follows by the inverse function theorem over $U$.
+
+Divide the three equations by $s$ and set $s=0$. The resulting
+vector $\mathbf h=(h_j(\lambda,t,0))_{j=1}^3$ is the unsolved
+part of the linearization in the odd direction along the fixed
+locus. To compute the rank of its differential, observe that
+an infinitesimal variation of the fixed locus lies in the kernel
+of $d\mathbf h$ if and only if the odd kernel vector lifts.
+Indeed differentiating the matrix equation for that vector gives
+the derivative applied to the kernel modulo the image, which is
+unchanged by elimination. Over the dual numbers the simple branch
+skyscrapers are still flat, invariant and acyclic in positive
+degrees. Thus along the fixed family the odd linearization is
+\[
+ H^0(VL^{-1})\xrightarrow{\phi_\lambda}H^0(FL^{-1}),
+\]
+also over the dual numbers, where $\phi_\lambda$ is the normal
+derivative of the quintic. In fact $H^1(VL^{-1})=0$ by
+\eqref{eq:normalP}. Lift the inclusion of $H$ to a section of
+$VL^{-1}$ over a first-order variation of $L$. For fixed $\phi$
+the boundary of the error under $\phi$ is represented by
+differences of local corrections. Using local identifications
+of $L$ with $H$ these differences are the changes of transition
+functions times the original inclusion, up to sign.
+This gives an isomorphism onto the $H^1(\mathcal O_D)$ summand
+with zero transverse component. If $\psi:V\to F$ varies the derivative
+of the quintic and $h:H\hookrightarrow V$ denotes the inclusion,
+the transverse obstruction is $\delta_H(\psi h)$ up to sign,
+by lifting $\psi h$ locally through $V/H$. This accounts for all
+three obstruction directions. The corresponding calculation at
+$M$ gives the other transverse functional.
+
+Take two divided equations as new $t$ coordinates and eliminate
+them from the third modulo their ideal. This proves \eqref{eq:odd}.
+Taking the even subring, with $z=s^2$, gives \eqref{eq:coarse},
+because the invariant relations are obtained by multiplying the
+three odd generators by $s$ and taking invariant coefficients.
+On the central fibre the quotient by $(z)$ is a regular two-variable
+local ring and $z$ is nilpotent of order $n_i+1$. The only elements
+algebraic over $\CC$ in the regular quotient are constants. This
+proves the last statement.
+\end{proof}
+
+The map to the reduced fixed family $s=0$ is not being used to
+impose a closed cycle fibre. In particular, the relation
+$z^{n_i+1}=0$ comes from fixing the quintic alone.
+Over $R$ the functions integral over $R$ in \eqref{eq:coarse}
+form the algebra
+\begin{equation}\label{eq:finite}
+ T_i=R[z]/(zf_i(z)).
+\end{equation}
+Indeed reduction at $z=0$ takes an integral element to a function
+of the base alone, since on each connected parameter polydisk in
+$t$ it has finitely many possible values. The remaining terms are
+multiples of $z$ with coefficients in $R[z]/f_i$, by preparation.
+This proves the assertion including compatibility of this local
+algebra with specialization to the central complex point. Over a
+nonreduced base, additional integral elements can occur, for
+instance a nilpotent parameter times $t_1$. Continuing this algebra along a family
+is distinct from selecting exceptional maps anew at a point with
+no such normal sections.

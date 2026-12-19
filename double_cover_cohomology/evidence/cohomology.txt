@@ -1,0 +1,14 @@
+length 1: invariant Koszul weights 0..20 OK
+length 2: invariant Koszul weights 0..36 OK
+length 3: invariant Koszul weights 0..52 OK
+length 4: invariant Koszul weights 0..68 OK
+3-by-3 moving Jacobian and residue limits for degrees 1..3 OK
+F2^4 model of the 16 theta translates: (16,6,2) incidence OK
+Riemann-Roch for L, S_B, L*S_B: -12, 1, 1. Blowup Betti: [1, 4, 22, 4, 1]
+lengths | (dimension, codimension of common kernel of highest powers)
+        | local  global support twist
+(1, 1) (4, 2) (3, 1) (2, 0) (4, 0)
+(1, 2) (5, 2) (4, 1) (3, 0) (5, 0)
+(2, 1) (5, 2) (4, 1) (3, 0) (5, 0)
+(2, 2) (6, 2) (5, 1) (4, 0) (6, 0)
+Faithful fibre with ranks 2,2 and perfect split form OK

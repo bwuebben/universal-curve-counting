@@ -1,0 +1,313 @@
+\subsection{The residual zero-cycle}\label{subsec:residual}
+
+Write $\mathcal G=\mathcal Z_{\rm red}$ for the gerbe over $B$,
+$W$ for the smooth ambient open and $\mathcal F$ for the bundle
+of equations. We use rational Chow groups. We identify
+$\mathrm{CH}_0(\mathcal Z)_{\QQ}$ with $\mathrm{CH}_0(B)_{\QQ}$ by removing
+nilpotents and pushing forward from $\mathcal G$ to $B$. Denote
+this identification by $\epsilon$. In particular the class of a
+residual gerbe over a point of $B$ has weight $1/2$ under $\epsilon$
+\cite{Vistoli}. Put
+\[
+ \mathcal V=[\mathcal F|_{\mathcal G}]-[N_{\mathcal G/W}]
+       \quad\text{in } K^0(\mathcal G).
+\]
+This class has rank two. At the two exceptional maps the derivative
+on the normal bundle has a kernel, so one must retain the difference
+of bundles.
+
+\begin{lemma}\label{lem:residual}
+Let $p_1,p_2\in B$ be the points of the covers defined by $H,M$,
+respectively. If the two orders $n_i$ in
+Proposition~\ref{prop:chart} are finite, then
+\[
+ \epsilon[\mathcal Z]^{\rm vir}=
+ \epsilon\big(c_2(\mathcal V)\cap[\mathcal G]\big)
+            +n_1[p_1]+n_2[p_2].
+\]
+Here and below a cycle on the reduction is viewed on $\mathcal Z$
+by the closed immersion.
+\end{lemma}
+
+\begin{proof}
+The virtual class is the localized top Chern class of the section
+of $\mathcal F$, by the obstruction theory above and
+\cite[\S6, The Basic Example]{BF}. Thus it is the dimension-zero
+part of $c(\mathcal F)\cap s(\mathcal Z,W)$, where $s$ denotes
+the Segre class. We use the residual intersection formula
+\cite[Cor.~9.2.3]{Fulton} and give the calculation with support
+to keep track of the stack multiplicities.
+
+Blow up $W$ along $\mathcal G$ and divide the pulled-back section
+by the exceptional divisor $D_1$. Away from $p_1,p_2$ the original
+ideal is the ideal of $\mathcal G$, so the divided section has no
+zeros there. At an exceptional point put $n=n_i$. In the completed
+smooth chart, restoring the $44$ equations eliminated in
+Proposition~\ref{prop:chart}, the two ideals are
+\[
+ I_{\mathcal G}=(v_1,\ldots,v_{44},s),\qquad
+ I_{\mathcal Z}=(v_1,\ldots,v_{44},st_1,st_2,s^{2n+1}).
+\]
+Indeed one can use the independent equations as the $v_j$ and
+subtract their multiples from the other rows. The sole possible
+residual direction is the $s$-axis. In that chart the residual
+scheme $R$ on the atlas has ideal
+\[
+              (v_1/s,\ldots,v_{44}/s,t_1,t_2,s^{2n}).
+\]
+These generators form a regular sequence. Completion is faithfully
+flat, so the residual substack is regularly embedded of codimension
+$47$. Its chart has length $2n$ and the stabilizer of its point
+has order two.
+
+For clarity, blow up this residual substack once more, with
+exceptional divisor $D_2$. Write $D_1$ also for its total pullback.
+The inverse image ideal of $\mathcal Z$ is now invertible with
+divisor $D_1+D_2$. In the Segre formula the difference between
+the two divisor series is
+\[
+ \frac{D_1+D_2}{1+D_1+D_2}-\frac{D_1}{1+D_1}
+       =\frac{D_2}{(1+D_1+D_2)(1+D_1)} .
+\]
+The series stand for intersections supported on the inverse
+image of $\mathcal Z$, pushed down to $\mathcal Z$. The equality
+uses additivity of divisor cycles and commutativity of Cartier
+divisor intersections with support. On $D_2=\PP(N_{R/\operatorname{Bl}_{\mathcal G}W})$
+the class of $D_1$ comes from $R$. By the projective bundle formula
+the only surviving term on the right is the power $46$ of
+$c_1(\mathcal O_{D_2}(1))$ on $D_2$, which pushes to $[R]$.
+The $D_1$ series pushes to
+$c(N_{\mathcal G/W})^{-1}\cap[\mathcal G]$ by the same formula
+on the first blowup. These operations apply on Deligne--Mumford
+stacks with rational coefficients \cite{Vistoli}. Capping with
+$c(\mathcal F)$ and taking dimension zero gives the assertion,
+since each residual length has weight $1/2$.
+\end{proof}
+
+\subsection{Vanishing of the excess class in the Chow group}
+Choose a Weierstrass point $d$ and use $\mathcal O_D(d)$ as the
+origin of $J$. Let $\theta=[\Theta]$, $T=\pi^*\theta$, and
+write $\mathcal P$ for the Poincar\'e line on $D\times J$ of
+relative degree one, trivialized along $d$. Let $p:D\times J\to J$
+be the projection and set
+\[
+ \mathcal P_0=\mathcal P(-d),\qquad
+ \mathcal E=-[Rp_*(N\otimes\mathcal P^{-1})]\in K^0(J).
+\]
+On the gerbe the universal line defining the double cover is
+$\mathcal P\otimes\lambda$, with pullbacks understood. Restricting
+its square to $d$ gives
+\begin{equation}\label{eq:lambda}
+ \lambda^2=\beta^*\mathcal O(X_d),\qquad
+ l:=c_1(\lambda)=2T-E/2 ,
+\end{equation}
+where $X_d\subset D^{(2)}$ consists of divisors containing $d$.
+Indeed $X_d$ is the strict transform of $d+D$ through $K_D$ with
+multiplicity one. In the chosen origins this is the theta curve,
+and squaring is multiplication by two. Since $\Theta$ is symmetric,
+the theorem of the cube gives $[2]^*\theta=4\theta$ in the Chow
+ring. We use the same symbols for classes pulled back to $\mathcal G$.
+
+\begin{lemma}\label{lem:excess}
+One has $\mathcal V=\pi^*\mathcal E\otimes\lambda^{-1}$ in $K^0(\mathcal G)$
+and $c_2(\mathcal V)=0$ in $\mathrm{CH}^2(\mathcal G)_{\QQ}$.
+\end{lemma}
+\begin{proof}
+The tangent complex of maps to $D$ along $\mathcal G$ is the
+ordinary tangent bundle of the gerbe. Indeed, locally the relative
+cotangent complex of a double cover $y^2=r(x)$ has differential
+$2y$, injective even at a node, with cokernel of finite support.
+Its dual has cohomology only in degree one, supported at the
+ramification points, so the maps are unobstructed. Subtracting
+this tangent bundle from the virtual tangent of maps to $X$ gives
+the derived sections of the pulled-back normal bundle by the
+tangent sequence. The negative of this difference is $\mathcal V$.
+The invariant part vanishes by acyclicity of $N$. The trace
+splitting gives the stated odd part on the entire gerbe, including
+the two covers where the kernel jumps.
+
+On $D$, rank and determinant give $[N]=2[\mathcal O_D(d)]$ in
+$K^0(D)$, since $K_D=\mathcal O_D(2d)$. Hence
+$\mathcal E=-2[Rp_*\mathcal P_0^{-1}]$. We claim
+\begin{equation}\label{eq:chern}
+                 c_1(\mathcal E)=2\theta,\qquad c_2(\mathcal E)=2\theta^2 .
+\end{equation}
+Adding $d$ to $\mathcal P_0^{-1}$ leaves the determinant unchanged
+by normalization. The inverse determinant for the resulting
+degree-one family is $\mathcal O_J(\Theta)$, since its theta divisor
+is the inverse of the effective locus and inversion fixes $\Theta$.
+The determinant section vanishes simply there. Its derivative on the kernel
+is cup product with the tangent to $J$, nonzero in some direction
+by Serre duality and the nonzero product of the two complementary
+sections. This proves the first identity.
+
+For the second, relative duality gives
+$\mathcal E^\vee=2[Rp_*(\mathcal P_0(2d))]$. The filtration of the
+quotient when adding $2d$ has two trivial line quotients by
+normalization at $d$. The hyperelliptic
+involution on $D$ fixes $d$ and pulls $\mathcal P_0$ back to
+$\mathcal P_0^{-1}$ by normalization. Consequently
+\[
+                         \mathcal E^\vee+\mathcal E=4[\mathcal O_J] .
+\]
+The degree-two Chern character is unchanged by duality, hence
+vanishes in rational Chow. This proves \eqref{eq:chern}.
+
+The rank-two tensor formula now gives
+\[
+              c_2(\mathcal V)=2T^2-2Tl+l^2=2T^2+E^2/4 ,
+\]
+using $TE=0$. This expression is pulled back from $B$. On $J$,
+adjunction on $\Theta\simeq D$ gives $\theta^2=2[0]$ since
+$K_D\simeq\mathcal O_D(2d)$. The exceptional curves are disjoint and contract to
+the points of $J[2]$. Thus
+\[
+                \pi_*E^2=-[2]^*[0]=-8\theta^2 .
+\]
+Pushforward by a blowup at points is an isomorphism on zero-cycles
+modulo rational equivalence \cite[Thm.~6.7]{Fulton}. This proves
+the vanishing on $B$ and hence on the gerbe.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:virtual}]
+The construction of Proposition~\ref{prop:existence} gives two
+double roots. Varying the two cubic coefficients independently
+makes either root simple. In fact the two perturbations can be
+chosen in $\ell^3 H^0(\PP^4,\mathcal O(2))$. They preserve
+smoothness for small coefficients and leave the equation unchanged
+modulo $I_{D/\PP^4}^3$. If $P_X$ is the quintic equation, the
+second neighbourhood has ideal
+$(P_X)+I_{D/\PP^4}^3$, which is therefore the same in every case.
+The open and closed component and its two coarse lengths were
+identified in \eqref{eq:thick}. Lemmas~\ref{lem:residual}
+and~\ref{lem:excess} give the formula for the virtual class.
+
+The difference of the two degree-three classes pushes to
+$[H]-[M]$ on $J$. Its Albanese image is $HM^{-1}$, which survives
+tensoring with $\QQ$ if it is nontorsion. This condition holds
+for very general $H$ since $HM^{-1}=H^2 K_D^{-1}$. Conversely,
+if $HM^{-1}$ is torsion, then $H$ and $M$ are torsion for the
+chosen origin. Translation by a torsion point preserves $\theta$
+in rational Chow, since the polarization sends torsion to torsion
+in $\Pic^0(J)$. Hence it preserves $[0]=\theta^2/2$. It follows
+that $[H]=[M]$, and the blowup isomorphism gives $[p_1]=[p_2]$.
+\end{proof}
+
+\subsection{The class over the space of quintics}\label{subsec:moving}
+
+The vanishing also identifies the relative virtual class before
+specialization. The parameter space here includes deformations
+that change the normal bundle. Let $U$ be an open neighbourhood of
+the given equation in the vector space of quintic equations through
+$D$, restricted to smooth targets. Write $m=\dim U$. In the
+relative space of stable maps take an open neighbourhood
+$\mathcal Y$ of $\mathcal Z$ over the chosen equation. Let
+$\mathcal C$ be the reduced closure in $\mathcal Y$ of the complement
+of the finite covers of $D$.
+
+\begin{proposition}\label{prop:moving}
+After shrinking these neighbourhoods, $\mathcal C$ is smooth of
+dimension $m$ with zero-dimensional geometric fibres over $U$, and
+\[
+ [\mathcal Y/U]^{\rm vir}=[\mathcal C]
+                  \quad\text{in }\mathrm{CH}_m(\mathcal Y)_{\QQ}.
+\]
+Here the left side is the class for the relative obstruction theory
+over the smooth base $U$. Its refined pullback to the chosen fibre
+gives the virtual class in Theorem~\ref{thm:virtual}.
+\end{proposition}
+
+\begin{proof}
+Choose the open so that its central fibre is exactly $\mathcal Z$
+and the ambient presentation by the section holds. The family of
+finite covers is the closed substack $\mathcal G\times U$. We may
+retain this whole product when shrinking around the central
+component by properness of $\mathcal G$. Away from $p_1,p_2$ on
+the central gerbe the small-extension argument of
+Lemma~\ref{lem:exceptional} works over the varying targets, since
+$D$ remains fixed. At the other two points the completed chart
+of Proposition~\ref{prop:chart} has ideal
+\[
+ (s)\ \cap\ (t_1,t_2,g(\lambda,s^2)).
+\]
+Indeed $s$ is regular modulo the second ideal since
+$d_{\lambda}g(\lambda,0)$ is nonzero at the origin. The second
+ideal defines the moving locus, as is also seen by saturating
+by the ideal of the product. The ascending sequence of colon
+ideals stabilizes, and flatness of completion preserves each term. Thus $\mathcal C$ is smooth of dimension $m$ there,
+its central fibre has chart length $2n_i$, and its intersection
+with the product has dimension $m-1$. These conditions give the
+asserted smoothness and fibre dimension after shrinking, by
+openness. We can also shrink so that the intersection has
+dimension at most $m-1$. We may likewise discard the support of any difference
+between the relative space and the reduced union, since the
+completed local descriptions agree along the central fibre.
+
+Every component of $\mathcal C$ dominates $U$ by dimension and
+is generically \'etale in characteristic zero. Delete its
+non-\'etale locus and its intersection with $\mathcal G\times U$.
+The deleted set has dimension less than $m$, so restriction on
+$\mathrm{CH}_m$ is an isomorphism by localization. On the remaining
+open the moving part is \'etale with virtual dimension zero over
+$U$, hence contributes its fundamental class. On the smooth
+family of covers the contribution is the top Chern class of the
+obstruction bundle \cite[Prop.~7.3]{BF}. Its class in $K$-theory
+is the restriction of the pullback of $\mathcal V$. Indeed the
+normal bundles of $D$ in the family fit into a sequence on
+$D\times U$ with middle and last terms pulled back from $V$ and
+$F$ of Section~\ref{sec:maps}, since we use actual equations.
+The tangent comparison in Lemma~\ref{lem:excess} therefore holds
+over $U$ in $K$-theory. The top Chern class vanishes by that lemma.
+This proves the relative formula.
+
+The ambient two-term resolution restricts to the resolution for
+the fixed target. By \cite[Prop.~7.2]{BF}, refined pullback to the
+base point gives $[\mathcal Z]^{\rm vir}$. On each \'etale chart of
+$\mathcal C$ at the two points the $m$ base parameters form a
+system of parameters, hence a regular sequence. The pullback of
+$[\mathcal C]$ thus has the two ordinary lengths $2n_i$ before
+division by the order of the stabilizer. This recovers the
+zero-cycle formula directly from the moving maps.
+\end{proof}
+
+\subsection{Which neighbourhood detects the change?}
+The first change is visible in the third neighbourhood. In fact
+the map equations also give a bound for detecting any finite order.
+
+\begin{proposition}\label{prop:jets}
+Let $k\ge 1$. For an exceptional cover of finite order as in
+Proposition~\ref{prop:chart}, the $(2k+1)$-st neighbourhood of
+$D$ in $X$ determines whether $n_i\le k$ and, if so, determines
+$n_i$. In particular, with the identity on $D$ fixed, the third
+neighbourhood determines the two lengths among the examples of Theorem~\ref{thm:virtual}.
+\end{proposition}
+\begin{proof}
+Fix the cover and identify the special fibre of each deformation
+with it. Over any local Artin algebra with $\mathfrak m^{r+1}=0$,
+the ideal of $D$ maps into $\mathfrak m\mathcal O_Y$ on the
+deforming source. Thus the entire deformation functor on these
+algebras is determined by the $r$-th neighbourhood, cut out by
+$I_{D/X}^{r+1}$. It recovers
+the local ring of the \'etale chart modulo the $(r+1)$-st power
+of its maximal ideal, since the choice of lift of the closed point
+removes the finite stabilizer. For $r=2k+1$ this ring has the
+monomials in $t_1,t_2$ of degree at most $r$, together with
+$s,\ldots,s^{\min(r,2n_i)}$, as a vector space basis. The number
+of additional monomials is less than $r$ precisely when $n_i\le k$,
+in which case it equals $2n_i$.
+\end{proof}
+
+When $u_i=0$ and $b_i$ leaves zero, the root $-b_i$ in
+\eqref{eq:fold} moves away from the cover surface. Its two
+representatives $s=\pm\sqrt{-b_i}$ are interchanged freely and
+the three equations have invertible derivative there. They give
+one regular stable map of virtual degree one. Thus the loss of
+one unit from the component of finite covers is exactly accounted
+for by a separate point. In this comparison the component is
+selected anew in each fibre. The sum of its virtual degree and the
+contributions of the departing maps stays four in a sufficiently
+small analytic neighbourhood of the initial component. Indeed the
+two charts account for all the departures by Weierstrass preparation.
+The rest of the compact surface outside smaller charts is covered
+by finitely many neighbourhoods on which only the product family
+occurs.

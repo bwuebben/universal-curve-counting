@@ -1,0 +1,94 @@
+\section{Koszul cohomology of the component}\label{sec:coherent}
+
+We compute coherent cohomology after exact pushforward to the coarse
+space, locally given by invariants in characteristic zero
+\cite[Def.~3.1 and Thm.~3.2]{AOV}. Write $\mathcal H^j$ for the resulting
+cohomology sheaves. We claim
+\begin{equation}\label{eq:H}
+ \mathcal H^0=\mathcal A,\qquad
+ \mathcal H^{-2}=\mathcal L,\qquad
+ \mathcal H^j=0\quad(j\ne0,-2),
+\end{equation}
+where $\mathcal L$ is a line bundle on $B$.
+
+Away from the two covers the zero locus is smooth of dimension two.
+The normal obstruction bundle has fibres $H^1(Y,f^*N)$, with $f$
+the finite map to $D$ and $N=N_{D/X}$. This follows from the tangent
+comparison in Lemma~\ref{lem:excess}. The two-dimensional obstruction space is odd
+under the involution by $H^*(D,N)=0$. The Koszul homology along
+a smooth zero locus is the exterior algebra of the dual obstruction
+bundle, by eliminating a full-rank block. Taking invariants
+leaves only the zeroth and second exterior powers.
+
+At either exceptional cover the atlas complex reduces to the three
+equations $s h$ with $h=(t_1,t_2,s^{2n_i})$. Put $P=\CC\{t_1,t_2,s\}$
+and use $d_j$ for the differentials of the Koszul complex of $h$
+in exterior degree $j$. The actual maps are $s d_j$. The regular
+sequence $h$ and injectivity of multiplication by $s$ show that
+the homology in positive exterior degree $j$ is
+\[
+                 \im d_{j+1}/s\im d_{j+1}.
+\]
+All equation generators are odd. For $j=1$ the generators in the
+display are odd and the module is killed by $s$, so its invariants
+vanish. For $j=2$ the generator is even and the module is free
+of rank one over $P/(s)$. This proves \eqref{eq:H}, including
+local freeness at the exceptional points.
+
+\subsection{The determinant on the blowup}
+In the notation of Lemma~\ref{lem:excess}, we have
+\begin{equation}\label{eq:det}
+ \mathcal L\simeq\pi^*(\det\mathcal E)^{-1}\otimes\beta^*\mathcal O(X_d).
+\end{equation}
+Indeed, off the two exceptional maps the line is the inverse
+determinant of the obstruction bundle, so on the gerbe it is
+$\pi^*(\det\mathcal E)^{-1}\otimes\lambda^2$. This descends by
+\eqref{eq:lambda}. The isomorphism extends across the two
+points since both sides are lines on a smooth surface. The determinant
+calculation in Lemma~\ref{lem:excess} gives
+$\det\mathcal E\simeq\mathcal O_J(2\Theta)$. Since
+$[2]^*\mathcal O_J(\Theta)\simeq\mathcal O_J(4\Theta)$, we obtain
+\begin{equation}\label{eq:num}
+ \mathcal L\simeq\pi^*\mathcal O_J(2\Theta)\otimes\mathcal O_B(-E).
+\end{equation}
+
+We give the vanishing calculation because a contribution from
+$H^2(\mathcal L)$ would change the algebra in degree zero.
+By Serre duality that group vanishes, since $K_B-\mathcal L$
+has negative intersection with $\pi^*\Theta$. A section of
+$\mathcal L$ would give a divisor of numerical class $2\Theta$
+passing through the sixteen centres. Each translate of $\Theta$
+by a two-torsion point contains six centres, corresponding
+before translation to the six Weierstrass points. Its intersection
+with $2\Theta$ is four, since $\Theta^2=2$. Thus it must be a
+component. The sixteen translates are distinct since the
+polarization is principal. This is impossible. Consequently
+$H^0(\mathcal L)=0$ as well. Riemann--Roch gives
+$\chi(\mathcal L)=(8-32)/2=-12$, using
+$\chi(\mathcal O_B)=0$. Hence $h^1(\mathcal L)=12$.
+
+\begin{proof}[Proof of Theorem~\ref{thm:global}]
+The local-to-global spectral sequence of \eqref{eq:H} has no possible
+nonzero differential, since $B$ is a surface and the rows differ
+by two. The only contribution of the lower row is in total degree
+$-1$. The upper row gives \eqref{eq:constant} and the positive
+cohomology of $\mathcal O_B$, of dimensions two and one in degrees
+one and two by the blowup description. In degree zero the edge
+map is a ring isomorphism. The action on every other degree
+factors through constants, by \eqref{eq:thick} and the
+$\mathcal O_B$-module structure of $\mathcal L$. In particular
+the two highest powers act independently on degree zero,
+sending $1$ to the corresponding skyscraper sections. They act
+by zero in all other degrees.
+\end{proof}
+
+The algebra \eqref{eq:constant} is local. There is one global
+identity and no idempotent separating the two covers. Its socle
+has dimension two, so the action on the regular module cannot
+be self-adjoint for a perfect symmetric pairing. In fact such a
+pairing would identify the socle with the dual of the residue field.
+The same obstruction applies even on the ungraded sum of all
+cohomology groups. The two highest powers act by rank-one maps
+with the same kernel and distinct images. For self-adjoint
+maps of a nondegenerate form the common kernel would force
+equal images.

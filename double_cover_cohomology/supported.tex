@@ -1,0 +1,133 @@
+\section{Cohomology with support and the residue form}\label{sec:supported}
+
+There is a natural map from Koszul cohomology with support at an
+exceptional point to ordinary Koszul cohomology. The image retains
+less information than the local algebra \eqref{eq:finite}. We
+compute the map before passing to any numerical index.
+
+\begin{proposition}\label{prop:support}
+On the chart of Proposition~\ref{prop:chart} at the fixed target,
+let $\mathfrak m$ be the maximal ideal at the exceptional cover.
+After taking invariants, the map from derived local cohomology
+\[
+             H^0_{\mathfrak m}(\mathcal K)\longrightarrow
+             H^0(\mathcal K)
+\]
+has image $(z)/(z^{n_i+1})$. In the displayed coordinates with
+the Koszul volume frames, local duality induces the perfect form
+\begin{equation}\label{eq:suppform}
+        (z a,z b)\longmapsto [z^{n_i-1}](a b).
+\end{equation}
+Here $a,b$ are taken modulo $z^{n_i}$. The trace convention is on
+the atlas before division by the order of the stabilizer.
+\end{proposition}
+\begin{proof}
+We may compute the local cohomology after completion by flat
+base change, since each element of a local cohomology module
+is killed by a power of $\mathfrak m$.
+Write $n=n_i$ and order the variables as $t_1,t_2,s$. Absorb
+the unit in the last equation into its frame. Compare the two
+equation lists
+\[
+     E'=(t_1,t_2,s^{2n+1}),\qquad
+     E=(s t_1,s t_2,s^{2n+1})=\diag(s,s,1) E' .
+\]
+The Koszul map $K(E)\to K(E')$ induced by this diagonal matrix
+is the quotient on degree-zero cohomology. Its adjoint for the
+exterior pairings is a chain map $K(E')\to K(E)$, given on
+a basis wedge by the product of the diagonal entries on the
+complementary indices. In particular it is multiplication by
+$s^2$ in degree zero and the identity in top exterior degree.
+Both maps are equivariant. Indeed the first two equations of
+$E'$ are even, those of $E$ are odd, and both lists have odd
+determinant, matching the determinant of the coordinates.
+
+The first complex $K(E')$ is supported at the origin. Thus its map
+to $K(E)$ factors through derived sections supported there.
+The image after forgetting supports contains all the invariant
+classes $s^2,s^4,\ldots,s^{2n}$. Conversely every such image is
+killed by a power of $\mathfrak m$ and hence restricts to zero
+on the smooth plane of maps factoring through $D$. By \eqref{eq:coarse} these
+classes exhaust the invariant image.
+
+For the pairing, multiply a supported lift of $za$ by $zb$ and
+apply the trace in exterior degree three. This trace is the
+coefficient of $1/(t_1t_2s)$ in top local cohomology, after the
+choice of volume frames. More explicitly we use the totalization $K\otimes\check C$ with differential
+$d_K+(-1)^{\deg K}d_{\check C}$ and the usual Koszul contraction.
+The \v Cech complex on
+the three coordinates has cohomology on the free terms only
+in degree three. Thus degree zero with supports is computed in
+the top exterior term, with the indicated coefficient functional.
+The pairing between supported and ordinary cohomology is balanced
+over the ordinary ring. For two supported classes, multiplying with
+one support forgotten gives the same trace in either order by
+the product with supports. Hence the pairing descends to the image.
+For $K(E')$ the supported lift of $a$ is represented in the top
+term by $a/(t_1t_2s^{2n+1})$, with the order fixing the common sign.
+The adjoint map leaves this term unchanged. Pairing with $s^2 b$
+now takes $[s^{2n}](s^2ab)$, which is \eqref{eq:suppform}.
+The power basis gives a nonsingular antidiagonal matrix.
+\end{proof}
+
+Under excision the two local images give the maximal ideal of
+\eqref{eq:constant} in global degree zero. Each local class maps
+to the indicated section by the edge isomorphism of
+Theorem~\ref{thm:global}. Each highest power kills this ideal.
+In particular the image has dimension four in the double-root
+example even though the two finite subalgebras of the stalks have total dimension six.
+
+\subsection{Specialization from the moving curves}
+There is an independent way to see the factor in
+\eqref{eq:suppform}. In \eqref{eq:odd} take the last equation to
+be $s f(s^2)$, writing $f=f_i$ in a fixed equation frame. Assume first that \emph{all} roots are simple and nonzero.
+On a simple orbit over a nonzero root $z$ the Jacobian of all three
+equations in the above order is
+\[
+             s^2 (2s^2 f'(s^2))=2z^2 f'(z).
+\]
+The two representatives of the orbit give the same value for
+invariant functions. On the moving branch the sum of the residues of
+two functions $za,zb$ is consequently $\sum_{f(z)=0}a(z)b(z)/f'(z)$,
+which extends as $\rho_f(ab)$. Its specialization is
+\eqref{eq:suppform}. The comparison uses the atlas normalization
+on both sides. This proves directly that both transverse
+equations matter. Omitting them gives $2zf'(z)$ and changes the
+square class at the normal divisor. Over the fraction field of the moving branch
+the full residue is of the first type of Theorem~\ref{thm:class},
+whereas the single-equation residue is of the second type up to
+a nonzero constant. The change of equations dividing each of the
+first two rows by $s$ is singular on the double-cover locus.
+
+The image pairing depends on a trivialization of the determinant
+line, as is usual for Koszul duality. An invertible change of
+equation or coordinate frames multiplies the local functional
+by a unit. On the finite local algebra this does not
+change the isometry class, by a square root of that unit.
+The calculation is a local form on the supported image. It does
+not assert an identity of Witt-valued Euler classes of the full
+proper component.
+
+\subsection{Comparison with constructible cohomology}
+A different cohomological construction is available on the same
+derived zero locus $\mathfrak Z$. Take the $(-1)$-shifted cotangent
+stack with its canonical orientation and write $p$ for its
+classical projection. Kinjo's dimensional reduction theorem
+\cite[Thm.~4.14]{Kinjo} identifies the compactly supported
+direct image of its perverse sheaf of vanishing cycles with
+$\QQ_{\mathcal Z}$, since $\mathfrak Z$ is quasi-smooth of virtual
+dimension zero. Here one uses the algebraic open and closed part
+of the derived zero locus from Section~\ref{sec:global}.
+The underlying reduced stack is the finite gerbe over $B$.
+Thus the rational cohomology after this direct image has
+Poincar\'e polynomial
+\[
+                  1+4t+22t^2+4t^3+t^4 .
+\]
+Indeed the gerbe has rationally acyclic fibres in positive degrees
+and the blowup adds sixteen middle classes to those of an abelian
+surface. This construction sees one connected component. It has
+no specified multiplication action by the infinitesimal functions
+$x,y$. In particular this comparison does not convert the two
+skyscraper sections of \eqref{eq:thick} into two constant
+summands of a vanishing-cycle sheaf.

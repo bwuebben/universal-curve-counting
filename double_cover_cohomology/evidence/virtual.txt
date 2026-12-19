@@ -1,0 +1,9 @@
+Separated root: two representatives, Jacobian -2*b^3, one free orbit
+Excess: E**2/4 - E*T + 2*T**2 pushforward coefficient of [0] = 0
+n=1: atlas length 2, truncated chart dimensions [4, 8, 12, 17, 23]
+n=2: atlas length 4, truncated chart dimensions [4, 8, 13, 19, 25]
+Orders | virtual degree | twisted Euler | separated orbits from (2,2)
+(1, 1) | 2 | 4 | 2
+(1, 2) | 3 | 5 | 1
+(2, 1) | 3 | 5 | 1
+(2, 2) | 4 | 6 | 0

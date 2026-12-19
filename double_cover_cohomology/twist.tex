@@ -1,0 +1,81 @@
+\section{Twisting by a square root of the virtual canonical line}\label{sec:twist}
+
+Motivated by \cite[\S3.1.3]{NO}, we twist the unmarked map
+complex by a square root of $K_{\rm vir}=K_W\otimes\det\mathcal F$.
+A comparison with sheaves or membrane states remains open.
+Hats denote completion along the reduced gerbe in $W$. Completion
+is flat on charts and the Koszul cohomology sheaves are supported
+on the thickening $\mathcal Z$, so the cohomology spectral sequence
+leaves untwisted hypercohomology unchanged.
+
+\begin{theorem}\label{thm:twist}
+The line $\widehat K_{\rm vir}$ admits square roots. For every such
+root $S$, the graded $A_0$-module
+$\HH^*(\widehat{\mathcal K}\otimes S)$ is given, up to isomorphism, by
+\[
+ \begin{array}{c|ccc}
+ \text{degree}&-2&0&2\\ \hline
+ \text{module}&\CC&(x,y)\subset A_0&\CC .
+ \end{array}
+\]
+All other groups vanish. The two outer terms are residue fields.
+In particular both highest powers $x^{n_1},y^{n_2}$ act by zero
+on the whole module, even though its dimension is $n_1+n_2+2$.
+\end{theorem}
+
+\begin{proof}
+On the gerbe $K_{\rm vir}$ is the pullback of
+$K_B\otimes\mathcal L^{-1}$ by taking determinants in
+Lemma~\ref{lem:excess}. By \eqref{eq:num} this is the square of
+$\mathcal O_B(E)\otimes\pi^*\mathcal O_J(-\Theta)$.
+
+Every square root on the reduced gerbe descends. Otherwise its
+inertia character is odd, and dividing by $\lambda$ in
+\eqref{eq:lambda} gives a descending line. Its square would have
+odd degree on each exceptional curve, since
+$\beta^*\mathcal O(X_d)$ has degree one there. This is impossible.
+To lift a root with its squaring isomorphism to the formal
+completion, lift successively through the square-zero thickenings.
+Locally lift frames, then lift their transition functions with
+prescribed squares given by the transitions of $K_{\rm vir}$ in
+compatible frames. Each transition has a unique such lift since
+two is invertible. The cocycle and descent identities follow
+from uniqueness, also on an \'etale atlas. This constructs $S$.
+
+Write $S_B$ for the descended restriction to $B$. Since every two-torsion line on the blowup comes from $J$, we have
+$S_B\simeq\mathcal O_B(E)\otimes\pi^*P^{-1}$ with $P$ a line
+of class $\Theta$ on $J$. In particular
+$\mathcal L\otimes S_B=K_B\otimes S_B^{-1}\simeq\pi^*P$.
+The latter has just one section and no higher cohomology by
+the blowup formula, Kodaira vanishing and Riemann--Roch.
+By duality $S_B$ has just a single class in degree two.
+
+Locally on the formal charts one can choose an even generator of
+$S$ by averaging a lift of a frame on the reduction. Consequently
+the invariant cohomology sheaves are the same two rows as in
+\eqref{eq:H}, now twisted. The lower row is $\mathcal L\otimes S_B$.
+The upper row maps onto $S_B$ with kernel the two skyscraper
+ideals in \eqref{eq:thick} tensored by the local frames of $S$.
+Their sections form the $A_0$-module $(x,y)$ after choosing those
+frames. There are no other sections since $H^0(S_B)=0$.
+The spectral sequence again degenerates, with at most one term
+in each total degree, giving the asserted action.
+\end{proof}
+
+The twisted Euler characteristic exceeds the virtual degree by two.
+\[
+\begin{array}{ccc}
+\toprule
+(n_1,n_2)&\deg[\mathcal Z]^{\rm vir}&\chi(\widehat{\mathcal K}\otimes S)\\
+\midrule
+(1,1)&2&4\\
+(1,2)&3&5\\
+(2,2)&4&6\\
+\bottomrule
+\end{array}
+\]
+At two double roots the two point ideals supply four of the six
+dimensions. The other two come from the surface in opposite
+degrees. In the product of the finite local algebras the two extra
+vectors generate the two power chains. The modules thus differ
+even without the grading, also when one root becomes simple.

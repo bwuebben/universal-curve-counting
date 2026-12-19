@@ -1,0 +1,97 @@
+\section{The virtual class of the finite covers}\label{sec:global}
+
+Let $J=\Pic^1(D)$, let $\Theta\subset J$ be the effective locus and put
+\[
+ B=D^{(2)}\times_{\Pic^2 D}J,\qquad
+ \beta:B\longrightarrow D^{(2)},\qquad \pi:B\longrightarrow J .
+\]
+The map from $J$ is squaring. We work in the ambient moduli of maps
+to the fixed quintic, in a neighbourhood of the component of finite
+double covers of $D$. In particular we do not set the infinitesimal
+cycle coordinates equal to zero.
+
+\subsection{The surface and its thickening}
+A finite double cover has trace algebra $\mathcal O_D\oplus L^{-1}$,
+where $\deg L=1$ and the multiplication on the second summand is a
+nonzero section of $L^2$. Its branch divisor has degree two. This
+description also gives a nodal cover when the divisor is twice a
+point. Indeed, after removing a unit the local equation is
+$y^2=x^2$. The trace description works in families. Finiteness and
+flatness follow for finite maps from the torsion-freeness on the
+smooth target on each fibre and the fibrewise criterion for flatness.
+Conversely every such algebra gives a connected curve since
+$H^0(L^{-1})=0$. The two sheets of a reducible cover meet in a
+node. The stack of these covers is a $\mu_2$-gerbe over $B$, since
+the remaining choice is the square root of a base line. This is the
+degree-two case of the finite-cover construction in
+\cite[\S\S1.3.2, 4]{BP}.
+
+The surface $B$ is smooth and proper. More precisely, $\pi$ is the
+blowup of $J$ at the sixteen theta characteristics. To recall the
+argument, the Abel morphism $D^{(2)}\to\Pic^2 D$ is an isomorphism
+off $K_D$ by Riemann--Roch, and has the canonical pencil as its
+only exceptional curve. The exceptional curve is a smooth rational
+curve of self-intersection $-1$ by the factorization of birational
+morphisms between smooth surfaces. Pull back by the \'etale squaring
+map. Write $E$ for the sum of the exceptional curves. In particular
+$K_B=\mathcal O_B(E)$.
+
+The finite locus is open in maps to $D$ and closed by properness.
+At points other than the two specified covers the entire ambient
+germ maps through $D$ by Lemma~\ref{lem:exceptional}. At those two
+points the fixed-target germ has the same reduced space by
+Proposition~\ref{prop:chart}. Local nilpotence of the ideal of maps
+factoring through $D$ passes from completed local rings to the
+algebraic stalks by faithful flatness, and to neighbourhoods
+by coherence. The proper cover stack maps to a separated
+stack of stable maps, so its image is closed. Consequently the finite maps give an
+open and closed component of the underlying space of maps to the
+quintic. Denote the corresponding open substack with its ambient
+scheme structure by $\mathcal Z$. The structure sheaf $\mathcal A$ of its coarse thickening
+fits into an exact sequence of $\mathcal A$-modules on the
+underlying space of $B$
+\begin{equation}\label{eq:thick}
+ 0\longrightarrow \bigoplus_{i=1}^2 (z_i)/(z_i^{n_i+1})
+ \longrightarrow\mathcal A\longrightarrow\mathcal O_B
+ \longrightarrow0 ,
+\end{equation}
+where the first term denotes skyscraper sheaves. Constants lift.
+Since $B$ is connected and proper, this gives
+\begin{equation}\label{eq:constant}
+ H^0(\mathcal A)=
+ \CC[x,y]/(xy,x^{n_1+1},y^{n_2+1})=:A_0 .
+\end{equation}
+The two powers $x^{n_1}$ and $y^{n_2}$ have disjoint supports. In
+contrast, the constant terms at the two points must agree.
+
+\subsection{The obstruction complex}
+Let $\mathcal K$ be the Koszul complex of the quintic equation on
+the smooth ambient stack of maps to $\PP^4$, in degrees $-47$ to
+zero. We take the summand supported on $\mathcal Z$ throughout.
+Equivalently, restrict to an open neighbourhood deleting the other
+components of the zero locus. Restriction to a smaller such
+neighbourhood does not change hypercohomology, since all cohomology
+sheaves are supported on $\mathcal Z$. Products are the Koszul
+products.
+
+The ambient smoothness used here holds along the nodal covers too.
+The pullback of $\mathcal O(1)$ has vanishing $H^1$ by the trace
+splitting, since the two degrees on $D$ are five and four. Use the
+Euler sequence and the unobstructedness of the stack of prestable
+curves. The same argument for $\mathcal O(5)$ gives the bundle of
+equations of rank $50+1-4=47$, equal to the ambient dimension.
+The standard obstruction theory relative to prestable curves
+\cite{Behrend} is obtained by pulling
+back the tangent sequence of the hypersurface and taking derived
+sections. Including deformations of the prestable source gives
+the absolute tangent presentation by the tangent bundle of the
+smooth ambient stack mapping to the bundle of equations. The morphism to the cotangent complex is the usual one for
+the zero locus. Indeed, lifting a map across a square-zero extension
+in the ambient stack leaves as error the pullback of the quintic
+equation. Changing the lift changes the error by the derivative
+of that section. Equivalently, the universal evaluation pulls the
+conormal map of the quintic back to the differential of the section
+after adjunction on the universal curve.
+We compute the Koszul complex on this ambient open.
+Its ordinary restriction to the zero locus would have zero
+differential and would give different cohomology.

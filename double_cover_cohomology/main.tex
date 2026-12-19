@@ -1,0 +1,443 @@
+\pdfoutput=1
+\documentclass[11pt]{amsart}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage[margin=1.2in]{geometry}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\hypersetup{pdftitle={Virtual classes of double covers of a genus-two curve on quintic threefolds},
+pdfauthor={Bernd Johannes Wuebben},
+pdfsubject={Virtual zero-cycles of stable maps and coherent cohomology},
+pdfkeywords={Gromov-Witten invariant, quintic threefold, double cover, virtual class}}
+\setlength{\emergencystretch}{2em}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\CC}{\mathbb C}
+\newcommand{\PP}{\mathbb P}
+\newcommand{\QQ}{\mathbb Q}
+\newcommand{\HH}{\mathbb H}
+\DeclareMathOperator{\Pic}{Pic}
+\DeclareMathOperator{\Ext}{Ext}
+\DeclareMathOperator{\Hom}{Hom}
+\DeclareMathOperator{\End}{End}
+\DeclareMathOperator{\Tr}{Tr}
+\DeclareMathOperator{\im}{im}
+\DeclareMathOperator{\diag}{diag}
+\title[Virtual classes of double covers on quintics]{Virtual classes of double covers of a genus-two curve on quintic threefolds}
+\author{Bernd Johannes Wuebben}
+\subjclass[2020]{14N35 (primary), 14H30, 14J32, 13D02 (secondary)}
+\keywords{Gromov--Witten invariants, double covers, quintic threefolds,
+virtual fundamental classes, Koszul cohomology}
+\date{December 19, 2026. This version: December 19, 2026 (third draft)}
+\begin{document}
+\begin{abstract}
+We construct four smooth quintic threefolds in which a fixed
+smooth genus-two curve of degree five has the same second
+infinitesimal neighbourhood. In the stack of unmarked stable maps
+of arithmetic genus four, the finite double covers of this curve
+form the reduction of an open and closed component. The four
+virtual degrees are $2,3,3,4$. The excess class on the common
+surface of covers vanishes in rational Chow. Exactly two covers
+admit a first-order normal displacement. Under the identification
+by reduction and coarse pushforward, each virtual class is the
+sum of these two points weighted by the lengths of the nilradical
+of the coarse space. Varying the cubic terms along the curve
+prescribes these lengths independently in $\{1,2\}$. The two
+degree-three classes can be distinct. On a general quintic the
+corresponding class vanishes in rational Chow for every smooth
+connected genus-two curve of degree five. The curve's normal
+bundle has no nonzero sections after pullback by any degree-two
+stable map.
+
+Near each of the four components the quintic equation defines
+a Koszul complex on the stack of stable maps to $\PP^4$. In
+degree-zero hypercohomology the map forgetting support at the
+two exceptional covers has rank equal to the virtual degree.
+\end{abstract}
+\maketitle
+
+\section{Introduction}
+
+How much of the neighbourhood of a curve determines the
+Gromov--Witten contribution of its double covers? Let $D$ be a
+smooth curve in a Calabi--Yau threefold $X$. A first-order
+normal displacement of a cover $f:Y\to D$ gives a section of
+$f^*N_{D/X}$. If this space of sections vanishes throughout an
+open and closed component of maps to $D$, the maps remain in $D$
+under infinitesimal deformation. One can then compute their
+contribution on the space of maps to $D$ using the normal bundle.
+
+Consider the first genus in which a smooth double cover of a
+genus-two curve can be branched. Riemann--Hurwitz gives genus
+four and two branch points. Moving the branch points gives a
+surface of covers. In the local Gromov--Witten theory of the
+curve this surface contributes zero
+\cite[\S1.3.2, Thm.~1.13 and Table~3]{BP}.
+
+We construct embeddings for which precisely two covers in this
+family admit a first-order normal displacement. The excess
+class of the surface still vanishes, even in the Chow group
+with rational coefficients. The entire virtual degree comes
+from the two exceptional covers. Changing the embedding to
+third order allows us to double the multiplicity at either
+point while leaving the other unchanged.
+
+\subsection{The virtual zero-cycle}
+Fix a smooth curve $D$ of type $(2,3)$ on a smooth quadric in a
+hyperplane of $\PP^4$ over $\CC$. It has genus two and degree
+five. A finite double cover of arithmetic genus four is specified
+up to isomorphism by an effective divisor $A$ of degree two and a
+line bundle $L$ with $L^2\simeq\mathcal O_D(A)$. The trace algebra
+is $\mathcal O_D\oplus L^{-1}$. A divisor $A=2q$ gives a nodal
+source, possibly reducible. Including these covers gives the
+smooth projective surface
+\[
+ B=D^{(2)}\times_{\Pic^2(D)}J,\qquad J=\Pic^1(D),
+\]
+where the two maps are the Abel map and squaring. We identify
+the surfaces for different targets by the identity on $D$.
+The stack of covers is a $\mu_2$-gerbe over $B$. At every
+cover the stabilizer is generated by the deck involution.
+
+\begin{theorem}\label{thm:virtual}
+For a general $H\in J$ put $M=K_DH^{-1}$. Let $p_1,p_2$ be
+the unique points of $B$ over $H,M$, respectively, under the
+projection to $J$. For each $(n_1,n_2)\in\{1,2\}^2$ there is a smooth
+quintic $X$ through $D$ with $N_{D/X}\simeq H\oplus M$ for which
+the finite double covers form the reduction of an open and closed
+component $\mathcal Z$ of $\overline{\mathcal M}_{4,0}(X,10)$.
+The nilradical of its coarse space has just two nonzero stalks,
+of lengths $n_1,n_2$ at $p_1,p_2$. Writing $\epsilon$ for the
+identification by reduction and coarse pushforward, we have
+\[
+ \epsilon[\mathcal Z]^{\rm vir}=n_1[p_1]+n_2[p_2]
+ \quad\text{in }\mathrm{CH}_0(B)_{\QQ},\qquad
+ \deg[\mathcal Z]^{\rm vir}=n_1+n_2.
+\]
+The four quintics can be chosen so that the second infinitesimal
+neighbourhoods of $D$ in the respective threefolds coincide as
+closed subschemes of $\PP^4$. The two degree-three classes on
+$B$ are distinct if and only if $HM^{-1}$ is nontorsion.
+\end{theorem}
+
+The second neighbourhood in $X$ is cut out by $I_{D/X}^3$.
+Even the two examples of equal degree can be distinguished
+with this neighbourhood fixed. Their classes are
+\[
+               2[p_1]+[p_2]\qquad\text{and}\qquad [p_1]+2[p_2].
+\]
+Their difference projects to $[H]-[M]$ on $J$ and has Albanese
+image $HM^{-1}$. For very general $H$ the virtual class therefore
+records which cover has the larger multiplicity. In these examples
+the third neighbourhood, with the identity on $D$ fixed, already
+determines the ordered pair (Proposition~\ref{prop:jets}).
+
+\subsection{Deformation of the component}
+Why can the degree change in a smooth family of quintics?
+Start with the pair $(2,2)$. Near either exceptional cover the
+deck involution acts by $s\mapsto-s$ on
+a normal coordinate and fixes two coordinates $t_1,t_2$ along
+the surface. Put $z=s^2$. In the two-parameter family of
+Proposition~\ref{prop:existence} with fixed first normal derivative,
+the equations on a chart of the stack take the form
+\[
+              st_1=st_2=s z(z+b_i)=0 .
+\]
+The two parameters $b_1,b_2$ vary independently. At $b_i=0$
+the coarse space has the nilpotent functions $z,z^2$ supported
+at the exceptional cover. For $b_i\ne0$ only $z$ remains there.
+The other root $z=-b_i$ gives two points on the chart, exchanged
+by the involution. They represent one regular stable map whose
+image leaves $D$.
+
+Thus when a multiplicity drops from two to one, the departing map
+carries precisely one unit of virtual degree. The total degree
+in a small neighbourhood of the original component remains four.
+Theorem~\ref{thm:virtual} selects the component containing the
+finite covers anew in each target. It is also important to retain
+its ambient scheme structure. Imposing the scheme-theoretic fibre
+of the cycle map over $2D$ would kill the functions $z$ at both
+points (Section~\ref{sec:classification}).
+
+\subsection{A general quintic}
+We now allow the first normal derivative of the quintic to
+vary. A bundle on $D$ is called $2$-rigid if
+its pullback under every stable map of degree two to $D$ has no
+nonzero sections. Bryan and Pandharipande prove $2$-rigidity for
+a generic stable rank-two bundle of degree $2g-2$ on a curve of
+genus $g$ and ask for a realization as the normal bundle of a
+curve in a Calabi--Yau threefold \cite[Thm.~2.2 and p.~99]{BPrigidity}.
+Knutsen proves the existence of an isolated smooth curve of genus
+two and degree five on a general quintic \cite[Thm.~1.2(a)]{Knutsen}.
+By varying the curve and the quintic together we can impose
+$2$-rigidity on all such curves at once.
+
+\begin{theorem}\label{thm:rigid}
+On a general quintic threefold the Hilbert locus of smooth
+connected curves of genus two and degree five is nonempty, finite
+and reduced. Every such curve has stable, $2$-rigid normal bundle.
+The ordinary virtual class of its component of finite genus-four
+double covers vanishes in rational Chow.
+\end{theorem}
+
+To see how the exceptional covers disappear, allow the quintic
+to vary among all smooth quintics through $D$. In the local
+equations above the factor $z(z+b_i)$ becomes
+$z^2+b_i z-u_i$. The two constant terms can be varied
+independently. An infinitesimal displacement off $D$ near
+the $i$-th cover requires $u_i=0$. Away from the two covers
+the normal sections already vanish. Properness of the surface
+therefore excludes such displacements everywhere for a general
+quintic through $D$.
+
+The passage from genus four to arbitrary source genus uses a
+feature of genus two. For every line bundle $L$ of degree one
+on $D$, the square $L^2$ has a section. Thus $L^{-1}$ occurs as
+the trace-free summand of a finite genus-four double cover.
+The absence of normal sections for these covers rules out any
+subline of degree at least one in the normal bundle, proving
+stability. This also explains why only finitely many further
+tests are needed. On normalizing the source, stability treats
+all branched double covers, since the trace-free summand then
+has negative degree. The sixteen twists by two-torsion lines,
+including the trivial line, account for \'etale covers and
+components mapping with degree one. The incidence argument in
+Section~\ref{subsec:rigid} lets $D$ vary with the quintic.
+
+\subsection{Construction of the four quintics}
+In Theorem~\ref{thm:virtual} the splitting
+$N_{D/X}\simeq H\oplus M$ singles out the two exceptional
+covers. For a finite cover as above, the space of normal sections
+is
+\[
+ H^0(Y,f^*N_{D/X})=
+ H^0(D,N_{D/X})\oplus H^0(D,N_{D/X}\otimes L^{-1}).
+\]
+The first summand vanishes. The second is one-dimensional for
+$L=H$ or $L=M$ and zero otherwise. At either exceptional cover all
+three obstructions are odd under the involution. The equations
+therefore have a common factor $s$. After dividing by $s$, we
+can use the variation of $L$ in $J$ to eliminate two equations.
+The remaining equation is a function of $z$ and of the quintic
+parameters. Its order in $z$ at the given target is $n_i$.
+Section~\ref{sec:maps} derives this description before taking
+the quotient by the deck group.
+
+The difficulty is to prescribe the two orders using a single
+quintic equation. Let $\ell=0$ be the hyperplane containing $D$.
+The construction of the first normal derivative is related to
+\cite[\S9.1]{Isolation}. Once this derivative is chosen, adding
+$\ell^3P_2$ for a quadric $P_2$ changes the two coefficients of
+$z$ by linear functionals of $P_2$. In Section~\ref{sec:existence}
+we express each functional as a sum of residues on $D$. The two sums
+run over the same thirteen poles. At two of these poles we
+arrange that the ratios of the coefficients of evaluation are
+different. In choosing the inclusion of the two lines in
+$N_{D/\PP^4}$, we can make the corresponding denominators tend
+independently to zero
+while the other eleven stay nonzero. The leading term of the
+determinant on two quadrics separating the chosen points is then
+nonzero. This lets us kill both linear coefficients
+simultaneously. A further multiple of $\ell^5$ makes the two
+quadratic coefficients nonzero. Small independent cubic
+perturbations now give all four pairs of orders.
+
+\subsection{The surface term and the two residual terms}
+At an exceptional cover of order $n_i$ the equations in the
+fixed target reduce to
+\[
+                    st_1=st_2=s^{2n_i+1}=0 .
+\]
+The nilradical on the coarse space has length $n_i$. To see why
+this is also the virtual multiplicity one must account for the
+whole surface of zeros. Blowing up the reduced stack of covers
+in the smooth ambient stack of maps to $\PP^4$ and dividing out
+the exceptional divisor leaves a residual scheme of length
+$2n_i$ on the chart. The stabilizer has order two, so the
+residual term pushes forward to $n_i[p_i]$ on $B$.
+
+For the surface contribution we keep the normal deformation
+complex at the two points where its kernel jumps. Choose a
+Weierstrass point $d$ and take $\mathcal O_D(d)$ as origin for $J$.
+The projection $\pi:B\to J$ is the blowup at $J[2]$. Write
+$\theta$ for the theta divisor class and $E$ for the sum of
+the exceptional curves. Duality and the hyperelliptic
+involution express the second Chern class
+of the virtual obstruction bundle as the pullback to the stack of
+\[
+                   2\pi^*\theta^2+\tfrac14 E^2 .
+\]
+The cancellation takes place in the Chow group. Indeed,
+$\theta^2=2[0]$ by adjunction, while
+$\pi_*E^2=-[2]^*[0]=-8\theta^2$. Pushforward by $\pi$ is an
+isomorphism on zero-cycles modulo rational equivalence.
+This last step matters here, since the difference of the
+two degree-three classes is itself an example of what a numerical
+calculation can miss.
+
+There is a second description of the residual terms. Over the
+space of quintic equations through $D$, the relative virtual class
+near the component is the fundamental class of the closure of
+the maps leaving $D$ (Proposition~\ref{prop:moving}). Its
+specialization gives the two weighted points. This accounts
+for the regular maps in the deformation above.
+
+\subsection{Relation to local curve counting}
+For rational curves, Bryan, Katz and Leung relate multiple-cover
+contributions to multiplicities in the Hilbert scheme
+\cite{BKL}. In Theorem~\ref{thm:virtual} the embedded curve
+itself is an isolated reduced point of the Hilbert scheme,
+since $H^0(D,N_{D/X})=0$. The multiplicities occur on the
+surface of maps to this one curve. They measure how far a
+normal displacement of a cover extends in the threefold.
+
+There is a related question for sheaves on the total space of a
+rank-two bundle with canonical determinant. Davison and Koseki
+compute the degree-two Gopakumar--Vafa invariants for a general
+extension over a curve of genus two \cite[Thm.~1.2 and \S3]{DK}.
+Xing gives the degree-two formula for general extensions in
+arbitrary base genus at least two \cite[Thm.~1]{Xing}. In genus
+two, keeping the quotient line fixed and specializing the
+extension class to evaluation at a point changes the genus-five
+coefficient from zero to one \cite[Appendix~A]{Xing}. In our
+comparison the entire normal bundle stays fixed. We vary higher
+terms of the embedding in a compact threefold and compute the
+ordinary stable-map class of one component. The comparison with
+a sheaf-theoretic invariant of the compact threefold remains open.
+
+\subsection{Which functions contribute to the degree?}
+The equality of the virtual degree with the sum of two lengths
+suggests a cohomological question. Each exceptional point carries
+nilpotent functions, but the two points lie on one connected
+surface. Which of the functions in the two local rings give
+global classes, and which can be obtained from classes with
+support at the points?
+
+Let $\mathcal K$ be the Koszul complex of the quintic section on
+the smooth ambient stack of maps to $\PP^4$ near $\mathcal Z$,
+in nonpositive degrees. We take its part supported on $\mathcal Z$.
+The following calculation uses the same determinant of cohomology
+as the surface term in the virtual class.
+
+\begin{theorem}\label{thm:global}
+For the component in Theorem~\ref{thm:virtual} there is an
+isomorphism of algebras
+\[
+ \HH^0(\mathcal K)\simeq
+      \CC[x,y]/(xy,x^{n_1+1},y^{n_2+1}).
+\]
+The other nonzero hypercohomology groups have dimensions
+$12,2,1$ in degrees $-1,1,2$, respectively. The maximal ideal
+of the displayed algebra annihilates each of these groups.
+\end{theorem}
+
+Here $x,y$ are the invariant coordinates $z$ at the two covers,
+extended by zero. To see why global functions suffice to compute
+$\HH^0$, take invariants under the deck group. Only two cohomology
+sheaves of the Koszul complex remain. In degree zero we have the
+structure sheaf of the coarse space. In degree $-2$ we have a line
+bundle on $B$, the pullback of $\mathcal O_J(2\Theta)$ twisted
+by $-E$, where $\Theta$ is the theta divisor. A section would
+give a divisor in $|2\Theta|$ through the sixteen centres of the
+blowup. Each two-torsion translate of $\Theta$ passes through
+six of them and has intersection number four with $2\Theta$.
+This rules out such a divisor. Serre duality excludes cohomology
+in degree two, so the line contributes only the twelve classes
+in total degree $-1$ (Section~\ref{sec:coherent}).
+
+At each exceptional point consider the subalgebra of the coarse
+local ring consisting of elements algebraic over $\CC$. It is
+$\CC[z]/(z^{n_i+1})$. Passing from the product of these two
+algebras to global functions requires the two constants to agree.
+Passing to the image of degree-zero cohomology with support at
+the points requires both constants to vanish
+(Proposition~\ref{prop:support}). Thus for $n=n_1+n_2$ we have
+\[
+\begin{array}{lcc}
+\toprule
+ & \text{dimension} & (n_1,n_2)=(2,2)\\
+\midrule
+\text{Image from the two points} & n &4\\
+\text{Global degree-zero algebra}&n+1&5\\
+\text{Product of the two finite local algebras}&n+2&6\\
+\bottomrule
+\end{array}
+\]
+The first row recovers the virtual degree. Multiplication by
+$x^{n_1}$ and $y^{n_2}$ vanishes on this row. In the second
+row these two operators send the common unit to independent
+vectors. In the last row they act on the two idempotents
+$(1,0)$ and $(0,1)$ separately.
+
+\subsection{Pairings and the two extra classes}
+Can one identify the units of the two local algebras while
+retaining both operators and a perfect pairing? On the algebra
+of global functions the two operators have the same kernel and
+different images. They cannot both be self-adjoint for a perfect
+symmetric form. In fact every faithful self-adjoint representation
+of this algebra has dimension at least $n+2$
+(Proposition~\ref{prop:fibre}).
+
+Section~\ref{sec:classification} treats the corresponding question
+over the deformation base. Near each exceptional cover a finite
+branch of maps leaving $D$ meets the family of covers. We classify
+finite free modules over the base with a perfect symmetric form
+and a self-adjoint action of the algebra of functions on the
+family, assuming multiplicity one over the field of each moving
+branch (Theorem~\ref{thm:class}). A branch of degree $n_i$
+contributes either its own ring of functions or the algebra of
+rank $n_i+1$ obtained by adjoining the section with image cycle
+$2D$. Orthogonal summands supported on the section alone may
+also occur. At $u_1=u_2=0$ two squared norms have independent
+linear terms in the base parameters. This prevents the branches
+from sharing a single additional line.
+
+The smaller space of dimension $n$ in the table has a perfect
+residue pairing of its own. In Section~\ref{sec:supported} we
+derive it by local duality and again by specializing residues on
+the moving branches. The two transverse equations $st_1,st_2$
+contribute a factor of $s^2$ to the Jacobian. This factor accounts
+for the loss of one power of $z$ at each point. Related forms
+arise in the work of van Straten and Warmt on one-dimensional
+almost complete intersections \cite{vSW} and of Bachmann and
+Wickelgren on enriched residual intersections
+\cite[Thm.~1.3 and \S1.7]{BW}. Here the component of zeros has
+dimension two. We use the common factor of the three equations
+to calculate the image pairing directly.
+
+Finally, twist $\mathcal K$ on the formal neighbourhood of the
+reduced stack of covers by a square root of its virtual canonical
+line. For every such root the total cohomology has the same
+dimension $n+2$ as the product of the two finite local algebras
+(Theorem~\ref{thm:twist}). Its degree-zero part is the first
+row of the table. The two further classes come from the surface,
+one in degree $-2$ and one in degree $2$. Both highest powers
+annihilate the entire twisted cohomology. Thus in the example
+with two double roots the two six-dimensional spaces can be
+distinguished by multiplication even after forgetting the grading.
+
+One motivation for this comparison comes from the universal
+curve-counting product. For a doubled genus-two curve, the
+degree-two coefficients in the rational cycle algebra for circle
+weights $(1,1)$ and $(1,-1)$ on the two normal lines differ by
+twice the degree-one class of a genus-four curve \cite[\S8]{Product}.
+The two local idempotents and the two classes in opposite
+degrees account for the same difference in dimension. Identifying a physical state space and
+determining the signed exponent of the doubled curve in that
+product require further input.
+
+\input{maps}
+\input{quintics}
+\input{surface}
+\input{virtual}
+\input{rigidity}
+\input{cohomology}
+\input{pairings}
+\input{supported}
+\input{twist}
+\input{references}
+\end{document}

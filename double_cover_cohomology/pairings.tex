@@ -1,0 +1,210 @@
+\section{Symmetric forms over the deformation base}\label{sec:classification}
+
+The presence of both highest powers in \eqref{eq:constant} motivates
+a converse question. What extra dimension is required to keep both
+operators if the action is self-adjoint? We first identify the
+algebra that acts in the family. All rings in this section are
+over the smooth analytic base $U$ with local ring $R$.
+
+\subsection{The algebra of the family}
+At each cover take the factor whose roots specialize to zero.
+Its degree $n_i$ is one or two. In degree one use the simple
+coordinate of Proposition~\ref{prop:existence}. Write $S_i=R[z_i]/f_i$, where $f_i(0)=-u_i$. Thus
+$S_i$ is smooth, $z_i$ cuts out a smooth divisor and
+$S_i/(z_i)=R/(u_i)$. We call the component with ring $S_i$
+the $i$-th moving branch. The component with ring $R$ records the doubled curve.
+Set
+\begin{equation}\label{eq:A}
+ A=\{(c,h_1,h_2)\in R\oplus S_1\oplus S_2:
+                 h_i\bmod z_i=c\bmod u_i\}.
+\end{equation}
+The subscript on $h_i$ here labels a branch. As an $R$-module this
+is $R\oplus z_1 S_1\oplus z_2 S_2$, with the first copy diagonal.
+Let $e_i$ be $z_i$ on its own component and zero on the others.
+The special fibre is $A_0$ with $e_1,e_2$ specializing to $x,y$.
+
+This algebra is the algebra of germs of functions along the compact
+finite-cover component in the relative space of maps. Indeed on
+the family of maps factoring through $D$ such a function is pulled back from the base
+by properness and connectedness. Away from the two covers the
+small-extension argument works also over varying quintics through
+$D$. Near each exceptional point the ideal of maps factoring
+through $D$ in \eqref{eq:coarse} is
+$z_i S_i$. Its support in the central fibre is a single point,
+so any such germ extends by zero outside a neighbourhood of that
+point after shrinking the base. Equivalently, choose two small
+disjoint neighbourhoods and smaller ones with compact closure
+inside them. On the intervening closed regions of the central
+family and hence nearby there is no moving component. This proves
+the gluing assertion. Taking a separate copy of the constants in
+each germ gives $T_1\oplus T_2$ instead.
+
+One can detect the generators by cycle functions. Slice by a
+hyperplane transverse to $D$ at a point outside both branch
+divisors. Take the squared difference of the values of an affine
+linear form at the two nearby points of the cut, with multiplicity.
+It is holomorphic in the cycle, since it is the discriminant of
+the local monic quadratic factor of the projected Chow form.
+Choose the linear form to separate this cluster from the other
+points of the slice, so coprime factorization is holomorphic.
+The expression vanishes on every double cover of $D$. On the
+two possible moving branches the first normal displacements of
+the two points are $\pm s v_i$, where the $v_i$ are independent
+in the normal plane by the two tautological sections. The cut
+lifts these vectors to its tangent space. For linear part $l$
+the first coefficient in $z_i$ is $4l(v_i)^2$. Two general
+choices give an invertible matrix, so the two functions generate
+the same analytic algebra over $R$ as $e_1,e_2$, by the inverse
+function theorem applied to series lifting them. In particular
+imposing the scheme-theoretic cycle fibre kills the two
+generators. At the fixed target this leaves the reduced Hurwitz
+surface in the coarse space, since the cycle is constant there.
+
+\subsection{Classification}
+For monic $p$ of degree $d$ write
+$\rho_p(a)=[z^{d-1}](a\bmod p)$. A displayed pair $(R[z]/p,\rho_p)$
+means the algebra acting by multiplication with bilinear form
+$(a,b)\mapsto\rho_p(ab)$. Its Gram matrix in the power basis
+is invertible by its antidiagonal. Over the generic field when
+$p$ is separable the functional is $\Tr(a/p')$ by interpolation.
+
+\begin{theorem}\label{thm:class}
+Let $V_0$ be a finite free $R$-module with a perfect symmetric
+bilinear form and a unital self-adjoint action of $A$. Suppose
+that the fraction field of each moving branch occurs with multiplicity
+one in the generic fibre. Then $V_0$ is isometric as a paired $A$-module to an
+orthogonal sum consisting of one of
+\begin{equation}\label{eq:types}
+                 (S_i,\rho_{f_i}),\qquad
+                 (T_i,\rho_{z_i f_i})
+\end{equation}
+for each $i$, and some number of copies of $R$ with form
+$\langle1\rangle$ supported on the section. Here $A$ acts on
+$T_i$ by retaining the section and the $i$-th branch.
+The types and the number of additional copies are unique.
+
+The action on the special fibre is faithful precisely when both
+choices are $T_i$. If this action is faithful and no nonzero
+orthogonal direct summand is supported on the section alone,
+the rank is $n_1+n_2+2$ and the paired module is unique up to
+isometry.
+\end{theorem}
+
+\begin{proof}
+Put $K=\operatorname{Frac}R$ and $K_i=\operatorname{Frac}S_i$.
+Over $K$ the idempotents of $A_K$ are orthogonal projections.
+On the one-dimensional $K_i$-space the form is
+$\Tr_{K_i/K}(\lambda_i ab)$ for some $\lambda_i\ne0$, since
+multiplication is self-adjoint and the trace is nondegenerate.
+Changing generator multiplies $\lambda_i$ by a square.
+
+We normalize these generators before making any splitting over
+$R$. At every prime divisor of $S_i$ other than $z_i=0$ the
+lattice on the moving branch is self-dual locally. Indeed, away from $u_i=0$
+it is an entire direct factor, and its localizations over the
+normal ring $S_i$ at height one are free. At the generic point
+of $u_i=0$ one may first complete the base discrete valuation
+ring. In degree two the other root is a unit there and separates
+off, since $b_i$ is a unit. The trace dual of $S_i$ is
+$(1/f_i')S_i$ by the power pairing. It follows that
+$\lambda_i f_i'$ has even order at all the indicated primes.
+
+At the remaining divisor write $a$ for the root tending to zero
+in the completed ring. It has valuation one. In this factor let
+$P$ be the projection of the whole lattice, $L$ its intersection
+with the factor. Multiplication by $e_i$ and perfectness give
+\[
+                       aP\subset L=P^\vee\subset P .
+\]
+For the equality, a vector in that field pairs integrally with
+the whole lattice if and only if it pairs integrally with $P$.
+Thus the form on a generator of $P$ has valuation zero or $-1$.
+In the first case the projector onto the moving branch preserves the lattice,
+and in the second case it does not. Write $\epsilon_i=0,1$ in
+these two cases. Since $f_i'$ is a unit here, the regular factorial
+local ring $S_i$ and the existence of square roots of analytic
+units allow generators such that
+\begin{equation}\label{eq:scale}
+                \lambda_i=\frac{1}{z_i^{\epsilon_i}f_i'} .
+\end{equation}
+In a fixed frame the two choices differ by a sign on transporting
+a unit vector around a meridian of $z_i=0$ away from ramification.
+
+In these generators the projection to $K_i$ lies in $S_i$, as
+one sees at each height-one prime from the preceding valuation
+calculation and then by normality. By self-duality the intersection
+with $K_i$ contains $z_i^{\epsilon_i}S_i$. For $\epsilon_i=0$
+this proves the orthogonal splitting of the first type in
+\eqref{eq:types}. Remove all such factors.
+
+For the remaining indices it is essential to show that the
+projections are jointly surjective, including where the divisors
+meet. Let $w_i$ be supported on the $i$-th field alone with
+value $z_i^{n_i}$. These integral vectors are orthogonal and
+\begin{equation}\label{eq:norm}
+ (w_i,w_i)=\rho_{f_i}(z_i^{2n_i-1})=
+ \begin{cases}u_i+b_i^2&n_i=2,\\ u_i&n_i=1.\end{cases}
+\end{equation}
+If a constant combination belongs to $\mathfrak m V_0$ for the
+base maximal ideal $\mathfrak m$, its square belongs to
+$\mathfrak m^2$. The linear term is $\sum_i c_i^2u_i$, which
+forces every coefficient to vanish. Thus $(w_i,-)$ are independent
+on reduction. By \eqref{eq:scale} they read exactly the constant
+coefficients of the projected vectors modulo $\mathfrak m$.
+Multiplication by powers of $e_i$ then generates the positive
+powers separately, in the truncated polynomial factors.
+Nakayama's lemma proves joint surjectivity.
+
+Lift the tuple equal to one on the chosen moving branch and zero
+on the others to $v$. All $e_j$ for $j\ne i$ kill $v$, so there
+is a map $T_i\to V_0$ taking one to $v$. In the images of the
+power basis its Gram entries with $a+b>0$ are
+$\rho_{f_i}(z_i^{a+b-1})$. Only the entry $(0,0)$ can differ
+from the standard form. On reduction the antidiagonal is one
+and entries beyond it vanish. The map therefore identifies an
+orthogonal summand. Invariance under multiplication makes the
+pairing the standard pairing times a unit by perfectness. That
+unit has a square root in the local analytic algebra $T_i$,
+giving the required isometry. Repeat on the stable orthogonal
+complement. Any remaining module is supported on the section
+because it is so over $K$ and is torsion-free. Its form is
+diagonalizable with all entries one by lifting a vector of
+nonzero norm and taking square roots successively.
+The valuations fix the types and rank fixes the remaining number.
+
+The socle of $A_0$ is spanned by the two highest powers, and
+every nonzero ideal meets the socle. In the displayed decomposition
+the powers act independently precisely when both $T_i$ occur.
+In their sum the common annihilator of the $e_i$ is generated
+on each factor by $f_i$. Its Gram matrix is diagonal with
+entries $-u_i$, so it contains no nonzero perfect summand.
+This proves the last assertion.
+\end{proof}
+
+\begin{proposition}\label{prop:fibre}
+Even without an extension to the base, a faithful self-adjoint
+representation of $A_0$ on a complex space with a nondegenerate
+symmetric form has dimension at least $n_1+n_2+2$.
+\end{proposition}
+\begin{proof}
+Write $X_1,X_2$ for the operators and $W$ for the sum of the
+images of $X_i^{n_i}$. This is totally isotropic. Its dimension
+is at least two, since two self-adjoint maps with the same
+one-dimensional image have the same kernel and are proportional.
+In $W^\perp/W$ take the two chains $X_i^j v_i$ for $1\le j<n_i$,
+choosing $(v_i,X_i^{n_i}v_i)\ne0$ by polarization. They are
+orthogonal to one another and each has invertible antidiagonal
+Gram matrix, with zeros beyond the antidiagonal. Thus the dimension
+is at least $2\dim W+\sum_i(n_i-1)$, as claimed.
+\end{proof}
+
+Nonvanishing of both top powers alone is insufficient. In
+$\CC[x,y]/(xy,x^2-y^2)$ they are equal and nonzero, with a
+perfect pairing given by the coefficient of $x^2$. Even sharpness
+of the bound on a single fibre does not classify the action.
+When $n_1=n_2=1$, take a two-plane $U'$ and the split pairing on
+$U'\oplus (U')^\vee$. Let both operators vanish on $U'$ and map
+the dual into $U'$ by the identity matrix and $\diag(1,2)$ in
+dual bases. This action is faithful, but the ranks are two and
+two instead of one and one. Equation~\eqref{eq:norm} uses
+independent base directions to exclude such examples.

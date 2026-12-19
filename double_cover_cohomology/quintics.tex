@@ -1,0 +1,177 @@
+\section{Two simultaneous double roots on a smooth quintic}\label{sec:existence}
+
+We construct the two transverse parameters at once and then vary the
+order of the map equations without changing the normal bundle.
+Write $\ell,Q$ for equations of the hyperplane and the quadric.
+All changes of the quintic below contain the fixed $D$.
+
+\begin{proposition}\label{prop:existence}
+There is a smooth quintic satisfying \eqref{eq:normal} for which
+the two polynomials of Proposition~\ref{prop:chart} are
+\begin{equation}\label{eq:fold}
+                f_i(z)=z^2+b_i z-u_i,\qquad i=1,2 ,
+\end{equation}
+and $u_1,u_2,b_1,b_2$ are part of a coordinate system on $U$.
+On $u_1=u_2=0$ one may vary the two $b_i$ independently while
+fixing the first normal derivative of the quintic.
+\end{proposition}
+
+\subsection{Choosing the first normal derivative}
+Take $H$ general of degree one and put $M=K_DH^{-1}$.
+The ineffective and simple-divisor conditions hold on a nonempty
+open set by the finiteness of squaring and the Abel description
+of degree two. We seek a surjection $\phi:V\to F$ with kernel
+$H\oplus M$.
+
+Every such homomorphism is realized by a quintic. On $S$ take
+the equation of $D$ times a residual section of $\mathcal O_S(3,2)$.
+Restriction of the latter to $D$ is onto since
+$H^1(\mathcal O_S(1,-1))=0$, and realizes the specified map on
+$T$ of \eqref{eq:normalP}. Lift the product to projective space.
+Adjust the remaining two entries using $\ell$ times a quartic and
+$Q$ times a cubic. These restrictions are onto by subtracting
+$(2,3)$ on the quadric.
+
+Moreover, given $\phi$, let $\xi$ be its extension class in
+$\Ext^1(F,N)$. The map
+$\Hom(N,F)\to H^1(\End N)$ given by $v\mapsto\xi v$ is surjective
+since $H^1(N^\vee V)=0$ by \eqref{eq:normalP}. The obstruction
+to lifting $v$ to $\psi:V\to F$ is $v\xi\in H^1(\mathcal O_D)$,
+the trace of $\xi v$. Thus arbitrary off-diagonal entries with
+zero diagonal can be realized. They are precisely the two
+obstructions in Proposition~\ref{prop:chart}.
+
+To construct $\phi$, choose inclusions $h:H\to V$, $m:M\to V$
+by prescribing their projections $(h_1,h_2),(m_1,m_2)$ in
+\eqref{eq:normalP}. Choose the first entries with disjoint simple
+zeros avoiding the two square divisors, possible by generation in
+degree four. The determinant
+\[
+         a=h_1m_2-h_2m_1\in H^0(B_1^3 K_D^{-1})
+\]
+can be prescribed arbitrarily. The map of the two bundles of
+second entries onto this line has kernel $B_1$ and $H^1(B_1)=0$.
+Choose two points $p,q$ avoiding the specified zeros where the
+rational function
+\begin{equation}\label{eq:rat}
+                 (m_1/h_1)^4(r_M/r_H)^2
+\end{equation}
+has different values. It is nonconstant, for instance at a zero of
+$m_1$. Take $a$ with thirteen simple zeros including $p,q$ and
+avoiding the excluded points. This is possible since its degree
+is thirteen. Both projections lift by the vanishing of
+$H^1(TH^{-1})$ and $H^1(TM^{-1})$. At a zero $v$ of $a$ write
+\[
+                 c_v=m(v)-(m_1/h_1)(v)h(v)\in(TM^{-1})_v .
+\]
+These quantities can all be made nonzero by varying the lift of
+$m$. In fact $TM^{-1}$ has degree eleven and separates any three
+distinct points. When no $c_v$ vanishes the two inclusions give
+a subbundle. Wedge against them to define $\phi$, using
+$\det V=K_D F$. Its restriction to $T$ is $a$ up to sign.
+
+\subsection{The dependence on the cubic and quintic terms}
+We compute two Taylor coefficients directly on the space of maps.
+Consider a change of equation $\ell^j P_{5-j}$ for $j=3,5$,
+where the subscript denotes degree. At the cover belonging to $H$
+choose the odd kernel coordinate $s$ so that its first normal
+displacement is the tautological section $\sigma$ of $f^*H$
+in the direction $h$, with $\sigma^2=f^*r_H$. In the notation
+of \eqref{eq:odd} this change first affects the coefficient of
+$z^{(j-1)/2}$ in $g(0,z)$. Its change, in the one-dimensional
+transverse obstruction space, is
+\begin{equation}\label{eq:variation}
+      \delta_H\big(h_1^j P_{5-j}|_D\,r_H^{(j-1)/2}\big)
+\end{equation}
+up to a nonzero choice of frame. Here comparison of the quadratic
+coefficients for $j=5$ is made after the linear coefficient has
+been set to zero.
+
+We justify the comparison after both implicit eliminations. Fix
+the chart for maps to projective space and the invertible block
+at the given cover, using the same equation frame and complement
+of the linear image for every perturbation. This is possible
+because the first normal derivative is unchanged. The added
+section vanishes to order at least $j$ in the ideal of maps
+through $D$. Indeed $\ell$ gives a section vanishing there of
+the bundle of sections of the pullback of $\mathcal O(1)$,
+whose $H^1$ vanishes by the trace splitting. Take its $j$-fold
+product and multiply by the restriction of $P_{5-j}$. In a family with the indicated
+first derivative the pullback of $\ell$ is
+$s h_1\sigma+O(s^2)$. The value of the change to order $s^j$
+is therefore its leading power evaluated on this displacement.
+In solving the invertible block the two solutions agree through
+order $j-1$. Their first possible difference contributes the
+linear image of the corrected map variables and vanishes in the
+cokernel. This comparison holds along the fixed locus, since the
+added section vanishes to order at least $j$ there for every
+nearby cover. In the anti-invariant summand the coefficient of
+$\sigma^j$ is obtained by replacing $\sigma^{j-1}$ by
+$r_H^{(j-1)/2}$. Applying the normal boundary and projecting to
+$H^1(MH^{-1})$ gives \eqref{eq:variation}. More explicitly,
+after division by $s$ the remaining two Picard equations change
+first in order $z^{(j-1)/2}$. The correction of the Picard
+variables at this order maps into $H^1(\mathcal O_D)$, so it
+has zero transverse projection. One can take that projection
+as the last row before the second elimination. The argument also
+shows that the leading change is linear in the perturbing
+polynomial, even for a finite change of its coefficients.
+
+Pair \eqref{eq:variation} with $r_H$ by Serre duality. Up to a
+common sign the scalar is
+\begin{equation}\label{eq:sum}
+        \sum_{a(v)=0}
+        \frac{h_1(v)^j P_{5-j}(v)\,r_H(v)^{(j+1)/2}}
+             {da(v)c_v}.
+\end{equation}
+Indeed lift the argument of $\delta_H$ meromorphically in the
+$TH^{-1}$ direction by dividing by $a$. At each simple pole the
+principal part belongs to the kernel $MH^{-1}$. In $V/H$ the
+inclusion of $M$ there is represented by $c_v$, which gives
+the second denominator. Applying the residue description of
+Serre duality proves the formula.
+
+For $j=3$ interchange $H,M$ and $h,m$. The corresponding
+$c_v$ changes to $-(h_1/m_1)(v)c_v$. Up to a common factor, the
+ratios of coefficients of the evaluations of $P_2$ in the two
+functionals are the values of \eqref{eq:rat}. Let $c_p,c_q$
+approach zero independently, keeping the other eleven entries
+nonzero at the limit. This is possible by the separation just
+proved. Choose two quadrics whose evaluations at $p,q$ are
+independent. The determinant of the two functionals on these
+quadrics has a nonzero coefficient of $1/(c_p c_q)$. Thus it
+is nonzero for general lifts. For $j=5$ take $P_0=1$.
+For each direction separately the sum has a nonzero simple pole
+as one $c_v$ approaches zero and the others remain nonzero.
+Both nonvanishings and the preceding independence hold
+simultaneously on a nonempty open of the irreducible space of
+lifts.
+
+\begin{proof}[Proof of Proposition~\ref{prop:existence}]
+For these lifts a general quintic inducing $\phi$ is smooth.
+Along $D$ this follows from surjectivity of $\phi$. Away from $S$ multiples of $\ell^2,Q^2$ in degree five
+have no base point, so Bertini applies. On $S$ the residual curve
+is fixed since $H^0(\mathcal O_S(1,-1))=0$. At any point on
+it outside $D$ there is a cubic $C_3$ through $D$ nonvanishing
+there, by generation of $\mathcal O_S(1,0)$. The perturbations
+$\ell C_3 L_1$ and $Q C_3$, with $L_1$ a suitable linear form,
+vary both transverse derivatives independently. The singularity
+condition thus has codimension at least two at each point of
+a fixed curve, so a general lift avoids it.
+
+Use the cubic perturbations to make both linear coefficients
+of $g(0,z)$ vanish. An additional multiple of $\ell^4$ by a
+general linear form ensures smoothness outside the hyperplane
+and does not affect these coefficients. The value and first
+derivative on the hyperplane are unchanged. Now add $\mu\ell^5$.
+By \eqref{eq:sum} both quadratic coefficients are nonzero for
+general $\mu$, with smoothness preserved. Preparation gives
+\eqref{eq:fold}. The two constant terms vary independently by the
+off-diagonal calculation. For changes by $\ell^3P_2$ the constant
+terms remain zero and the derivatives of the two linear coefficients
+are independent, since preparation rescales each of these
+derivatives by a unit at a double root. This gives the four
+coordinates. At $u_i=0$, $b_i\ne0$, the root $-b_i$ separates
+and the simple factor at zero can be written $z-u_i'$,
+where $u_i'$ differs from $u_i$ by a unit.
+\end{proof}
