@@ -1,0 +1,10 @@
+s, c, xy1 coefficient mod 1000000007 : 4 9 629176120
+rank 1 charges 0 through 5 tuples 19 bound per variable 3
+rank 2 charges 0 through 4 tuples 38 bound per variable 2
+rank 3 charges 0 through 3 tuples 35 bound per variable 2
+rank 4 charges 0 through 3 tuples 59 bound per variable 1
+s, c, xy1 coefficient mod 1000000007 : 25 49 384861681
+rank 1 charges 0 through 5 tuples 19 bound per variable 3
+rank 2 charges 0 through 4 tuples 38 bound per variable 2
+rank 3 charges 0 through 3 tuples 35 bound per variable 2
+rank 4 charges 0 through 3 tuples 59 bound per variable 1

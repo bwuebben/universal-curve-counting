@@ -1,7 +1,7 @@
 # Universal curve counting
 
 Preprints by [Bernd Johannes Wuebben](https://orcid.org/0009-0002-4588-3284),
-with LaTeX sources and reproducible exact calculations.
+with LaTeX sources and reproducible calculations.
 
 1. **Universal curve counting under conifold transitions** — [PDF](paper/main.pdf),
    [source](paper/main.tex), [abstract and citation](https://bwuebben.github.io/papers/universal-conifold-counting/).
@@ -67,6 +67,10 @@ The [shared supplement](supplementary_calculations/README.md) contains the calcu
 
 **Circle exchange for stable pairs on balanced local curves**. In every positive genus and curve degree, the two modified stable-pair indices agree in integral algebraic K-theory over the Picard variety, with unrestricted volume character. On a formal disk the symmetry holds for each Young diagram. The revised introduction identifies the circle defining the [universal factors](paper4/main.pdf) with the circle whose character records the shifted Euler characteristic on the product threefold. 28 November 2026, revised 12 December 2026. [Current PDF](circle_exchange_all_orders/main.pdf) · [Source and exact checks](circle_exchange_all_orders/) · [Paper page](https://bwuebben.github.io/papers/all-orders-circle-exchange/) · [arXiv:2612.13019](https://arxiv.org/abs/2612.13019) · [December 12 archive](https://doi.org/10.5281/zenodo.24760268).
 
+**Formal vertex exchange in arbitrary framing rank**. The quotient of a partition with empty core identifies two formal vertex series at each fixed point, in arbitrary framing rank. The proof keeps track of interactions between diagrams through a shared space of symmetric functions. Preprint, 15 pages. [PDF](framed_vertex_exchange/main.pdf) · [Source and checks](framed_vertex_exchange/) · [Paper page](https://bwuebben.github.io/papers/framed-vertex-exchange/) · [Zenodo](https://doi.org/10.5281/zenodo.25426748).
+
+**Mirror symmetry for vertex functions of the Hilbert scheme of points in the plane**. The mirror map for the bare quasimap vertices of the Hilbert scheme acts by a triangular matrix of elliptic stable envelopes. Already for two points the meromorphic identity mixes the two partitions. Preprint, 8 pages. [PDF](hilbert_vertex_mirror/main.pdf) · [Source and checks](hilbert_vertex_mirror/) · [Paper page](https://bwuebben.github.io/papers/hilbert-vertex-mirror/) · [Zenodo](https://doi.org/10.5281/zenodo.25426756).
+
 **Circle exchange before taking the stable-pair index**. In curve degree one a common complex gives both circle reductions before the stable-pair index is taken. In genus and degree two a marked example gives a comparison over the Picard surface. Two nonzero extension classes disappear on forgetting a determinant. [PDF](paper_vii/main.pdf) · [Source and calculations](paper_vii/) · [Paper page](https://bwuebben.github.io/papers/circle-exchange-before-index/) · [Zenodo](https://doi.org/10.5281/zenodo.25159313).
 
 **Spectral covers and poles of the stable-pair index on balanced local curves**. Deck transformations on smooth spectral covers determine the leading polar terms of the numerical stable-pair index. In degree two the index has four possible poles, and in genus two its principal parts and the refined limit determine it completely. [PDF](spectral_cover_poles/main.pdf) · [LaTeX](spectral_cover_poles/main.tex) · [Quartic calculation](spectral_cover_poles/ancillary/) · [Abstract and citation](https://bwuebben.github.io/papers/spectral-cover-poles/) · [Zenodo](https://doi.org/10.5281/zenodo.25108832).
@@ -104,6 +108,8 @@ The product formula uses two normal directions of equal degree. What could force
 **Virtual classes of double covers of a genus-two curve on quintic threefolds**. Four smooth quintics agree through second order along the same genus-two curve. Changing the cubic terms doubles the multiplicity at either of two exceptional covers independently. The finite-cover components have virtual degrees 2, 3, 3 and 4, and even the two degree-three cycles can differ in rational Chow. Preprint, 24 pages. [PDF](double_cover_cohomology/main.pdf) · [Source and calculations](double_cover_cohomology/) · [Paper page](https://bwuebben.github.io/papers/quintic-double-covers/) · [Zenodo](https://doi.org/10.5281/zenodo.25418542).
 
 **Behrend functions and vanishing cycles for one curve on four quintic threefolds**. The same rank-two bundle on a genus-two curve has Behrend weights 7, 9, 9 and 11 on four smooth quintics with a common second infinitesimal neighbourhood. A second bundle distinguishes the two middle cases. On one compact component a summand of the vanishing cycles has 768-dimensional hypercohomology. Preprint, 23 pages. [PDF](double_curve_vanishing_cycles/main.pdf) · [Source and calculations](double_curve_vanishing_cycles/) · [Paper page](https://bwuebben.github.io/papers/behrend-four-quintics/) · [Zenodo](https://doi.org/10.5281/zenodo.25419678).
+
+**The signature of the space of double covers and the trace of the deck involution**. The normalized signature and the normalized deck trace give the same zero-cycle in rational Chow. A theta characteristic gives an explicit representative, and a degree-zero twist shows why the restriction on insertions matters. Preprint, 9 pages. [PDF](branch_zero_cycles/main.pdf) · [Source and checks](branch_zero_cycles/) · [Paper page](https://bwuebben.github.io/papers/branch-zero-cycles/) · [Zenodo](https://doi.org/10.5281/zenodo.25426761).
 
 ## Reproduce the calculations
 

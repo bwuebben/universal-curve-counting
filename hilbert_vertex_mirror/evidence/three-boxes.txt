@@ -1,0 +1,24 @@
+q=0.3 s=(0.7021 + 0.3835j) a=(0.1147 + 0.09663j) z=(0.1146 - 0.03546j)
+   noise: entries of Ltilde with mu not dominated by lam (vanish identically): 1.26e-19
+   claim, w = 1/z                 : ['5.06e-30', '7.69e-32', '7.79e-38']
+   control w = z                  : ['1.05e+10', '1.08e+5', '7.79e-38']
+   control w = 1/(hbar z)         : ['0.00257', '0.000832', '7.79e-38']
+   control no monomial            : ['0.00253', '0.000693', '7.79e-38']
+   control transposed labels      : ['0.00261', '0.000848', '7.79e-38']
+   size |Fa-Fz|/|Fa|              : ['0.00261', '0.000848', '7.79e-38']
+q=0.45 s=(0.9904 - 0.6776j) a=(0.0214 + 0.07708j) z=(0.1197 + 0.05062j)
+   noise: entries of Ltilde with mu not dominated by lam (vanish identically): 8.09e-12
+   claim, w = 1/z                 : ['2.35e-30', '8.34e-32', '4.57e-35']
+   control w = z                  : ['1.66e+17', '3.31e+6', '4.57e-35']
+   control w = 1/(hbar z)         : ['4.81e-6', '3.37e-5', '4.57e-35']
+   control no monomial            : ['4.82e-6', '3.45e-5', '4.57e-35']
+   control transposed labels      : ['4.78e-6', '3.37e-5', '4.57e-35']
+   size |Fa-Fz|/|Fa|              : ['4.8e-6', '3.37e-5', '4.57e-35']
+q=(0.351 + 0.192j) s=(0.8821 + 0.1788j) a=(0.04863 + 0.07573j) z=(0.06804 - 0.1337j)
+   noise: entries of Ltilde with mu not dominated by lam (vanish identically): 7.93e-15
+   claim, w = 1/z                 : ['2.07e-32', '4.71e-33', '1.37e-34']
+   control w = z                  : ['1.63e+15', '6.64e+7', '1.37e-34']
+   control w = 1/(hbar z)         : ['4.37e-5', '1.91e-6', '1.37e-34']
+   control no monomial            : ['3.89e-5', '1.45e-6', '1.37e-34']
+   control transposed labels      : ['3.89e-5', '1.56e-6', '1.37e-34']
+   size |Fa-Fz|/|Fa|              : ['3.89e-5', '1.56e-6', '1.37e-34']

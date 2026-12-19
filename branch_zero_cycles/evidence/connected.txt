@@ -1,0 +1,8 @@
+m = 2 block types = 1 one block = -1/4
+m = 4 block types = 2 one block = -3/8
+m = 6 block types = 3 one block = -15/8
+m = 8 block types = 5 one block = -315/16
+m = 10 block types = 7 one block = -2835/8
+m = 12 block types = 11 one block = -155925/16
+ordered signature, normalized virtual and spin-divisor predictions agree
+one-point Chebyshev control through degree 12 passed

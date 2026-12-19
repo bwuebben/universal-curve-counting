@@ -1,0 +1,633 @@
+\pdfoutput=1
+\documentclass[11pt]{amsart}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[margin=1.2in]{geometry}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\setlength{\emergencystretch}{2em}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\V}{\mathbf V}
+\newcommand{\CH}{\mathfrak C}
+\newcommand{\C}{\mathbb C}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Sy}{F^{(y)}}
+\newcommand{\Sz}{F^{(z)}}
+\newcommand{\Stab}{\operatorname{Stab}}
+\newcommand{\ph}{\varphi}
+\newcommand{\tht}{\vartheta}
+\newcommand{\rk}{\operatorname{rk}}
+\newcommand{\Hilb}{\operatorname{Hilb}}
+\hypersetup{pdftitle={Mirror symmetry for vertex functions of the Hilbert scheme of points in the plane},pdfauthor={Bernd Johannes Wuebben},
+ pdfsubject={The meromorphic connection between two orders of summation},pdfkeywords={Hilbert schemes, quasimap vertices, elliptic stable envelopes, mirror symmetry}}
+\title[Mirror symmetry for Hilbert scheme vertices]{Mirror symmetry for vertex functions of the Hilbert scheme of points in the plane}
+\author{Bernd Johannes Wuebben}
+\subjclass[2020]{14N35 (primary), 14C05, 33D90 (secondary)}
+\keywords{Hilbert schemes, quasimap vertices, elliptic stable envelopes, mirror symmetry}
+\date{December 19, 2026}
+\begin{document}
+\begin{abstract}
+We prove the three-dimensional mirror identity for the bare
+quasimap vertices of the Hilbert scheme of points in the plane.
+The mirror map exchanges the degree and equivariant variables
+and sends the symplectic parameter $\hbar$ to $q/\hbar$. It acts
+on the normalized vector of vertices by a triangular matrix
+of elliptic stable envelopes. The known formal exchange identity holds
+at each partition separately, whereas the meromorphic functions
+already mix two partitions for the Hilbert scheme of two points.
+We identify the pole-subtracted vertex of Aganagic and Okounkov
+with the mirror vertex by recovering its Laurent coefficients.
+Finite-order Taylor estimates for the two series control
+one coefficient at a time on shrinking circles in the equivariant
+variable. The available radius in the degree variable decreases
+with the Taylor order. Analytic continuation in that variable
+then gives the identity on a common punctured bidisk.
+\end{abstract}
+\maketitle
+
+\section{Introduction}
+
+Consider the array whose entry in position $(m,j)$ is $q^{-mj}$,
+where $m,j\ge0$ and $0<|q|<1$. The array is symmetric. Its two
+iterated generating functions are
+\begin{equation}\label{toy}
+ \sum_{m\ge0}\frac{z^m}{1-q^{-m}y}
+ \qquad\text{and}\qquad
+ \sum_{j\ge0}\frac{y^j}{1-q^{-j}z}.
+\end{equation}
+Their formal expansions coincide at every pair of indices. Yet
+for fixed generic $z$ with $0<|z|<1$ the second function is
+holomorphic near $y=0$, while the first has a pole at every
+$y=q^m$, of residue $-q^mz^m$. Indeed, the remaining summands
+converge normally near each such point. No matter how small we take
+the two variables, the symmetry of the coefficients alone cannot
+justify exchanging the sums.
+
+A similar question arises in counting curves. A vertex function
+records quasimaps of successive degrees to a variety $X$. For the
+Hilbert scheme $X=\Hilb^n(\C^2)$ the fixed points are indexed by
+partitions of $n$. At each partition we have a series in a degree
+variable $z$ whose coefficients depend on an equivariant variable
+$y$. Three-dimensional mirror symmetry exchanges these two roles.
+For this particular variety the mirror is again a Hilbert scheme,
+so one can write down both answers using the very same counting
+problem.
+
+The formal exchange theorem for stable pairs over a formal disk
+in the base curve \cite[Thm.~1.2]{CE}
+identifies every entry of the two arrays after an explicit
+normalization. In the analytic problem, a pole in one partition
+can be cancelled by a term from another partition. Already for
+$n=2$ the two orders of summation have the form
+\[
+ \Sy_{(1,1)}=\Sz_{(1,1)},\qquad
+ \Sy_{(2)}=\Sz_{(2)}+M_{(2),(1,1)}\Sz_{(1,1)}
+\]
+with $M_{(2),(1,1)}$ nonzero. The superscript indicates the
+variable in which the resulting vertex is given by a convergent
+power series about zero. We shall see in Section~\ref{sec:geometry}
+how the curve of length-two subschemes supported at the origin
+forces this mixing.
+
+\subsection*{The result}
+Fix $n\ge1$, $0<|q|<1$ and generic $\hbar\in\C^\times$,
+multiplicatively independent of $q$. We use tangent weights
+\[
+ t_1=y/\hbar,\qquad t_2=1/y,\qquad
+ \hbar' = q/\hbar
+\]
+and the chamber $\CH$ in which $y$ tends to zero. The primed
+parameter is the weight of the symplectic form on the mirror.
+Write
+\[
+ \ph(v)=\prod_{k\ge0}(1-q^kv),\quad
+ \tht(v)=v^{1/2}\ph(1/v)\ph(qv),\quad
+ \Theta(E)=\prod_{v\in E}\tht(v),\quad
+ \Phi(E)=\prod_{v\in E}\ph(v).
+\]
+Products over a character count multiplicities. Square roots are
+taken consistently on logarithms. For a box of a partition $\lambda$
+write $a$ for the number of boxes to its right, $l$ for the number
+below, and $h=a+l+1$. Put
+\[
+ \Pi_\lambda(y;\hbar)=
+ \prod_{\square\in\lambda}
+ \frac{\ph((q/\hbar)y^h\hbar^{-a})}{\ph(y^h\hbar^{-a})}.
+\]
+Let $\V_\lambda$ be the bare vertex with constant term one in
+the shifted K\"ahler variable $z$ of \cite[(88)]{AO}. Its full
+fixed-point formula is \eqref{vertex} below. Define
+\begin{equation}\label{two}
+ \Sz_\lambda(z,y;\hbar)=\Pi_\lambda(y;\hbar)\V_\lambda(z;y,\hbar),
+ \qquad
+ \Sy_\lambda(z,y;\hbar)=\Sz_\lambda(y,z;\hbar').
+\end{equation}
+
+The matrix in the comparison is specified by the geometry of $X$,
+independently of either series. Let $V$ be the tautological bundle,
+$P=V+(t_1-1)V^*V$ the polarization, and $N^+_\mu$ the attracting
+part of the tangent space for $\CH$. Its weights are
+$y^h\hbar^{-a-1}$ for the boxes of $\mu$. Write
+\[
+ s_{\lambda\mu}(w)=
+ \Stab_{-\CH,P}(\lambda)\big|_\mu(w),\qquad
+ u_\lambda=n(\lambda^t),\quad
+ \delta_\lambda=n(\lambda)-n(\lambda^t),\quad
+ n(\lambda)=\sum_{i\ge1}(i-1)\lambda_i .
+\]
+Here $\Stab$ denotes the elliptic stable envelope of
+\cite[\S3]{AO}, a class attached to a fixed point and a choice
+of chamber and polarization. We use the \emph{opposite} chamber
+and keep $P$ fixed. Define
+\begin{equation}\label{matrix}
+ M_{\lambda\mu}(z,y;\hbar)=t_1^{u_\mu-u_\lambda}
+ \frac{s_{\lambda\mu}(1/z)}{s_{\lambda\lambda}(1/z)}
+ \frac{\Theta(N^+_\lambda)}{\Theta(N^+_\mu)} .
+\end{equation}
+The row quotient removes the sign in the normalization of a stable
+envelope. With diagonal restrictions $\Theta(N^+_\mu)$ the two
+quotients combine to $s_{\lambda\mu}(1/z)/s_{\mu\mu}(1/z)$.
+
+\begin{theorem}\label{mirror}
+For every $n\ge1$ the normalized vertices satisfy
+\begin{equation}\label{result}
+ \boxed{\displaystyle \Sy_\lambda(z,y;\hbar)=
+ \sum_{\mu\vdash n}M_{\lambda\mu}(z,y;\hbar)\Sz_\mu(z,y;\hbar)}
+ \qquad(\lambda\vdash n).
+\end{equation}
+This is an identity of meromorphic functions on
+$0<|z|<r(\hbar)$, $0<|y|<r(\hbar')$, where one may take
+\[
+ r(b)=\frac{1}{2A(b)^{n+2n^2}},\qquad
+ A(b)=3\max\{1,|q/b|,|b/q|\}.
+\]
+It persists under common analytic continuation.
+\end{theorem}
+
+For $n=1$ the matrix is $(1)$. The $q$-binomial theorem applied
+to \eqref{vertex} gives the common product
+$\ph(\hbar z)\ph(\hbar' y)/(\ph(z)\ph(y))$.
+In the rest of the proof $n\ge2$, so that $\det V$ generates the
+Picard group.
+
+\subsection*{The role of pole subtraction}
+We use the numbering of the arXiv versions cited below.
+Theorem~5 of Aganagic and Okounkov \cite{AO} constructs a
+combination of vertices holomorphic in a punctured neighborhood
+of the equivariant origin. After the normalizations above the
+combination is exactly $M\Sz$. The issue is to identify this
+function with the independently defined series $\Sy$, including
+its normalization at zero. Even a holomorphic function on a punctured
+disk can have an arbitrary finite principal part or an essential singularity there.
+
+One might try to pass from formal exchange to asymptotics of all
+orders at one fixed $z$. In the example \eqref{toy}, extracting
+the $j$th coefficient in $y$ on the left gives a geometric series
+in $q^{-j}z$. Its convergence radius tends to zero with $j$.
+Our proof allows precisely this loss. For each Laurent coefficient
+of $M\Sz-\Sy$ we take a sufficiently short range of $z$ and
+use a finite Taylor expansion on circles approaching $y=0$.
+The off-diagonal entries decay on those circles because the
+weights of the ample line bundle are strictly ordered along the
+support of a stable envelope. Cauchy's formula then kills the chosen
+coefficient. We extend the vanishing of this coefficient by analytic
+continuation in $z$.
+
+\subsection*{Relation to earlier work}
+The prediction that stable envelopes relate the two collections
+of vertices is part of the theory developed in \cite[\S6]{AO}.
+Liu \cite[\S5.1, (34)]{Liu} explains this prediction under mirror
+hypotheses that include a common system of scalar difference
+equations. Koroteev and Zeitlin \cite[Thm.~7.6]{kz} prove
+self-duality for the quantum $K$-ring. Kononov and Smirnov
+\cite{KS} study the mirror relation for elliptic restriction
+matrices. These are different objects in the same comparison.
+
+Dinkins and Smirnov \cite[\S4]{DS} give the Hilbert scheme vertex
+and study its chamber limit. Botta and Dinkins \cite{bd} prove
+mirror symmetry for vertex functions of finite type $A$ bow
+varieties. Here the quiver has a loop. We obtain the analytic
+comparison for this quiver from the formal fixed-point identity
+of \cite{CE}, without assuming equality of scalar difference
+systems. Section~\ref{sec:formal} gives the translation of
+conventions. Section~\ref{sec:est} proves the estimates on finite
+Taylor expansions. Section~\ref{sec:geometry} identifies the matrix
+and its multipliers, and Section~\ref{sec:finish} completes the proof.
+
+\section{The formal coefficients}\label{sec:formal}
+
+\subsection*{The vertex from fixed flags}
+Index columns $i$ and rows $j$ from zero and put
+$x_{ij}=t_1^{-i}t_2^{-j}$. A reverse plane partition $d$ assigns
+nonnegative heights $d_{ij}$ to the boxes, weakly increasing to
+the right and down. Write $|d|=\sum d_{ij}$ and put
+\[
+ V_d=\sum_{(i,j)\in\lambda}x_{ij}q^{d_{ij}},\qquad
+ P_i(W)=W+(t_i-1)W^*W\quad(i=1,2),\qquad
+ U_i=\frac{P_i(V_d)-P_i(V_0)}{1-q}.
+\]
+A star inverts the weights. The $U_i$ are finite characters with
+signed multiplicities. With $f(w)=(1-qw)/(1-\hbar w)$ we use
+\begin{equation}\label{vertex}
+ \V_\lambda(z;y,\hbar)=\sum_d z^{|d|}v_\lambda(d),
+ \qquad v_\lambda(d)=\prod_{w\in U_1} f(w).
+\end{equation}
+
+To recall the indexing, the fixed flags of \cite[\S7.2]{ok}
+at the monomial ideal of $\lambda$ are decreasing flags of
+monomial submodules of its quotient algebra. They are the whole
+quotient at levels $k\le0$ and zero for $k$ sufficiently large.
+A monomial of last level $d_{ij}$ survives at all levels
+$k\le d_{ij}$. Closure under the two coordinate functions gives
+exactly the two inequalities on heights. Conversely those inequalities
+give the flag, with character $V_d$ at the varying end of the
+quasimap and $V_0$ at the evaluation end. The degree of its
+determinant is $|d|$. This describes the summation in
+\cite[\S4.4]{DS} before specializing the weights in that product.
+Allowing arbitrary arrays first can give indeterminate factors.
+
+\begin{lemma}\label{dict}
+Each summand in \eqref{vertex} is regular at $y=0$.
+One may replace $U_1$ by $U_2$ without changing it. The bare
+vertex of \cite[\S6.1]{AO} at unshifted variable
+$-\hbar^{1/2}z$ restricts at $\lambda$ to $\hbar^{n/2}\V_\lambda$.
+\end{lemma}
+\begin{proof}
+For a pair of boxes $b,b'$ put $r=x_b/x_{b'}$ and
+$D=d_b-d_{b'}$. The character contribution before multiplying
+by $t_1-1$ is
+\[
+ r\frac{q^D-1}{1-q}=
+ \begin{cases}
+ -r\sum_{e=0}^{D-1}q^e,&D\ge0,\\
+ r\sum_{e=D}^{-1}q^e,&D<0 .
+ \end{cases}
+\]
+There are similar single-box terms with $D=d_b$, $r=x_b$.
+Neither forbidden weight $q^{-1},\hbar^{-1}$ occurs. Indeed,
+$q^{-1}$ would require $D<0$ and $r=1$ or $t_1r=1$.
+The boxes would coincide or $b$ would be immediately to the
+right of $b'$. The weight $\hbar^{-1}=t_1t_2$ would require
+$D>0$ and $r=t_1t_2$ or $r=t_2$. Then $b'$ lies one step
+southeast of $b$ or immediately below it. These possibilities
+contradict the flag inequalities. Single-box terms are harmless.
+The same argument applies with the axes exchanged. Both $f$ and
+$f^{-1}$ have finite nonzero limits at zero and infinity.
+
+For the normalization set $T(W)=P_i(W)+\hbar^{-1}P_i(W)^*$.
+Its quadratic term is $-(1-t_1)(1-t_2)W^*W$, independent of $i$.
+Localization on the source line gives the virtual tangent character
+relative to the evaluation tangent space as
+\[
+ N_d=\frac{T(V_d)-T(V_0)}{1-q^{-1}}=\hbar^{-1}U_i^*-qU_i.
+\]
+Both $U_i$ have rank $-|d|$ by the string formula, since the
+quadratic term of $P_i$ contributes zero to the rank.
+With $\widehat a(w)=(w^{1/2}-w^{-1/2})^{-1}$, extended
+multiplicatively, we have
+\[
+ \frac{\widehat a(\hbar^{-1}w^{-1})}{\widehat a(qw)}
+ =-(\hbar/q)^{1/2} f(w),\qquad
+ \prod_{w\in U_i}f(w)=\big(-(\hbar/q)^{1/2}\big)^{|d|}
+                   \widehat a(N_d).
+\]
+This proves independence of $i$.
+
+For clarity, the symmetrized virtual structure sheaf contributes
+$\widehat a(T(V_0)+N_d)q^{-|d|/2}$ by
+\cite[Lemma~6.1.4, \S6.1.10, \S7.2]{ok}. The last factor is the
+inverse square root of $\det P_1(V_d)/\det P_1(V_0)=q^{|d|}$.
+Restriction of the evaluation pushforward multiplies by
+$\prod_{w\in T(V_0)}(1-w^{-1})=\hbar^{n/2}/\widehat a(T(V_0))$.
+The resulting weight is
+$\hbar^{n/2}(-\hbar^{-1/2})^{|d|}v_\lambda(d)$.
+This gives the shift in \cite[(88)]{AO}.
+\end{proof}
+
+\subsection*{From the stable-pair vertex to the quasimap vertex}
+Let $g_m(y)=[z^m]\Sz_\lambda$ and $b_j(z)=[y^j]\Sy_\lambda$.
+They are holomorphic at their respective origins. We will use
+\begin{equation}\label{formal}
+ [y^j]g_m(y)=[z^m]b_j(z)\qquad (m,j\ge0).
+\end{equation}
+Here is the precise reduction to the formal theorem. In
+\cite[(3), Thm.~1.2]{CE} take shape $\lambda^t$ and
+$(p,s,c,x)=(q,\hbar,q/\hbar,z)$. Transpose the filling as
+well. The disk character $E_d$ is $V_d^*$, since a box $(i,j)$
+now gives $y^{i-j}\hbar^{-i}q^{-d_{ij}}$. Thus the difference of
+disk polarizations is
+\[
+ U_{\rm disk}=
+ \frac{P_2(V_d)^*-P_2(V_0)^*}{1-q}=-q^{-1}U_2^* .
+\]
+For $R_c(w)=(1-cw)/(1-w)$ the contribution of a letter $w$ of
+$U_2$ is $R_c((qw)^{-1})^{-1}=(\hbar/q) f(w)$.
+Consequently $c^{-|d|}R_c(U_{\rm disk})=v_\lambda(d)$ by
+Lemma~\ref{dict}. The leg length in the transposed diagram is
+$a$. The $q$-binomial product in the disk normalization is therefore
+$\Pi_\lambda$. The same transposition on the other side gives
+\eqref{formal} with the \emph{same} label $\lambda$ in both
+vertices. The identity takes place in $\mathbb Q(q,\hbar)[[z,y]]$
+before specialization.
+
+\section{Estimates on shrinking circles}\label{sec:est}
+
+Fix the partition for the moment. The poles relevant to
+\eqref{vertex} lie on finitely many multiplicative progressions.
+We first give bounds that are uniform in the circle number and
+the degree. Write $K=n+2n^2$, $R=A(\hbar)^K$.
+
+\begin{lemma}\label{bounds}
+There is a finite union $E$ of $q^\Z$-orbits in $\C^\times$
+such that $\Sz_\lambda$ is holomorphic for $|z|<1/(2R)$ and
+$y\in\C^\times\setminus E$, and extends meromorphically across
+$E$. For sufficiently small $d>0$ such that the circles
+$C_k=\{|y|=d|q|^k\}$ avoid $E$, one has
+\begin{equation}\label{bound}
+ \sup_{y\in C_k}|g_m(y)|\le C_d(m+1)^nR^m
+ \qquad (k,m\ge0).
+\end{equation}
+The same $d$ can be chosen so that $g_m$ is holomorphic on
+$|y|\le d|q|^m$ for every $m$.
+\end{lemma}
+\begin{proof}
+In degree $m$ each filling contributes at most $K$ strings of
+$f(w)$ or $f(w)^{-1}$, with $w=q^e y^\alpha\hbar^\beta$.
+The pairs $(\alpha,\beta)$ range over a fixed finite set.
+Along a string the exponents $e$ are consecutive, with $|e|\le m$
+and length at most $m$. For $\alpha\ne0$ include in $E$ both
+zeros and poles of these factors for every integral $e$, and
+the orbits of poles of $\Pi_\lambda$. These are finitely many
+orbits since it suffices to take residues of $e$ modulo
+$|\alpha|$ and all choices of the root.
+
+If $|w|<1/(2\max\{|q|,|\hbar|\})$ or
+$|w|>2/\min\{|q|,|\hbar|\}$, both absolute ratios are bounded
+by $A(\hbar)$. A string meets the intervening annulus a bounded
+number of times. There, on $C_k$, the exponent $e+k\alpha$ takes
+only finitely many values. The corresponding circles of arguments
+avoid all singularities, so the remaining factors are uniformly
+bounded. This also works for $\alpha=0$ by Lemma~\ref{dict}.
+The number of arrays is at most $(m+1)^n$, and the box product
+is bounded on a sufficiently small disk. This proves \eqref{bound}.
+
+On a compact set away from $E$ the same argument uses finitely
+many $e$ in the middle annulus. The resulting normal convergence
+gives holomorphy. At a point of $E$ at most one exponent in a
+given string can give a denominator zero, of order one. A fixed
+power of a local equation thus clears all the poles, including
+the fixed box product. The bound on a circle around the point
+extends to the cleared functions by the maximum principle.
+This proves meromorphy. Finally, every possible nonzero pole of
+the rational factors has modulus at least $c_0|q|^m$ for a
+constant $c_0>0$, by $|e|\le m$ and $|\alpha|\ge1$. Decreasing
+$d$ along its progression gives the last assertion.
+\end{proof}
+
+We can enlarge $E$ by any finite collection of orbits before
+choosing $d$. In particular a common choice works for all
+partitions and the theta denominators of \eqref{matrix}.
+
+\begin{proposition}\label{finite}
+For every positive integer $J$, on the circles $C_k$ as $k\to\infty$,
+\[
+ \Sz_\lambda(z,y;\hbar)-\Sy_\lambda(z,y;\hbar)
+       =O_z(|y|^J)
+ \qquad\text{if }0<|z|<|q|^J/(2R)
+\]
+away from the exceptional $z$-orbits of the interchanged series.
+\end{proposition}
+\begin{proof}
+Cauchy's formula on $C_m$ bounds $|[y^j]g_m|$ by the right hand
+side of \eqref{bound} times $(d|q|^m)^{-j}$. We claim that on
+every $C_k$
+\[
+ \left|g_m(y)-\sum_{j<J}[y^j]g_m\,y^j\right|
+ \le C_{d,J}(m+1)^n(R|q|^{-J})^m|y|^J .
+\]
+If $v=|y|/(d|q|^m)\le1/2$, sum the geometric tail starting at
+$J$. Otherwise use \eqref{bound} for $g_m$ and the coefficient
+bounds for the polynomial, since $1+\sum_{j<J}v^j\le C_J v^J$
+for $v>1/2$. The second case is necessary because the Taylor
+series of an individual coefficient need not reach $C_k$.
+
+Multiply by $z^m$ and sum. For each $j<J$ the convergent sum
+of Taylor coefficients equals $b_j(z)$ by \eqref{formal} near
+zero, hence throughout the stated disk wherever regular. By
+Lemma~\ref{bounds} with the variables exchanged, $\Sy_\lambda$
+is holomorphic at $y=0$ for each such $z$. Subtract its Taylor
+polynomial through degree $J-1$ to obtain the assertion.
+\end{proof}
+
+\section{The pole-subtraction matrix}\label{sec:geometry}
+
+We record the geometric input in the normalization of
+\eqref{two}. This also fixes the direction in which the
+off-diagonal entries tend to zero.
+
+\begin{proposition}\label{geom}
+For generic fixed $z$, the vector $G=M\Sz$ is holomorphic on
+$0<|y|<\epsilon(z)$ for some $\epsilon(z)>0$. The diagonal of $M$
+is one. If $\lambda\ne\mu$ and $M_{\lambda\mu}$ is not identically zero, then $\delta_\mu>\delta_\lambda$.
+Writing $L'_\nu=z^{\delta_\nu}(\hbar')^{u_\nu}$, one has
+\begin{equation}\label{shift}
+ M_{\lambda\mu}(z,qy;\hbar)=
+ \frac{L'_\mu}{L'_\lambda}\,M_{\lambda\mu}(z,y;\hbar).
+\end{equation}
+The possible poles of $M$ lie over discrete sets in the two
+punctured coordinate planes, each a finite union of $q^\Z$-orbits.
+\end{proposition}
+\begin{proof}
+We apply \cite[Thm.~5, (100), (105)]{AO} to the Jordan quiver
+with a single framing. The torus varying $y$ preserves the
+symplectic form and has isolated fixed points. The transpose in
+(100) uses $-\CH$, $P$ and $1/z$ in our variables. By
+Lemma~\ref{dict} the pole-free expression (105) has component
+\begin{equation}\label{row}
+ \hbar^{n/2}\sum_\mu s_{\lambda\mu}(1/z)
+ \frac{(\det P_\mu)^{-1/2}}{\Phi(T_\mu^\vee)}
+ \V_\mu(z;y,\hbar),
+\end{equation}
+where $T_\mu=T_\mu X$. In particular there is just one
+localization denominator. Before the pushforward the denominator
+in \cite[(132)]{AO} is $\Phi(qT_\mu^\vee)$, and localization
+multiplies it by $\prod_{w\in T_\mu}(1-w^{-1})$.
+
+For a pair $v,\hbar^{-1}v^{-1}$ with $v\in N^+_\mu$ the factor
+in $1/\Phi(T_\mu^\vee)$ is
+\[
+ \frac{1}{\ph(1/v)\ph(\hbar v)}
+ =\frac{v^{1/2}}{\tht(v)}\frac{\ph(qv)}{\ph(\hbar v)} .
+\]
+The last quotient contributes exactly the corresponding factor
+of $\Pi_\mu$. From the box weights,
+\[
+ \det V_\mu=y^{\delta_\mu}\hbar^{u_\mu},\quad
+ \det P_\mu=t_1^{n^2}\det V_\mu,\quad
+ \left(\frac{\det N^+_\mu}{\det P_\mu}\right)^{1/2}
+       = t_1^{u_\mu+(n-n^2)/2}.
+\]
+Thus \eqref{row} is $G_\lambda$ times
+$\hbar^{n/2}t_1^{u_\lambda+(n-n^2)/2}
+ s_{\lambda\lambda}/\Theta(N^+_\lambda)$.
+The last quotient is a row sign by diagonal normalization. The
+factor is invertible for $y\ne0$, proving pole cancellation.
+
+The support and diagonal conditions are those of
+\cite[Thm.~3, \S\S3.6 and 3.10]{Sm}. For the opposite chamber
+the column partition $\mu$ is dominated by the row partition
+$\lambda$. To translate chambers one interchanges $t_1,t_2$
+and transposes both labels \cite[Lemma~3, (59), \S5.6]{SmQ}.
+In these references the parameter $t_1t_2$ is our $\hbar^{-1}$.
+Strict dominance increases $n(\mu)$ and decreases $n(\mu^t)$,
+by summing the differences of partial sums and using reversal
+of dominance under transposition. Hence $\delta_\mu>\delta_\lambda$
+on strict support.
+
+To verify \eqref{shift}, use the line bundles in
+\cite[(24), (32), (43)--(46)]{AO}. We give the multipliers since
+an inversion of the K\"ahler argument changes the direction of
+the estimate. The universal line at the target $\mu$ has multiplier
+$(1/z)^{-\delta_\mu}$ under $y\mapsto qy$. Indeed a universal
+factor $\tht(vw)/(\tht(v)\tht(w))$ acquires $w^{-k}$ when
+$v$ has $y$-degree $k$. The remaining target line, after division
+by $\Theta(N^+_\mu)$, is the Thom line of $P_\mu-N^+_\mu$.
+Write this difference as $D-\hbar^{-1}D^*$, by pairing monomials
+using the equality of the two completed tangent characters.
+A self-paired weight has zero coefficient in the difference.
+For a weight $v$ of $D$ of degree $k$, the rule
+\[
+ \tht(q^kv)=(-1)^k q^{-k^2/2}v^{-k}\tht(v)
+\]
+gives multiplier $\hbar^k$ for the pair. This calculation uses
+the line multipliers, so it also applies to virtual characters
+containing trivial weights. Since
+\[
+ \deg_y\det D=\tfrac12\deg_y(\det P_\mu/\det N^+_\mu)
+              =(n^2-n)/2-u_\mu,
+\]
+the monomial $t_1^{u_\mu}$ brings the total target multiplier
+to $\hbar^{(n^2-n)/2} L'_\mu$. The source and the other
+normalizing factors depend only on the row. The diagonal entry
+one therefore gives \eqref{shift}.
+
+Finally the stable envelope is holomorphic in the equivariant
+elliptic variable and meromorphic over the quotient parameters
+\cite[Thm.~3]{Sm}. For generic fixed $\hbar$ the exceptional
+K\"ahler parameters form a finite set on the elliptic curve.
+The only further possible $y$-poles come from the explicit
+diagonal theta factors. This argument avoids specializing
+individual summands of the tree formula \cite[Thm.~4]{Sm} at
+singular arguments. The universal factors have no square-root
+ambiguity and the target Thom quotient has even determinant
+degree in $y$. Any residual row sign cancels on division by the
+diagonal. Equivalently the Laurent argument below may be made
+on the square-root cover and the result descended by \eqref{two}.
+\end{proof}
+
+\begin{example}[Two points]\label{twoexample}
+At $(2)$ the attracting weights are $t_1,t_1^2$ and at $(1,1)$
+they are $t_1,t_1/t_2$. Consider the subtorus $t_1=t_2=t$.
+It fixes the entire punctual projective line of tangent directions.
+On restriction to this subtorus the two endpoint values of a
+stable envelope agree, in the common restricted line. Indeed the
+two inclusions of points on the fixed projective line are homotopic
+for the subtorus. Equivalently, the two sections agree on the
+elliptic divisor of the character $t_1/t_2$ near the identity
+component in these coordinates. At a generic point with $t_1=t_2$
+the diagonal value in the row $(2)$ is, up to sign,
+$\tht(t)\tht(t^2)\ne0$. Thus $s_{(2),(1,1)}$ is nonzero and
+the denominator $\tht(t_1/t_2)$ in \eqref{matrix} gives a pole.
+The other off-diagonal entry vanishes by support. Here the
+multiplier in \eqref{shift} is $z^2\hbar/q$, so the rate of
+decay of the correction depends on $z$. The same multiplier carries
+the pole at $y^2=\hbar$ to poles arbitrarily close to $y=0$.
+\end{example}
+
+\section{Recovery of the mirror vertex}\label{sec:finish}
+
+\begin{proof}[Proof of Theorem~\ref{mirror}]
+Let $H_\lambda=G_\lambda-\Sy_\lambda$. From $0<|z|<r(\hbar)$
+remove the exceptional orbits for $\Sy$ in Lemma~\ref{bounds}
+and for $M$ in Proposition~\ref{geom}. The remaining open set
+$U$ is connected, since the removed set is locally finite in
+the punctured disk. Choose the common circles $C_k$ as in
+Lemma~\ref{bounds}, with $d<r(\hbar')$. For any integer $j$ put
+\[
+ B_{j,k}(z)=\frac{1}{2\pi\mathrm i}\int_{C_k}
+ H_\lambda(z,y)\,y^{-j-1}\,dy .
+\]
+Each $B_{j,k}$ is holomorphic on $U$ by normal convergence on
+the contour. For each generic $z$ the sequence becomes constant
+in $k$, because $H_\lambda$ is holomorphic on a punctured disk
+about $y=0$.
+
+We need that eventual constancy as a statement about functions
+of $z$. For fixed $j$, if infinitely many consecutive differences
+were nonzero as holomorphic functions, their zero sets would have
+countable union. Choosing a generic $z$ outside this union would
+contradict pointwise stabilization. Thus there is a single
+holomorphic function $B_j$ on $U$ equal to $B_{j,k}$ for all
+sufficiently large $k$. No uniform lower bound for $\epsilon(z)$
+has been used.
+
+Fix $J>\max(0,j)$. Restrict $z$ temporarily to the nonempty
+open part of $U$ where $|z|<|q|^J/(2R)$ and
+$|L'_\mu/L'_\lambda|<|q|^J$ for all off-diagonal pairs with
+$M_{\lambda\mu}\not\equiv0$.
+Such a region exists by Proposition~\ref{geom}. The diagonal
+part of $H_\lambda$ is $O_z(|y|^J)$ on $C_k$ by
+Proposition~\ref{finite}. Iterating \eqref{shift} from $C_0$
+bounds every off-diagonal matrix entry by $O_z(|q|^{kJ})$.
+The corresponding vertices $\Sz_\mu$ are uniformly bounded on
+these circles by \eqref{bound}. It follows that
+\[
+ |B_{j,k}(z)|\le C_z(d|q|^k)^{J-j}\longrightarrow0 .
+\]
+Therefore $B_j$ vanishes on this open set and hence on all of
+$U$. This holds for each $j\in\Z$, including the negative
+indices. On a cover $y=Y^2$ the bound is $O_z(|Y|^{2J})$ and
+the same argument applies to every Laurent exponent of $Y$.
+
+All Laurent coefficients on each generic punctured slice vanish.
+Uniqueness of the Laurent expansion and meromorphic continuation
+give \eqref{result} on the stated bidisk.
+\end{proof}
+
+\begin{thebibliography}{BD25}
+\raggedright
+\bibitem[AO21]{AO} M.~Aganagic and A.~Okounkov,
+\emph{Elliptic stable envelopes}, J. Amer. Math. Soc. \textbf{34}
+(2021), 79--133. \href{https://arxiv.org/abs/1604.00423v4}{arXiv:1604.00423v4}.
+\bibitem[BD25]{bd} T.~Botta and H.~Dinkins, \emph{Vertex functions for bow varieties and their mirror symmetry}, preprint, 2025. \href{https://arxiv.org/abs/2507.13219}{arXiv:2507.13219}.
+\bibitem[DS20]{DS} H.~Dinkins and A.~Smirnov,
+\emph{Characters of tangent spaces at torus fixed points and
+3d-mirror symmetry}, Lett. Math. Phys. \textbf{110} (2020), 2337--2352.
+\href{https://arxiv.org/abs/1908.01199v2}{arXiv:1908.01199v2}.
+\bibitem[KS23]{KS} Y.~Kononov and A.~Smirnov,
+\emph{Pursuing quantum difference equations II: 3D-mirror symmetry},
+Int. Math. Res. Not. IMRN \textbf{2023}, 13290--13331.
+\href{https://arxiv.org/abs/2008.06309}{arXiv:2008.06309}.
+\bibitem[KZ23]{kz} P.~Koroteev and A.~Zeitlin, \emph{3d mirror symmetry for instanton moduli spaces}, Comm. Math. Phys. \textbf{403} (2023), 1005--1068. \href{https://doi.org/10.1007/s00220-023-04831-5}{doi:10.1007/s00220-023-04831-5}.
+\bibitem[L21]{Liu} H.~Liu, \emph{Quasimaps and stable pairs},
+Forum Math. Sigma \textbf{9} (2021), e32.
+\href{https://arxiv.org/abs/2006.14695v2}{arXiv:2006.14695v2}.
+\bibitem[Ok17]{ok} A.~Okounkov, \emph{Lectures on $K$-theoretic computations in enumerative geometry}, in: Geometry of moduli spaces and representation theory, IAS/Park City Math. Ser. \textbf{24}, Amer. Math. Soc., Providence, RI, 2017, pp.~251--380. \href{https://doi.org/10.1090/pcms/024/05}{doi:10.1090/pcms/024/05}. \href{https://arxiv.org/abs/1512.07363v2}{arXiv:1512.07363v2}.
+\bibitem[S20]{Sm} A.~Smirnov,
+\emph{Elliptic stable envelope for Hilbert scheme of points in the plane},
+Selecta Math. (N.S.) \textbf{26} (2020), no.~1, Paper No.~3.
+\href{https://arxiv.org/abs/1804.08779v4}{arXiv:1804.08779v4}.
+\bibitem[S24]{SmQ} A.~Smirnov,
+\emph{Quantum differential and difference equations for
+$\Hilb^n(\C^2)$}, Comm. Math. Phys. \textbf{405} (2024), Paper No.~178.
+\href{https://arxiv.org/abs/2102.10726v2}{arXiv:2102.10726v2}.
+\bibitem[W26]{CE} B.~J.~Wuebben,
+\emph{Circle exchange for stable pairs on balanced local curves},
+\href{https://arxiv.org/abs/2612.13019v2}{arXiv:2612.13019v2}.
+\end{thebibliography}
+\end{document}

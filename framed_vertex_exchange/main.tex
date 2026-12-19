@@ -1,0 +1,1171 @@
+\pdfoutput=1
+\documentclass[11pt]{amsart}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[margin=1.2in]{geometry}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\setlength{\emergencystretch}{2em}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\kk}{\mathbb Q}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\ind}{\mathbf 1}
+\newcommand{\tr}{\mathsf T}
+\newcommand{\Fock}{\mathcal F}
+\newcommand{\vac}{\Omega}
+\newcommand{\AAA}{\mathcal A}
+\newcommand{\CCC}{\mathcal C}
+\newcommand{\LL}{\mathcal L}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\ad}{\ddagger}
+\newcommand{\res}[1]{\langle #1\rangle}
+\newcommand{\nn}{\mathcal N}
+\newcommand{\GG}{\mathcal G}
+\newcommand{\HH}{\mathcal H}
+\hypersetup{pdftitle={Formal vertex exchange in arbitrary framing rank},pdfauthor={Bernd Johannes Wuebben},
+ pdfsubject={Exchange of normalized formal series on instanton and cyclic quiver fixed points},pdfkeywords={Macdonald polynomials, instanton moduli, cyclic quivers, vertex functions}}
+\title[Vertex exchange in arbitrary framing rank]{Formal vertex exchange in arbitrary framing rank}
+\author{Bernd Johannes Wuebben}
+\subjclass[2020]{05E05 (primary), 14N35, 17B37 (secondary)}
+\keywords{Macdonald polynomials, instanton moduli, cyclic quivers, vertex functions}
+\date{December 18, 2026\\This version: December 19, 2026}
+\begin{document}
+\begin{abstract}
+We prove that the $r$-quotient correspondence for partitions
+with empty $r$-core identifies two weighted sums over weakly
+increasing fillings. One is the normalized formal vertex of a framed instanton
+fixed point, the other the cyclic quiver vertex with one framing and
+equal dimensions at all vertices. The total height variable on one
+side becomes an equivariant variable on the other, and the framing
+ratios enter the individual color degrees. This formal instance of three-dimensional mirror symmetry holds
+at each fixed point in arbitrary framing rank and instanton number.
+The proof assigns a space of symmetric functions to each diagram
+and a further space shared by all diagrams. Macdonald branching
+and the Cauchy identity give two readings of the same sequence
+of operators. Each step acts on one diagram and the shared space.
+Preserving the labels on the other diagrams leads to a periodic
+recurrence that determines a change of basis on all $r+1$ spaces.
+We solve the recurrence separately for each ratio of the degrees
+added to the two active factors. Only finitely many such ratios
+are needed for each coefficient.
+\end{abstract}
+\maketitle
+
+\section{Introduction}\label{s:series}
+
+There are five ways to put two boxes into an ordered pair of Young
+diagrams. There are also five Young diagrams with four boxes. To
+pass from one list to the other, read a step of the boundary of
+the first diagram, then a step of the second, and continue alternately.
+With the origin specified in \eqref{abacus}, the correspondence is
+\[
+\begin{array}{c|ccccc}
+\text{first}&(2)&(1,1)&(1)&\varnothing&\varnothing\\
+\text{second}&\varnothing&\varnothing&(1)&(2)&(1,1)\\ \hline
+\text{combined}&(3,1)&(1,1,1,1)&(2,2)&(4)&(2,1,1).
+\end{array}
+\]
+Now write a nonnegative integer in each box, weakly increasing along
+rows and down columns. What becomes of the correspondence?
+
+Consider the middle column. On the left we can raise either box
+to height one. On the right we can raise only the southeast corner.
+Even the first count has changed. Yet when the diagrams label fixed
+points of moduli spaces, each filling comes with a rational weight.
+The weight itself has a series expansion. It can carry some of the
+degree that one might have looked for in the heights.
+
+Theorem~\ref{main} makes this observation precise. Start with $r$
+diagrams of total size $m$. On these diagrams record total height
+by a single variable $x$. On the combined diagram color the diagonals
+cyclically and record height in each color by a separate variable
+$y_a$. The rational weights on the first side depend on the $y_a$,
+those on the second side on $x$. We multiply each sum by an explicit infinite series determined
+by the zero-height filling. The coefficients then agree for every
+monomial in all $r+1$ variables. We will compute the coefficient
+of $xy_1$ for the middle column below. Its two contributions on one
+side account for the single permitted filling on the other.
+
+\subsection*{The geometric question}
+The two lists of diagrams arise in three-dimensional mirror symmetry.
+In the instanton description $m$ is the instanton number and $r$ is
+the rank of the framing space. In the second description there are
+$r$ spaces of dimension $m$ around a cycle and a single framing line.
+The interleaving is the classical core and quotient construction
+\cite[Ch.~I, \S1]{Mac}. Its image in general consists of the diagrams
+of empty $r$-core. The variables which distinguish the framing lines
+on the first side become degree variables on the second.
+
+The relation between the two geometries has several formulations.
+Crew, Dorey and Zhang study the blocks and indices of the ADHM
+theory \cite{cdz}. Koroteev and Zeitlin give a mirror correspondence
+for localized quantum $K$-rings \cite[Cor.~8.3]{kz}.
+For parallel branes, Jiang, Kimura, Nawata, Noshita and Zheng
+give a normalized vortex factor in their study of the spiked
+quiver \cite[(3.25)--(3.27)]{JKN}. On the side of the fixed
+points, Lyu and Rim\'anyi describe the mirror correspondence
+for affine type $A$ bow varieties with one D5-brane in terms of
+cores and quotients \cite[\S8.6, Cor.~8.6]{LR}. Their description
+allows nonzero charges.
+
+Here we take the empty core and compare the full formal series
+at each pair of corresponding fixed points. We specify both series by their character
+formulas. In particular the operation that selects the arrows of the
+cyclic quiver must be performed on the weights individually. Selecting
+invariant terms in the final product would also keep products of
+noninvariant weights of opposite colors.
+
+In rank one the assertion is the disk identity of
+\cite[Thm.~1.2]{CE}. Increasing the charge in that identity still
+leaves only one diagram. The first new problem with several diagrams
+is to retain the interaction of boxes on different diagrams, even
+when they lie on diagonals of the same index. Our proof will keep
+track of the time that elapses between two visits to the same
+diagram.
+
+\subsection*{Conventions}
+Fix $r\ge1$ and an ordered tuple $\lambda=(\lambda_0,\ldots,\lambda_{r-1})$
+of total size $m$. We give the polarizations, normalizations and
+expansion chambers explicitly.
+
+\subsection*{The Euler factors}
+Take $s,c$ algebraically independent, $p=sc$. A character is a finite
+integral linear combination of monomials. A star inverts the monomials
+and $\psi_k$ raises each of them to the $k$th power. For $a=c$ or $s$ put
+\[
+ R_a(w)=\frac{1-aw}{1-w},\qquad
+ F_a(w)=\sum_{j\ge0}\frac{(a;p)_j}{(p;p)_j}w^j,\qquad
+ (a;p)_j=\prod_{i=0}^{j-1}(1-ap^i).
+\]
+Extend each function multiplicatively to sums, respecting signed
+multiplicities. We collect equal monomials before evaluation. A positive
+monomial has nonnegative exponents in the chamber variables and at
+least one strictly positive exponent. Coefficients in $s,c$ have
+degree zero. A monomial is negative if its inverse is positive.
+For a character $T$ let $\Phi_a(T)=F_a(T_+)$, where $T_+$
+retains only positive monomials. For negative monomials in $R_a$ use
+\begin{equation}\label{reflection}
+ R_a(w)R_a(1/(aw))=a .
+\end{equation}
+
+\subsection*{The framed series}
+Number both rows $j$ and columns $i$ from zero. A filling $d$ assigns
+nonnegative integers to boxes, weakly increasing to the right and down
+on each component. Write $|d|$ for their sum. For independent variables
+$x,y_0,\ldots,y_{r-1}$ put
+\[
+ Y=\prod_{a=0}^{r-1}y_a,\qquad \mathsf A_a=\prod_{0\le b<a} y_b,\qquad
+ W=\sum_a \mathsf A_a,\qquad \mathsf V_d=\sum_{a,(i,j)\in\lambda_a}
+        \mathsf A_aY^{i-j}s^jp^{d_{aij}} .
+\]
+Define
+\begin{equation}\label{polar}
+ B_d=W\mathsf V_d^*-(1-Y)\mathsf V_d\mathsf V_d^*,\qquad
+ T_d=B_d+sB_d^*,\qquad U_d=\frac{B_d-B_0}{1-p}.
+\end{equation}
+Here and below the subscript $0$ on a character denotes zero heights.
+In particular $\mathsf V_d \mathsf V_d^*$ includes every ordered pair of components.
+With chamber variables $\mathbf y=(y_a)_a$ the first series is
+\begin{equation}\label{adhm}
+ \AAA_\lambda(x;\mathbf y;s,c)=
+ \Phi_c(T_0)\sum_d x^{|d|}c^{-r|d|}R_c(U_d).
+\end{equation}
+
+\subsection*{The cyclic series}
+Write $o=r-1$ and $\res{t}$ for the representative of $t\bmod r$ in
+$[0,o]$. Define the down steps of a boundary path by their positions
+\begin{equation}\label{abacus}
+ \{t:e_t=1\}=\{r(\lambda_{a,j}-j)+a:0\le a<r,\ j\ge0\},
+\end{equation}
+with zero rows appended. Runner $a$ is the set of positions
+$t\equiv a\bmod r$. Other steps are horizontal, $e_t=0$.
+List the down steps in decreasing order as $t_0,t_1,\ldots$.
+Then $\mu_j=t_j+j-o$ defines a partition, since $t_j$ strictly
+decreases and eventually equals $o-j$. The empty tuple
+gives all positions $t\le o$. Adding a box to a component moves a
+down step from $t$ to a vacant $t+r$. This adds one box on each of
+the diagonals with indices $t,\ldots,t+r-1$ when the index of $(i,j)$
+is $i-j+o$. Indeed the length of diagonal $k$ is
+$\#\{j:t_j>k\}-\max(0,o-k)$, by counting rows $j$ for which
+$0\le k-o+j<\mu_j$. Thus $\mu$ has empty
+$r$-core and $m$ boxes of each color $\res{i-j+o}$. This fixes the
+order of the runners in the $r$-quotient convention.
+
+For a filling $d$ on $\mu$ use \eqref{polar} with
+\[
+ W=1,\qquad Y=X,\qquad \mathsf V_d=\sum_{(i,j)\in\mu}X^{i-j}c^jp^{d_{ij}},
+ \qquad T_d=B_d+cB_d^* .
+\]
+Write $[\,\cdot\,]_r$ for the linear operation killing $X^k$ unless
+$r\mid k$ and taking $X^{rj}$ to $x^j$. Let $d_a$ be the sum of
+heights at color $a$. With chamber variable $x$, set
+\begin{equation}\label{cyc}
+ \CCC_\mu(\mathbf y;x;c,s)=
+ \Phi_s([T_0]_r)\sum_d\left(\prod_a y_a^{d_a}\right)
+                     s^{-d_o}R_s([U_d]_r).
+\end{equation}
+Projection acts on characters before forming Euler products.
+To see the quiver directly, write the three terms of $B_d$ as
+$\operatorname{Hom}(\mathsf V_d,W)$,
+$X\operatorname{End}(\mathsf V_d)$ and
+$-\operatorname{End}(\mathsf V_d)$ in character notation.
+The invariant terms respectively select the framing at $o$,
+maps between successive colors around the cycle, and changes of
+basis within each color. This explains the dimension vector
+$(m,\ldots,m)$. The formulas fix the normalization of both series.
+
+\begin{theorem}\label{main}
+For every $r\ge1$, $m\ge0$ and ordered tuple $\lambda$ as above,
+with $\mu$ given by \eqref{abacus}, one has
+\[
+ \boxed{\AAA_\lambda(x;\mathbf y;s,c)=\CCC_\mu(\mathbf y;x;c,s)}
+ \qquad\text{in }\kk(s,c)[[x,y_0,\ldots,y_{r-1}]] .
+\]
+\end{theorem}
+
+\subsection*{Two ways to obtain one coefficient}
+Take $r=2$ and $\lambda=((1),(1))$, so $\mu=(2,2)$, $o=1$
+and $Y=y_0y_1$. On the framed side the positive vacuum character
+is $2Y+y_1+Yy_0$. For the two fillings of total height one the
+polarization differences are
+\[
+ \begin{aligned}
+ U_{(1,0)}&=p^{-1}+y_0^{-1}-y_1+Yy_0/p,\\
+ U_{(0,1)}&=p^{-1}+y_0-Yy_0+y_1/p .
+ \end{aligned}
+\]
+The monomial $y_0^{-1}$ in the first line contributes the constant
+$c$ at $y_0=0$. With $R_c(p^{-1})=c(1-s)/(1-p)$, extracting
+$xy_1$ gives the sum of the two contributions
+\[
+ \frac{(1-s)(1-c)}{(1-p)^2}
+       \left(p+\frac{1}{pc}\right).
+\]
+On $\mu$ the only filling of weight $y_1$ has height one in
+the southeast box. Directly from \eqref{polar},
+\[
+ ([T_0]_2)_+=x(1+c^{-1}),\qquad
+ [U_d]_2=p^{-1}+x\big((pc)^{-1}-1\big).
+\]
+Thus the coefficient is
+\[
+ \frac{(1-c)(1-s)}{1-p}
+ \left(\frac{1+c^{-1}}{1-p}+\frac{1}{pc}-1\right),
+\]
+the same rational function. Already the coefficient of $y_1$ at
+$x=0$ disappears if one deletes the terms coupling the two runners.
+
+Theorem~\ref{main} compares individual formal series. It does not
+assert diagonal analytic continuation of boundary blocks or identify
+a sum over fixed points with a compact enumerative invariant.
+
+\subsection*{How the proof works}
+In Sections~\ref{s:word} and~\ref{s:char} the construction keeps one copy of the symmetric functions
+per runner and a further copy shared by all steps. Reading slices on
+the separate runners gives the framed series. Reading them on the
+shared space gives the cyclic series, because successive visits to a
+given runner impose the divisibility condition in the projection.
+
+The problem is to exchange the two readings without disturbing
+the labels that persist on inactive runners. Section~\ref{s:local} translates the
+two-factor relations of \cite[\S\S3--4]{CE} into local constraints. They
+leave precisely one free input
+and one free output coordinate per mode on the active pair.
+Preserving them gives a system of matrix equations allowing all
+runners to mix. A single column evolves by a scalar recurrence
+on each runner. Closing the recurrence after one turn determines
+the matrix in Proposition~\ref{periodic} of Section~\ref{s:cyclic}.
+In Section~\ref{s:finite} we distribute the
+degree weights over the times between successive visits. This
+allows the same finite set of slopes to be used at every step,
+to any prescribed precision.
+
+\begin{lemma}\label{regular}
+Both series have coefficients in the stated ring.
+\end{lemma}
+\begin{proof}
+The differences $(p^D-1)/(1-p)$ are finite Laurent polynomials.
+A chamber monomial $Y^k \mathsf A_a/\mathsf A_b$ is positive precisely when
+$rk+a-b>0$, and has degree zero only for $k=0$, $a=b$.
+The cyclic projection preserves the zero part and the sign of retained
+exponents. For either series it therefore suffices to test the
+zero part on one ordinary diagram. Use parameters $(s,c)$ there.
+The two forbidden monomials are $1$ and $sp^{-1}=c^{-1}$.
+A framing letter $s^{-j}p^{-i'}$ has $i'>0$.
+Two distinct boxes of equal content have distinct rows. If the
+first row index exceeds the second by one, the first height is at
+least the second, giving only nonnegative $p$-powers in the difference.
+For the term $Y\mathsf V_d \mathsf V_d^*$ the first content is one less than the
+second. In the same row this gives strictly negative $p$-powers,
+and for row difference one it gives nonnegative $p$-powers.
+These exhaust the possible singularities. Reflection
+\eqref{reflection} gives expansions in the positive chamber.
+Only finitely many fillings occur at any fixed total height.
+\end{proof}
+
+\section{One word for the two series}\label{s:word}
+
+For a cut just before step $t$, let
+\begin{equation}\label{heights}
+ r_t=\sum_{k\ge0}e_{t+kr},\qquad R_t=\sum_{i=0}^{r-1} r_{t+i},
+ \qquad m_t=R_t-R_{t+r}=\sum_{i=0}^{r-1}e_{t+i}.
+\end{equation}
+Thus $r_t-r_{t+r}=R_t-R_{t+1}=e_t$. On runner $a=\res t$ the
+step $t=rn+a$ goes from content $n-1$ to content $n$. On the
+whole path it goes from index $t-1$ to index $t$.
+
+Use the tensor product
+\[
+ \Fock=\bigotimes_{a=0}^{r-1} V_a\otimes V_* ,
+\]
+where each $V_a$ is the space of symmetric functions at $(p,s)$
+and $V_*$ the same space at $(p,c)$. Use monic Macdonald bases
+$P_\alpha$, their duals $Q_\alpha$ and the associated skew functions
+\cite[Ch.~VI]{Mac}. Write $N_a,N_*$ for degree and $\vac$ for the
+tensor of constants. A matrix entry has the earlier label in the row.
+At step $t$ the active spaces are $V_a,V_*$. Every unweighted step
+acts as the identity on all other factors.
+
+For earlier and later partitions $\alpha,\gamma$ on the runner, set
+\[
+ \chi_\alpha=1+(s-1)\sum_{j\ge1}s^{-j}(p^{\alpha_j}-1),\qquad
+ v=\frac{\chi_\alpha-s^{-e}\chi_\gamma}{s-1},\qquad
+ u=\frac{s^e\chi_\gamma^*-s\chi_\alpha^*}{s^{-1}-1},
+\]
+using one-based parts for slice partitions. Put
+\[
+ \Pi_c[Zv]=\exp\sum_{k\ge1}\frac{1-c^k}{k(1-p^k)}
+                          p_k[Z]\psi_k(v),\qquad
+ K_c(v,u)f[Z]=\Pi_c[Zv]f[Z+u],
+\]
+where $\Pi_c[A]$ for a general alphabet $A$ uses $\psi_k(A)$ in
+place of $p_k[Z]\psi_k(v)$, and translation adds $\psi_k(u)$ to $p_k[Z]$.
+The two steps of \cite[(5)--(6)]{CE} are
+\begin{equation}\label{step}
+ (\mathsf T_e)_{\alpha\gamma}=
+ \sigma_e(\alpha,\gamma)K_c(v,u),\qquad
+ \sigma_e(\alpha,\gamma)=
+ \begin{cases}
+ P_{\gamma/\alpha}[1],&e=0,\\
+ Q_{\alpha/\gamma}[1],&e=1 .
+ \end{cases}
+\end{equation}
+The prime $\mathsf T'_e$ interchanges $s,c$ and the two active
+roles, leaving the tensor order fixed. Define the common weight
+\begin{equation}\label{weight}
+ L_t=(x c^{-m_t})^{N_a}
+             (y_a s^{r_{t+1}-r_t})^{N_*}.
+\end{equation}
+
+\begin{proposition}\label{words}
+On a sufficiently large finite interval of steps, with earlier steps
+on the left, one has
+\[
+ \AAA_\lambda=\vac^\tr\left(\prod_t\mathsf T_{e_t}L_t\right)\vac,
+ \qquad
+ \CCC_\mu=\vac^\tr\left(\prod_t\mathsf T'_{e_t}L_t\right)\vac .
+\]
+\end{proposition}
+
+Each product is well defined. A runner label persists until the
+next step on its runner. Its degree occurs once in the weights
+on this interval, whereas a label on $V_*$ contributes its degree
+after every step. The endpoint labels are empty. One may pad the word by initial down steps
+and final horizontal steps. Indeed the empty row of $\mathsf T_1$
+and the empty column of $\mathsf T_0$ are the corresponding unit
+row and column, also after the exchange. We include all nonempty
+slices on every path and a full period of padding at either end.
+
+\section{The two contractions}\label{s:char}
+
+\subsection*{Ordinary slices and the factor of degree zero}
+On a single diagram read each diagonal from southeast to northwest.
+The heights give a partition. Between successive cuts this partition
+grows by a horizontal strip at $e=0$ and shrinks by a horizontal strip
+at $e=1$. The interlacing inequalities are precisely the inequalities
+on neighboring heights. Conversely empty endpoints bound the length
+by the number of preceding horizontal steps and following down steps,
+so every such sequence is a filling.
+
+On a single runner the constant in the chamber variable of $c^{-|d|}R_c(U_d)$ is
+\begin{equation}\label{strip}
+ \prod_{\text{steps}}\sigma_e(\alpha,\gamma)c^{-e|\gamma|}.
+\end{equation}
+This is the termwise formula in the proof of \cite[Prop.~2.1]{CE}.
+Appendix~\ref{s:strip} derives it directly from the one-variable
+branching coefficients, including the padding at the ends of each
+diagonal. We use \eqref{strip} also with $s,c$ interchanged.
+
+\subsection*{Restoring the positive part}
+For a fixed filling, the factor multiplying its chamber constant,
+including the vacuum product, is
+\begin{equation}\label{positive}
+ \exp\sum_{k\ge1}\frac{1-c^k}{k(1-p^k)}\psi_k((T_d)_+).
+\end{equation}
+Indeed $(1-p)(U_d-c^{-1}U_d^*)=T_d-T_0$.
+Reflection \eqref{reflection} and the logarithm of $R_c$ give the
+difference, and $F_c$ restores $T_0$. For the latter identity one can
+take logarithms of $F_c(w)/F_c(pw)=R_c(w)$, which follows by the
+coefficient recurrence. The same argument works after projection
+and exchange, since projection commutes with inversion and with
+multiplication by coefficients in $s,c$. It is applied before the
+operations $\psi_k$ in \eqref{positive}.
+
+\begin{lemma}\label{positivelemma}
+With the runner slices fixed, the positive factor in \eqref{adhm} is
+\[
+ \prod_{t<t'}\Pi_c\left[
+      \left(\prod_{k=t}^{t'-1}y_{\res k}\right)
+       s^{r_{t'}-r_t} u_t v_{t'}\right].
+\]
+For \eqref{cyc}, use slices of $\mu$ and the exchanged alphabets
+$u'_t,v'_t$. The positive factor is
+\[
+ \prod_{\substack{t<t'\\t\equiv t'\pmod r}}
+ \Pi_s\left[x^{(t'-t)/r}c^{R_{t'}-R_t}u'_t v'_{t'}\right].
+\]
+\end{lemma}
+\begin{proof}
+For each component $a$ set
+\[
+ Z_n^a=\sum_{i-j=n}s^jp^{d_{aij}},\qquad
+ D_n^a=(s-1)Z_n^a+s^{\max(0,-n)} .
+\]
+The sum is over its boxes. At $t=rn+a$ the occupied rows on
+the diagonal range from $\max(0,-n)$ to $r_{t+r}-1$.
+Summing the constant geometric progression separately gives
+$D_n^a=s^{r_{t+r}}\chi_\gamma$. Consequently
+\[
+ \frac{D_{n-1}^a-D_n^a}{s-1}=s^{r_t}v_t,\qquad
+ \frac{(D_n^a)^*-s(D_{n-1}^a)^*}{s^{-1}-1}=s^{-r_t}u_t .
+\]
+For the ordered pair $a,b$ and exponent $h$ with $rh+a-b>0$,
+take the second difference on $b$ at $n$ times the first on $a$
+at $n+h$ and sum over $n$. Put $J_h=\sum_n Z_{n+h}^a(Z_n^b)^*$.
+The result is
+\begin{equation}\label{crosschar}
+ s Z_h^a+(Z_{-h}^b)^*+J_{h-1}-(1+s)J_h+sJ_{h+1}.
+\end{equation}
+In detail, the contributions of the empty diagram to the first
+and second differences at $n$ are respectively
+$\ind_{n\le0}s^{-n}$ and $\ind_{n\ge1}s$. Their product at the
+indicated indices vanishes for $h\ge0$. The linear terms are
+\[
+ s\sum_{n\ge1}(Z_{n+h-1}^a-Z_{n+h}^a),\qquad
+ \sum_{n\le-h}s^{-n-h}\big((Z_n^b)^*-s(Z_{n-1}^b)^*\big).
+\]
+These telescope to the first two terms of \eqref{crosschar}.
+Multiplying the remaining differences gives the three quadratic
+terms. This includes $h=0$ when $a>b$.
+
+Now \eqref{crosschar} is exactly the contribution tagged by
+$Y^h \mathsf A_a/\mathsf A_b$ in
+\[
+ T_d=W\mathsf V_d^*+sW^*\mathsf V_d-(1-Y)(1-s/Y)\mathsf V_d \mathsf V_d^* .
+\]
+Here the tags keep track of ordered pairs even when monomials coincide.
+For $t=rn+b$, $t'=r(n+h)+a$, the tag equals
+$\prod_{k=t}^{t'-1}y_{\res k}$. Substitution into \eqref{positive}
+proves the first formula. On the single path of $\mu$ the count
+of remaining down steps is $R_t$. Applying the same calculation
+with $s,c$ exchanged and retaining precisely $r\mid t'-t$ gives
+the second formula.
+\end{proof}
+
+In \eqref{step} a translation at $t$ contracts with a Cauchy
+multiplier at $t'>t$ through the weights on $[t,t')$.
+On $V_*$ their product is
+$\prod_{k=t}^{t'-1}y_{\res k}\,s^{r_{t'}-r_t}$.
+On a particular $V_a$ only the steps of that runner occur, with
+product $x^{(t'-t)/r}c^{R_{t'}-R_t}$ by \eqref{heights}.
+The two empty endpoints therefore give exactly the two products
+of Lemma~\ref{positivelemma}.
+
+\subsection*{The contributions of negative monomials}
+For a monomial of $B_d$ of coefficient $\delta$ and height
+exponent $D$, its contribution to the signed number of negative
+letters of $U_d$, when its chamber exponent is negative, is
+$-\delta D$. This follows by evaluating $(p^D-1)/(1-p)$ at
+$p=1$ for the multiplicity alone. By \eqref{reflection} this is
+the exponent of $c$ contributed to the chamber constant. After
+exchange the base is $s$.
+
+\begin{proof}[Completion of the proof of Proposition~\ref{words}]
+First consider a unit of height on a cut $t$ of runner $a$.
+Terms entirely on that runner, with one copy of $c^{-|d|}$ for
+its heights, give \eqref{strip}. For another runner $b$ put
+$t'=\min\{j>t:\res j=b\}$ and let $l_j$ count the boxes on the
+runner cut $j$. The extra framing term contributes $\ind_{t>b}$.
+A pair of boxes at cuts $u<v$ on different runners contributes
+the height at $u$ minus the height at $v$ from $-\mathsf V_d\mathsf V_d^*$.
+The term $Y\mathsf V_d\mathsf V_d^*$ cancels it precisely when $v-u>r$.
+The net exponent from $b$ is therefore
+\[
+ \ind_{t>b}-l_{t'-r}+l_{t'}
+   =\ind_{t>b}+\ind_{t'\le b}-e_{t'}=1-e_{t'} .
+\]
+Subtracting the remaining $r-1$ copies of the height from the
+prefactor in \eqref{adhm} and including $-e_t$ from \eqref{strip}
+gives $-m_t$.
+
+On $\mu$, write $n_t$ for the diagonal length and put
+\[
+ g_t=\ind_{t\le o},\qquad f_t=n_{t-1}-n_t=e_t-g_t,\qquad
+ w_t=\sum_{k\ge0}g_{t+kr}.
+\]
+Each move in \eqref{abacus} removes and inserts one down step
+on the same runner. Thus $\sum_{k\in\Z} f_{t+kr}=0$.
+We compare the prefactor and negative letters with and without
+projection. The zero letters are identical. For a unit of height
+at $t$, the projected exponent is
+\begin{equation}\label{retained}
+ -\ind_{t\le o,\ \res t=o}
+       +\sum_{k\ge1}(f_{t-kr}+f_{t+kr+1}).
+\end{equation}
+Indeed the framing retains $t>o$ with $\res t=o$, and the
+prefactor subtracts one at every cut of that color. In the
+quadratic term a pair at distance $kr$ contributes from
+$-\mathsf V_d \mathsf V_d^*$, and one at distance $kr+1$ contributes with
+opposite sign from $X\mathsf V_d \mathsf V_d^*$. For each $k\ge1$ the result is
+\[
+ (n_{t+kr}-n_{t-kr})-(n_{t+kr+1}-n_{t-kr-1})
+       = f_{t-kr}+f_{t+kr+1}.
+\]
+By the runner sum, the first sum of $f$ in \eqref{retained} is
+$-r_t+w_t$ and the second is $r_{t+1}-w_{t+1}-f_{t+1}$.
+Since $w_t-w_{t+1}=\ind_{t\le o,\ \res t=o}$, the projected
+exponent is $r_{t+1}-r_t-f_{t+1}$. Without projection the
+prefactor is $s^{-|d|}$ and only pairs at distance one survive
+cancellation. The exponent is $-g_t+n_{t+1}-n_{t-1}=-e_t-f_{t+1}$.
+Correcting \eqref{strip} by their difference changes $-e_t$
+to $r_{t+1}-r_t$ as claimed.
+
+The sizes of the later slices are exactly the heights counted by
+$x$ on the runners and by $y_{\res t}$ on the whole path. The
+constants just computed and the contractions in
+Lemma~\ref{positivelemma} now give \eqref{weight} for both words.
+\end{proof}
+
+\section{A change of basis at a single slope}\label{s:local}
+
+We work temporarily over $\kk(s^{1/2},c^{1/2})$ with independent
+counting variables adjoined. A positive ray has primitive direction
+$(d_0,h_0)$, slope $h_0/d_0$, and modes $(d,h)=k(d_0,h_0)$ for
+$k\ge1$. For each mode put
+\[
+ C=c^d,\qquad S=s^h,\qquad \rho=s^{h/2},\qquad
+ \beta=(1-S)/\rho .
+\]
+We order matrices on the active pair by runner first, then $*$.
+When embedding two-dimensional operators we use the identity
+on the other runners. We extend the corresponding row and column
+vectors by zeros.
+
+\subsection*{The two-space input}
+At a fixed position in the boundary word we now vary a cut in
+the ordered slopes of the quantum toroidal factorization. We call this a toroidal cut to distinguish
+it from the position between two consecutive steps.
+For a fixed active pair the cuts $J$ of \cite[(10)]{CE} are
+matrices with finite entries, tensored here with spectator identities.
+They divide the ordered rays into high and low factors. The upper
+and lower endpoint matrices are, by \cite[Prop.~3.2]{CE},
+\begin{equation}\label{ends}
+ \mathsf T_0,\qquad \nn\mathsf T'_0\nn^{-1},
+ \qquad \nn=c^{\sum_a N_a}s^{-N_*}.
+\end{equation}
+The extra runner factors of $\nn$ commute with the active step.
+At one ray $J$ denotes the cut with that ray still low, and $J^-$
+the cut with the ray moved high.
+
+For a fixed ray each mode has a creation $A_i$ and normalized
+annihilation $l_i$ in each factor, with $[l_i,A_j]=\delta_{ij}$.
+Here $i,j$ index factors. Different modes commute. The creation
+degrees are $d$ on every runner and $h$ on $V_*$, and annihilation
+has the opposite degrees. We use the normalization at the start
+of \cite[\S4]{CE} on each copy. This makes $\Fock$ polynomial in
+the creations over the joint kernel of the annihilations. Indeed
+$\sum_{j\ge0}(-A)^jl^j/j!$ projects to $\ker l$ for one pair, and
+Taylor expansion with these projections gives the decomposition
+degree by degree.
+
+Let $\Gamma(G)$ send each creation generator to the linear
+combination given by the corresponding column of $G$ and act
+trivially on the joint kernel. Matrices are specified separately
+in each mode. Each such ray substitution has finite rows and columns,
+since it preserves the grading
+\[
+ h_0\sum_a N_a+d_0 N_* .
+\]
+All substitutions below are simultaneous on the modes of a ray.
+Write $\mathcal K_J$ for the divided-power kernel, obtained by
+applying $J$ to $\exp(\sum_k z_k^\tr w_k)$ in the polynomial
+variables $z_k$, with $w_k$ dual input variables. Coefficients
+between joint-kernel labels are understood. We suppress the mode
+index when giving a single block.
+
+The cut equations \cite[(11), proof of Lemma~4.1]{CE} become
+\begin{equation}\label{pde}
+ \partial_{w,\eta}\mathcal K_J=z^\tr\eta'\mathcal K_J,\qquad
+ \partial_{z,\xi'^\tr}\mathcal K_J=\xi w\,\mathcal K_J ,
+\end{equation}
+where
+\[
+ \eta=(1,-\rho)^\tr,\quad \eta'=(1,-C\rho)^\tr,\qquad
+ \xi=(C-1,\beta/S),\quad \xi'=((C-1)/S,\beta/S).
+\]
+The change of cut \cite[(15)]{CE} multiplies the kernel by
+\begin{equation}\label{bilinear}
+ \exp\sum_k z_k^\tr(E_k-D_k)w_k,\qquad
+ D=\begin{pmatrix}1&0\\-\rho(C-1)&1\end{pmatrix},
+ \quad E=\begin{pmatrix}1&\beta\\0&1\end{pmatrix}.
+\end{equation}
+These facts precede the choice of a two-dimensional substitution
+in that argument. We also use its interval factorization and its
+adjoint on the ray generators, recalled below.
+
+\begin{lemma}\label{horizontal}
+Put $b=(\beta,1-C)^\tr$ and $\ell=(\rho,1)$. Suppose in each mode
+that two $(r+1)$-dimensional matrices satisfy
+\begin{equation}\label{relations}
+ G b=b,\qquad \ell H=\ell,\qquad D H=G E .
+\end{equation}
+Then $J\Gamma(H)=\Gamma(G)J^-$.
+\end{lemma}
+\begin{proof}
+Divide $\mathcal K_J$ by $\exp(\sum_k z_k^\tr D_k w_k)$.
+Since $D\eta=\eta'$ and $\xi'D=\xi$, both directional derivatives
+of the quotient vanish. The spectator identity kernels have
+also been divided out. In the active plane $\xi'b=0$ and
+$\ell\eta=0$, so the quotient is an arbitrary series
+$\mathcal B$ in the pairs $(z_k^\tr b_k,\ell_k w_k)_k$ with
+joint-kernel matrix coefficients. These variables may be coupled
+across modes. The kernel of $J^-$ has the same $\mathcal B$ and
+$E$ in place of $D$ by \eqref{bilinear}. The two desired kernels
+are $\mathcal K_J(z,Hw)$ and $\mathcal K_{J^-}(G^\tr z,w)$.
+The last equation of \eqref{relations} identifies the exponentials
+and the first two identify all the arguments of $\mathcal B$.
+This comparison is coefficientwise. The fixed weighted grading
+bounds the modes in each substitution, and a coefficient of the
+bilinear multiplier uses only the modes present in that monomial.
+\end{proof}
+
+\subsection*{The downward step}
+Let a bar invert $s^{1/2},c^{1/2}$ and fix counting variables.
+On matrix entries let $\ad$ mean bar followed by adjunction for
+the original Macdonald forms. Thus if $b_I$ is the reciprocal
+squared norm of basis vector $I$, then
+$M^\ad[I,I']=(b_I/b_{I'})\overline{M[I',I]}$.
+By \cite[\S4, The downward step]{CE},
+$\mathsf T_0^\ad=\mathsf T_1$ and similarly for the prime.
+As $\nn^\ad=\nn^{-1}$, the endpoints of the adjoint cuts are
+\eqref{ends} with $0$ changed to $1$ on the steps.
+
+In each mode put
+\[
+ B=\diag(1-C,\ldots,1-C,1-S),\qquad
+ R|_{a,*}=\diag(S,C).
+\]
+The ray adjoint in the same calculation of \cite[\S4]{CE} is
+$A_i^\ad=\omega B_{ii}l_i$, $l_i^\ad=A_i/(\omega B_{ii})$,
+with the same nonzero scalar $\omega$ on the two factors, hence
+also on every copy of a runner. It follows that
+\begin{equation}\label{flat}
+ \Gamma(U)^\ad=\Gamma(U^\flat),\qquad
+ U^\flat=B^{-1}\overline U^{\,\tr} B .
+\end{equation}
+Indeed for a column $v$ and a row $q$ Taylor expansion gives
+$\Gamma(1+vq)=\sum_{j\ge0} A_v^j l_q^j/j!$, with
+$A_v=\sum_i v_i A_i$ and $l_q=\sum_i q_i l_i$.
+Adjunction interchanges the two linear forms and cancels $\omega$.
+Elementary shears and diagonal scalings generate the invertible
+matrices, and both sides reverse products.
+
+\begin{lemma}\label{down}
+If $G,H$ are invertible and satisfy \eqref{relations}, then
+\[
+ J^\ad\Gamma(R H R^{-1})=\Gamma(G)(J^-)^\ad .
+\]
+\end{lemma}
+\begin{proof}
+Write $H_1=R H R^{-1}$. Choose $M,L$ with
+$M^\flat=H_1^{-1}$ and $L^\flat=G^{-1}$.
+The desired identity follows by applying $\ad$ to
+$J\Gamma(L)=\Gamma(M)J^-$ and moving the inverse substitutions
+to the other sides. We verify \eqref{relations} for $M,L$.
+Using \eqref{flat}, their equations are equivalent to
+\begin{equation}\label{tests}
+ \overline b^{\,\tr} B H_1=\overline b^{\,\tr} B,\qquad
+ G B^{-1}\overline\ell^{\,\tr}=B^{-1}\overline\ell^{\,\tr},\qquad
+ D^\flat H_1=G E^\flat .
+\end{equation}
+Indeed $\overline M^\tr=B H_1^{-1} B^{-1}$ and
+$\overline L^\tr=B G^{-1} B^{-1}$. For the last test, applying
+$\flat$ to $D L=M E$ gives $G^{-1}D^\flat=E^\flat H_1^{-1}$.
+The first two hold because $\overline b^{\,\tr} B R$ is proportional
+to $\ell$ and $B^{-1}\overline\ell^{\,\tr}$ is proportional to $b$.
+
+For the third, put $q=\ell D^{-1}=(\rho C,1)$ and
+$q'=\ell E^{-1}=(\rho,S)$ on the pair, extended by zeros.
+Then $qG=q'$. Direct multiplication gives
+\[
+ D^\flat=\begin{pmatrix}1&-\beta/C\\0&1\end{pmatrix},
+ \qquad E^\flat=\begin{pmatrix}1&0\\(C-1)/\rho&1\end{pmatrix},
+ \qquad
+ D^\flat R D^{-1}=1-bq,\quad E^\flat R E^{-1}=1-bq'.
+\]
+Consequently
+\[
+ D^\flat R D^{-1}G=(1-bq)G=G-bq'=G(1-bq')=G E^\flat R E^{-1}.
+\]
+This equality is on the entire generator space. Multiplying by
+$E R^{-1}$ proves the last test. The adjunction took place on a
+single ray, where both substitutions have finite rows and columns.
+\end{proof}
+
+\section{The periodic change of basis}\label{s:cyclic}
+
+We first remove the height factors in \eqref{weight}. For one
+mode put
+\begin{equation}\label{prefix}
+ X_0=x^d,\quad Y_i=y_{\res{t+i}}^h,\quad
+ u_i=C^i\prod_{0\le j<i}Y_j,\quad z=\frac{u_r}{X_0}.
+\end{equation}
+Here $u_i,z$ are scalars local to the matrix calculation.
+Use indices $0,\ldots,r-1$ for the runners in order of next
+occurrence starting with $t$, and index $*$ for $V_*$. In fixed
+runner labels let $L_t^0$ multiply the current runner generator by
+$X_0$, the last generator by $Y_0$, and all others by one.
+
+A change of basis at cut $t$ must give the one at cut $t+1$ after
+crossing the step and its degree weight. Without the height factors
+the problem repeats after $r$ steps. In particular the unknown at
+the starting cut has to solve a periodic system. The multiplier
+$z$ is the same for every starting point, whereas the prefixes $u_i$
+record how long each runner waits.
+
+\begin{proposition}\label{periodic}
+There is a unique $r$-periodic family $K_t$ of matrices in fixed
+runner labels for which
+\[
+ G=K_t,\qquad H=L_t^0 K_{t+1}(L_t^0)^{-1}
+\]
+satisfy \eqref{relations} at every step. Its entries in the order
+of next occurrence are
+\begin{equation}\label{matrix}
+\begin{aligned}
+ (1-z)K_{**}&=S-z,&
+ (1-z)K_{ii}&=1-z/C,\\
+ (1-z)K_{i*}&=\frac{\beta z}{C u_i},&
+ (1-z)K_{*i}&=\rho(1-C)u_i,\\
+ (1-z)K_{ij}&=\frac{C-1}{C}\frac{u_j}{u_i}
+ \begin{cases}1&i<j,\\ z&i>j.\end{cases}
+\end{aligned}
+\end{equation}
+These matrices are invertible over the rational function field.
+\end{proposition}
+\begin{proof}
+Write $K_t=\left(\begin{smallmatrix}U&P\\Q&A\end{smallmatrix}\right)$
+with $A$ scalar. The equations $K_tb=b$ and $qK_t=q'$ are
+equivalent to
+\begin{equation}\label{colrow}
+ U_{i0}=\delta_{i0}+\frac{C-1}{\beta}P_i,\qquad
+ Q_j=\rho\delta_{0j}-\rho C U_{0j},\qquad
+ A=S-\rho C P_0 .
+\end{equation}
+Indeed the remaining equation $\beta Q_0+(1-C)A=1-C$ follows
+from these three. The blocks of $D^{-1}K_t E$ in the same order
+are
+\begin{equation}\label{newblock}
+ U,\qquad C P_i+\beta\delta_{i0},\qquad
+ (Q_j+\rho(C-1)\delta_{0j})/C,\qquad A .
+\end{equation}
+Thus a fixed runner $a$ in the column $P$ satisfies
+\[
+ P_a(t+1)=Y_0 X_0^{-\ind_{a=\res t}}
+               \big(CP_a(t)+\beta\ind_{a=\res t}\big),
+\]
+where the subscript now refers to its fixed label.
+For $a=\res{t+i}$ the single inhomogeneous term occurs after
+the first $i$ multipliers, whose product is $u_i$. Through a
+whole period this gives
+\[
+ P_a(t+r)=z P_a(t)+\frac{\beta z}{C u_i}.
+\]
+Since $1-z\ne0$, periodicity forces the column in \eqref{matrix}.
+The runner block evolves in fixed labels by
+\[
+ U_{ab}(t+1)=X_0^{\ind_{b=\res t}-\ind_{a=\res t}} U_{ab}(t).
+\]
+At each step \eqref{colrow} fixes the current column. In one period
+each column is fixed once. Transporting its entries back to the
+starting point determines $U$, and hence $Q,A$ at every step.
+
+For existence, \eqref{matrix} satisfies \eqref{colrow} directly.
+Let $u'_i$ be the prefix at the next step for the runner formerly
+indexed by $i$. Then $u'_i=u_i/(CY_0)$ for $i>0$ and
+$u'_0=zX_0/(CY_0)$. The old index zero is now last. In the block
+$U$ the extra $z$ in $u'_0$ exactly accounts for the changed
+order, and conjugation cancels the factor $X_0$.
+For the last column, conjugation gives $CP_i$ for $i>0$ and
+$\beta/(1-z)=CP_0+\beta$ for $i=0$. For the last row it gives
+$Q_j/C$ for $j>0$ and $zQ_0/C$ for $j=0$. The latter equals
+$(Q_0+\rho(C-1))/C$. The corner is unchanged. These are
+\eqref{newblock}. Finally set $X_0^{-1}=0$ with the $Y_i$ fixed.
+The last column then vanishes above $S$ and the runner block
+is upper triangular with diagonal one. The determinant specializes
+to $S\ne0$.
+\end{proof}
+
+\subsection*{Reinstating the heights}
+Let $\LL_t$ be the diagonal matrix on the generators induced by
+$L_t$ in \eqref{weight}. Its two active entries are
+$X_0 C^{-m_t}$ and $Y_0 S^{r_{t+1}-r_t}$.
+Define a diagonal $B_t$ by giving runner $\res{t+i}$ the entry
+$C^{-R_{t+i}}S^{-r_{t+i}}$ for $0\le i<r$, and giving $*$ the
+entry $C^{-R_t}S^{-r_t}$. The two active entries coincide. Set
+\begin{equation}\label{gauge}
+ G_t=B_t K_t B_t^{-1},\qquad H_t=\LL_t G_{t+1}\LL_t^{-1}.
+\end{equation}
+Then
+\[
+ \LL_t B_{t+1}B_t^{-1}=R^{e_t} L_t^0 .
+\]
+Indeed the active runner ratio in $B$ is $C^{m_t}S^{e_t}$,
+the $*$ ratio is $C^{e_t}S^{r_t-r_{t+1}}$, and every other ratio
+is one. Hence
+\[
+ H_t=R^{e_t}D^{-1}G_t E R^{-e_t}.
+\]
+The equations \eqref{relations} for $G_t,D^{-1}G_tE$ are
+unchanged by the conjugation with $B_t$. Lemmas~\ref{horizontal}
+and \ref{down} give, on each ray,
+\begin{equation}\label{single}
+ J_{e_t}\Gamma(H_t)=\Gamma(G_t)J_{e_t}^- ,
+ \qquad (J_0,J_0^-)=(J,J^-),\quad
+ (J_1,J_1^-)=(J^\ad,(J^-)^\ad).
+\end{equation}
+Here the subscript on $J_e$ denotes the step type at a fixed slope. The use of the next occurrence in $B_t$ keeps the conjugation
+constant on each inactive runner until its turn.
+
+\section{Finite cancellation at every precision}\label{s:finite}
+
+We prove the identity using only finite products of ray
+substitutions. Two points require care. A runner waits through
+$r-1$ intermediate cuts without a degree weight, and the rational
+slopes are dense.
+
+\subsection*{A degree at every cut}
+Substitute $x\mapsto\eps^r x$, $y_a\mapsto\eps y_a$, and work over
+\[
+ \mathbb K=\kk(s^{1/2},c^{1/2},x,\mathbf y).
+\]
+Write a superscript $(\eps)$ for the substitution and put
+\[
+ N_{\rm tot}=\sum_a N_a+N_*,\qquad
+ D_t^0=\eps^{\sum_{i=0}^{r-1}iN_{\res{t+i}}},\qquad
+ \widetilde L_t=D_t^0 L_t^{(\eps)}(D_{t+1}^0)^{-1}
+                   =\eps^{N_{\rm tot}}L_t .
+\]
+The active runner acquires exponent $r-(r-1)=1$, every other
+runner acquires $i-(i-1)=1$, and $*$ already has exponent one.
+Since $D_t^0$ commutes with either step at $t$ and fixes the vacuum
+and its dual, the replacement by $\widetilde L_t$ preserves the
+two rescaled vacuum entries.
+
+On the generators let $\Delta_t$ have entries $\eps^{id}$ on
+runner $\res{t+i}$ and one on $*$. Use
+\[
+ \widetilde G_t=\Delta_t G_t^{(\eps)}\Delta_t^{-1},
+ \qquad \widetilde H_t=\Delta_t H_t^{(\eps)}\Delta_t^{-1}.
+\]
+Equation \eqref{single} persists since $\Delta_t$ is the identity
+on the active pair. On the whole ray we have
+\begin{equation}\label{post}
+ \Gamma(\widetilde H_t)
+     =\widetilde L_t\,\Gamma(\widetilde G_{t+1})\,\widetilde L_t^{-1}.
+\end{equation}
+In fact degree operators scale the creation generators by their
+degrees and preserve the graded joint kernel. Their actions on that
+kernel cancel under conjugation.
+
+\begin{lemma}\label{ord}
+For total partition sizes $|I|,|I'|$, a finite product $\GG$ of
+$\Gamma(\widetilde G_t)$ over rays at a fixed step and the
+corresponding product $\HH$ of $\Gamma(\widetilde H_t)$ satisfy
+\[
+ \ord_\eps \GG[I,I']\ge\max(0,|I'|-|I|),\qquad
+ \ord_\eps \HH[I,I']\ge\max(0,|I|-|I'|).
+\]
+\end{lemma}
+\begin{proof}
+In \eqref{matrix}, after rescaling and diagonal conjugation, the
+effective prefix orders are $i(h-d)$ and the order of $z$ is
+$r(h-d)$. The factors from $B_t$ are units of order zero.
+Put $\delta=h-d$. The orders in positions $i* , *i$ are
+\[
+ \begin{cases}
+ ((r-i)\delta,i\delta),&\delta>0,\\
+ (i|\delta|,(r-i)|\delta|),&\delta<0 .
+ \end{cases}
+\]
+Every runner-to-runner entry has nonnegative order, since its
+off-diagonal numerator has order $(j-i+r\ind_{i>j})\delta$
+and the denominator has order $\min(0,r\delta)$.
+The diagonal entries are regular as well. For $\delta=0$ leave
+$1-z$ in the rational function field, where it is nonzero.
+Thus a decrease of degree by $a>0$ contributes a factor of $\eps^a$.
+The polynomial decomposition is homogeneous in all factors and
+independent of $\eps$. This gives the first bound on each ray,
+and \eqref{post} adds $|I|-|I'|$ to the corresponding order at
+the next step. The two bounds are separately preserved by
+multiplication, by the triangle inequality for positive parts.
+\end{proof}
+
+\subsection*{Omitting intervals of slopes}
+For an integer $M\ge1$, retain only the rays in
+\[
+ \mathcal R_M=\{(d_0,h_0):d_0,h_0>0,\ \gcd(d_0,h_0)=1,\
+                               \max(d_0,h_0)\le M\}.
+\]
+We retain the whole ray at each chosen slope. A gap is the open
+interval between consecutive chosen slopes, or between a chosen
+slope and an endpoint. Both adjacent chosen rays are excluded.
+
+\begin{lemma}\label{gap}
+The actual cuts on the two sides of any gap have identical entries
+for $|I|,|I'|\le M$. This holds for either step type.
+\end{lemma}
+\begin{proof}
+For the horizontal cut use the interval identity in the proof of
+\cite[Prop.~4.2]{CE}. For upper and lower cuts $J_u,J_l$ bordering
+the gap, the partial transpose in the second active factor satisfies
+\[
+ J_l^{t_2} Q_{\rm gap}=F_{\rm gap}J_u^{t_2}.
+\]
+Here $F_{\rm gap}$ comprises the raising ray exponentials and
+$Q_{\rm gap}$ the lowering exponentials, with the central weights of
+\cite[(10)]{CE}. This is the splitting of the two ordered path sums
+at the ends of the interval. Each edge of $F_{\rm gap}$ raises the
+two active degrees by $(d,h)$ and each edge of $Q_{\rm gap}$ lowers
+them by $(d,h)$. Every such edge has $\max(d,h)>M$. For an entry
+of the partial transpose whose two output degrees and two input
+degrees are all at most $M$, the outermost raising or lowering edge
+is therefore impossible. Only the identity terms of $F_{\rm gap}$
+and $Q_{\rm gap}$ contribute. Undoing the partial transpose exchanges
+the two $*$ labels with norm factors and leaves this componentwise
+bound unchanged. The desired total-degree range lies inside it.
+The downward case follows by adjunction.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{main}]
+Form the finite products in decreasing slope order
+\[
+ P_t=\prod_{\mathcal R_M}^{\searrow}\Gamma(\widetilde G_t),
+ \qquad
+ \widehat P_t=\prod_{\mathcal R_M}^{\searrow}\Gamma(\widetilde H_t)
+          =\widetilde L_t P_{t+1}\widetilde L_t^{-1}.
+\]
+Each factor fixes the vacuum and its dual. Indeed a positive
+degree monomial in the creations still has positive degree after
+substitution, and the joint kernel is graded.
+At step $t$, set $e=e_t$ and define
+\[
+ E_t=\mathsf T_e\widehat P_t-P_t\nn\mathsf T'_e\nn^{-1}.
+\]
+Telescope from the upper endpoint to the lower endpoint of
+\eqref{ends}. At each retained ray the difference vanishes by
+\eqref{single}. The remainder is a finite sum over the gaps of
+\[
+ \GG_{\rm above}\,(J_u-J_l)\,\HH_{\rm below},
+\]
+using the cuts of the chosen step type. Here the left product uses
+all retained rays above the gap and the right product all those
+below it. Both are finite products with finite rows and columns.
+If a middle entry with labels $K,L$ survives, then $|K|>M$ or
+$|L|>M$ by Lemma~\ref{gap}. Lemma~\ref{ord} gives
+\begin{equation}\label{defect}
+ \ord_\eps E_t[I,I']+\max(|I|,|I'|)>M .
+\end{equation}
+Indeed the left factor has order at least $(|K|-|I|)_+$ and the right
+one at least $(|L|-|I'|)_+$. If $|K|>M$ the former suffices, and
+if $|L|>M$ the latter suffices. All cuts are independent of $\eps$.
+
+Set $S_t=P_t\nn$. The exact one-step equality with its error is
+\[
+ \mathsf T_e\widetilde L_t S_{t+1}
+  = S_t\mathsf T'_e\widetilde L_t+E_t\widetilde L_t\nn .
+\]
+Insert $S$ at the right vacuum and move it through the finite word
+from right to left. In each error term $\widetilde L_t$ contributes $\eps^{|I'|}$
+on the right of $E_t$. On the left $\widetilde L_{t-1}$
+contributes $\eps^{|I|}$, with $|I|=0$ at the left endpoint. Hence every error vanishes modulo $\eps^{M+1}$ by
+\eqref{defect}. These products are coefficientwise finite. Every
+ordinary cut has a degree weight, and at the one moving substitution
+a fixed row has finite support. At the left endpoint the dual vacuum
+removes the last $S$.
+
+Proposition~\ref{words} now gives equality after rescaling through
+order $M$ for every $M$. The substitution into $\mathbb K[[\eps]]$
+is injective on the ring of Theorem~\ref{main}, since all variable
+weights are positive and each weighted homogeneous part is a
+polynomial in independent variables. Lemma~\ref{regular} gives
+the result over the original coefficient field.
+\end{proof}
+
+\subsection*{Acknowledgment}
+I thank Amer Iqbal for suggesting that the fixed-diagram identity
+be studied in a family of theories of varying rank.
+
+\appendix
+\section{The strip weight of one filling}\label{s:strip}
+
+Here is a direct verification of \eqref{strip}. It also specifies
+the zero entries used to pad a slice in the branching rule.
+For integer $D$ put
+\[
+ B_k(D)=\frac{(s^{k+1};p)_D}{(ps^k;p)_D},\qquad
+ (u;p)_{-D}=1/(up^{-D};p)_D\quad(D\ge0).
+\]
+Take the quotient as a rational function of a generic variable
+in place of $s^k$ before specializing, cancelling common factors.
+In the products below interlacing gives $D\ge0$ for $k\ge0$
+and $D\le0$ for $k<0$. The two reversals on these terms are
+\begin{equation}\label{reversal}
+ R_c\left(s^{-k}\frac{p^{-D}-1}{1-p}\right)=c^D B_k(D),
+ \qquad B_k(-D)=c^D B_{-1-k}(D).
+\end{equation}
+They follow by reversing the finite products. The first argument
+of $R_c$ is a character.
+
+Write $\tau^n$ for the slice of content $n$, padded to the number
+$l_n$ of boxes there. Set
+\[
+ L_a(\tau)=\prod_{i=1}^a B_{a-i}(\tau_i),\qquad
+ F_j(\tau)=\prod_{1\le i<k\le a} B_{k-i+j}(\tau_i-\tau_k),
+ \qquad a=\text{padded length of }\tau
+\]
+for $j=0,-1$. We use $L_a$ also on a sequence padded or restricted
+to its first $a$ entries. The symbols in this appendix are local.
+
+Consider the step to content $n$. Write $\alpha=\tau^{n-1}$,
+$\gamma=\tau^n$, $A=l_{n-1}$, $G=l_n$, $g=\ind_{n\le0}$, and
+$e=e_n$, so $G=A+g-e$. Define the two products
+\[
+ D(\gamma)=\prod_{i,j=1}^G B_{i-j}(\gamma_j-\gamma_i),\qquad
+ Z_n=\prod_{i=1}^A\prod_{j=1}^G B_{i-j-e}(\gamma_j-\alpha_i).
+\]
+The constant of $c^{-|d|}R_c(U_d)$ in the chamber variable is
+\begin{equation}\label{ordinary}
+ c^{-\sum_{n<0}|\tau^n|} L_{l_0}(\tau^0)
+                         \prod_n\frac{Z_n}{D(\tau^n)} .
+\end{equation}
+Indeed the three types of zero letters are the framing at zero,
+the pairs at equal content and the pairs from consecutive contents.
+The row of part $i$ before the step is the number of remaining
+down steps minus $i$. The same count after the step is smaller by
+$e$, giving $i-j-e$ in $Z_n$. Formula \eqref{reversal} now gives
+the displayed factors. For a unit of height at $n$ the power of $c$
+from those zero letters is $\ind_{n=0}+l_{n-1}-l_{n+1}$.
+The prefactor and negative letters give
+$-\ind_{n\le0}+l_{n+1}-l_{n-1}$, since only pairs at distance one
+survive. Their sum is $-\ind_{n<0}$.
+
+Use \eqref{reversal} on the pairs $i<j$ in $D(\gamma)$ and the
+pairs $i<j+e$ in $Z_n$. Interlacing ensures all remaining height
+differences are nonnegative. We obtain
+\[
+ \begin{aligned}
+ D(\gamma)&=c^{\sum_i(G+1-2i)\gamma_i}F_0(\gamma)F_{-1}(\gamma),\\
+ Z_n&=c^{\sum_i(A+g-i)\alpha_i-\sum_j(j-1+e)\gamma_j}\,Z_n^+ .
+ \end{aligned}
+\]
+Here $Z_n^+$ denotes the product with the indicated factors reversed
+and their powers of $c$ removed. For part $i$ of $\tau^n$ the
+exponent from the incoming and outgoing $Z$ and the denominator is
+\[
+ -(i-1+e_n)+(l_n+\ind_{n<0}-i)-(l_n+1-2i)
+ =\ind_{n<0}-e_n.
+\]
+After \eqref{ordinary} this leaves the power required in
+\eqref{strip}.
+
+It remains to verify
+\begin{equation}\label{pad}
+ Z_n^+=\sigma_e(\alpha,\gamma) F_0(\alpha)F_{-1}(\gamma)
+          \left(\frac{L_G(\gamma)}{L_A(\alpha)}\right)^{1-g}.
+\end{equation}
+Let $\widehat\gamma$ be $\gamma$ padded to $A+1$.
+The one-variable Macdonald branching formula
+\cite[Ch.~VI, \S\S6--7]{Mac}, in the product form of
+\cite[(17)--(20)]{BBC}, gives
+\[
+ \sigma_e(\alpha,\gamma)=
+ \frac{\displaystyle\prod_{1\le i\le j\le A}
+             B_{j-i}(a_{ij}) B_{j-i}(b_{ij})}
+      {F_0(\alpha) F_{-1}(\widehat\gamma)},\qquad
+ (a_{ij},b_{ij})=
+ \begin{cases}
+ (\gamma_i-\alpha_j,\alpha_i-\gamma_{j+1}),&e=0,\\
+ (\alpha_i-\gamma_j,\gamma_i-\alpha_{j+1}),&e=1 .
+ \end{cases}
+\]
+Partitions in this formula are continued by zero. Extending the
+branching product from the length of $\alpha$ to $A$ does not
+change it. In each extra column $j$ we have $\alpha_j=\gamma_{j+1}=0$
+by interlacing, so the two numerator factors cancel the corresponding
+denominator factors. For $e=0$ the
+two products use respectively the unreversed and reversed pairs
+of $Z_n^+$, and for $e=1$ the order is reversed. The extra factors
+occur only at the padded end. With $L=L_A(\alpha)$, $M=L_A(\gamma)$
+and $N=L_G(\gamma)$, the ratios are
+\[
+\begin{array}{c|c|c|c}
+ (e,g)&G&\text{branching numerator}/Z_n^+
+              &F_{-1}(\widehat\gamma)/F_{-1}(\gamma)\\ \hline
+ (0,1)&A+1&1&1\\
+ (0,0)&A&L&N\\
+ (1,1)&A&M&M\\
+ (1,0)&A-1&LM&MN
+\end{array}
+\]
+Indeed the missing $j=A$ terms give the third column. Appending
+a zero to length $a$ multiplies $F_{-1}$ by $L_a$, giving the
+fourth. This proves \eqref{pad}. The $F$ factors cancel between
+adjacent steps in \eqref{ordinary}. The ratios of $L$ telescope
+over $n>0$ to $1/L_{l_0}(\tau^0)$, cancelling the framing.
+This proves \eqref{strip} for each filling.
+
+\begin{thebibliography}{JKN+26}
+\raggedright
+\bibitem[BBC20]{BBC}
+G.~Barraquand, A.~Borodin and I.~Corwin,
+\emph{Half-space Macdonald processes}, Forum Math. Pi \textbf{8}
+(2020), e11. \href{https://doi.org/10.1017/fmp.2020.3}{doi:10.1017/fmp.2020.3}.
+\bibitem[CDZ21]{cdz} S.~Crew, N.~Dorey and D.~Zhang, \emph{Blocks and vortices in the 3d ADHM quiver gauge theory}, J.~High Energy Phys. (2021), no.~3, 234. \href{https://doi.org/10.1007/JHEP03(2021)234}{doi:10.1007/JHEP03(2021)234}.
+\bibitem[JKN+26]{JKN}
+J.~Jiang, T.~Kimura, S.~Nawata, G.~Noshita and J.~Zheng,
+\emph{Three-dimensional spiked quiver theory and the tetrahedron
+Pandharipande--Thomas vertex}, preprint, 2026,
+\href{https://arxiv.org/abs/2611.36360v1}{arXiv:2611.36360v1}.
+\bibitem[KZ23]{kz} P.~Koroteev and A.~Zeitlin, \emph{3d mirror symmetry for instanton moduli spaces}, Comm. Math. Phys. \textbf{403} (2023), 1005--1068. \href{https://doi.org/10.1007/s00220-023-04831-5}{doi:10.1007/s00220-023-04831-5}.
+\bibitem[LR26]{LR}
+J.~Lyu and R.~Rim\'anyi,
+\emph{Goresky--MacPherson duality for bow varieties of affine type $A$},
+preprint, 2026,
+\href{https://arxiv.org/abs/2611.37714v1}{arXiv:2611.37714v1}.
+\bibitem[M95]{Mac}
+I.~G.~Macdonald, \emph{Symmetric functions and Hall polynomials},
+2nd ed., Oxford Math. Monogr., Oxford Univ. Press, New York, 1995.
+\bibitem[W26]{CE}
+B.~J.~Wuebben, \emph{Circle exchange for stable pairs on balanced
+local curves}, preprint, 2026,
+\href{https://arxiv.org/abs/2612.13019v2}{arXiv:2612.13019v2}.
+\end{thebibliography}
+\end{document}

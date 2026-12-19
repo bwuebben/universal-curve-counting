@@ -1,0 +1,14 @@
+M=4 r=1 mod=1000003^5 s=4 c=9 x=7 y=[11]
+two factors: 16 modes, both cut relations and all 20736 endpoint entries agree
+full tensor: 38 labels, 2 steps, 68 generator tests, 2888 error entries agree
+M=4 r=3 mod=1000003^5 s=4 c=9 x=7 y=[11, 13, 15]
+two factors: 16 modes, both cut relations and all 20736 endpoint entries agree
+full tensor: 164 labels, 6 steps, 204 generator tests, 161376 error entries agree
+M=3 r=5 mod=1000003^4 s=4 c=9 x=7 y=[11, 13, 15, 17, 19]
+two factors: 9 modes, both cut relations and all 2401 endpoint entries agree
+full tensor: 132 labels, 10 steps, 170 generator tests, 174240 error entries agree
+M=5 r=2 mod=1000003^6 s=4 c=9 x=7 y=[11, 13]
+two factors: 25 modes, both cut relations and all 130321 endpoint entries agree
+full tensor: 194 labels, 4 steps, 236 generator tests, 150544 error entries agree
+M=6 r=3 mod=1000003^7 s=4 c=9 x=7 y=[11, 13, 15]
+two factors: 36 modes, both cut relations and all 810000 endpoint entries agree

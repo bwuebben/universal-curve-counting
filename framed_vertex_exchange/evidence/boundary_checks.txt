@@ -1,0 +1,13 @@
+strip weights (0, 0) 4900
+strip weights (0, 1) 7476
+strip weights (1, 0) 3108
+strip weights (1, 1) 4900
+total exact strip comparisons 20384
+rank 1 charges 0 through 9 tuples 97
+rank 2 charges 0 through 8 tuples 434
+rank 3 charges 0 through 6 tuples 415
+rank 4 charges 0 through 5 tuples 416
+rank 5 charges 0 through 4 tuples 281
+rank 6 charges 0 through 4 tuples 447
+rank 7 charges 0 through 3 tuples 183
+exact positive characters 4546 individual height exponents 49260

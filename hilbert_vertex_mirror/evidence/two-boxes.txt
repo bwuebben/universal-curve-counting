@@ -1,0 +1,95 @@
+=== A. Theorem 1.1 for n = 2  (50 digits, series to degree 75)
+-- P1: q=0.31 hbar=(0.55 + 0.4j) z=(0.11 - 0.07j) y=(0.09 + 0.13j)
+   last terms of the four series: 1.45e-62 4.67e-63 2.55e-56 7.62e-57
+   |M (theta-hat form) - M (odd theta on logarithms)| / |M| = 3.33e-50
+   size of the correction |M F^zf_(1,1)| / |F^zf_(2)|      = 0.0084
+   row (1,1):  |F^af - F^zf| / |F^zf|                      = 1.6e-52
+   row (2):    |F^af - F^zf - M F^zf_(1,1)| / |M F^zf_(1,1)| = 3.21e-49
+   control, no correction (M = 0)                             : 1.0
+   control, Kaehler parameter z in place of 1/z               : 4.92e+4
+   control, Kaehler parameter 1/(hbar z)                      : 1.21
+   control, Kaehler parameter q/z                             : 27.0
+   control, without the monomial t1^(n(mu')-n(lam'))          : 0.784
+   control, sign of M reversed                                : 2.0
+   control, equivariant variable inverted in M (other chamber): 6.92e+4
+   control, labels transposed: |F^af_(1,1) - F^zf_(1,1) - M F^zf_(2)| / |M F^zf_(2)| = 1.0
+-- P2: q=(0.18356 + 0.15461j) hbar=(0.77111 - 1.5151j) z=(-0.040388 + 0.069057j) y=(0.13816 - 0.058413j)
+   last terms of the four series: 1.4e-76 5.02e-78 1.24e-58 2.57e-58
+   |M (theta-hat form) - M (odd theta on logarithms)| / |M| = 1.27e-50
+   size of the correction |M F^zf_(1,1)| / |F^zf_(2)|      = 0.00505
+   row (1,1):  |F^af - F^zf| / |F^zf|                      = 2.5e-51
+   row (2):    |F^af - F^zf - M F^zf_(1,1)| / |M F^zf_(1,1)| = 2.4e-49
+   control, no correction (M = 0)                             : 1.0
+   control, Kaehler parameter z in place of 1/z               : 4.88e+6
+   control, Kaehler parameter 1/(hbar z)                      : 18.8
+   control, Kaehler parameter q/z                             : 74.6
+   control, without the monomial t1^(n(mu')-n(lam'))          : 0.934
+   control, sign of M reversed                                : 2.0
+   control, equivariant variable inverted in M (other chamber): 1.73e+4
+   control, labels transposed: |F^af_(1,1) - F^zf_(1,1) - M F^zf_(2)| / |M F^zf_(2)| = 1.0
+-- P3: q=(-0.35 + 0.2j) hbar=(-0.26483 + 0.36382j) z=0.17 y=(0.0 - 0.12j)
+   last terms of the four series: 2.15e-54 1.44e-54 1.81e-65 3.43e-66
+   |M (theta-hat form) - M (odd theta on logarithms)| / |M| = 3.01e-50
+   size of the correction |M F^zf_(1,1)| / |F^zf_(2)|      = 0.000548
+   row (1,1):  |F^af - F^zf| / |F^zf|                      = 2.27e-51
+   row (2):    |F^af - F^zf - M F^zf_(1,1)| / |M F^zf_(1,1)| = 5.23e-48
+   control, no correction (M = 0)                             : 1.0
+   control, Kaehler parameter z in place of 1/z               : 1.21e+6
+   control, Kaehler parameter 1/(hbar z)                      : 0.982
+   control, Kaehler parameter q/z                             : 30.7
+   control, without the monomial t1^(n(mu')-n(lam'))          : 1.23
+   control, sign of M reversed                                : 2.0
+   control, equivariant variable inverted in M (other chamber): 2.12e+7
+   control, labels transposed: |F^af_(1,1) - F^zf_(1,1) - M F^zf_(2)| / |M F^zf_(2)| = 1.0
+
+=== B. quasi-periods of M_{(2),(1,1)} and self-duality
+-- P1: (M1)  |M(z,qy)/M(z,y) - z^2 hbar/q| = 2.09e-52 ;  (M1z) |M(qz,y)/M(z,y) - y^2/hbar| = 2.92e-52
+      M(P) M(kappa P) = 1  <=>  M(P) + M(kappa P) = 0 :  |sum|/|M| = 1.43e-50   (control M(P) - M(kappa P): 2.0)
+-- P2: (M1)  |M(z,qy)/M(z,y) - z^2 hbar/q| = 2.64e-52 ;  (M1z) |M(qz,y)/M(z,y) - y^2/hbar| = 2.11e-52
+      M(P) M(kappa P) = 1  <=>  M(P) + M(kappa P) = 0 :  |sum|/|M| = 3.63e-51   (control M(P) - M(kappa P): 2.0)
+-- P3: (M1)  |M(z,qy)/M(z,y) - z^2 hbar/q| = 3.5e-52 ;  (M1z) |M(qz,y)/M(z,y) - y^2/hbar| = 2.95e-52
+      M(P) M(kappa P) = 1  <=>  M(P) + M(kappa P) = 0 :  |sum|/|M| = 5.31e-51   (control M(P) - M(kappa P): 2.0)
+
+=== C. pole cancellation in G_(2) = F^zf_(2) + M F^zf_(1,1) at y^2 = hbar q^k  (point P1, 60 digits)
+   k=1 sign +1 : delta=1.0e-8: |delta F^zf_(2)|=0.135, |rho-1|=1.73e-7 ; delta=1.0e-16: |delta F^zf_(2)|=0.135, |rho-1|=1.73e-15 ; G_(2) = (2.0015593 + 1.1750492j), change 4.37e-8
+   k=1 sign -1 : delta=1.0e-8: |delta F^zf_(2)|=0.0611, |rho-1|=1.7e-7 ; delta=1.0e-16: |delta F^zf_(2)|=0.0611, |rho-1|=1.7e-15 ; G_(2) = (0.90106216 - 0.51703207j), change 4.61e-9
+   k=2 sign +1 : delta=1.0e-8: |delta F^zf_(2)|=0.019, |rho-1|=7.33e-7 ; delta=1.0e-16: |delta F^zf_(2)|=0.019, |rho-1|=7.33e-15 ; G_(2) = (1.3849652 + 0.1700916j), change 8.45e-9
+   k=2 sign -1 : delta=1.0e-8: |delta F^zf_(2)|=0.0125, |rho-1|=8.03e-7 ; delta=1.0e-16: |delta F^zf_(2)|=0.0125, |rho-1|=8.03e-15 ; G_(2) = (0.9398096 - 0.34162969j), change 2.02e-9
+   k=3 sign +1 : delta=1.0e-8: |delta F^zf_(2)|=0.00321, |rho-1|=3.66e-6 ; delta=1.0e-16: |delta F^zf_(2)|=0.00321, |rho-1|=3.66e-14 ; G_(2) = (1.1742342 - 0.022577378j), change 2.68e-9
+   k=3 sign -1 : delta=1.0e-8: |delta F^zf_(2)|=0.00254, |rho-1|=3.93e-6 ; delta=1.0e-16: |delta F^zf_(2)|=0.00254, |rho-1|=3.93e-14 ; G_(2) = (0.96554045 - 0.25856636j), change 1.09e-9
+   k=4 sign +1 : delta=1.0e-8: |delta F^zf_(2)|=0.000582, |rho-1|=1.89e-5 ; delta=1.0e-16: |delta F^zf_(2)|=0.000582, |rho-1|=1.89e-13 ; G_(2) = (1.0970815 - 0.090070117j), change 1.11e-9
+   k=4 sign -1 : delta=1.0e-8: |delta F^zf_(2)|=0.000511, |rho-1|=1.98e-5 ; delta=1.0e-16: |delta F^zf_(2)|=0.000511, |rho-1|=1.98e-13 ; G_(2) = (0.98782041 - 0.21417317j), change 6.51e-10
+
+=== D. the asymptotic lemma: E_J(k) = |F^zf(z, y_k) - sum_{j<J} f_j(z) y_k^j| / |y_k|^J,  y_k = y0 q^k
+-- z = 0.1 ;  |z^2 hbar/q| = |q|^J*  with  J* = 3.1566
+   lambda=(2,)   J=1 : E_J(k), k=0..6 : 1.44 1.02 0.895 0.856 0.844 0.841 0.84
+   lambda=(2,)   J=2 : E_J(k), k=0..6 : 2.48 2.36 2.38 2.4 2.41 2.41 2.41
+   lambda=(2,)   J=3 : E_J(k), k=0..6 : 3.21 2.22 1.75 1.44 1.15 0.879 0.62
+   lambda=(2,)   J=4 : E_J(k), k=0..6 : 10.9 23.7 59.4 159.0 434.0 1.19e+3 3.3e+3
+   lambda=(2,)   J=5 : E_J(k), k=0..6 : 31.7 265.0 2.37e+3 2.16e+4 1.98e+5 1.82e+6 1.68e+7
+   lambda=(2,)   J=6 : E_J(k), k=0..6 : 117.0 3.27e+3 9.73e+4 2.96e+6 9.05e+7 2.77e+9 8.51e+10
+   lambda=(2,)   J=7 : E_J(k), k=0..6 : 431.0 4.03e+4 4.0e+6 4.06e+8 4.14e+10 4.23e+12 4.32e+14
+   lambda=(1, 1) J=1 : E_J(k), k=0..6 : 1.44 1.13 1.04 1.02 1.01 1.01 1.01
+   lambda=(1, 1) J=2 : E_J(k), k=0..6 : 2.33 2.05 1.97 1.95 1.95 1.94 1.94
+   lambda=(1, 1) J=3 : E_J(k), k=0..6 : 2.52 2.05 1.92 1.89 1.88 1.87 1.87
+   lambda=(1, 1) J=4 : E_J(k), k=0..6 : 3.36 2.93 2.82 2.78 2.77 2.77 2.77
+   lambda=(1, 1) J=5 : E_J(k), k=0..6 : 3.57 2.95 2.78 2.73 2.72 2.71 2.71
+   lambda=(1, 1) J=6 : E_J(k), k=0..6 : 4.39 3.81 3.66 3.61 3.6 3.59 3.59
+   lambda=(1, 1) J=7 : E_J(k), k=0..6 : 4.61 3.84 3.63 3.57 3.55 3.55 3.55
+   ratios (F^zf_(2) - F^af_(2))(y_{k+1}) / (..)(y_k): (0.0200188 + 0.00442828j) (0.0199047 + 0.00867656j) (0.0199584 + 0.0096327j) (0.0199862 + 0.00989246j) (0.0199958 + 0.00996797j) ;  z^2 hbar/q = (0.02 + 0.01j)
+-- z = 0.02 ;  |z^2 hbar/q| = |q|^J*  with  J* = 5.8301
+   lambda=(2,)   J=1 : E_J(k), k=0..6 : 1.49 1.06 0.939 0.905 0.895 0.892 0.891
+   lambda=(2,)   J=2 : E_J(k), k=0..6 : 2.58 2.26 2.18 2.16 2.16 2.15 2.15
+   lambda=(2,)   J=3 : E_J(k), k=0..6 : 2.99 2.26 2.06 2.0 1.98 1.98 1.98
+   lambda=(2,)   J=4 : E_J(k), k=0..6 : 4.15 3.71 3.63 3.61 3.6 3.6 3.6
+   lambda=(2,)   J=5 : E_J(k), k=0..6 : 5.09 3.81 3.41 3.27 3.21 3.19 3.19
+   lambda=(2,)   J=6 : E_J(k), k=0..6 : 7.13 7.81 9.59 11.8 14.0 16.0 17.4
+   lambda=(2,)   J=7 : E_J(k), k=0..6 : 4.04 39.5 177.0 735.0 3.01e+3 1.23e+4 5.03e+4
+   lambda=(1, 1) J=1 : E_J(k), k=0..6 : 1.33 1.04 0.955 0.932 0.925 0.922 0.922
+   lambda=(1, 1) J=2 : E_J(k), k=0..6 : 2.15 1.9 1.84 1.82 1.81 1.81 1.81
+   lambda=(1, 1) J=3 : E_J(k), k=0..6 : 2.31 1.88 1.76 1.72 1.71 1.71 1.71
+   lambda=(1, 1) J=4 : E_J(k), k=0..6 : 3.09 2.7 2.6 2.57 2.56 2.55 2.55
+   lambda=(1, 1) J=5 : E_J(k), k=0..6 : 3.26 2.69 2.53 2.49 2.47 2.47 2.47
+   lambda=(1, 1) J=6 : E_J(k), k=0..6 : 4.01 3.49 3.35 3.31 3.3 3.3 3.3
+   lambda=(1, 1) J=7 : E_J(k), k=0..6 : 4.2 3.5 3.3 3.25 3.23 3.22 3.22
+   ratios (F^zf_(2) - F^af_(2))(y_{k+1}) / (..)(y_k): (0.000805467 + 0.00018041j) (0.000797468 + 0.000348316j) (0.000798713 + 0.000385706j) (0.000799563 + 0.00039582j) (0.000799864 + 0.000398756j) ;  z^2 hbar/q = (0.0008 + 0.0004j)

@@ -1,0 +1,16 @@
+case 1 labels 1 curve, canonical, marked: 1 0 1
+case 1 labels 2 curve, canonical, marked: 0 7/10 0
+case 1 labels 3 curve, canonical, marked: -2/15 0 -2/5
+case 1 labels 4 curve, canonical, marked: 0 -377/350 0
+case 1 labels 5 curve, canonical, marked: 2/25 0 2/5
+case 1 labels 6 curve, canonical, marked: 0 61921/40950 0
+case 1 labels 7 curve, canonical, marked: -1798/34125 0 -1798/4875
+case 1 labels 8 curve, canonical, marked: 0 -39907997/12762750 0
+case 2 labels 1 curve, canonical, marked: 1 0 1
+case 2 labels 2 curve, canonical, marked: 0 2/5 0
+case 2 labels 3 curve, canonical, marked: 0 0 0
+case 2 labels 4 curve, canonical, marked: 0 -83/63 0
+case 2 labels 5 curve, canonical, marked: 4/45 0 4/9
+case 2 labels 6 curve, canonical, marked: 0 -68/65 0
+case 2 labels 7 curve, canonical, marked: 8/91 0 8/13
+case 2 labels 8 curve, canonical, marked: 0 -13595489/2297295 0

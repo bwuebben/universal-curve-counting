@@ -1,0 +1,680 @@
+\pdfoutput=1
+\documentclass[11pt]{amsart}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[margin=1.2in]{geometry}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\setlength{\emergencystretch}{2em}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\CH}{\mathrm{CH}}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\TT}{\mathcal T}
+\newcommand{\VV}{\mathcal V}
+\newcommand{\HH}{\mathcal H}
+\newcommand{\td}{\operatorname{td}}
+\newcommand{\ch}{\operatorname{ch}}
+\newcommand{\Pic}{\operatorname{Pic}}
+\newcommand{\sgn}{\operatorname{sign}}
+\newcommand{\ii}{\mathrm i}
+\newcommand{\artanh}{\operatorname{artanh}}
+\hypersetup{pdftitle={The signature of the space of double covers and the trace of the deck involution},pdfauthor={Bernd Johannes Wuebben},
+ pdfsubject={Characteristic classes on spaces of finite double covers},pdfkeywords={Zero-cycles, symmetric powers of curves, double covers, theta characteristics}}
+\title[The signature of the space of double covers]{The signature of the space of double covers and the trace of the deck involution}
+\author{Bernd Johannes Wuebben}
+\subjclass[2020]{14C25 (primary), 14H30, 14N35 (secondary)}
+\keywords{Zero-cycles, symmetric powers of curves, double covers, theta characteristics}
+\date{December 19, 2026}
+\begin{document}
+\begin{abstract}
+Let $C$ be a smooth complex projective curve of genus $g\ge2$.
+We compute the normalized signature zero-cycle of the space of
+effective divisors of degree $2r$ on $C$ equipped with a square
+root of the associated line bundle. In rational Chow it is
+$(-1/4)^r$ times the sum of all root fibers over doubles of
+degree-$r$ subdivisors of any effective theta characteristic,
+counted with multiplicity. For a rank-two bundle of determinant $K_C$,
+we form the anti-invariant cohomology of its pullback to the
+double cover. The same cycle is the top Riemann--Roch class for
+the normalized trace of the deck involution on the resulting
+virtual Koszul expression twisted by a square root of the virtual
+canonical line. We compute a Pontryagin logarithm on symmetric
+powers and show that only the canonical divisor contributes to
+its zero-cycle part. For even multiplicative classes of the
+tangent and normal complexes without insertions, equality of
+degrees in every even order thus implies equality of the zero-cycles
+in rational Chow. A degree-zero line bundle twist can break this implication.
+\end{abstract}
+\maketitle
+
+\section{Introduction}
+
+Let $C$ be a smooth complex projective curve of genus two and let
+$P$ be a Weierstrass point. There are sixteen square roots of
+$\OO_C(2P)$. Each gives a double cover with both branch points at
+$P$. One of them is obtained by joining two copies of $C$ at $P$.
+The other fifteen are obtained by identifying the two points over
+$P$ in a connected unramified double cover.
+
+These sixteen singular covers represent, with coefficient $-1/4$,
+two a priori different zero-cycles on a smooth projective surface.
+One comes from the signature of the surface. The other uses an
+auxiliary rank-two bundle on $C$ and the involution of a double
+cover. The same description works at any of the six Weierstrass
+points. In particular the sum of the sixteen points over one
+choice is rationally equivalent with rational coefficients to the
+sum over any other.
+
+The problem in passing from an index to a cycle is already visible
+in this example. Both numbers are $-4$. A degree calculation alone
+cannot specify sixteen points on a surface, much less establish a
+rational equivalence between cycles constructed in different ways.
+We will find a reason why the degrees in \emph{all} branch orders
+together suffice for a particular family of classes. We will also
+see how a degree-zero divisor on $C$ defeats that conclusion as
+soon as additional line bundles enter the comparison.
+
+\subsection*{The spaces and the two classes}
+Let $C$ be smooth, connected and projective over $\mathbb C$, of
+genus $g\ge2$, and write $b=g-1$. Set $S_m=C^{(m)}$, the space of
+effective divisors of degree $m$. For $m=2r$ form the fiber product
+\[
+ B_m=S_m\times_{\Pic^m(C)}\Pic^r(C),\qquad
+ f_m:B_m\longrightarrow S_m ,
+\]
+using the Abel map and squaring. The map $f_m$ is finite \'etale
+of degree $4^g$. A point consists of $D$ and a line bundle class
+$T$ with $T^2\simeq\OO_C(D)$. The section cutting out $D$ gives
+the multiplication on $\OO_C\oplus T^{-1}$, and the involution
+acts by $-1$ on the second summand. Conversely the trace splitting of a finite
+flat generically \'etale double cover gives this description. The
+square of its trace-zero line maps to the structure sheaf by a
+nonzero map, whose zero divisor is $D$. We allow repeated branch
+points and include all roots in degree zero.
+
+Fix a rank-two bundle $N$ on $C$ with $\det N\simeq K_C$.
+For the universal root $\TT$ put
+\[
+ V=-R\pi_*(N\otimes\TT^{-1}),
+\]
+where $\pi$ integrates out $C$. The line $\TT$ lives on the
+family over the gerbe of roots. Section~\ref{sec:origin} gives
+the classes used below directly on $B_m$. The complex is the
+negative of the anti-invariant part of the cohomology of the
+pullback of $N$ to the cover. Its virtual rank is $m$.
+
+Write $x_i$ for the tangent roots of $B_m$ and $v_j$ for the
+Chern roots of $V$, with products for virtual differences
+interpreted as ratios. We use rational Chow groups throughout.
+Taking the component of complex codimension $m$ and capping with
+the fundamental class is denoted by $[\,\cdot\,]_m$. Define
+\begin{equation}\label{classes}
+ \Sigma_m=\left[\prod_i\frac{x_i}{2}\coth\frac{x_i}{2}\right]_m,
+ \qquad
+ \VV_m=(-4)^r
+ \left[\prod_i\frac{x_i/2}{\sinh(x_i/2)}
+               \prod_j\cosh(v_j/2)\right]_m .
+\end{equation}
+The first degree is $2^{-m}\sgn(B_m)$. The second class comes
+from the sheet involution in the self-dual normalization, with
+the unbranched sign set to $+1$. We explain this convention below.
+We take degrees on $B_m$ throughout, before the factor $1/2$ from
+the automorphisms of a double cover.
+
+\begin{theorem}\label{main}
+Let $D_0=P_1+\cdots+P_b$ be any effective theta characteristic
+on $C$, so $2D_0\sim K_C$. For every $r\ge0$,
+\begin{equation}\label{theta}
+ \boxed{\displaystyle
+ \Sigma_{2r}=\VV_{2r}=
+ \frac{(-1)^r}{4^r}\,f_{2r}^*
+ \sum_{\substack{I\subseteq\{1,\ldots,b\}\\|I|=r}}
+ \left[2\sum_{i\in I}P_i\right]}
+ \qquad\text{in }\CH_0(B_{2r})_{\Q}.
+\end{equation}
+The brackets on the right denote a point of $S_{2r}$.
+Repeated points of $D_0$ retain their separate indices.
+\end{theorem}
+
+Effective theta characteristics exist because odd theta
+characteristics have sections \cite[\S1]{Farkas}. The result
+makes the class independent of the choice, including when the
+linear systems have different dimensions. It gives
+\begin{equation}\label{degrees}
+ \deg\Sigma_{2r}=\deg\VV_{2r}=(-1)^r4^{g-r}\binom{g-1}{r}.
+\end{equation}
+For $r>g-1$ the cycles vanish in rational Chow. For every $r>0$
+they restrict to zero over the open set of reduced branch divisors.
+
+\begin{example}
+For a smooth plane quartic take a bitangent with contact divisor
+$2P+2Q$. The two-branch class is $-1/4$ times the fibers over
+$2P$ and $2Q$. The four-branch class is $1/16$ times the fiber
+over $2P+2Q$. Their degrees are $-32$ and $4$. When $P=Q$,
+the first point is counted twice and the second divisor is $4P$.
+A cover at the latter divisor has a singularity worse than a node.
+\end{example}
+
+\subsection*{Why degrees can suffice}
+Consider the two products in \eqref{classes} with their factors
+replaced by arbitrary even power series with constant coefficient
+one. On the ordered space $C^m$ their logarithms are sums of
+diagonals, some carrying the canonical class $k=c_1(K_C)$.
+A product of diagonals identifies coordinates in blocks. On one
+block there is room for at most one divisor class after these
+identifications. In a zero-cycle every block must carry one,
+and the only available class is $k$.
+
+The coefficient on a block is independent of how many other
+points are present. Taking a logarithm for the operation of
+adding divisors isolates these coefficients, one in each size.
+Taking degrees multiplies each by the same nonzero number
+$\deg k$. Consequently two such families with the same degrees
+in every even order have the same zero-cycles
+(Corollary~\ref{numerical}). This is a statement about the
+specified families of characteristic classes. There is no
+injectivity assertion for the degree map on arbitrary zero-cycles.
+
+Theorem~\ref{general} computes the full series, including its
+positive-dimensional terms. The two series in our comparison
+involve the inverse functions $2\artanh(t/2)$ and $2\arcsin(t/2)$.
+They are different. The expressions multiplying the canonical
+divisor in the two logarithms nevertheless coincide. Replacing
+that divisor by $2D_0$ then gives the finite product behind
+\eqref{theta}. Section~\ref{sec:marks} introduces a second divisor
+and shows exactly where the agreement ends.
+
+\subsection*{Background and scope}
+The cohomology of symmetric powers of a curve was computed by
+Macdonald \cite{macsym}. Generating functions for signatures and
+homology characteristic classes of symmetric products have a
+long history. We refer to Cappell, Maxim, Sch\"urmann, Shaneson
+and Yokura \cite[\S1]{CMS} for the Hirzebruch class formulas and
+their predecessors. In Chow groups we use the Pontryagin product
+studied for families of curves by Moonen and Polishchuk \cite{MP}.
+Our calculation treats the tangent class and the class of the
+anti-invariant complex together. It retains a divisor of degree
+zero, which disappears in cohomology.
+
+A bundle $N$ as above occurs as the normal bundle of a curve in
+a Calabi--Yau threefold. The virtual expression is motivated by
+the square root of the virtual canonical bundle in $K$-theoretic
+curve counting \cite{NO}. The theorem takes place on the proper
+space of finite covers described above. Stable maps can have
+contracted components, and the space of finite covers allows
+higher branch collisions. A comparison of compactifications
+would be needed to deduce a stable-map contribution. The choice of
+representative in \eqref{theta} is auxiliary.
+
+\section{The involution and the normal complex}\label{sec:origin}
+
+\subsection*{The sign in the comparison}
+Let $\Gamma$ be the universal divisor on $C\times S_m$ and
+$\gamma$ its class. On the gerbe $\HH_m$ of roots over $B_m$
+there is a universal isomorphism $\TT^2\simeq\OO(\Gamma)$,
+where pullbacks are understood. The stabilizer acts by $-1$
+on $\TT$. We first explain how this action gives the factor
+$(-4)^r$ in \eqref{classes}.
+
+Write $\lambda(A)=\det R\pi_*A$. For the virtual tangent class
+$T_{B_m}-V$ the virtual canonical line is $K_{B_m}\det V$.
+A square root, up to constant lines, is
+\begin{equation}\label{lift}
+ L=\lambda(\OO)^2\lambda(\TT)^{-2}\lambda(\TT^{-1})^{-1}.
+\end{equation}
+Indeed, the divisor sequence and the identification
+$T_{S_m}=\pi_*\OO_\Gamma(\Gamma)$ give
+$K_{B_m}=\lambda(\OO)/\lambda(\TT^2)$. In $K_0(C)$,
+$[N]=[\OO]+[K_C]$ by rank and determinant. Relative Serre
+duality therefore gives
+$\det V=(\lambda(\TT^{-1})\lambda(\TT))^{-1}$.
+Bilinearity of the Deligne pairing
+\[
+ \langle A,B\rangle=
+ \lambda(AB)\lambda(A)^{-1}\lambda(B)^{-1}\lambda(\OO)
+\]
+applied to $\langle\TT,\TT\rangle\langle\TT,\TT^{-1}\rangle$
+gives $\lambda(\TT^2)=
+\lambda(\TT)^3\lambda(\TT^{-1})\lambda(\OO)^{-3}$
+\cite[\S3.3]{Dolce}. These identities are compatible with base
+change, so one can apply them on local families with a root
+and descend. They prove the assertion about $L^2$.
+
+The weight on $L$ is $(-1)^{\chi(\TT^{-1})}=(-1)^{b+r}$,
+where the Euler characteristic is on a fiber. Dividing by the
+weight $(-1)^b$ at $r=0$ leaves $(-1)^r$. This division is a
+normalization of the trace. For the nonidentity element the
+exterior factor of the Koszul class $\lambda_{-1}(V^\vee)$ has
+Chern character $\prod_j(1+e^{-v_j})$. For a virtual bundle this
+is a ratio evaluated at the nonidentity element, where the
+denominator has nonzero constant term. Multiplication by
+$\ch(L)$ and the Todd class of the base gives
+\[
+ \exp\left(\tfrac12\sum_j v_j-\tfrac12\sum_i x_i\right)
+ \prod_i\frac{x_i}{1-e^{-x_i}}\prod_j(1+e^{-v_j})
+ =
+ 2^m\prod_i\frac{x_i/2}{\sinh(x_i/2)}\prod_j\cosh(v_j/2).
+\]
+The normalized sign now gives $(-1)^r2^{2r}=(-4)^r$.
+On the signature side, the Hirzebruch signature formula uses
+$x\coth x$ on the complex tangent roots. Replacing $x$ by $x/2$
+multiplies the top component by $2^{-m}$. Thus both conventions
+in \eqref{classes} are fixed in all orders.
+
+\subsection*{Descent of the power sums}
+Write $k=c_1(K_C)$ also for its pullback to a product with $C$.
+For $d>0$ let $s_d(E)=d!\ch_d(E)$ and set
+\begin{equation}\label{univ}
+ A_{m,d}=\pi_*\frac{\gamma^{d+1}}{d+1},\qquad
+ K_{m,d}=\pi_*(k\gamma^d).
+\end{equation}
+These classes on $S_m$ are defined for odd $m$ as well.
+
+\begin{lemma}\label{grr}
+For every positive even $d$,
+\[
+ s_d(T_{S_m})=A_{m,d}-\tfrac12 K_{m,d},\qquad
+ s_d(V)=f_m^*(2^{-d}A_{m,d})
+\]
+where the second equality is pulled to the gerbe when $m$ is even.
+\end{lemma}
+\begin{proof}
+The relative Riemann--Roch integrand for the tangent bundle is
+$(e^\gamma-1)(1-k/2)$ by the divisor sequence. This proves
+the first formula.
+
+For the other formula fix $p\in C$, let $X_p\subset S_m$ be
+the divisor of divisors containing $p$, and pull the
+$p$-normalized Poincar\'e line back to a line $U$ on $C\times B_m$.
+The see-saw principle gives
+\[
+ U^2=\OO(\Gamma)\otimes\pi^*f_m^*\OO(-X_p),\qquad
+ \TT=U\otimes\pi^*R_p,\qquad R_p=\TT|_p,\quad
+ R_p^2=f_m^*\OO(X_p).
+\]
+In degree zero $X_p$ is empty. Compute the Chern character of
+$-R\pi_*(N\otimes U^{-1})$ on the ordinary variety $B_m$.
+Multiplying the answer by $\exp(-f_m^*X_p/2)$ accounts for
+$R_p^{-1}$. Since $\ch(N)(1-k/2)=(2+k)(1-k/2)=2$, the
+combined expression is the pullback of
+$\pi_*(-2e^{-\gamma/2})$. Taking the part of codimension $d$
+proves the formula, including its sign.
+\end{proof}
+
+\section{Characteristic classes on symmetric powers}\label{sec:series}
+
+\subsection*{A formula in all dimensions}
+We use the completed direct sum of the Chow groups of the $S_m$,
+with an indeterminate $t$ recording $m$. The product $\star$ of
+two cycles is the pushforward of their exterior product by addition
+of effective divisors. The class of $S_0$ is the unit. The operations
+$\log_\star$ and $\exp_\star$ are the usual power series for this
+product. Within a single smooth space we use the ordinary intersection
+product. Put $d_j(P)=jP$ for $d_j:C\to S_j$.
+
+Let $f(x),h(x)\in1+x^2\Q[[x^2]]$. For a divisor class $B$ on $C$
+write $X_B=\pi_*(B\gamma)$, so $B=[p]$ gives the class of $X_p$.
+Set
+\[
+ F(x)=f(x)h(x/2),\qquad
+ a_d=[x^d]\log f(x),\qquad l_d=[x^d]\log F(x).
+\]
+For all $m\ge0$ define a class in $\CH_*(S_m)_\Q$ by
+\begin{equation}\label{density}
+ \mathcal D_m(f,h;B)=
+ \exp\left(X_B+\sum_{d>0\ {\rm even}}
+       \left(l_d A_{m,d}-\tfrac12 a_d K_{m,d}\right)\right)
+       \cap[S_m].
+\end{equation}
+By Lemma~\ref{grr}, when $m$ is even its pullback equals the
+class of $e^{f_m^*X_B}\prod_i f(x_i)\prod_j h(v_j)$.
+For odd $m$ the formula on $S_m$ needs no root.
+
+\begin{theorem}\label{general}
+Let $H=H(t)$ be the unique series with $H=tF(H)$, and put
+\[
+ W=H\,\frac{F'(H)}{F(H)},\qquad
+ Q(t)=\frac{1-W}{f(H)} .
+\]
+Write $H_j=[t^j]H$ and $q_j=[t^j]\log Q$. Then
+\begin{equation}\label{log}
+ \log_\star\left(\sum_{m\ge0}\mathcal D_m(f,h;B)t^m\right)
+ =\sum_{j\ge1}t^j(d_j)_*
+ \left(\frac{H_j}{j}[C]+H_j B+\frac{q_j}{2}k\right).
+\end{equation}
+\end{theorem}
+
+The term with $[C]$ records every connected contribution of
+dimension one. The two divisor terms give the entire logarithm
+of the series of zero-cycles, because dimensions add under
+the finite addition maps.
+
+\subsection*{Pulling back to ordered points}
+Let $\rho_m:C^m\to S_m$ be the ordering map. It is finite flat
+of degree $m!$. The pullback of $\gamma$ to $C\times C^m$ is a
+sum of incidence graphs $\Gamma_i$, one for each coordinate.
+For a nonempty set $I$ of labels, let $\Delta_I$ be the locus
+where all coordinates in $I$ agree. Let $\kappa_I$ denote its
+class with $k$ on the common coordinate. Other coordinates
+are free. On the ordered product,
+\begin{equation}\label{graphs}
+\begin{aligned}
+ \rho_m^* A_{m,d}
+   &=d!\left(\sum_{|I|=d+1}\Delta_I
+                  -\frac d2\sum_{|I|=d}\kappa_I\right),\\
+ \rho_m^* K_{m,d}&=d!\sum_{|I|=d}\kappa_I,\qquad
+ \rho_m^*X_B=\sum_i B_i .
+\end{aligned}
+\end{equation}
+Here $B_i$ is pulled back from coordinate $i$.
+Indeed $\Gamma_i^2=-k\Gamma_i$ by the normal bundle of the
+graph. Distinct graphs meet transversely and $k^2=0$. In
+$\gamma^{d+1}$ only a single repeated index is possible. Choosing
+it among $d$ indices and dividing by $2!$ gives $d/2$.
+
+\subsection*{Connected intersections}
+Expand the exponential of \eqref{density} using \eqref{graphs}.
+Each occurrence of a factor relates a set of labels. The two
+kinds of diagonal factors have weights
+\begin{equation}\label{edge}
+ \begin{array}{c|c|c}
+ \text{labels}&\text{class}&\text{weight}\\ \hline
+ d+1 &\Delta_I & d!\,l_d\\
+ d &\kappa_I & -\frac{d!}{2}(a_d+d l_d).
+ \end{array}
+\end{equation}
+An occurrence of $B_i$ marks a single label. Use a bipartite
+incidence graph, with one vertex for each label and another
+for each occurrence of a diagonal factor, joined to the labels
+it relates. Repeated occurrences are separate vertices. We
+first distinguish occurrences and then divide by the factorial
+in the exponential.
+
+On a connected component with $j$ labels, replace each diagonal
+on $s$ labels by a tree of $s-1$ ordinary pairwise diagonals.
+Their intersection is transverse and gives the required small
+diagonal. The resulting connected graph on the labels has the
+same number of independent cycles as the incidence graph, since
+the replacement deletes one vertex and one edge per factor.
+A spanning tree imposes the full small diagonal. Each remaining
+edge restricts to its normal class $-k$ there. A canonical
+decoration contributes $k$, and a mark contributes $B$.
+Products of two divisor classes on the common curve vanish.
+It follows that the only nonzero possibilities are
+\begin{itemize}
+\item a tree with no decoration, contributing a curve,
+\item a tree with one canonical decoration or one mark,
+\item a graph with one cycle and no decoration, contributing
+the excess class $-k$.
+\end{itemize}
+
+After pushforward by $\rho_m$ and division by $m!$, these
+connected contributions are precisely the coefficients of the
+logarithm in \eqref{log}. To see the multiplicities, first fix
+a partition of the labels into components. The multinomial
+coefficient for distributing factor occurrences cancels the
+global factorial, leaving the factorials in each component.
+For an ordered list of block sizes $j_1,\ldots,j_s$ there are
+$m!/\prod j_i!$ assignments of labels. Division by $s!$ forgets
+the order of the blocks. The ordering map on a block diagonal
+is $d_{j_i}$ followed by addition with the other blocks. This
+is exactly the expansion of $\exp_\star$ with connected terms
+divided by $j_i!$. Thus it remains to count the three kinds of
+connected graphs, using exponential generating functions in
+the labels.
+
+\subsection*{Trees and the excess of a cycle}
+\begin{proof}[Proof of Theorem~\ref{general}]
+Root an undecorated tree at a label. Each incident factor on
+$d+1$ labels carries $d$ unordered rooted subtrees besides the
+root. The weight $d!\,l_d$ in \eqref{edge} cancels the $d!$
+for those subtrees. The incident factors themselves form an
+unordered set. Hence the series of rooted trees satisfies
+\[
+ H=t\exp\left(\sum_d l_d H^d\right)=tF(H).
+\]
+This includes the isolated label. Forgetting the root divides
+the coefficient with $j$ labels by $j$. Marking one label by $B$
+instead gives $H_jB$. These are the first two terms of
+\eqref{log}.
+
+If a tree has a canonical decoration, remove its unique decorated
+factor. The $d$ labels on it carry an unordered set of rooted
+trees, so the coefficient of the canonical divisor contributed
+by these trees is
+\[
+ -\frac12\sum_d(a_d+d l_d)H^d
+ =-\frac12\big(\log f(H)+W\big).
+\]
+There remains a connected graph with exactly one cycle. Along
+the cycle, labels alternate with factor occurrences. Each cycle
+label carries a rooted tree. At a factor on $d+1$ labels the
+incoming and outgoing labels are distinguished, leaving $d-1$
+unordered rooted trees. Thus one label and the following factor
+give together
+\[
+ H\sum_d\frac{d!\,l_d}{(d-1)!}\,H^{d-1}=W.
+\]
+For $s$ labels on the cycle there are $s$ starting labels and
+two directions. Here $s\ge2$ because a factor uses a set of
+distinct labels. At $s=2$ the two directions distinguish the two
+factor occurrences, which are counted separately before division
+by the exponential factorial. The cycle thus contributes
+$-W^s/(2s)$ times $k$, with the minus sign from self-intersection.
+Adding both canonical contributions gives
+\[
+ -\tfrac12\left(\log f(H)+W+\sum_{s\ge2}\frac{W^s}{s}\right)
+     =\tfrac12\log\frac{1-W}{f(H)} .
+\]
+The connected expansion now proves \eqref{log}.
+\end{proof}
+
+\begin{corollary}\label{numerical}
+Fix one curve of genus $g\ge2$. For any two choices of $f,h$
+with $B=0$, equality of the degrees of the zero-dimensional
+parts of \eqref{density} for all even $m$ implies equality of
+those parts in rational Chow for every $m$. The same criterion
+holds on the even root covers.
+\end{corollary}
+\begin{proof}
+The degree series downstairs is $Q(t)^b$ by \eqref{log}.
+Indeed the only divisor in the logarithm is $k$, of degree
+$2b$, and degree on zero-cycles is multiplicative for $\star$.
+Since $F$ is even, $H$ is odd and $Q$ is even. Its constant term
+is one, so $Q(t)^b$ determines $Q(t)$ and therefore the full
+zero-cycle series. Pulling back to the root covers multiplies
+degrees by $4^g$ in every even order.
+\end{proof}
+
+\section{The common zero-cycle}
+
+\begin{proof}[Proof of Theorem~\ref{main}]
+In the virtual expression multiply a term of codimension $d$
+by $(2\ii)^d$ with $\ii^2=-1$. This produces precisely the
+prefactor $(-4)^r$ at the top for $m=2r$. The two pairs of
+even power series used in \eqref{density} are now rational.
+They give the following substitutions, where $x=H(t)$.
+\[
+\begin{array}{c|c|c|c|c}
+ & f(x)&h(x)&t=x/F(x)& H(t)\\ \hline
+ \text{signature}&(x/2)\coth(x/2)&1&2\tanh(x/2)&2\artanh(t/2)\\
+ \text{virtual}&x/\sin x&\cos x&2\sin(x/2)&2\arcsin(t/2)
+\end{array}
+\]
+In the second row $F(x)=x/(2\sin(x/2))$. For both rows
+$1-W=x(dt/dx)/t$. Dividing by $f(x)$ gives respectively
+$1/\cosh^2(x/2)$ and $\cos^2(x/2)$, hence the same series
+\[
+ Q(t)=1-t^2/4.
+\]
+With $B=0$ the zero-cycle part of \eqref{log} gives the common
+series downstairs
+\begin{equation}\label{common}
+ Z(t)=\exp_\star\left(-\sum_{s\ge1}
+             \frac{(d_{2s})_* k}{2s\,4^s}t^{2s}\right).
+\end{equation}
+In rational Chow we can write $k=2\sum_{i=1}^b[P_i]$.
+Since $[2sP_i]=[2P_i]^{\star s}$, the logarithm in
+\eqref{common} is the sum of the logarithms of the factors in
+\[
+ Z(t)=\mathop{\prod\nolimits^\star}_{i=1}^b
+             \left(1-\tfrac14[2P_i]t^2\right).
+\]
+Extracting the coefficient and then pulling back by $f_{2r}$
+proves \eqref{theta}. In particular no multiplication of
+chosen square roots is involved.
+\end{proof}
+
+\subsection*{Where the two classes first differ}
+The same calculation distinguishes the full classes. The two
+series $H$ begin with $t+t^3/12$ and $t+t^3/24$, respectively.
+Their connected curve terms first differ by $(d_3)_*[C]/72$
+at order three. Thus at order four the difference of the
+dimension-two components downstairs, signature minus virtual,
+is
+\[
+ \tfrac1{72}(d_3)_*[C]\star[C].
+\]
+This is nonzero since it is a positive rational multiple of the
+pushforward of $C^2$ by a finite map to $S_4$, and has positive
+intersection with the square of an ample class. Here the virtual
+class is scaled in \emph{each} codimension by $(2\ii)^d$.
+Applying the constant factor $(-4)^r$ to lower components would
+give a different comparison.
+
+\section{Point conditions and degree-zero twists}\label{sec:marks}
+
+\subsection*{A power of an evaluation line}
+Fix $P\in C$. Multiplying the unscaled virtual expression inside
+the brackets of \eqref{classes} by $\exp(a f_m^*X_P/2)$ amounts
+to inserting $R_P^a$ for $a\in\mathbb Z$, with the sign at
+order zero normalized for this insertion. Write $T_a(\cos u)=
+\cos(au)$, $T_{-a}=T_a$ for the Chebyshev polynomials.
+
+\begin{proposition}\label{cheb}
+The resulting zero-cycles are pullbacks of the even coefficients
+of
+\begin{equation}\label{chebseries}
+ Z(t)\star T_a\left(1-\tfrac12[2P]t^2\right),
+\end{equation}
+where the polynomial uses $\star$ for multiplication.
+For $a\ne0$ the cycle in degree two varies with $P$.
+\end{proposition}
+\begin{proof}
+After the codimension scaling we have $B=\ii a[P]$ in
+\eqref{density}. Work temporarily over $\Q(\ii)$. The extra
+term in the logarithm of the zero-cycle series is
+$\ii a\sum_{j\ge1}H_j[jP]t^j$ with $H(t)=2\arcsin(t/2)$.
+Because $[jP]=[P]^{\star j}$, its exponential is obtained
+by substituting $[P]t$ in $\exp(2\ii a\arcsin(t/2))$.
+The even part is $\cos(2a\arcsin(t/2))=T_a(1-t^2/2)$.
+This proves \eqref{chebseries} over $\Q$.
+The change at order two is $-a^2[2P]/2$. The Abel map detects
+$[2P]-[2Q]$ by the class $2(P-Q)$ in the Jacobian, which is
+nontorsion for a very general pair. More explicitly one can
+push the difference to the Jacobian and take its Albanese
+image. Pullback by $f_2$ is injective by finite flat transfer.
+\end{proof}
+
+For a divisor $B=\sum n_i[P_i]$ the product of the evaluation
+lines with powers $n_i$ has rational first Chern class
+$f_m^*X_B/2$. This Chern class depends only on the divisor class of $B$.
+For instance $B=K_C$ gives an insertion intrinsic to $C$,
+whose degrees agree with those for a single point of multiplicity
+$2g-2$, by taking degrees in \eqref{log}. Thus independence of
+a chosen point alone would not exclude all insertions.
+
+\subsection*{A change of cycles invisible to degrees}
+We now give the same twist to both \emph{original} expressions
+in \eqref{classes}. For $P,Q\in C$ put $D=X_P-X_Q$ and
+multiply each product inside the brackets by $e^{f_m^*D}$.
+This is the symmetric line induced by $\OO_C(P-Q)$.
+Its first Chern class vanishes in cohomology, since the point
+class on $C$ is independent of the point there. Consequently
+all the degrees in \eqref{degrees} are unchanged.
+
+\begin{proposition}\label{nonzero}
+For a very general pair $(P,Q)$ the twisted zero-cycles differ
+in $\CH_0(B_2)_\Q$. Their difference, signature minus virtual, is
+\[
+ \tfrac52 f_2^*\big([2P]+[2Q]-2[P+Q]\big).
+\]
+\end{proposition}
+\begin{proof}
+The unscaled products have no component of codimension one.
+Their constant terms, including the prefactors at $m=2$, are
+$1$ and $-4$. The changes are therefore $f_2^*D^2/2$ and
+$-2f_2^*D^2$. Pullback of $X_P$ to $C^2$ gives
+$[P]_1+[P]_2$, whose square is $2[(P,P)]$. Pushing forward
+and dividing by two gives $X_P^2=[2P]$. The mixed term gives
+$X_P X_Q=[P+Q]$. This proves the formula.
+
+For nonvanishing we give the correspondence argument of
+Mumford's method \cite{Mum}. Let $Y=C^2$ parametrize the pair
+and let $Z$ be the sum of the graphs of the maps to $S_2$
+appearing in the parentheses, with the indicated coefficients.
+On holomorphic two-forms $Z^*$ acts by $-2\rho_2^*$, since
+the other two maps factor through curves. This is nonzero.
+Indeed two independent holomorphic differentials on $C$ give
+invariant forms on the Jacobian. Pulling their wedge back by
+Abel addition gives the nonzero alternating tensor on $C^2$.
+
+If the generic fiber of this correspondence were rationally
+zero, localization after spreading a rational equivalence would
+give a representative supported over a proper closed subset of
+$Y$. Such a correspondence acts trivially on holomorphic
+two-forms. To see this, resolve its surface components and
+pair the form from $S_2$ with the conjugate of a holomorphic
+two-form from $Y$. The second form pulls back to zero on a
+surface mapping into a curve in $Y$. This contradicts the
+computed action.
+
+For the very general assertion choose a countable algebraically
+closed field of definition. Outside a countable union of proper
+closed subsets, the pair gives an embedding of the function
+field of $Y$ over this field into $\mathbb C$. A rational
+equivalence after extension would already be defined over a
+finitely generated extension of that function field. Spreading
+over a model and specializing at a closed point of a smooth
+nonempty open gives triviality over a finite extension. Transfer
+and division by its degree give triviality over the function
+field itself. The preceding contradiction applies after base
+change of the supported correspondence to $\mathbb C$. Finally
+$f_{2*} f_2^*=4^g$ on rational cycles modulo equivalence.
+\end{proof}
+
+The same example survives averaging the two opposite twists,
+since the change at order two is quadratic in $D$. The distinction
+between the two cycles is thus present even after imposing this
+symmetry on the insertion.
+
+\begin{thebibliography}{CMS+}
+\raggedright
+\bibitem[CMS+]{CMS} S.~E.~Cappell, L.~Maxim, J.~Sch\"urmann,
+J.~L.~Shaneson and S.~Yokura, \emph{Characteristic classes of
+symmetric products of complex quasi-projective varieties},
+J. Reine Angew. Math. \textbf{728} (2017), 35--63.
+\href{https://arxiv.org/abs/1008.4299}{arXiv:1008.4299}.
+\bibitem[D22]{Dolce} P.~Dolce, \emph{Explicit Deligne pairing},
+Eur. J. Math. \textbf{8} (2022), 101--129.
+\href{https://arxiv.org/abs/1911.05367v2}{arXiv:1911.05367v2}.
+\bibitem[F12]{Farkas} G.~Farkas, \emph{Theta characteristics and their moduli},
+Milan J. Math. \textbf{80} (2012), 1--24.
+\href{https://arxiv.org/abs/1201.2557v3}{arXiv:1201.2557v3}.
+\bibitem[Mac62]{macsym} I.~G.~Macdonald, \emph{Symmetric products of an algebraic curve}, Topology \textbf{1} (1962), 319--343. \href{https://doi.org/10.1016/0040-9383(62)90019-8}{doi:10.1016/0040-9383(62)90019-8}.
+\bibitem[MP10]{MP} B.~Moonen and A.~Polishchuk, \emph{Algebraic cycles
+on the relative symmetric powers and on the relative Jacobian of
+a family of curves. II},
+J. Inst. Math. Jussieu \textbf{9} (2010), 799--846.
+\href{https://arxiv.org/abs/0805.3621v2}{arXiv:0805.3621v2}.
+\bibitem[M69]{Mum} D.~Mumford, \emph{Rational equivalence of 0-cycles
+on surfaces}, J. Math. Kyoto Univ. \textbf{9} (1969), 195--204.
+\bibitem[NO16]{NO} N.~Nekrasov and A.~Okounkov, \emph{Membranes and sheaves}, Algebr. Geom. \textbf{3} (2016), 320--369. \href{https://doi.org/10.14231/AG-2016-015}{doi:10.14231/AG-2016-015}.
+\end{thebibliography}
+\end{document}
