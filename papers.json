@@ -507,10 +507,10 @@
       "pdf": "double_cover_cohomology/main.pdf",
       "pages": 24,
       "sha256": "f6292aa607bbee79632c376f1ccc1c193dbad07a7f9cc8bd97af86bcd59435e3",
-      "doi": null,
-      "concept_doi": null,
-      "version_doi": null,
-      "archive_url": null,
+      "doi": "10.5281/zenodo.25418542",
+      "concept_doi": "10.5281/zenodo.25418542",
+      "version_doi": "10.5281/zenodo.25418543",
+      "archive_url": "https://doi.org/10.5281/zenodo.25418542",
       "website_url": "https://bwuebben.github.io/papers/quintic-double-covers/",
       "version": "1.0"
     }
