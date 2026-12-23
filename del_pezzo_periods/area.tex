@@ -1,0 +1,113 @@
+\section{An area and a logarithm}\label{sec:area}
+
+Only two independent functions remain after taking the symmetries and
+\eqref{eq:point} into account. To find them we use the structure sheaf
+of the surface and the structure sheaf of any one of its six lines.
+
+\begin{proposition}\label{prop:line}
+If $\ell$ is a $(-1)$-curve on $X$, then on the lower half-plane
+\begin{equation}\label{eq:line}
+ Z_U(\OO_\ell)=\frac12+\frac1{2\pi i}\int_T\log(U-W)\,d\nu ,
+ \qquad -\pi<\arg(U-W)<0 .
+\end{equation}
+\end{proposition}
+\begin{proof}
+For $\ell=E_i$ the inclusion $B_i\to C$ has cokernel $\OO_\ell$,
+since $H$ restricts trivially to $E_i$. The maps $B_i\to C'$
+give the three other lines for the same reason. In every case
+\[
+ \Ch(\OO_\ell)=2\pi i[\ell]+\tfrac12(2\pi i)^2[\mathrm{pt}] .
+\]
+This follows also from $\ell^2=-1$. In the $d=0$ term of
+\eqref{eq:series} the linear terms of
+$\prod_\rho\Gamma(1+D_\rho)$ and $\Gamma(1+D)$ cancel in their
+quotient. Since $D\cdot\ell=1$, the result is
+$1/2+\log U/(2\pi i)$.
+
+When $n>0$, the reciprocal Gamma factor already supplies a divisor,
+by \eqref{eq:recip}. Only the constant terms of the other Gamma
+factors enter. An intersection $d_\rho<0$ makes the term zero.
+Otherwise the product of constants is $(-1)^n/\prod_\rho d_\rho!$,
+whereas the linear coefficient in \eqref{eq:recip} is
+$(-1)^{n-1}(n-1)!$. It remains to recognize
+\[
+ \int_T W^n\,d\nu
+ =\sum_{\substack{D\cdot d=n\\ d_\rho\ge0\ \forall\rho}}
+       \frac{n!}{\prod_\rho d_\rho!}.
+\]
+Indeed the integral takes the constant term. A choice of exponents
+$m_\rho$ contributes exactly when $\sum m_\rho v_\rho=0$.
+The toric divisor sequence identifies these relations with the vectors
+$(d_\rho)$. Nonnegative entries give a nef integral class on this
+surface, since the invariant curves generate the cone of curves.
+It is effective by Riemann--Roch and ampleness of $D$.
+
+Thus the remaining terms sum to
+$-(2\pi i)^{-1}\sum_{n\ge1}U^{-n}\int_T W^n\,d\nu/n$ for $|U|>6$.
+This is the asserted logarithm there, and both sides continue
+holomorphically to the lower half-plane.
+\end{proof}
+
+\begin{proposition}\label{prop:area}
+On the open interval $(-2,6)$ the periods are given by
+\eqref{eq:charges}, with $a'(U)<0$ and $b(U)>0$.
+As $U$ tends to $-2$ from the right, the three values in block order
+tend to $3/4,0,1/8$.
+\end{proposition}
+\begin{proof}
+Turn the downward ray from $6$ to the left through the lower
+half-plane, stopping before $-2$. In the logarithmic metric the real
+locus $T$ of $x\mapsto1/\bar x$ is preserved by horizontal transport
+in a real direction. Near the maximum the vanishing circle bounds
+the superlevel disk in $T$. There is no intervening critical value,
+so the disk up to $U$ is exactly $\{W\ge U\}$.
+
+For the orientation start with the positive real thimble at $6$.
+In real logarithmic coordinates the Hessian is positive definite.
+Turning the base ray through $-\pi$ rotates each real coordinate
+through $-\pi/2$ at the tip. The oriented volume acquires the factor
+$(-i)^2=-1$, which cancels the sign of $(2\pi i)^2$. Thus
+$Z_U(A)=a(U)$. The coarea formula gives
+\[
+ a'(U)=-\frac1{(2\pi)^2}\int_{\{W=U\}\cap T}
+             \frac{d\sigma}{|\nabla_T W|}<0
+\]
+in the angular metric, and $0<a<1$.
+
+On approaching a regular value from below, the argument of $U-W$
+in \eqref{eq:line} tends to $-\pi$ where $W>U$ and to zero elsewhere.
+The logarithmic singularity is integrable, as is seen by taking $W$
+as a local real coordinate near the level set. Hence
+\[
+ Z_U(\OO_\ell)=\frac{1-a}{2}-\frac{i}{2}b .
+\]
+Write $B$ and $C_0$ for the common periods in the second and third
+blocks. We have $C_0-B=Z_U(\OO_\ell)$ and $1=a-3B+2C_0$.
+Solving gives \eqref{eq:charges}.
+
+It remains to determine the sign of $b$. Fix $x_1=e^{i\theta}$,
+$-\pi<\theta<\pi$, and put $c=\cos(\theta/2)$. Translating the other
+angle to $\psi$ gives
+\[
+ W=2\cos\theta+4c\cos\psi .
+\]
+In the variable $y=e^{i\psi}$ the polynomial $y(U-W)$ has leading
+coefficient $-2c$ and two reciprocal roots. By Jensen's formula its
+mean logarithmic modulus is
+\[
+ \log(2c)+
+ \begin{cases}
+ 0,& |U-2\cos\theta|\le4c,\\
+ \operatorname{arcosh}(|U-2\cos\theta|/(4c)),& |U-2\cos\theta|>4c .
+ \end{cases}
+\]
+The first summand has mean zero, since $2c=|1+e^{i\theta}|$.
+At $U=-2$ the ratio is $c$, and the second summand vanishes.
+For every $U>-2$ it is strictly positive on an interval near
+$\theta=\pi$. Its logarithmic bound there also gives continuity
+at $U=-2$ by dominated convergence.
+
+Finally at $-2$ the inequality for the superlevel set becomes
+$\cos\psi>-c$. The fraction of each circle is
+$1-|\theta|/(2\pi)$, of mean $3/4$. Substitution proves the limits.
+\end{proof}

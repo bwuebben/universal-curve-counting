@@ -1,0 +1,143 @@
+\section{The first mixed exponent}\label{sec:trees}
+
+The variables $Q_v$ in this section distinguish cycles even when
+their classes coincide. We first show that the factorization
+\eqref{eq:balanced} makes sense integrally. We then determine its
+first nonzero mixed term without computing the higher ones.
+
+\subsection{A polynomial at each crossing}
+
+\begin{lemma}\label{lem:integral}
+The quotient $\cN_{\al\be}(y)$ belongs to $\Z[y,y^{-1}]$.
+For $y=\exp(u)$ near one it satisfies
+\[
+               \cN_{\al\be}=1-|\al||\be|X+O(u^3).
+\]
+\end{lemma}
+
+\begin{proof}
+By principal specialization the reciprocal of $s_\be(y^\rho)$
+is, up to a signed monomial in $y^{1/2}$, a product of the
+$1-y^{h(\square)}$ for $\square\in\be$. The expansion at infinity
+of the quotient has integral coefficients by the tableau formula,
+and the half powers cancel by homogeneity. By \eqref{eq:powers}
+its possible poles in $\C^*$ are roots of unity.
+
+At a primitive $d$th root let $w$ be the number of hooks of $\be$
+divisible by $d$. In the Frobenius formula
+\[
+ s_\be=\sum_{\tau\vdash|\be|}\frac{\chi^\be(\tau)}{z_\tau}
+                        \prod_{j\in\tau}p_j
+\]
+the pole order of a summand is at most the number of parts divisible
+by $d$. Here $\chi^\be$ is the irreducible symmetric group character
+and $z_\tau$ the centralizer order. If $\chi^\be(\tau)\ne0$,
+remove the divisible parts first by the Murnaghan--Nakayama rule.
+There is at least one such sequence of rim hook removals. Removing
+a rim hook of length $ld$ decreases $w$ by $l$. Indeed in the set
+of occupied integers $\{\be_i-i:i\ge1\}$ hooks correspond to pairs
+consisting of an occupied position and a smaller vacant position,
+their difference being the hook length. A rim hook removal moves
+one occupied position down to a vacancy. For a move of length $ld$
+the number of such pairs within the same residue class falls by $l$.
+This proves the required bound and hence polynomiality. These
+symmetric function identities are as in \cite[Ch.~I, \S\S1, 3, 7]{Mac}.
+
+At $u=0$ the summand for the identity permutation in the denominator
+has pole order $|\be|$ and all other orders are smaller. In passing
+to the numerator each power sum is multiplied by $1+O(u^2)$,
+and for $p_1$ the multiplier is $1-|\al|X+O(u^3)$.
+Thus only the identity term affects the quotient through order two.
+\end{proof}
+
+Assume henceforth $g_v\ge1$. The coefficients on the left of
+\eqref{eq:balanced} are integral Laurent polynomials invariant under
+$y\mapsto y^{-1}$, by simultaneous transposition. They therefore
+belong to $\Z[X]$. In increasing total degree divide out the factors
+already found. In multidegree $\mathbf m$ the remaining polynomial
+has a unique expression $\sum_h n_{\mathbf m,h}X^{h-1}$, a finite
+sum. Since $[z]A_h=X^{h-1}$, this gives existence and uniqueness
+over $\Z$. If the graph is disconnected the original series factors
+over the connected components, proving the vanishing assertion.
+
+\subsection{One marked lift}
+
+For a vertex of genus $g$ and parameter $a$ set
+\[
+ Z_v(Q)=\sum_\al W_{g,a}(\al)Q^{|\al|},\qquad
+ D_v=Q\,\frac{\partial}{\partial Q}.
+\]
+Put $b_m=m(g-1)$. We claim
+\begin{equation}\label{eq:pointed}
+ [Q^m]D_v\log Z_v
+       =X^{b_m}\big((-1)^{am}\sigma_m(g)+O(u)\big).
+\end{equation}
+Indeed $X_j/X=j^2+O(u^2)$, so the leading coefficient of
+$[Q^m]Z_v$, after dividing by $(-1)^{am}X^{b_m}$, is
+\[
+ \sum_{\al\vdash m}\Big(\prod_{\square\in\al}h(\square)\Big)^{2g-2}
+            =\frac{|\Hom(\pi_1(\Sigma_g),\mathfrak S_m)|}{m!}.
+\]
+Here $\Sigma_g$ is a closed oriented surface of genus $g$. For
+the equality, in the group algebra of a finite group $H$ the sum
+of all commutators, counted with multiplicity over ordered pairs,
+acts on an irreducible of dimension $d$ by $|H|^2/d^2$. Average
+the first conjugation by Schur's lemma and use character orthogonality
+for the second sum. Take the coefficient of the identity in the
+$g$th power by the regular trace, then use the hook formula for
+$\mathfrak S_m$.
+
+A permutation action is a set of transitive actions on disjoint
+label sets. The logarithm of this exponential generating series
+counts the transitive ones. For each stabilizer of the label $1$
+there are $(m-1)!$ identifications of the coset set with the labels
+sending the distinguished coset to $1$. No nonidentity equivariant
+automorphism fixes that coset. The derivative multiplies by $m$,
+which cancels the remaining denominator. Since the extracted signs
+and powers multiply under addition of degrees, this proves
+\eqref{eq:pointed}.
+
+\subsection{Removing a leaf}
+
+Let $Z$ denote the left side of \eqref{eq:balanced}. Introduce a
+variable $t_e$ at each crossing and replace its factor by
+$1+t_e(\cN-1)$. Fix a degree $\mathbf m$ positive at every vertex
+and set $b=\sum_v m_v(g_v-1)$. After removal of $X^b$ a term of
+total $t$-degree $l$ in $[\mathbf Q^{\mathbf m}]\log Z$ has order
+at least $2l$ in $u$. Only finitely many terms occur at this
+multidegree. If the selected edges do not connect the vertices,
+set the other $t_e$ to zero. The resulting series is a product,
+so this term in the logarithm vanishes. Therefore the first
+possible order is $2(r-1)$ and only spanning trees, using each
+edge once, can attain it.
+
+By Lemma~\ref{lem:integral} we can compute that order by inserting
+$-X|\al_v||\al_w|$ at each selected edge. Remove $-X$ from each
+insertion and call the resulting series on a tree $Z_T(\mathbf t)$,
+with factors $1+t_e|\al_v||\al_w|$. Take a leaf $v$ adjacent to $w$
+along $e$. At $t_e=0$ the series is $Z_v Z_{T-v}$, and its
+$t_e$-derivative is $(D_v Z_v)(D_w Z_{T-v})$. Hence
+\[
+ \left.\frac{\partial\log Z_T}{\partial t_e}\right|_{t_e=0}
+                =(D_v\log Z_v)(D_w\log Z_{T-v}).
+\]
+Applying this identity successively, with the one-vertex logarithm
+as initial case, gives
+\[
+          [\prod_{e\in T}t_e]\log Z_T
+                =\prod_v D_v^{\deg_T(v)}\log Z_v .
+\]
+For a path of length two the middle factor is $D^2\log Z_v$.
+Using $D^2 Z_v/Z_v$ would keep the configurations in which the
+two end curves meet different connected covers of the middle curve.
+
+Equation \eqref{eq:pointed} now gives \eqref{eq:tree} as the coefficient
+of $X^{b+r-1}$ in $[\mathbf Q^{\mathbf m}]\log Z$.
+It remains to check the effect of smaller multidegrees. A term
+$[z^k]\log A_h$ is divisible by $X^{k(h-1)}$ in $\Q[X]$, since
+each box supplies $X^{h-1}$. Induct on the total degree with the
+same support. If $k\ge2$ divides all the $m_v$, a contribution
+from $\mathbf m/k$ has order at least
+$b+k(r-1)>b+r-1$. Thus the leading coefficient survives in the
+exponents, and the sum of positive tree weights cannot vanish.
+This proves Theorem~\ref{thm:tree}.\qed

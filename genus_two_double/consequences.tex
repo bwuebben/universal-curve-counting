@@ -1,0 +1,149 @@
+\section{Varying the determinant and counting twice}\label{sec:consequences}
+
+\subsection{The Jacobian and the choice of descent}
+
+Write $\pi_M$ for the support map on $M$ and $\ph_M$ for its
+vanishing-cycle sheaf. By \eqref{eq:descent}, the finite
+\'etale quotient and the fact that translation acts trivially on
+cohomology give
+\begin{equation}\label{eq:Jac}
+ R\pi_{M*}\ph_M\simeq\bigoplus_{a=0}^4
+               \K[2-a]\otimes H^a(J).
+\end{equation}
+Indeed a splitting of the complex of vector spaces
+$R\Gamma(J,\Q)$ into its cohomology may be chosen equivariantly
+by semisimplicity of rational $\G$-representations.
+A shift by $2-a$ moves both the total and the perverse degrees
+of a class up by $a-2$. It leaves their difference unchanged.
+Thus \eqref{eq:Jac} multiplies the polynomial by
+\[
+                     \sum_{a=0}^4\binom4a q^{a-2}
+                              =q^{-2}(1+q)^4 .
+\]
+Tensoring by a line bundle of degree $m$ replaces the degree
+of $E$ by $1+2m$ and its determinant by the tensor product with
+the square of that line bundle. It transports the chart and
+function in \eqref{eq:global}, the $\G$-action and the support
+map. This proves the remaining assertions of
+Theorem~\ref{thm:main}.
+
+We can also account for the possible changes of orientation.
+The space $\M$ is simply connected. Indeed the three simply
+connected components in \eqref{eq:union} are glued along their
+common connected smooth divisor. Apply van Kampen successively,
+using tubular neighbourhoods of the divisor on the branches.
+The determinant map $M\to\Pic^1(C)$ becomes a product with
+fibre $\M$ after the covering $A\mapsto\Lambda A^2$. It follows
+that the determinant map induces an isomorphism on fundamental
+groups. Its target has fundamental group $\mathbb Z^4$.
+
+Once one square root of the virtual canonical line is fixed,
+the others, with their squaring isomorphisms, differ by
+$\mathbb Z/2$-torsors. By the preceding paragraph all sixteen
+come from the determinant torus. They become trivial on the
+square cover and their descent characters run over the
+characters of $\G$. The construction of the perverse sheaf
+twists by the corresponding sign local system
+\cite[Theorem~6.9(i)]{BBDJS}. In \eqref{eq:Jac} this selects the
+corresponding isotypic component. Section~\ref{sec:support}
+therefore proves Theorem~\ref{thm:characters}. There is a geometric way to distinguish the orientation in
+Theorem~\ref{thm:main}. It is trivial as a line bundle on the
+central fibre by \eqref{eq:det} and its analogue on $Y$.
+A nontrivial twist already fails this test on the zero-field
+locus $(N\times J)/\G$. A trivialization there would give a
+nowhere vanishing function on $N\times J$ transforming by a
+nontrivial character, impossible on a connected projective
+variety. Thus the fifteen alternatives are excluded by the
+Calabi--Yau condition. Simple connectedness at fixed determinant
+alone could not distinguish them.
+
+\subsection{The numerical invariant}
+
+For the chart orientation the same calculation gives the
+numerical Gopakumar--Vafa polynomial. In the convention of
+Maulik--Toda \cite[Definition~1.1]{MT} put $x=q+2+q^{-1}$.
+
+\begin{corollary}\label{cor:GV}
+For $X$ as in \eqref{eq:general} the degree-two polynomial is
+\[
+                     \sum_g n_{g,2[C]}(X)x^g
+                              =-2x^4+8x^3-2x^2 .
+\]
+\end{corollary}
+
+\begin{proof}
+Our pushforward degree one gives Euler characteristic $-1$.
+Tensoring by a line bundle of degree one changes this to $1$,
+preserves the support and transports the entire chart
+\eqref{eq:global} with its function. We may compute with the
+Hitchin coordinates by \cite[Remark~2.15]{KK}. The defining
+polynomial is $\sum_j\chi(\pH^j R\pi_{M*}\ph_M)q^j$.
+
+Both punctured lines have Euler characteristic zero, so each
+Euler characteristic can be computed at the origin or after
+restriction with compact supports to just one closed line.
+The latter description gives $F_\pm(q,-1)$ for the reduced
+answer by \eqref{eq:pervss}. Multiplying by the Jacobian factor,
+we find
+\[
+  q^{-2}(1+q)^4\big(2-2q^{-2}-2q^2\big)
+           =x^2\big(6-2(x-2)^2\big).
+\]
+This gives the stated coefficients.
+\end{proof}
+
+Each constant perverse sheaf on one line in the two outside
+rows has Euler characteristic $-1$. These two lines account
+for the coefficient $-2$ of $x^4$. The contribution is absent
+in the general-extension calculation of \cite[Theorem~1.2]{DK}.
+
+\subsection{The two boxes}
+
+We finish by computing the comparison polynomial independently.
+The two diagrams of size two have a common corner box. Keep
+two independent variables $u,v$ for the curve and put
+\[
+ P(z)=\frac{(1+uz)(1+u^{-1}z)(1+vz)(1+v^{-1}z)}
+                    {z(1-zt)(1-z/t)},\qquad C_1=P(q).
+\]
+The first two coefficients of the balanced partition sum are
+\[
+       K_1=C_1,\qquad K_2=C_1\big(P(q^2t)+P(q^2/t)\big).
+\]
+The remaining box has hook length two and arm minus leg $1$
+or $-1$. The specialization $u=v=-t$ gives the refined
+stable-pair coefficients with the curve-degree sign removed
+by \cite[Theorem~1.4 and Corollary~1.8]{Mon}. More explicitly,
+use $t_4=q/t$, $t_5=q^{-1}/t$, transpose the diagrams and
+remove $(-1)^m$ in degree $m$. We compare with the polynomial
+before that specialization.
+
+Take the logarithm which removes symmetric products and multiple
+covers. In degree two these subtractions are respectively
+$K_1^2/2$ and $\psi_2 K_1/2$, where $\psi_2$ squares the letters
+$-q,-t,u,v$. Thus $\psi_2 K_1=C_1(-q^2,-t^2,u^2,v^2)$ in the
+arguments $q,t,u,v$. After division by the common corner the
+result is
+\begin{align}
+ \frac{K_2-\tfrac12(K_1^2+\psi_2 K_1)}{C_1}
+   &=(q^2+1+q^{-2})(t+t^{-1})\nonumber\\
+   &\qquad +u+u^{-1}+v+v^{-1}.\label{eq:boxes}
+\end{align}
+For example, to perform the cancellation put
+$A=u+u^{-1}$ and $B'=v+v^{-1}$. The numerator of $P(z)$ is
+$(1+Az+z^2)(1+B'z+z^2)$. In the Adams term division by
+$C_1$ replaces each pair of factors by $1-Aq+q^2$ or
+$1-B'q+q^2$, with remaining prefactor
+$-q^{-1}/((1+qt)(1+q/t))$. Collecting the coefficients of
+$AB',A,B',1$ gives $0,1,1,(q^2+1+q^{-2})(t+t^{-1})$,
+respectively.
+
+At $u=v=1$ this is precisely \eqref{eq:target}. The comparison
+is an equality of graded dimensions. In particular the two
+classes of total degree one have different geometric sources
+in the filtration. On $B_-$ the term $q^2/t$ comes from the
+stalk of the constant sheaf on $B_+$ in perversity two.
+The term $t$ is the one-dimensional quotient of the middle
+cohomology on $B_-$ left by the dual of \eqref{eq:heart}.
+It is here that forgetting one of the two degrees would have
+hidden the distinction.

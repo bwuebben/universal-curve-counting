@@ -1,0 +1,163 @@
+\section{The support map and the vanishing cycles}\label{sec:chart}
+
+\subsection{One of the two fields vanishes}
+
+A proper support in $X$ is finite over $C$, since the projection
+is affine. Torsion in its pushforward is preserved by multiplication
+by fibre coordinates, so purity makes the pushforward locally
+free. The action of the symmetric algebra of
+$L_+^{-1}\oplus L_-^{-1}$ gives the two commuting fields.
+Conversely the fields give a finite module over this algebra.
+The reduced Hilbert polynomial for a polarization from $C$
+compares the slopes of invariant subsheaves
+\cite[Lemmas~2.12 and~2.14]{KK}. Saturation preserves invariance.
+Since the degree is odd, semistability suffices for stability.
+
+\begin{lemma}\label{lem:one}
+On a stable triple with $\phi_-\ne0$ the only trace-free
+$L_+$-field commuting with $\phi_-$ is zero. The same holds
+with the signs interchanged.
+\end{lemma}
+
+\begin{proof}
+Over the function field the trace-free centralizer of a nonzero
+trace-free two by two matrix is its span. If $\det\phi_-\ne0$,
+the field is nowhere zero as a section of $\adE\otimes L_-$.
+Indeed a zero would give a double zero of the determinant.
+Every commuting trace-free field is then a multiple by a regular
+section of $L_+L_-^{-1}$, necessarily zero.
+
+If $\phi_-$ is nilpotent, its saturated kernel $A$ is also
+preserved by the other field. Thus $\deg A\le0$. The nonzero map
+\[
+                  \Lambda A^{-1}\longrightarrow A L_-
+\]
+gives $2\deg A\ge0$. It follows that $\deg A=0$ and the map is
+an isomorphism. Once more $\phi_-$ is nowhere zero, and the same
+argument applies.
+\end{proof}
+
+In particular $\tr(\phi_+\phi_-)=0$. The map in the introduction
+therefore records the full support cycle. Equivalently, the
+quadratic traces in the Hitchin map of \cite[(2.8), Remark~2.15]{KK}
+are twice the two displayed coordinates with zero mixed term.
+
+Here is a direct properness argument. Over $C\times B$ impose
+$u^2=b_+$ and $v^2=b_-$ on the two tautological coordinates,
+where $(b_+,b_-)\in B$. The resulting family is finite flat over
+$C\times B$, hence projective over $B$. On it use the relative
+projective moduli of semistable pure sheaves with the given Hilbert
+polynomial \cite[Theorem~1.21]{Sim}, and impose the closed
+determinant condition. By Cayley--Hamilton, each family in our moduli problem
+over a reduced base factors through these equations. Conversely the
+two equations on a rank-two pushforward force its negative
+determinants to be $b_\pm$, since its traces vanish. The two
+descriptions agree on families over reduced bases, which suffices
+for projectivity on the reduced spaces. We will see that
+$\M$ is reduced. The valuative criterion now gives the two
+descriptions of limits in the introduction. A limit in $B$ is
+necessary and, by properness, sufficient. The same construction
+works with varying determinant.
+
+\subsection{A global function}
+
+We specify the vanishing cycles before computing their local
+form. This will also fix their descent under tensor product.
+Write $V_C=L_+\oplus L_-$. Choose a line bundle $D_0$ of
+sufficiently large degree and a surjection $V_C\to D_0$. Such a
+surjection is given by two sections of $D_0L_\pm^{-1}$ without
+common zeros. The class of the sequence
+\begin{equation}\label{eq:high}
+ 0\longrightarrow K_C D_0^{-1}\longrightarrow V_C
+                 \longrightarrow D_0\longrightarrow0
+\end{equation}
+is a functional $\alpha$ on $H^0(C,D_0^2)$ by Serre duality.
+
+Let $Y$ parametrize stable $D_0$-twisted Higgs bundles $(E,\psi)$
+of rank two and degree one. The chart of Kinjo--Masuda
+\cite[Theorem~5.6 and Proposition~5.7]{KM}, in the form of
+\cite[Propositions~3.6 and~3.10]{KK}, identifies $M$ with the
+critical locus on $Y$ of
+\begin{equation}\label{eq:global}
+                  f(E,\psi)=\tfrac12\alpha(\tr(\psi^2)).
+\end{equation}
+The sheaf on the stable coarse moduli space is the perverse
+vanishing-cycle sheaf of this function on the smooth $Y$.
+We use the convention $\phi_f[-1]$ applied to the constant sheaf
+shifted by the complex dimension of the ambient variety.
+
+We record the hypotheses in this application. We may take
+$\deg D_0$ arbitrarily large, as required in \cite[Lemma~3.4]{KK}.
+In rank two preservation of stability also follows directly
+\cite[Corollary~2.3]{DK}. If a line of degree at least one
+destabilizes the projected pair, its map to the quotient tensored
+with $V_C$ takes values in the twist by $K_C D_0^{-1}$.
+It vanishes by degree, contradicting stability of the triple.
+A line destabilizing the triple would plainly destabilize the pair.
+The obstruction space of the pair is dual to the Higgs morphisms
+to its twist by $K_C D_0^{-1}$. These vanish by stability. Scalar
+automorphisms act trivially, and the coarse stable locus is
+smooth. The critical value is zero since the projected field
+lifts in \eqref{eq:high} and the induced coboundary paired with
+$\psi$ computes $2f$.
+
+Let $Y_\Lambda$ denote the fixed determinant, trace-free locus
+in $Y$. Write $\psi=\psi_0+z\,\mathrm{id}$. Then
+\[
+                  f=f_0+\alpha(z^2),
+       \qquad f_0=\tfrac12\alpha(\tr(\psi_0^2)).
+\]
+The polar form of the second term is, up to a factor two, the
+connecting map
+\[
+       H^0(D_0)\longrightarrow H^1(K_C D_0^{-1})
+                                      =H^0(D_0)^\vee .
+\]
+It is an isomorphism, since $H^0(V_C)=H^1(V_C)=0$. Thus the
+trace variable contributes one fixed one-dimensional vector
+space in perverse degree zero, with trivial $\G$-action.
+
+The remaining determinant variable is separated by the finite
+\'etale cover
+\[
+ Y_\Lambda\times J\longrightarrow Y^{\tr=0},\quad
+ (E,\psi_0,A)\longmapsto(EA,\psi_0).
+\]
+It is the pullback of $A\mapsto\Lambda A^2$ along the determinant
+map. The function on the cover is independent of $A$. It follows
+that $\M=\Crit(f_0|_{Y_\Lambda})$ scheme-theoretically. We take
+$\ph$ to be the perverse vanishing cycles on this chart, with
+the action induced by tensor product. By smooth pullback and
+Thom--Sebastiani \cite[(2.5), Theorem~2.13]{BBDJS}, the sheaf on
+$M$ pulls back, up to the fixed one-dimensional factor, to
+\begin{equation}\label{eq:descent}
+                    \ph\boxtimes\Q_J[2]
+             \quad\text{on }\M\times J .
+\end{equation}
+The deck action is tensor product on the first factor and
+translation on the second. In particular $\ph$ is Verdier
+self-dual, equivariantly for $\G$.
+
+\subsection{The orientation line}
+
+For later use we verify that the canonical line of $Y_\Lambda$
+is equivariantly trivial. Up to a constant line it is
+\begin{equation}\label{eq:det}
+        \det R\Gamma(\adE)\otimes
+                  \det R\Gamma(\adE\otimes D_0)^{-1}.
+\end{equation}
+Indeed the deformation complex is
+$[\adE\xrightarrow{[\psi_0,-]}\adE\otimes D_0]$ in degrees zero
+and one, with cohomology only in degree one. For a family the
+determinants in \eqref{eq:det} are taken relatively. The adjoint
+bundle descends through changes of universal family and the
+scalar stabilizer. Choose a section of $D_0$ with simple zeros.
+The quotient in the divisor sequence contributes the determinant
+of $\adE$ at each zero, up to fixed lines. Conjugation on
+trace-free matrices has determinant one. This trivializes all
+these factors compatibly with tensoring by line bundles.
+The argument is the fixed determinant version of
+\cite[Proposition~3.8]{KK}. The same calculation for $Y$ uses
+all endomorphisms. The orientation of the critical locus is
+the restriction of this ambient canonical line. It is thus a
+Calabi--Yau orientation in the sense of \cite[Appendix~A]{MT}.

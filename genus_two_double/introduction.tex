@@ -1,0 +1,266 @@
+\section{Introduction}
+
+A sheaf supported on a curve can vary in two ways. Its support can
+move, and the sheaf can vary on a fixed support. For a smooth proper
+family the Leray filtration separates the corresponding cohomological
+degrees. What becomes of this distinction when two families of
+supports meet at a nonreduced curve?
+
+We study a smooth curve $C$ of genus two in the total space of
+two general line bundles of degree one whose product is $K_C$.
+The supports of stable sheaves of class $2[C]$ and odd Euler
+characteristic form two lines. Each line parametrizes double
+covers in one normal direction. At their common origin the
+support cycle is twice the zero section. We compute the perverse
+filtration of the support map with coefficients in vanishing cycles,
+taking compact supports over either closed line.
+
+\subsection{Two contributions in degree one}
+There is a precise prediction against which to test the filtration.
+The two partitions of $2$ give a row and a column. From their sum subtract the symmetric-product and multiple-cover
+terms of rank one, then divide by the common corner factor.
+With the two variables of the curve set equal to one, the result
+of this calculation in Section~\ref{sec:consequences} is
+\begin{equation}\label{eq:target}
+             (q^{-2}+1+q^2)(t^{-1}+t)+4 .
+\end{equation}
+Here $q$ is to record perverse degree, $t$ the difference between
+total and perverse degree, and the Jacobian factor has been removed.
+This choice of the curve variables differs from the specialization
+to $-t$ in the refined stable-pair formula \cite{Mon}.
+Forgetting the distinction between the two degrees gives
+\[
+                 t^{-3}+2t^{-1}+4+2t+t^3 .
+\]
+The two terms $t$ and $q^2/t$ now agree. Moving $t$ to $q$,
+and $t^{-1}$ to $q^{-1}$, would give a different answer with
+the same total degrees and the same symmetry under simultaneous
+inversion. Even knowing every Betti number leaves this possibility
+open.
+
+Our calculation gives a different geometric source for each of
+the two contributions in degree one. Choose one of the support
+lines. The term $q^2/t$ comes from the top cohomology of a nearby
+fibre on the \emph{other} line, through its stalk at the origin.
+The term $t$ comes from middle cohomology on the chosen line.
+Here the nearby fibre at fixed determinant is a torsor under a
+Prym surface. Its middle cohomology has dimension six. Why does
+only one dimension remain?
+
+This question concerns the extension classes in the direct image
+of vanishing cycles. The numerical invariants of Maulik and Toda
+\cite[Definition~1.1]{MT} take Euler characteristics of its
+perverse cohomology sheaves. Kinjo and Koseki
+\cite[Theorem~1.7]{KK} proved independence of Euler characteristic
+for local curves. We retain the cohomology on the base as well,
+as in the use of the perverse filtration for the Hitchin map
+\cite{dCHM}. In our case the twists have degree below the canonical
+degree, and the source of the support map is singular. Even a list
+of the simple constituents of each perverse sheaf would leave the
+question about the six classes unanswered.
+
+\subsection{The curve and the two lines}
+
+Let $C$ be a smooth projective complex curve of genus two. Choose
+line bundles $L_+,L_-$ of degree one with $L_+L_-=K_C$ and put
+\[
+                X=\Tot_C(L_+\oplus L_-).
+\]
+We assume throughout that
+\begin{equation}\label{eq:general}
+ H^0(C,L_\pm)=0,\qquad L_+\not\simeq L_-,\qquad
+ L_\pm^2\not\simeq\OO_C(2p)\quad(p\in C).
+\end{equation}
+These conditions hold for a general $L_+$ in $\Pic^1(C)$.
+Indeed each excludes a curve or a finite set in the Picard surface.
+By Riemann--Roch, $B_\pm=H^0(C,L_\pm^2)$ are lines and their
+nonzero sections have two simple zeros.
+
+For example choose two distinct nonconjugate points $p_1,p_2$
+on $C$, where conjugation means the hyperelliptic involution
+$\iota$. Take any square root $L_-$ of $\OO_C(p_1+p_2)$.
+The linear system $|p_1+p_2|$ consists of one divisor since
+$p_1+p_2$ is noncanonical. In particular it contains no double
+point, so $L_-$ has no section. The divisor for $L_+^2$ is
+$\iota(p_1)+\iota(p_2)$ by the hyperelliptic pencil. This pair
+satisfies \eqref{eq:general}.
+
+Let $M$ be the moduli space of stable compactly supported pure
+sheaves on $X$ of class $2[C]$ whose pushforward to $C$ has
+degree one. Such a sheaf is a rank-two bundle $E$ on $C$ with
+two commuting fields
+\[
+                 \phi_\pm:E\longrightarrow E\otimes L_\pm .
+\]
+Both have trace zero. Stability tests the degrees of line
+subbundles preserved by both fields. Fix $\Lambda\in\Pic^1(C)$,
+let $\M$ denote the locus $\det E=\Lambda$, and write
+$J=\Pic^0(C)$ and $\G=J[2]$. Tensor product gives an action
+of $\G$ on $\M$.
+
+In this situation at least one field vanishes. The support map
+with fixed determinant is
+\[
+ \pi:\M\longrightarrow B=B_+\cup B_-\subset B_+\oplus B_-,
+ \qquad (E,\phi_+,\phi_-)\longmapsto(-\det\phi_+,-\det\phi_-).
+\]
+Write $i_\pm:B_\pm\hookrightarrow B$ for the inclusions.
+The action with weights $(1,-1)$ on the two summands of the
+normal bundle has weights $(2,-2)$ on these two lines. Thus
+$\pi^{-1}(B_-)$ is the locus with a limit at infinity and
+$\pi^{-1}(B_+)$ the locus with a limit at zero. We prove
+properness and the description of the image below.
+
+\subsection{The filtration and the answer}
+
+Use rational coefficients. Write $\ph$ for the perverse sheaf of
+vanishing cycles on $\M$ with the orientation induced by the
+global critical chart of Kinjo and Masuda. We describe the chart,
+the restriction to fixed determinant and the action of $\G$ in
+Section~\ref{sec:chart}. On a smooth open threefold the
+normalization is a rank-one local system shifted by three.
+Set
+\begin{equation}\label{eq:K}
+ \K=(R\pi_*\ph)^\G,\qquad
+ \cH^k_\pm=H_c^k(B_\pm,i_\pm^*\K).
+\end{equation}
+By proper base change these groups are the invariant parts of
+the compactly supported hypercohomology of $\ph$ on the two
+loci above. For either sign define
+\begin{align}
+ P_j\cH^k_\pm&=\im\left(
+ H_c^k(B_\pm,i_\pm^*\pT_{\le j}\K)\longrightarrow\cH^k_\pm\right),
+ \label{eq:filtration}\\
+ F_\pm(q,t)&=\sum_{j,k}\dim\Gr^P_j\cH^k_\pm\,q^jt^{k-j}.
+ \label{eq:F}
+\end{align}
+To see the reason for the exponents, take a smooth family of
+surfaces over the punctured line with constant coefficients
+shifted by three on its total space. Fibre cohomology in degree
+$a$ occurs in perverse degree $a-2$, because a local system on
+the line becomes perverse after shifting by one. This is the
+degree recorded by $q$. The remaining degree comes from taking
+cohomology on the base and is recorded by $t$. Definition
+\eqref{eq:filtration} keeps this distinction over the singular
+fibre as well.
+
+We truncate on the union of the two lines
+\emph{before} restricting to one of them. A sheaf supported on
+the other line may still contribute at their intersection.
+
+\begin{theorem}\label{thm:main}
+For every $C,L_+,L_-$ satisfying \eqref{eq:general} and every
+$\Lambda$ of degree one, the filtrations \eqref{eq:filtration}
+have the following graded dimensions for either choice of line.
+All entries outside the table vanish.
+\[
+\begin{array}{c|rrr}
+ &\multicolumn{3}{c}{k-j}\\
+ j&-1&0&1\\ \hline
+ -2&1&0&1\\
+ -1&0&0&0\\
+  0&1&4&1\\
+  1&0&0&0\\
+  2&1&0&1
+\end{array}
+\qquad
+ F_\pm(q,t)=(q^{-2}+1+q^2)(t^{-1}+t)+4 .
+\]
+For varying determinant, using the same filtration on the full
+support map, the answer is $q^{-2}(1+q)^4F_\pm(q,t)$.
+These formulas hold in every odd degree after tensoring by a line
+bundle on $C$.
+\end{theorem}
+
+This is a statement about the associated graded vector space.
+It assigns no preferred splitting to the filtration. The factor
+$q^{-2}(1+q)^4$ comes from the Jacobian. The descent from fixed
+to varying determinant depends on the action of the sixteen
+points of order dividing two on vanishing cycles.
+
+\begin{theorem}\label{thm:characters}
+Replace invariants in \eqref{eq:K} by the isotypic component
+of any nontrivial character of $\G$. For either sign the answer is
+$q^{-1}+q$. These fifteen computations give the reduced answers
+for the other orientations obtained by twisting by local systems
+of order two from the determinant.
+\end{theorem}
+
+In the first theorem the central four-dimensional piece comes from
+$H^3(N)$, where $N$ is the moduli space of stable bundles with
+determinant $\Lambda$. It is a smooth intersection of two quadrics
+in $\PP^5$. The other six dimensions occur in pairs. To explain
+them, consider the restriction to $B_-$. A constant perverse
+sheaf on $B_-$ contributes in degree $1$ by compact supports. A
+constant perverse sheaf on $B_+$ contributes in degree $-1$ by
+its stalk at the origin. The two extreme rows come from just
+such pairs of sheaves. In the middle row the generic ranks are
+six instead of one. The equality of the outside entries in these
+three rows is the part that requires an explanation.
+
+\subsection{A calculation on the common surface}
+
+The three components of $\M$ are $N$ and the closures $Z_\pm$
+of the two families of Prym surfaces. They meet along one smooth
+surface $\Th$ in $N$, the locus of bundles carrying a nonzero
+field. Write
+\[
+ V=H^2(\Th,\Q)^\G,\qquad
+ h=c_1(\OO_N(\Th)|_\Th),\qquad
+ \nu_\pm=c_1(N_{\Th/Z_\pm}) .
+\]
+Then $\dim V=7$. The commutator of the two fields gives a relation
+\[
+                       h+\nu_++\nu_-=0 .
+\]
+The class $h$ is ample, whereas $\nu_+$ has negative square. Hence
+the three classes span a plane $D$.
+
+The calculation at the heart of the proof is the quotient map
+\begin{equation}\label{eq:heart}
+               V/\Q\nu_+\ \longrightarrow\ V/D .
+\end{equation}
+The domain is the middle cohomology of a nearby Prym surface on
+$B_+$. The target is supported at the origin. The map is onto,
+and its kernel is the line generated by the image of $h$.
+Here is why these particular quotients occur. A class on the
+nearby fibre extends over the special fibre, with ambiguity
+the class of $\Th$ in $Z_+$. Restriction to $\Th$ turns this
+ambiguity into $\nu_+$. At the origin all three components are
+present, so the restrictions of the other two divisor classes have
+to be divided out as well.
+
+To see that \eqref{eq:heart} really is the map in the cohomology
+sequence, one must know how the vanishing cycles fit together.
+In a transverse slice the function is $sxy$. Its Milnor fibre
+is homotopy equivalent to a two-torus. The three circles arising
+from the three punctured axes have a single relation in which
+every coefficient is nonzero. This makes the three restriction
+maps appear together. Duality gives the corresponding Gysin maps.
+We use the decomposition theorem on the two smooth threefolds
+$Z_\pm$. The extension \eqref{eq:heart} survives in the direct
+image of the vanishing cycles and is essential to the answer.
+
+For example, on $B_-$ the map from the six classes on $B_+$ to
+the five classes at the origin is \eqref{eq:heart}, up to a
+nonzero scalar. It leaves a one-dimensional kernel in compact
+degree $-1$. The dual map for $B_-$ has a one-dimensional
+cokernel in compact degree $1$. This is the term $t$ in
+\eqref{eq:target}. The two extreme rows require no such
+cancellation. In particular the stalk from $B_+$ in perverse
+degree two contributes $q^2/t$, giving the second occurrence
+of total degree one.
+
+\subsection{The numerical contribution of the two lines}
+For a general extension in genus two Davison and Koseki
+\cite[Theorem~1.2]{DK} obtain the degree-two Gopakumar--Vafa
+numbers $n_2=-2$, $n_3=8$, with all others zero. Xing
+\cite[Theorem~1 and Appendix~A]{Xi} treats general bundles
+in arbitrary genus and exhibits dependence on the extension
+class. In the split case considered here the two moving families
+supply an additional term $n_4=-2$. Indeed each of the two constant
+perverse sheaves in the top row has Euler characteristic $-1$.
+Section~\ref{sec:consequences} gives the numerical calculation
+and derives \eqref{eq:target} independently from the partition sum.
+The proof of the table does not
+use the partition formula.

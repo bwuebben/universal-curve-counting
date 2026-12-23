@@ -1,0 +1,149 @@
+\section{The polynomial before specialization}\label{sec:characters}
+
+For a box of a partition $\lambda$ denote its arm and leg by $i,j$.
+Put
+\[
+ h=i+j+1,\qquad \delta=i-j,\qquad X_\square=q^ht^\delta,\qquad
+ R=\sum_\square i,\quad S=\sum_\square j .
+\]
+Thus $R=n(\lambda')$ and $S=n(\lambda)$, where
+$n(\lambda)=\sum_{k\ge1}(k-1)\lambda_k$.
+With $\mathbf u=(u_1,\ldots,u_g)$ set
+\begin{align}
+ P(X)&=X^{-b}
+ \frac{\prod_{\nu=1}^g(1+u_\nu X)(1+u_\nu^{-1}X)}
+ {(1-Xt)(1-X/t)},\qquad \mathsf C=P(q),\label{eq:box}\\
+ K_m&=\sum_{\lambda\vdash m}
+ q^{-a(R-S)}t^{-a(m+R+S)}\prod_{\square\in\lambda}P(X_\square).
+ \label{eq:kernel}
+\end{align}
+The coefficients of interest are
+\begin{equation}\label{eq:omega}
+                \om=\frac1{\mathsf C}[w^r]\PL
+                  \left(1+\sum_{m\ge1}K_m w^m\right).
+\end{equation}
+Here $\PL F=\sum_{n\ge1}\mu(n)\log(\psi_n F)/n$ with $\mu$
+the M\"obius function. The Adams operation $\psi_n$ raises
+$-q,-t,u_\nu,w$ to their $n$th powers, fixing rational scalars.
+In particular $\psi_2(q)=-q^2$. The inverse operation is
+$\PE f=\exp(\sum_{n\ge1}\psi_n(f)/n)$.
+
+\begin{proposition}\label{prop:int}
+For all $g,a,r$ as in Theorem~\ref{thm:tail},
+\[
+ \om\in\Z[q^{\pm1},t^{\pm1},u_1^{\pm1},\ldots,u_g^{\pm1}].
+\]
+It is symmetric under permutations and individual inversions of
+the $u_i$. Further,
+\begin{align}
+ \om(q^{-1},t^{-1};\mathbf u)
+ &=\om(q,t^{-1};\mathbf u)=\Omega^{-a}_{g,r}(q,t;\mathbf u),
+ \label{eq:dual}\\
+ \om(-q,-t;-\mathbf u)&=(-1)^{pr-b}\om(q,t;\mathbf u).
+ \label{eq:parity}
+\end{align}
+\end{proposition}
+
+\begin{proof}
+We give the change of variables since it will also fix the signs in
+the count. Take independent letters $v,Z,\alpha_\nu,Y$, with the
+ordinary power operations. Define
+\begin{align}
+ N_\lambda(c)&=\prod_{\square\in\lambda}
+             (v^i-cZ^{j+1})(v^{i+1}-c^{-1}Z^j),\nonumber\\
+ H_p&=\sum_\lambda
+       \big((-1)^{|\lambda|}v^R Z^S\big)^p Y^{|\lambda|}
+       \frac{\prod_{\nu=1}^g N_\lambda(\alpha_\nu^{-1})}
+            {N_\lambda(1)},\label{eq:H}\\
+ H^\circ_{p,r}(v,Z)&=(v-1)(1-Z)[Y^r]\PL H_p .
+ \label{eq:Hcirc}
+\end{align}
+Dependence on the $\alpha_\nu$ is understood. In the notation of
+\cite[Theorem~7.1]{Me}, start with the one-puncture
+Hausel--Letellier--Villegas kernel. Apply $\nabla^p$ in its
+alphabet, then evaluate in the single letter $Y$ and absorb the
+size variable into $Y$. Indeed the modified Macdonald polynomial
+specializes to $Y^{|\lambda|}$, and the eigenvalue of $\nabla$ in
+\cite[(15)]{Me} is $(-1)^{|\lambda|}v^R Z^S$. This gives
+\eqref{eq:H}. The admissibility theorem and
+\cite[Corollaries~6.3 and~6.4]{Me} for $\nabla$ and its inverse
+show that $H^\circ_{p,r}$ is a Laurent polynomial over $\Q$ in
+$v,Z,\alpha_\nu$ for every integer $p$. In particular evaluation
+at $Z=1$ is legitimate.
+
+Now substitute
+\begin{equation}\label{eq:dictionary}
+ v=(qt)^{-1},\qquad Z=q/t,\qquad
+ \alpha_\nu=-u_\nu/t,\qquad Y=(-t)^{-p}w .
+\end{equation}
+These are monomials in the signed letters, so the substitution
+commutes with Adams operations. The quotient of $N$-factors at
+one box becomes $v^{b(2i+1)} X_\square^b P(X_\square)$.
+Since $\prod X_\square=q^{m+R+S}t^{R-S}$, multiplying the extra
+factors over $\lambda$ gives
+$q^{-b(R-S)}t^{-b(m+R+S)}$. The eigenvalue and the change in $Y$
+supply the remaining power $p=a-b$. Thus
+\begin{equation}\label{eq:translate}
+ (v-1)(1-Z)\mathsf C\,\om=(-t)^{-pr}H^\circ_{p,r}(v,Z)
+\end{equation}
+under \eqref{eq:dictionary}. Here $(v-1)(1-Z)=(1-qt)(1-q/t)/(qt)$.
+
+To see integrality, expand at $q=0$. In each $w$-degree the
+coefficients of the original series are integral Laurent series
+bounded below in $q$ with Laurent polynomial coefficients in
+$t,\mathbf u$. The same holds for its plethystic logarithm.
+Indeed, in increasing $w$-degree remove a monomial of coefficient
+$c$ in the signed letters by dividing by $(1-\text{monomial})^{-c}$.
+At a given degree this product exists in the Laurent series
+topology, since only finitely many terms have nonpositive
+$q$-degree. This is the Euler product giving $\PL$.
+Consequently $(1-qt)(1-q/t)\mathsf C\,\om$, already a rational
+Laurent polynomial, has integral coefficients.
+
+Every nonempty diagram has a box with $i=j=0$. Its numerator
+contains $D=\prod_\nu(1+u_\nu q)(1+u_\nu^{-1}q)$. Even after
+$\psi_n$ this numerator is divisible by $D$, since
+$1-u_\nu(-q)$ divides $1-u_\nu^n(-q)^n$, and likewise for
+$u_\nu^{-1}$. All denominators in the logarithm are independent of
+$\mathbf u$. Thus the integral polynomial just obtained is divisible
+by $D$ after inverting integers and polynomials in $q,t$. No
+irreducible factor of $D$ is inverted there. Unique factorization
+gives the divisibility over $\Z$, proving the assertion.
+
+Finally $P(X^{-1})=P(X)$. Simultaneous inversion and transposition
+give \eqref{eq:dual}. Simultaneous sign change in $q,t,\mathbf u$
+multiplies $K_m$ by $(-1)^{pm}$ since $h+\delta$ is odd.
+In $\psi_n K_m$ the sign is $(-1)^{pnm}$, including even $n$.
+Dividing by $\mathsf C$ gives \eqref{eq:parity}.
+\end{proof}
+
+\subsection{Stable pairs and the first two coefficients}
+
+Write $\mathrm{PT}^{\mathrm{ref}}_m(X,-q)$ for the series in Euler
+characteristic of the refined limit of the $K$-theoretic stable-pair
+invariants in class $m[C]$, in the convention of \cite{Mon}. Then
+\begin{equation}\label{eq:PT}
+ \mathrm{PT}^{\mathrm{ref}}_m(X,-q)
+              =(-1)^{m(b+a)}K_m(q,t;-t,\ldots,-t).
+\end{equation}
+This is \cite[Theorem~1.4 and Corollary~1.8]{Mon}. To check the
+translation put $L_1=L$, $t=\kappa^{1/2}$,
+$t_4=q/t$, $t_5=q^{-1}/t$ and transpose the partition there.
+The two hook monomials are $X_\square/t,X_\square t$.
+The two squared norms become $m+2S,m+2R$. In \eqref{eq:box}
+the specialization leaves
+$X^{-b}((1-Xt)(1-X/t))^b$, which gives exactly the same
+hook product and powers of $t_4,t_5$. The sign in \eqref{eq:PT}
+is removed coefficient by coefficient before taking \eqref{eq:omega}.
+
+For rank one $\Omega^a_{g,1}=t^{-a}$. For rank two the row and
+column give
+\begin{align*}
+ \Omega^a_{g,2}
+  &= t^{-3a}\big(q^{-a}P(q^2t)+q^aP(q^2/t)\big)\\
+  &\hspace{1em}-\tfrac12\big(t^{-2a}\mathsf C+
+           (-t^2)^{-a}\psi_2(\mathsf C)/\mathsf C\big).
+\end{align*}
+For $g=2,a=0$, multiplying out the four numerator factors in
+each term and cancelling gives \eqref{eq:double}. The last term
+subtracts the double cover. Omitting it would leave poles.

@@ -1,0 +1,104 @@
+\section{Changing the degree of a nilpotent field}\label{sec:flag}
+
+We work first over a finite field. Write $b_\bullet=(b_0,b_1,\ldots)$
+for a weakly decreasing sequence of nonnegative integers of finite
+support, and put
+\[
+       |b_\bullet|=\sum b_i,\qquad
+       A(b_\bullet)=\sum b_i^2,\qquad
+       k(b_\bullet)=\sum i b_i .
+\]
+For an $M$-field use $F_i=\operatorname{im}(E M^{-i}\to E)$,
+where the map is $\theta^i$ with the twist removed. Juxtaposition
+with a line bundle denotes tensor product. The associated chain is
+\begin{equation}\label{eq:flag}
+ G_i=(F_i/F_{i+1})M^i,\qquad
+              G_0\twoheadrightarrow G_1\twoheadrightarrow\cdots
+              \twoheadrightarrow0 .
+\end{equation}
+The ranks $b_i=\rk G_i$ form such a sequence. Its sum is $\rk E$.
+Let $B_{p,b_\bullet}$ be the contribution of these ranks to
+$[w^{|b_\bullet|}]B_p$, including the power of $-T$.
+
+\begin{proposition}\label{prop:flag}
+For fixed $C$, there are Laurent series $F_{b_\bullet}(z)$ independent
+of $M$ such that
+\begin{equation}\label{eq:power}
+ B_{p,b_\bullet}(z)=
+       \big((-T)^{A(b_\bullet)} z^{k(b_\bullet)}\big)^p F_{b_\bullet}(z).
+\end{equation}
+In fact $F_{b_\bullet}\in\Q[[z]]$. The formula is valid over every
+finite extension of the ground field.
+\end{proposition}
+
+\begin{proof}
+Allow $E$ for the moment to be any coherent sheaf. This permits a
+count over all chains of surjections. Every $G_i$ is positive
+because $G_0$ is. In particular
+\begin{equation}\label{eq:degree}
+               d=\sum_i\deg G_i+p\, k(b_\bullet).
+\end{equation}
+For fixed $d,p,b_\bullet$ the sum of the nonnegative degrees
+$\deg G_i$ is fixed. The number of nonzero terms of rank zero is
+at most this sum, since a nonzero torsion sheaf has degree at
+least one. The positive sheaves of fixed class are bounded.
+Indeed their torsion has bounded length and the vector bundle
+quotient has slopes between zero and the degree. This proves the
+required finiteness, including that of the possible lengths of
+\eqref{eq:flag}. For bundles of rank $r$ we shall also use
+\begin{equation}\label{eq:lower}
+          \mu_{\min}(E)\ge \min(0,p)(r-1).
+\end{equation}
+It follows by extension from the layers $G_i M^{-i}$ of positive
+rank, for which $i\le r-1$. Torsion layers cause no difficulty
+since they have no maps to bundles of negative slope relative to
+this bound.
+
+Fix the chain \eqref{eq:flag}, including its maps. Put
+$F'_i=\ker(F_i\to F_{i+1} M)$ and write
+$\chi(A,B)=\dim\operatorname{Hom}(A,B)-\dim\operatorname{Ext}^1(A,B)$.
+The fibre volume of the map to chains is
+\begin{equation}\label{eq:fibre}
+                  v^{-\sum_i\chi(G_i M^{-i},F'_{i+1})}.
+\end{equation}
+This is the one-vertex case of the flag calculation of Mozgovoy
+and Schiffmann \cite[Proposition~5.2]{MS}. Their extension
+calculation uses surjectivity in the chain and homological
+dimension one. It allows an arbitrary twist. The restriction to
+positive $G_0$ is pulled back from the space of chains.
+
+Let $D_j=\ker(G_j\to G_{j+1})$. Subtracting the classes of
+$F_{i+1}M$ from those of $F_i$ gives
+\[
+                   [F'_i]=\sum_{j\ge i}[D_j M^{-j}]
+\]
+in the Grothendieck group of coherent sheaves. In the exponent of
+\eqref{eq:fibre} the change from $M=\mathcal O_C$ is therefore
+\[
+ -p\sum_{i<j}(j-i)b_i(b_j-b_{j+1})
+                =-p\sum_{i<j}b_i b_j .
+\]
+The equality telescopes for fixed $i$. Here we used
+Riemann--Roch, so this change is independent of the degrees of the
+$G_i$ and the isomorphism class of $M$. Multiplication by
+$(-T)^{p r^2}$ converts the change of volume into
+$((-T)^{\sum b_i^2})^p$, because $r^2-\sum b_i^2=2\sum_{i<j}b_i b_j$.
+Together with \eqref{eq:degree} this proves \eqref{eq:power} for
+coherent sheaves.
+
+To remove torsion write $E=V\oplus Q$ with $V$ locally free and
+$Q$ torsion. Such a splitting exists since
+$\operatorname{Ext}^1(V,Q)=0$. The field preserves $Q$, and is
+nilpotent precisely when both diagonal fields are. The map from
+$G_0(E)$ to $G_0(V)$ is surjective with torsion kernel. Hence the
+two positivity tests agree. All ranks in the chain are unchanged.
+The free off-diagonal choice in $\operatorname{Hom}(V,QM)$ has
+the same cardinality as the factor $\operatorname{Hom}(V,Q)$ in
+the automorphism group of the underlying sheaf. Thus the series
+for coherent sheaves is the bundle series times the series for
+pure torsion fields, as in \cite[Lemma~6.1]{MS}. The latter
+series has constant term one and is independent of $M$ by the
+rank-zero calculation. Dividing it out proves the formula for
+bundles. At $p=0$ all degrees are nonnegative and all weights
+rational.
+\end{proof}

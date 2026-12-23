@@ -1,0 +1,138 @@
+\section{The first term of the ideal-sheaf series}\label{sec:least}
+
+We now keep the bundles fixed and vary the weights. The variable
+$z=-y$ will count Euler characteristic, so $X=2+z+z^{-1}$.
+For every $F\in\mathcal L$,
+\begin{equation}\label{eq:test}
+ [Q^m]F\ \in\
+ \Z[y^{\pm1},(1-y^j)^{-1}:1\le j\le m]\ \subset\ \Z((z)).
+\end{equation}
+Indeed no hook of a diagram of size at most $m$ is longer than $m$.
+Inverting a series with constant coefficient one introduces no new
+denominators. Thus one fractional coefficient in the expansion at
+$z=0$ suffices to rule out the whole product.
+
+\subsection{A thickening in one direction}
+Throughout this section $b=g-1\ge1$. Interchange the lines if necessary
+to have $a\ge0$, replacing $s$ by $s^{-1}$ on interchange. Set
+\[
+ D_m=mb+(b+a)\binom m2,\qquad e_j=(j-1)b+ja .
+\]
+
+\begin{lemma}\label{lem:row}
+If $a>0$ the coefficient of $Q^m$ in $Z_{g,a,s}$ has no powers of
+$z$ below $-D_m$, and its coefficient there is
+\begin{equation}\label{eq:row}
+ T_m(s)=\prod_{j=1}^m\left(\frac{s-j+1}{j}\right)^{e_j}.
+\end{equation}
+For $a=0$ and $m=2$ the corresponding coefficient is
+\begin{equation}\label{eq:two}
+ \left(\frac{s-1}{2}\right)^b+
+ \left(\frac{1-s}{2s}\right)^b .
+\end{equation}
+These coefficients can vanish.
+\end{lemma}
+
+\begin{proof}
+Use first the full two-dimensional torus with weights $r_+,r_-$.
+By the local GW/DT correspondence
+\cite[Theorem~3]{opdt}, \cite[Theorem~9.3]{bp}, the disconnected
+residue without contracted connected components equals the reduced
+ideal-sheaf series in the variable $z$. There is no power prefactor,
+since the normal degrees sum to $2g-2$. The degree-zero series is
+$1+O(z)$, so division by it leaves the lowest possible coefficient
+unchanged.
+
+The pure part of a fixed subscheme is a monomial thickening. Indeed
+its structure sheaf is finite and torsion free over $C$, and each
+monomial in the two fibre coordinates spans a distinct weight line.
+A quotient of one such line which is torsion free is either zero or
+the entire line. The surviving monomials form a Young diagram, indexed
+now by nonnegative pairs $(i,j)$. Their direct sum gives
+\[
+ -\chi(\mathcal O_\lambda)
+     =mb+\sum_{(i,j)\in\lambda}\big(i(b+a)+j(b-a)\big).
+\]
+Embedded or isolated points can only increase $\chi$. Moreover,
+$\sum(i+j)$ counts pairs of boxes in a common row or column, hence
+is at most $\binom m2$. For $a>0$ equality in the bound
+$-\chi\le D_m$ requires $j=0$ throughout. The unique diagram is a
+row. For $a=0$ on the double both diagrams contribute.
+
+The row $D$ is cut out by the $m$th power of the first fibre coordinate
+and by the second coordinate. It is a complete intersection. Its
+normal bundle, pushed down to $C$, is
+\begin{equation}\label{eq:normal}
+ \pi_*N_D=\bigoplus_{j=1}^m L_+^j
+                 \ \oplus\ \bigoplus_{j=1}^m L_- L_+^{1-j}.
+\end{equation}
+Indeed the two equations give the pullbacks of $L_+^m$ and $L_-$
+in the normal bundle, and
+$\pi_*\mathcal O_D=\bigoplus_{i=0}^{m-1}L_+^{-i}$.
+The tangent and obstruction representations are $H^0(N_D)$ and
+$H^1(N_D)$. For the first identification use
+$\operatorname{Hom}(I_D,\mathcal O_D)$, and for the second use
+trace-free Serre duality with the weight of the volume form retained.
+Equivalently, the two summands at index $j$ in \eqref{eq:normal}
+are Serre partners on $C$, with weights adding to $r_++r_-$.
+
+Choose $L_+$ general in its degree, as allowed by deformation
+invariance of the residues. When $a>0$, $H^0(L_-)=0$ and
+$\deg L_+^j>2g-2$ for $j\ge2$. When $a=0$ choose both lines
+acyclic and $L_+^2\not\simeq K_C$, which also gives $H^1(L_+^2)=0$.
+Thus for the indicated rows the first summand at $j$ has $e_j$
+sections and no first cohomology. Its partner has only first
+cohomology, of dimension $e_j$. The weights are respectively
+$jr_+$ and $r_--(j-1)r_+$. The equivariant Euler class of the
+obstructions divided by that of the tangent space gives
+\eqref{eq:row}. For equal degrees the other row, read with the axes
+interchanged, supplies the other term of \eqref{eq:two}.
+
+For clarity, specialization to a circle is legitimate even if
+individual higher localization terms have poles. A compact invariant subscheme meets
+each affine fibre in a finite set. Since neither weight is zero,
+the circle fixes only the origin in that fibre, so the support lies
+on the section. Compactify the bundle to
+$\PP(\mathcal O\oplus L_+\oplus L_-)$. Inside the fixed Hilbert
+scheme the condition of avoiding infinity is open. It is also
+closed. In a flat limit every point of the special fibre is a
+specialization of a point in the general fibre, whose support lies
+on the closed zero section. Thus the circle-fixed locus is proper. Consequently localization first by the circle and then
+by the residual torus shows that each summed DT coefficient is
+regular at that ratio.
+
+This also permits expansion after specialization. Write the
+rational function over $\Q(s)$ as $P(z)/R(z)$, clearing coefficients
+and cancelling any common factor of $s-s_0$. Specialize the identity
+$R\sum c_i z^i=P$ coefficientwise at $s_0$. Regularity forces
+$R(s_0,z)$ to be nonzero as a polynomial, and the specialized Laurent
+series is the expansion of the specialized quotient.
+\end{proof}
+
+\subsection{Choosing the multiplicity}
+For $a=0$ write $s=v/u$ in coprime nonzero integers. The sum
+\eqref{eq:two} has numerator
+$(v-u)^b(v^b+(-u)^b)$ over $(2uv)^b$. Every prime dividing $uv$
+is prime to the numerator. Thus \eqref{eq:test} forces
+$|u|=|v|=1$.
+
+For $a>0$, take $m=1$ in \eqref{eq:row}. Integrality of $s^a$
+already implies $s\in\Z$. Now the $e_j$ increase strictly with $j$.
+For a prime $p$, the denominator in $T_p$ contains $p$ with
+multiplicity $e_p$. It suffices to arrange that exactly one numerator
+base is divisible by $p$, only once, and that it occurs \emph{before}
+the last position.
+
+If $s=-k$, $k\ge2$, choose $p>k$. In $k,k+1,\ldots,k+p-1$ the
+unique multiple is $p$ at position $p-k+1<p$. If $s\ge3$, take by
+Bertrand's postulate a prime
+\[
+ \lceil s/2\rceil<p<2\lceil s/2\rceil .
+\]
+Then $p\le s$ and $2p>s+1$. In $s,s-1,\ldots,s-p+1$ the only
+multiple is $p$, at position $s-p+1<p$. For $s=2$ take $p=2$.
+In each case the valuation is $e_j-e_p<0$ at the indicated position
+$j$. For $s=-1$ each ratio in \eqref{eq:row} is $-1$.
+
+There remains $s=1$. This time the factor $j=2$ vanishes for every
+$m\ge2$. Looking at longer rows cannot help.

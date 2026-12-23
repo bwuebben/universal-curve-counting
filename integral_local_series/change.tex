@@ -1,0 +1,144 @@
+\section{Changing the generators}\label{sec:change}
+
+We first settle a question that makes sense before any weights are
+chosen. If one knows the integral product for a single choice of local
+models, how much must one check for a second choice?
+
+\subsection{The two operations}
+Write $H_{\Z}$ for the part of Pardon's semi-Fano cycle algebra in
+first Chern number and virtual dimension zero \cite{par}. Here the
+semi-Fano condition requires nonnegative first Chern number on each
+component. Multiplication comes from disjoint targets. Adding two
+cycles gives a coproduct $\Delta$ by pullback, and multiplication of
+a cycle by $l$ gives a pullback $\rho_l$. We call
+$F=\sum_{m\ge0}F_mQ^m$ with $F_0=1$ and $F_m\in H_{\Z}$ a local series
+if
+\begin{equation}\label{eq:laws}
+ \Delta F_m=\sum_{i+j=m} F_i\otimes F_j,\qquad
+ \rho_l F_m=
+ \begin{cases} F_{m/l}&l\mid m,\\0&l\nmid m,\end{cases}
+ \quad l\ge2.
+\end{equation}
+For example, there is just one way to divide the cycle $mC$ by $l$
+when $l\mid m$. These laws are preserved by products, inverses and
+$Q\mapsto Q^e$. Write $\mathcal G$ for the resulting group.
+
+Take opposite weights on two normal lines of degree $h-1$ with
+canonical product. Write $a_{h,m}$ for the normalized supported class
+of the zero section with multiplicity $m$, and put
+$A_h=1+\sum_{m\ge1}a_{h,m}Q^m$. We use two conclusions of
+\cite[Theorem~1.1 and Proposition~4.1]{int}. They are
+\begin{equation}\label{eq:base}
+ H_{\Z}=\Z[a_{h,m}:h\ge0,\,m\ge1],\qquad
+ F=\prod_{e\ge1}\prod_{h\ge0} A_h(Q^e)^{n_{e,h}}
+       \quad(F\in\mathcal G).
+\end{equation}
+The ring is polynomial, and the expansion is unique with integral
+exponents and finite support in $h$ for each $e$. The second assertion
+is the one-variable case of the product criterion. In particular
+$[Q]F=\sum_h n_{1,h}a_{h,1}$. Thus taking the first coefficient maps $\mathcal G$ onto the
+free abelian group on the $a_{h,1}$.
+
+\begin{theorem}\label{thm:change}
+Let $F_g\in\mathcal G$ for $g\ge0$. The following conditions are
+equivalent.
+\begin{enumerate}
+\item Every element of $\mathcal G$ has a unique product expansion
+as in \eqref{eq:base} with $F_g$ in place of $A_h$.
+\item The coefficients $[Q^m]F_g$ for $m\ge1$ freely generate
+$H_{\Z}$ as a polynomial ring.
+\item The elements $[Q]F_g$ form a basis of
+$V=\bigoplus_{h\ge0}\Z a_{h,1}$.
+\end{enumerate}
+With this basis fixed, every exponent of $F_g$ in \eqref{eq:base}
+with $e\ge2$ is arbitrary, subject only to finite support in $h$ at
+each $(g,e)$.
+\end{theorem}
+
+\begin{proof}
+Suppose first that (3) holds. After division by the factors already
+found in orders below $m$, the coefficient of $Q^m$ belongs to $V$.
+Indeed, in the old expansion the first nonempty row of exponents
+gives a nonzero linear combination of the $a_{h,1}$ at its order.
+Write the residual coefficient in the new basis and divide by the
+corresponding powers of $F_g(Q^m)$. This determines exactly one
+finite row and proves (1).
+
+Write $[Q]F_g=\sum_h B_{gh}a_{h,1}$. In the polynomial ring,
+\[
+ [Q^m]F_g=\sum_h B_{gh}a_{h,m}
+             +P_{g,m}\big((a_{h,j})_{j<m}\big).
+\]
+Only a factor of order one can supply an $a_{h,m}$, and it must
+supply the whole coefficient. This also explains the multiplier for
+a negative exponent. At each $m$ we can solve for the old variables
+by subtracting the known polynomial and applying the inverse basis
+change. Each row of the inverse is finite since $V$ is a direct sum.
+The substitutions are inverse on every variable by induction on $m$.
+This proves (2).
+
+For the converse from (1), consider the subgroup
+$\mathcal G_2$ of series congruent to $1$ modulo $Q^2$. In the old
+coordinates this consists precisely of products with $e\ge2$.
+Expand each $A_h$ in the new factors \emph{before} substituting $Q^e$.
+All the orders after substitution are still at least two. Thus every
+element of $\mathcal G_2$ can be written with shifted new factors
+alone. Uniqueness forbids a nontrivial finite product of the $F_g(Q)$
+from lying in $\mathcal G_2$. Since these factors generate the
+quotient, their first coefficients form a basis of
+$\mathcal G/\mathcal G_2\simeq V$.
+
+Finally, under (2) the substitution $a_{g,m}\mapsto[Q^m]F_g$ is an
+automorphism. By \eqref{eq:laws} it intertwines the coproduct and
+all the $\rho_l$ on the polynomial generators, hence on the ring.
+Its inverse intertwines them as well. Applying the two substitutions
+coefficientwise gives inverse automorphisms of $\mathcal G$ preserving
+$\mathcal G_2$. Passing to the quotient proves (3). The construction
+from (3) used no restriction on the later rows.
+\end{proof}
+
+The quotient in this proof matters in infinite rank. A shift
+$a_{g,1}\mapsto a_{g+1,1}$ has a left inverse and misses $a_{0,1}$.
+Nor need the substitutions preserve multiplicity as a grading.
+For instance, applying the numerical identification just below to
+\eqref{eq:opening} shows that the new generator at the double is
+\[
+                 a_{2,2}-16a_{4,1}+8a_{5,1}-a_{6,1}.
+\]
+The terms of multiplicity one change a generator of multiplicity two.
+
+\subsection{What the numerical series determine}
+Use the homomorphism to $\Q(y)$ specified on the polynomial
+generators by
+\begin{equation}\label{eq:ev}
+ \ev A_h=\mathcal A_h
+     =\sum_\lambda Q^{|\lambda|}
+          \prod_{\square\in\lambda} X_{h(\square)}^{\,h-1},
+ \qquad X_j=2-y^j-y^{-j}.
+\end{equation}
+Here $h(\square)$ is one plus the number of boxes strictly to the
+right or below the box in its row or column. This is the balanced
+residue formula of Bryan and Pandharipande \cite[Corollary~7.3]{bp}.
+Call the subgroup of products of $\mathcal A_h(Q^e)$ with the
+support and integrality conditions of \eqref{eq:base} $\mathcal L$.
+
+The map $\mathcal G\to\mathcal L$ is an isomorphism. At the first
+order $e$ at which two products differ, their quotient has coefficient
+$\sum_h c_hX^{h-1}$ for a nonzero finite row $(c_h)$ and $X=X_1$.
+It cannot vanish since $X$ is transcendental over $\Q$. The same
+argument works for rational exponents. Injectivity here is special to
+series obeying the two laws. For instance $\ev(a_{1,1})=1$.
+
+There is a useful distinction in applying this observation. A numerical
+series in $\mathcal L$ always specifies an integral lift by
+\eqref{eq:base}. Suppose a geometric construction in an analytic
+family gives classes in $H_{\Z}\otimes\Q$ which obey \eqref{eq:laws}
+and whose evaluation \eqref{eq:ev} is that series. Then these classes
+are exactly the coefficients of the lift. Indeed, the proof of the
+product criterion in \cite[Proposition~4.1]{int} over $\Q$ successively
+expands the first remaining primitive in the rational span of the
+$a_{h,1}$. Rational uniqueness applies. In the other direction,
+failure of membership in $\mathcal L$ precludes such a family with
+all coefficients integral. We do not assume a comparison between
+analytic families and residues in order to classify the numerical
+series.

@@ -111,6 +111,22 @@ The product formula uses two normal directions of equal degree. What could force
 
 **The signature of the space of double covers and the trace of the deck involution**. The normalized signature and the normalized deck trace give the same zero-cycle in rational Chow. A theta characteristic gives an explicit representative, and a degree-zero twist shows why the restriction on insertions matters. Preprint, 9 pages. [PDF](branch_zero_cycles/main.pdf) · [Source and checks](branch_zero_cycles/) · [Paper page](https://bwuebben.github.io/papers/branch-zero-cycles/) · [Zenodo](https://doi.org/10.5281/zenodo.25426761).
 
+## Local curves and their thickenings
+
+**Integral generators and the normal weights of local curves**. For a local curve of genus at least two, integrality forces opposite circle weights but allows unequal normal degrees. Reflection symmetry of the refined weights at any one multiplicity greater than one detects equality of the degrees. Preprint, 13 pages. [PDF](integral_local_series/main.pdf) · [Source and checks](integral_local_series/) · [Paper page](https://bwuebben.github.io/papers/integral-local-series/) · [Zenodo](https://doi.org/10.5281/zenodo.25582941).
+
+**Refined stable pairs and nilpotent Higgs fields on local curves**. Testing positivity on the generators of a nilpotent Higgs field retains a double curve that a test on the whole bundle would discard. In every rank and for every twist the normalized logarithmic count stabilizes in large degree. Another specialization of the same Laurent polynomial gives the normalized logarithm of the refined stable-pair series. Preprint, 16 pages. [PDF](elementary_characters/main.pdf) · [Source and checks](elementary_characters/) · [Paper page](https://bwuebben.github.io/papers/elementary-characters/) · [Zenodo](https://doi.org/10.5281/zenodo.25582943).
+
+**Two gradings on the vanishing cycles of a genus-two double**. Two classes of the same total degree on a genus-two double have different geometric origins. For general normal lines of degree one with canonical product and odd Euler characteristic, the perverse filtration separates them. Twisting the orientation by a nontrivial order-two local system from the determinant reduces the dimension after removing the Jacobian factor from ten to two. Preprint, 17 pages. [PDF](genus_two_double/main.pdf) · [Source and checks](genus_two_double/) · [Paper page](https://bwuebben.github.io/papers/genus-two-double/) · [Zenodo](https://doi.org/10.5281/zenodo.25582945).
+
+**Stable pairs over prescribed cycles on local surfaces**. On the plane blown up at ten very general points, the third stable pair count over doubles of members of a genus-two pencil is 2. The whole doubled class gives 322. A formula for prescribed cycles with nodal support on a local surface records the interaction of the two branches at each node. Preprint, 21 pages. [PDF](prescribed_cycles/main.pdf) · [Source and checks](prescribed_cycles/) · [Paper page](https://bwuebben.github.io/papers/prescribed-cycles/) · [Zenodo](https://doi.org/10.5281/zenodo.25582949).
+
+## Mirror periods and Hilbert schemes
+
+**Integral labels and vanishing periods on the degree-six del Pezzo mirror**. Two minima of the degree-six del Pezzo mirror have identical scalar periods. An odd divisor distinguishes the two contractions to the plane. The periods determine a stability wall for point sheaves on the zero section of the canonical bundle. Quotients of these sheaves recover the contracted curves. Preprint, 16 pages. [PDF](del_pezzo_periods/main.pdf) · [Source and checks](del_pezzo_periods/) · [Paper page](https://bwuebben.github.io/papers/del-pezzo-periods/) · [Zenodo](https://doi.org/10.5281/zenodo.25582952).
+
+**Square-integrable Dirac kernels on centred Hilbert schemes and positivity of hook polynomials**. An equivariant fixed point sum for two points can come entirely from free motion at infinity. For any number of points at positive resolution level, a plethystic logarithm isolates the square-integrable Dirac kernel. Its character gives unpunctured hook positivity with independent Laurent variables. Preprint, 25 pages. [PDF](dirac_hilbert_schemes/main.pdf) · [Source and checks](dirac_hilbert_schemes/) · [Paper page](https://bwuebben.github.io/papers/dirac-hilbert-schemes/) · [Zenodo](https://doi.org/10.5281/zenodo.25582954).
+
 ## Reproduce the calculations
 
 The computations use Python 3, SymPy 1.14.0 and SageMath (verified with 10.9).

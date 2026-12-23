@@ -1,0 +1,129 @@
+\section{Equal weights}\label{sec:scalar}
+
+For scalar weights the action is defined on any rank-two bundle.
+The residue is independent of its splitting. One can see this on
+the space of maps to $C$. The scalar Euler class of the virtual
+normal complex depends on the class of $L_+\oplus L_-$ in $K^0(C)$,
+which on a smooth curve is determined by the rank and determinant.
+In fact $[L_+]+[L_-]=[\mathcal O_C]+[K_C]$. We may therefore work
+at degrees $(b,b)$.
+
+Put $S=Z_{g,0,1}$ and $A=\mathcal A_g$. They agree at order one.
+The quadratic difference $[Q^2](S-A)$ belongs to $\Z[X]$ by
+\cite[\S3, quadratic correction]{trip}. At order three
+\[
+ [Q^3](S-A)=[Q^3](\log S-\log A)+X^b[Q^2](S-A).
+\]
+By \cite[Theorem~3.1]{trip}, the first term on the right is a
+polynomial in $X$ whose coefficients have common denominator $3^{d_b}$,
+where
+\[
+ d_{2k}=k,\qquad d_{2k+1}=\max(0,k-2-v_3(2k+1)).
+\]
+Here $\log$ is the ordinary logarithm. A polynomial in $X$ with a
+nonintegral coefficient has a nonintegral Laurent coefficient in $z$.
+Take its highest nonintegral degree and use $X=2+z+z^{-1}$.
+Consequently \eqref{eq:test} rules out $d_b>0$. For $k\ge5$ we have
+$3^{k-2}>2k+1$, and testing $0\le k\le4$ leaves precisely
+\[
+                    g=2,\ 4,\ 6,\ 10 .
+\]
+
+\subsection{Testing a single value}
+The advantage of \eqref{eq:test} is that an obstruction can be seen
+without recovering the polynomial. Choose $y$ integral over
+$\Z_{(p)}$ so that $y$ and every $1-y^j$ for $1\le j\le m$ are
+units in $\Z_{(p)}[y]$. Then every order-$m$ coefficient in
+$\mathcal L$ must take a value in this ring. An ordinary integer
+choice of $y$ cannot work when $m\ge p-1$, by Fermat's theorem.
+A small extension suffices.
+
+\begin{lemma}\label{lem:four}
+For the four genera above, the scalar value $s_m=[Q^m]S$ has the
+following specializations. In each row $y$ is a root of $f$,
+and the last column is the reduction in $\F_p[y]/(f)$.
+\[
+\begin{array}{ccclcc}
+ g&m&p& f(Y) & d & p^d s_m\bmod p \\ \hline
+  2&9&3&Y^3-Y-1&1& y^2+2y\\
+  4&5&5&Y^2+Y+2&2&3y\\
+  6&5&5&Y^2+Y+2&4&4+3y\\
+ 10&5&5&Y^2+Y+2&11&4y
+\end{array}
+\]
+\end{lemma}
+
+\begin{proof}
+Both polynomials are irreducible modulo the indicated prime. In the
+first residue field $y$ has order $13$ since its norm is $1$ and
+$y\ne1$. In the second $y^6=2$ has order four, so the order of $y$
+is divisible by eight. Thus all required elements are units. We
+describe the finite calculation of the last two columns, including
+the matrices so it can be checked independently.
+
+Use the starred Frobenius algebra of the local curve at weights
+$(1,1)$, in degree $m$. We recall the gluing and cap conventions of
+\cite[Theorem~5.2, Lemma~6.3, \S6.4.1 and Appendix]{bp}.
+Its basis is indexed by partitions $\mu$ of $m$, the unit $u$ has
+index $(1^m)$, and the inverse metric $H$ and rescaled cap $c$ are
+\begin{equation}\label{eq:cap}
+ H_{\mu\mu}=(-1)^{\ell(\mu)}z_\mu,\qquad
+ c_\mu=\frac{(-1)^m}{\prod_{j\in\mu}(1-y^{-j})},\qquad
+ z_\mu=\prod_{i\ge1} i^{m_i(\mu)}m_i(\mu)! .
+\end{equation}
+Here $H$ is diagonal and $m_i$ denotes multiplicity of a part.
+The two negative level caps agree. Raising the boundary index and
+multiplying the cap by $y^{m/2}$ gives $c$ in \eqref{eq:cap}.
+For an element $v$ denote its multiplication matrix by $M_v$ and
+put $\tau(v)=\operatorname{Tr}(M_v)$. The Euler element $E$ for
+attaching a handle satisfies $\langle E,v\rangle=\tau(v)$, by
+contracting the two indices of multiplication against dual bases.
+Thus its coordinate column is $H\tau^{\mathsf t}$ for $\tau$ written
+as a row. Closing one handle takes the trace. Each of the other $b$
+handles raises both levels by one, so
+\begin{equation}\label{eq:trace}
+          s_m=\tau(w^b),\qquad w=y^m M_c^{-2}E .
+\end{equation}
+The power $y^m$ compensates for rescaling the two caps. For $m=1$
+these formulas give $w=-y(1-y^{-1})^2=X$.
+
+To supply the multiplication matrices, take the negative of the
+transposition class, with multiplication $D$
+\cite[Appendix, (29) and (31)]{bp}. In the normalized partition
+basis its diagonal is
+\[
+ D_{\mu\mu}=\sum_{j\in\mu}j^2\frac{y^j+1}{y^j-1}
+                   -m\frac{y+1}{y-1}.
+\]
+For each occurrence of a part $j$ of $\mu$ and each $1\le i<j$,
+replace $j$ by $i,j-i$ to obtain $\nu$, and add
+$jz_\nu/(2z_\mu)$ to $D_{\nu\mu}$. These are the splitting terms.
+Fill the reverse entries by $DH=HD^{\mathsf t}$ and set all others
+to zero.
+
+For $r$ partitions put $B(v)=(v,Dv,\ldots,D^{r-1}v)$ and $B=B(u)$.
+Since $D$ commutes with multiplication, $M_v B=B(v)$.
+In particular $B(c)B^{-1}$ multiplies by the cap. To obtain the
+row $\tau$, observe that the $i$th power of $D$ multiplies by
+$D^i u$, so $\tau(D^i u)=\operatorname{Tr}(D^i)$. Here is the complete calculation
+over $\Q[Y]/(f)$. Starting with \eqref{eq:cap} and $D$, compute
+\begin{align*}
+ B&=B(u),\qquad C=B(c),\qquad
+       \operatorname{rank}B=\operatorname{rank}C=r
+       =\begin{cases}30&m=9,\\7&m=5,\end{cases}\\
+ \tau&=\big(\operatorname{Tr}(D^i)\big)_{0\le i<r}\,B^{-1},\\
+ w&=y^m(BC^{-1})^2H\tau^{\mathsf t},\\
+ s_m&=\tau\,\big(B(w)B^{-1}\big)^{b-1} w .
+\end{align*}
+For each coordinate in the power basis take the negative of its
+$p$-adic valuation. The maximum is $d$. Multiplying all coordinates
+by $p^d$ and reducing gives the last column. For instance for $m=9$
+the final matrix power is the identity and the three reduced
+coordinates are $(0,2,1)$. The accompanying file
+\texttt{scalar.py} performs these operations over the rationals by
+representing each field element by its multiplication matrix.
+\end{proof}
+
+All four reductions are nonzero although $d>0$. This contradicts the
+unit test in each case. Together with Proposition~\ref{prop:all}
+and Section~\ref{sec:least} this proves Theorem~\ref{thm:main}.

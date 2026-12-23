@@ -1,0 +1,149 @@
+\section{A recurrence for the tail in degree}\label{sec:tail}
+
+For point counts we work with the sequence of values over
+$\F_{v^n}$, $n\ge1$. The operation $\psi_l$ takes the $n$th
+component to the $ln$th input component and raises $w,z$ to
+their $l$th powers. Thus $T$ has components $T^n$, and the minus
+sign in $-T$ is a scalar. This convention is consistent with
+\eqref{eq:dictionary} at $q=t=-T^{-1}$.
+Set
+\[
+ D_{p,r}(z)=(v-1)[w^r]\PL B_p,\qquad
+ A_{p,r}=T^{pr}H^\circ_{p,r}(v,1).
+\]
+In the second expression the $\alpha_i$ are now the Frobenius
+roots. All identities below may be read componentwise.
+
+\begin{lemma}\label{lem:known}
+For $p\ge3$ and $d\ge (2b+p)\binom r2$ one has
+$[z^d]D_{p,r}=A_{p,r}$.
+\end{lemma}
+
+\begin{proof}
+Here $M$ has negative degree. The coefficients of the characteristic
+polynomial of any $M$-field belong to $H^0(C,M^i)$ for $i>0$,
+so every such field is nilpotent. Also $G_0$ is positive precisely
+when $E$ is, by \eqref{eq:lower} and the quotient property.
+For any fixed $E$, Serre duality and Riemann--Roch give
+\[
+ h^0(\End E\otimes L)-h^0(\End E\otimes M)=(b+p)r^2 .
+\]
+Consequently the count of $L$-fields on positive bundles with
+weight $(-T)^{-(2b+p)r^2}$ is exactly \eqref{eq:B}.
+This is the duality in \cite[Corollary~4.2]{MS}.
+The comparison with the semistable invariants holds for
+$d\ge(2b+p)\binom r2$ by \cite[Lemma~3.1]{MS}.
+Their value is $T^{pr}H^\circ_{p,r}(v,1)$ by
+\cite[Theorems~3.2 and~4.4, equations (39)--(40)]{MO}.
+The choice $p\ge3$ keeps $\deg L$ positive even in genus zero.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:tail}]
+Fix $r$ and put $h=\binom r2$. Use $\mathcal E$ for the forward
+shift in $p$. Define the monic polynomial
+\begin{equation}\label{eq:rec}
+ P_z(U)=\prod_{\epsilon=\pm1}\prod_{j=1}^{r^2}\prod_{k=0}^{h}
+                      (U-\epsilon T^j z^k)
+\end{equation}
+of degree $N=2r^2(h+1)$. We claim
+\begin{equation}\label{eq:two}
+ P_z(\mathcal E)D_{p,r}(z)=0,\qquad
+ P_1(\mathcal E)A_{p,r}=0 .
+\end{equation}
+
+For the first identity expand the logarithm into products, each
+acted on by $\psi_l$. If the ranks of the factors are $m_i$, then
+$l\sum m_i=r$. Proposition~\ref{prop:flag} shows that the
+dependence of such a term on $p$ is a power with base
+$\epsilon T^j z^k$, where
+\[
+ j=l\sum_i A(b_\bullet^{(i)}),\qquad
+ k=l\sum_i k(b_\bullet^{(i)}).
+\]
+For a profile of size $m$ we have $1\le A\le m^2$ and
+$0\le k(b_\bullet)\le\binom m2$. For the latter inequality
+list the layer indices of the $m$ entries in increasing order
+with repetition. The $i$th entry is at most $i-1$.
+The bounds in \eqref{eq:rec} follow by summing.
+
+There is an exact match of the powers on the two sides. Draw
+the ranks $b_i$ as the successive row lengths of a partition
+$\lambda$. Counting ordered pairs of distinct boxes in one row,
+and counting boxes above a given box, gives
+\[
+      A(b_\bullet)=|\lambda|+2R(\lambda),\qquad
+      k(b_\bullet)=S(\lambda).
+\]
+Thus \eqref{eq:power} has base
+$T^{|\lambda|}(-1)^{|\lambda|}v^R z^S$. This is precisely the
+base in \eqref{eq:H} with the outside factor of $T$ included.
+The coefficients multiplying the powers need not match.
+
+For the second identity keep $Z$ indeterminate and consider
+$T^{pr} H^\circ_{p,r}(v,Z)$. In the same expansion of
+\eqref{eq:H} its bases are $\epsilon T^j Z^k$ with
+\[
+ j=r+2l\sum_i R(\lambda_i),\qquad k=l\sum_i S(\lambda_i).
+\]
+Both $R$ and $S$ are at most $\binom{|\lambda_i|}2$. Hence
+$P_Z(\mathcal E)$ annihilates this expression over the rational
+function field. By the regularity in the proof of
+Proposition~\ref{prop:int} we can set $Z=1$ in the resulting
+identity. We retain all the multiplicities in $P_1$. Taking the
+limit in the individual summands could lose terms polynomial in $p$.
+
+Now put
+\[
+                  F_p=D_{p,r}(z)-A_{p,r}/(1-z)
+\]
+with the second term expanded at zero. The product $P_z P_1$
+annihilates $F_p$ and has degree $2N$. For
+$p=3,\ldots,2N+2$, Lemma~\ref{lem:known} makes $F_p$ a Laurent
+polynomial supported in degrees strictly below
+$H=(2b+2N+2)h$. Divide the recurrence by its constant
+coefficient. Each resulting factor is of the form
+$1-\epsilon T^{-j}z^{-k}\mathcal E$ or
+$1-\epsilon T^{-j}\mathcal E$. Thus $F_p$ is a sum of the
+next $2N$ terms multiplied by polynomials in $z^{-1}$. Induction
+downwards preserves the same strict bound. For $p>2N+2$ use
+Lemma~\ref{lem:known} directly. This proves the asserted range.
+
+It remains to translate the answer. In \eqref{eq:translate}
+cancel the denominators on the left, then put
+$q=t=-T^{-1}$ and $u_i=\alpha_i/T$. The substitutions give
+$Y=T^p w$ and
+\[
+ (v-1)(1-Z)\mathsf C
+   =(-T)^b v\prod_i(1-\alpha_i/v)(1-1/\alpha_i)
+   =(-1)^b T^{1-g}J.
+\]
+Using \eqref{eq:parity} gives \eqref{eq:answer}.
+\end{proof}
+
+\subsection{The canonical twist and the sign}
+
+At $p=0$, $M=\mathcal O_C$ and $L=K_C$ the result gives
+$H^\circ_{0,r}(v,1)$. The usual invariant for \emph{all} canonical
+Higgs fields is $v H^\circ_{0,r}(v,1)$
+\cite[Remark~4.5]{MO}. One can see exactly where the factor $v$
+enters. Dualizing the unrestricted canonical calculation gives
+all endomorphisms of $E$. Our calculation retains only nilpotent
+endomorphisms. For positive bundles the two logarithms have
+coefficients in the ratio $v:1$ by \cite[Theorem~4.6]{MS}.
+In rank one the missing affine line is the scalar endomorphism.
+
+\begin{corollary}\label{cor:ordinary}
+Let $B_p^+$ be \eqref{eq:B} with $T^{pr^2}$ in place of
+$(-T)^{pr^2}$. For coprime $r,d$ in the range of
+Theorem~\ref{thm:tail},
+\[
+ (v-1)[w^r z^d]\log B_p^+
+       =T^{1-g}J\,\om(T^{-1},T^{-1};-\alpha_1/T,\ldots,-\alpha_g/T).
+\]
+\end{corollary}
+
+\begin{proof}
+Only the identity Adams operation contributes in coprime degree.
+In the ordinary logarithm the change of sign amounts to replacing
+$w$ by $(-1)^p w$, since $r^2\equiv r\bmod 2$.
+\end{proof}

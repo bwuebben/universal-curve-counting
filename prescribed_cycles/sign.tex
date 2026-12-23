@@ -1,0 +1,254 @@
+\section{The ambient weight}\label{sec:sign}
+
+We first locate stable pairs inside a cone. Scaling the cone will
+supply a local function of weight one. The comparison must hold on
+infinitesimal families, since a critical chart remembers the scheme
+structure.
+
+\subsection{Surface pairs and the cone}
+
+Let $\BB$ be the derived stack of pairs $(E,\xi:\OO_S\to E)$ with
+$E$ of dimension at most one. We work in the component of class
+$\beta$ and Euler characteristic $n$. Write $I_S=[\OO_S\to E]$ in
+degrees zero and one, and put $N=t_0(T^*[-1]\BB)$.
+We use two results of Toda \cite[Lemmas~4.1.1 and 4.5.10]{Tod}.
+The stack $\BB$ is quasi-smooth, and over a family of surface pairs
+on an affine base $T$ the extra datum for $N$ is a morphism
+\begin{equation}\label{eq:theta}
+             \theta:E\otimes K^{-1}\longrightarrow I_S[1]
+           \quad\text{in }D^b_{\rm coh}(S\times T).
+\end{equation}
+Pullbacks from $S$ are implicit. Indeed the tangent complex over $T$
+is $Rp_{T*}R\mathcal Hom(I_S,E)$ of amplitude $[-1,1]$.
+Dualizing its degree-one cohomology into $\OO_T$ and using relative
+duality gives \eqref{eq:theta}. Dilation of the cotangent fibres
+multiplies $\theta$ by the scalar.
+
+Toda identifies the cone with a stack of rank-one objects and includes
+the stable pair space as an open substack
+\cite[Thm.~4.1.3, \S4.2.1 and Cor.~4.5.9]{Tod}.
+For the sign we give a direct verification on the stable pair locus.
+In particular this will specify the action there without choosing
+a presentation of a family of rank-one objects.
+
+The support of a family of stable pairs, proper over its base, is
+finite over $S\times T$ since the projection is affine and proper on
+the support. By the description of sheaves on a relative affine scheme,
+such a family is given by a flat family $E=\pi_*F$, its section
+$\xi$, and the action
+\[
+                   b:E\otimes K^{-1}\longrightarrow E
+\]
+of the generator of $\Sym K^{-1}$. On each geometric fibre $E$
+is pure. Indeed its maximal zero-dimensional subsheaf is preserved
+by $b$ in local trivializations and would give such a subsheaf of $F$.
+At the generic points the section generates under this algebra.
+
+\begin{proposition}\label{prop:open}
+The map $P_n(Y,\beta)\to N$ sending $b$ to its composite with
+$E\to I_S[1]$ is an open immersion. It intertwines pushforward by
+dilation on $Y$ with scaling of the cotangent fibres.
+\end{proposition}
+
+\begin{proof}
+Write $L=E\otimes K^{-1}$. The triangle
+$\OO\to E\to I_S[1]\to\OO[1]$ gives
+\begin{equation}\label{eq:row}
+ 0\to\Hom(L,E)\to\Hom(L,I_S[1])
+       \xrightarrow{\partial}\Ext^1(L,\OO)\to\Ext^1(L,E).
+\end{equation}
+Here $\mathcal Hom(L,\OO)=0$, also over a nonreduced base.
+Locally $L$ has a resolution of length one by vector bundles of
+equal rank. To see this, take a free surjection. Its kernel is flat
+over the base and locally free on every fibre by purity on a smooth
+surface, hence locally free. The determinant of the resolution map
+is a nonzerodivisor on each surface fibre, hence also on the
+total space by the local criterion for flatness. It
+annihilates $L$. The dual resolution shows also that
+$\mathcal Ext^1(L,\OO)$ is flat over the base, commutes with base
+change and has pure one-dimensional fibres. For the flatness, the
+transpose stays injective on every fibre. For purity its cokernel
+on a fibre has projective dimension at most one and is torsion.
+
+In particular $b$ is recovered uniquely whenever it exists. This
+also applies after an isomorphism of the underlying surface pairs,
+so the morphism is a monomorphism. We prove that it is formally
+\'etale at every closed point by showing that $\partial\theta$ vanishes
+on any small extension of an object in the image.
+
+Let $R\to R_0$ be a surjection of local Artin $\C$-algebras of residue
+field $\C$ with kernel $J$ killed by the maximal ideal of $R$.
+Suppose we are given \eqref{eq:theta} over $R$, reducing to an
+ordinary map over $R_0$. The obstruction $\partial\theta$ is a section
+of $\mathcal Ext^1(L,\OO)$, since the sheaf Hom into $\OO$ vanishes.
+It belongs to the subsheaf
+\[
+                   J\otimes_\C\mathcal Ext^1(L_{\C},\OO_S).
+\]
+By purity it suffices to kill this section at the generic point of
+each component of the special support.
+
+Complete there, trivialize $K$, and choose a parameter $x$ and
+coefficient field $k$, the function field of the component.
+The ring is $R_k[[x]]$ with $R_k=R\otimes_\C k$. The completed
+module is killed by a power of $x$, since this holds modulo the
+nilpotent maximal ideal of $R$. It is finite free over $R_k$.
+Indeed flatness over $R$ survives localization and completion here,
+as one sees by testing ideals of $R$ and using flatness of completion.
+Thus the first Tor with $k$ over $R_k$ vanishes by extending a free
+resolution of $\C$ over $R$. Denote this free module by $V$,
+multiplication by $x$ by $A$, and the section by $v\in V$.
+
+The resolution of $V$ by two copies of $V[[x]]$ has differential
+$x-A$. A map to $[\OO\to E][1]$ is represented by a row from the
+first copy to $\OO$ and a matrix $B$ from the second to $V$.
+Modulo homotopy the row can be taken constant, say $w$.
+Indeed dividing a row $\sum w_i x^i$ on the right by $x-A$ leaves
+$\sum w_i A^i$, a finite sum since $A$ is nilpotent.
+The remainder represents $\partial\theta$, so its entries lie in
+$J\otimes k$. To read the chain map equation, apply $B$ to
+$(x-A)e$ for a constant column $e$. The result is
+$ABe-BAe$ since $x$ acts by $A$ on the target. The other route
+uses the differential $-\xi$ of $I_S[1]$ and gives $-vwe$.
+In other words,
+\begin{equation}\label{eq:commute}
+                         [A,B]+vw=0 .
+\end{equation}
+Modulo $J$ the matrix $B$ is the given action of the fibre coordinate.
+This is the rank-one ADHM equation. What matters here is the equation
+over the small extension.
+
+For $i,j\ge0$ expand the commutator of $A^{i+1}$ and $B^{j+1}$
+by the product rule. Each summand contains one $[A,B]$. In its
+trace we can permute all the other $A$'s and $B$'s, since any further
+commutator gives a product in $J^2=0$. Thus
+\[
+ 0=\tr[A^{i+1},B^{j+1}]
+   =-(i+1)(j+1) wA^iB^jv .
+\]
+On the residue field the columns $A^iB^jv$ span precisely because
+the cokernel of the original section is zero at the generic point.
+They therefore generate $V$. This proves $w=0$.
+
+The obstruction now vanishes globally. The unique lift $b$ given
+by \eqref{eq:row} defines a flat family on $Y$ finite over the
+surface, and stability on the geometric fibre is unchanged.
+This proves the lifting assertion. The morphism is representable
+and locally of finite presentation, since it is a monomorphism
+between algebraic stacks locally of finite type over $\C$.
+The infinitesimal criterion for \'etaleness, applied after a smooth
+atlas, gives an \'etale monomorphism and hence an open immersion.
+It is enough to test closed points here since the non-\'etale locus
+on an atlas is closed and locally of finite type. Finally dilation
+by a unit on the base sends $b$ to the same multiple of $b$ and fixes
+$\xi$. The first arrow of \eqref{eq:row} is linear.
+\end{proof}
+
+\subsection{Going once around the critical value}
+
+We recall how the weight of a critical function enters. A
+$d$-critical structure specifies, in a smooth local embedding with
+ideal $\mathcal I$, the class of a critical function modulo
+$\mathcal I^2$. On $N$ the canonical such structure has weight one.
+Here are the local facts giving this assertion. On a derived scheme mapping
+smoothly to $\BB$ in an atlas take a presentation as a derived zero locus
+of a section $s$ of a bundle on a smooth scheme. The critical
+function on the dual bundle is
+\[
+                            (x,u)\longmapsto\langle u,s(x)\rangle
+\]
+by Kinjo \cite[Prop.~2.3, Lemma~2.7 and Thm.~2.13]{Kin}.
+The identification of the classical cotangent cones under smooth
+base change is induced by a map of complexes, hence is linear in
+the cone variables. The critical structures agree under this
+identification \cite[(4.5) and Prop.~4.7]{Kin}. These results apply
+to the quasi-smooth derived Artin stack above, locally of finite
+presentation with quasi-compact separated diagonal. Isomorphisms of
+surface pairs form the closed condition of preserving the section
+inside the affine scheme of sheaf isomorphisms. The weight identity
+on the atlas descends, since smooth covers have local analytic
+sections. By Proposition~\ref{prop:open} it holds on the pair scheme.
+
+We only need this one critical structure. The Behrend function
+depends on the analytic germ of the scheme, so no comparison
+of orientations or of two critical structures is required.
+
+At a fixed point $p$ embed the analytic germ equivariantly for the
+unit circle into its tangent space $V$. To do this start with
+coordinates inducing the identity on the tangent space and average
+the coordinate map $j$ as $\int u^{-1}j(u\cdot x)\,du$ with normalized
+Haar measure and the given linear action on $V$. This averaging
+works for nonreduced germs as well. The pullbacks of the coordinates
+are holomorphic on a neighbourhood of the circle times the germ.
+On finitely many arcs lift them locally to an ambient polydisc and
+integrate using a partition of unity on the circle. The resulting
+germs on the space are independent of lifts, as is seen modulo
+each power of the maximal ideal and hence by Krull intersection.
+The derivative is the identity, which gives a closed embedding of
+germs by the analytic inverse function theorem in minimal coordinates.
+
+Take a holomorphic representative $f$ of the critical structure in
+this embedding. Replace it by $\int u^{-1} f(u\cdot z)\,du$, now
+using scalar $u^{-1}$ on the target. The class modulo $\mathcal I^2$
+is unchanged by the weight identity, again seen on finite jets.
+By Joyce \cite[Prop.~2.7]{Joy}, in this minimal embedding the new
+representative still cuts out the germ as its critical locus.
+Thus $f(u\cdot z)=uf(z)$ for the new function.
+
+In an invariant ball the circle transports one Milnor fibre around
+the base circle with return map the identity. Since $df(0)=0$,
+A'Campo's theorem \cite{AC} gives Lefschetz number zero, also for
+nonisolated critical points \cite[Thm.~0.1]{GLN}. Hence the fibre
+has Euler characteristic zero. If the function vanishes identically
+the fibre is empty. Behrend's formula \cite[\S1.2]{Beh} in its analytic form
+\cite[Prop.~4.2(c), Thm.~4.7]{JS} gives in either case
+\begin{equation}\label{eq:nu}
+                           \nu(p)=(-1)^{\dim V}.
+\end{equation}
+The weight one was essential. A function of weight two would give
+a half turn as return map.
+
+\subsection{The parity}
+
+Write $t$ for the character on the fibre of $K$. At a fixed pair
+the section determines the linearization uniquely, since a stable
+pair has no automorphisms. Write
+$\pi_*F=\bigoplus_k F_k t^{-k}$ and $\beta_k=[F_k]$ on $S$.
+Only $k\ge0$ occur. The section generates in these weights away
+from finitely many points, and purity excludes extra summands of
+finite length.
+
+For $I=[\OO_Y\to F]$, the tangent space is $\Ext^1(I,I)_0$ by
+Pandharipande--Thomas \cite[\S2.2, Thm.~2.7]{PT}.
+One may compactify to $\PP_S(\OO\oplus K)$, since avoiding infinity
+is open and the trace-free endomorphism complex is supported away
+from infinity. Its degree zero and three groups vanish by simplicity
+and duality. The volume character gives $\Ext^2(I,I)_0=t V^\vee$.
+Consequently the virtual tangent character is
+\begin{align}
+ V-t V^\vee
+ &=\chi(\OO_Y,F)+\chi(F,\OO_Y)-\chi(F,F)\notag\\
+ &=\sum_k\chi(F_k)(t^{-k}-t^{k+1})
+      +\sum_{j,k}(\beta_j\cdot\beta_k)t^{j-k}(1-t).
+                                                        \label{eq:virtual}
+\end{align}
+Indeed the graded pieces give the class of $F$ on the zero section
+by the filtration by weights. For sheaves $A,B$ on the surface,
+pushed forward by the zero section $\iota$, the divisor resolution gives
+$\chi_Y(\iota_*A,\iota_*B)=\chi_S(A,B)-t\chi_S(A,B\otimes K)$.
+Both Euler pairings on the right equal $-[A]\cdot[B]$ in dimension
+one. The equivariant canonical bundle of $Y$ is $\OO_Y t^{-1}$.
+
+The weights $w$ and $1-w$ lie on opposite sides of the cut between
+zero and one. Hence modulo two the dimension of $V$ is the sum of
+the coefficients of weights $\le0$ in \eqref{eq:virtual}. In the
+double sum only $j=k$ survives that cut. We obtain
+\[
+ \dim V\equiv n+\sum_k\beta_k^2
+               \equiv n+K\cdot\beta\pmod2
+\]
+by adjunction. This proves the first assertion of Theorem~\ref{thm:sign}.
+For the second, stratify the invariant level sets of $\nu$ away from
+the fixed locus by geometric quotients. Every orbit there is a torus
+modulo a finite subgroup and has Euler characteristic zero. Integration
+over each quotient proves the assertion.\qed

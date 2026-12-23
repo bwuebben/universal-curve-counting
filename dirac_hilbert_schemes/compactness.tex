@@ -1,0 +1,298 @@
+\section{Compactness at the scale of the Dirac operator}\label{sec:compact}
+
+We now prove that the space \eqref{eq:limit} accounts for all the
+mass that can occur on bounded sets in the rescaled geometry.
+Write $\|\cdot\|_A$ for the $L^2$ norm restricted to $A$.
+
+\begin{theorem}\label{thm:compact}
+For each $m$ the following assertions hold.
+\begin{enumerate}
+\item The space $\KK_m$ is finite-dimensional. Every distributional
+solution of $D_m u=0$ with $(1+r)^{-1}u\in L^2$ lies in $\KK_m$.
+\item Suppose $w_s$ belongs to the domain of $D_m$ with coefficients
+in any auxiliary Hilbert space $H$, is orthogonal to
+$\KK_m\otimes H$, and satisfies $\|w_s\|\le M$ and
+$\|D_m w_s\|\le M/s$. For every $\delta>0$,
+\begin{equation}\label{eq:thin}
+        \limsup_{s\to\infty}\|w_s\|_{r<\delta s}
+                       \le C M\delta ,
+\end{equation}
+where $C$ is independent of $H,\delta,M$. Sequences of scales suffice.
+\item Suppose $s_j\to\infty$ and $u_j\in\Dom D_m$ satisfy
+\[
+ \supp u_j\subset\{r\le A s_j\},\qquad
+               \|u_j\|+s_j\|D_m u_j\|\le M .
+\]
+There is a subsequence and a $v\in\Dom D_\infty$ with
+$\|u_j-J_{s_j}v\|\to0$.
+\end{enumerate}
+\end{theorem}
+
+The order of proof matters. Assume the first two assertions in
+smaller charges. First prove the third assertion on annuli at the
+current charge, omitting the point summand. This gives a Hardy
+inequality at infinity and hence the first two assertions at this
+charge. We can then include the origin in the third assertion.
+At $m=1$ the space is a point and all three assertions hold.
+
+\subsection{Mass on a stratum}
+For the moment suppose $c s_j\le r\le A s_j$ on the supports,
+with $c>0$. Write $s=s_j$ and $u_s=u_j$. Pass to a subsequence
+on which $J_s^*u_s\rightharpoonup v$ and $J_s^*sD_m u_s
+\rightharpoonup v_1$ on the sum for $k\ge2$. Testing against
+the core in Lemma~\ref{lem:core} gives
+\[
+ (v,D_\infty f)=(v_1,f),\qquad f\in\mathcal A .
+\]
+Thus $v\in\Dom D_\infty$ and $v_1=D_\infty v$. The same argument
+using \eqref{eq:radial} gives, for continuous compactly supported
+radial multipliers $\chi$,
+\begin{equation}\label{eq:lower}
+ \|\chi(|z|)D_\infty v\|\le
+       \liminf_s\|\chi(r/s)sD_m u_s\|.
+\end{equation}
+The vector $v$ is supported on $c\le|z|\le A$.
+
+Push the measures $|u_s|^2\dd\mathrm{vol}$ to $\mathcal C_m$ by
+$\pi/s$. They have uniformly compact support by \eqref{eq:r}.
+After passage to a subsequence let $\nu$ be their weak limit.
+For a compact subset $K$ of the stratum of type $\al$ we claim
+\begin{equation}\label{eq:mass}
+             \nu(K)\le\frac1{|\Gamma_\al|}
+                    \int_{\wt K}\|v_\al(z)\|^2\dd z .
+\end{equation}
+Here $\wt K$ is its full preimage under $\iota_\al$ on the
+ordered centres. The norm under the integral includes integration
+in all the internal variables.
+
+Choose a smooth invariant centre cutoff $\chi$ supported in a
+compact set away from collisions, equal to one near $\wt K$.
+Choose $\delta_0>0$ small enough that on this support
+$b(y)\le\delta_0s$ lies inside the chart at centres $sz$ for
+large $s$. Cut the lifted section off by
+$\chi(z/s)\kappa(b(y)/(\delta_0s))$, with $\kappa=1$ on
+$[0,1/2]$ and zero on $[1,\infty)$. Extend by zero in the
+ordered product and call the result $h_s$. The cutoff is Lipschitz
+with derivative $O_K(1/s)$. The graph estimate \eqref{eq:transfer}
+and the graded product formula give
+\begin{equation}\label{eq:productenergy}
+ \|h_s\|^2+s^2\|\nabla_z h_s\|^2+
+           s^2\sum_i\|D_{m_i} h_s\|^2\le C_K .
+\end{equation}
+Each $D_{m_i}$ here acts on its factor. The identity for the
+sum of squares holds on smooth compactly supported sections by
+anticommutation and passes to their graph closure. The
+factor operators are closed, so convergence in the product graph
+norm implies convergence in each factor graph norm.
+
+Let $P_i$ project orthogonally to the kernel on the $i$th internal
+factor and put $P=\prod P_i$. Rescale the centres of $Ph_s$ by
+\[
+                  s^{2(k-1)}(Ph_s)(sz,y).
+\]
+By \eqref{eq:productenergy} these sections are bounded in $H^1$
+on a fixed compact set of the centre space with finite-dimensional
+coefficients. They converge strongly in $L^2$ to $\chi v_\al$.
+Indeed Rellich gives relative compactness. Pairing with any
+smooth invariant test profile gives this weak limit by the
+definition of $J_s^*u_s$. In this pairing the fixed internal
+cutoff and that of $J_s$ differ by a term tending to zero in
+norm on the test vector, by square integrability, and the volume
+ratio tends uniformly to one. This identifies every limit.
+
+The remaining part is estimated on a \emph{second}, thinner tube.
+Use the identity
+\[
+                 1-P=\sum_i P_1\cdots P_{i-1}(1-P_i).
+\]
+Each summand applied to $h_s$ is perpendicular to the kernel on
+factor $i$ with the other variables as Hilbert coefficients.
+Its norm and the norm after applying $sD_{m_i}$ are bounded by
+\eqref{eq:productenergy}, since the other projections commute
+with this factor operator. The induction hypothesis
+\eqref{eq:thin} gives
+\begin{equation}\label{eq:rest}
+ \limsup_s\|(1-P)h_s\|_{b<\delta s}\le C'_K\delta
+                        \qquad(0<\delta<\delta_0/2).
+\end{equation}
+The projections need not preserve the support in $y$. It suffices
+that the set on the left is contained in $r_i<\delta s$ for
+each $i$. The constant is independent of $\delta$ because
+\eqref{eq:productenergy} used the fixed cutoff at $\delta_0$.
+
+Take any small invariant open neighbourhood $V$ of $\wt K$
+where $\chi=1$. For each such $\delta$ there is an open
+neighbourhood $U_\delta$ of $K$ in the cone whose preimage
+at scale $s$ lies over $V$ with $b<\delta s$, by
+Proposition~\ref{prop:charts}. On this preimage the first cutoff
+is one. By the open-set inequality for weak limits, strong
+convergence of the projection and \eqref{eq:rest},
+\[
+ \nu(K)^{1/2}
+ \le \nu(U_\delta)^{1/2}
+ \le |\Gamma_\al|^{-1/2}\|v_\al\|_{V}+C''_K\delta ,
+\]
+where the norm over $V$ uses ordered Lebesgue measure. Let
+$\delta$ decrease to zero and then shrink $V$ to $\wt K$.
+This proves \eqref{eq:mass}.
+
+Exhaust each open stratum by compact subsets. The tip has no
+mass because of the inner support bound and \eqref{eq:r}.
+Summing \eqref{eq:mass} gives
+\[
+                \lim_s\|u_s\|^2=\nu(\mathcal C_m)\le\|v\|^2.
+\]
+The reverse inequality follows from \eqref{eq:isom} and weak
+convergence. Expanding $\|u_s-J_sv\|^2$ proves the annular
+assertion.
+
+\subsection{A weighted inequality}
+We use positive locally Lipschitz functions $\vphi$ of the radius
+with $0\le r\vphi'(r)/\vphi(r)\le1$ almost everywhere.
+
+\begin{lemma}\label{lem:flat}
+For a flat Dirac operator $D_0$ on $\R^N$ with $N\ge4$, and $u$
+in $H^1$ compactly supported away from zero,
+\[
+              \|\vphi r^{-1}u\|\le\|\vphi D_0u\|.
+\]
+\end{lemma}
+\begin{proof}
+In a radially parallel frame the polar expression is
+$c(dr)(\partial_r+(N-1)/(2r)+B/r)$, with $B$ the spherical
+Dirac operator up to sign and multiplicity. Indeed the unit
+sphere connection differs from the restricted spin connection by
+the second fundamental form term, giving $1/(2r)$ for each
+tangential direction in the contraction. On the unit sphere
+of dimension $d=N-1$ the Lichnerowicz formula and
+$|Bv|^2\le d|\nabla v|^2$ give
+\[
+ \|Bv\|^2=\|\nabla v\|^2+\tfrac14 d(d-1)\|v\|^2
+             \ \ge\ d^{-1}\|Bv\|^2+\tfrac14d(d-1)\|v\|^2 .
+\]
+Thus each eigenvalue $\beta$ satisfies $|\beta|\ge d/2$.
+In its eigenspace write $u=r^{-d/2}h$, $\tau=\log r$ and
+$H=\vphi e^{-\tau/2}h$. The two norms in the assertion become
+$\|H\|_{L^2(d\tau)}$ and
+\[
+           \|H'+(\beta+\tfrac12-\partial_\tau\log\vphi)H\|_{L^2(d\tau)} .
+\]
+The coefficient of $H$ has constant sign and absolute value at
+least one. Take the real part of the inner product with $H$.
+The derivative integrates to zero, proving the inequality on
+this eigenspace. Sum the squares.
+\end{proof}
+
+\begin{proposition}\label{prop:hardy}
+There exist $R_0,C$ independent of $\vphi$ such that
+\begin{equation}\label{eq:hardy}
+          \|\vphi r^{-1}u\|\le C\|\vphi D_m u\|
+\end{equation}
+for graph-domain sections of compact support in $r>R_0$.
+\end{proposition}
+\begin{proof}
+Otherwise take supports in $r>R_j\to\infty$ with left side one
+and right norm tending to zero, for weights $\vphi_j$.
+Partition in $\log r$ by translates of a smooth quadratic
+partition of unity with bounded overlap, stretched so that each
+support has length $\ell$. Its members $\eta_i$ satisfy
+$\sum_i|d\eta_i|^2\le C_0/(\ell r)^2$ with $C_0$ independent
+of $\ell$. The identity for $D(\eta_i u)$, summed in squares,
+has zero cross term since $\sum\eta_i d\eta_i=0$.
+Selecting a member by the weighted average of the squared ratios
+gives a nonzero $u_j$ supported in
+$s_j\le r\le e^\ell s_j$ with
+\[
+  \|\vphi_jD_m u_j\|^2
+      \le(o(1)+C_0/\ell^2)\|\vphi_j r^{-1}u_j\|^2 .
+\]
+Fix $\ell$ with $C_0/\ell^2<1$. Then $s_j\to\infty$.
+Rescale each weight and section by constants so that
+$\vphi_j(s_j)=s_j$ and $\|\vphi_j r^{-1}u_j\|=1$.
+
+On the fixed interval $1\le t\le e^\ell$ the functions
+$\vphi_j(s_jt)/s_j$ lie between $1$ and $t$ and are
+equi-Lipschitz. A subsequence converges uniformly to an admissible
+weight $\vphi_\infty$, as follows also from monotonicity of the
+weight and reverse monotonicity of its quotient by $t$.
+The normalizations bound $\|u_j\|$ and $s_j\|D_m u_j\|$.
+Apply annular compactness, \eqref{eq:radial} and \eqref{eq:lower},
+extending the limiting multipliers continuously with compact
+support off zero. The limit satisfies
+\[
+    \|\vphi_\infty |z|^{-1}v\|=1,\qquad
+    \|\vphi_\infty D_\infty v\|^2\le C_0/\ell^2 .
+\]
+Every summand has centre dimension at least four. Lemma~\ref{lem:flat}
+on these summands gives a contradiction.
+\end{proof}
+
+\subsection{Mass at the origin}
+Let $D_m w=0$ distributionally and $(1+r)^{-1}w\in L^2$.
+Local elliptic regularity gives smoothness. Cut $w$ off near
+$r\le R_0$ by a fixed function equal to one for $r\ge 2R_0$,
+and at infinity by a function equal to one up to $n$ and zero
+beyond $2n$, with derivative bounded by $C/n$. In \eqref{eq:hardy}
+take $\vphi=\min(r,R)$ for fixed $R>2R_0$. The derivative at the
+inner cutoff contributes a bounded amount independent of $R$.
+For $n>R$ the outer contribution is bounded by
+\[
+                 CR\|r^{-1}w\|_{n<r<2n}\longrightarrow0 .
+\]
+First let $n\to\infty$, then $R\to\infty$. Monotone convergence
+on the exterior gives $w\in L^2$, so $w\in\KK_m$.
+
+Taking $\vphi=1$ with the same inner cutoff gives, on the core
+and hence on the domain,
+\begin{equation}\label{eq:local}
+ \|(1+r)^{-1}w\|\le C(\|D_m w\|+\|w\|_{r<2R_0}).
+\end{equation}
+In the kernel the weighted unit ball is relatively compact on
+$r<2R_0$ by the interior elliptic estimate and Rellich's theorem.
+By \eqref{eq:local} it is totally bounded in the weighted norm,
+so the kernel is finite-dimensional.
+
+Let $\Pi$ project to this kernel orthogonally for the weighted
+norm on the left of \eqref{eq:local}. Then
+\begin{equation}\label{eq:proj}
+           \|(1+r)^{-1}(w-\Pi w)\|\le C\|D_m w\|.
+\end{equation}
+Otherwise choose $w_j$ with $\Pi w_j=0$, weighted norm one
+and $D_m w_j\to0$. A weak limit in the weighted space is
+distributionally harmonic and therefore in the kernel by the
+first paragraph. Its projection is zero. Local compactness gives
+strong convergence to zero on $r<2R_0$, contradicting
+\eqref{eq:local}.
+
+Apply \eqref{eq:proj} componentwise in an orthonormal basis of
+$H$. Put $k_s=(\Pi\otimes1)w_s$ for the sections of assertion 2.
+Equivalence of norms on the finite-dimensional kernel gives
+$\|k_s\|\le CM$, and \eqref{eq:proj} gives
+\[
+              \|w_s-k_s\|_{r<\delta s}\le CM(\delta+s^{-1}).
+\]
+The ordinary $L^2$ orthogonality of $w_s$ to $k_s$ now matters.
+Let $e(R)$ be the norm of restriction from the kernel with its
+ordinary norm to $r\ge R$. It tends to zero by finite dimension,
+and tensoring with $1_H$ preserves this bound. Thus
+\[
+ \|k_s\|^2=|(w_s-k_s,k_s)|
+          \le CM(\delta+s^{-1}+e(\delta s))\|k_s\| .
+\]
+This proves \eqref{eq:thin}.
+
+Finally allow $r\le As$ with no lower bound on $r$.
+Repeat the weak limit argument with the full space \eqref{eq:limit}.
+The proof of \eqref{eq:mass} on each stratum off the tip applies
+without change. The ordinary projection of $u_s$ on $\KK_m$
+converges in norm to the point component $v_{(m)}$, since $J_s$
+on that component approaches the inclusion in norm.
+The perpendicular part satisfies assertion 2. By \eqref{eq:r}
+the preimage of $|\pi|/s<\delta$ is contained in $r<2\delta s$
+for large $s$. The open-set inequality therefore gives
+\[
+             \nu(\{0\})^{1/2}\le\|v_{(m)}\|+CM\delta .
+\]
+Sending $\delta$ to zero accounts for the last stratum. Summing
+as before proves assertion 3 and completes the induction in
+Theorem~\ref{thm:compact}.

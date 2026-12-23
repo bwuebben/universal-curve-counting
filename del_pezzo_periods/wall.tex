@@ -1,0 +1,178 @@
+\section{The wall for point sheaves}\label{sec:wall}
+
+Let $\mathcal D=D^b_X\operatorname{Coh}(Y)$ denote the category with
+set-theoretic support on $X$. We suppress $j_*$ on objects of $X$,
+including the point sheaves. D\'evissage identifies $K_0(\mathcal D)$
+with $K_0(X)$, since coherent sheaves with this support are killed
+by a power of the ideal of $X$. Write
+\[
+ S=A[2],\qquad T_i=B_i[1],\qquad V=C,\quad V'=C'.
+\]
+The shifts have an elementary effect. The sections of a pencil give
+arrows from $S$ to $T_i$, and the unique line in each of the two
+differences $H-(H-E_i)$ and $H'-(H-E_i)$ gives an arrow out of $T_i$.
+
+\begin{lemma}\label{lem:heart}
+The extension closure $\HH$ of $S,T_i,V,V'$ is a bounded heart of
+finite length with these six simples. Its only nonzero
+$\Ext^1$ between simples are
+\[
+\begin{array}{c|ccc}
+ \text{source and target}& S\longrightarrow T_i&
+ T_i\longrightarrow V\text{ or }V' & V\text{ or }V'\longrightarrow S\\
+ \midrule
+ \text{dimension}&2&1&3 .
+\end{array}
+\]
+\end{lemma}
+\begin{proof}
+For unshifted objects the two-term Koszul resolution of the zero
+section and Serre duality on $X$ give
+\begin{equation}\label{eq:Ext}
+ \Ext_Y^k(j_*F,j_*G)
+ =\Ext_X^k(F,G)\oplus\Ext_X^{3-k}(G,F)^* .
+\end{equation}
+Indeed the normal term before duality is
+$\Ext_X^{k-1}(F,G\otimes K_X)$, and the defining equation restricts
+to zero. In the collection on $X$ all forward differences have no
+higher cohomology. They are the three pencils, the two pullbacks of
+lines, and the six $(-1)$-curves. Their spaces of sections have
+dimensions $2,3,1$, respectively. In each case $H^2$ vanishes by
+degree and Riemann--Roch gives $H^1=0$. The backward groups and
+groups between distinct terms in one block vanish by exceptionality
+and orthogonality. With the shifts, \eqref{eq:Ext} now gives the
+table, no negative morphisms, and just the scalar endomorphisms
+in degree zero.
+
+Here is a direct heart argument. Every object is a finite iterated
+extension of shifts of the six objects. For a sheaf this follows by
+the ideal filtration above and the full exceptional decomposition
+on $X$, and then one uses the ordinary cohomology sheaves of a
+complex. In an extension list write the factors of a triangle
+$P\to M\to Q$ in the order $P,Q$.
+Adjacent factors $P[a],Q[b]$ with $a<b$ can be interchanged or
+cancelled. The connecting map $Q[b]\to P[a+1]$ is zero unless
+$b=a+1$ and $P=Q$, in which case a nonzero map is an isomorphism.
+Associativity of extension by the octahedral axiom permits the
+operation inside the list.
+
+Thus one can arrange shifts in decreasing order. The extension
+closures of shifts $\ge0$ and $\le0$ give a bounded $t$-structure.
+Indeed the required orthogonality follows from negative vanishing,
+and cutting a sorted list between $0$ and $-1$ gives truncation.
+Cutting also between $1$ and $0$ identifies the heart with the
+extension closure at shift zero. Its six generators are simple,
+since their classes form a basis and every object in the heart is a
+finite extension of them. This proves the assertion.
+\end{proof}
+
+By Proposition~\ref{prop:area} the arguments of the simple charges
+are
+\[
+ 0,\qquad \pi/2,\qquad -\arctan\frac{3b}{1-a}.
+\]
+They fit strictly inside an interval of length $\pi$. After rotation,
+the heart with this charge gives a stability condition by
+\cite[Proposition~5.3]{Bri}. Indeed the possible classes of
+subobjects of any fixed object form a finite set, so the
+Harder--Narasimhan property holds. The strict margin at the ends
+of the interval and finite length give local finiteness.
+Projection onto the middle direction bounds the modulus of the
+charge below by a positive constant times the sum of the simple
+multiplicities. This proves the support property on the full
+Grothendieck lattice. Undo the rotation and use argument zero
+for the positive real axis. The same heart and a common phase
+interval work for small variations of $U$ about any one regular
+point, since the periods extend there.
+
+As a first example, each $\OO_\ell$ is stable on the interval.
+The nonzero section $B_i\to C$ or $C'$ gives a nonsplit extension
+with subobject $V$ or $V'$ and quotient $T_i$. The subobject has
+smaller phase and is the only nonzero proper subobject.
+A point has six factors and could in principle satisfy many more
+equalities of phases.
+
+\begin{proposition}\label{prop:point}
+For each $x\in X$ the point sheaf belongs to $\HH$. Its unique
+nonzero proper subobject of phase zero on $(-2,6)$ is the kernel
+$K_x$ of the quotient $\OO_x\to S$. The kernel is stable there and
+is isomorphic to
+\[
+ j_*\mathbf R\mathcal Hom_X(I_x,\OO_X)[1],
+\]
+where $I_x$ is the ideal on $X$.
+\end{proposition}
+\begin{proof}
+For a line bundle $L$, maps from $L$ to $\OO_x$ on the surface
+occur in degree zero and maps back in degree two, each of dimension
+one. Formula~\eqref{eq:Ext} shows that between $\OO_x$ and any
+of the six shifted objects there are no negative morphisms in
+either direction. This puts $\OO_x$ in $\HH$. Indeed a nonzero
+highest heart cohomology in positive degree would give a negative
+map to a simple by taking a simple quotient. A negative lowest
+degree gives a negative map from a simple. Moreover the only
+simple quotient is $S$, with a one-dimensional space of maps,
+and the only simple subobjects are $V,V'$, each with multiplicity
+one. By \eqref{eq:point} every simple occurs exactly once as a
+composition factor.
+
+Let $F$ be a nonzero proper subobject. Its quotient has a simple
+quotient, so $F\subset K_x$ and $S$ is absent from $F$. Write
+$m$ for the number of its pencil factors and $r$ for the number
+of its last-block factors. We have $r\ge1$. The key restriction is
+\begin{equation}\label{eq:one}
+                   r=1\quad\Longrightarrow\quad m\le1 .
+\end{equation}
+Suppose for example that the unique last factor is $V$. It is a
+subobject, and $F/V$ is a sum of $T_i$ since there are no extensions
+between them. The connecting homomorphism identifies
+$\Hom_{\mathcal D}(T_i,\OO_x/V)$ with the kernel of
+\[
+ \Hom_{\mathcal D}(T_i,V[1])\longrightarrow
+ \Hom_{\mathcal D}(T_i,\OO_x[1]).
+\]
+Here $\Hom_{\mathcal D}(T_i,\OO_x)=0$. The displayed map is
+evaluation of the unique section of $\OO_X(E_i)$ at $x$, by
+\eqref{eq:Ext} and the description of $V\to\OO_x$. It has a kernel
+precisely for $x\in E_i$. In that case the resulting nonzero map
+from the simple $T_i$ is a monomorphism. At most one such curve
+contains $x$. For $V'$
+the three curves are $H-E_j-E_k$, again pairwise disjoint. This
+proves \eqref{eq:one}.
+
+Now $\operatorname{Im}Z_U(F)=b(m-3r/2)$. It is strictly negative
+for $r=1$. For $r=2$ it is negative unless $m=3$, when length
+forces $F=K_x$. This proves semistability and stability of the
+kernel, since $Z_U(K_x)=1-a>0$. Finally dualize the ideal sequence
+on $X$. After a choice of generator for the one-dimensional local
+dualizing fibre, the resulting triangle is
+\[
+ \mathbf R\mathcal Hom_X(I_x,\OO_X)[1]\longrightarrow
+ \OO_x\longrightarrow \OO_X[2]\longrightarrow
+ \mathbf R\mathcal Hom_X(I_x,\OO_X)[2].
+\]
+The middle map is the nonzero local duality class. Pushing forward
+gives the asserted kernel.
+\end{proof}
+
+\begin{proof}[Completion of the proof of Theorem~\ref{thm:interval}]
+The period of $S$ is real on the interval with derivative $a'<0$.
+For real $u$ in the interval,
+\[
+ \operatorname{Im} Z_{u+iv}(K_x)=-v a'(u)+O(v^2).
+\]
+It is negative below and positive above, while $Z(\OO_x)=1$.
+Every other proper nonzero subobject has strictly negative imaginary
+part on the interval. The possible classes in the proof above form
+one finite list for all $x$, so these strict inequalities persist in
+a common neighbourhood of $u$. This proves the two assertions on
+the sides of the wall.
+\end{proof}
+
+The distinction between the two planes can now be seen in the
+subobjects themselves. The loci where a pencil can occur after
+dividing out by $V$ are the three exceptional curves of the first
+blowdown. Dividing out by $V'$ gives the three exceptional curves of
+the other. Their scalar charges agree along the entire path. The
+sign in Lemma~\ref{lem:odd} records which of these two contractions
+belongs to each critical point.

@@ -1,0 +1,205 @@
+\section{How much does a single cover determine?}
+
+In an integral multiple-cover formula one assigns an integer to
+each genus and curve class. The meaning of these integers depends on
+which contributions one attributes to the multiple covers of a single
+curve. How much of this choice is forced by integrality?
+
+Consider the local model of a smooth projective curve $C$ in a
+Calabi--Yau threefold. Suppose its normal bundle splits into two lines
+whose product is $K_C$. The balanced antidiagonal model makes two choices.
+The lines have equal degrees, and a circle acts on their fibres with
+opposite weights. We shall see that in genus at least two integrality
+forces the second choice and leaves the first one free.
+
+\subsection{Two doubles of a genus-two curve}
+Write $K_C=L_+\otimes L_-$ in genus two. Move two degrees from the
+second line to the first, keeping the product fixed. Compare
+\[
+       (\deg L_+,\deg L_-)=(1,1)\qquad\text{and}\qquad(3,-1)
+\]
+at weights $1,-1$. The two local Gromov--Witten series agree in
+degree one. Both give $X=2-y-y^{-1}$, where $y=e^{iu}$ and $u$ is
+the genus variable.
+
+Now count doubles. In the formula of Bryan and Pandharipande
+\cite[Corollary~7.2]{bp} the two diagrams of size two contribute
+equally in the first example. In the second their contributions
+acquire the multipliers $y^2$ and $y^{-2}$. Thus the two answers are
+\[
+       2X^2(4-X),\qquad (y^2+y^{-2})X^2(4-X).
+\]
+Subtract the first from the second. The difference is
+\begin{equation}\label{eq:opening}
+       -X^3(4-X)^2=-16X^3+8X^4-X^5 .
+\end{equation}
+A single cover of a balanced curve of genus $h$ contributes
+$X^{h-1}$. The three powers on the right correspond to genera four,
+five and six. Thus one model can take the
+place of the other through degree two at the cost of changing three
+integers at twice the original class. Can we keep doing this in
+every degree?
+
+Now keep the degrees $(3,-1)$ and change the weights to $1,-2$.
+The single cover gives $4X$, again an integral multiple of a genus-two
+contribution. This time the double rules out an integral product.
+
+To see the denominator, thicken the curve inside the degree-three
+line. The equation can move from
+$w^2=0$ to
+\[
+                  w^2+f_1 w+f_2=0,\qquad f_i\in H^0(C,L_+^i).
+\]
+Riemann--Roch gives two parameters of weight one and five of weight two.
+The obstruction weights paired with them are $-2$ and $-3$.
+The ratio of Euler classes is
+\[
+              (-2)^2(-3/2)^5=-243/8 .
+\]
+Among torus-fixed doubles this thickening alone has Euler
+characteristic $-5$. The local Gromov--Witten/Donaldson--Thomas
+correspondence \cite{opdt} therefore identifies $-243/8$ with the
+coefficient of $(-y)^{-5}$ in the degree-two series. Every balanced
+factor has integral Laurent expansion at $y=0$, as does its inverse.
+No change of the integers attached to the doubled class can absorb
+this coefficient.
+
+\subsection{The choice of local model}
+In the cycle algebra of Pardon one needs a generator for each genus
+and multiplicity. His integral construction allows the isolating
+neighborhood to depend on the multiplicity. Scalar dilation gives a
+uniform construction over $\Q$ \cite[Theorem~1.2]{par}. Denominators
+in the latter construction can be unbounded even on a single smooth
+projective Calabi--Yau hypersurface as the genus and class vary
+\cite[Theorem~1.2]{trip}.
+
+There is a different uniform choice. Ionel and Parker identify the
+local contribution of an elementary curve with the residue for equal
+degrees and opposite weights \cite[Proposition~3.3]{ip}. The
+corresponding supported classes freely generate the integral cycle
+algebra in first Chern number and virtual dimension zero
+\cite[Theorem~1.1]{int}. The resulting product formula on compact
+K\"ahler threefolds with nonnegative first Chern number on curves
+retains the integral homology class \cite[Theorem~1.2]{int}.
+Uniqueness of the exponents for these fixed factors leaves a question
+about the factors themselves. Which other local residues belong to
+the same group of products, and which of them can serve as generators?
+
+\subsection{The classification}
+Let $C$ now have
+genus $g$, and write
+\[
+ b=g-1,\qquad L_+\otimes L_-=K_C,\qquad
+ \deg L_\pm=b\pm a,\qquad s=r_-/r_+\in\Q^\times ,
+\]
+where $r_\pm$ are nonzero integral fibre weights. Call the degrees
+balanced if $a=0$. Let $Z_{g,a,s}\in 1+Q\Q(y)[[Q]]$ be the
+disconnected residue series of $\operatorname{Tot}_C(L_+\oplus L_-)$
+in the convention of \cite[\S\S2 and 6]{bp}. The coefficient of
+$Q^m$ counts maps of degree $m$ over $C$, with no contracted connected
+components. Equivalently one integrates the equivariant Euler class
+of $-R\pi_*f^*(L_+\oplus L_-)$ over the virtual class of maps to
+$C$, where $\pi,f$ are the universal curve and map. A domain of
+Euler characteristic $\chi$ contributes with $u^{-\chi}$. The
+Calabi--Yau degree condition makes the result homogeneous of degree
+zero in the weights. We use its rational expression in $y$
+\cite[Theorem~6.4]{bp}. In particular the degree-one calculation
+of \cite[\S8]{bp} gives $[Q]Z_{g,a,s}=s^a X^b$.
+
+Put $\mathcal A_h=Z_{h,0,-1}$. We ask whether there are integers
+$n_{e,h}$ such that
+\begin{equation}\label{eq:problem}
+ Z_{g,a,s}(Q)=\prod_{e\ge1}\prod_{h\ge0}
+                    \mathcal A_h(Q^e)^{n_{e,h}},
+ \qquad \#\{h:n_{e,h}\ne0\}<\infty\quad\text{for every }e .
+\end{equation}
+These are the integral local products, denoted by $\mathcal L$.
+The coefficient of $Q$ in $\mathcal A_h$ is $X^{h-1}$. Hence the
+single-cover test asks precisely for an element of $X^{-1}\Z[X]$.
+It determines the first row of exponents. Dividing out this row and
+continuing shows that every answer to \eqref{eq:problem} is unique.
+
+\begin{theorem}\label{thm:main}
+For every smooth connected projective complex curve of genus
+$g\ge2$, every splitting of its canonical bundle as above and every
+nonzero rational weight ratio $s$,
+\[
+                 Z_{g,a,s}\in\mathcal L\quad\Longleftrightarrow\quad s=-1 .
+\]
+At opposite weights, choose any one splitting in each genus,
+including zero and one. The resulting series can replace the
+$\mathcal A_h$ in all integral local products, with uniqueness and
+the same finite support condition.
+\end{theorem}
+
+Thus integrality fixes the ratio of the weights and leaves the
+degrees free. In particular prescribing the single-cover answer
+does not remove the ambiguity. One can take any even $a$ in every
+genus. For odd $a$ the first factor occurs with exponent $-1$.
+The restriction $g\ge2$ in the converse is essential. For instance
+in genus one at degree pair $(0,0)$ one can take a nontorsion line
+and its inverse. Their pullbacks to a positive-degree cover have
+no sections, by the norm map, and the scalar and opposite-weight
+series agree \cite[Theorem~1.1]{trip}.
+
+\subsection{From residues to generators}
+The two questions above require different arguments. Once a series
+belongs to the product group, the only test for a change of generators
+is in degree one. Indeed, after division by the factors already
+determined in degrees below $m$, the coefficient of $Q^m$ is a finite
+integral combination of the same powers $X^{h-1}$ that occurred in
+degree one. The change of basis to be inverted is therefore the same
+at every step. At opposite weights its diagonal entries are
+$(-1)^{a_h}$, where $a_h$ is the chosen excess degree in genus $h$.
+
+Theorem~\ref{thm:change} proves this criterion in the cycle algebra.
+For integral series compatible with addition and multiplication of
+cycles, a basis in degree one is equivalent to a system of free
+polynomial generators in all multiplicities. Higher coefficients may
+mix multiplicities, as in \eqref{eq:opening}. Each numerical product
+determines a unique compatible integral lift. Identifying it with
+classes constructed in a given analytic family requires the evaluation
+comparison at the end of Section~\ref{sec:change}.
+
+\subsection{Where integrality fails}
+For the positive assertion we use the hook formula directly.
+In positive genus the symmetry of the diagrams gives integral
+polynomials at every step of the division. Rational curves require
+a pole estimate. We deduce it from Mellit's admissibility theorem
+\cite{mel} for a symmetric-function kernel.
+
+Conversely, put $z=-y$. All balanced products have integral Laurent
+expansion in $z$. By the local correspondence of Okounkov and
+Pandharipande \cite{opdt}, the first possible power of $z$ has a
+geometric meaning. It records the smallest Euler characteristic of
+a fixed subscheme. For unequal degrees order the summands so that $a>0$. The
+thickening used above is the unique one of least Euler characteristic
+in every multiplicity $m$. Its contribution is
+\[
+ \prod_{j=1}^m\left(\frac{s-j+1}{j}\right)^{(j-1)b+ja}.
+\]
+Degree one forces $s$ to be integral. For $|s|>1$ we can take $m$
+to be a prime which occurs once among the numerator bases, at an
+index $j<m$. The exponents increase strictly, so the numerator
+cannot cancel the denominator. For equal degrees both thickenings
+contribute on the double, and their sum already forces $s=\pm1$.
+
+Scalar weights defeat this argument. Already on the double a
+weight in the obstruction space is zero. The cubic denominator
+formula of \cite[Theorem~3.1]{trip} excludes all but four genera.
+For the four that remain, we evaluate the scalar series where every
+possible hook denominator is a unit. The largest calculation has
+thirty partitions and uses degree nine in genus two.
+
+\subsection{Recognizing balance}
+Finally, what information would recover the equal degrees?
+Section~\ref{sec:reflection} retains a second weight in the partition
+formula. One specialization comes from the refined local curve
+formula of Monavari \cite[Theorem~1.4]{mon}. After removing products
+and multiple covers of smaller orders we can ask whether the second
+weights occur in opposite pairs, allowing a common change of origin.
+Theorem~\ref{thm:reflection} proves that in genus at least two
+this symmetry at \emph{any one} multiplicity greater than one is
+equivalent to balance. For unequal degrees the same row that gave
+the denominator determines the only possible origin. The box next
+to its end disproves symmetry about that origin.

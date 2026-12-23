@@ -1,0 +1,254 @@
+\section{Restriction to one support line}\label{sec:support}
+
+Write $\delta W$ for a vector space $W$ placed at the origin
+in degree zero and $\delta=\delta\Q$. Put $S_\pm=\Q_{B_\pm}[1]$
+as perverse sheaves on $B$. For a vector space $W$ write
+$S_\pm W=S_\pm\otimes W$. We use $S_\pm^{\rm sgn}$ for the
+intermediate extension on $B_\pm$ of the rank-one local system
+of monodromy $-1$, shifted by one. Both its stalk and its costalk
+at zero vanish. Indeed the cohomology on a punctured disk is
+computed by multiplication by $-2$ on $\Q$.
+
+We first determine the contributions supported at the origin,
+then compute the extension \eqref{eq:heart}. The latter step
+is necessary even when all the simple factors are known.
+
+\subsection{The smooth components}
+
+Let $f_\pm:Z_\pm\to B_\pm$ be the restrictions of $\pi$ and
+$U_\pm=H^2(P_\pm)$. Put $T_\pm=Rf_{\pm*}\Q_{Z_\pm}[3]$ and
+regard the result as a complex on $B$. The decomposition
+theorem \cite[Thm.~1.6.1]{dCM} applies since $Z_\pm$ are
+smooth and $f_\pm$ are projective. Over a punctured line the
+family becomes a product after the square cover. Using
+\eqref{eq:prym} and \eqref{eq:central} gives the table
+\begin{equation}\label{eq:components}
+\begin{array}{c|c|c}
+ j&\text{intermediate extensions in }\pH^j T_\pm&
+                      \text{summands at zero}\\ \hline
+ -2&S_\pm&0\\
+ -1&(S_\pm^{\rm sgn})^{\oplus4}&\delta\Q[\G]\\
+ 0&S_\pm U_\pm&0\\
+ 1&(S_\pm^{\rm sgn})^{\oplus4}&\delta\Q[\G]\\
+ 2&S_\pm&0
+\end{array}
+\end{equation}
+For instance the six constant classes in degree two have stalk
+dimension six, and the special fibre has second Betti number
+$22$. The difference is the regular representation by
+\eqref{eq:representations}. In degree four the difference is
+$17-1=16$. All the line terms carry the trivial $\G$-action.
+These statements may also be obtained by applying the character
+projectors to the decomposition theorem. Splittings can be
+chosen equivariantly by averaging the sections of the perverse
+truncation maps.
+
+For the invariants the specialization map gives
+\begin{equation}\label{eq:specialization}
+         V\simeq H^2(Z_{\pm,0})^\G
+               \longrightarrow U_\pm,\qquad
+         \ker=\Q\nu_\pm .
+\end{equation}
+In detail, the arrow is specialization to the invariant cycles
+of a nearby fibre. It is onto by the decomposition above, and
+has a one-dimensional kernel. The divisor $\Th$ on $Z_\pm$
+misses the nearby fibre and restricts to $\nu_\pm\ne0$ on
+$\Th$. Thus it spans this kernel. This also identifies the
+invariant punctual class in perversity $-1$ in
+\eqref{eq:components}, independently of a splitting.
+
+\subsection{What remains at the origin}
+
+Apply $R\pi_*$ and take $\G$-invariants in the filtration of
+Proposition~\ref{prop:layers}. In this subsection write $A,B',W$
+for the resulting complexes from $\cA,\cB,\cW$. We have
+\[
+ A=\delta R\Gamma(\Th,\Q)^\G[2],\qquad
+ B'=\delta R\Gamma(N,\Q)[3]\oplus T_+^\G\oplus T_-^\G.
+\]
+Here $\delta$ on a complex denotes pushforward from the point.
+The upper and lower extensions in \eqref{eq:layers} induce
+the consecutive maps
+\begin{equation}\label{eq:complex}
+          \pH^{j-1}A\ \longrightarrow\ \pH^j B'
+                              \ \longrightarrow\ \pH^{j+1}A ,
+\end{equation}
+respectively Gysin and restriction. Their composite is zero
+since the top extension lifts through $W$.
+The exterior terms are supported at zero in even perverse
+degrees only. Thus the only maps to calculate have $j$ odd,
+and they vanish on the sign systems. Suppressing the point
+inclusions, the punctual calculation is
+\begin{equation}\label{eq:points}
+\begin{array}{c|ccccc}
+ j&\pH^{j-1}A&&(\pH^j B')_{\rm point}&&\pH^{j+1}A\\ \hline
+ -3&0&\to&\Q&\to&\Q\\
+ -1&\Q&\to&\Q^3&\to& V\\
+ 1&V&\to&\Q^3&\to&\Q\\
+ 3&\Q&\to&\Q&\to&0
+\end{array}
+\end{equation}
+In degree $-3$ the map is restriction of constants from $N$.
+In degree $-1$ the three entries in the middle come from
+$H^2(N)$ and the two divisors in \eqref{eq:specialization}.
+Their restrictions are nonzero multiples of $h,\nu_+,\nu_-$.
+Thus the map to $V$ has rank two by \eqref{eq:plane}. The
+incoming map is injective since its projection to $H^2(N)$
+is the class of the ample divisor $\Th$ up to a nonzero scalar.
+This proves exactness at the middle term. The two positive rows
+are dual to the negative ones.
+
+To read this calculation as a filtration on $\pH^j\K$, the first
+differential of the perverse cohomology spectral sequence goes
+from top to middle and from middle to bottom, raising total
+degree by one. The only possible further differential goes
+from top to bottom, which are both supported in even degrees.
+It vanishes. Therefore setting
+\[
+       Q_j=\pH^j\K,\qquad C_-=V/D,\qquad C_+=C_-^\vee
+\]
+gives
+\begin{align}
+ Q_{-2}\simeq Q_2&\simeq S_+\oplus S_-,\nonumber\\
+ Q_{-1}\simeq Q_1&\simeq (S_+^{\rm sgn})^{\oplus4}
+                       \oplus(S_-^{\rm sgn})^{\oplus4} .
+ \label{eq:outer}
+\end{align}
+All $Q_j$ with $|j|>2$ vanish. The middle has the two sequences
+\begin{align}
+ 0\longrightarrow\delta C_-\longrightarrow W_0
+ &\longrightarrow S_+U_+\oplus S_-U_-\oplus\delta H^3(N)
+                                      \longrightarrow0 ,
+ \label{eq:lower}\\
+ 0\longrightarrow W_0\longrightarrow Q_0
+ &\longrightarrow\delta C_+\longrightarrow0 .
+ \label{eq:upper}
+\end{align}
+In fact $W_0=\pH^0W$ by the first long exact sequence and
+$\pH^{-1}A=\pH^1A=0$. The second long exact sequence identifies
+the top quotient with the kernel of the map out of $V$ in
+degree $1$ of \eqref{eq:points}. Under the intersection pairing
+this is $D^\perp$, naturally dual to $C_-$.
+
+\subsection{The extension of the six classes}
+
+\begin{lemma}\label{lem:map}
+The extension \eqref{eq:lower} restricted to $S_\pm U_\pm$ is
+represented, up to a nonzero scalar, by
+\[
+   c_\pm:U_\pm=V/\Q\nu_\pm\longrightarrow V/D.
+\]
+Both maps have rank five. The extension of $\delta C_+$ by the
+middle layer in \eqref{eq:upper}, after dividing by $\delta C_-$,
+has the dual maps on the respective lines.
+\end{lemma}
+
+\begin{proof}
+For a vector space $U$, adjunction to the origin gives
+\[
+ \Ext^1_{\rm Perv}(S_\pm U,\delta C_-)
+   =\Hom_{D^b_c(B)}(S_\pm U,\delta C_-[1])
+   =\Hom(U,C_-).
+\]
+Thus we seek an ordinary restriction map. The point to check is
+which ambiguities have disappeared in passing to perverse
+degree zero.
+
+Take the triangle $W\to B'\xrightarrow{\rho} A[1]\to W[1]$.
+Choose a decomposition of $B'$ as in \eqref{eq:components} and a
+splitting of the complex of vector spaces defining $A$. Include
+$S_\pm U_\pm$ from degree zero of $B'$ and project $A$ to
+$\delta V$ in degree zero. The resulting component of $\rho$
+is the restriction to $\Th$ of a lift
+\[
+                  U_\pm\longrightarrow H^2(Z_{\pm,0})^\G
+\]
+of the nearby classes. Indeed taking stalk cohomology in degree
+$-1$ of $B'\to A[1]$ gives exactly the restriction in degree
+two, by proper base change and \eqref{eq:ordinarylayers}.
+The inclusion of the constant summand gives a section of
+specialization because it is the identity on the punctured line.
+
+For clarity, the passage to the extension in
+\eqref{eq:lower} can be made by pulling the triangle back to
+this single summand and then pushing out by
+$A\to\delta V\to\delta C_-$. The first operation gives an
+extension in perverse degree zero by $\delta V$, since the
+source is perverse and $\pH^1A=0$. Its map to $W_0$ takes
+$\delta V$ onto the cokernel of $\pH^{-1}B'\to\pH^0 A$.
+That cokernel is precisely $\delta C_-$. Hence the pushout
+is the pullback of \eqref{eq:lower} to the given summand.
+Changing the lift adds a multiple of the divisor class of
+$\Th$, whose restriction $\nu_\pm$ lies in $D$. This proves the
+formula and its independence of the splitting. The factor from
+$\rho$ is nonzero by \eqref{eq:circles}.
+
+The upper maps are dual by Proposition~\ref{prop:layers}, proper
+duality and exactness of taking invariants. In particular the
+duality here pairs each line with itself. No symmetry assumption
+between the two lines is needed.
+\end{proof}
+
+\subsection{Taking compact supports}
+
+Use $B_-$ for definiteness. The three simple cases are
+\[
+ \begin{array}{c|ccc}
+       &S_+U&S_-U&\delta U\\ \hline
+ H_c^\bullet(B_-,i_-^*(-)) & U[1]&U[-1]&U[0].
+ \end{array}
+\]
+In the table $U[1]$ means $U$ in degree $-1$. The sign systems
+give zero. For the other line their stalk is zero, and on their
+own line compact supports on $\C^\times$ vanish by monodromy.
+
+In \eqref{eq:lower} the connecting map from degree $-1$ to
+degree zero is $c_+$, by restriction to the point. It is onto.
+Consequently $W_0$ contributes $\ker c_+$, $H^3(N)$ and $U_-$
+in degrees $-1,0,1$. In \eqref{eq:upper} the connecting map
+from degree zero of $\delta C_+$ into degree one of $W_0$ is
+the transpose of $c_-$ under the duality pairings. Indeed
+projection to $S_-U_-$ induces an isomorphism in compact degree
+one, and the Gysin map of the point sends $1$ to the generator
+of $H_c^2(B_-,\Q)$. This map is injective. We have proved
+\begin{equation}\label{eq:middle}
+ \dim H_c^e(B_-,i_-^*Q_0)=
+ \begin{cases}
+  1 & e=-1,1,\\
+  4 & e=0,\\
+  0 & \text{otherwise}.
+ \end{cases}
+\end{equation}
+The degree $-1$ line is generated by the image of $h$ in
+$U_+$. The degree $1$ line is dual to the corresponding kernel
+on the other branch. In particular the middle four dimensions
+come through unchanged from $N$.
+
+Finally take the spectral sequence of the truncations in
+\eqref{eq:filtration},
+\begin{equation}\label{eq:pervss}
+ E_2^{e,j}=H_c^e(B_-,i_-^*Q_j)
+            \ \Longrightarrow\ \cH^{e+j}_- .
+\end{equation}
+By \eqref{eq:outer} and \eqref{eq:middle} only even rows occur,
+so $d_2$ vanishes. For $r\ge3$ the change in $e$ is $r$,
+impossible in the range $-1\le e\le1$. Thus these dimensions
+are precisely the graded dimensions in Theorem~\ref{thm:main}.
+Interchanging $+$ and $-$ in the computation gives the same
+table on the other line.
+
+\subsection{The other characters}
+
+Fix a nontrivial character $\chi$ of $\G$. All generic terms in
+\eqref{eq:components} disappear, as does $H^\bullet(N)$.
+By \eqref{eq:representations} the only outer layer is now a copy
+of $\delta$ in degree zero on each side of the filtration.
+The middle consists of two copies of $\delta$ in each of
+degrees $-1$ and $1$. In degree $-1$ the map
+$\Q^2\to\Q$ is nonzero on both entries. Indeed the entire
+$\chi$-part in degree two of the central fibre is punctual,
+and restriction to $\Th$ is an isomorphism by
+\eqref{eq:central}. The other map is its dual. There remains
+one punctual copy in each of degrees $-1$ and $1$ and nothing
+else. These copies have base degree zero on either line, giving
+$q^{-1}+q$.

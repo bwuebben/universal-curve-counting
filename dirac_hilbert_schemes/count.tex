@@ -1,0 +1,120 @@
+\section{Counting low eigenvalues on balls}\label{sec:count}
+
+A strong limit on individual spinors need not give a trace limit.
+We need an estimate on how many orthogonal spinors can have low
+energy in a ball whose radius increases at the wavelength of
+interest.
+
+\begin{proposition}\label{prop:count}
+Let $N=4(m-1)$. For every $s>0$, every closed metric ball of
+radius $s$ in $X_m$, and every linear space $V\subset\Dom D_m$
+of sections supported in the ball,
+\begin{equation}\label{eq:count}
+ \|sD_m v\|\le\lambda\|v\|\quad(v\in V)
+             \quad\Longrightarrow\quad
+ \dim V\le C(1+\lambda)^N \qquad(\lambda\ge0).
+\end{equation}
+The constant is independent of the centre of the ball.
+\end{proposition}
+
+For a bounded open set $B$ we use the nonnegative self-adjoint
+operator associated to the form $s^2\|D_m v\|^2$ on the closure
+of $C_c^\infty(B)$ in graph norm. Extension by zero takes this
+domain into $\Dom D_m$, and the form has discrete spectrum by
+the elliptic estimate and Rellich on a compact neighbourhood of
+$\bar B$. A graph-domain section with support compactly contained
+in $B$ lies in the form domain, by multiplying core approximants
+by a cutoff in $B$. We will call the operator the Dirichlet square.
+Only the quadratic form is used at the boundary.
+
+\begin{proof}
+First fix $\lambda$ and prove uniform boundedness of $\dim V$ by
+induction on $m$. The assertion for a point is immediate.
+Suppose that there are balls with centres $p_j$, radii $s_j$
+and dimensions tending to infinity. Pass to subsequences freely.
+
+If $s_j\to\infty$ and $r(p_j)/s_j$ stays bounded, the supports
+lie in $r\le A s_j$ by the Lipschitz bound. Choose a countable
+dense sequence $f_i$ in $\LL_m$. Passing to dimensions greater
+than $j$, choose a unit vector $v_j$ orthogonal to the first $j$
+vectors $J_{s_j}f_i$. By Theorem~\ref{thm:compact},
+$v_j-J_{s_j}v\to0$ along a subsequence. By \eqref{eq:isom},
+$v$ is a unit vector orthogonal to every $f_i$, a contradiction.
+
+If the centres stay in a compact set and the radii stay bounded
+above and away from zero, use a single larger relatively compact
+open set and its Dirichlet square. For $s_j\to0$ with bounded
+centres, pass to a limit centre and use a smooth coordinate frame
+there. Translate by the coordinates of $p_j$ and dilate by $s_j$.
+The supports lie in a fixed Euclidean ball, the normalized $L^2$
+norms are uniformly equivalent to the Euclidean ones and the
+operators $s_jD_m$ converge smoothly there to a constant elliptic
+operator. The flat first derivative estimate, absorbing the small
+error, bounds the $H^1$ norms of all the unit vectors. Rellich
+gives a uniform bound on the size of an orthonormal family, since
+distinct members are separated in Euclidean $L^2$ by a fixed
+positive amount.
+
+In the remaining case $r(p_j)/L_j\to\infty$, where
+$L_j=\max(1,s_j)$. Label the joint spectra of $p_j$ and pass to
+a subsequence on which each pair distance divided by $L_j$ is
+bounded or tends to infinity. Bounded distance in these units is
+an equivalence relation. By centring and \eqref{eq:r} there are
+at least two classes. Apply Proposition~\ref{prop:charts} to
+these groups. At a lift of $p_j$ in the ordered product we have
+\[
+            b=O(L_j),\qquad d=d_j,\qquad d_j/L_j\to\infty .
+\]
+The product ball of radius $2s_j$ about the lift lies inside
+the chart with $d\ge d_j/2$, by the Lipschitz bounds on $b,d$.
+Its distinct translates under $\Gamma_\al$ are disjoint because
+a nonidentity permutation moves the lifted centre at least $d_j$.
+The image contains the original closed ball of radius $s_j$ in
+its interior. Indeed, lift a minimizing path starting from $p_j$.
+The lifted length is at most $(1+o(1))s_j$, and compactness of
+the closed product ball permits continuation up to the endpoint.
+Thus lifting and extending by zero gives a space of the same
+dimension, supported in the product of the closed factor balls
+of radius $2s_j$. By \eqref{eq:transfer} it satisfies
+\[
+       \|s_jD^{\rm prod}v\|\le C(\lambda+s_jd_j^{-2})\|v\|
+                             \le C_\lambda\|v\| .
+\]
+
+Take open balls of radius $3s_j$ in the factors, including the
+flat centre factor. In the tensor product of their Dirichlet
+eigenbases at scale $s_j$, give each basis vector the sum of
+the corresponding eigenvalues. The resulting diagonal operator
+has form $s_j^2\|D^{\rm prod}v\|^2$ on compactly supported
+smooth sections of the open box. Indeed, Parseval in the other
+variables gives the integral of each factor form, and the graded
+sum of operators has square equal to the sum of their squares.
+By completeness of the diagonal form the identity extends to
+the graph closure, which contains the lifted space. Every sum
+at most $C_\lambda^2$ uses only eigenvalues at most $C_\lambda^2$
+in each factor. The number of choices in each internal ball is
+bounded by induction with radius $3s_j$ and bound $3C_\lambda$.
+For the flat ball use translation and dilation. The product of
+these bounds limits the dimension by the variational principle.
+This last contradiction proves the fixed-$\lambda$ assertion.
+
+For $\lambda\ge1$ put $h=s/\lambda$. Take a maximal
+$h$-separated family in the original ball. There are at most
+$C\lambda^N$ members, with bounded overlap of the $2h$ balls,
+by Bishop--Gromov comparison since the metric is Ricci flat.
+Indeed each disjoint ball of radius $h/2$ has at least
+$(h/(4s))^N$ times the volume of the original ball by comparison
+at its own centre. Their union lies in the doubled ball.
+The same argument at scale $h$ bounds overlap.
+Normalize Lipschitz bumps equal to one up to $h$ and zero at
+$2h$ to obtain $\sum\eta_i^2=1$ near the original ball with
+$\sum|d\eta_i|^2\le C/h^2$ there. Then
+\[
+         \sum_i\|hD_m(\eta_i v)\|^2\le (1+C)\|v\|^2 .
+\]
+Project each $\eta_i v$ on the modes of the Dirichlet square
+at scale $h$ on its $3h$ ball with eigenvalue at most $2+C$.
+These projections together are injective on $V$ by the last
+inequality. Each has bounded rank by the fixed-$\lambda$ case.
+This proves \eqref{eq:count}.
+\end{proof}

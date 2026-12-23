@@ -1,0 +1,103 @@
+\section{Opposite weights}\label{sec:opposite}
+
+For a partition $\lambda$ let $\ct(\lambda)$ be the sum of $j-i$ over
+its boxes $(i,j)$, numbered from one. At opposite weights the
+Bryan--Pandharipande formula \cite[Corollary~7.2]{bp} reads
+\begin{equation}\label{eq:hook}
+ Z_{g,a,-1}=\sum_\lambda
+       \big((-1)^aQ\big)^{|\lambda|}y^{a\ct(\lambda)}
+       \prod_{\square\in\lambda}X_{h(\square)}^{\,g-1}.
+\end{equation}
+Either convention for the sign of the content gives this sum by
+transposition. In particular $[Q]Z_{g,a,-1}=(-1)^aX^{g-1}$.
+
+\begin{proposition}\label{prop:all}
+For every $g\ge0$ and $a\in\Z$, $Z_{g,a,-1}$ belongs to
+$\mathcal L$. Choosing an integer $a_g$ independently in every
+genus gives a system of generators in the sense of
+Theorem~\ref{thm:change} by taking the unique lifts.
+\end{proposition}
+
+\begin{proof}
+First take $g\ge1$. Transposition reverses the content and preserves
+the hooks, so each coefficient in \eqref{eq:hook} belongs to
+$\Z[y^{\pm1}]^{y\leftrightarrow y^{-1}}=\Z[X]$. The equality follows
+by the recurrence for $y^j+y^{-j}$ in $y+y^{-1}$. If a residual
+series begins $1+Q^m\sum_{j\ge0}c_jX^j+\cdots$, divide out
+$\prod_j\mathcal A_{j+1}(Q^m)^{c_j}$. The coefficients still belong
+to $\Z[X]$ and the next term has higher order. This proves the claim
+without using a rational-curve factor.
+
+For $g=0$ each box contributes a pole. We need just one pole in $X$
+at the first remaining order, however many boxes were used to obtain
+it. Write $\PL$ for the inverse of
+\[
+ \PE(f)=\exp\left(\sum_{k\ge1}\frac{f(y^k,Q^k)}{k}\right)
+\]
+on series of positive $Q$-order. We claim that
+\begin{equation}\label{eq:mellit}
+ X[Q^m]\PL Z_{0,a,-1}\in\Z[X]\quad(m\ge1).
+\end{equation}
+
+Here are the conventions for the input from Mellit
+\cite[(1)--(3), (15), Corollary~6.3 and Theorem~7.1]{mel}.
+We may take $a\ge0$ by transposition. In genus zero with one
+puncture, apply his operator $\nabla^{a+1}$ at that puncture and
+evaluate the modified Macdonald function on the alphabet consisting
+of the single letter $1$, where its value is $1$. Keep $Q$ as the
+size variable. Admissibility says that multiplying the plethystic
+logarithm by $-(r-1)(z-1)$ clears its denominators in the two Macdonald
+parameters $r,z$. At $r=y,\ z=y^{-1}$ a box of arm $i$ and leg $j$
+contributes to the norm $N_\lambda(1)$ the factor
+\[
+ (y^i-y^{-j-1})(y^{i+1}-y^{-j})=-y^{i-j}X_{i+j+1}.
+\]
+The eigenvalue of $\nabla$ is $(-1)^{|\lambda|}y^{\ct(\lambda)}$,
+since the sum of the arms minus the legs is the content. Dividing
+its $(a+1)$st power by the norm gives exactly \eqref{eq:hook}.
+These specializations commute with the power operations, and no
+hook denominator vanishes identically. This proves the Laurent
+polynomial assertion over $\Q$.
+
+For the integral assertion expand at $y=0$. Each inverse hook is
+$-y^j/(1-y^j)^2$, with integral expansion. For a series in
+$1+Q\Z((y))[[Q]]$ its plethystic logarithm belongs to
+$Q\Z((y))[[Q]]$. To see this, successively remove the coefficient
+$\sum_i d_i y^i$ at order $m$ by dividing by
+$\prod_i(1-y^iQ^m)^{-d_i}$. At this order the $i$ are bounded
+below, so the product is defined coefficientwise in the Laurent
+series topology. Its logarithm in the plethystic sense is precisely
+$\sum_i d_i y^iQ^m$. Thus all coefficients of the Laurent polynomial
+above are integers. Inversion of $y$ preserves it, proving
+\eqref{eq:mellit}.
+
+The assertion \eqref{eq:mellit} persists on division by every shifted
+balanced factor. For $\mathcal A_0$ use the case $a=0$ just proved,
+and for $\mathcal A_h$, $h\ge1$, use the same Euler product argument
+with finite Laurent polynomials. At the first remaining order the
+plethystic logarithm and the series have the same coefficient. Hence
+it belongs to $X^{-1}\Z[X]$, exactly what is needed for the earlier
+division, now allowing $\mathcal A_0$. This proves membership in all
+genera. The first coefficients of the lifts are
+$(-1)^{a_g}a_{g,1}$, so Theorem~\ref{thm:change} applies.
+\end{proof}
+
+\subsection{What moves on the double}
+Write $b=g-1$ and $X_0=0$. For $g\ge1$ let $n_{2,h}$ be the
+order-two row of $Z_{g,a,-1}$ in balanced coordinates. Then
+\begin{equation}\label{eq:double}
+ \sum_h n_{2,h}X^{h-1}=
+ \begin{cases}
+ -X_a(XX_2)^b & a\ \text{even},\\
+ (4-X_a)(XX_2)^b-X^{2b} & a\ \text{odd}.
+ \end{cases}
+\end{equation}
+Indeed the two diagrams have contents $1,-1$ and hooks $1,2$.
+Their sum is $(2-X_a)(XX_2)^b$. For even $a$ subtract
+$2(XX_2)^b$. For odd $a$ the first factor is
+$\mathcal A_g^{-1}$, whose second coefficient is
+$X^{2b}-2(XX_2)^b$. This accounts for the final term.
+For instance changing the degrees in genus two from $(1,1)$ to
+$(2,0)$ reverses the first coefficient. The next row is
+$15X^2-8X^3+X^4$. A change by two preserves the first coefficient
+and gives \eqref{eq:opening}.

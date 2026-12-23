@@ -1,0 +1,169 @@
+\section{A compact torus and the rank of a thimble}\label{sec:torus}
+
+Let $F$ be a smooth projective toric Fano variety of dimension $N$,
+with primitive rays $v_\rho$, invariant divisors $D_\rho$ and
+anticanonical class $D$. Its mirror at the monotone parameter is
+\[
+ W=\sum_\rho x^{v_\rho},\qquad
+ \Omega=\bigwedge_{j=1}^N d\log x_j
+\]
+in oriented lattice coordinates. Write $T$ for the product of the
+oriented unit circles. The normalization is
+$\int_T\Omega=(2\pi i)^N$.
+
+\subsection*{Conventions and comparison theorems}
+We recall the pieces of the integral toric mirror theorem used here.
+All occur on the small divisor locus. One may first take the potential
+$tW$ with $t>0$ small, hence logarithmic divisor parameter
+$\tau=(\log t)D$. In formulas with $t=1$ we use the rescaled coordinate
+$z=z_{\rm small}/t$. Indeed the grading operator $\mu$ acts on
+$H^{2k}$ by $k-N/2$, and
+\[
+ D\star_\tau=t\,t^{-\mu}(D\star_0)t^\mu .
+\]
+This follows by taking the degree of each curve term. The same
+rescaling of flat sections is
+$\s_{\tau}(E)(tz)=t^{-\mu}\s_0(E)(z)$.
+For example, in the divisor direction the flatness equation is
+$t\partial_t\s=-(D\star_\tau)\s/z$ at fixed $z$.
+Adding the equation $z\partial_z\s=(D\star_\tau)\s/z-\mu\s$
+gives the assertion. Thus the rescaling preserves integral labels and
+the lift of the phase. It suffices to use mirror and convergence
+theorems near large radius.
+
+Write $(\, ,\,)$ for Poincar\'e pairing. In the descendant calibration
+$S(\tau,z)=1+O(z^{-1})$ at infinity, the flat section is
+\begin{equation}\label{eq:framing}
+ \s_\tau(E)=(2\pi)^{-N/2} S(\tau,z)z^{-\mu}z^{D\cup}
+    \Gam_F\Ch(E),\qquad
+ \Ch(E)=\sum_k(2\pi i)^k\ch_k(E).
+\end{equation}
+Here $\Gam_F=\prod_\rho\Gamma(1+D_\rho)$ by the toric Euler sequence.
+Continuation starts with real logarithms at $z>0$. The pairing formula
+is
+\begin{equation}\label{eq:euler}
+ \chi(E,F')=(\s_\tau(E)(e^{-\pi i}z),\s_\tau(F')(z)).
+\end{equation}
+See \cite[Definition~2.9 and Proposition~2.10]{Iri} and
+\cite[(3.4.4)--(3.4.5), Lemma~3.4.6]{GGI}. We omit the subscript
+$\tau$ in rescaled coordinates.
+
+Suppose $W$ is Morse. The small quantum algebra identifies with the
+Jacobian algebra, with $D_\rho$ going to $x^{v_\rho}$ and $D$ to $W$.
+Indeed the logarithmic ray derivatives give these monomials and the
+Fano mirror map has no correction. In the toric $I$-function a
+nonconstant term of anticanonical degree one must have a negative
+divisor intersection, since a single ray cannot sum to zero.
+It therefore starts at order at most $z^{-2}$ at infinity.
+See \cite[\S4.1, Proposition~4.8]{Iri},
+\cite[Proposition~6.16]{Global} and \cite[Remark~7.6]{GH}.
+Here and below we use the smooth toric mirror theorem of
+Givental \cite[Theorem~0.1]{Giv} in the statements of \cite{Iri} formulated
+under the mirror theorem hypothesis.
+
+Let $e_s$ be the idempotent supported at $s$ and $\Psi_s$ either
+normalization with $(\Psi_s,\Psi_s)=1$. A phase is admissible when
+no difference of distinct critical values is parallel to $e^{i\varphi}$.
+The columns $Y_s^\varphi$ are uniquely characterized by
+\begin{equation}\label{eq:col}
+ e^{u_s/z}Y_s^\varphi(z)=\Psi_s+O(z),\qquad
+ |\arg z-\varphi|<\pi/2+\epsilon,\qquad u_s=W(s),
+\end{equation}
+on closed subsectors, for some $\epsilon>0$. This includes equal
+values \cite[Proposition~2.5.1]{GGI}. They are the sections of
+an integral basis $b_s^\varphi$ by \cite[Theorem~6.4]{GI}.
+Its Euler matrix is upper unitriangular in decreasing order of
+$\operatorname{Im}(e^{-i\varphi}u_s)$, with identity diagonal blocks
+\cite[Proposition~2.6.4 and Remark~2.6.5]{GGI}.
+
+We use two consequences of the cycle comparison in
+\cite[Theorems~4.11 and 4.14]{Iri}. With the thimble $\Gamma_s$
+over $u_s+e^{i\varphi}\R_{\ge0}$ oriented for $b_s^\varphi$, they read
+\begin{align}
+ (2\pi z)^{N/2}(1,\s(b_s^\varphi))&=\int_{\Gamma_s}e^{-W/z}\Omega ,
+       \label{eq:thimble}\\
+ (2\pi z)^{N/2}(1,\s(\pt))&=\int_T e^{-W/z}\Omega ,
+       \qquad \pt=[\OO_{\rm point}]. \label{eq:compact}
+\end{align}
+The first formula holds in the convergence sector, with the thimble
+transported when the direction changes. To recall why it uses the
+\emph{individual} column, the comparison with Brieskorn insertions
+has leading functional evaluation at $s$ by the Morse integral.
+The paths can rotate slightly on both sides of $\varphi$.
+The resulting sector has opening greater than $\pi$, so uniqueness
+in \eqref{eq:col} applies. See \cite[Proposition~6.18]{Global},
+replacing $z$ there by $-z$ for our exponential, and
+\cite[(35), Remark~7.6]{GH} for the normalization. Thimbles at
+coincident values start in disjoint Morse charts.
+
+Equation~\eqref{eq:compact} identifies the compact cycle itself with
+$\pt$. Indeed this equality of unit components holds also for nearby
+divisor parameters. Differentiating by the connection gives the
+pairing with successive covariant derivatives of the unit. These span
+for generic $z$. To see this, apply $z\nabla$ in divisor directions
+and take $z=0$ on the test sections. The resulting quantum monomials
+span because the ray monomials generate the Jacobian algebra. More explicitly, if the difference of two flat sections pairs
+to zero against $v(-z)$ throughout that neighbourhood, it pairs to
+zero against $(z\nabla_a v)(-z)$ as well, by flatness of the
+pairing. Start with $v=1$. This proves equality of flat sections and hence of
+classes. The positive real torus similarly represents $\OO_F$.
+
+\begin{theorem}\label{thm:rank}
+Assume that the fan of $F$ is centrally symmetric and that all the
+critical points of $W$ are nondegenerate and belong to $T$.
+For every admissible lifted phase,
+\[
+ |\rk b_s^\varphi|=1,\qquad
+ \pt=\sum_s n_s b_s^\varphi,\qquad |n_s|=1 .
+\]
+\end{theorem}
+\begin{proof}
+On $T$ opposite rays contribute conjugate terms, so $W$ is real.
+Take the two vertical directions. In the intersection pairing between
+the two opposite relative homology groups, upward and downward
+thimbles are dual up to sign. Their images in the plane can meet
+only at a common starting value. At that value each thimble contains
+just its own tip, and the two thimbles with the same tip are transverse.
+
+Now replace a downward thimble by $T$. Every upward thimble meets $T$
+at its tip and nowhere else. To check transversality, use complexified
+angular coordinates. The Hessian in the real directions is real and
+nonsingular, since its complexification is the holomorphic Hessian.
+In real Morse coordinates extended holomorphically the quadratic
+terms are $\pm w_j^2$. The upward tangent lines can be taken to be
+$e^{\pm i\pi/4}\R$ with the corresponding signs. They are transverse
+to $\R$ in every coordinate. The local intersection number thus has
+absolute value one. The same proof applies downwards. Expanding the
+compact cycle in either thimble basis proves the assertion on $n_s$.
+
+Finally, with compatible choices of signs,
+\[
+ \chi(b_s^{\varphi-\pi},b_r^\varphi)=\delta_{sr}
+\]
+by \eqref{eq:euler} and \cite[Proposition~2.5.1(2)]{GGI}. Pair the
+expansion of $\pt$ with the opposite basis and use
+$\chi(v,\pt)=\rk v$. This gives the rank assertion. Every admissible
+phase can move to a vertical direction in its chamber. On a different
+lift the same intersection proof applies, since the compact cycle
+is unchanged by a full turn. Equivalently the full turn in
+\eqref{eq:framing} gives an overall sign and a line bundle twist.
+\end{proof}
+
+\begin{corollary}
+The rank assertion holds for every centrally symmetric del Pezzo
+variety of even dimension, and for products of these varieties and
+projective lines.
+\end{corollary}
+\begin{proof}
+Recall the calculation of \cite[\S12.1]{Fan}. In dimension $m-1$
+with $m\ge3$ odd the potential is $\sum_{a=1}^m(x_a+x_a^{-1})$
+subject to $\prod x_a=1$. At a critical point the quantities
+$x_a-x_a^{-1}$ agree. If $k$ coordinates equal $r$ and the others
+$-1/r$, then $r^{2k-m}=(-1)^{m-k}$. The exponent is odd, so $|r|=1$
+and $r\ne\pm i$. The logarithmic Hessian is the restriction of
+a diagonal form with entries $\pm(r+r^{-1})$ to $\sum y_a=0$.
+The normal vector for this form has entries the reciprocals of
+the diagonal entries, whose sum is nonzero. Hence the restriction
+is nonsingular. The two points for $x+x^{-1}$ are also Morse on
+the circle, and both properties are preserved by products.
+\end{proof}

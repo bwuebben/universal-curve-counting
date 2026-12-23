@@ -1,0 +1,379 @@
+\section{Product estimates for the quotient}\label{sec:charts}
+
+We prove Proposition~\ref{prop:charts}. The quasi-ALE geometry of
+the metric is treated in \cite[Definition~2.1]{Joy} and
+\cite[Theorem~B]{Car}. Here we need estimates in one system of
+coordinates for both the metric and the tautological connection.
+Two groups may be separated by $R$ while a third is a distance
+$R^2$ away. Constants throughout the proof are uniform in this
+situation. There is no need to compare coordinate changes between
+different partitions.
+
+Use real Euclidean inner products on the data and on the Lie algebra.
+Write $B(v)$ for the pair of matrix components of the data.
+Use the three real moment maps $\mu$ normalized so that, after
+identifying the Lie algebra and its dual,
+\[
+                     (d\mu_a)_v^*\xi=J_a\rho_v\xi,\qquad 1\le a\le3 .
+\]
+This amounts to fixed factors and signs in \eqref{eq:adhm}.
+Write $\lambda$ for the corresponding central value, including
+its block restrictions, and $Q$ for the symmetric bilinear
+polarization of the quadratic maps, so $\mu(v)=Q(v,v)$.
+
+\subsection{Uniform inverse estimates}
+On the level set, and when the real equation in \eqref{eq:adhm}
+has error at most $\zeta/2$ in operator norm, one has
+\begin{equation}\label{eq:orbit}
+                         |\rho_v\xi|\ge c|\xi|.
+\end{equation}
+Indeed take $|\xi|=1$, diagonal with entries $i\lambda_j$.
+Some $|\lambda_j|\ge m^{-1/2}$. Among the ordered absolute
+values, including zero, there is a gap of at least $m^{-3/2}$.
+Take the indices $S$ above this gap. The trace of the real
+equation over $S$ gives
+\[
+ \frac{\zeta}2 |S|\le
+  \sum_b\sum_{i\in S,\ j\notin S}|(B_b)_{ij}|^2+
+                               \sum_{i\in S}|I_i|^2 .
+\]
+The omitted incoming and $J$ terms had negative signs.
+Every term on the right is controlled by the squared action
+of $\xi$ by the gap. The argument works on each block.
+
+With $\rho=\rho_v$, let $G=(\rho^*\rho)^{-1}$, $T=\rho G$ and
+$P=\rho G\rho^*$. Then $G,T,T^*,P$ are bounded even when
+$\rho$ is large. Their derivatives of orders one and two are
+bounded as well. For a variation $\dot\rho$ use
+\[
+ \dot G=-G\dot\rho^*T-T^*\dot\rho G,\quad
+ \dot T=(1-P)\dot\rho G-T\dot\rho^*T,\quad
+ \dot P=(1-P)\dot\rho T^*+T\dot\rho^*(1-P).
+\]
+Here $\dot\rho$ is linear in the variation of the data. On the
+level set the projections to the vertical and the three normal
+spaces are $J_a P J_a^{-1}$ for $0\le a\le3$. Their derivative
+bounds control the second fundamental form of the level set and
+the vertical component of derivatives of horizontal fields.
+The Gauss equation on the level set and the horizontal curvature
+formula for a Riemannian submersion then bound the curvature on
+the quotient. Equivalently the sectional curvature of a horizontal
+plane changes on passage to the quotient by three times the
+squared norm of the vertical part of the derivative of one unit
+field along the other. The curvature of $V_m$ is bounded by the
+formula in Proposition~\ref{prop:degree} and the bound on $G$.
+This proves the curvature assertion. We will also use that the
+horizontal lift of a parallel unit vector along a unit speed
+curve has bounded Euclidean derivative. Its horizontal derivative
+is zero and the other components are controlled by the projections.
+
+\subsection{Solving the equations}
+Let $v$ represent $(z,y)$ in \eqref{eq:region}. Use the
+block-diagonal matrices with scalar parts $z_i$ and internal
+data $y_i$, concatenating the vectors $I$ and setting $J=0$.
+The block level set $M$ consists of the solutions of the block
+moment map equations in the space of block data, allowing both
+$I$ and $J$ and requiring the two total traces to vanish.
+Denote the block Lie algebra by $\mathfrak b$ and its orthogonal
+complement in $\mathfrak u(m)$ by $\mathfrak o$. Let $W$ be the
+space of pairs of off-diagonal blocks, with no framing components.
+It has real dimension $4\dim\mathfrak o$.
+
+Seek full level data $p=v+u+w$ with
+\begin{equation}
+ u\in N_vM,\qquad w\in W,\qquad
+ \langle w,[\xi,B(v+u)]\rangle=0\quad(\xi\in\mathfrak o).
+ \label{eq:slice}
+\end{equation}
+The normal space is spanned by $J_a\rho_v\mathfrak b$,
+$1\le a\le3$. Its matrix entries have trace zero within each
+block. We must initially permit the $J$ component of $u$.
+At $J=0$ the linearized commutator alone misses the trace in
+the complex equation of each block.
+
+Write $\ell_{v'}$ for the three off-diagonal moment derivatives
+in $w$ at block data $v'$ together with the last equation in
+\eqref{eq:slice}. Its adjoint, up to ordering the equations, is
+\[
+       (\xi_a)_{a=0}^3\longmapsto
+                   \sum_{a=0}^3 J_a[\xi_a,B(v')] .
+\]
+At the pure block scalar pair $Z$ of centres, the four images
+are orthogonal. Indeed the pair with zero framings has moment
+map zero, and for $a\ne b$ the cross pairings are, up to sign,
+a component of the moment map paired with $[\xi_a,\xi_b]$,
+by equivariance. Also
+$|[\xi,Z]|^2=\sum_{i\ne j}|z_i-z_j|^2|\xi_{ij}|^2$.
+Writing $d=d(z)$, the perturbation in this adjoint at $v+u$
+has operator norm at most $C(\epsilon d+|u|)$. Thus
+\begin{equation}\label{eq:ell}
+                      \|\ell_{v+u}^{-1}\|\le C/d
+                    \qquad(|u|\le1)
+\end{equation}
+for small $\epsilon$ and large $d_0$. Only a lower bound on
+each separation enters this calculation.
+
+Let $T_v^{\rm b}$ be the right inverse to $d\mu_{\rm b}$ with
+image $N_vM$. It is the sum of the three maps $J_aT$ for the
+block action on the respective components, by orthogonality
+at the central level. In particular it is uniformly bounded.
+Write $\sigma(v')$ for the off-diagonal moment value of block
+data, augmented by zero in the slice component. It depends only
+on the framings. Use the same augmentation for $Q_{\rm off}$.
+The equations are exactly
+\begin{align}
+ w&=-\ell_{v+u}^{-1}\big(\sigma(v+u)+Q_{\rm off}(w,w)\big),
+                                      \label{eq:off}\\
+ u&=-T_v^{\rm b}\big(Q_{\rm b}(u,u)+Q_{\rm b}(w,w)\big).
+                                      \label{eq:block}
+\end{align}
+Mixed matrix terms with a single off-diagonal factor are
+off-diagonal. The portion linear in $w$ is already in $\ell$.
+
+The right sides map $|w|\le C_1/d$, $|u|\le C_2/d^2$ into the
+same box, first taking $C_1$ large, then $C_2$, then $d_0$.
+Here $\sigma$ and its derivatives are bounded for $|u|\le1$
+since $|I|^2=m\zeta$. The derivative in $(w,u)$ has norm
+$O(d^{-1})$ on the box in the ordinary product norm, by
+\eqref{eq:ell} and the derivative of the inverse. This gives a
+unique smooth solution there. Any solution with $|w|\le c d$,
+$|u|\le c$ for sufficiently small fixed $c$ satisfies
+$|w|\le C/d$ by absorbing the quadratic term in \eqref{eq:off},
+then $|u|\le C/d^2$ by \eqref{eq:block}. Taking the box constants
+large gives uniqueness in this larger range.
+
+On the full level $J=0$, so the resulting correction has zero
+$J$ component. All equations and uniqueness are preserved by
+block unitaries, permutations of equal blocks and the unitary
+plane action, which rotates the complex moment equation by its
+determinant. We have constructed $\Phi_\al(z,y)=[p]$, preserving
+the block traces in its representative.
+
+\subsection{Differentials and connections}
+For a unit horizontal variation $X$ on the block level,
+\begin{equation}\label{eq:vari}
+                |du(X)|+|dw(X)|\le C d^{-2}.
+\end{equation}
+In fact the explicit variation of $\sigma(v+u)$ at fixed $u$
+vanishes, since both framing components of $X$ vanish. In
+\eqref{eq:off} differentiating the inverse gives two inverse
+factors with a bounded derivative of $\ell$ between them.
+In \eqref{eq:block} the derivative of $T_v^{\rm b}$ multiplies
+a term $O(d^{-2})$. Extend its expression as a sum of $J_a T$
+to nearby data in order to differentiate the equations in the
+fixed ambient space. The derivative in the unknowns can be
+absorbed by the contraction estimate.
+
+The two derivatives in \eqref{eq:vari} have the same bound when
+differentiated once along a unit horizontal curve with $X$
+the horizontal lift of a parallel unit field. To give the details,
+the derivative of $X$ is bounded by the projection estimates,
+and its framing components remain zero since those of $X$ vanish
+along the entire curve. Thus the mixed explicit derivative of
+$\sigma$ is zero. Terms from differentiating the inverse twice
+have at least two inverse factors, and those from differentiating
+$T_v^{\rm b}$ twice multiply $O(d^{-2})$. Every other term,
+apart from the linear terms in the unknown second derivatives,
+contains a first derivative of a correction times bounded factors.
+Absorb the linear terms as before. This argument uses horizontal
+fields along curves and does not require an integrable horizontal
+distribution.
+
+Let $\Pi_p$ be the horizontal projection at the full solution,
+and $e_X=du(X)+dw(X)$. If $|\rho_p\xi|=1$, then
+$|\xi|\le C$ by \eqref{eq:orbit} and $|\xi_{\rm off}|\le C/d$.
+For the latter, take the off-diagonal part of the matrix action.
+The term $[\xi_{\rm off},B(v+u)]$ has norm at least
+$(1-C\epsilon-C/d)d|\xi_{\rm off}|$ and the error from $w$
+is $O(d^{-1})$. Since $X$ is block horizontal with zero framing
+components, $\rho_v^*X=0$ even for the full group, and
+\[
+ |\langle X,\rho_p\xi\rangle|
+ \le|\langle X,\rho_u\xi\rangle|+
+          |\langle X,[\xi_{\rm off},w]\rangle|\le C d^{-2}.
+\]
+The same applies to $J_a^{-1}X$. Thus $n_X=(1-\Pi_p)X$
+is $O(d^{-2})$. The horizontal representative of the differential
+is
+\[
+             L X=\Pi_p(X+e_X)=X-n_X+\Pi_p e_X.
+\]
+It differs from $X$ by $O(d^{-2})$, giving a local diffeomorphism
+by equality of dimensions.
+
+For the derivative of the metric observe that
+\[
+ n_X=\sum_{a=0}^3J_a T_p\,\rho_{u+w}^*(J_a^{-1}X)
+\]
+where $T_p$ uses the full action. Its derivative along the curves
+just used is $O(d^{-1})$ by the bounds on $T_p,u,w,X$ and their
+derivatives. In the metric difference
+$\langle LX,LY\rangle-\langle X,Y\rangle$ the term independent
+of $e$ is $-\langle n_X,n_Y\rangle$. Every other term contains
+$e_X$ or $e_Y$, with its derivative still $O(d^{-2})$.
+This proves the $C^1$ metric bound. For the complex structures use
+\[
+             J_a LX-L(J_aX)=\Pi_p(J_a e_X-e_{J_aX}).
+\]
+The right side and its derivative are $O(d^{-2})$.
+The left inverse $(L^*L)^{-1}L^*$ in horizontal frames has
+bounded derivative by the estimates just proved. This gives
+the corresponding $C^1$ bound for each pulled-back structure.
+
+In the frame of $\C^m=\bigoplus\C^{m_i}$ the tautological
+connection on a block horizontal variation is given, up to sign,
+by the $\xi$ for which $\rho_p\xi$ is the vertical part of
+$X+e_X$. Its norm is $O(d^{-2})$ by \eqref{eq:orbit} and the
+projection estimate. For the two cotangent types take the
+orthogonal projections to the corresponding types for the
+new metric and complex structure and take their unitary parts.
+These are smooth functions of the two structures near equality.
+Together with the formula for the difference of Levi-Civita
+connections this gives $O(d^{-2})$ errors for the connections
+on forms. Exterior powers and determinants give the asserted
+fibre isometries and the stated actions of permutations. Clifford
+multiplication changes by $O(d^{-2})$ under these identifications,
+which proves \eqref{eq:error}.
+
+\subsection{Injectivity at unequal separations}
+Let representatives $p_a=v_a+u_a+w_a$ for $a=1,2$ be carried
+to one another by $h\in\U(m)$, with $d_1\ge d_2$ the two
+minimum separations. Write $Z_a$ for their block scalar pairs.
+Since $hB(p_1)=B(p_2)h$,
+\[
+            |h Z_1-Z_2 h|\le C(\epsilon d_1+1/d_0).
+\]
+In each block row $i$ at most one centre of the first list
+is within strictly less than $d_1/2$ of $z_i^{(2)}$. Every
+other block $h_{ij}$ has norm at most $C(\epsilon+d_0^{-2})$.
+By unitarity there must be one such centre, say $\pi(i)$, and
+$|h_{i\pi(i)}|^2\ge m_i-1/(2k)$ in Hilbert--Schmidt norm.
+Summing down each block column and using integrality gives
+$\sum_{\pi(i)=j}m_i\le m_j$. Equality holds everywhere by
+the total dimension. Hence the assignment is surjective, thus
+bijective, and preserves the sizes.
+
+Permute the second list accordingly. The resulting unitary
+is within $C(\epsilon+d_0^{-2})$ of the block group, by polar
+decomposition on the diagonal blocks. Near that compact group
+we may write it as $\exp(\xi)\beta$ with $\xi\in\mathfrak o$
+small and $\beta$ block unitary, by the inverse function theorem
+and the complementary Lie algebras. Absorb $\beta$ in $v_1$.
+Put
+\[
+       B_a'=B(v_a+u_a),\qquad A=[\xi,B_1'],\qquad M_1=|A| .
+\]
+The important bound is
+\begin{equation}\label{eq:weighted}
+ M_1\ge(1-C\epsilon-C/d_0)
+    \left(\sum_{i\ne j}|z_i^{(1)}-z_j^{(1)}|^2
+                                    |\xi_{ij}|^2\right)^{1/2}.
+\end{equation}
+Expand conjugation, keeping $M_1$ in the remainder. The first
+commutator with $B_1'$ is $A$ and every subsequent one costs
+at most $2|\xi|$ times the preceding norm. Thus
+\[
+          B_2'+w_2=B_1'+w_1+A+E,\qquad
+          |E|\le C|\xi|(M_1+|w_1|)
+                   \le C(|\xi|+d_0^{-2})M_1 .
+\]
+For instance, for centres $0,R,R^2$ on a line, translated to
+mean zero, an entry between the first and last blocks can give
+a second commutator of size $|\xi|^2R^2$. A remainder estimate
+using $|\xi|^2d_1$ would fail here.
+
+The block part gives $|B_2'-B_1'|\le |E|$. Pair the off-diagonal
+part with $A$. By the slice equation $\langle w_1,A\rangle=0$,
+and the equation at $p_2$ gives
+\[
+      |\langle w_2,A\rangle|\le 2|w_2||\xi||E|.
+\]
+It follows that $M_1^2\le C(|\xi|+d_0^{-2})M_1^2$.
+Taking $\epsilon$ small and $d_0$ large forces $M_1=0$ and
+$\xi=0$ by \eqref{eq:weighted}.
+
+Now $h_0=v_2-v_1=u_1-u_2$ is $O(d_0^{-2})$.
+Taylor expansion of the block equation at $v_1$ gives
+$d\mu_{\rm b}(h_0)=-Q_{\rm b}(h_0,h_0)$ there. Its right inverse
+bounds the normal component of $h_0$ by $C|h_0|^2$.
+The tangential component comes from $-u_2$. Write
+$u_2=\sum_{a=1}^3 J_a\rho_{v_2}\xi_a$ with
+$\sum|\xi_a|\le C|u_2|$. Replacing $v_2$ by $v_1$ gives a normal
+vector with error at most $C|u_2||h_0|$. We obtain
+$|h_0|\le Cd_0^{-2}|h_0|$, hence $v_1=v_2$.
+This proves injectivity modulo $\Gamma_\al$.
+
+\subsection{Spectrum and coverage}
+For a simultaneous eigenvector of the pair $B(p)$ choose a
+block $i$ of largest vector norm. The equations in that block,
+for joint eigenvalue $\lambda'$, give
+\[
+       |\lambda'-z_i|\le r_i(y_i)+|u|+\sqrt k\,|w|
+                                      \le r_i(y_i)+C/d .
+\]
+To count multiplicities choose a complex unit linear functional
+$c$ on $\C^2$ with $|c(z_i-z_j)|\ge |z_i-z_j|/k$ for all
+pairs. For a uniformly distributed unit functional the squared
+modulus on any unit vector is uniform on $[0,1]$, by polar
+coordinates on the three-sphere. The union of the excluded
+sets therefore has measure less than one. The eigenvalues of
+\[
+                    cZ+\theta c(B(p)-Z),\qquad 0\le\theta\le1 ,
+\]
+stay in the disjoint discs of radius $b+C/d$ about $cz_i$ by
+the same largest-block argument. Their multiplicities in the
+discs are constant and equal to $m_i$ at zero. At one, simultaneous
+triangularization gives exactly the projections of the joint
+spectrum, proving the count.
+
+Conversely take a point with spectral groups as in the proposition.
+Use the triangular basis of \eqref{eq:r} with each group
+consecutive, and write the data as $v_0+w_0$ with $w_0\in W$.
+We have $|w_0|\le C$, and the block matrices differ from the
+scalar group means by at most $C(1+h)$. The means have distances
+at least $L-2h$. We first find a representative in the slice,
+then correct its block moment values.
+
+Minimize the norm squared of the off-diagonal matrix entries
+over changes of basis $\beta\exp(\xi)$ with $\beta$ block unitary,
+$\xi\in\mathfrak o$ and $|\xi|\le c_0$ for small fixed $c_0$.
+The function is independent of $\beta$. Set
+$M_0=|[\xi,B(v_0)]|\ge L|\xi|/2$ for $h/L$ small and $L$ large.
+The exponential estimate above bounds the off-diagonal norm
+below by $(1-C|\xi|)M_0-|w_0|$. At the boundary this exceeds
+$|w_0|$. The minimizing representative therefore has
+$M_0\le C$, $|\xi|\le C/L$ and is critical for all unitary
+variations by the local product coordinates. Call it
+$\wt v+\wt w$. Differentiating the squared norm gives the
+slice condition with $B(\wt v)$, since
+$\langle\wt w,[\eta,\wt w]\rangle=0$ by unitary invariance.
+The block part of the exponential expansion differs from
+$B(v_0)$ by at most $C|\xi|(M_0+|w_0|)\le C/L$, taking $\beta=1$.
+
+We have $|\wt w|\le C$. The inverse estimate \eqref{eq:ell}
+applies at $\wt v$ with $C/L$ by comparison with the pure means.
+The off-diagonal equation gives $|\wt w|\le C/L$, since
+$\sigma(\wt v)$ is bounded. Consequently
+$|\mu_{\rm b}(\wt v)-\lambda|\le C/L^2$.
+In a fixed neighbourhood in moment values of $\lambda$,
+$d\mu_{\rm b}$ has a uniformly bounded right inverse
+\[
+       S(v)=d\mu_{\rm b}^*
+                (d\mu_{\rm b}\,d\mu_{\rm b}^*)^{-1}.
+\]
+Indeed the diagonal Gram blocks have a uniform lower bound
+by \eqref{eq:orbit}, while their cross terms are bounded by
+$C|\mu_{\rm b}-\lambda|$ by equivariance and centrality.
+Starting at $\wt v$, follow
+$\dot v=-S(v)(\mu_{\rm b}(\wt v)-\lambda)$ for unit time.
+The moment values move on the segment to $\lambda$, and the
+speed is bounded by $C/L^2$, ensuring existence to the endpoint.
+
+Choose now a nearest point $v\in M$ to $\wt v$. Then
+$u=\wt v-v$ is normal with $|u|\le C/L^2$. Its block traces
+vanish. The centres at $v$ are within $C/L$ of the means and
+$b(y)\le C(1+h)$. Thus the data lie in \eqref{eq:region}
+for $L$ sufficiently large and $h/L$ sufficiently small.
+The pair $(u,\wt w)$ solves the chart equations in the range
+of uniqueness, so the original point belongs to the image.
+This finishes the proof of Proposition~\ref{prop:charts}.

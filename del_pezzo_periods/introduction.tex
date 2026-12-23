@@ -1,0 +1,278 @@
+\section{Introduction}
+
+The plane blown up at three noncollinear points admits two maps back to
+the plane. One contracts the three exceptional curves. The other contracts
+the strict transforms of the three lines joining the points. Write $H$
+and $H'$ for the two pullbacks of a line. The second map is given on the first plane by
+the conics through the three points. On the mirror
+there are two critical points of lowest value. Which of them belongs to
+$H$?
+
+To give this question a precise meaning, take the vanishing paths of
+the mirror potential to run vertically downwards. Each critical point then
+determines a Lefschetz thimble. Under Iritani's integral structure
+\cite{Iri}, the oscillatory integral of the thimble gives, up to
+normalization, the scalar component of a flat section of the quantum
+connection. The full section determines an integral $K$-class on
+the surface, up to the choice of orientation of the thimble. We
+want to know which of the two thimbles at the minimum corresponds
+to the line bundle with first Chern class $H$.
+
+Galkin and Iritani \cite[Theorem~6.4]{GI} obtain an integral
+asymptotic basis. Gamma conjecture~II relates such bases to
+exceptional collections \cite{GGI,FZ}. Here the pullbacks from
+the two planes form an orthogonal pair in a known collection.
+Their flat sections have the same exponential factor. How can
+we put them in order without deforming the potential?
+
+\subsection*{What the scalar periods forget}
+Put
+\[
+ X=\operatorname{Bl}_{p_1,p_2,p_3}\PP^2,\qquad
+ H'=2H-E_1-E_2-E_3,\qquad D=-K_X=H+H',
+\]
+where $E_i$ lies over $p_i$. The ray potential, with all coefficients
+one, is
+\begin{equation}\label{eq:W}
+ W=\sum_{i=1}^3(x_i+x_i^{-1}),\qquad x_1x_2x_3=1 .
+\end{equation}
+On the compact torus $T$ given by $|x_i|=1$ this is a real function. Its
+two minima have all three coordinates equal, respectively, to
+$\omega=\exp(2\pi i/3)$ and $\bar\omega$. They have the same value $-3$.
+Inversion interchanges them and preserves the volume form
+$\Omega=d\log x_1\wedge d\log x_2$. Consequently even the \emph{functions}
+obtained by integrating over the two vanishing disks agree, with
+compatible orientations. On $X$ the same symmetry is the quadratic
+transformation exchanging the two planes. Both possible assignments
+respect this symmetry.
+
+The sum $H+H'$ is fixed by the involution, whereas the difference
+\[
+                  R=H'-H=H-E_1-E_2-E_3
+\]
+changes sign. On the mirror we can read off this difference from
+any pair of opposite rays. We fix the convention that $x_i$ corresponds
+to $H-E_j-E_k$ and $x_i^{-1}$ to $E_i$, with $\{i,j,k\}=\{1,2,3\}$.
+Subtracting the two divisors gives $R$. Hence in the Jacobian algebra
+its value at a critical point $s$ is
+\[
+ R(s)=x_i(s)-x_i(s)^{-1}=
+ \begin{cases}
+ i\sqrt3 & s=(\omega,\omega,\omega),\\
+ -i\sqrt3 & s=(\bar\omega,\bar\omega,\bar\omega),\\
+ 0 & \text{at the other four points}.
+ \end{cases}
+\]
+Thus the same symmetry that makes the scalar periods equal gives a
+divisor whose values at the two minima are opposite. To decide which
+value belongs to $H$, we must still fix a sign.
+
+\subsection*{The two phase chambers}
+Take real divisor logarithms and use the exponential $e^{-W/z}$.
+Write $\s(E)$ for the Gamma-framed flat section of a class
+$E\in K_0(X)$. At phase $\varphi$ the \emph{Gamma label} of $s$
+is the integral class for which
+\[
+            e^{W(s)/z}\s(E)=\Psi_s+O(z)
+\]
+as $z$ tends to zero in a sector about $\arg z=\varphi$ of opening
+greater than $\pi$. Here $\Psi_s$ is the normalized idempotent
+supported at $s$. We choose its sign to give positive rank.
+Section~\ref{sec:torus} specifies the normalization. Put
+\[
+ A=\OO_X,\qquad B_i=\OO_X(H-E_i),\qquad C=\OO_X(H),\qquad C'=\OO_X(H').
+\]
+
+\begin{theorem}\label{thm:marking}
+The individual Gamma labels of \eqref{eq:W} on the two indicated lifts
+of the phase are as follows.
+\[
+\begin{array}{cccc}
+\toprule
+s & W(s) & -\pi<\varphi<0 & 0<\varphi<\pi\\
+\midrule
+(1,1,1)&6&A&A\\
+x_i=1,\ x_j=x_k=-1&-2&B_i&B_i^\vee\\
+(\bar\omega,\bar\omega,\bar\omega)&-3&C&(C')^\vee\\
+(\omega,\omega,\omega)&-3&C'&C^\vee\\
+\bottomrule
+\end{array}
+\]
+The blocks in the third column, read downwards, form a full exceptional
+collection. In the fourth column the order of the blocks is reversed.
+For any point $x$ of $X$,
+\begin{equation}\label{eq:point}
+ [\OO_x]=[A]-\sum_i[B_i]+[C]+[C'] .
+\end{equation}
+\end{theorem}
+
+Karpov and Nogin \cite[pp.~21--22]{KN} studied three-block
+collections on del Pezzo surfaces. The six line bundles in the
+lower chamber appear in Jerby \cite[Example~3.11(5)]{Jer}.
+His assignment by degeneration \cite[\S5.1.1(v)]{Jer} gives $H$
+at $(\omega,\omega)$ in the first two coordinates.\footnote{We
+use Example~3.11(5) for the collection. The display in
+\S5.1.1(v) of the cited version repeats one saddle and omits
+$-E_3$ from the conic class.}
+The lower chamber gives $H'$ there. The two constructions specify
+different data. A degeneration prescribes how to follow critical
+points in a family. Here the potential stays fixed and the choice
+is a sector for the quantum connection.
+
+\subsection*{How the sign is determined}
+We first identify the unordered blocks. The compact torus represents
+the class of a point and meets each vertical thimble transversely
+at its tip alone. Thus all the coefficients of a point in either
+thimble basis have absolute value one. The two bases are Euler dual
+up to signs, and pairing against a point computes rank. This proves
+an assertion in any dimension. For a smooth toric Fano variety with
+centrally symmetric fan, every Gamma label has absolute rank one
+if all the critical points are Morse and lie on the compact torus
+(Theorem~\ref{thm:rank}).
+
+For our surface \cite[Theorem~14.1]{Fan} supplies exceptional
+sheaves with the fan symmetries and orthogonality within each
+block. Rank one and Riemann--Roch reduce their identification to
+the intersection lattice. Among the three pencils only $B_i$ is
+fixed by the transposition of $j$ and $k$. This identifies the
+saddle with $x_i=1$. Among the two contractions the stabilizer of
+a minimum makes no such distinction.
+
+Consider the lower chamber. The class $R$ spans the $(-1)$-eigenspace
+of inversion on cohomology. Since $R(s)$ vanishes off the two
+minima, quantum multiplication by $D$ acts on this line by $-3$.
+The grading operator vanishes there. The two pullback divisors
+have the same square and $D\cdot R=0$, so the difference of the framed sections
+tends to $iR$ at infinity. Solving the equation on this line gives
+\[
+                     \s(C')-\s(C)=iR\,e^{3/z}.
+\]
+Pairing with the unit kills this difference. Pairing with $R$
+gives $-2i\,e^{3/z}$, since $R^2=-2$.
+
+To compare with the two minima, take $z=-it$, $t>0$. Their common
+leading coefficient in the unit pairing is $-1/\sqrt3$. Indeed the
+angular Hessian at either minimum has determinant three, and both
+minima occur with coefficient $+1$ in \eqref{eq:point}. The sign
+comes from the Gaussian integral with the point normalization
+(Lemma~\ref{lem:gaussian}). The Frobenius identity gives
+\[
+                  (R,\Psi_s)=R(s)(1,\Psi_s).
+\]
+The leading coefficients in the $R$-pairing are
+$-i$ at $\omega$ and $i$ at $\bar\omega$. Their difference in
+this order is $-2i$. Thus $C'$ belongs to $\omega$ and $C$ to
+$\bar\omega$. Euler duality gives the other chamber.
+
+\subsection*{From the six points to three periods}
+Interchanging $C$ and $C'$ leaves the point relation
+\eqref{eq:point} unchanged. It also leaves unchanged every scalar
+period in the lower chamber. We now use these periods as central
+charges on the local threefold $Y=\Tot K_X$. The point sheaves
+on $X$ will detect both a wall common to the two contractions and,
+through their subobjects, the distinction between them.
+
+Follow the six vanishing disks downwards
+in the $W$-plane. For $U$ on the path from $u_s=W(s)$ write
+\begin{equation}\label{eq:primitive}
+ \Pi_s(U)=\frac{1}{(2\pi i)^2}\int_{\Gamma_s[u_s,U]}\Omega ,
+\end{equation}
+where $\Gamma_s[u_s,U]$ is the part of the oriented thimble from its
+tip to the fibre over $U$. The boundary lies in that fibre. Continue
+through the lower half-plane. In particular the value at a regular
+real point will always mean the value from below.
+
+Write $E_s$ for the bundle assigned to $s$ in the lower phase.
+Since the labels form a basis, the rule $Z_U(E_s)=\Pi_s(U)$ defines
+a homomorphism on $K_0(X)$. Theorem~\ref{thm:series}
+identifies it, including its additive constants, with the large-radius
+Gamma series for the zero section in $Y$. The constants matter
+even for integral classes. The period of a point is one, so adding
+a point to a class leaves the derivative of its period unchanged.
+The disk integral fixes the primitive by its vanishing at the tip.
+We recover it by inverting the Laplace transform of each individual
+flat section. The sector of opening greater than $\pi$ allows the
+ends of the inversion contour to be turned into a region of
+exponential decay before the series is integrated term by term.
+
+Let $\nu$ be Haar probability measure on $T$. Define
+\[
+ a(U)=\nu\{W>U\},\qquad
+ b(U)=\frac1\pi\int_T\log|U-W|\,d\nu\qquad (U\in\R).
+\]
+The first number measures normalized area. The second is a logarithmic Mahler
+measure divided by $\pi$.
+
+\begin{theorem}\label{thm:interval}
+For $-2<U<6$ one has $0<a(U)<1$, $b(U)>0$ and
+\begin{equation}\label{eq:charges}
+ Z_U(A)=a,\qquad Z_U(B_i)=-ib,\qquad
+ Z_U(C)=Z_U(C')=\frac{1-a}{2}-\frac32 ib .
+\end{equation}
+Let $j:X\hookrightarrow Y$ be the zero section. In the bounded derived
+category of coherent sheaves on $Y$ with cohomology supported on $X$,
+the objects
+\begin{equation}\label{eq:simples}
+ j_*A[2],\qquad j_*B_1[1],\ j_*B_2[1],\ j_*B_3[1],
+ \qquad j_*C,\ j_*C'
+\end{equation}
+are the simples of a finite length heart. With this heart the periods
+give a Bridgeland stability condition, allowing a rotation of the
+phase interval. Every $\OO_x$, $x\in X$, is strictly semistable.
+In the local continuation across each point of the interval, all
+these sheaves are stable just below it and unstable just above it.
+\end{theorem}
+
+Both real functions occur in the period of any one of the six
+$(-1)$-curves $\ell$. The inclusion of $B_i$ in $C$ or $C'$
+has cokernel $\OO_\ell$ for the corresponding curve. We find
+\[
+ Z_U(\OO_\ell)=\frac12+\frac1{2\pi i}\int_T\log(U-W)\,d\nu
+              =\frac{1-a(U)}2-\frac{i}{2}b(U).
+\]
+As $U$ approaches the interval from below, the argument of $U-W$
+tends to $-\pi$ on the superlevel set and to zero on the sublevel
+set. Its logarithmic modulus gives the Mahler measure, a quantity
+also studied in relation to instanton expansions by Stienstra
+\cite{Sti}. Fixing one circle variable and applying Jensen's formula
+in the other proves the strict inequality $b>0$.
+
+\subsection*{What a point sheaf detects}
+In the heart of Theorem~\ref{thm:interval} the only simple quotient
+of $\OO_x$ is $j_*A[2]$. It has charge $a$, while the kernel has
+charge $1-a$. These two positive real numbers explain the candidate
+wall. To prove semistability we must exclude subobjects of larger
+phase. It is here that the two contractions reappear.
+
+Suppress $j_*$ and take the simple subobject $C$ of $\OO_x$.
+When does the quotient $\OO_x/C$ contain $B_i[1]$? The obstruction
+is evaluation at $x$ of the unique section, up to scalar, of
+$C\otimes B_i^{-1}=\OO_X(E_i)$. Thus the answer is precisely when
+$x\in E_i$. Quotienting by $C'$ gives instead the curve of class
+$H-E_j-E_k$. In each case the three curves are disjoint, so at
+most one pencil can enter the quotient in this way. This is the
+bound on subobjects used in Proposition~\ref{prop:point}.
+
+The wall is unchanged if the two labels are interchanged. For a
+specified critical point the marking tells us more. At $\omega$
+in the lower chamber the simple is $C'$, and the three loci just
+recovered are the strict transforms of the joining lines.
+At $\bar\omega$ they are the original exceptional curves.
+
+The quiver of Section~\ref{sec:wall} has the electromagnetic charges
+$(\rk,-D\cdot c_1)$ of Closset and Magureanu
+\cite[(7.25), (7.28)]{CM}. In particular both last simples have
+charge $(1,-3)$. Del Monte and Longhi \cite[\S4.2]{DL} study
+quiver symmetries and spectra for local $dP_3$, and Bridgeland,
+Del Monte and Giovenzana \cite[\S5.2]{BDG} study invariant
+stability conditions using quiver quotients. Our periods give an
+explicit path of central charges and the change of stability of
+point sheaves across it.
+
+Two questions remain. Does a specified path from large radius lift
+to the stability conditions of Theorem~\ref{thm:interval}? And can
+one realize these individual integral markings by a mirror
+equivalence for the suspended family $vw=W-U$? The latter asks for
+more data than an equivalence for a del Pezzo surface such as
+\cite[Theorem~1.4]{AKO}. Our comparison is at the level of integral
+classes and periods.

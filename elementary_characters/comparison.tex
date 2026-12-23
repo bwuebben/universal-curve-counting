@@ -1,0 +1,213 @@
+\section{Stable sheaves and the diagonal}\label{sec:compare}
+
+We prove Theorem~\ref{thm:hodge}. The first step takes place in the
+localized group of motives of Section~\ref{sec:chart}. The second
+uses point counts only for ordinary varieties.
+
+\subsection{Cutting the slope filtration}
+
+For a triple use slopes of subobjects preserved by both fields.
+Saturation of an invariant subsheaf is invariant, as can be checked
+at the generic point. Thus the usual maximal destabilizing
+subbundle construction gives a unique Harder--Narasimhan
+filtration by invariant subbundles. Nilpotence of $\theta$ passes
+to its factors.
+
+Fix a rank bound $r$ and write
+\[
+           \Delta=\max(0,\deg M,\deg L),\qquad c=(r-1)\Delta .
+\]
+For any semistable triple of rank at most $r$ the successive
+slopes in the ordinary Harder--Narasimhan filtration of $E$
+differ by at most $\Delta$. Indeed a larger gap forces both
+maps from the part above the gap to the twisted quotient below
+it to vanish, contradicting semistability. In particular such
+triples of given rank and degree are bounded, and if the slope is
+at least $c$ then $E$ is positive.
+
+The condition defining $\cT$ is closed under quotients and
+extensions of triples with locally free terms. To see this, the
+functor $E\mapsto E/\theta(EM^{-1})$ is right exact on an
+equivariant short exact sequence by the cokernel sequence.
+Positivity of sheaves is preserved under quotients and extensions.
+Nilpotence is preserved since powers killing the two end terms
+give a power killing the middle term.
+
+Use the ordinary series of classes
+\begin{equation}\label{eq:motB}
+ B^{\rm mot}_p=1+\sum_{s\ge1,j\in\Z}T^{ps^2}[\cB_{p,s,j}]w^s z^j.
+\end{equation}
+
+\begin{proposition}\label{prop:cut}
+If $d/r\ge c$ and $\gcd(r,d)=1$, then for all sufficiently
+positive choices of $A,D$,
+\begin{equation}\label{eq:ordinary}
+              \inv^M_{r,d}=(\LL-1)T^{-1}
+                      [w^rz^d]\log B^{\rm mot}_p .
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+For each object of $\cT$ take the initial segment of its slope
+filtration consisting of the semistable quotients of slopes
+$\mu\ge c$. Each such quotient belongs to $\cT$ by the gap bound.
+The remaining quotient still belongs to $\cT$, and its maximal
+triple slope is strictly less than $c$. Conversely all filtered
+extensions of these pieces in decreasing order of slope belong
+to $\cT$, and their displayed filtration up to the cut is
+unique. Indeed refining the last quotient by its slope filtration
+gives precisely the Harder--Narasimhan filtration.
+
+Write $S_\mu$ for the series of $I$ on the semistable nilpotent
+triples of slope $\mu$ and $R_{<c}$ for the series of $I$ on
+the remaining quotients just described. Both include the constant
+term one. Propositions~\ref{prop:reduction} and
+\ref{prop:filtration} give, in ranks at most $r$,
+\begin{equation}\label{eq:cut}
+            B^{\rm mot}_p=R_{<c}\odot\prod_{\mu\ge c} S_\mu .
+\end{equation}
+Here and in taking the logarithm the product is the commutative
+Thom--Sebastiani product. It agrees with the ordinary one on the
+left.
+
+For precision, this calculation can be made with a single
+choice of $A,D$ for any specified coefficient of the logarithm.
+By \eqref{eq:degree} every factor from $\cT$ in rank $s\le r$
+has degree at least $\min(0,p)\binom s2$. With total degree fixed,
+this bounds each of the other degrees above. The low quotient
+obeys the same lower bound and each high piece has nonnegative
+degree. Thus only finitely many numerical types are needed.
+Boundedness follows from \eqref{eq:lower} for $\cT$ and the gap
+bound for the high pieces. The filtrations can be taken on
+constructible strata, using the relative flag Quot schemes
+with invariant subbundles and the semistability conditions.
+In characteristic zero the map forgetting a unique such
+filtration is piecewise an isomorphism on reduced strata. For
+example after framing it is a finite-type map bijective on
+geometric points, so this follows by generic separability and
+Noetherian induction. This justifies applying \eqref{eq:hall}
+to the strata in \eqref{eq:cut}.
+
+In the logarithm the term $\log R_{<c}$ has support in degrees
+strictly below $cs$ in positive rank $s$. Only $\log S_{d/r}$
+can contribute in bidegree $(r,d)$. Coprimality rules out a
+product of two or more positive ranks of this slope and makes
+semistability equivalent to stability. Thus the coefficient is
+$I(\cS^M_{r,d})$. Equation~\eqref{eq:defI} proves the assertion.
+\end{proof}
+
+For arbitrary coprime $(r,d)$ choose a line bundle $H$ of degree
+$n$ with $d'=d+rn$ sufficiently large. Tensoring by $H$ takes
+the stable family to degree $d'$ without changing endomorphism
+bundles or the two fields on them. Replacing $A$ by $AH^{-1}$
+on the target identifies the framed spaces, the polar variables
+and the functions in \eqref{eq:W}. Choose $A$ sufficiently positive
+for this fixed $H$. Thus \eqref{eq:ordinary} with $d'$ on the
+right computes the original $\inv^M_{r,d}$. This proves independence
+of sufficiently positive $A,D$. Two choices of $H$ can be compared
+by taking a common sufficiently positive $A,D$ in degree $d$.
+
+\subsection{From counts to Hodge polynomials}
+
+Formula \eqref{eq:ordinary} expresses the integral using classes
+with trivial action. Forgetting the action is additive and linear
+over ordinary classes, so it retracts the inclusion of ordinary
+classes in the localization we use. We apply this retraction
+\emph{after} \eqref{eq:ordinary}. We need no rule for forgetting
+the action on a convolution of general monodromic classes.
+
+Choose $d'$ satisfying both the slope cut and the bound in
+Theorem~\ref{thm:tail}. Form an ordinary expression for the
+right side of \eqref{eq:ordinary} in this degree by dividing
+framed varieties by general linear groups. It involves finitely
+many varieties. Spread $C,M$ and these presentations out over a
+finitely generated subring of $\mathbb C$, shrinking the base to
+keep the curve smooth and geometrically connected. The same
+presentations count $\cB$ on the finite fibres. Here are details
+of uniformity. The lower bound \eqref{eq:lower} ensures generation
+and vanishing for a common twist by Serre duality, also after
+subtracting one point, independently of characteristic. In the
+framed family $\theta^s=0$ tests nilpotence in rank $s$. Stratify
+so that the cokernel of the field is flat with fixed Hilbert
+polynomial. Positivity on each stratum can be tested by excluding
+quotients of negative degree and positive rank. Only finitely
+many degrees need testing since all quotients become generated
+after the same twist as $E$. Relative Quot schemes impose these
+conditions over the base. Dividing by the general linear groups
+indeed counts the stacks as every space of sections over a finite
+field has a basis over that field.
+
+Corollary~\ref{cor:ordinary} gives the counts of this expression
+over all finite fibres and all their finite extensions as
+\begin{equation}\label{eq:pointH}
+ T^{-g} J\,
+ \om(T^{-1},T^{-1};-\alpha_1/T,\ldots,-\alpha_g/T).
+\end{equation}
+We explain how to compare this expression with an ordinary
+virtual class of varieties, including the formal square root.
+
+Every summand on the right of \eqref{eq:ordinary} contains
+$T$ to an exponent congruent to $pr-1$ modulo two. By
+\eqref{eq:parity} the same holds in \eqref{eq:pointH}, since
+$pr-b-g\equiv pr-1\bmod 2$. Remove the common factor $T^{pr-1}$.
+The resulting expression in \eqref{eq:pointH} is Laurent in $v$
+and the $\alpha_i$, invariant under permutations and
+$\alpha_i\leftrightarrow v/\alpha_i$. The invariants are generated
+over $\Z[v^{\pm1}]$ by the elementary symmetric functions in
+$\alpha_i+v/\alpha_i$. Indeed, in one variable the symmetric
+sums of powers obey the quadratic recurrence with these two
+roots. Then apply the fundamental theorem of symmetric polynomials.
+These generators are recovered successively from the coefficients
+of
+\[
+     P_C(h)=\prod_i(1-(\alpha_i+v/\alpha_i)h+vh^2),\qquad
+     J=P_C(1).
+\]
+The coefficient of $h^j$ for $j\le g$ is $(-1)^j$ times the
+$j$th generator plus terms involving earlier ones.
+
+The coefficients through $2g$ of
+\begin{equation}\label{eq:sym}
+        (1-h)(1-\LL h)\sum_{j\ge0}[\operatorname{Sym}^j C]h^j
+\end{equation}
+give ordinary classes counting the coefficients of $P_C(h)$,
+by the effective-divisor expansion of the zeta function. We
+can therefore realize the expression with the common power of
+$T$ removed using these classes and $\LL^{\pm1}$. Clear the
+denominators from both sides, including the classes of general
+linear groups and the integers in the logarithm. The resulting
+two ordinary virtual classes are zeta-equivalent. By Katz's theorem
+\cite[Appendix, Theorem~6.1.2(2)]{HRV} they have equal
+compactly supported Hodge--Deligne polynomials. All the cleared
+factors have nonzero Hodge polynomials, so they may be cancelled.
+
+Finally the Hodge realization of \eqref{eq:sym} is
+$(1-xh)^g(1-yh)^g$. Indeed the cohomology of a symmetric power
+over $\Q$ is the invariant part of the tensor power, with exterior
+powers for the odd cohomology. The two even classes cancel the two
+prefactors. Thus we may set every $\alpha_i=x$, $v/\alpha_i=y$
+and $T^2=xy$. Restoring the common power of $T$ gives
+\eqref{eq:hodge}. Exchanging $L$ and $M$ in the entire construction
+changes $a$ to $-a$, as asserted in Theorem~\ref{thm:hodge}.
+\hfill$\square$
+
+\subsection{The first double revisited}
+
+For the double in the introduction the ranks in \eqref{eq:flag}
+are $1,1$ and both quotients after twisting are $\mathcal O_C$.
+It realizes the lowest possible degree $-1$ for this profile.
+Tensoring the double by a line of degree $n$ moves it to degree
+$2n-1$ without changing the fields on its endomorphism bundle.
+In those odd degrees the logarithm singles out the stable
+contribution. The arithmetic statement also covers large even
+degrees, where the same argument would retain products of
+rank-one terms of equal slope. Identifying that logarithmic
+coefficient with a geometrically defined invariant of strictly
+semistable sheaves is a further question.
+
+Even the odd-degree calculation leaves a choice of grading.
+Set $u=s=1$ in \eqref{eq:double}. The terms $q^2t^{-1}$ and $t$
+give the same monomial on the diagonal. They place a class in
+different bidegrees. A geometric explanation of the full character
+would have to distinguish those two classes on the moduli space
+of the double.

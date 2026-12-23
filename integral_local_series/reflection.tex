@@ -1,0 +1,177 @@
+\section{A symmetry that detects the degrees}\label{sec:reflection}
+
+The single variable $y$ in \eqref{eq:hook} forgets which normal
+direction was used. In particular a row and its transpose have the
+same hooks. We retain a second variable $t$ and ask whether its
+weights, after a common translation, occur in opposite pairs. It is
+important to allow the translation. A one-dimensional weight by
+itself can always be centred.
+
+\subsection{The partition function with two weights}
+For a diagram of size $m$ put
+\[
+ R=\sum_i\binom{\lambda_i}2,\qquad
+ S=\sum_j\binom{\lambda'_j}2,\qquad
+ \ct(\lambda)=R-S .
+\]
+At a box of arm $i$ and leg $j$ set
+$h=i+j+1$, $\delta=i-j$ and $x=q^ht^\delta$. With independent
+parameters $u_1,\ldots,u_g$ define
+\begin{align}
+ P(x)&=\frac{x^{-b}\prod_{\nu=1}^g(1+u_\nu x)(1+u_\nu^{-1}x)}
+                   {(1-xt)(1-x/t)},\qquad \mathsf C=P(q),\notag\\
+ K_m&=\sum_{\lambda\vdash m} q^{-a(R-S)}t^{-a(m+R+S)}
+                          \prod_{\square\in\lambda}P(q^ht^\delta).
+ \label{eq:kernel}
+\end{align}
+To see the link with the first part take $q=-y$, $t=-1$ and all
+$u_\nu=1$. Then $x=-y^h$ since $h+\delta$ is odd, and
+$P(x)=X_h^b$. The prefactor becomes
+$(-1)^{am}y^{-a\ct(\lambda)}$. Upon transposition the sum is exactly
+$[Q^m]Z_{g,a,-1}$.
+
+The other specialization $u_\nu=-t$ gives the reduced refined
+Donaldson--Thomas series. More precisely, put $t=\kappa^{1/2}$,
+$t_4=q/t$, $t_5=q^{-1}/t$ and $L_1=L_+$ in
+\cite[Theorem~1.4]{mon}. Transpose the diagram in that formula.
+The two factors for each hook become $1-xt$ and $1-x/t$, and
+the two squared partition norms are $m+2S$ and $m+2R$.
+Consequently the degree-$m$ ratio of the refined series to its
+degree-zero term, in variable $-q$, is
+$(-1)^{m(b+a)}K_m(q,t;-t,\ldots,-t)$.
+
+We remove contributions of smaller multiplicities by defining
+$\Omega_m^{(a)}$ through
+\begin{equation}\label{eq:omega}
+ 1+\sum_{m\ge1}K_m Q^m
+ =\exp\left(\sum_{k\ge1}\frac1k\,
+       \psi_k\left(\mathsf C\sum_{m\ge1}\Omega_m^{(a)}Q^m\right)\right).
+\end{equation}
+Here $\psi_k$ raises $-q,-t,u_\nu,Q$ to the $k$th power. In particular
+$\psi_2(q)=-q^2$. This convention makes the specialization above
+commute with the operations on $y$ and $Q$. The corner factor
+$\mathsf C$ is common to every diagram, and
+$\Omega_1^{(a)}=t^{-a}$. We only need rational functions and their
+expansions at $q=0$.
+
+\begin{theorem}\label{thm:reflection}
+Fix $g\ge2$ and any one $m\ge2$. With the $u_\nu$ independent,
+or all equal to $1$, or all specialized to $-t$, there is an integer
+$c$ such that
+\begin{equation}\label{eq:refl}
+ t^c\Omega_m^{(a)}(q,t)=t^{-c}\Omega_m^{(a)}(q,t^{-1})
+\end{equation}
+if and only if $a=0$. For $u_\nu=-t$ specialize before applying
+$t\mapsto t^{-1}$. At $a=0$ one can take $c=0$.
+\end{theorem}
+
+For an example take $g=2$, $m=3$ and $u_\nu=1$. For equal degrees
+the first coefficient in $q$ is $t^{-3}+t^3$. For $a=1$ it is
+$t^{-9}$. Centre this last monomial by multiplying by $t^9$.
+Two powers of $q$ later the coefficient is $1+4t+t^2$. The
+translation which centres the first coefficient has put all the
+nonzero weights of the second on the same side of zero.
+
+\begin{proof}
+Transposition interchanges $R,S$ and negates every $\delta$.
+Consequently $t\mapsto t^{-1}$ in \eqref{eq:kernel} has the effect
+of replacing $a$ by $-a$. At $u_\nu=-t$ inversion also interchanges
+the two factors for each $\nu$. The operations in \eqref{eq:omega}
+commute with inversion, so this proves sufficiency and allows us to
+take $a>0$ for necessity.
+
+\smallskip
+\noindent\emph{Which diagram occurs first?}
+Put $d_m=\binom m2$, $M_m=bm+(b+a)d_m$ and $J=M_m-b$.
+The smallest exponent of $q$ from a diagram is
+\[
+            -b(m+R+S)-a(R-S).
+\]
+As in Lemma~\ref{lem:row}, $R+S\le d_m$. A diagram other than
+the row has $R\le\binom{m-1}2$ and $S\ge1$. Thus the row starts at
+$-M_m$ and every other diagram starts at least $am$ powers later.
+
+Taking the ordinary logarithm introduces products of smaller
+orders. For a split of $m$ into $i$ and $m-i$ the loss is
+$(b+a)i(m-i)\ge(b+a)(m-1)$, and subdividing increases it.
+An operation $\psi_k$ with $k\mid m$, $k\ge2$, costs at least
+\[
+ M_m-kM_{m/k}=(b+a)\frac{m^2}{2}(1-1/k)
+                        \ \ge\ (b+a)(m-1).
+\]
+Indeed one may invert \eqref{eq:omega} by applying
+$\sum_{k\ge1}\mu(k)\psi_k/k$ to the ordinary logarithm, where
+$\mu$ is the M\"obius function. These bounds therefore cover every
+subtraction. Dividing by $\mathsf C$, of initial power $q^{-b}$,
+moves the initial power to $q^{-J}$.
+
+\smallskip
+\noindent\emph{What comes next?}
+The last box in the row cancels $\mathsf C$ exactly. The next box
+has $x=q^2t$ and every further box has hook at least three.
+Write $T=-a(m+d_m)-bd_m$ for the first $t$-exponent. Expansion gives
+\begin{equation}\label{eq:edge}
+ q^J t^{-T}\Omega_m^{(a)}
+ =1+q^2\left(1+t\sum_\nu(u_\nu+u_\nu^{-1})+t^2+\epsilon\right)
+      +O(q^3).
+\end{equation}
+Here $\epsilon=t^{2b}$ if $m=2$, $a=1$ and $b>1$, and is zero
+otherwise. For $m\ge3$ both bounds above exceed two. For $m=2$
+the column enters at distance $2a$ and contributes $t^{2b}$ when
+$a=1$. A subtraction can reach this distance two only if $a=b=1$.
+In that case it is
+$-(K_1^2+\psi_2 K_1)/2$ before division by $\mathsf C$. Since
+$K_1$ starts with $q^{-1}t^{-1}$, both summands start with
+$q^{-2}t^{-2}$. Together they cancel precisely the column.
+
+Now \eqref{eq:refl} at the first power of $q$ forces $c=-T$.
+In \eqref{eq:edge} the next coefficient, apart from $\epsilon$,
+is $1+2gt+t^2$ for $u_\nu=1$ and $-b(1+t^2)$ for $u_\nu=-t$.
+In both cases a positive power survives without its negative, even
+when $\epsilon$ occurs. With independent parameters the coefficient
+of $t$ already gives the contradiction.
+\end{proof}
+
+At balance the same estimates give the first coefficient
+$t^{-bd_m}+t^{bd_m}$, since just the row and column achieve
+$R+S=d_m$. Reflection is weaker than a second rotation group.
+If these coefficients are interpreted as actual weight
+multiplicities, the two terms alone cannot be the character of an
+$\mathrm{SU}(2)$ representation for $bd_m>1$. A highest weight
+$bd_m$ also requires $bd_m-2$.
+
+\subsection{The ordered lines on a double}
+There is a small geometric way to see what the extra symmetry asks
+of the degrees. At a double point of a plane the possible tangent
+directions form $E=\PP^1$. The tautological two-dimensional algebra
+$V$ on $E$ has constants and a square-zero ideal dual to the chosen
+direction. Thus $\det V=\mathcal O_E(1)$. Up to a constant line,
+\[
+ \frac{\det R\Gamma(C,L_+\otimes V)}
+      {\det R\Gamma(C,L_-\otimes V)}
+       =(\det V)^{\chi(L_+)-\chi(L_-)}=(\det V)^{2a}.
+\]
+The ordered square root $M=(\det V)^a$ is inverted on reversing the
+lines. Its degree on the contracted projective line is $a$. In
+particular it comes from the collision point precisely at balance.
+Equivalently
+\[
+ R\operatorname{Hom}_E(M,\mathcal O_E(-1))
+           =R\Gamma(\PP^1,\mathcal O(-a-1))
+\]
+has total cohomology dimension $|a|$. The normalization matters.
+Replacing the test line by $\mathcal O_E(k-1)$ moves the vanishing
+to $a=k$.
+
+For the two splittings in \eqref{eq:opening} the ordered roots have
+degrees zero and two on $E$. Return to the same double, now retaining
+$t$ and setting $u_\nu=1$. The two expansions begin
+\[
+ q^2\Omega_2^{(0)}=t^{-1}+t+O(q^2),\qquad
+ q^4t^7\Omega_2^{(2)}=1+q^2(1+4t+t^2)+O(q^3).
+\]
+Moving two degrees between the lines preserved the single cover
+and the integrality of the product. It destroyed a
+symmetry already visible on the double. To deduce equal degrees
+from a physical theory one would still have to explain why that
+theory requires the symmetry in \eqref{eq:refl}.

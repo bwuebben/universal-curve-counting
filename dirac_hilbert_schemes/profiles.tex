@@ -1,0 +1,125 @@
+\section{The limit at large distances}\label{sec:profiles}
+
+Consider a point with two groups a distance $s$ apart. A spinor of
+Dirac norm $O(s^{-1})$ can have a nonconstant profile in their
+relative position divided by $s$. Inside each group we keep the
+original metric. A fixed spinor on that factor can survive the
+multiplication of the operator by $s$ only if it is in the kernel.
+This leads to the following Hilbert space and operator:
+\begin{align}
+ \LL_m&=\bigoplus_{\al\vdash m}
+    \big(L^2(R_\al,W_\al)\otimes\KK_\al\big)^{\Gamma_\al},
+ & \KK_\al&=\bigotimes_i\KK_{m_i},\label{eq:limit}\\
+ D_\infty&=\bigoplus_{\al\vdash m}D_\al\otimes 1 .\nonumber
+\end{align}
+Use the product norm divided by $|\Gamma_\al|^{1/2}$ on each
+summand. The permutations act as in Proposition~\ref{prop:charts},
+including the sign from permuting determinant blocks. We will
+compute their traces in Section~\ref{sec:exchange}. The grading is
+the total spinor parity. When $k=1$ the summand is $\KK_m$ and
+its operator is zero.
+
+Until finiteness of $\KK_m$ is proved, use only the summands with
+$k\ge2$, assuming finite-dimensional kernels in smaller charges.
+We refer to this restricted sum by a superscript $*$, as in
+$\LL_m^*$. Adjoint maps are also indicated by a star on the right
+of the map. The construction below works on either sum as soon
+as the included kernels are finite-dimensional.
+
+\subsection{Placing a spinor on the original space}
+Choose $\epsilon_s\downarrow0$ sufficiently slowly that
+$s\epsilon_s^2\to\infty$. In a chart put
+\begin{equation}\label{eq:place}
+ (J_{\al,s}v)(\Phi_\al(z,y))
+       =s^{-2(k-1)}\eta_{\al,s}(z,y)v(z/s,y)
+\end{equation}
+using the bundle identification, and extend by zero. The cutoff
+is a product of functions of the separations divided by
+$\epsilon_s s$ and of the radii divided by $\epsilon_s^2s$.
+It vanishes if any separation is at most $\epsilon_s s$ or any
+radius is at least $\epsilon_s^2s$. It equals one when all
+separations exceed $2\epsilon_s s$ and all radii are less than
+$\epsilon_s^2s/2$. Take the functions between zero and one with
+uniformly bounded derivatives in the indicated arguments. For
+$k=1$ only the radius cutoff occurs. Use $J_s$ for the sum of
+these maps, indicating the restricted sum by its domain when
+necessary.
+
+Their images have disjoint supports for distinct partitions at
+large $s$. Indeed in the spectrum the distances within a group
+are $O(\epsilon_s^2s)$ and those between groups are at least
+$\epsilon_s s/2$. Joining all pairs of distance less than
+$\epsilon_s s/3$ recovers the groups. This includes the one-group
+case by \eqref{eq:r}. Thus
+\begin{equation}\label{eq:isom}
+ \|J_s\|\le1+o(1),\qquad J_s^*J_s\longrightarrow1
+             \quad\text{strongly}.
+\end{equation}
+For the second assertion use dilation in the centres and the
+square of the cutoff, which converges boundedly to one almost
+everywhere, followed by projection to the internal kernels.
+The volume error tends to zero uniformly. The maps are even
+and intertwine the compact group actions. For every continuous
+compactly supported $\chi$ on $[0,\infty)$ one has
+\begin{equation}\label{eq:radial}
+ \|\chi(r/s)J_s-J_s\chi(|z|)\|_{\op}\longrightarrow0 .
+\end{equation}
+In fact \eqref{eq:r} and the spectrum estimate show that
+$|r- |z||/s=o(1)$ uniformly on the support in \eqref{eq:place},
+where $z$ in this last estimate is the unscaled centre variable.
+
+\begin{lemma}\label{lem:core}
+There is a core $\mathcal A$ of $D_\infty$ on which
+\begin{equation}\label{eq:core}
+              \|sD_m J_s v-J_sD_\infty v\|\longrightarrow0 .
+\end{equation}
+For every $v$ in the limit space and $f\in C_0(\R)$,
+\[
+          \|f(sD_m)J_sv-J_s f(D_\infty)v\|\longrightarrow0 .
+\]
+The same assertions hold using just $\LL_m^*$.
+\end{lemma}
+\begin{proof}
+Use smooth compactly supported functions of the rescaled centres
+away from the collision planes, tensored with internal kernel
+vectors, and average over $\Gamma_\al$. Include the full point
+summand if present. The collision planes have real codimension
+four. Cutting a smooth compactly supported function off within
+distance $\delta$ of one of them costs $O(\delta)$ in the
+$L^2$ norm of the derivative, since the tube has volume
+$O(\delta^4)$ there. Thus the stated functions are dense in the
+flat graph norm, which is the $H^1$ norm.
+
+On such a function the separation cutoff is eventually one and
+$d(z)\ge c_v s$ if $k\ge2$. Dilation cancels the factor $s$ on
+the centre derivatives. The internal Dirac operators kill the
+internal vectors before cutoff. Their covariant derivatives are
+square-integrable by \eqref{eq:weit}, so the error from
+\eqref{eq:error} is $O_v(s^{-1})$. Differentiating a radius
+cutoff costs at most
+\[
+ C\epsilon_s^{-2}\|\psi\|_{r_i>\epsilon_s^2s/2}
+\]
+on a unit vector $\psi$ of the corresponding kernel.
+For each fixed positive $\epsilon$ the analogous bound tends to
+zero uniformly on the unit spheres of the finitely many kernels.
+Choose increasing thresholds for $s$ with $\epsilon_s=1/n$ on
+successive intervals so that all these bounds are at most $1/n$
+and $s/n^2\ge n$. This proves \eqref{eq:core} simultaneously on
+the core. The extra kernel for $k=1$ may require slowing this
+choice again after its finiteness is known. The preceding
+arguments apply to every such slower choice.
+
+Apply the bounded resolvents $(sD_m\pm i)^{-1}$ to
+\eqref{eq:core}, including the identical scalar terms on each
+side. This gives the second assertion for resolvents on
+$(D_\infty\pm i)\mathcal A$, a dense set, and then everywhere by
+\eqref{eq:isom}. Products and uniform approximation give $C_0(\R)$.
+\end{proof}
+
+The same construction shows the obstruction to using the ordinary
+trace. For $m>1$ take a nonzero core vector on the stratum of $m$
+singletons. After normalization its images under $J_s$ escape
+every compact set and have Dirac norm $O(s^{-1})$. Thus zero
+belongs to the essential spectrum. In particular multiplication
+by a unitary torus element cannot make $e^{-s^2D_m^2}$ trace class.

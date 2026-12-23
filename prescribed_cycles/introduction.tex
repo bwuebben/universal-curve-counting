@@ -1,0 +1,332 @@
+\section{Introduction}
+
+A stable pair determines a cycle by recording the generic length
+of its sheaf on each component of the support. Many pairs can
+give the same cycle. How much of their contribution to the stable
+pair invariant can one recover from the components and their
+intersections?
+
+Take two smooth elliptic curves on a surface, each of
+self-intersection zero, meeting transversely in one point. Suppose
+their sum moves in a pencil of curves of genus two. A smooth member
+can be doubled in the surface or in the fibre direction of the
+canonical bundle. What happens to these two choices when the curve
+breaks in two?
+
+Double one elliptic curve in the surface and the other in the
+fibre. Both orders give Cohen--Macaulay curves. In the cubic
+construction of \S\ref{sec:pencil}, a smooth member $D$ and the
+reducible member $E_1+E_2$ give the following stable pair counts.
+\begin{equation}\label{eq:two}
+\begin{array}{c|rrr}
+ &\chi=-4&-3&-2\\ \hline
+ 2D &1&2&0\\
+ 2E_1+2E_2 &1&1&2
+\end{array}
+\end{equation}
+In the last column the double in the surface carries two points.
+Its Hilbert square has Euler characteristic $-1$ in both rows.
+If the reduced curve has topological Euler characteristic $a$, distinct
+pairs contribute $\binom a2$, and pairs supported at a single point
+contribute $2a$ since the tangent directions form a projective line.
+For $a=-2$ and $a=-1$ the sum is the same. The double in the fibre
+adds one in each row. Thus the entire difference comes from the
+two mixed choices at the crossing.
+
+\pagebreak[3]
+Why does each mixed choice contribute with sign $+1$? This is a
+question about the germ of the full moduli scheme, even though the
+cycle has been prescribed. A second question concerns the passage from cycles to classes. How
+much of the invariant in the doubled \emph{class} can one recover by
+integrating these contributions over the pencil? In our example the
+doubles form a conic in a projective four-space of divisors.
+We compute the ambient weight for every fixed pair and the series
+for every cycle with nodal reduced support, including self-nodes.
+We return to this conic in Theorem~\ref{thm:pencil}.
+
+\subsection{The sign}
+
+Let $S$ be a smooth connected projective surface over $\C$, $K=K_S$,
+and $\pi:Y=\Tot_S(K)\to S$. We use $K$ also for the canonical divisor.
+A stable pair on $Y$ consists of a pure sheaf $F$ of dimension one with
+proper support and a section $s$ with zero-dimensional cokernel, allowing
+the zero cokernel. Write $P_n(Y,\beta)$ for the moduli scheme with
+$\chi(F)=n$ and projected class $\beta$, and $\nu$ for its Behrend
+function. We use Euler characteristic with compact supports, denoted
+by $e$. The group $\Gm$ acts by dilation in the fibres of $\pi$.
+
+\begin{theorem}\label{thm:sign}
+At every fixed stable pair in $P_n(Y,\beta)$ one has
+\[
+                 \nu(F,s)=(-1)^{n+K\cdot\beta}.
+\]
+Consequently for any invariant constructible subset $U$ of this scheme,
+\[
+            \int_U\nu\,de=(-1)^{n+K\cdot\beta}e(U^{\Gm})
+                         =(-1)^{n+K\cdot\beta}e(U).
+\]
+\end{theorem}
+
+The fixed points can move in positive-dimensional families and the
+scheme can be singular along them. Even at one point of such a family
+we need the weight on the ambient scheme. Taking the Behrend function
+after prescribing the cycle would change the question.
+
+The reason a sign suffices is that dilation changes a local critical
+function with weight one. A single turn around its critical value
+therefore lifts to a full turn upstairs. The monodromy acts trivially,
+whereas its Lefschetz number is zero by A'Campo's theorem. This disposes
+of the Milnor fibre in Behrend's formula. Serre duality then allows us
+to compute the parity of the tangent dimension without computing the
+dimension.
+
+The source of this weight-one function is the dual obstruction
+cone of the stack of surface pairs. Toda identifies the stable pair
+space with an open substack of this cone through a description by
+rank-one objects \cite[Thm.~4.1.3, \S4.2.1 and Cor.~4.5.9]{Tod}.
+We give a direct verification on infinitesimal families which also
+identifies fibre dilation with scaling on the cone.
+
+Indeed, projection to $S$ gives a sheaf $E=\pi_*F$ and an ordinary
+map $E\otimes K^{-1}\to E$ given by the fibre coordinate. A covector
+on the stack of surface pairs is a map to a \emph{complex}. Could
+an infinitesimal deformation of an ordinary map acquire an extra
+component? At the generic point of the support this component is
+a row $w$ in the matrix equation
+\[
+                         [A,B]+vw=0 ,
+\]
+where $A,B$ represent the two transverse coordinates and the column
+$v$ represents the section. Over a small extension the entries of
+$w$ lie in a square-zero ideal. Thus a second commutator in a
+product makes it vanish. Expanding a single commutator and taking
+traces gives
+\[
+       0=\tr[A^{i+1},B^{j+1}]=-(i+1)(j+1)\,wA^iB^jv .
+\]
+The section generates at the generic point, so the columns
+$A^iB^jv$ span and $w=0$. Purity extends this conclusion across
+the remaining points of the support.
+
+\subsection{A formula at a cycle}
+
+For an effective cycle $A$ in the zero section write
+\begin{equation}\label{eq:prescribe}
+ \vP_A(q)=\sum_n q^n
+ \int_{\{(F,s)\in P_n(Y,[A])\,:\,[F]_{\rm cyc}=A\}}\nu\,de .
+\end{equation}
+The equality inside the integral is equality of cycles on $Y$.
+We also set $\vP_0=1$. Thus \eqref{eq:prescribe} is the value of a
+pushforward of constructible functions at a point of the space of
+cycles. The variable $q$ counts Euler characteristic, including the
+Euler characteristic of the curve cut out by the section.
+
+At a pair fixed by dilation, the image of the section has successive
+layers $D_0\ge D_1\ge\cdots$ on the surface, one for each power of
+the fibre coordinate. Their sum is the prescribed cycle. On each
+component its multiplicities in the layers give a partition. For
+the two mixed curves in \eqref{eq:two} these layers are
+\[
+ (2E_1+E_2,E_2)\qquad\text{and}\qquad(E_1+2E_2,E_1).
+\]
+Thus a choice of partitions determines the image of the section.
+It remains to count the possible zero-dimensional cokernels.
+
+Use the dual graph $G$ of a reduced nodal curve, with a vertex
+for each irreducible component $C_v$, one edge per node, and a loop
+for a node with both branches on the same component. Let $g_v$ be the
+genus of the normalization, $\delta_v$ the number of loops at $v$, and
+\[
+ a_v=g_v-1-K\cdot C_v=C_v^2-2\delta_v-(g_v-1).
+\]
+The two normal degrees of the normalization immersed in $Y$ are
+$g_v-1+a_v$ and $g_v-1-a_v$. Indeed the normal line of the immersion
+in $S$ has degree $2g_v-2-K\cdot C_v$.
+
+Put $y=-q$, $X_k=(1-y^k)(1-y^{-k})$ and $X=X_1$.
+A box in row $i$ and column $j$ of a partition $\al$ has content
+$j-i$ and hook length $h$ equal to one plus the number of boxes
+strictly to its right and strictly below it in its row and column.
+Write $\ct(\al)$ for the sum of the contents. Set
+\begin{align}
+ W_{g,a}(\al)&=(-1)^{a|\al|}y^{a\ct(\al)}
+                 \prod_{\square\in\al}X_{h(\square)}^{g-1},
+                       \label{eq:W}\\
+ \cN_{\al\be}(y)&=
+ \frac{s_\be(y^{\al+\rho})}{s_\be(y^\rho)},\qquad
+             \rho=(-\tfrac12,-\tfrac32,\ldots).
+                       \label{eq:N}
+\end{align}
+Here $s_\be$ is the Schur function, evaluated in the alphabet with
+letters $y^{\al_i-i+1/2}$. The quotient is a rational function of $y$.
+We prove its symmetry in the two partitions in \S\ref{sec:vertex}.
+
+\begin{theorem}\label{thm:cycle}
+For $A=\sum_v m_v C_v$ as above, in $\Z((q))$ one has
+\begin{equation}\label{eq:formula}
+ \vP_A(q)=
+ \sum_{\al_v\vdash m_v}
+       \prod_v W_{g_v,a_v}(\al_v)
+       \prod_{e=vw}\cN_{\al_v\al_w}(y),\qquad y=-q .
+\end{equation}
+A loop uses the same partition twice. A vertex of multiplicity zero
+carries the empty partition.
+\end{theorem}
+
+For a smooth curve this is the antidiagonal local curve formula of
+Bryan--Pandharipande \cite[Cor.~7.2]{BP} and Monavari
+\cite[Thm.~8.2, Cor.~8.3]{Mon}. Their local calculation uses the
+total space of two line bundles on a smooth curve. Here the curve
+can move in an arbitrary surface, and we take the ambient weighted
+Euler characteristic over its specified multiple. The calculation
+uses the dilation of $K$ alone. In particular we need no torus acting
+on the surface or preserving the volume form on $Y$.
+
+At a smooth point the punctual choices give a reverse plane partition.
+At a node the two partitions have an overlap. Its size occurs twice,
+once in the Euler characteristic of the curve and once in the
+normalization of the two-leg vertex. We keep the two occurrences
+separate until they cancel. The smooth formula uses only the hook
+formula. For the crossing we use the combinatorial PT/DT theorem
+of Jenne, Webb and Young \cite{JWY} and carry out the diagonal
+slicing of Okounkov, Reshetikhin and Vafa \cite{ORV} in the coordinates
+of the surface. This also fixes which partitions to transpose.
+
+\subsection{Which genus first detects the crossing?}
+
+For one box on each branch, $\cN_{\square\square}=1-X$. In the case
+of the two elliptic curves the separate contributions are both one.
+Subtracting their product leaves $-X$. At higher multiplicities the
+subtraction must allow for disconnected curves and multiple covers.
+We specify exactly which product we use.
+
+For $h\ge1$ put
+\[
+ A_h(z)=\sum_\al z^{|\al|}\prod_{\square\in\al} X_{h(\square)}^{h-1}
+       =1+X^{h-1}z+\cdots .
+\]
+These are the local factors with equal normal degrees. One reason
+to expand in these particular series is that the corresponding
+antidiagonal models give integral generators in universal curve
+counting \cite[Thm.~1.1]{Wue}. Here there is a further question. How does
+such a product behave before one sums over the cycles in a class?
+We can answer it directly from the vertex. When every
+$g_v\ge1$, we show that the series in independent variables $Q_v$
+has a unique expansion
+\begin{equation}\label{eq:balanced}
+ \sum_{\mathbf m\ge0}\vP_{\sum m_v C_v}\,\mathbf Q^{\mathbf m}
+ =\prod_{\mathbf m\ne0}\prod_{h\ge1}
+              A_h(\mathbf Q^{\mathbf m})^{n_{\mathbf m,h}},
+ \qquad \mathbf Q^{\mathbf m}=\prod_v Q_v^{m_v},
+\end{equation}
+with integral exponents and finitely many genera per multidegree.
+The genus label refers to these factors. A multiple cover in this
+product contributes the whole coefficient of $A_h$.
+
+\begin{theorem}\label{thm:tree}
+Suppose $G$ is connected with $r\ge2$ vertices, $g_v\ge1$ and
+$m_v\ge1$ for every $v$. Let $\sigma_m(g)$ be the number of subgroups
+of index $m$ in the fundamental group of a closed orientable surface
+of genus $g$. The first nonzero exponent occurs in genus
+\[
+                h_0=\sum_v m_v(g_v-1)+r .
+\]
+It is
+\begin{equation}\label{eq:tree}
+ n_{\mathbf m,h_0}=
+ (-1)^{r-1+\sum_v a_vm_v}
+ \prod_v\sigma_{m_v}(g_v)
+ \sum_{T\ {\rm spanning\ tree\ of}\ G}
+                   \prod_v m_v^{\deg_T(v)-1}.
+\end{equation}
+Parallel edges count separately. If instead $G$ is disconnected,
+all exponents involving every component vanish.
+\end{theorem}
+
+For a single crossing the absolute value is the product of two
+subgroup counts. A subgroup specifies a connected unramified cover
+with a chosen point above a marked point. On a tree, after marking
+one lift at a vertex, each further incident edge has $m_v$ choices
+of lift. This explains the powers in \eqref{eq:tree}. On a triangle
+there are three ways of choosing the two crossings that first connect
+all the curves. Their combined weight is $m_1+m_2+m_3$.
+
+To see why trees occur, put $y=e^u$. The first correction to
+independence at a crossing is
+\[
+ \cN_{\al\be}(y)=1-|\al||\be|X+O(u^3),\qquad X=-u^2+O(u^4).
+\]
+In the logarithm a selection of crossings contributes to a term
+involving every vertex only if it connects the graph. At the
+first possible order this requires exactly $r-1$ crossings.
+Each selected edge differentiates the component series at its ends
+by $D_v=Q_v\partial_{Q_v}$. At a vertex incident to two edges,
+for example, the resulting expression is
+\[
+ D_v^2\log Z_v=\frac{D_v^2 Z_v}{Z_v}
+                         -\left(\frac{D_v Z_v}{Z_v}\right)^2 ,
+\]
+where $Z_v$ is the series of that component without its crossings.
+The subtraction removes the cases in which the two lifts lie on
+different connected covers. Removing a leaf proves the analogous
+identity for every tree. Section~\ref{sec:trees} also shows why the
+subsequent subtraction of multiple covers cannot alter this term.
+
+\subsection{From one member to the class}
+
+For a class $\beta$ write $\vP_\beta^{\rm cl}$ for the series obtained
+by integrating over the full schemes $P_n(Y,\beta)$.
+In the following example $C$ denotes the divisor $E_1+E_2$.
+Blow up eight of the nine transverse intersections of two smooth
+plane cubics and one further point $p_i$ on each cubic. Write $p$
+for the retained intersection and $E_i$ for the strict transforms.
+Assume $\OO_{E_i}(p-p_i)$ is nontorsion. We use \emph{very general}
+for the complement of a countable union of proper closed subsets
+in the space of the ten ordered points to be blown up.
+
+\begin{theorem}\label{thm:pencil}
+The system $|C|$ is a pencil of genus two and $|2C|\cong\PP^4$.
+For every surface just described,
+\begin{align*}
+ \int_{D\in|C|}\vP_{2D}\,de&=2q^{-4}-15q^{-3}+O(q^{-2}),\\
+ \vP_{2[C]}^{\rm cl}&=5q^{-4}-52q^{-3}+O(q^{-2}).
+\end{align*}
+For very general points the coefficients of $q^{-2}$ in these two
+series are respectively $2$ and $322$. For these points the
+full series integrated over the cycles $mD$ is given by
+\eqref{eq:allpencil} for every $m\ge1$.
+\end{theorem}
+
+The first two discrepancies already have a simple explanation.
+At Euler characteristic $-4$ the choice of a surface divisor gives
+the pencil $\PP^1$ or the full system $\PP^4$. At $-3$ the pair
+also specifies one point, so we take the negative Euler characteristics
+of the two incidence varieties. At $-2$ the position of \emph{two}
+points on the surface matters. The calculation for the full class is
+\[
+                  322=3\cdot104+6+2+2 .
+\]
+The Hilbert square of the surface has Euler characteristic $104$.
+A length-two subscheme usually lies on a projective plane of members
+of $|2C|$. When it imposes only one condition the plane becomes a
+projective three-space, adding one to the Euler characteristic of
+the fibre. The locus of these exceptional subschemes has Euler
+characteristic six.
+
+One of the six units is easy to miss. The map defined by $|2C|$
+takes the elliptic components two-to-one onto distinct lines.
+The preimage on $C$ of their intersection consists of the node $p$
+and one further point $r_i$ on each component. The pairs $\{p,r_i\}$
+are fibres of the individual double covers. The third pair
+$\{r_1,r_2\}$ belongs to neither family, yet it too imposes only one
+condition. Proposition~\ref{prop:rank} identifies it as the limit of
+the unique exceptional pair on an integral member of the pencil.
+
+The last two summands in the calculation of $322$ count the fibre
+doubles of the pencil and the two mixed thickenings of
+\eqref{eq:two}. Sections~\ref{sec:pencil} and~\ref{sec:incidence}
+derive the three coefficients directly from the fixed pairs.
+The vertex formula gives the entire series over the multiples of
+pencil members. Passage from the full class series to exponents in
+Corollary~\ref{cor:exponents} requires the additional hypothesis
+of a product with finitely many genera per class.

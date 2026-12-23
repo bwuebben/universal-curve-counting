@@ -1,0 +1,63 @@
+\section{The unpunctured hook polynomial}\label{sec:hooks}
+
+We make the positivity consequence precise before turning to the
+analysis. With the same arms and legs as in \eqref{eq:Z}, put
+\[
+ \mathcal H_\lambda(\bu;z,w)=
+ \prod_{\square\in\lambda}
+ \frac{\prod_{\nu=1}^g
+       (z^{2i+1}-u_\nu w^{2j+1})(z^{2i+1}-u_\nu^{-1}w^{2j+1})}
+ {(z^{2i+2}-w^{2j})(z^{2i}-w^{2j+2})}.
+\]
+Define
+\[
+ \mathbb H_m(\bu;z,w)=(z^2-1)(1-w^2)[Q^m]\operatorname{Log}
+             \sum_{\lambda}\mathcal H_\lambda(\bu;z,w)Q^{|\lambda|},
+\]
+including the empty partition. Here $\operatorname{Log}$ is inverse
+to the plethystic exponential with ordinary powers of $z,w,u_\nu,Q$.
+This is the convention of \cite[(1.0.1)--(1.0.2)]{CRV} with no
+punctures. For $u_\nu=1$ see \cite[(4.2.4)--(4.2.5)]{HRV}.
+
+\begin{corollary}\label{cor:crv}
+For $m\ge1$ and $g\ge0$ the polynomial $\mathbb H_m(\bu;-z,w)$
+has nonnegative integral coefficients in $z,w,u_\nu^{\pm1}$.
+More precisely, at $a=g-1$,
+\begin{equation}\label{eq:crv}
+ \mathbb H_m(\bu;-z,w)
+   =t^{g-1}\prod_{\nu=1}^g(z+u_\nu w)(z+u_\nu^{-1}w)\,
+      \om(q,t;\bu),\qquad q=w/z,\quad t=1/(zw).
+\end{equation}
+\end{corollary}
+\begin{proof}
+The three arguments $X_\square,X_\square t,X_\square/t$ become
+\[
+ \frac{w^{2j+1}}{z^{2i+1}},\qquad
+ \frac{w^{2j}}{z^{2i+2}},\qquad
+ \frac{w^{2j+2}}{z^{2i}} .
+\]
+The determinant monomial for this box is
+$(z^{2i+1}w^{2j+1})^{g-1}$.
+Together with $X_\square^{1-g}$ it supplies the power
+$z^{(4i+2)(g-1)}$ extracted from the hook at $(-z,w)$.
+Thus $Z_m$ becomes the sum of the $\mathcal H_\lambda(\bu;-z,w)$.
+Under this substitution $-q$ and $-t$ are monomials in $-z,w$.
+Consequently the operation $\psi_l$ in \eqref{eq:def} agrees with
+taking ordinary powers before changing $z$ to $-z$.
+Multiplying $\ct$ by $(z^2-1)(1-w^2)$ gives the prefactor in
+\eqref{eq:crv}.
+
+Theorem~\ref{thm:main} gives Laurent positivity. The hook denominators
+are nonzero at $z=0$ for generic $w$ and at $w=0$ for generic $z$.
+The same holds after every power substitution. Taking a fixed
+coefficient of the logarithm involves only finitely many of these
+functions. Thus there are no negative powers of $z$ or $w$.
+\end{proof}
+
+Since $\mathcal H_\lambda$ is unchanged by simultaneous negation
+of $z,w$, the same conclusion holds with $w$ negated instead.
+For $g=1$, \cite[Theorem~1.0.2]{CRV} gives
+$\mathbb H_m(u;-z,w)=(z+uw)(z+u^{-1}w)$ for every $m$.
+Thus $\om=1$ when $a=0$. The sole harmonic form then has
+holomorphic degree $m-1$ by its $u$-weight, as well as
+antiholomorphic degree $m-1$.

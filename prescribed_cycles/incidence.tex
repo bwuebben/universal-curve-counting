@@ -1,0 +1,274 @@
+\section{Two points on a member of the system}\label{sec:incidence}
+
+We compute the coefficient at $\chi=-2$. By Lemma~\ref{lem:low}
+the images with more than one layer contribute $2+2$, the first
+two from a pencil and the second two from isolated choices of
+layers. For an image in the surface the cokernel has length two.
+By \cite[Prop.~B.8]{PTB} we are left with the incidence
+\[
+ \mathcal H=\{(\xi,T)\in\Hilb^2(S)\times|2C|:\xi\subset T\}.
+\]
+The ambient sign is positive throughout the fixed part. We compute
+first over the members $T=2D$, then over all $T$ by reversing
+the projection.
+
+\subsection{The conic of doubles}
+
+For a reduced member $D$ put $a=e(D)$. At every point of $2D$
+the embedding dimension is two. The punctual length-two schemes
+are therefore a projective line of directions, also at a singular
+point of $D$. Separating distinct pairs and punctual schemes gives
+\begin{equation}\label{eq:square}
+                 e(\Hilb^2(2D))=\binom a2+2a .
+\end{equation}
+This is $-1$ for both $a=-2$ and $a=-1$. At a smooth member
+the only other image is $(D,D)$, and at the reducible one both
+mixed images occur as well. This proves \eqref{eq:two} directly,
+even without very general points, since the layer choices for
+these particular cycles depend only on their components.
+
+For very general points every integral singular member of $|C|$
+has just one ordinary node. Here is a dimension count retaining
+the distinction between a cusp and a node. An integral member is
+the strict transform of a plane sextic with multiplicity two at
+the eight $q_j$ and one at each $p_i$. Its arithmetic genus on
+$S$ is two. Rational plane sextics have dimension at most
+$3\cdot7-1-3=17$, by parametrization. Choosing the eight singular
+points is a finite choice, and the two further points add at most
+two parameters. This is less than the dimension $20$ of the space
+of ordered ten-tuples.
+
+For normalization of genus one, maps of degree six birational
+onto their images depend on at most $1+1+17-1=18$ parameters
+after quotient by translations. The terms count the elliptic
+modulus, the degree-six bundle, the triple of sections up to
+common scalar and the translations. At a specified point the
+condition of zero differential has codimension two, since the
+bundle separates first jets and the two rows of the jet matrix
+must be proportional. Allowing the point to vary leaves dimension
+at most $17$. Again this locus cannot occur for very general
+ten-tuples. Ramification of the normalization map to $S$ would
+persist on composition with the blow-down. Thus the remaining
+singularity of total delta invariant one has two smooth transverse
+branches.
+
+It follows that every integral member has $a=-2$ or $-1$.
+Equation \eqref{eq:square} and the fibre double cancel over each
+such member. Only the two mixed images at $C$ remain in the
+integral over the doubles.
+
+\subsection{Every multiple of the pencil}
+
+The number of singular members was unnecessary for this cancellation.
+It gives us the rest of the series. The smooth members have Euler
+characteristic $-2$, and each singular member has Euler characteristic
+$-1$, including the reducible one. Thus the Euler characteristic
+$15$ of the incidence of the pencil is $-4$ plus the number of
+singular members. There are eighteen integral nodal members and
+one reducible member. The smooth locus of the base has Euler
+characteristic $-17$.
+
+For a smooth member, an integral nodal member and the reducible
+one, respectively, put
+\[
+ S_m=\sum_{\al\vdash m} W_{2,1}(\al),\qquad
+ L_m=\sum_{\al\vdash m}\cN_{\al\al},\qquad
+ R_m=\sum_{\al,\be\vdash m}\cN_{\al\be}.
+\]
+Indeed an integral nodal member has normalization of genus one,
+$a_v=0$ and one loop. Each component of the reducible member has
+$W_{1,0}=1$. By Theorem~\ref{thm:cycle} this gives, for every $m\ge1$,
+\begin{equation}\label{eq:allpencil}
+       \int_{D\in|C|}\vP_{mD}\,de=-17S_m+18L_m+R_m .
+\end{equation}
+At $m=1$ the two nodal expressions coincide and the answer is
+$19-2X$. At $m=2$ they differ. Substitution of the two shapes
+$(2)$ and $(1,1)$ in \eqref{eq:powers}, using
+$2s_{(2)}=p_1^2+p_2$ and $2s_{(1,1)}=p_1^2-p_2$, gives
+\[
+ \begin{aligned}
+ S_2&=X^4-6X^3+8X^2,\\
+ L_2&=X^4-7X^3+14X^2-8X+2,\\
+ R_2&=X^4-7X^3+16X^2-16X+4 .
+ \end{aligned}
+\]
+In $R_2$ the two diagonal choices give $L_2$ and the two
+off-diagonal choices give $2(X^2-4X+1)$. Thus the two mixed
+thickenings of \eqref{eq:two} can be followed through every
+length of the cokernel. The complete series over the doubles is
+\begin{equation}\label{eq:wholeconic}
+        2X^4-31X^3+132X^2-160X+40 .
+\end{equation}
+
+\subsection{Where two points impose only one condition}
+
+Write $L=\OO_S(2C)$. The subscheme $\xi$ imposes either one or two
+conditions on $L$ by base point freeness. Put
+\[
+ \mathcal R=\{\xi\in\Hilb^2(S):
+       \operatorname{rank}(H^0(L)\to H^0(L|_\xi))=1\}.
+\]
+A point of $\mathcal R$ gives an extra unit of Euler characteristic
+in $\mathcal H$, since the fibre jumps from $\PP^2$ to $\PP^3$.
+
+\begin{proposition}\label{prop:rank}
+Under the exclusions of Lemma~\ref{lem:low}, each $\xi\in\mathcal R$
+lies on a unique member of $|C|$. Over each integral member there
+is exactly one such $\xi$. Over $E_1+E_2$ there are two disjoint
+projective lines of choices and one further pair. In particular
+$e(\mathcal R)=6$.
+\end{proposition}
+
+\begin{proof}
+Suppose first that $H^0(\OO_S(C))$ restricts with rank two on
+$\xi$. Its products would span $H^0(L|_\xi)$, since an invertible
+module over the length-two algebra is free of rank one. This rules
+out rank two. Rank zero would mean that $\xi$ is the entire base
+scheme of the pencil. But the two base points are separated by
+$|2C|$. Indeed the map on $E_1+E_2$ takes the components two-to-one
+to distinct lines in a plane. Their common point is the image of
+$p$. The base point on $E_i$ is the zero of the unique section
+of $B_i(p)$, so the square of that section has a double zero there
+and is nonzero at $p$. Thus neither base point maps to the common
+point. This leaves rank one and gives the unique member $D$.
+
+Restriction of $L$ to $D$ is complete by \eqref{eq:system}. If $D$
+is integral, $h^0(L|_D)=3$ and $\chi(L|_D)=3$. Therefore failure
+to impose two conditions is equivalent to
+\[
+ H^1(D,I_{\xi,D}L|_D)\ne0
+ \quad\Longleftrightarrow\quad
+ \Hom_D(I_{\xi,D}L|_D,\omega_D)\ne0 .
+\]
+A nonzero map here is injective because the source is torsion
+free of rank one. The sheaves have equal Euler characteristic,
+so it is an isomorphism. In particular $\xi$ is Cartier even
+if it meets a singularity. The choices are exactly the divisors of
+sections of
+\[
+                  L|_D\otimes\omega_D^{-1}=\OO_D(C-K).
+\]
+There is precisely one up to scalar. Indeed $H^0(-K)=0$ since
+the pencil of cubics through the eight points has different
+members through $p_1$ and $p_2$. Also $H^2(-K)=H^0(2K)^\vee=0$
+and $\chi(-K)=1+K^2=0$. Thus $H^1(-K)=0$ and the restriction
+$H^0(C-K)\to H^0(\OO_D(C-K))$ is an isomorphism for every $D$.
+Compute it on $E_1+E_2$. Each restriction $B_i^2(p)$ has a single
+section up to scalar, nonzero at $p$ since $B_i^2$ is nontrivial.
+Matching the values gives dimension one.
+
+On the reducible member use again the two degree-two maps to
+distinct lines. Each map is unramified at $p$ since
+$B_i^2(2p)\not\cong\OO_{E_i}(2p)$. Their differentials have
+independent images in the plane, so no length-two tangent direction
+at the node is contracted. The degree-two fibres on each component
+give two copies of $\PP^1$. There is also a pair to check across
+the two components. Each has one further point above the common
+image of $p$. Call these points $r_1,r_2$. Of the three pairs in
+$\{p,r_1,r_2\}$, the first two, $\{p,r_i\}$, are already counted
+on the components. The pair $\{r_1,r_2\}$ belongs to neither
+family. Its points have the same image and are distinct from
+the base points. These exhaust the possibilities, since
+the common image is the only point shared by the two lines.
+The incidence with the unique pencil member thus gives
+\[
+             e(\mathcal R)=e(\PP^1\setminus\{[C]\})+2+2+1=6 .
+\]
+
+There is a useful way to recognize the extra pair. Take the unique
+divisor $B\in|C-K|$. It contains no member of $|C|$ since
+$|-K|$ is empty, and neither elliptic component since its section
+is nonzero at $p$. The intersections $B\cap D$ give one choice
+over the entire pencil. On $E_i$ the divisor of the section of
+$B_i^2(p)$ is the point residual to $p$ in the fibre through $p$.
+Thus the extra pair is the continuation of the unique choice on
+the integral members. This gives the same six as $2+2+2$.
+\end{proof}
+
+The same count of distinct pairs and directions as in
+\eqref{eq:square} gives
+$e(\Hilb^2(S))=\binom{13}{2}+2\cdot13=104$.
+The rank calculation gives $e(\mathcal H)=3\cdot104+6=318$.
+Adding the four units from the other layers gives $322$, as
+claimed in Theorem~\ref{thm:pencil}.\qed
+
+\subsection{What changes on taking the logarithm?}
+
+The calculation of $322$ used only the sign and the first
+possible layers. We now ask how much of it contributes to an
+exponent. There are two different products to subtract. First remove the
+products of counts in smaller classes. Then remove the contribution
+of the balanced factor of the pencil itself. We state the second
+operation conditionally to keep it distinct from the geometric counts.
+
+\begin{corollary}\label{cor:exponents}
+For very general points let $F_\gamma$ be the coefficient of
+$Q^\gamma$ in
+$\log(1+\sum_{\beta>0}\vP^{\rm cl}_\beta Q^\beta)$, with effective
+classes as indices. Then
+\[
+ F_{2[C]}=5q^{-4}-52q^{-3}+314q^{-2}+O(q^{-1}).
+\]
+If the class series admits a product in the $A_h(Q^\beta)$ with
+finitely many genera per class, allowing also $h=0$ by the same
+hook formula, the exponents in class $2[C]$ vanish above genus five
+and in genera five, four and three are respectively $5,-96,741$.
+\end{corollary}
+
+\begin{proof}
+We suppress brackets on classes. Since $C$ is ample the decompositions
+are finite. Indeed after fixing a multiple of $C$ that is very ample,
+the Chow varieties of bounded degree have finitely many components.
+Put $\chi_0(B)=-B\cdot(B+K)/2$. We need the least possible Euler
+characteristics for layers of smaller classes.
+
+A divisor $\Gamma$ of $C$-degree one is on the list of
+Lemma~\ref{lem:low} and has just one layer. In degree two the only
+alternative to a single layer is $(\Gamma,\Gamma)$, with increase
+$\Gamma\cdot(\Gamma-K)=0$. In a degree-three class $2C-\Gamma$
+two layers have second layer $\Gamma'$ of degree one, with increase
+\[
+          (2C-\Gamma-\Gamma'-K)\cdot\Gamma'
+              =4-\Gamma\cdot\Gamma'-2p_a(\Gamma')\ge1.
+\]
+Three would have to be equal by ampleness. The relation
+$3\Gamma'+\Gamma=2C$ is impossible by the coefficients of
+$H,f_1,f_2$. Thus in all these cases the minimum is $\chi_0$.
+
+For a decomposition into degrees three and one, the sum of the
+minima is $-2-\Gamma^2$. Equality with $-2$ occurs only at
+$\Gamma=E_i$. Each such component contributes one and the complementary
+class contributes three at its minimum, by \eqref{eq:system} and
+the positive sign there. For two degree-two classes $B,2C-B$
+the sum is $-B^2\ge-2$, with equality only for $B=C$ by Hodge
+index. The class $C$ contributes $-2q^{-1}+O(1)$, since $C$ is
+primitive and its pencil has Euler characteristic two.
+With degrees $2,1,1$ the degree-two class has minimum
+$\chi_0(2C-\Gamma-\Gamma')=-\Gamma\cdot\Gamma'\ge-1$,
+and degree-one classes have nonnegative minima. This also excludes
+four summands. So the logarithm removes
+$2\cdot3+\tfrac12(-2)^2=8$ at order $q^{-2}$.
+
+Only $C$ divides $2C$ properly. The assumed product gives exponent
+$-2$ for $C$ in genus two and zero above, since the product of
+smaller classes cannot reach $q^{-1}$ there. The factors in genera
+zero and one are regular at $q=0$ coefficientwise. As
+$X=q^{-1}(1+q)^2$ and $X_2=4X-X^2$, we obtain
+\[
+ [z^2]\log A_2=2XX_2-\tfrac12 X^2=\tfrac{15}{2}X^2-2X^3 .
+\]
+Through order $q^{-2}$ write $F_{2C}=aX^4+bX^3+cX^2+O(q^{-1})$.
+Matching the three coefficients gives
+\[
+ a=5,\qquad 8a+b=-52,\qquad 28a+6b+c=314 .
+\]
+Thus $b=-92$ and $c=726$. Removing $-2[z^2]\log A_2$ leaves
+$-92-4=-96$ in genus four and $726+15=741$ in genus three.
+\end{proof}
+
+The two mixed curves in \eqref{eq:two} account for the entire third
+coefficient on the conic of doubles. Over the full system even the
+failure to separate two points contributes more than those two curves.
+The extra pair above the crossing in Proposition~\ref{prop:rank}
+shows how a choice made on a smooth member can persist when its two
+points come to lie on different components.

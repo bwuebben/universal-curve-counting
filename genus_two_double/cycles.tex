@@ -1,0 +1,160 @@
+\section{Three circles in a Milnor fibre}\label{sec:cycles}
+
+The equations \eqref{eq:axes} determine a reduced scheme. To
+use them for vanishing cycles we must also understand the
+function in the critical chart. We do this first, and then
+determine the extension classes of the perverse sheaf.
+
+\subsection{From the critical scheme to the function}
+
+\begin{lemma}\label{lem:normal}
+At a point of $\Th$, the function in the smooth chart
+$Y_\Lambda$ is analytically equivalent, up to adding a
+nondegenerate quadratic form in separate variables, to
+\[
+                          (u_1,u_2,s,x,y)\longmapsto sxy .
+\]
+The labels of the three branches can be preserved.
+\end{lemma}
+
+\begin{proof}
+Split off the nondegenerate part of the Hessian by the holomorphic
+Morse lemma with parameters. The kernel of the Hessian is the
+tangent space of the critical scheme, of dimension five by
+\eqref{eq:axes}. The resulting embedding of that scheme into a
+smooth fivefold is minimal. The five coordinates in
+\eqref{eq:axes}, including coordinates $u_1,u_2$ along $\Th$,
+lift to ambient coordinates since their differentials are a
+basis. In these coordinates the Jacobian ideal of the remaining
+function $g$ is $I=(sx,sy,xy)$.
+
+The function vanishes on the critical scheme. In its power
+series in $s,x,y$ each monomial has sum of exponents at least
+two in any two of the variables, since all first derivatives
+vanish on each axis. Hence
+\[
+                        g=a(u)sxy+R,\qquad R\in I^2 .
+\]
+Indeed a monomial missing a variable is divisible by the square
+of the product of the other two. A monomial containing all three
+and of degree at least four also belongs to $I^2$. The coefficient
+$a$ is a unit, since otherwise the partial derivatives would
+fail to generate $I$ modulo the maximal ideal times $I$.
+Absorb $a$ into one coordinate.
+
+For completeness put $g_\tau=sxy+\tau R$, $0\le\tau\le1$.
+The three derivatives in $s,x,y$ are an invertible matrix times
+$(xy,sy,sx)^{\mathsf t}$ near the point, uniformly in $\tau$.
+The matrix differs from the identity by entries vanishing on
+$\Th$. Write $R$ in these derivatives with coefficients in $I$.
+The vector field with their negatives as coefficients satisfies
+$\partial_\tau g_\tau+dg_\tau(V_\tau)=0$. Its local flow fixes
+the three axes pointwise and removes $R$. This proves the lemma.
+\end{proof}
+
+\subsection{The local restriction maps}
+
+Write sheaves on closed subspaces also for their extensions by
+zero. Put
+\[
+       \cA=\Q_\Th[2],\qquad
+       \cB=\Q_N[3]\oplus\Q_{Z_+}[3]\oplus\Q_{Z_-}[3].
+\]
+The following two sequences are in the abelian category of
+perverse sheaves. They will be used separately.
+
+\begin{proposition}\label{prop:layers}
+There is a $\G$-equivariant filtration
+$\cA\subset\cW\subset\ph$ with exact sequences
+\begin{equation}\label{eq:layers}
+ 0\longrightarrow\cA\longrightarrow\cW\longrightarrow\cB
+       \longrightarrow0,\qquad
+ 0\longrightarrow\cW\longrightarrow\ph\longrightarrow\cA
+       \longrightarrow0 .
+\end{equation}
+The actions on the displayed constant sheaves are the natural
+ones. On each summand for $X_0=N,Z_+,Z_-$ the connecting map
+$\cB\to\cA[1]$ is a nonzero multiple of restriction.
+The extension of the top layer by the middle layer is dual
+to the lower extension. In particular its maps are nonzero
+multiples of the Gysin maps.
+\end{proposition}
+
+\begin{proof}
+On the smooth part of each component the vanishing cycles form
+a rank-one local system in degree $-3$. Consider a transverse
+slice at a point of $\Th$. Lemma~\ref{lem:normal} and
+Thom--Sebastiani reduce the calculation to $sxy$. The Milnor
+fibre $sxy=\epsilon$ in a small polydisk retracts to a two-torus.
+The logarithms of the radii range over a convex region and the
+arguments have fixed sum. In a normal slice to a punctured axis
+the Milnor fibre retracts to a circle. As the point travels
+around that axis, the orientation of the circle is unchanged.
+Thus the three local systems extend separately over $\Th$ in
+their respective components. Since $N$ and $Z_\pm$ are simply
+connected, each extension is constant.
+
+The stalks on $\Th$ are given by the reduced cohomology of the
+two-torus, of ranks two and one in sheaf degrees $-3$ and $-2$.
+In degree $-3$ the map to the three nearby ranks is restriction of
+$H^1$ to three circles. To see the maps, keep one coordinate
+near a fixed nonzero value and let the other two run round the
+annulus where their product is prescribed. In the lattice of
+argument changes of the torus the circles are
+\begin{equation}\label{eq:circles}
+                   (0,1,-1),\quad(-1,0,1),\quad(1,-1,0).
+\end{equation}
+These inclusions of smaller Milnor fibres compute the
+generization maps. Their only relation is their sum, so the
+dual map has image a plane given by one equation with all
+coefficients nonzero.
+
+It follows that the ordinary cohomology sheaf
+$\cR=\mathcal H^{-3}(\ph)$ fits into
+\begin{equation}\label{eq:ordinarylayers}
+ 0\longrightarrow\cR\longrightarrow
+ \Q_N\oplus\Q_{Z_+}\oplus\Q_{Z_-}
+ \xrightarrow{\ \rho\ }\Q_\Th\longrightarrow0 .
+\end{equation}
+Indeed the map to the three extended local systems is injective
+on every stalk by \eqref{eq:circles}. Its cokernel is a rank-one
+local system on the simply connected $\Th$. Each entry of $\rho$
+is a nonzero scalar times restriction. The only other cohomology
+sheaf is $\mathcal H^{-2}(\ph)=\Q_\Th$, again by simple
+connectedness.
+
+Set $\cW=\cR[3]$. Rotating the triangle of
+\eqref{eq:ordinarylayers} gives the first sequence in
+\eqref{eq:layers} and shows that $\cW$ is perverse. Ordinary
+truncation gives the second. The displayed filtration has only two simple factors
+supported on $\Th$, both isomorphic to $\cA$. Moreover
+$\Hom(\cW,\cA)=0$ by ordinary degrees. Every quotient
+of $\ph$ supported on $\Th$ factors through $\ph/\cW$,
+since a nonzero image of $\cW$ there would have a simple
+quotient $\cA$. Verdier self-duality now identifies the
+bottom copy with the largest subobject supported on $\Th$.
+It exchanges the two extensions modulo the remaining layer,
+and the dual of restriction is Gysin.
+
+\smallskip
+\noindent\emph{The action on the layers.}
+There is one sign to determine. On $N\setminus\Th$ the
+orientation local system compares the ambient canonical line
+with $K_N$ through the determinant of the transverse Hessian
+\cite[Theorem~6.9]{BBDJS}. Both lines have equivariant
+trivializations there. For the ambient line use \eqref{eq:det}.
+For $K_N$ use \eqref{eq:anticanonical} and the section defining
+$\Th$. The comparison of their squares is an invertible regular
+function on $N\setminus\Th$. Such a function is constant. Its
+divisor on the projective $N$ would be a multiple of the
+irreducible ample divisor $\Th$, and a principal divisor of
+this form is zero. A constant square root therefore gives a
+$\G$-invariant comparison. This proves that the constant sheaf
+on the bundle branch has its natural action.
+
+All three components are preserved by $\G$. Each nonzero entry
+of $\rho$ identifies the possible character on that branch
+with the character on the cokernel. The bundle branch fixes
+them all to be trivial. Duality fixes the last character as
+well. This proves the equivariant assertion.
+\end{proof}

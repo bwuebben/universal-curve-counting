@@ -1,0 +1,278 @@
+\section{Three components and a surface}\label{sec:surface}
+
+Throughout this section cohomology denotes ordinary rational
+cohomology unless compact supports are indicated. We first study
+stable bundles and then allow the underlying bundle to become
+unstable. This order keeps track of the divisor classes needed in
+\eqref{eq:heart}.
+
+\subsection{A divisor on the moduli space of bundles}
+
+By the description of Newstead and Desale--Ramanan
+\cite{New,DR}, $N$ is a smooth intersection of two quadrics in
+$\PP^5$. We use the equivariant form in
+\cite[Appendix, Theorem~A.14 and Proposition~A.15]{IP}.
+Changing odd determinant by a square is harmless. The group
+$\G$ acts by changes of an even number of signs in simultaneous
+diagonal coordinates, modulo the common sign. In particular
+\begin{equation}\label{eq:N}
+       \dim H^i(N)=(1,0,1,4,1,0,1)\quad(0\le i\le6),
+             \qquad H^\bullet(N)^\G=H^\bullet(N).
+\end{equation}
+Indeed Lefschetz gives all Betti numbers except the middle one,
+and $c(TN)=(1+H)^6/(1+2H)^2$ for the hyperplane class $H$ gives
+Euler characteristic zero. Each nonidentity element can be
+represented by two sign changes. Its fixed $\PP^1$ misses $N$
+since the pencil has distinct eigenvalues. Its fixed $\PP^3$
+cuts out a smooth intersection of two quadrics of genus one.
+Thus its Lefschetz number is zero. The trace on $H^3$ is four,
+so the involution acts trivially. We will also use simple
+connectedness and $\Pic(N)=\mathbb Z H$, again by Lefschetz.
+
+Serre duality and Riemann--Roch identify the two dimensions
+\[
+        h(E)=h^0(\adE\otimes L_-)=h^0(\adE\otimes L_+).
+\]
+Let $\Th$ be the determinantal locus $h(E)>0$ in $N$.
+
+\begin{lemma}\label{lem:pencil}
+One has $h(E)\le1$ for every $E\in N$.
+\end{lemma}
+
+\begin{proof}
+Suppose that there is a pencil of $L_-$-fields. Its determinant
+is a binary quadratic form with values in a one-dimensional
+space, hence has a zero over $\C$. Write $\theta$ for the
+resulting nonzero nilpotent field. Its kernel $A$ has degree
+zero, and $E/A=A L_-$ by Lemma~\ref{lem:one}.
+
+Any trace-free $L_-$-field preserving $A$ is a multiple of
+$\theta$. In fact both diagonal entries vanish since
+$H^0(L_-)=0$, and the remaining entry is a scalar. A second
+independent field $\psi$ therefore has nonzero entry from $A$
+to $(E/A)L_-$. Thus $\tr(\theta\psi)\ne0$ and
+\[
+ \det(x\theta+y\psi)=y\big(y\det\psi-x\tr(\theta\psi)\big)
+\]
+has a second, distinct zero. Its kernel $A'$ is distinct from
+$A$. The map $A\oplus A'\to E$ has a cokernel of length one,
+say at $p$. Consequently $AA'=\Lambda(-p)$. Squaring and using
+$A^2=(A')^2=\Lambda L_-^{-1}$ gives
+$L_-^2=\OO_C(2p)$, contrary to \eqref{eq:general}.
+\end{proof}
+
+\begin{proposition}\label{prop:axes}
+The locus $\Th$ is a smooth anticanonical divisor. Near every
+point of $\Th$ the space $\M$ is analytically a smooth surface
+times the three coordinate axes. The axes correspond to the
+bundle and the two field directions.
+\end{proposition}
+
+\begin{proof}
+Use a local family on $N$ and represent the derived pushforward
+of $\adE\otimes L_-$ by a two-term complex of bundles of equal
+rank. At a point of $\Th$ cancel an invertible minor. What remains
+is a single entry $s$, zero at that point. The dual complex,
+with degrees adjusted to zero and one, represents the other
+field by Serre duality. Let $\theta_\pm$ generate the two
+kernels at the point. The differential of $s$ is, up to the
+choice of bases, the functional
+\begin{equation}\label{eq:commutator}
+ H^1(\adE)\longrightarrow\C,\qquad
+       a\longmapsto \langle a,[\theta_-,\theta_+]\rangle .
+\end{equation}
+Indeed the obstruction to lifting $\theta_-$ under a change of
+transition matrices by a cocycle $a_{ij}$ is represented by
+$[a_{ij},\theta_-]$. Pairing it with $\theta_+$ gives the
+formula. It is nonzero by Lemma~\ref{lem:one}, applied with
+the other field initially zero. Hence $s$ is a coordinate.
+
+Before imposing commutation the two fields are parametrized by
+$x,y$ with $sx=sy=0$. Here $x$ is the plus field. Their bracket
+is $xy$ times a vector with a nonzero entry along the divisor
+near our point by \eqref{eq:commutator}. This expression is
+well defined because $sxy=0$ in the incidence scheme. More
+explicitly the bracket takes values in the bundle with fibres
+$H^0(\adE\otimes K_C)$, dual to the tangent bundle of $N$.
+Its coefficient on $s=0$ is the bracket of the two generators.
+Thus commutation imposes precisely $xy=0$. The complexes compute
+kernels after base change and the scalar automorphisms act
+trivially, so the resulting equations
+\begin{equation}\label{eq:axes}
+                         sx=sy=xy=0
+\end{equation}
+hold as equations of schemes.
+
+The determinant section defining $\Th$ is a section of
+$(\det R\Gamma(\adE\otimes L_-))^{-1}$. Twisting $\adE$ by
+$L_-$ changes its determinant of cohomology only by a fixed
+line. To see this, write $L_-$ as a difference of effective
+divisors and apply the point sequences as in \eqref{eq:det}.
+Since $H^0(\adE)=0$ and $H^1(\adE)=T_E N$, we obtain
+\begin{equation}\label{eq:anticanonical}
+                   \OO_N(\Th)\simeq K_N^{-1}
+\end{equation}
+equivariantly for $\G$. The section cannot vanish identically
+by \eqref{eq:commutator}, and it cannot be nowhere zero since
+$K_N^{-1}=\OO_N(2)$. This proves the assertion.
+\end{proof}
+
+In particular $\Th$ is connected and simply connected by
+Lefschetz, and $K_\Th$ is trivial by adjunction. Denote the line
+bundles of fields along $\Th$ by $\cL_\pm$. On the open of
+stable underlying bundles the field components are their total
+spaces. Formula \eqref{eq:commutator} identifies
+\begin{equation}\label{eq:conormal}
+              \cL_+\otimes\cL_-\simeq N_{\Th/N}^\vee .
+\end{equation}
+Indeed the derivative pairs a normal displacement with the two
+generators perfectly, independently of their trivializations.
+
+\subsection{The two families of surfaces}
+
+We give the calculation for $L=L_-$, writing $\phi$ for the
+nonzero field. The other sign works with exactly the same
+hypotheses. Near such a point there are no infinitesimal
+commuting fields in the other direction. This follows from
+Lemma~\ref{lem:one} on the special fibre and then by induction
+over square-zero extensions. The deformation complex is therefore
+\[
+               [\,\adE\xrightarrow{[\phi,-]}\adE\otimes L\,].
+\]
+Its zeroth hypercohomology vanishes by stability and its second
+is dual to the space in Lemma~\ref{lem:one}. Its Euler
+characteristic is $-3$. Thus the nonzero field locus is smooth
+of dimension three, also when $E$ is unstable. Together with
+\eqref{eq:axes} this proves reducedness.
+
+For $0\ne b\in H^0(L^2)$ the spectral curve
+$p:\widetilde C\to C$ defined by $w^2=b$ is a smooth connected
+double cover branched at two points, of genus four. Giving the
+field makes $E$ a torsion-free rank-one module on this curve,
+hence the pushforward of a line bundle $F$. Conversely this
+construction gives a stable pair, as the generic field has no
+invariant line over the function field. The determinant and
+degree conditions are
+\[
+                   \deg F=2,\qquad \Nm F=\Lambda L .
+\]
+The fibre $P_-$ is a torsor under the Prym surface. The norm
+kernel is connected by \cite[Theorem~1.1]{HP}. Indeed the
+kernel of pullback on $\Pic^0(C)$ is trivial, since for
+nontrivial $\eta$ of degree zero
+$H^0(p^*\eta)=H^0(\eta)\oplus H^0(\eta L^{-1})=0$.
+The group $\G$ acts by translations. A circuit about zero
+changes a chosen square root of the parameter by a sign. Thus
+the monodromy on the torsor is pullback by the deck involution
+$\sigma$. From $\sigma^*F=p^*\Nm(F)\otimes F^{-1}$ we find
+\begin{equation}\label{eq:prym}
+ \dim H^a(P_-)=\binom4a,\qquad
+ \text{monodromy on }H^a(P_-)=(-1)^a,\qquad
+ \G\text{ acts trivially}.
+\end{equation}
+
+It is useful to see exactly which bundles were omitted by
+working over $N$. A line $B_0$ of degree at least one in
+$p_*F$ gives a nonzero map $p^*B_0\to F$. Degrees force an
+isomorphism and $\deg B_0=1$. Hence
+$B_0=AL$ with $A^2=\Lambda L^{-1}$. For every such $A$ the
+exceptional pair belongs to the section
+\begin{equation}\label{eq:sections}
+ E=A\oplus AL,\qquad
+ \phi=\begin{pmatrix}0&b\\1&0\end{pmatrix},
+                         \qquad b\in H^0(L^2).
+\end{equation}
+There are sixteen choices of $A$, permuted simply transitively
+by $\G$.
+
+Over zero, a nonzero nilpotent field is described by
+\begin{equation}\label{eq:extension}
+                 0\longrightarrow A\longrightarrow E
+                          \longrightarrow AL\longrightarrow0 ,
+\end{equation}
+with the quotient identified with $AL$ by the field itself.
+An isomorphism acts by the same scalar on both ends, so the
+parameter is an extension class in
+$H^1(L^{-1})\simeq\C^2$. Conversely every class works since
+the only generic invariant line is the kernel. This description
+holds in families by taking the kernel of the everywhere rank-one
+field and locally identifying it with $A$. The common scalar
+does not change the parameter. Only the split extension has an
+unstable underlying bundle. Indeed any subline of degree at
+least one must map isomorphically to the quotient.
+
+Let $Z_\pm$ be the closures of the families over the punctured
+lines. These contain the entire loci where the respective
+fields are nonzero. The
+nonzero nilpotent strata have dimension two and cannot form
+components of the smooth threefolds. Over stable bundles the
+closures include their zero sections by \eqref{eq:axes}.
+We have proved
+\begin{equation}\label{eq:union}
+ \M=N\cup Z_+\cup Z_-,\qquad
+ N\cap Z_+=N\cap Z_-= Z_+\cap Z_-=\Th .
+\end{equation}
+The complement of $\Tot_\Th(\cL_\pm)$ in $Z_\pm$ consists of
+the sixteen sections \eqref{eq:sections}, of complex codimension
+two. Thus $Z_\pm$ are simply connected, since loops and homotopies
+can be moved off these sections. Their fibres $Z_{\pm,0}$ at
+zero consist of $\Th$ and sixteen disjoint open affine planes.
+
+\subsection{Seven classes and a plane}
+
+For each choice of $A$ the nonsplit extensions in
+\eqref{eq:extension}, with the field forgotten, trace out a curve
+$\ell_A$ in $\Th$. Their parameter space is
+$\PP H^1(L^{-1})=\PP^1$. Its map is injective because the field
+is unique up to a scalar and recovers its kernel. Curves for
+distinct $A$ are disjoint for the same reason. These are exactly
+the zeros of the determinant on the line of fields, regarded as
+a section of $\cL_-^{-2}$ after choosing a basis of $B_-$.
+Thus $-2\nu_-$ is a positive integral combination of the sixteen
+curves, where $\nu_-=c_1(\cL_-)$ is also the normal class of
+$\Th$ in $Z_-$. The inverse to the parametrization is regular on the reduced
+zero locus. Locally choose a nonvanishing generator of the line
+of fields. Its kernel is a family of copies of $A$ up to a line
+from the base, and its quotient is identified by the field as
+in \eqref{eq:extension}. A different generator rescales the
+resulting nonzero extension class. Its projective class is thus
+a well-defined morphism and is inverse on closed points, hence
+on the reduced curve. Hence each curve is a smooth rational
+curve on the surface with trivial canonical bundle and has square
+$-2$ by adjunction.
+
+It follows for both signs that $\nu_\pm^2<0$. Since $h$ is
+ample, \eqref{eq:conormal} gives
+\begin{equation}\label{eq:plane}
+       D=\langle h,\nu_+,\nu_-\rangle,\qquad
+       h+\nu_++\nu_-=0,\qquad \dim D=2 .
+\end{equation}
+
+We also need the group action on the cohomology of the surface.
+The tangent sequence for the two quadrics gives $c_2(N)=3H^2$.
+By \eqref{eq:anticanonical}, $c_2(\Th)=3H^2|_\Th$, of degree
+$24$. Thus $b_2(\Th)=22$ and the odd cohomology vanishes.
+The complement of the sixteen curves in $\Th$ is the quotient
+of $P_-$ minus the sixteen exceptional points by $\sigma$.
+Indeed the determinant of a nonnilpotent field can be scaled
+to the chosen $b$ in two ways, interchanged by $\sigma$.
+The quotient description follows in families by choosing the
+square root locally. Removing points does not change compactly
+supported cohomology in degree two. By \eqref{eq:prym} the
+complement therefore contributes six trivial representations
+in degree two. In the exact sequence with the sixteen curves
+the next map is onto their $H^2$, since the dimensions are
+$22=6+16$. Consequently
+\begin{equation}\label{eq:representations}
+        H^2(\Th)\simeq\Q^6\oplus\Q[\G],
+      \qquad V=H^2(\Th)^\G,\qquad \dim V=7 .
+\end{equation}
+Finally the affine planes in $Z_{\pm,0}$ contribute only in
+compact degree four. These fibres are projective. Their odd
+cohomology vanishes and in degrees zero, two and four we have
+\begin{equation}\label{eq:central}
+ H^0=\Q,\qquad H^2(Z_{\pm,0})\xrightarrow{\ \sim\ }H^2(\Th),
+ \qquad H^4\simeq\Q\oplus\Q[\G].
+\end{equation}
+Here the middle isomorphism is restriction. It is the reason
+one can compute the gluing on $\Th$.

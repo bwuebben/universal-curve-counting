@@ -1,0 +1,275 @@
+\section{Introduction}
+
+A compactly supported pure one-dimensional sheaf on a split local
+Calabi--Yau curve can be described by a bundle on the curve with two commuting Higgs fields, one for each
+normal direction. A formula for refined stable pairs on the same
+threefold is a sum over partitions. What do the partitions record
+about the sheaves?
+
+One answer comes from the images of successive powers of a nilpotent
+field. The ranks of the successive quotients are the row lengths of
+a partition. We shall use this observation to compare two counts
+as the degrees of the normal lines vary. The comparison is especially
+useful when both lines have positive degree. In that range a
+restriction on the underlying bundle used in the known counting
+formula can exclude even the structure sheaf of a double curve.
+
+\subsection{A double curve and its generators}
+Let $M$ be a line bundle of degree one on a curve of genus two.
+There is a double structure on the curve whose algebra, as a bundle
+on the curve, is
+\[
+                    E=\mathcal O_C\oplus M^{-1}.
+\]
+Multiplication by the fibre coordinate gives a field
+$\theta:E\longrightarrow E\otimes M$. It takes the first summand
+isomorphically to the twist of the second and kills the second.
+A count confined to bundles with no quotient of negative slope would
+discard this example. Yet the bundle of generators of the algebra
+over the zero section is just
+\[
+                E/\theta(E\otimes M^{-1})=\mathcal O_C .
+\]
+In fact the double, with its other normal field zero, is stable.
+The only invariant line at the generic point is the second summand,
+of degree $-1$.
+
+To see how the restriction arises, write $L=K_C M^{-1}$ for the
+other normal line. Chuang, Diaconescu and Pan \cite[\S2.2]{CDP}
+proposed a relation between refined pair invariants and the
+cohomology of Hitchin moduli
+spaces for twists of degree $2g-2+p$ with $p\ge0$, canonical at
+$p=0$. For $\deg L>2g-2$ the arithmetic calculation of Mozgovoy
+and Schiffmann \cite{MS} and Mozgovoy and O'Gorman \cite{MO}
+passes by Serre duality from $L$-fields to $M$-fields. Two
+simplifications occur. Since $\deg M<0$, every $M$-field is
+nilpotent. Moreover, if the sheaf of generators
+$E/\theta(E\otimes M^{-1})$ has no quotient of negative degree,
+the same holds for $E$. Indeed each successive layer is a quotient
+of the generators tensored with a nonnegative power of $M^{-1}$.
+
+When $\deg M>0$ both simplifications fail. We require nilpotence
+explicitly and impose the degree condition on the generators alone.
+This retains the double above. More generally it allows the same
+chains of quotients to be counted for every twist. Changing the
+degree of $M$ then changes the contribution of a chain by a single
+monomial.
+
+\subsection{Counting in the two normal directions}
+
+Write $b=g-1$ and fix a smooth projective geometrically connected
+curve $C$ of genus $g$. Put
+\begin{equation}\label{eq:degrees}
+ X=\operatorname{Tot}_C(L\oplus M),\qquad
+ L=K_C M^{-1},\qquad
+ (\deg L,\deg M)=(b+a,b-a)=(2b+p,-p).
+\end{equation}
+Thus $p=a-b$. There is no restriction on the integer $a$. A
+coherent sheaf $G$ on $C$ is \emph{positive} if each of its
+positive-rank quotients has nonnegative degree. In particular every
+torsion sheaf is positive. Write $\cB_{p,r,d}$ for the stack of
+rank $r$, degree $d$ vector bundles with a nilpotent $M$-field
+$\theta$ such that
+\[
+               G_0=\cok(E\otimes M^{-1}\xrightarrow{\theta} E)
+               \quad\text{is positive}.
+\]
+The notation records only the degree of $M$. Independence of the
+choice of $M$ in the count will follow from the proof.
+
+First work over $\F_v$. Let $T=\sqrt v$, write $J=\#\Jac(C)(\F_v)$
+and group the Frobenius roots of the numerator of the zeta function
+into pairs $\alpha_i,v/\alpha_i$ for $1\le i\le g$. Count a stack
+with weight the reciprocal of the order of the automorphism group.
+Form the series
+\begin{equation}\label{eq:B}
+ B_p(w,z)=1+\sum_{r\ge1,\ d\in\Z}
+             (-T)^{pr^2}\#\cB_{p,r,d}\, w^r z^d .
+\end{equation}
+Each rank coefficient is a Laurent series in $z$. We use the
+plethystic logarithm $\PL$ with field extensions acting on counts
+as explained in Section~\ref{sec:tail}.
+
+\begin{theorem}\label{thm:tail}
+For every $p\in\Z$ and every rank $r\ge1$, the coefficient
+\[
+                 (v-1)[w^r z^d]\PL B_p
+\]
+is constant for all sufficiently large $d$, including degrees
+having a common factor with $r$. Its value is
+\begin{equation}\label{eq:answer}
+ (-1)^{pr} T^{1-g} J\,
+ \om(T^{-1},T^{-1};-\alpha_1/T,\ldots,-\alpha_g/T),
+\end{equation}
+where $\om$ is the integral Laurent polynomial of
+Section~\ref{sec:characters}. A sufficient bound is
+$d\ge \binom r2(2b+\max\{p,2N+2\})$ with
+$N=2r^2(1+\binom r2)$.
+\end{theorem}
+
+The assertion concerns a tail of the series in the degree of the
+bundle, with no coprimality condition. The choice of field matters
+already for $M=\mathcal O_C$. The unrestricted canonical Higgs
+invariant in the convention of \cite[Remark~4.5]{MO} is then $v$
+times our answer. In rank one the missing affine line parametrizes
+scalar endomorphisms, of which only zero is nilpotent.
+
+\subsection{Why the count can be continued}
+
+Let the ranks of successive layers of the image filtration of
+$\theta$ be $b_0,b_1,\ldots$. Remove the twists so that the layers
+form a sequence of surjections beginning with $G_0$. Restoring the twists adds $p\sum i b_i$ to the degree of $E$.
+The change in the volume of the extensions is computed by
+Riemann--Roch using the flag formula of Mozgovoy and Schiffmann
+\cite[Proposition~5.2]{MS}. For fixed ranks the whole contribution to \eqref{eq:B} changes from its
+value at $p=0$ by the factor
+\begin{equation}\label{eq:key}
+          \left((-T)^{\sum b_i^2}z^{\sum i b_i}\right)^p .
+\end{equation}
+In rank two the two factors are $T^{4p}$ and $T^{2p}z^p$.
+The first comes from a zero field on a bundle. The second includes
+our double, which at $p=-1$ accounts for the power $z^{-1}$.
+The calculation must also allow torsion in the layers, even when
+$E$ is locally free.
+
+At fixed rank a finite sum of powers of this kind satisfies a
+linear recurrence in $p$. The logarithm introduces products and
+field extensions but still only finitely many bases. On the
+partition side the exponents have a direct interpretation. If the
+row lengths are $b_i$, the number of boxes above each box sums to
+$\sum i b_i$, while twice the sum of the arm lengths plus the size
+of the diagram is $\sum b_i^2$. These are exactly the two statistics
+in the Macdonald eigenvalue after normalization. Mellit's
+admissibility theorem \cite{Me} permits specialization of the
+normalized logarithm even though individual terms may have poles. We take the limit in the recurrence,
+where coincident roots are harmless. For instance in rank two,
+putting $U$ for the shift, the logarithm on the counting side is
+annihilated by
+\[
+         (U-T^4)(U-T^2z)(U-T^2)(U+T^2).
+\]
+The last two roots come from the square of the rank-one term
+and its second Adams operation. On the partition side $z$ is
+replaced by an auxiliary letter which tends to one. The double
+root at $T^2$ then allows a term proportional to $pT^{2p}$.
+
+There remains an apparent difficulty. The comparison in Lemma~\ref{lem:known}
+for $p\ge3$ only determines a tail in $d$, and its starting point
+increases with $p$. To see the way around this, consider one
+factor of a recurrence, $F_{p+1}-\lambda z^k F_p$ with $k\ge0$.
+Solving backwards involves $z^{-k}$. An error supported below
+a degree bound stays below that bound. A finite interval of
+positive twists therefore suffices for the entire negative
+half-line. This is the reason for retaining the variable $z$
+until the last step.
+
+\subsection{Two specializations of one polynomial}
+The Laurent polynomial $\om$ has variables $q,t$ and $g$ further
+variables $u_i$ recording the contribution of the curve.
+Section~\ref{sec:characters} constructs it from a partition sum
+by taking the plethystic logarithm and dividing by the common
+contribution $\mathsf C$ of a corner box. The order of these
+operations matters because $\mathsf C$ has a pole along $q=t$.
+
+At $u_i=-t$, Monavari's formula \cite[Theorem~1.4 and
+Corollary~1.8]{Mon} identifies the partition sum with the refined
+stable-pair series after the change of sign in curve degree specified
+in \eqref{eq:PT}. The evaluation in \eqref{eq:answer} instead sets
+$q=t=T^{-1}$ and retains the Frobenius roots. It is this second
+evaluation that has an interpretation in terms of stable sheaves.
+
+\subsection{The invariant of sheaves}
+
+A compactly supported pure one-dimensional sheaf on $X$ is finite
+over $C$. Its pushforward is a vector bundle $E$ with commuting
+fields $\theta$ in $M$ and $\eta$ in $L$. Indeed the fibres of the
+support are both affine and proper, and torsion in $E$ would give
+a zero-dimensional subsheaf. Conversely such fields make $E$ a
+module over the symmetric algebra of $M^{-1}\oplus L^{-1}$.
+Stability for the slope $d/r$ tests subbundles preserved by both
+fields. The Euler characteristic of the sheaf is $d-br$.
+
+We distinguish the $M$ direction by requiring $\theta$ to be
+nilpotent. In geometric terms the projection of the support to
+$\operatorname{Tot}(M)$ lies on the zero section. The other
+projection may move. This distinction is visible even on a line
+bundle. The first field must vanish and the second ranges over
+$H^0(C,L)$.
+
+Over $\mathbb C$ we use a critical presentation adapted to this
+projection. Allow poles in $\theta$ and pair its polar part with
+a dual variable. The critical equations recover exactly the two
+commuting fields. Section~\ref{sec:chart} defines the normalized
+integral $\inv^M_{r,d}$ of the difference between the special
+and nearby fibres on the stable locus with $\theta$ nilpotent.
+Normalization removes the scalar automorphisms. Write $E_c$ for
+the compactly supported Hodge--Deligne polynomial, with
+$T^2=xy$ in its target.
+
+\begin{theorem}\label{thm:hodge}
+If $\gcd(r,d)=1$, the adapted integral is independent of the
+sufficiently positive choices in its construction. It comes from
+ordinary classes with a formal square root of the Lefschetz class, and
+\begin{equation}\label{eq:hodge}
+ E_c(\inv^M_{r,d})=
+ T^{-g}(1-x)^g(1-y)^g\,
+ \om(T^{-1},T^{-1};-x/T,\ldots,-x/T).
+\end{equation}
+In particular this expression is independent of $d$. For the
+presentation adapted to nilpotent $\eta$, replace $a$ by $-a$.
+\end{theorem}
+
+Under the action of weights $(1,-1)$ on $(L,M)$ the two loci
+are those admitting a limit at zero and infinity respectively.
+On the second locus the polynomial in \eqref{eq:hodge} becomes
+$\om(T,T;-x/T,\ldots,-x/T)$ by \eqref{eq:dual}.
+There is a quick way to check the convention. In rank one
+$\theta=0$, and positivity requires $d\ge0$. The count in
+Theorem~\ref{thm:tail} is $(-T)^p J$, since the Picard variety
+has $J$ points and the scalar group has $v-1$. The corresponding
+factor beside the normalized Jacobian in \eqref{eq:hodge} is
+$T^a$ at zero and $T^{-a}$ at infinity. The choice of end can
+therefore be detected on the zero section.
+
+For the balanced genus-two example, writing $u_1=u$ and $u_2=s$,
+we obtain
+\begin{equation}\label{eq:double}
+ \Omega^0_{2,2}=(t+t^{-1})(q^2+1+q^{-2})+u+u^{-1}+s+s^{-1}.
+\end{equation}
+The stable-pair evaluation is $(t+t^{-1})(q^2-1+q^{-2})$.
+The factor beside the normalized Jacobian in \eqref{eq:hodge} is
+\[
+              T^3+2T+2T^{-1}+T^{-3}-2(x+y)/T .
+\]
+The stable-pair evaluation combines the middle terms of the first
+product with the four terms coming from the curve. The two
+contributions can no longer be read separately from the answer.
+
+\subsection{Passing from one field to two}
+The obstruction to using the arithmetic count directly is that
+stability depends on both fields. Integrating over $\eta$ on the
+stable locus need not give the count of $\theta$ alone. We first
+integrate over \emph{all} commuting pairs for which $\theta$ is
+nilpotent and its generators are positive. This condition depends
+only on $\theta$. In the critical presentation the integral identity
+of Nicaise and Payne \cite{NP} reduces the calculation to the
+ordinary stack of such fields.
+
+We may also stratify the same pairs by the high slopes in their
+Harder--Narasimhan filtrations. Positivity of the generators passes
+to quotients and is preserved by extensions. For each filtration
+the integral factors over the graded pieces by Bu's local identity
+\cite{Bu}. The two off-diagonal tangent dimensions agree after
+subtracting the changes of frame, so no further power of the
+Lefschetz class occurs. Taking the ordinary logarithm in large
+degree now isolates the stable contribution when $r$ and $d$ are
+coprime. Tensoring by a line bundle returns us to any degree in
+the same residue class. Section~\ref{sec:compare} applies Katz's
+theorem to the resulting ordinary classes.
+
+Kinjo and Koseki \cite[Theorem~1.7]{KK} prove $\chi$-independence
+for cohomological BPS invariants of local curves.
+Theorem~\ref{thm:hodge} computes a specified integral for one
+projection at a time. A comparison of the two orientations and a
+cohomological realization of the separate $q$- and $t$-gradings
+remain open.

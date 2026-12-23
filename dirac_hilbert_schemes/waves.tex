@@ -1,0 +1,254 @@
+\section{A trace at two scales}\label{sec:waves}
+
+Take $\ga$ in the compact torus of the action, with $x,y$
+multiplicatively independent. They generate a dense cyclic
+subgroup as a pair in the two-torus. In particular the fixed
+points are precisely the monomial ideals. We show that the
+same number can be evaluated on the tangent spaces there and
+on the spaces $R_\al$ in \eqref{eq:limit}. Throughout the section
+$f$ is even and Schwartz with Fourier transform supported in
+$[-L,L]$. We keep $f(0)$ in the calculation.
+
+\subsection{Localization by propagation}
+The operator $f(sD_m)$ has propagation at most $Ls$, meaning
+that its kernel vanishes at distances greater than $Ls$.
+Indeed for a bounded truncated distance function $\rho$ and
+$b>0$, conjugation of $D_m$ by $e^{b\rho}$ changes it by
+$-bc(d\rho)$, of norm at most $b$. The norm of the conjugated
+wave group at time $t$ is at most $e^{b|t|}$ by differentiating
+the squared norm on the domain. Taking distance from the initial
+support and letting $b\to\infty$ proves the speed bound.
+Fourier inversion gives the assertion. The kernel is smooth,
+since $D_m^i f(sD_m)D_m^j$ is bounded for all $i,j$. More
+explicitly, on compact coordinate balls elliptic estimates and
+Sobolev embedding bound evaluation of any fixed derivative by
+a sufficiently high graph norm. Using the dual bound for point
+masses and their derivatives in the other variable gives smoothness
+in both variables. The same reasoning applies to differentiation
+in $s$ on compact subintervals of $(0,\infty)$.
+
+We have
+\begin{equation}\label{eq:move}
+                  d(p,\ga p)\ge c_\ga r(p)-C_\ga .
+\end{equation}
+Otherwise choose $r(p_j)\to\infty$ with displacement $o(r(p_j))$.
+Use upper triangular representatives as in \eqref{eq:r}.
+Lift paths realizing the distances horizontally. The Euclidean
+distance between the initial data and a unitary translate of
+the rotated data is at most the path length. Divide by $r(p_j)$
+and take a subsequence, including a limit of the unitary changes
+of basis. The limits are diagonal pairs with joint spectrum of
+norm one by \eqref{eq:r}, conjugate to their rotations.
+Thus $\ga$ permutes a finite set containing a nonzero point,
+contrary to the choice of $x,y$.
+
+The diagonal of $\ga f(sD_m)$ is consequently supported on a
+compact set, the set of points with $d(p,\ga p)\le Ls$.
+Define
+\begin{equation}\label{eq:trace}
+ I_{m,f}(s)=\int_{X_m}\operatorname{str}
+           [\ga f(sD_m)](p,p)\dd\mathrm{vol}(p) .
+\end{equation}
+Here $\operatorname{str}$ denotes the fibre supertrace.
+For a smooth compactly supported real cutoff $\chi$ equal to
+one on this set the integral equals
+$\Str(\chi\ga f(sD_m)\chi)$. Indeed the latter kernel is smooth
+of compact support. For such kernels the trace is the diagonal
+integral, as one sees by a partition of unity and absolutely
+convergent Fourier series on coordinate boxes.
+
+\begin{lemma}\label{lem:constant}
+The number $I_{m,f}(s)$ is independent of $s>0$.
+\end{lemma}
+\begin{proof}
+Use a common cutoff equal to one on a neighbourhood of all the
+returning points for $s$ in a compact interval. Set
+$K=\chi^2\ga f'(sD_m)$. It is odd and has smooth compactly
+supported kernel by propagation. Both $D_mK$ and $KD_m$ are
+trace class, and $\Str(D_mK+KD_m)=0$. For instance replace $D_m$
+by $D_m1_{[-n,n]}(D_m)$, use graded cyclicity and pass to the
+limit in trace norm by multiplying the two trace-class operators
+by the spectral projections on the respective sides. Since
+$\ga$ commutes with $D_m$, we get
+\[
+  0=2 I'_{m,f}(s)+\Str\big(c(d\chi^2)\ga f'(sD_m)\big).
+\]
+The last term vanishes on the diagonal by the same propagation
+bound. This proves the lemma.
+\end{proof}
+
+\subsection{A summable bound}
+For $m>1$ denote singular values in decreasing order by $\mu_j$.
+Let $B$ be a multiplier of norm at most one supported in any
+ball of radius $As$. Put $p_k(f)=\sup_t(1+t^2)^k|f(t)|$.
+We claim
+\begin{equation}\label{eq:sing}
+ \mu_j(f(sD_m)B)\le C_k p_k(f)(1+A+L)^{2k}j^{-2k/N},
+                 \qquad N=4(m-1).
+\end{equation}
+In fact the range is supported in the closed ball of radius
+$(A+L)s$. Use the Dirichlet square $H$ at scale $s$ in the
+open ball of radius $(1+A+L)s$. All powers of $H$ on that range
+agree with the ambient powers of $(sD_m)^2$. The sections are
+smooth with compact support in the open ball and applying the
+differential operator preserves this support. Hence
+\[
+                 \|(1+H)^k f(sD_m)B\|\le p_k(f)
+\]
+with the range restricted to the ball. Proposition~\ref{prop:count}
+bounds the number of eigenvalues of $H$ at most $\lambda^2$ by
+$C(1+(1+A+L)\lambda)^N$. Consequently the $j$th singular value
+of $(1+H)^{-k}$ satisfies the bound in \eqref{eq:sing} without
+$p_k(f)$. Factor through this compact operator and extend by zero.
+We will take $2k>N$. The estimate is uniform even at small $s$.
+For $m=1$ all trace statements reduce to a finite-dimensional
+calculation.
+
+\subsection{The large scale}
+Let $\chi$ be smooth, real, compactly supported on $[0,\infty)$,
+constant near zero and bounded in absolute value by one.
+Write $\chi_s=\chi(r/s)$ and $\chi_\infty=\chi(|z|)$ on the
+direct sum, using $|z|=0$ on the point. We have convergence
+in trace norm
+\begin{equation}\label{eq:traceconv}
+ \big\|\chi_s f(sD_m)\chi_s-
+ J_s\chi_\infty f(D_\infty)\chi_\infty J_s^*\big\|_1
+                         \longrightarrow0\qquad(s\to\infty).
+\end{equation}
+First prove operator norm convergence. Let $w_s$ be arbitrary
+unit vectors along a sequence tending to infinity and pass to
+$J_s^*w_s\rightharpoonup w$. The first operator applied to $w_s$
+has bounded graph norm for $sD_m$, by the commutator with $\chi_s$
+and boundedness of $t f(t)$. By Theorem~\ref{thm:compact} a
+subsequence differs by $o(1)$ in norm from $J_s v$. Pairing with
+$J_s h$ for fixed $h$, moving the operator to the test vector,
+and applying \eqref{eq:isom}, \eqref{eq:radial} and
+Lemma~\ref{lem:core} with $\bar f$ gives
+\[
+                    v=\chi_\infty f(D_\infty)\chi_\infty w .
+\]
+The operator on the right is compact, indeed trace class, by
+the compactly supported smooth kernels on the finitely many
+flat spaces before taking invariants. Thus the second operator
+applied to $w_s$ also differs from $J_s v$ by $o(1)$.
+This subsequence argument proves norm convergence.
+
+For $s\ge1$ the support of $\chi_s$ lies in a ball of radius
+$As$ by \eqref{eq:dist}. Thus \eqref{eq:sing} bounds the first
+operator's singular values by a summable sequence. For the
+second use boundedness of $J_s$ and trace class on the limit.
+The inequality $\mu_{2j-1}(T-S)\le\mu_j(T)+\mu_j(S)$, obtained
+by adding rank approximants, gives uniform summability for the
+difference. The norm convergence therefore proves
+\eqref{eq:traceconv}. Taking the supertrace after multiplication
+by $\ga$ gives the supertrace of
+$\ga\chi_\infty f(D_\infty)\chi_\infty$ in the limit, by
+cyclicity, equivariance and strong convergence in \eqref{eq:isom}.
+
+Choose $\chi$ equal to one on a sufficiently large interval
+starting at zero. By \eqref{eq:move} this computes \eqref{eq:trace}
+for $s\ge1$. On the limiting spaces take invariants by averaging
+over $\tau\in\Gamma_\al$. Each $h=\ga\tau$ has no nonzero fixed
+vector on $R_\al$, since a power acts on every component by a
+power of $\ga$. Hence we can also require $\chi=1$ everywhere
+that $|(1-h)z|\le L$ on these finitely many spaces.
+
+On a flat space $R$ the operator $f(D_0)$ for even $f$ is the
+scalar Fourier multiplier $f(|\xi|)$ on each component.
+Its convolution kernel $k$ has integral $f(0)$. The scalar
+integral on the returning diagonal is
+\[
+          \int_R k((h^{-1}-1)z)\dd z
+                    =\frac{f(0)}{|\det(1-h|R^{*1,0})|^2}.
+\]
+The spinor supertrace is the conjugate of $\det(1-h|R^{*1,0})$
+and cancels that factor. For any unitary action on a complex
+space $R$ put
+\[
+       C(R,h)=\frac{\prod_{\nu=1}^g
+                   \det(1+(u_\nu/t)h|R^{*1,0})}
+                        {\det(1-h|R^{*1,0})}.
+\]
+The parameters in the numerator are evaluated at $\ga$.
+The resulting formula, also valid on the point, is
+\begin{equation}\label{eq:late}
+ I_{m,f}=f(0)\sum_{\al\vdash m}\frac1{|\Gamma_\al|}
+     \sum_{\tau\in\Gamma_\al}
+       C(R_\al,\ga\tau)\Str_{\KK_\al}(\ga\tau).
+\end{equation}
+
+\subsection{The small scale}
+For $s\downarrow0$, \eqref{eq:move} puts all returning points
+in a fixed compact set. Within it the displacement has a positive
+minimum off any neighbourhood of the fixed points. In normal
+coordinates about each fixed point $p$ the action is linear and
+has no eigenvalue one on $T_pX_m$, since the fixed point is
+isolated. Local metric comparison therefore puts the returning
+set inside the union of balls of radius $As$ centred at the fixed
+points, with $A$ fixed.
+
+For clarity we give the limiting argument in these coordinates.
+Use disjoint normal balls of fixed radius and trivialize by radial
+parallel transport. The trivialization is equivariant. For
+$v$ on $T_p X_m$ with the constant fibre at $p$, place it at
+$\exp_p(s z)$ with multiplier
+\[
+              s^{-N/2} j_p(sz)^{-1/2}\eta(sz),
+\]
+where $j_p$ is the normal coordinate volume density and $\eta$
+a radial cutoff supported inside the normal ball and equal to
+one near zero. Denote the sum of these maps by $J_s^0$. Then
+$(J_s^0)^*J_s^0\to1$ strongly as $s\downarrow0$. On each
+fixed compact set in $z$, the rescaled differential expression
+converges smoothly to the flat Dirac operator $D_p$ with
+coefficients frozen at $p$. The principal coefficients converge
+to their values at zero, and the connection and density
+derivatives in the original coordinates acquire a factor $s$.
+This proves \eqref{eq:core} on the direct sum of compactly
+supported smooth tests with limit $\bigoplus D_p$. The resolvent
+argument of Lemma~\ref{lem:core} applies.
+
+Use a sum of radial cutoffs $\chi(|z|)$ in the rescaled coordinates
+equal to one for $|z|\le A$, increasing $A$ to cover the flat
+returns as well. After these cutoffs a bounded sequence in the
+graph norm of $sD_m$ has strongly convergent subsequences in
+the rescaled coordinates, by the flat derivative estimate with
+the small coefficient error absorbed and Rellich on a fixed
+ball. Thus the proof of \eqref{eq:traceconv} applies with $J_s^0$.
+For the singular values use \eqref{eq:sing} on each of the
+finitely many balls and sum the operators. Evaluating the flat
+traces as above yields
+\begin{equation}\label{eq:early}
+ I_{m,f}=f(0)\sum_{p\in X_m^\ga}
+          (t^m\det V_m|_p)^{-a}\, C(T_pX_m,\ga).
+\end{equation}
+We use the same symbol for a line and its character at $\ga$.
+Choose $f(0)=1$ and write $I_m$ for the common value of
+\eqref{eq:late} and \eqref{eq:early}.
+
+\subsection{The heat operator}
+Although the two formulas already suffice, one can give $I_m$
+its usual heat interpretation. Let $\chi$ equal one near zero
+as above, and put $B_{R,s}=\chi(r/(Rs))$. Then
+\begin{equation}\label{eq:heat}
+ \lim_{R\to\infty}\Str(B_{R,s}\ga e^{-s^2D_m^2}B_{R,s})=I_m
+\end{equation}
+for each $s>0$, uniformly for $s\ge1$.
+
+To see this, write $e^{-t^2}=\sum_{n\ge0} f_n(t)$ using a smooth
+even partition on the Fourier side in $n-1\le|\xi|\le n+1$
+with uniformly bounded derivatives of each order. Repeated
+integration by parts gives $p_k(f_n)\le C_{k,b}(1+n)^{-b}$
+for every $k,b$ by Gaussian decay. For fixed $R,s$ the localized
+series converges in trace norm by \eqref{eq:sing} and
+\eqref{eq:dist}. In taking the trace of its $n$th term we may
+insert an additional radial cutoff on both sides, equal to one
+on the returning set and supported in $r\le C(1+(n+1)s)$
+by \eqref{eq:move}. This leaves the diagonal integral unchanged.
+The additional cutoff lies in a ball of radius $C'(1+n)s$
+for $s\ge1$. Thus each trace is bounded independently of $R$
+by $C_k(1+n)^{2k}p_k(f_n)$, also uniformly in $s\ge1$.
+For $s<1$ a constant depending on $s$ suffices. For fixed $n$
+and $R$ large the trace equals $f_n(0)I_m$, uniformly for $s\ge1$.
+Summation proves \eqref{eq:heat}. This cutoff limit retains all
+the summands in \eqref{eq:late}, even for arbitrarily large $s$.

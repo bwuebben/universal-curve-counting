@@ -1,0 +1,130 @@
+\section{The two branches}\label{sec:vertex}
+
+\begin{proposition}\label{prop:vertex}
+In the layer convention of \eqref{eq:regions},
+\[
+       R_{\lambda\mu}(u)=\frac{s_\lambda(u^{-\mu-\rho})}
+                                  {s_\lambda(u^{-\rho})}
+                         =\cN_{\lambda'\mu'}(u).
+\]
+\end{proposition}
+
+\begin{proof}
+We evaluate a ratio of four plane partition series. This avoids
+choices of a common origin for the volumes of infinite legs.
+
+Write $D_{\lambda\mu}$ for the series of order ideals in the
+nonnegative octant with infinite legs along the $x$- and $y$-axes
+of the shapes in \eqref{eq:regions}. The exponent is the volume
+outside the two cylinders minus $I(\lambda,\mu)$. The two cylinders
+here are $j<\lambda_k$ and $i<\mu_k$. In the conventions of
+Jenne--Webb--Young \cite[\S\S2, 3.1, 4.1]{JWY} their transverse
+coordinate orders are $(j,k)$ and $(k,i)$, respectively. There
+is no third leg. Their region II is the last rectangle of
+\eqref{eq:regions} in each layer, and region III is empty. In
+particular there are no labels. Their PT weight includes
+$u^{-|\mathrm{II}|}$ and their DT weight subtracts $|\mathrm{II}|$
+from the number of extra boxes. Thus their Theorem~1.0.1 gives
+\[
+ D_{\lambda\mu}=M(u)\,u^{-I(\lambda,\mu)}V_{\lambda\mu}(u),
+ \qquad
+ R_{\lambda\mu}=\frac{D_{\lambda\mu}D_{\varnothing\varnothing}}
+ {D_{\lambda\varnothing}D_{\varnothing\mu}},
+\]
+where $M$ is the MacMahon series. We need no global correspondence
+for $Y$.
+
+\subsection*{Which diagonals gain a strip?}
+We give the slicing argument of \cite[\S3.4]{ORV} explicitly.
+View the height in the $y$-direction over $(i,k)$ as infinite
+for $i<\mu_k$. On the diagonal $d=i-k$ read the finite heights in
+increasing $k$, beginning at
+\[
+             k_d=\min\{k\ge0:k+d\ge\mu_k\}.
+\]
+They form a partition $\gamma_d$, eventually empty on the left
+and equal to $\lambda$ on the right. When $d$ increases by one,
+$k_d$ either stays fixed or decreases by one. In the first case
+\[
+ \gamma_{d,0}\ge\gamma_{d+1,0}\ge\gamma_{d,1}
+                      \ge\gamma_{d+1,1}\ge\cdots .
+\]
+The first inequality increases $i$, the second increases $k$.
+In the second case the inequalities start with $\gamma_{d+1,0}$.
+Thus the partition loses a horizontal strip in the first case
+and gains one in the second. Conversely these inequalities impose
+all the order conditions. The gains occur exactly at
+\begin{equation}\label{eq:gain}
+                         d=\mu_k-k-1,\qquad k\ge0,
+\end{equation}
+when the first finite position in row $k$ enters the diagonal.
+
+\subsection*{Why the overlap has the required power}
+Restrict to sequences constant beyond $-N,N$, with the prescribed
+endpoints, for $N$ large. For the moment take the weight to be
+$u^{\sum_{d=-N}^N|\gamma_d|}$. At level $k$ the baseline height
+$\lambda_k$ occurs for $\mu_k\le i\le N+k$. Subtracting its volume
+and then the overlap gives the DT exponent
+\[
+ \sum_{d=-N}^N|\gamma_d|
+   -\sum_k(N+k+1-\mu_k)\lambda_k-I(\lambda,\mu)
+ =\sum_{d=-N}^N|\gamma_d|-\sum_k(N+k+1)\lambda_k .
+\]
+The correction depends only on $\lambda$, so disappears from
+the fourfold ratio. With the corrected weight the truncations
+stabilize coefficient by coefficient. Indeed a bounded number
+of extra boxes can extend only a bounded distance from the
+corners of the two cylinders by the order conditions.
+
+\subsection*{Moving the losses to the left}
+Give a gain at $d$ the letter $u^{-d-1/2}$ and a loss the letter
+$u^{d+1/2}$, each raised to the size of the strip. Their product
+has exponent
+\[
+ \sum_{d=-N}^{N-1}(-d-\tfrac12)
+       (|\gamma_{d+1}|-|\gamma_d|)
+ =\sum_{d=-N}^N|\gamma_d|-(N+\tfrac12)|\lambda|.
+\]
+The new boundary term again cancels. A gain with letter $a$
+followed by a loss with letter $b$ can be interchanged at the cost
+of the scalar $(1-ab)^{-1}$. This is the one-variable skew Cauchy
+identity \cite[Ch.~I, \S5, Ex.~26]{Mac}. In fact, between fixed
+partitions $\eta,\zeta$ the sum over intermediate $\tau$ is
+\[
+ \sum_\tau s_{\tau/\eta}(a)s_{\tau/\zeta}(b)
+     =\frac{1}{1-ab}\sum_\sigma
+                    s_{\eta/\sigma}(b)s_{\zeta/\sigma}(a).
+\]
+Here $ab$ is a strictly positive power of $u$, since the gain
+originally precedes the loss. All scalars depend on $\mu$ and $N$
+alone and cancel from the ratio. The losses now act first on the
+empty partition and must be empty. The gains give the Schur
+function of shape $\lambda$ in the letters of \eqref{eq:gain}.
+Letting $N$ tend to infinity gives the first quotient in the
+proposition. This calculation also proves symmetry by interchanging
+the two axes.
+
+\subsection*{Transposition}
+For the alphabet in \eqref{eq:N} the power sums are
+\begin{equation}\label{eq:powers}
+ p_j(y^{\al+\rho})=
+ \frac{1-X_j\sum_{\square\in\al}y^{j\ct(\square)}}
+      {y^{j/2}-y^{-j/2}} .
+\end{equation}
+Subtract the empty alphabet and sum along each row to obtain
+this formula. Replacing $y$ by $y^{-1}$ negates all power sums
+and transposes $\al$. On homogeneous Schur functions negating
+all power sums takes $s_\be$ to $(-1)^{|\be|}s_{\be'}$ by the
+usual involution. The signs cancel in the quotient. Thus
+$\cN_{\mu\lambda}(u^{-1})=\cN_{\mu'\lambda'}(u)$, which gives
+the second equality by symmetry.
+\end{proof}
+
+For example $R_{(2),(1)}(u)=u^{-2}-u^{-1}+u$.
+The pole has order two because both boxes meet the opposite leg
+in the first layer. Without transposition it would have order one.
+
+Substitute the proposition in \eqref{eq:ratio} at every crossing.
+The transposition is exactly the one that appeared in the smooth
+formula. Relabelling each $\lambda_v'$ as $\al_v$ proves
+Theorem~\ref{thm:cycle}.\qed

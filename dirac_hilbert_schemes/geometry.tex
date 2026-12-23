@@ -1,0 +1,216 @@
+\section{The operator and separated groups of points}\label{sec:geom}
+
+We give the geometric facts used in the analysis. All constants
+below may depend on $m,g,a,\zeta$ and the specified cutoffs.
+In particular they need not remain bounded as $\zeta$ decreases to
+zero.
+
+\subsection{The quotient}
+Use the trace-free version of the Atiyah--Drinfeld--Hitchin--Manin
+description. For $B_1,B_2\in\End(\C^m)$ of trace zero, $I\in\C^m$
+and $J\in(\C^m)^*$, impose
+\begin{equation}\label{eq:adhm}
+ \sum_{b=1}^2[B_b,B_b^*]+II^*-J^*J=\zeta\,1,\qquad
+ [B_1,B_2]+IJ=0 .
+\end{equation}
+The quotient by $h\in\U(m)$ acting by conjugation on $B_b$ and
+by $(hI,Jh^{-1})$ on the other entries is $X_m$. We use the flat
+metric on the data and the orthogonal connection on the level set.
+We recall the quotient identification and its conventions from
+\cite[\S2, (2.1) and Remark~2.1]{Car}. At this positive level the
+action is free, $J=0$, the matrices commute and $I$ is cyclic.
+The ideal consists of polynomials $p$ with $p(B_1,B_2)I=0$.
+Thus the associated bundle for the defining representation is
+$V_m$, with its natural holomorphic structure. The torus acts on
+the matrices by $x^{-1},y^{-1}$, fixes $I$ and acts on $J$ by
+$(xy)^{-1}$. The induced lift on polynomials gives the function
+weights used in the introduction.
+
+Write $\rho_v\xi$ for infinitesimal action on the data $v$, and
+$J_1,J_2,J_3$ for the three orthogonal complex structures on
+the flat space, $J_1$ being multiplication by $i$. Put $J_0=1$.
+At the level set the horizontal space is the orthogonal complement
+of the mutually orthogonal spaces $J_b\operatorname{im}\rho_v$,
+$0\le b\le3$. It is quaternionic. Every horizontal vector has
+$\dot J=0$ since $J$ vanishes on the level. Applying $J_2$, which
+interchanges the framing components up to adjoints and signs,
+also gives $\dot I=0$. We shall use this last fact to gain a
+power of the separation in the estimates for the connection.
+
+Let $r=|v|$ and let $\pi(v)$ be the unordered joint spectrum,
+a point of
+\[
+ \mathcal C_m=\{(p_1,\ldots,p_m)\in(\C^2)^m:\textstyle\sum p_i=0\}/\Symm_m .
+\]
+The function $r$ is proper and $1$-Lipschitz for the quotient metric.
+One has
+\begin{equation}\label{eq:r}
+       m\zeta\le r^2-|\pi(v)|^2\le m(m+1)\zeta/2 .
+\end{equation}
+Indeed put both matrices in upper triangular form by an orthonormal
+basis adapted to a common invariant flag. Generalized joint
+eigenspaces can be arranged in any order before refining the flag.
+Taking the trace in \eqref{eq:adhm} gives $|I|^2=m\zeta$.
+The first $p$ diagonal entries give
+\[
+ \sum_b\sum_{i\le p<j}|(B_b)_{ij}|^2
+                      =p\zeta-\sum_{i\le p}|I_i|^2 .
+\]
+Sum over $p<m$ to bound the whole strictly upper triangular part.
+In particular the map $\pi$ identifies the radius to bounded error.
+Also, for a fixed base point $o$,
+\begin{equation}\label{eq:dist}
+                  d(o,p)\le C(1+r(p)).
+\end{equation}
+The holomorphic dilation by $e^{-\tau}$ has velocity of the same
+length as the scalar circle field, hence of length at most $r$.
+By \eqref{eq:r} along this path $r\le e^{-\tau}|\pi(p)|+C$.
+At $\tau=\log(1+|\pi(p)|)$ we have reached a fixed compact set.
+Integrating the speed proves \eqref{eq:dist}.
+
+\subsection{One antiholomorphic degree}
+Write $D=D_m$ when the space is clear. We use its self-adjoint
+closure. For completeness, local elliptic regularity makes an
+$L^2$ solution of $D^*v=\pm iv$ smooth. Pair the equation with
+$\chi_R^2 v$ for a radial cutoff equal to one on $r\le R$,
+supported in $r\le2R$ and with derivative bounded by $C/R$.
+Taking imaginary parts and commuting the cutoff across $D$
+bounds $\|\chi_Rv\|^2$ by $C\|v\|^2/R$. Both deficiency spaces
+therefore vanish.
+
+\begin{proposition}\label{prop:degree}
+Every element of $\KK_m$ has antiholomorphic degree $m-1$.
+\end{proposition}
+\begin{proof}
+We adapt the exact-form argument of Hitchin
+\cite[Theorems~1, 2 and 4]{Hit}. The twisting connection is
+hyperholomorphic, meaning that its curvature has type $(1,1)$
+for every induced complex structure on the base. For the
+cotangent bundle this follows from holonomy in $\mathrm{Sp}(m-1)$
+and the pair symmetry of the curvature tensor. For $V_m$ the
+connection form on the level set is
+$(\rho_v^*\rho_v)^{-1}\rho_v^*$. Differentiating on horizontal
+vectors $X,Y$, then pairing the curvature with $\rho_v^*\rho_v\xi$,
+gives $2\langle\xi X,Y\rangle$ up to the sign of the principal
+action. This expression is invariant under applying any of the
+three complex structures to both arguments. The property passes
+to all factors of \eqref{eq:bundle}.
+
+Let $\sigma$ be the parallel holomorphic symplectic form, $L$
+exterior multiplication by $\bar\sigma$, and $\Lambda=L^*$.
+The canonical bundle is parallel trivial. In the Dirac square
+\begin{equation}\label{eq:weit}
+                  D^2=\nabla^*\nabla+c(F_{E_m})
+\end{equation}
+the scalar curvature term vanishes. Here $c$ denotes the Clifford
+action, with the curvature contraction understood in the
+Weitzenb\"ock formula. Each two-form coefficient of the twisting
+curvature belongs to $\mathfrak{sp}(m-1)$ under the metric
+identification with skew endomorphisms, since it commutes with
+the three complex structures. Its spin action commutes with
+$L,\Lambda$, which are invariant under that group. Both operators
+are bounded and parallel. For instance $Lv$ is in $L^2$ and
+satisfies $D^2Lv=0$ distributionally when $v\in\KK_m$.
+Testing against $\chi_R^2Lv$ gives
+$\|\chi_R D Lv\|\le 2\||d\chi_R|Lv\|$, hence $D Lv=0$.
+Here local smoothness follows by ellipticity. The same argument
+applies to $\Lambda$.
+
+The scalar circle rotates $\bar\sigma$ with nonzero weight.
+Cartan's formula gives $\bar\sigma=\dbar\beta$ for a constant
+multiple $\beta$ of its contraction with the circle field, with
+$|\beta|\le Cr$. For $v,w\in\KK_m$, both $\dbar$ and $\dbar^*$
+annihilate them by the norm identity for $D$ on its core and
+closure. Hence
+\[
+ (\chi_R Lv,w)=-(\dbar\chi_R\wedge\beta\wedge v,w)\longrightarrow0 .
+\]
+The multiplier is bounded and supported in the escaping annulus.
+Thus $Lv=0$ and, by adjunction on the kernel, $\Lambda v=0$.
+Their commutator acts in degree $p$ by a nonzero constant times
+$p-(m-1)$. This proves the assertion.
+\end{proof}
+
+\subsection{Product coordinates}
+Write $\al=(m_1,\ldots,m_k)$ for an unordered partition of $m$,
+using a fixed ordering to write formulas. Let $\Gamma_\al$ permute
+blocks of equal size. Put
+\begin{align*}
+ R_\al&=\{z=(z_1,\ldots,z_k)\in(\C^2)^k:\textstyle\sum m_i z_i=0\},
+ &|z|^2&=\sum_i m_i|z_i|^2,\\
+ F_\al&=\prod_i X_{m_i},&
+ d(z)&=\min_{i\ne j}|z_i-z_j|.
+\end{align*}
+For $y\in F_\al$ put $b(y)=\max_i r_i(y_i)$, with $r_i$ the
+radius \eqref{eq:r} on that factor. Denote by $\iota_\al(z)$
+the configuration with $m_i$ copies of $z_i$. The image of
+$d(z)>0$ is the open stratum of type $\al$ in $\mathcal C_m$.
+The one-part partition gives the tip. On $R_\al$ the coefficient
+space, including spinors, is the constant space
+\[
+ W_\al=\Lambda^{0,\bullet}R_\al^*\otimes
+             \bigotimes_{\nu=1}^g\Lambda^\bullet_{u_\nu/t}R_\al^{*1,0}.
+\]
+Write $D_\al$ for the flat Dolbeault Dirac operator on it.
+The operator $D^{\rm prod}$ on $R_\al\times F_\al$ is the graded
+sum of $D_\al$ and the $D_{m_i}$, with the parity of all preceding
+spin factors inserted in each summand. We use the following
+geometric estimates. Appendix~\ref{sec:charts} proves them directly.
+
+\begin{proposition}\label{prop:charts}
+The curvature terms in \eqref{eq:weit} are uniformly bounded.
+There are $\epsilon,d_0>0$ such that for every $k\ge2$ there is a
+$\U(2)$-equivariant diffeomorphism onto an open subset of $X_m$
+from
+\begin{equation}\label{eq:region}
+ \{(z,y):d(z)>d_0,\ b(y)<\epsilon d(z)\}/\Gamma_\al .
+\end{equation}
+Write $\Phi_\al$ for its lift from the ordered product.
+\begin{enumerate}
+\item The metric and complex structures differ from the product
+ones by $O(d^{-2})$ in $C^1$ in the product metric. The spinors
+with coefficients identify isometrically on fibres with the
+product bundle, preserving all degrees and the group actions.
+The tautological bundle corresponds to the direct sum of the
+tautological bundles with connection error $O(d^{-2})$. Under
+these identifications
+\begin{equation}\label{eq:error}
+ |(\Phi_\al^*D_m-D^{\rm prod})v|
+       \le C d^{-2}(|\nabla v|+|v|).
+\end{equation}
+The permutation acts by the direct sum permutation before
+taking determinants or exterior powers.
+\item The spectrum has $m_i$ points within $r_i(y_i)+C/d$ of
+each $z_i$. Conversely suppose the spectrum is divided into
+groups of diameters at most $h$ with intergroup distances at
+least $L$. For $L$ large and $h/L$ sufficiently small, the point
+is in the chart with centres within $C/L$ of the group means
+and $b(y)\le C(1+h)$.
+\end{enumerate}
+The constants are independent of the ratios of the separations.
+\end{proposition}
+
+Two consequences will be useful. If $K$ is compact in an open
+stratum with $k\ge2$, its lift $\wt K$ to ordered centres is compact
+and has positive minimum separation. For every $\eta>0$ a whole
+open neighbourhood of $K$ in the cone has the following property
+for all sufficiently large $s$. If $\pi(p)/s$ belongs to that
+neighbourhood then $p=\Phi_\al(z,y)$ with
+$\operatorname{dist}(z/s,\wt K)<\eta$ and $b(y)<\eta s$.
+Indeed the points of the spectrum within a small multiple of $s$
+of each distinct centre give the required grouping.
+
+Second, on a support with $d\ge L$ large, the product graph norm
+is controlled by that for the pulled-back operator. The integrated
+formula \eqref{eq:weit} on the product bounds $\|\nabla v\|$
+by $\|D^{\rm prod}v\|+C\|v\|$. Absorb the derivative error in
+\eqref{eq:error}, using the volume comparison. For $v$ obtained
+by lifting a compactly supported section $u$ in the chart,
+\begin{equation}\label{eq:transfer}
+ \|D^{\rm prod}v\|\le C(\|D_m u\|+L^{-2}\|u\|).
+\end{equation}
+Here the norm on the ordered product includes the quotient
+factor $|\Gamma_\al|^{-1/2}$ when all lifts are taken. One can
+first multiply graph approximants by a cutoff inside the chart
+equal to one near the support. This proves \eqref{eq:transfer}
+also for graph-domain sections extended by zero.

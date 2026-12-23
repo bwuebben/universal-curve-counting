@@ -1,0 +1,88 @@
+\pdfoutput=1
+\documentclass[11pt]{amsart}
+\usepackage[margin=1.2in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\hypersetup{pdftitle={Integral generators and the normal weights of local curves},
+ pdfauthor={Bernd Johannes Wuebben},bookmarksopen=true,bookmarksopenlevel=1}
+\setlength{\emergencystretch}{2em}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\F}{\mathbb F}
+\newcommand{\PP}{\mathbb P}
+\DeclareMathOperator{\ev}{ev}
+\DeclareMathOperator{\ct}{ct}
+\DeclareMathOperator{\PE}{Exp}
+\DeclareMathOperator{\PL}{Log}
+\title[Integral generators and normal weights]{Integral generators and the normal weights\\ of local curves}
+\author{Bernd Johannes Wuebben}
+\date{December 23, 2026\protect\endgraf\noindent\hspace*{1em}This version: December 23, 2026}
+\subjclass[2020]{14N35 (primary); 14J32, 14C05, 05E05 (secondary)}
+\keywords{Local curves, Gromov--Witten residues, Donaldson--Thomas theory, integral generators}
+\begin{document}
+\raggedbottom
+\begin{abstract}
+Let $C$ be a smooth projective curve of genus at least two and
+$L_\pm$ line bundles with $L_+\otimes L_-=K_C$. We prove that the local Gromov--Witten series
+of $L_+\oplus L_-$ with nonzero circle weights is a product of
+balanced antidiagonal factors with integral exponents if and only
+if the weights are opposite. In that case any factorization of the
+canonical bundle in each genus gives a system of integral generators. For unequal degrees we
+detect a denominator in the contribution of a single thickening of
+prime multiplicity whenever the weight ratio is an integer of absolute
+value greater than one. For equal weights, exact calculations in
+degrees five and nine settle the four genera left open by the cubic
+obstruction. We also give a criterion for changing polynomial generators
+in the universal cycle algebra and show that a reflection symmetry of
+the refined partition formula detects equal degrees at any one
+multiplicity greater than one.
+\end{abstract}
+\maketitle
+\input{introduction}
+\input{change}
+\input{opposite}
+\input{least}
+\input{scalar}
+\input{reflection}
+
+\begin{thebibliography}{BP08}
+\bibitem[BP08]{bp} J.~Bryan and R.~Pandharipande,
+\emph{The local Gromov--Witten theory of curves},
+J. Amer. Math. Soc. \textbf{21} (2008), 101--136,
+\href{https://arxiv.org/abs/math/0411037}{arXiv:math/0411037}.
+
+\bibitem[IP18]{ip} E.-N.~Ionel and T.~H.~Parker,
+\emph{The Gopakumar--Vafa formula for symplectic manifolds},
+Ann. of Math. (2) \textbf{187} (2018), 1--64,
+\href{https://doi.org/10.4007/annals.2018.187.1.1}{doi:10.4007/annals.2018.187.1.1}.
+
+\bibitem[Mel]{mel} A.~Mellit, \emph{Integrality of HLV kernels},
+\href{https://arxiv.org/abs/1605.01299}{arXiv:1605.01299}.
+
+\bibitem[Mon]{mon} S.~Monavari,
+\emph{The refined local Donaldson--Thomas theory of curves},
+\href{https://arxiv.org/abs/2506.14359}{arXiv:2506.14359}.
+
+\bibitem[OP10]{opdt} A.~Okounkov and R.~Pandharipande,
+\emph{The local Donaldson--Thomas theory of curves},
+Geom. Topol. \textbf{14} (2010), 1503--1567,
+\href{https://arxiv.org/abs/math/0512573}{arXiv:math/0512573}.
+
+\bibitem[Par]{par} J.~Pardon,
+\emph{Universally counting curves in Calabi--Yau threefolds},
+\href{https://arxiv.org/abs/2308.02948v3}{arXiv:2308.02948v3}.
+
+\bibitem[W1]{int} B.~J.~Wuebben,
+\emph{Integral generators for curve counting on threefolds} (2026),
+\href{https://doi.org/10.5281/zenodo.24510962}{doi:10.5281/zenodo.24510962}.
+
+\bibitem[W2]{trip} B.~J.~Wuebben,
+\emph{Triple curves and unbounded denominators in threefold curve counting} (2026),
+\href{https://doi.org/10.5281/zenodo.24510966}{doi:10.5281/zenodo.24510966}.
+\end{thebibliography}
+\end{document}

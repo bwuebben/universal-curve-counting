@@ -1,0 +1,164 @@
+\section{The two planes}\label{sec:mark}
+
+We return to \eqref{eq:W}. The critical equations say that
+$x_i-x_i^{-1}$ is independent of $i$. Thus the three coordinates
+are chosen from $r,-1/r$. If they agree, their product gives the
+three cube roots of unity. Otherwise write the repeated coordinate
+as $r$. Then $-r=1$. This gives the remaining three points of
+Theorem~\ref{thm:marking}. In angles $\theta_1,\theta_2$ the Hessian is
+\[
+ -2\begin{pmatrix}
+ \cos\theta_1+\cos(\theta_1+\theta_2)&\cos(\theta_1+\theta_2)\\
+ \cos(\theta_1+\theta_2)&\cos\theta_2+\cos(\theta_1+\theta_2)
+ \end{pmatrix}.
+\]
+Its determinants at the maximum, the saddles and the minima are
+$12,-4,3$, respectively. Theorem~\ref{thm:rank} applies.
+
+\subsection*{Determining the blocks}
+Take $-\pi<\varphi<0$. The order of the values is $6,-2,-3$.
+The symmetric group permutes the coordinates and inversion exchanges
+the two triangles of rays. On the surface the latter operation is
+the involution exchanging $H$ and $H'$ and taking $E_i$ to
+$H-E_j-E_k$. These transformations preserve the small parameter
+and the calibration, by functoriality of the descendant solution.
+The six Morse points give a semisimple parameter, which we take at
+small positive scale as in Section~\ref{sec:torus}. Hence
+\cite[Theorem~14.1]{Fan} supplies a full exceptional collection of
+sheaves permuted by these symmetries, in the order just given.
+
+Each sheaf has rank one. For clarity, the numerical identification
+with a line bundle is immediate. If $\ch(F)=(1,L,h)$ then
+$\chi(F,F)=1+2h-L^2$. Exceptionality forces $h=L^2/2$, so $F$ has
+the class of $\OO_X(L)$, by injectivity of the Chern character on
+the torsion-free lattice. This line bundle is exceptional, hence is
+the same sheaf by uniqueness of the exceptional sheaf in its class
+as used in \cite[proof of Theorem~14.1]{Fan}. The first bundle is
+$A$. Indeed in real logarithmic coordinates the positive real
+torus has a strictly convex proper potential with unique minimum
+$6$. It is the rightward thimble from $(1,1,1)$. One can turn this
+ray downwards without meeting another critical value. Its class
+at the real ray is $A$ by the integral comparison.
+
+Write $b_1,b_2,b_3$ and $c_1,c_2$ for the divisor classes of the
+remaining two blocks. The sums within each block are multiples
+of $D$. In fact symmetry in the $E_i$ first restricts an invariant
+to the span of $H$ and $\sum E_i$, and the involution then fixes
+only the line through $D$. Write
+\[
+ \sum b_i=kD,\qquad \sum c_j=lD .
+\]
+By transitivity the degrees are $2k$ and $3l$, since $D^2=6$.
+For any member $L$ the backward vanishing against $A$ reads
+\[
+ 0=\chi(\OO_X(-L))=1+\tfrac12(L^2-D\cdot L).
+\]
+Two different members of the same block differ by a class of
+square $-2$, by applying Riemann--Roch in both orders. Thus
+$c_j^2=3l-2$ and $c_1c_2=3l-1$. Squaring their sum gives
+$6l^2=12l-6$, so $l=1$. Between the blocks the backward vanishing is
+\[
+ 0=\chi(\OO_X(b_i-c_j))=2k-1-b_ic_j .
+\]
+Sum over $j$. This gives $2k=2(2k-1)$ and $k=1$.
+
+For $L=aH-\sum t_iE_i$ of degree $d$ and square $d-2$ we have
+$(3a-d)^2\le 3(a^2-d+2)$ by Cauchy--Schwarz. If $d=2$ then
+$a=1$ and exactly one $t_i$ equals one, the others being zero.
+If $d=3$ then $a=1$ or $2$, giving $H$ and $H'$. No repetitions
+are possible in a basis. The stabilizer of the saddle with $x_i=1$
+fixes just $B_i$ among the pencils. Finally \eqref{eq:point} follows
+by taking Chern characters. The ranks and divisor classes cancel
+and the top component is $0-0+1/2+1/2=1$.
+
+\subsection*{A section with zero unit component}
+Put
+\[
+ R=H'-H=H-\sum_i E_i .
+\]
+This class has $R^2=-2$, $DR=0$. It spans the $(-1)$-eigenspace
+of inversion on cohomology, since inversion fixes the differences
+$E_i-E_j$, $D$, and the bottom and top degrees. In the Jacobian
+algebra it is particularly simple. Subtract the divisor of $-v_i$
+from the divisor of $v_i$ to obtain
+\begin{equation}\label{eq:root}
+ R(s)=x_i(s)-x_i(s)^{-1}=
+ \begin{cases}
+  i\sqrt3& s=(\omega,\omega,\omega),\\
+  -i\sqrt3& s=(\bar\omega,\bar\omega,\bar\omega),\\
+  0&\text{otherwise}.
+ \end{cases}
+\end{equation}
+It follows that $D\star R=-3R$.
+
+\begin{lemma}\label{lem:odd}
+In the framing \eqref{eq:framing},
+\[
+ \s(C')-\s(C)=iR\,e^{3/z}.
+\]
+\end{lemma}
+\begin{proof}
+The difference of modified Chern characters is $2\pi i R$ because
+$(H')^2=H^2$. The linear term of the Gamma class is a multiple of
+$D$, and $\mu R=0$. Thus the difference of sections tends to $iR$
+at infinity. It lies on the odd line by equivariance. On this line
+the $z$-equation is $z\partial_z f=-3f/z$. The given solution has
+the required limit.
+\end{proof}
+
+In particular the unit component of this difference vanishes
+identically. To see which sign in \eqref{eq:root} belongs to $C'$,
+we need the common leading coefficient of the two unit components.
+
+\begin{lemma}\label{lem:gaussian}
+On the lift $\arg z=-\pi/2$,
+\[
+ \lim_{t\downarrow0}e^{-3i/t}(1,\s(C)(-it))
+ =\lim_{t\downarrow0}e^{-3i/t}(1,\s(C')(-it))
+ =-\frac{1}{\sqrt3}.
+\]
+\end{lemma}
+\begin{proof}
+By \eqref{eq:compact} the unit pairing for a point is
+\[
+ (1,\s(\pt)(z))=-\frac{2\pi}{z}\int_T e^{-W/z}\,d\nu .
+\]
+At either minimum the angular Hessian has diagonal $2$ and
+off-diagonal $1$. Stationary phase for $e^{-iW/t}$ gives, per
+minimum, the term
+\[
+ \frac{2\pi t}{(2\pi)^2\sqrt3}\,e^{-i\pi/2}e^{3i/t}.
+\]
+Multiplication by $-2\pi/(-it)$ gives $-e^{3i/t}/\sqrt3$.
+These two terms give the entire coefficient of frequency $3$
+in the point pairing up to $O(t)$. On the other hand, by
+\eqref{eq:point} and \eqref{eq:col}, this coefficient is the sum of
+the two sought limits. The other frequencies are $-6$ and $2$.
+For instance, one can isolate the coefficient by multiplying by
+$e^{-3i/t}$ and averaging in $1/t$ over $[L,2L]$ as $L\to\infty$.
+The limits are equal by Lemma~\ref{lem:odd}.
+\end{proof}
+
+\begin{proof}[Completion of the proof of Theorem~\ref{thm:marking}]
+The Frobenius identity gives
+\[
+ (R,\Psi_s)=(1,R\star\Psi_s)=R(s)(1,\Psi_s).
+\]
+Thus the coefficient of $e^{3i/t}$ in the $R$-pairing at the upper
+cube root is $-i$, and at the lower cube root it is $i$.
+The difference in the order $C'$ minus $C$ has coefficient
+$iR^2=-2i$ by Lemma~\ref{lem:odd}. This forces $C'$ at $\omega$.
+
+For the other phase use \eqref{eq:euler} with the lower basis in the
+first slot. Here is the whole calculation of the duality signs.
+Write $(L_1,\ldots,L_6)=(A,B_1,B_2,B_3,C,C')$. Riemann--Roch gives
+\[
+ \big(\chi(L_i,L_j^\vee)\big)_{ij}
+ =\operatorname{diag}\left(1,-I_3,
+          \begin{pmatrix}0&1\\1&0\end{pmatrix}\right).
+\]
+Indeed the entry for divisors $L,M$ is
+$1+((L+M)^2-D(L+M))/2$. The opposite column at the same point is
+Euler dual up to sign. Restoring positive ranks removes the minus
+signs at the pencils and leaves the transposition at the minima.
+\end{proof}

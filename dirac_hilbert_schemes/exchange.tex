@@ -1,0 +1,146 @@
+\section{What survives the logarithm}\label{sec:exchange}
+
+\subsection{Restoring the centre}
+The uncentred Hilbert scheme is the product of $X_m$ and the
+translation plane by the centre of mass. Put
+\begin{equation}\label{eq:centre}
+ c=C(\C^2,\ga)=
+ \frac{\prod_\nu(1+u_\nu x/t)(1+u_\nu y/t)}
+      {(1-x)(1-y)}
+          =-\frac{\up}t\,\ct .
+\end{equation}
+Multiplying \eqref{eq:early} by $c$ restores the full cotangent
+space at the monomial ideal labelled by $\lambda$. The characters
+there, two per box, are
+\[
+           x^{i+1}y^{-j}=t X_\square,\qquad
+           x^{-i}y^{j+1}=t/X_\square .
+\]
+This is the dual of the tangent formula of
+\cite[Proposition~3.19]{Nak} with the point weights
+$t_1=y^{-1}$, $t_2=x^{-1}$, taking rows along the $x$ direction.
+The monomial basis of the quotient has total exponents
+$R_\lambda,S_\lambda$ in the two coordinates, so
+$\det V_m|_\lambda=x^{R_\lambda}y^{S_\lambda}$.
+Since
+\[
+ (1+uX)(1+u/X)=uX^{-1}(1+uX)(1+u^{-1}X),\quad
+ 1-t/X=-tX^{-1}(1-X/t),
+\]
+each pair contributes $-\up P(X_\square)/t$.
+Including the line in \eqref{eq:early} gives
+\begin{equation}\label{eq:fixed}
+                       c I_m=(-\up/t)^m Z_m .
+\end{equation}
+
+\subsection{The sign of a cycle}
+In \eqref{eq:late} the same multiplication restores the missing
+diagonal plane in $R_\al$, fixed by every permutation of the
+groups. The full centre representation now splits over the
+cycles of $\tau$. Write $\xi$ for a variable recording charge
+and $S_n=\Str_{\KK_n}\ga$. For each $l\ge1$ let $\Psi_l$ take
+the following quantities to their $l$th powers, fixing scalars:
+\[
+                        q,\quad t,\quad -u_\nu,\quad (-1)^a\xi .
+\]
+We claim that a cycle of length $l$ on groups of size $n$ gives
+precisely $\Psi_l(c S_n\xi^n)$.
+
+On the $l$ planes the eigenvalues for a given cotangent weight
+$w=x$ or $y$ are the $l$th roots of unity times $w$. They give
+$1-w^l$ in the denominator and $1-(-u_\nu w/t)^l$ in the
+numerator, as in $\Psi_l(c)$. For the internal factors choose a
+homogeneous weight basis of $\KK_n$. The only diagonal entries
+come from repeating the same basis vector $l$ times. Write $p$
+for its antiholomorphic degree and $k_\nu$ for its degree in
+the $\nu$th exterior power. The ordinary weight is raised to
+the $l$th power. There are three signs.
+\begin{enumerate}
+\item The spinor permutation has sign $(-1)^{(l-1)p}$.
+The supertrace multiplies by $(-1)^{lp}$, leaving $(-1)^p$.
+\item Each exterior algebra of the direct sum gives its own
+permutation sign $(-1)^{(l-1)k_\nu}$. These are separate
+exterior algebras. There is no sign for moving a vector in
+one copy past a vector in a different copy.
+\item Exchanging two $n$-dimensional blocks in the tautological
+bundle acts on the determinant by $(-1)^{n^2}=(-1)^n$.
+The line in \eqref{eq:bundle} therefore contributes
+$(-1)^{an(l-1)}$.
+\end{enumerate}
+These are exactly the signs in the claim. For disjoint cycles
+order the blocks by cycle, which conjugates the permutation and
+leaves the trace unchanged. Their contributions multiply.
+
+For each $n$, a permutation with $b_l$ cycles of length $l$
+has weight $\prod_l(l^{b_l}b_l!)^{-1}$ after summing its
+conjugacy class and dividing by the order of the symmetric
+group. Summing over all multiplicities in \eqref{eq:late} gives
+\begin{equation}\label{eq:exp}
+ 1+\sum_{m\ge1} c I_m\xi^m=
+ \exp\left(\sum_{l\ge1}\frac1l
+              \Psi_l\left(c\sum_{n\ge1}S_n\xi^n\right)\right).
+\end{equation}
+
+\subsection{Proof of Theorem~\ref{thm:main}}
+The element $q=t=-1$ acts trivially on the plane and on $V_n$.
+It acts on the twist of exterior degrees $k_\nu$ by
+$(-1)^{an+\sum k_\nu}$. Consequently a weight
+$q^At^B\prod u_\nu^{k_\nu}$ of $\KK_n$ satisfies
+\[
+                     A+B\equiv an+\sum k_\nu\pmod 2 .
+\]
+The simultaneous change of sign of $q,t$ on $c$ is just the
+change of sign of all $u_\nu$, directly from \eqref{eq:centre}.
+It follows that on $c S_n\xi^n$ the operation $\Psi_l$ is
+equivalently the operation raising $-q,-t,u_\nu,\xi$ to their
+$l$th powers. For odd $l$ this is immediate, and for even $l$
+the two changes of signs agree by the displayed congruence.
+
+Substitute $\xi=-t\up^{-1}Q$. This monomial respects the latter
+power rule, so we obtain exactly the operations $\psi_l$ of
+\eqref{eq:def}. The left side of \eqref{eq:exp} becomes
+$1+\sum Z_m Q^m$ by \eqref{eq:fixed}. Uniqueness of the
+plethystic logarithm gives
+\[
+                \ct\,\om=c S_m(-t\up^{-1})^m,\qquad
+                \om=(-t)^{m-1}\up^{\,1-m} S_m .
+\]
+All rational identities follow from their values at the dense
+set of compact torus elements under consideration, avoiding
+zeros of the common factors. By Proposition~\ref{prop:degree}
+one has $S_m=(-1)^{m-1}\Tr_{\KK_m}\ga$.
+Finiteness was proved in Theorem~\ref{thm:compact}. This gives
+\eqref{eq:result}, and the commuting $\SU(2)$ action gives the
+assertion about the coefficients. \qed
+
+\subsection{Two points revisited}
+At charge two the two partitions have an extra box of argument
+$q^2t$ or $q^2/t$. Removing the two permutations gives
+\begin{equation}\label{eq:second}
+\begin{split}
+ \Omega_2={}&t^{-3a}\big(q^{-a}P(q^2t)+q^aP(q^2/t)\big)\\
+            &-\tfrac12\left(t^{-2a}\ct+
+                        (-t^2)^{-a}\psi_2(\ct)/\ct\right).
+\end{split}
+\end{equation}
+For $g=a=0$ this vanishes by \eqref{eq:two}. To see the
+cancellation with two exterior algebras, set $g=2$, $a=0$ and
+write $A=u_1+u_1^{-1}$, $B=u_2+u_2^{-1}$, $h(v)=v+v^{-1}$.
+Then
+\[
+        P(v)=\frac{(h(v)+A)(h(v)+B)}{h(v)-h(t)},\qquad
+        \frac{\psi_2(\ct)}{\ct}=
+             -\frac{(h(q)-A)(h(q)-B)}{h(q)+h(t)} .
+\]
+Indeed $h(v^2)=h(v)^2-2$. Put $H=h(q)$ and $T=h(t)$.
+The two values $d_\pm=h(q^2t^{\pm1})$ satisfy
+\[
+ d_++d_-=(H^2-2)T,\qquad
+ \frac1{d_+-T}+\frac1{d_--T}=\frac{T}{H^2-T^2}.
+\]
+Dividing the numerator of $P$ by $h(v)-T$ and using these
+identities in \eqref{eq:second} leaves
+$T(H^2-1)+A+B$, which is \eqref{eq:ten}.
+The same interchange that accounted for the entire untwisted
+answer now leaves two triplets and four singlets in the
+square-integrable kernel.

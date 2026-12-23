@@ -1,0 +1,272 @@
+\section{Introduction}
+\enlargethispage{3pt}
+
+The untwisted Dolbeault Dirac operator on the centred Hilbert
+scheme of two points of $\C^2$ has no square-integrable zero modes.
+Indeed, by the Bochner formula such a spinor would be parallel,
+and the volume is infinite. What, then, do the two torus fixed
+points count? Their contributions are the two terms on the left of
+\begin{equation}\label{eq:two}
+ \frac{1}{(1-x^2)(1-y/x)}
+ +\frac{1}{(1-y^2)(1-x/y)}
+ =\frac12\left\{\frac1{(1-x)(1-y)}+
+                 \frac1{(1+x)(1+y)}\right\}.
+\end{equation}
+Here $x,y$ are the weights of the coordinate functions. Write the
+two positions as $v,-v$. The first term in braces comes from free
+motion of $v$ in the plane. Interchanging the points sends $v$
+to $-v$ and gives the second term. Their average accounts for the
+entire fixed point sum.
+
+Twist now by two copies of the exterior algebra of the cotangent
+bundle. Subtracting the free contribution leaves the supertrace
+on a ten-dimensional $L^2$ kernel. With three points such a pair
+can itself move freely relative to the third point. What must one
+subtract to recover the kernel for $m$ points?
+
+We prove that a plethystic logarithm removes precisely the free
+relative motions of groups of points. Its exponential arises by
+averaging over permutations of groups of equal size. The difficulty
+is to account for every scale of separation. Suppose two points
+lie $\sqrt s$ apart and a third is at distance $s$. On rescaling
+by $1/s$ the first two coalesce, although their separation tends
+to infinity. We rule out concentration of almost harmonic spinors
+at such intermediate scales.
+
+\subsection*{The twisted operator}
+Let $X_m$ be the fibre over zero of the centre of mass map
+$\Hilb^m(\C^2)\to\C^2$, for $m\ge1$. It has complex dimension
+$2(m-1)$. We equip it with the complete hyperk\"ahler quotient
+metric at real parameter $\zeta>0$ and complex parameter zero.
+Let $V_m$ be the tautological bundle of rank $m$ with its quotient
+connection. On the double cover $\SU(2)\times\U(1)$ of $\U(2)$
+choose torus coordinates $q,t$ so that $x=qt$ and $y=t/q$ on
+coordinate functions. For $g\ge0$ and $a\in\Z$ put
+\begin{equation}\label{eq:bundle}
+ E_m=(t^m\det V_m)^{-a}\otimes
+ \bigotimes_{\nu=1}^g\Lambda^\bullet_{u_\nu/t}T^*X_m,\qquad
+ \Lambda^\bullet_b W=\bigoplus_{j\ge0} b^j\Lambda^j W .
+\end{equation}
+The cotangent bundle is holomorphic. Each $u_\nu$ is the character
+of a separate circle. A monomial multiplying a bundle specifies its
+equivariant lift. The exterior powers in \eqref{eq:bundle} carry
+ordinary multiplicities. The grading for the Dirac operator is
+the parity of the antiholomorphic form degree alone.
+
+Put
+\[
+ D_m=\sqrt2(\dbar_{E_m}+\dbar_{E_m}^*),\qquad
+ \KK_m=\ker_{L^2} D_m\ \subset\
+ \HH_m=L^2(X_m,\Lambda^{0,\bullet}\otimes E_m).
+\]
+Since $X_1$ is a point, $\KK_1$ has character $t^{-a}$.
+
+\subsection*{The character formula}
+To form the generating series we first restore the plane of
+translations. The fixed points of the Hilbert scheme are indexed
+by partitions, and the two cotangent weights attached to a box
+are $tX_\square$ and $t/X_\square$.
+For a box of a partition $\lambda$, let $i,j$ be its arm and leg
+lengths. Write
+\[
+ X_\square=q^{i+j+1}t^{i-j},\qquad R_\lambda=\sum_\square i,
+ \quad S_\lambda=\sum_\square j,\quad \up=\prod_{\nu=1}^g u_\nu .
+\]
+Define the rational functions
+\begin{align}
+ P(X)&=X^{1-g}\frac{\prod_{\nu=1}^g(1+u_\nu X)(1+u_\nu^{-1}X)}
+                         {(1-Xt)(1-X/t)},\qquad \ct=P(q),
+        \label{eq:P}\\
+ Z_m&=\sum_{\lambda\vdash m}
+ q^{-a(R_\lambda-S_\lambda)}t^{-a(m+R_\lambda+S_\lambda)}
+ \prod_{\square\in\lambda}P(X_\square).
+        \label{eq:Z}
+\end{align}
+For a series of positive $Q$-order use the plethystic exponential
+\[
+ \PE(f)=\exp\left(\sum_{l\ge1}\frac{\psi_l(f)}l\right),
+ \qquad \psi_l\colon (-q,-t,u_\nu,Q)\longmapsto
+                  ((-q)^l,(-t)^l,u_\nu^l,Q^l).
+\]
+Thus $\psi_2(q)=-q^2$. The signs record the action of permutations
+on the determinant, the spinors and the exterior algebras. Define
+$\om$ by
+\begin{equation}\label{eq:def}
+ 1+\sum_{m\ge1}Z_m Q^m
+       =\PE\left(\ct\sum_{m\ge1}\om Q^m\right).
+\end{equation}
+In this normalization $\ct$ is the factor for translation of
+the whole configuration, including the two cotangent directions
+in each exterior algebra. In particular
+\[
+  \ct\,\Omega_1=Z_1,\qquad
+  \ct\,\Omega_2=Z_2-\tfrac12 Z_1^2-\tfrac12\psi_2(Z_1).
+\]
+The two subtractions correspond respectively to the identity and
+the interchange in \eqref{eq:two}.
+
+\begin{theorem}\label{thm:main}
+For every $m\ge1$, $g\ge0$, $a\in\Z$ and $\zeta>0$, the space
+$\KK_m$ is finite-dimensional and is concentrated in
+antiholomorphic degree $m-1$. Its ordinary character satisfies
+\begin{equation}\label{eq:result}
+ \om(q,t;\bu)=t^{m-1}\up^{\,1-m}\Tr_{\KK_m}(q,t;\bu).
+\end{equation}
+In particular $\om$ is a Laurent polynomial with nonnegative
+integral coefficients. At fixed powers of $t$ and the $u_\nu$ its
+coefficient is an $\SU(2)$ character in $q$.
+\end{theorem}
+
+For $m=2$ and $g=a=0$, equation~\eqref{eq:two} says precisely
+that $\Omega_2=0$. With $g=2$ and $a=0$ the same subtraction gives
+\begin{equation}\label{eq:ten}
+ \Omega_2=(t+t^{-1})(q^2+1+q^{-2})
+              +u_1+u_1^{-1}+u_2+u_2^{-1}.
+\end{equation}
+All ten dimensions occur in antiholomorphic degree one.
+In the normalization of \eqref{eq:result} the powers of $t$
+distinguish the two $\SU(2)$ triplets, and the powers of $u_1,u_2$
+distinguish the four singlets.
+
+\subsection*{Positivity of hook polynomials}
+The series \eqref{eq:Z} also arises in the theory of character
+varieties. Mellit's admissibility theorem
+\cite[Theorem~7.1 and Corollaries~6.3--6.4]{Mellit} controls
+polynomiality of the normalized logarithm of the corresponding
+hook series. For the change of variables, determinant power and
+division by $\ct$, see \cite[\S2]{W}. Positivity presents a further
+problem even in the formula for $\Omega_2$ above. Theorem~\ref{thm:main}
+explains why the subtractions leave nonnegative multiplicities.
+The logarithm removes the free relative motions, and the remaining
+spinors all have the same parity.
+
+For $a=g-1$ the theorem implies the positivity conjecture of
+Carlsson and Rodriguez-Villegas in the absence of punctures
+\cite[Conjecture~1.0.5(1)]{CRV}, with independent variables
+$u_\nu$ and Laurent powers in those variables. At $u_\nu=1$ it
+gives the combinatorial conjecture of Hausel and Rodriguez-Villegas
+\cite[Conjecture~4.2.3]{HRV}. Section~\ref{sec:hooks} gives the
+substitution explicitly. A recent preprint of Tang
+\cite[Theorem~1.1 and Corollary~1.2]{Tang} announces the mixed
+Hodge formula for the character varieties, which would also give
+the latter specialization. We use no mixed Hodge formula and make
+no identification of the kernel with the cohomology of a character
+variety. For related computations with twists see
+\cite[Remarks~3.7--3.8]{Moz}.
+
+\subsection*{The question from curve counting}
+A second reason for studying this particular twist comes from
+curves in threefolds. Let $C$ be a smooth projective curve of
+genus $g$, and let $Y$ be the total space of $L_1\oplus L_2$
+with $L_1L_2=K_C$ and $\deg L_1=g-1+a$. In the conventions of
+Monavari \cite[Theorem~1.4 and Corollary~1.8]{Mon}, the refined
+stable-pair series in class $m[C]$ is
+\begin{equation}\label{eq:PT}
+       \mathrm{PT}^{\rm ref}_m(Y,-q)
+                  =(-1)^{m(g-1+a)}Z_m(q,t;-t,\ldots,-t).
+\end{equation}
+To read this identity take $t=\kappa^{1/2}$, $t_4=q/t$,
+$t_5=q^{-1}/t$ in that formula and transpose the partition.
+The two squared norms become $m+2S_\lambda$ and $m+2R_\lambda$.
+The two hook monomials become $X_\square/t$ and $X_\square t$,
+and the specialization of $P(X)$ is
+$X^{1-g}((1-Xt)(1-X/t))^{g-1}$. These substitutions give
+\eqref{eq:PT}, including the sign outside the partition sum.
+
+Setting $u_\nu=-t$ replaces the corresponding exterior algebra
+in \eqref{eq:bundle} by the alternating sum of its exterior
+powers. In \eqref{eq:ten} the two triplets contribute $t+t^{-1}$
+at weight $q^0$ and the four singlets contribute $-2(t+t^{-1})$.
+Thus the specialized polynomial is
+\[
+                      (t+t^{-1})(q^2+q^{-2}-1).
+\]
+The coefficient of $q^0$ alone no longer determines the number of
+singlets. Theorem~\ref{thm:main} recovers the full character on
+$X_m$. A comparison with vanishing cycles on a moduli space of
+sheaves would require a separate construction.
+
+\subsection*{The obstruction at zero energy}
+For $g=1$, $a=0$, forgetting the circle weights gives the
+Dolbeault complex of all holomorphic forms. Its squared Dirac
+operator is the de Rham Laplacian by the K\"ahler identities.
+Kottke and Rochon \cite[Theorem~B and \S4]{KR} proved the
+Vafa--Witten conjecture on this space. There is a single
+square-integrable harmonic form, in the middle degree. In our
+formula the corresponding hook identity is the genus-one theorem
+of Carlsson and Rodriguez-Villegas \cite[Theorem~1.0.2]{CRV}.
+
+For every twist in \eqref{eq:bundle} and $m>1$, zero belongs to
+the essential spectrum. Dilating the relative positions of $m$
+separated points gives unit spinors escaping to infinity with
+Dirac norm tending to zero. The same difficulty occurs inside
+any group of two or more points.
+
+We estimate the spinor near a collision in the rescaled
+configuration. Write $r$ for the quotient radius, equal to the
+Euclidean norm of the configuration up to bounded error. For
+$w_s\perp\KK_m$, Theorem~\ref{thm:compact} gives
+\[
+ \|w_s\|+s\|D_m w_s\|\le 1
+ \quad\Longrightarrow\quad
+ \limsup_{s\to\infty}\|w_s\|_{L^2(r<\delta s)}\le C\delta .
+\]
+The estimate holds with arbitrary Hilbert space coefficients. Thus
+for three points we can apply it to the pair while retaining the
+third point as a variable.
+
+We argue by induction on $m$, first on annuli $cs\le r\le As$
+with $c>0$. Every limiting configuration then has $k\ge2$ distinct
+centres. Near a compact subset of such a stratum we cut off in
+a tube of radius $\delta_0s$ and project onto the tensor product
+of the internal kernels. The square of the product Dirac operator
+controls each factor. The estimate for smaller groups bounds the
+norm of the orthogonal remainder in a thinner tube of radius
+$\delta s$ by $O(\delta)$ in the limit. Fixing $\delta_0$ first
+is essential. A cutoff at $\delta s$ would cost $O(1/\delta)$
+in the rescaled Dirac norm and lose the entire gain.
+
+Thus all the limiting mass on this stratum comes from the projection.
+The remaining variables are the relative centres, of real dimension
+$4(k-1)\ge4$. In these variables the flat Dirac operator $D_0$
+satisfies the weighted Hardy inequality
+\[
+ \|\vphi r^{-1}v\|_2\le\|\vphi D_0v\|_2,\qquad
+          0\le\frac{d\log\vphi}{d\log r}\le1
+\]
+for compactly supported spinors away from zero, with $r$ now the
+Euclidean radius. The annular compactness just proved transfers the
+inequality, up to a constant, to the end of $X_m$. The weights
+$\min(r,R)$ show that any solution of $D_m v=0$ with
+$(1+r)^{-1}v\in L^2$ is square-integrable. The weight $1$ then
+gives finite-dimensionality and, after projection off the kernel,
+the estimate at multiplicity $m$. This accounts for the last
+stratum, where all the rescaled points coincide.
+
+\subsection*{From estimates to characters}
+For $m>1$ the heat operator fails to be trace class even after
+multiplication by a unitary torus element. The continuum contributes
+at arbitrarily large times, as in the two-particle calculation of
+Sethi and Stern \cite[\S\S3.4, 5]{SS}.
+
+Take an even Schwartz function $f$ with $f(0)=1$ and Fourier
+transform supported in $[-1,1]$. By finite propagation the diagonal
+of $\ga f(sD_m)$ is supported where $d(p,\ga p)\le s$, a compact
+set for generic $\ga$. Its integrated supertrace is independent
+of $s$. As $s\to0$ it localizes at the fixed points. As $s\to\infty$
+it counts the free relative motions with their internal kernels,
+including the single group with kernel $\KK_m$. To justify the
+trace limit we count low eigenvalues on balls of radius $O(s)$,
+obtaining a summable bound on the singular values after cutoff.
+
+Restoring translations makes the trace factor over cycles.
+For a cycle of length $l$ on groups of size $n$, the determinant
+contributes $(-1)^{an(l-1)}$. Together with the signs on spinors
+and exterior algebras this gives the power operations in
+\eqref{eq:def} (Section~\ref{sec:exchange}). Concentration in
+degree $m-1$ then gives the ordinary character in \eqref{eq:result}.
+
+Appendix~\ref{sec:charts} proves the product estimates for the metric
+and tautological connection in the quasi-ALE setting of Joyce and
+Carron \cite{Joy,Car}. We work at fixed positive resolution parameter.
+A microscopic interpretation of the kernel remains open.
