@@ -693,6 +693,42 @@
       "archive_url": "https://doi.org/10.5281/zenodo.25582954",
       "website_url": "https://bwuebben.github.io/papers/dirac-hilbert-schemes/",
       "version": "1.0"
+    },
+    {
+      "slug": "curves-particles-and-symmetry",
+      "title": "Curves, Particles and Symmetry",
+      "author": "Bernd Johannes Wuebben",
+      "orcid": "0009-0002-4588-3284",
+      "date": "2026-12-23",
+      "revision_date": "2026-12-23",
+      "status": "Preprint",
+      "pdf": "curves_particles_and_symmetry/main.pdf",
+      "pages": 15,
+      "sha256": "a45aa60112d479b4d2fca12ad9a5cac5d1d340cd34ca4f68ad3deed94766ac08",
+      "doi": "10.5281/zenodo.25583590",
+      "concept_doi": "10.5281/zenodo.25583590",
+      "version_doi": "10.5281/zenodo.25583591",
+      "archive_url": "https://doi.org/10.5281/zenodo.25583590",
+      "website_url": "https://bwuebben.github.io/papers/curves-particles-and-symmetry/",
+      "version": "1.0"
+    },
+    {
+      "slug": "what-belongs-to-a-curve",
+      "title": "What belongs to a curve? Multiple covers, circle exchange and elementary states",
+      "author": "Bernd Johannes Wuebben",
+      "orcid": "0009-0002-4588-3284",
+      "date": "2026-12-23",
+      "revision_date": "2026-12-23",
+      "status": "Preprint",
+      "pdf": "what_belongs_to_a_curve/main.pdf",
+      "pages": 19,
+      "sha256": "7b2ab4f368f240d957577c1958975e106ac91352f949254959b03ade5846ec19",
+      "doi": "10.5281/zenodo.25583592",
+      "concept_doi": "10.5281/zenodo.25583592",
+      "version_doi": "10.5281/zenodo.25583593",
+      "archive_url": "https://doi.org/10.5281/zenodo.25583592",
+      "website_url": "https://bwuebben.github.io/papers/what-belongs-to-a-curve/",
+      "version": "1.0"
     }
   ]
 }

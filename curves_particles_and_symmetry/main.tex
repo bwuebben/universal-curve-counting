@@ -1,0 +1,1180 @@
+\pdfoutput=1
+\documentclass[11pt]{amsart}
+\usepackage[margin=1.2in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\hypersetup{pdftitle={Curves, Particles and Symmetry},pdfauthor={Bernd Johannes Wuebben},
+pdfsubject={An introduction to universal curve counting and equivariant quantum geometry},
+bookmarksopen=true,bookmarksopenlevel=1}
+\setlength{\emergencystretch}{2em}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\zen}[1]{\href{https://doi.org/10.5281/zenodo.#1}{doi:10.5281/zenodo.#1}}
+\title[Curves, particles and symmetry]{Curves, Particles and Symmetry}
+\author{Bernd Johannes Wuebben}
+\date{December 23, 2026\protect\endgraf\noindent\hspace*{1em}This version: December 23, 2026}
+\subjclass[2020]{14N35 (primary); 14C05, 53D45, 81T30 (secondary)}
+\keywords{Enumerative geometry, Calabi--Yau threefolds, symmetry, BPS states}
+\begin{document}
+\raggedbottom
+\begin{abstract}
+One can know how many curves there are and still be uncertain what
+the individual objects of the count ought to be. In the geometry of
+Calabi--Yau threefolds the difficulty arises as soon as a curve can
+be covered several times. Physics suggests that one should count
+elementary particles and let the particles account for the multiple
+covers. I describe a programme to discover how much of this suggestion
+geometry can carry out on its own. Two results play a central part.
+The universal count on a projective Calabi--Yau threefold factors
+with integral exponents using local curves with equal normal degrees
+and opposite rotations. For such local curves of positive genus,
+circle exchange in the normalized stable-pair indices allows
+the Euler characteristic of a sheaf to be read as a rotation
+weight. A related question
+arises in quantum geometry. How can one follow individual objects
+when the eigenvalues that distinguish them coincide?
+\end{abstract}
+\maketitle
+\linespread{1.003}\selectfont
+
+\section{What becomes of the things we count?}
+
+I should like to discuss a difficulty which arises after one has
+succeeded in counting curves.
+
+Usually a problem in enumerative geometry begins by asking for an
+integer. In the course of solving it we introduce a good deal of
+geometry, most of which disappears from the answer. There is a
+certain satisfaction in this. One can give the answer to a friend
+who would have very little patience with the calculation.
+
+Suppose, however, that our friend asks what happens to the things
+we have counted if we vary the problem and eventually come back
+to where we started.
+
+Consider the twenty-seven lines on a smooth cubic surface. We work
+over the complex numbers. Vary the coefficients of the cubic,
+avoiding singular surfaces, and return to the original equation.
+We can follow each of the lines throughout the journey. At the end
+we have the same twenty-seven lines. A line that we have been
+following may have come back as quite a different one.
+
+There is a simple way of keeping track of this phenomenon. Take a
+vector space with one basis vector for each line. Our journey gives
+a linear transformation of the space. Its trace is the number of
+lines which have come back to themselves. The original answer,
+twenty-seven, is now the answer to a particular question. It is
+the trace for the journey in which we stay at home.
+
+One could object that it is rather extravagant to introduce a vector
+space in order to discuss the permutation of a finite set. I agree.
+The interest of the procedure is that one can contemplate doing it
+in the reverse order. We might be given the vector space, and the
+transformations acting on it, in circumstances in which we had no
+idea what to take for the set.
+
+Quantum mechanics has made us familiar with precisely this situation.
+We are quite willing to accept a space of states and the action of
+a group of symmetries on it. We are usually very reluctant to attach
+an absolute significance to the individual vectors of a particular
+basis.
+
+Much of the work I want to describe grew out of asking how far we
+could take this point of view in enumerative geometry. It has led
+to two investigations which at first sight have little to do with
+one another. In one we try to count curves on a three-dimensional
+complex manifold. In the other we start with a symmetry of a space
+and ask how to recognize its action on the objects of the associated
+quantum theory. In both investigations we are led to ask which
+distinctions between individual objects have an invariant meaning.
+
+Two ideas will recur. One is to take out of a count everything
+which simpler objects have already contributed and see what
+remains. The other is to try to recognize the same object by
+observing it under two different groups of rotations. The first
+will give us an integral product. The second will lead to an
+interchange of the roles of geometry and symmetry.
+
+\section{Why curves in three dimensions?}
+
+A complex curve is a surface of two real dimensions. It may be a
+sphere, a torus, or a surface with any number of handles. Its genus
+is the number of handles. There is a great difference between asking
+for all such surfaces in a manifold and insisting that they be
+complex analytic. In the latter case one has a differential equation
+to solve. One can ask how many arbitrary parameters to expect in
+its general solution.
+
+There is a particularly attractive answer for curves on a
+Calabi--Yau threefold. For our present purpose the important
+property of the threefold is that it has an everywhere nonvanishing
+holomorphic volume form. Locally this is a product of three complex
+differentials. It puts a restriction on the way in which the two
+directions normal to a curve can twist as one goes round the curve.
+
+Here is the entire dimension calculation. A line bundle of degree
+$d$ on a curve of genus $g$ has, by Riemann--Roch, an excess of
+$d+1-g$ independent sections over obstructions. Suppose for
+simplicity that we can separate the two normal directions into
+line bundles of degrees $d_1$ and $d_2$. The volume form says that
+their product is the canonical bundle of the curve. Hence
+\[
+       d_1+d_2=2g-2,\qquad
+       (d_1+1-g)+(d_2+1-g)=0 .
+\]
+Here the degree measures the twisting of a line bundle and the
+canonical bundle is the line of holomorphic differentials. The
+zero on the right is the index of the normal equation. It remains
+zero when the two directions cannot be separated.
+
+Thus the expected number of parameters is zero, whatever the genus.
+This is a very good reason to try to count curves. It is also a
+warning about what the word \emph{expected} is doing. A family with
+one parameter and one obstruction has just as good a claim to
+dimension zero as an isolated regular solution.
+
+One of the achievements of modern enumerative geometry has been to
+give a meaning to the count in just such circumstances. One allows
+the curves to acquire singularities and keeps track of the equations
+which prevent their deformations. The resulting \emph{virtual}
+count can stay constant as the actual family changes quite
+drastically. We have gained the freedom to move the problem to a
+place where we can solve it.
+
+We have also acquired a new ambiguity. Imagine looking at a
+surface in the threefold. Someone who traced it out might have
+gone over it twice. To a geometer studying maps, the manner in
+which it was traced out matters. A geometer studying the image
+with its multiplicity sees a double curve. A third geometer may
+want to know how the sheets approach one another as they come
+together. The limiting object can then have a thickness in a
+specified normal direction.
+
+Each of these questions has developed into a substantial theory.
+Gromov--Witten theory keeps the map. The theory of cycles keeps the
+image and its multiplicity. Sheaf theory can keep the infinitesimal
+structure, as well as data carried on the curve. The extraordinary
+circumstance is that, under suitable conditions, one can translate
+the answers of one theory into those of another. The translations
+involve quite unexpected changes of variable.
+
+There is an obvious question which I think becomes more interesting
+the longer one works on these correspondences. Why should the
+answers be related at all?
+
+\section{A suggestion from physics}
+
+Let us see how a physicist might come upon the same problem.
+Imagine a membrane with two spatial dimensions. Allow it to wrap
+round a complex curve in the six real dimensions of our Calabi--Yau
+manifold. In the remaining spatial dimensions it looks like a point.
+As time goes on this point describes the world line of a particle.
+
+This is the elementary observation behind the application of
+M-theory to curve counting. There is a special advantage to
+working in a supersymmetric theory. For a given charge there is
+a lower bound on the mass. The states attaining the bound are
+called BPS states, after Bogomolny, Prasad and Sommerfield. In
+favourable circumstances the other states occur in pairs whose
+contributions to a suitably signed trace cancel. The trace on the
+remaining states can be unchanged by quite considerable alterations
+in the dynamics. Such a protected trace is a very plausible candidate
+for an invariant of geometry.
+
+The possibility of cancellation deserves some emphasis. Even among
+the states we have retained, two may contribute with opposite signs.
+A symmetry may act differently on them. Inserting this symmetry in
+the trace, when it is compatible with the protection, can then give
+a nonzero answer. In particular a vanishing count can be an excellent
+reason for introducing a symmetry.
+
+Now make one further dimension into a circle. A particle going
+round the circle once leaves a closed history. It may equally well
+go round twice, or three times. Winding twice leaves the particle's
+own charge unchanged. In the generating function, however, it is the
+product of charge and winding number which fixes the degree of the
+term contributed by this history.
+
+Thus in degree two there might have been two particles of charge
+one, each going round once, a single such particle going round
+twice, or a new particle of charge two going round once. All the
+information needed to allow for the first two possibilities ought
+to be contained in the answer at charge one, including its spin
+information. We should be very interested to know what is left over.
+
+Gopakumar and Vafa made this idea precise enough to give a remarkable
+prediction for the topological string. The spin of particles in
+five dimensions enters the formula for counting maps of surfaces
+of different genera. In particular, a calculation which seems to
+require information about surfaces of arbitrarily high genus can,
+in a fixed curve class, be governed by a finite collection of
+integers. A handle on a surface and a quantum number of a particle
+have entered the same calculation.
+
+It is worth pausing over the change in the question. One familiar
+multiple-cover contribution to the genus-zero count, from a
+rational curve with both normal degrees equal to $-1$, is $1/d^3$
+in covering degree $d$. Even the second term is a fraction. If
+one particle is responsible for this entire sequence, the integer
+one and the fraction one eighth are quite compatible. We have
+to know what operation on the particle produced the sequence.
+
+What I find particularly suggestive is that the physical argument
+offers us two gifts of very different kinds. It suggests that
+there are integers to be found. It also suggests a reason for
+putting certain terms, scattered over a whole series of different
+degrees and genera, together. We can ask geometry for either gift
+separately.
+
+\section{A universal counting problem}
+
+Suppose we have understood completely the contribution of a curve
+situated in a small neighbourhood of itself. We should like to use
+the answer again whenever the same local problem occurs. Moreover,
+if there are curves in two disjoint regions, choices in one region
+can be made independently of choices in the other. The appropriate
+operation on their generating functions is multiplication.
+
+It would be a pity to have to start this argument afresh each time
+we changed the invariant we wished to calculate. John Pardon's
+theory of universal curve counting makes it possible to postpone
+that decision. Roughly speaking one works with the spaces of
+cycles in families, subject to geometric relations, and does one's
+addition and multiplication there. These operations give an
+algebra. A numerical theory which respects the relations can be
+applied at the end. Equality in the algebra has a considerably
+longer life than equality of two numbers.
+
+One reason for wanting such an algebra comes from an operation
+which can change the topology of the ambient manifold. Shrink a
+rational curve until it becomes a singular point and smooth the
+singularity in a different way. In the simplest local picture a
+two-sphere disappears and a three-sphere takes its place. This
+is a conifold transition. One would like to know which part of
+the curve count can be carried through the transition. In the
+projective situation described in the notes at the end, we were
+able to make this comparison in the rational universal algebra
+itself, after removing the exceptional contributions. There is
+a genuine finiteness problem here. Many classes on the old side
+can become one class on the new side.
+
+This brings us to the question of elementary factors. To make one,
+take a curve of genus $g$ and put back the two normal directions
+which we discussed earlier. Let each be a line bundle of degree
+$g-1$, with product the canonical bundle. We call this choice
+\emph{balanced}. Rotate the two lines through equal angles in
+opposite senses. This is the \emph{antidiagonal} circle. We can
+now do a local counting problem, using the rotation to keep track
+of what happens in the noncompact directions.
+
+Do the problem once for the curve, once for its double, once for
+its triple, and so on. Bind all these answers into a single power
+series $A_g$. There is one such series for each genus, and we
+propose to use it on every threefold under consideration.
+
+The first main result of the programme is that this prescription
+works over the integers. The coefficients of these series freely
+generate the relevant integral algebra. For a compact projective
+Calabi--Yau threefold in the setting of the product theorem, the
+universal answer has the form
+\[
+       \text{total count}
+         =\prod_{\beta,g} A_g(Q^\beta)^{\,n_{\beta,g}} .
+\]
+Here $\beta$ records the homology class carried by a curve, and
+$Q^\beta$ is simply a way of keeping the accounts for the different
+classes separate. The exponents are integers. Once the factors
+have been specified the exponents are unique. They have a second
+description in terms of the elementary clusters of curves in
+the symplectic theory of Ionel and Parker.
+
+What makes it possible to extract whole series in this way?
+There are two things one can do with cycles which the universal
+count respects. One can add two cycles, and one can take a
+multiple of a single cycle. This gives us two tests. The local
+series obey the same compatibility laws for these operations
+as the total count. The laws are preserved under multiplication
+and division of series with constant term one.
+
+Divide out the factors already found in smaller degree and look at the
+first term which is left. If we try to obtain it by adding two
+nonempty cycles, the answer is zero, since both would have had
+smaller degree. The test for being a proper multiple gives zero
+for the same reason. In degree two these are just the two tests
+which the particle argument suggested.
+
+The crucial fact about the algebra is that the classes left by
+these tests are integral linear combinations of the classes of
+curves taken once. Read off the coefficients of this combination
+and use them as exponents of the corresponding \emph{whole}
+series. We have disposed of the first remaining term and made
+a definite allowance for its contribution in every higher degree.
+We can now repeat the procedure. One sees why an integral basis
+and the two geometric operations are both needed.
+
+The genus in this description belongs to the curve which serves
+as the centre of a local problem. A map covering that curve can
+have quite a different genus. Also, a factor attached to $\beta$
+contributes to $2\beta,3\beta$ and all the higher multiples.
+Thus the product gives a geometric answer to the grouping question.
+Identifying these particular groups of terms with actual species
+of particle would be a further discovery.
+
+How much choice did we have? We might have rotated both normal
+directions in the same sense. Indeed, if someone had asked us to
+put a circle action on a vector bundle, scalar multiplication would
+probably have been the first thing we tried.
+
+On a single smooth projective Calabi--Yau threefold this small
+change can make the denominators of the exponents arbitrarily
+large. One does not even have to go to higher and higher
+divisibilities of the class. Divisibility three suffices.
+
+There is something rather pleasing in the fact that a question of
+arithmetic on a compact manifold should be so sensitive to which
+way one turns a little plane at a point of a curve. It encourages
+one to look again at the rotation. Where else might we have
+encountered it?
+
+\section{Two uses of a circle}
+
+A mathematician has two quite ordinary reasons for writing down
+a power series. One may have a sequence of problems, one for each
+integer, and wish to keep the answers together. Alternatively one
+may have a single problem with a circle of symmetries. We can analyse
+the resulting trace into its Fourier components.
+One puts a term $z^n$ in the answer for the component which goes
+through $n$ revolutions while the circle goes through one.
+
+The series look very much alike. In the first instance changing the
+integer means going away and solving another problem. In the second
+one has only to sit still and turn the apparatus.
+
+Can it happen that the same series has both interpretations?
+
+There is a beautiful reason, suggested by the work of Nekrasov
+and Okounkov on membranes and sheaves, for investigating this
+possibility in a space of five complex dimensions. Our curve came
+equipped with two complex normal directions. Adjoin two more, an
+ordinary complex plane which is the same at every point of the
+curve. We can rotate either pair of directions through opposite
+angles. The two rotations commute, and each preserves the volume
+form of the enlarged space.
+
+If we rotate the newly added plane, the points which stay fixed
+constitute our original local threefold. If we rotate the original
+two directions, the fixed points make up the product of the curve
+with an ordinary plane. There is no reason for these two threefolds
+to be isomorphic. In one the normal directions twist as one goes
+round the curve. In the other one could translate the whole curve
+freely in either direction.
+
+On each of these fixed spaces there is a well-developed theory
+of counting curves by means of stable pairs. A pair consists of
+a sheaf on the curve, possibly thickened, and a section which
+generates it except at finitely many points. In the simplest case
+one has a smooth curve with a collection of marked points at which
+the section vanishes. Adding one point increases the Euler
+characteristic of the sheaf by one. The Euler characteristic is
+the integer which distinguishes our sequence of problems.
+
+Having used one circle to select the space, we still have the
+other circle to act on the answer. So we get two integers. One
+specifies which problem we solved. The other is a Fourier index.
+
+Our circle exchange theorem says that, with the appropriate
+normalization, these two integers change places when we exchange
+the roles of the circles. This holds for every positive genus,
+every multiplicity of the curve and every pair of coefficients.
+The normalization includes a shift in the origin from which we
+count, and the index remembers the normal directions in the
+fivefold. Forgetting those directions on the product side would
+leave the problem with no means of knowing which twisted threefold
+we had started with.
+
+There are two quite different changes of circle in this story.
+Reversing the sense of one rotation in the original threefold
+changed the arithmetic. Exchanging the two rotating planes of
+the fivefold preserves the index. It was the special rotation
+which gave integers in the first problem that turned up as one
+of the circles in the second.
+
+One might expect the proof to consist in finding a transformation
+of the fivefold which interchanges the two planes. The twisting is
+in the way. What we can do is to study a small disk on the curve.
+An arrangement of boxes records how a curve has thickened in the
+two normal directions. Read the outline of this arrangement as a
+succession of horizontal and vertical steps. If we slice a
+filled diagram along its diagonals, the entries in one slice
+form a partition. Each step gives a rule for passing from one
+slice to the next, with a weight for each possibility. The point
+of the proof is to find a single change of basis which does the required job
+for both sorts of step. It can then be carried along an outline of
+any shape. The change of basis comes from the theory of quantum
+groups. There is no need for a bound on the number of boxes.
+
+This local argument has a life of its own. It leads to identities
+for the functions which occur in three-dimensional mirror symmetry.
+There is a subtlety here. Power series which one can compare
+separately for each arrangement of boxes can become mixed when
+one passes to meromorphic functions and continues them from one
+region to another. The smallest nontrivial Hilbert scheme of points
+in the plane already displays the distinction.
+
+There is another feature of the theorem which takes us back to our
+twenty-seven lines. We may let a normal line bundle vary, keeping
+its degree fixed, and ask for the answer over the whole family.
+This is a much more exacting request than asking for the answer
+at each member of the family.
+
+To see why, consider a line bundle of degree $g-1$. The difference
+between the dimensions of its two cohomology groups is zero,
+wherever we are in the family. Generally both groups vanish.
+At special points a section appears and an obstruction appears
+with it. The difference is still zero. Yet the place where this
+happens is one of the most famous objects in the classical theory
+of curves, the theta divisor.
+
+How does one find a divisor in a succession of zeros? Keep the
+linear map which computes the two groups as its kernel and
+cokernel. Locally it is a square matrix. Its determinant vanishes
+just where we want it to. As we go from one patch to another
+these determinants fit together as a section of a line bundle.
+
+Our equality holds in the integral $K$-theory of the parameter
+space, which keeps track of vector bundles and their formal
+differences. Already for a curve taken once, the refined answer
+contains precisely the information about the theta divisor which
+a numerical count on every member would have discarded.
+
+This is a considerable encouragement to ask for still more.
+Could there be a single object of which the two descriptions are
+projections? For a curve taken once we can construct such an
+object. At higher multiplicity our knowledge is much more modest.
+We know in one double-curve calculation just how information
+about the way two pieces are joined is lost in passing to the
+parameter space. An object which lives over the actual curves
+would have to remember the joining.
+
+\section{What a symmetry can distinguish}
+
+I want now to approach the question from what may appear to be
+a quite different direction.
+
+There are complex manifolds on which a product of circles acts
+with a particularly simple orbit structure. Their geometry can
+be described by a collection of cones called a fan. A symmetry
+of the fan gives a symmetry of the manifold. One might hope to
+see it equally easily in any mathematical description of the
+manifold.
+
+Take, for instance, the product of two projective lines. We can
+regard it as a quadric surface. Through each point there pass two
+straight lines on the surface, one from each of the two rulings.
+The symmetry which interchanges the two factors interchanges the
+rulings. It would be an odd description of the geometry of the
+quadric in which it became impossible to say what had become of
+these two families of lines.
+
+There is a modern way of studying a manifold by choosing a
+collection of sheaves from which the other sheaves can be built.
+The operations of building include taking extensions, so that one
+retains the manner in which simpler objects fit together. A
+particularly economical collection with a prescribed order of
+vanishings is called an exceptional collection. Already one sees
+a difficulty. A symmetry is quite entitled to disregard the order
+in which we chose to construct the manifold's sheaves.
+
+For smooth projective toric Fano varieties we have proved that
+one can make a full exceptional collection which the entire
+symmetry group of the fan permutes. Here the Fano condition is a
+positivity condition on the anticanonical bundle. This is a
+different class of manifolds from our Calabi--Yau threefolds.
+The theorem also gives actions of the stabilizer groups on the
+individual objects. An object being carried to an isomorphic
+one by each member of a group is a weaker assertion. The chosen
+isomorphisms must themselves obey the group law.
+
+What has this to do with quantum theory? In ordinary cohomology
+one multiplies classes by intersecting them. In quantum cohomology
+one corrects the multiplication by allowing rational curves to
+join the conditions imposed by the classes. In favourable cases
+one can diagonalize the resulting multiplication operators
+simultaneously. Their common one-dimensional summands give one
+way of singling out individual constituents of the theory.
+
+Mirror symmetry gives another picture. A function on the mirror
+space plays the role of a potential. Its critical points label
+the summands, and its critical values occur as eigenvalues of a
+distinguished multiplication operator. Different points may have
+the same value. On the mirror of the quadric there are four
+critical points. Two have value zero. They are the very two
+which the interchange of the rulings exchanges.
+
+If one were told only the eigenvalue, there would be little hope
+of recovering the distinction. One can, however, associate to each
+critical point a cycle on the mirror and integrate over it. The
+resulting functions have much more information in them than their
+leading exponential behaviour. By comparing the integrals with
+the solutions of the quantum differential equation, with an
+integral normalization involving the Gamma function, we can
+identify the individual classes of the exceptional objects.
+The identification works even at the coincident values. The
+corresponding objects there are orthogonal in both directions,
+so that one can exchange their order.
+
+The quadric turns up again in the study of two colliding points.
+There are two ways of resolving an ordinary three-dimensional
+double point. A space dominating both resolutions has a quadric
+over the singular point. One map contracts the lines of the
+first ruling and the other contracts the lines of the second.
+Of the two middle objects just discussed, one survives projection
+along one ruling, the other along the other ruling. The geometry
+carries out a distinction which the common eigenvalue failed to
+make.
+
+One can go a step further. Blow up the projective plane at three
+points forming a triangle. There are now two ways of getting back
+to a plane. We can contract the three exceptional curves which we
+have just introduced. Or we can contract the three sides of the
+triangle, which have ceased to meet since we blew up their
+intersections.
+
+On the mirror there are two minima. They have the same value.
+This time even the two integrals, taken with the same volume
+form and compatible orientations, agree as functions. The
+symmetry which exchanges the minima preserves the volume form.
+How then are we to attach a particular plane to a particular
+minimum?
+
+Take a line in each of the two planes and pull it back to the
+surface. The sum of the two classes is unchanged by the symmetry.
+Their difference changes sign. If we repeat the measurement with
+this difference inserted, we get opposite answers. To decide which
+is which we have to fix a sign in the comparison of the integrals.
+We can do this, and it is instructive that the information we
+wanted all along was in the part of the answer which would
+disappear on taking an average.
+
+The theorem about the fan does not enter the proof of circle
+exchange. It tells us something about the kind of answer we
+might reasonably ask for when two contributions to a count
+become indistinguishable. The operation one intends to perform
+next may be precisely the one which tells them apart.
+
+\section{Why should the curve be balanced?}
+
+We have left an important question unanswered. In constructing
+our elementary factors we made two decisions. We rotated the
+normal lines in opposite senses and we divided the total degree
+equally between them. There was a good reason for the first
+decision. What was the reason for the second?
+
+One is tempted to say that a curve ought to contribute an
+elementary factor when it is quite alone. Suppose, to begin with,
+that it has no infinitesimal displacements. If one of the line
+bundles has degree greater than $g-1$, the calculation in
+Section~2 gives it a section. With the sum of the degrees fixed,
+the only remaining possibility is that the two are equal.
+
+We have succeeded very quickly. Perhaps too quickly. The
+argument applies to a curve taken once. Our elementary factor
+was a promise to do something about \emph{all} its multiples.
+
+Imagine two sheets which, as we go round a path on the curve,
+are exchanged. A displacement of one sheet relative to the other
+changes sign. Its square is perfectly well defined even where
+we cannot name the sheets individually. The square of a normal
+line bundle can have sections when the line bundle itself has
+none. Indeed at balance the square has degree $2g-2$ and has at
+least $g-1$ sections. A curve of genus at least two which by
+itself is quite unable to move can thus have considerable freedom
+as soon as it is taken twice.
+
+This is where one would like an independent way of questioning
+the geometry. There is a very old one. Vary a surface a little
+and measure the change in its area.
+
+In the circumstances of our problem the first variation vanishes.
+The second variation measures the cost of a small displacement.
+One can make this experiment on the original curve and on its
+covers. A displacement made independently on the different
+sheets can be much less expensive than one which has to come
+from downstairs. How small can the cost be if one is free to
+pass to an arbitrary cover?
+
+An unexpected feature of the answer is that it detects whether
+the two normal directions can actually be separated holomorphically.
+A bundle can have one line sitting inside it, with another as
+quotient, and yet have no holomorphic way of lifting the quotient
+back into the bundle. Topologically there is no such difficulty.
+In a class of small deformations of the complex structure the
+best uniform lower bound on the normalized second variation can
+be quadratic in the deformation parameter for a split bundle.
+For a particular kind of nonsplit extension the best order is
+quartic. There is even a test using stable pairs on the double
+curve which detects splitting by an Euler characteristic. It is
+quite striking that an experiment with area and an experiment
+with the limiting algebraic structure on two sheets should both
+be sensitive to this distinction.
+
+We can also keep the curve fixed and vary its normal differential
+equation. Insist that the equation have no kernel, even on passing
+to a cover. On a fixed smooth normal bundle the space of such
+equations can have infinitely many connected components. If we
+try to move from one to another we must allow something to happen
+on a cover. This gives a reason to study the instant at which a
+new curve can appear. In a suitable deformation problem, requiring
+that the original curve remain the only nearby image, even just
+for single and double covers in a bounded range of genera, forces
+the two final degrees to be equal. It still allows the original
+bundle to be a nonsplit extension.
+
+Let us go back to the arithmetic. If we insist on an integral
+product for the local series, how fast must we turn the two
+normal lines? In genus at least two there is a complete answer
+for the series obtained by evaluating the local curve counts.
+We must turn the lines equally fast in opposite senses. And
+how should we divide the degree? We may divide it in any way
+we please. We can even make a different choice in each genus
+and still have a system of integral generators.
+
+There is a simple way of expressing the difference. Once one
+has an integral lattice it makes sense to ask which points of
+it are integral. There are usually many choices of a basis of
+the lattice. One of the most interesting uses of a symmetry is
+to distinguish some of these choices. In the counting problem this brings us to
+another use of rotations.
+
+Imagine keeping track of two angles, one for spatial spin and
+one for an internal symmetry of the proposed particle. These
+are the two gradings of the character, the trace with both angles
+inserted. The two circles in Section~5 acted on the fivefold
+and selected its fixed spaces. Here we are asking about actions
+\emph{on the proposed states}. In the model we shall meet in
+Section~9 the internal circle rotates both coordinates of an
+auxiliary plane in the same sense, while the spatial circle
+rotates them oppositely. The internal circle is often called the
+Higgs circle.
+
+Keep the spatial angle fixed and reverse the internal angle.
+The character is unchanged precisely at
+balance, even if one is allowed to shift the origin of the
+internal weights. This test already works at any one multiplicity
+greater than one in genus at least two.
+
+We can now put the question to a physicist rather more precisely.
+What operation on the states would require this reversal to be
+a symmetry?
+
+\section{When curves meet}
+
+There is an assumption about the local counting problem which is
+so natural that one can easily overlook it. We started with a
+curve, drew a neighbourhood round it, and proposed to do all the
+counting there. How large a neighbourhood should we draw round a
+curve which is moving?
+
+One possible answer is to follow the whole family. This works
+very well for certain purposes. But now our rule of multiplication
+for disjoint regions will have to be reconsidered. Two curves
+which are far apart can meet. At a point of intersection the
+equations of the two curves can be joined, and the joint equation
+can have solutions which neither separate problem possessed.
+
+There is a particularly simple local description of what happens.
+The two coordinate axes in a plane have equation $xy=0$. Change
+the zero on the right to a small nonzero number and the two
+branches are joined by a neck. The operation takes place in an
+arbitrarily small region. Whether the neck can actually be
+opened in the threefold depends on what happens all the way
+round both curves.
+
+It is one of the attractions of this subject that the smallest
+region in which something happens can lead to a question about
+the topology of a whole surface. Take two curves of positive genus
+meeting transversely once on a surface, and use the canonical line
+bundle of the surface as our threefold. The first contribution in
+the product which involves both curves has a simple interpretation. Take an
+unbranched connected cover of each component, mark a point on
+each over the common point and join the two marked points. The
+number of choices of pointed covers gives the absolute value of
+the first mixed exponent. Counting these choices is a question
+about subgroups of the two fundamental groups.
+
+Now arrange three curves in a triangle. How many corners do we
+need to join all three curves? Two will suffice, and there are
+three ways of choosing them. All three occur in the answer.
+For a larger collection we have to count the different ways
+of joining all the curves without going round a circuit.
+We also know why one must be careful about applying this prescription.
+A node which is rigid in the threefold can give a different sign
+from a node which is free to smooth.
+
+A second difficulty would remain even if we knew how to join
+every pair of curves. A double of a member of a family is a very
+special member of the family of curves of twice the class.
+
+One can see this quite literally in a pencil of genus-two curves
+on a surface. The members of the pencil are parametrized by a
+projective line. If their equations are linear combinations of
+two equations $f$ and $g$, the sums of pairs of members are
+described by linear combinations of $f^2,fg,g^2$. This gives a
+projective plane. The doubles are the perfect squares in the
+plane and form a conic. In the surface we have been studying the
+complete system of twice the class is a projective space of
+dimension four.
+
+We can see the difference in the very first term of the count
+of stable pairs. All that is required at this stage is the choice
+of a divisor. We are taking the Euler characteristic of a
+projective line in one case and of a projective four-space in
+the other. The answers are two and five. Two terms further on,
+for a sufficiently general choice of the surface, the answers
+are two and three hundred and twenty-two.
+
+One may follow the original curve throughout its whole family,
+double it at every stage, and still have seen only a conic in a
+four-dimensional space. Where, one may ask, are the other curves
+to come from in a theory of elementary particles?
+
+There is a complementary experiment in which one keeps a curve
+quite still and changes the threefold. We can put the same curve
+in four smooth quintic threefolds and arrange that the equations
+of the embeddings agree even to second order along it. The
+contributions of its finite double covers can nevertheless be
+different. The corresponding experiment with a single sheaf
+supported on the curve also detects the change. Terms of higher
+order in the ambient equation have become visible to the count.
+
+There are consequently two quite distinct ways of losing sight
+of part of the geometry. We can look too close to the original
+curve and miss the other curves of its class. We can also look
+at the original curve itself with insufficient resolution.
+
+\section{Finding the states}
+
+Let us return to the particle which was to explain the integers.
+We are by now in a position to ask it for rather more information.
+
+Given the full generating function, it is possible to undo,
+formally, the rule for assembling collections of particles.
+At each stage one removes what has already been accounted for
+by particles of smaller charge. Divide out also the common freedom
+of translation and the contribution associated with the Jacobian
+of the curve, which parametrizes line bundles of degree zero.
+What remains in our local problem is a candidate for the internal
+states of a single particle of the specified charge.
+
+Several questions which sound rather alike have now to be
+distinguished. Does the formal
+subtraction stop, so that only finitely many weights remain?
+Are their coefficients integers? Are they dimensions of vector
+spaces, before the signs used in a protected trace are inserted?
+Can one construct the spaces by a method which makes no reference
+to the subtraction? Finally, are they the states of a physical
+system?
+
+The algebraic calculation gives finite integral characters for
+all charges and all divisions of the normal degree. There is an
+unexpected way of reading the same formula. Replace the complex
+numbers by a finite field and count certain bundles on the curve
+equipped with a field which becomes zero on repeated application.
+A single parameter, determined by the size of the finite field,
+now does duty for the two rotations at once. This is a gain in one direction and a loss in another.
+We have objects to count, but we can no longer tell how much of
+a given weight came from each rotation.
+
+Let us look at two ways of trying to recover the distinction.
+
+The first starts with the sheaves. A sheaf has a support. We can
+therefore allow the sheaf to vary while holding the underlying
+curve still, or we can let the curve move as well. For a product
+of two smooth spaces we would have two cohomological degrees,
+one from each factor. It is reasonable to ask whether there is
+some remnant of these two degrees for a map with very singular
+fibres. In the theory of the topology of algebraic maps there is
+just such a device, the perverse filtration.
+
+An important point is \emph{when} to make this distinction.
+If we first go to a special fibre, two classes may be sitting
+side by side there, with no indication that one has arrived
+from a moving family while the other has lived on the special
+fibre all its life. We must look at the map before restricting
+to the fibre or to the part of the base selected by a rotation.
+
+In the first case in which we could make a detailed comparison,
+a general balanced curve of genus two taken twice, the character
+calls for ten internal classes. There are four singlets and two
+triplets under spatial rotations. The two triplets have opposite
+weights for the internal circle. Where could the opposite weights come from?
+
+The moving doubles form two lines which cross at the original
+double. Follow one line and take account of the way the sheaves
+vary over it. What becomes of a contribution which extends along
+the \emph{other} line? We still meet it at the crossing. In the
+calculation a contribution spread over the line we follow and
+one seen only at the crossing have opposite degrees. In this
+way the two lines supply the two triplets. The difficulty lies in
+the middle member of each triplet. On a smooth fibre there are
+six candidates for it. Just one survives the gluing at the crossing.
+
+There is a choice of signs, called an orientation, in putting
+the local calculations together. With the orientation supplied
+by the critical function describing the moduli space we obtain
+all ten classes in their predicted places. There are fifteen
+other ways of twisting this orientation by sign systems coming
+from the determinant. Each leaves just two classes in the
+reduced answer. A choice which is quite invisible on a small
+patch can be decisive for the count.
+
+The second construction begins with points in a plane. Allow the
+points to collide and keep the infinitesimal information at a
+collision. For two points this amounts to remembering the line
+along which they came together. For any number of points the
+space obtained in this way is the Hilbert scheme of points of the
+plane. Remove their common translation. On the remaining space
+one can write down a Dirac operator. The genus and the division
+of the normal degree enter the bundle on which it acts.
+
+A spinor field on this space is to play the part of a wavefunction.
+Its squared norm must have finite integral if it is to describe
+a normalizable state. What difficulty could there be in counting the
+solutions of eigenvalue zero? Already for two points, a perfectly
+good calculation using the fixed points of a rotation gives a
+nonzero answer in a case where there is no square-integrable
+solution at all. It has counted the free relative motion of
+the two points, including the possibility of interchanging them.
+
+This suggests a way of doing the subtraction with which we began
+this section. Compare the same trace at two scales. At a small
+scale it sees the fixed points. At a large scale it sees groups
+of points moving apart, each group carrying its own internal
+states. The difficult possibility is that the members of one
+group are themselves drifting apart, so slowly that the group
+still looks like a point. The new argument is intended to show
+that no contribution escapes the count in this way. Its analytic
+estimates still need scrutiny. If they hold, the subtraction
+leaves precisely the square-integrable solutions in every charge
+on the resolved space.
+
+It would be particularly interesting to construct a map between
+the two descriptions. A sheaf on a moving curve in a threefold
+and a spinor on a space of points in a plane seem unlikely
+acquaintances. Their possible relation is among the rewards of
+having taken the physical question seriously.
+
+\section{What might a particle know about a curve?}
+
+There is a temptation at this stage to identify a mathematical
+space of the right dimension with the physical space for which
+we have been looking. I should like to explain why I think it
+worth resisting the temptation.
+
+Suppose that two particles attract one another very weakly.
+Their bound state may extend over a very large region. As we
+reduce the attraction further, the probability of finding them
+within any fixed distance of one another may tend to zero.
+There was a perfectly good normalized state at every stage of
+the calculation. In the limiting problem there need be none.
+
+This elementary difficulty has a very concrete bearing on the
+problem of the double curve. The space on which we put the Dirac
+operator resolves a singularity, and the proposed physical model
+also has extra data called a framing. Removing a resolution and
+removing the framing are different operations. One has to know
+which degrees of freedom become available as one does each of
+them. The fact that we can solve an equation after making the
+space smooth gives us no assurance that the physical system will
+retain the solutions.
+
+In one model we have examined, a symmetry of the equations at
+the limiting parameter requires all normalizable ground states
+to be invariant under a group whose circle was to distinguish
+our two triplets. This is quite an effective objection to that
+interpretation of the model. A contribution from particles
+which can separate to infinity is still possible in a suitably
+defined relative trace. To calculate it one has to know what
+boundary conditions to impose. Choosing them so as to recover
+the desired integer would deprive the calculation of much of
+its interest.
+
+There is another possibility which takes us back to the very
+beginning of the discussion. The charge of a wrapped membrane
+measures the homology class of the curve on which it is wrapped.
+All the curves in our four-dimensional linear system have the
+same charge. Why should a distant observer know whether the
+membrane came from a point on the conic?
+
+It may be that the physical theory supplies a protected space
+for the class as a whole, and that the assignment of parts of
+its answer to individual curves involves a choice. One would
+then want to understand how different choices are related. Or
+there may be a finer physical operation which singles out the
+balanced factors and explains why the two rotations have to be
+treated symmetrically. A microscopic derivation would be of
+great interest just because it could tell the difference.
+
+I have tried to give some idea of how a question can change in
+going from geometry to physics and back. We began by asking for
+an integer. Physics invited us to look for the states responsible
+for it. In looking for the states we found an integral algebra,
+an interchange of two ways of counting, and a question about the
+action of symmetry on individual geometric objects. Each of these
+questions can now be pursued by mathematics.
+
+There is one respect in which our friend with the cubic surface
+had an advantage over us. Before setting out on a journey we
+could put a finger on one of the twenty-seven lines. We could
+then ask where it had gone. In the problem of curves on a
+threefold we have learnt to carry a great deal of information
+round the journey. We are still trying to find out what we
+can put a finger on at the start.
+
+\clearpage
+\linespread{1}\selectfont
+\section*{Notes for further reading}
+\addcontentsline{toc}{section}{Notes for further reading}
+\begingroup
+\small\setlength{\baselineskip}{11.1pt}
+
+\smallskip\noindent
+\textit{Sections 1--3.}
+For an explicit monodromy calculation in a family of cubics see
+\cite{med}. The normal bundle discussion concerns embedded smooth
+curves. For the genus-zero multiple-cover calculation see \cite{elezi}.
+The physical proposal is due to Gopakumar and Vafa \cite{gv}.
+Dedushenko and Witten \cite{dw} give an extensive discussion of the
+particle calculation. Its use here is motivational. Charge, winding
+of a world line and degree of a map are distinct notions.
+
+\smallskip\noindent
+\textit{Section 4.}
+For the universal algebra see Pardon \cite[\S\S2--3]{pardon}.
+The conifold result \cite{transition} assumes a projective transition
+with smooth algebraic total space of the smoothing and torsion-free
+second homology at both ends. The product in \cite[Thm.~1.1]{product}
+and the comparison with \cite[\S\S3,8]{ip} concern smooth projective
+threefolds with trivial canonical bundle and vanishing first and
+second cohomology of the structure sheaf. The product runs over
+nonzero effective classes and is completed by degree. The integral
+theorems \cite[Thms.~1.1--1.2]{integral} treat first Chern number and
+virtual dimension zero and include compact K\"ahler threefolds with
+first Chern class nonnegative on curves. For the denominator result
+see \cite[Thms.~1.1--1.2]{denom}.
+
+\smallskip\noindent
+\textit{Section 5.}
+For stable pairs and the fivefold proposal see \cite{pt,no}.
+The two circles of the theorem are geometric torus actions. Their
+interpretation in a microscopic theory is open. For a smooth
+projective complex curve of positive genus, the modified indices
+in multiplicity $m$ agree coefficientwise over $\operatorname{Pic}^{g-1}C$.
+Euler characteristic $j$ at weight $k$ on the local curve corresponds
+to Euler characteristic $k-m(g-1)$ at weight $j$ on the product.
+The determinant modifications, volume parameter and completions
+are given in \cite[Thms.~1.1--1.2 and \S5]{exchange}.
+For the formal and analytic vertex results see \cite{framed,mirror}.
+For the common complex in degree one and the lost extensions at
+genus and multiplicity two see \cite[Thms.~1.1 and 7.1]{before}.
+
+\smallskip\noindent
+\textit{Section 6.}
+See \cite[Thms.~1.1 and 6.1 and \S11]{fan} for the fan group, the
+choice of phase and the individual Gamma classes. At phase $\pi/4$
+the two middle objects on the quadric are $\mathcal O(-1,0)$ and
+$\mathcal O(0,-1)$. Their direct images under opposite projections
+vanish because $\mathcal O(-1)$ on a projective line has no
+cohomology. This describes a pair of maps in the common blowup.
+For the two contractions of the plane blown up in three points
+see \cite[Thms.~1.1--1.2]{hexagon}. The individual labels depend
+on the choice of phase. Physical transport through a collision
+remains open.
+
+\smallskip\noindent
+\textit{Section 7.}
+For splitting and the test by stable pairs see \cite{splitting}.
+The estimate in \cite{area} concerns acyclic normal bundles with
+canonical determinant in genus at least two, under compatible
+deformations preserving adjunction and making the area Hessian
+complex linear. The quartic case concerns nonsplit self-extensions
+of a square root of the canonical bundle. The topology in
+\cite{rigid} is that of real Cauchy--Riemann operators before
+a gauge quotient. In \cite[Thm.~1.1]{isolate} the initial normal
+operator is acyclic and complex linear, the final one has the
+specified positive antilinear coupling, and isolation is required
+locally uniformly at positive parameters through source genus $3g-1$.
+
+For the classification and reflection see
+\cite[Thms.~1.1 and 6.1]{localweights}. In genus at least two
+the evaluated local series have integral exponents of finite genus
+support at each multiplicity precisely for opposite nonzero weights.
+The passage to geometric classes at unequal degrees uses an
+evaluation hypothesis for analytic families.
+
+\smallskip\noindent
+\textit{Sections 8--10.}
+For the quintic experiments see \cite{quintics,weights}. The gluing
+formula is for stable pairs over a prescribed cycle on the zero
+section of the canonical bundle of a surface
+\cite[Thms.~1.1--1.4]{cycles}. The tree rule assumes positive
+geometric genera. The pencil uses the blowup of eight intersections
+of two cubics and one further point on each, with the ten points
+very general for the third coefficient.
+
+For the character and the nilpotent Higgs bundle count see
+\cite[Thms.~1.1--1.2 and Prop.~2.1]{nilpotent} and \cite{mellit,mon}.
+Over a finite field the comparison takes a normalized logarithm
+in sufficiently large degree. For the support map see \cite{mt,dk}.
+The calculation in \cite[Thms.~1.1--1.2]{double} uses rational
+coefficients, general normal lines of degree one, odd Euler
+characteristic and the Calabi--Yau orientation. It gives the
+associated graded space after removing the Jacobian.
+
+The two free points are the untwisted case in
+\cite[\S\S1, 5--8]{diracker}. The claimed character formula
+is at positive resolution level. The restriction on normalizable
+states in Section~10 concerns a separate flat gauge model with
+four real supercharges at zero Fayet--Iliopoulos level.
+The six preprints cited here and in the preceding notes describe
+recent work. A microscopic derivation remains open.
+
+\endgroup
+
+\clearpage
+\begin{thebibliography}{Med22}
+\fontsize{8.5}{9.65}\selectfont
+\raggedright
+\setlength{\itemsep}{0pt}
+\setlength{\parskip}{0pt}
+\bibitem[DK24]{dk} B.~Davison and N.~Koseki,
+\emph{Degree two Gopakumar--Vafa invariants of local curves},
+preprint, 2024. \arx{2408.11698}.
+
+\bibitem[DW16]{dw} M.~Dedushenko and E.~Witten,
+\emph{Some details on the Gopakumar--Vafa and Ooguri--Vafa formulas},
+Adv. Theor. Math. Phys. \textbf{20} (2016), 1--133. \arx{1411.7108}.
+
+\bibitem[Ele02]{elezi} A.~Elezi, \emph{The Aspinwall--Morrison calculation and Gromov--Witten theory}, Pacific J. Math. \textbf{205} (2002). \arx{math/0004136}.
+
+\bibitem[GV98]{gv} R.~Gopakumar and C.~Vafa,
+\emph{M-theory and topological strings--II}, preprint, 1998.
+\arx{hep-th/9812127}.
+
+\bibitem[IP18]{ip} E.-N.~Ionel and T.~H.~Parker,
+\emph{The Gopakumar--Vafa formula for symplectic manifolds},
+Ann. of Math. (2) \textbf{187} (2018), 1--64.
+\href{https://doi.org/10.4007/annals.2018.187.1.1}{doi:10.4007/annals.2018.187.1.1}.
+
+\bibitem[MT18]{mt} D.~Maulik and Y.~Toda,
+\emph{Gopakumar--Vafa invariants via vanishing cycles},
+Invent. Math. \textbf{213} (2018), 1017--1097. \arx{1610.07303}.
+
+\bibitem[Med22]{med} A.~Medrano Mart\'in del Campo, \emph{Monodromy of the family of cubic surfaces branching over smooth cubic curves}, Ann. Inst. Fourier \textbf{72} (2022), 963--987. \arx{1910.09593}.
+
+\bibitem[Mel16]{mellit} A.~Mellit, \emph{Integrality of HLV kernels},
+preprint, 2016. \arx{1605.01299v2}.
+
+\bibitem[Mon26]{mon} S.~Monavari,
+\emph{The refined local Donaldson--Thomas theory of curves},
+Geom. Topol. \textbf{30} (2026), 3423--3484. \arx{2506.14359v3}.
+
+\bibitem[NO16]{no} N.~Nekrasov and A.~Okounkov,
+\emph{Membranes and sheaves}, Algebr. Geom. \textbf{3} (2016),
+320--369. \arx{1404.2323}.
+
+\bibitem[PT09]{pt} R.~Pandharipande and R.~P.~Thomas,
+\emph{Curve counting via stable pairs in the derived category},
+Invent. Math. \textbf{178} (2009), 407--447. \arx{0707.2348}.
+
+\bibitem[Par25]{pardon} J.~Pardon,
+\emph{Universally counting curves in Calabi--Yau threefolds},
+preprint, 2025. \arx{2308.02948v3}.
+
+\bibitem[W26a]{splitting} B.~J.~Wuebben,
+\emph{Area recovery, stable pairs, and the splitting of normal bundles},
+preprint, 2026. \zen{25322552}.
+
+\bibitem[W26b]{weights} B.~J.~Wuebben,
+\emph{Behrend functions and vanishing cycles for one curve on four quintic threefolds},
+preprint, 2026. \zen{25419678}.
+
+\bibitem[W26c]{before} B.~J.~Wuebben,
+\emph{Circle exchange before taking the stable-pair index},
+preprint, 2026. \zen{25159313}.
+
+\bibitem[W26d]{exchange} B.~J.~Wuebben,
+\emph{Circle exchange for stable pairs on balanced local curves},
+preprint, 2026. \arx{2612.13019}.
+
+\bibitem[W26e]{fan} B.~J.~Wuebben,
+\emph{Fan symmetries and exceptional collections on toric Fano varieties},
+preprint, 2026. \arx{2612.13018v2}.
+
+\bibitem[W26f]{framed} B.~J.~Wuebben,
+\emph{Formal vertex exchange in arbitrary framing rank},
+preprint, 2026. \zen{25426748}.
+
+\bibitem[W26g]{product} B.~J.~Wuebben,
+\emph{A geometric product formula for universal curve counting on Calabi--Yau threefolds},
+preprint, 2026. \zen{24455518}.
+
+\bibitem[W26h]{rigid} B.~J.~Wuebben,
+\emph{The homology of the space of super-rigid Cauchy--Riemann operators},
+preprint, 2026. \zen{25322587}.
+
+\bibitem[W26i]{localweights} B.~J.~Wuebben,
+\emph{Integral generators and the normal weights of local curves},
+preprint, 2026. \zen{25582941}.
+
+\bibitem[W26j]{integral} B.~J.~Wuebben,
+\emph{Integral generators for curve counting on threefolds},
+preprint, 2026. \zen{24510962}.
+
+\bibitem[W26k]{hexagon} B.~J.~Wuebben,
+\emph{Integral labels and vanishing periods on the degree-six del Pezzo mirror},
+preprint, 2026. \zen{25582952}.
+
+\bibitem[W26l]{isolate} B.~J.~Wuebben,
+\emph{Isolated pseudoholomorphic curves and the degrees of their normal lines},
+preprint, 2026. \zen{25322709}.
+
+\bibitem[W26m]{area} B.~J.~Wuebben,
+\emph{The least second variation of area on branched covers},
+preprint, 2026. \zen{25322598}.
+
+\bibitem[W26n]{mirror} B.~J.~Wuebben,
+\emph{Mirror symmetry for vertex functions of the Hilbert scheme of points in the plane},
+preprint, 2026. \zen{25426756}.
+
+\bibitem[W26o]{nilpotent} B.~J.~Wuebben,
+\emph{Refined stable pairs and nilpotent Higgs fields on local curves},
+preprint, 2026. \zen{25582943}.
+
+\bibitem[W26p]{diracker} B.~J.~Wuebben,
+\emph{Square-integrable Dirac kernels on centred Hilbert schemes and positivity of hook polynomials},
+preprint, 2026. \zen{25582954}.
+
+\bibitem[W26q]{cycles} B.~J.~Wuebben,
+\emph{Stable pairs over prescribed cycles on local surfaces},
+preprint, 2026. \zen{25582949}.
+
+\bibitem[W26r]{denom} B.~J.~Wuebben,
+\emph{Triple curves and unbounded denominators in threefold curve counting},
+preprint, 2026. \zen{24510966}.
+
+\bibitem[W26s]{double} B.~J.~Wuebben,
+\emph{Two gradings on the vanishing cycles of a genus-two double},
+preprint, 2026. \zen{25582945}.
+
+\bibitem[W26t]{transition} B.~J.~Wuebben,
+\emph{Universal curve counting under conifold transitions},
+preprint, 2026. \zen{23750046}.
+
+\bibitem[W26u]{quintics} B.~J.~Wuebben,
+\emph{Virtual classes of double covers of a genus-two curve on quintic threefolds},
+preprint, 2026. \zen{25418542}.
+\end{thebibliography}
+\end{document}

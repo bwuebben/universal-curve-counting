@@ -3,6 +3,14 @@
 Preprints by [Bernd Johannes Wuebben](https://orcid.org/0009-0002-4588-3284),
 with LaTeX sources and reproducible calculations.
 
+## Lecture and mathematical survey
+
+**Curves, Particles and Symmetry**. Follow one of the twenty-seven lines on a cubic surface around a loop. The surface returns to its starting point, but the line may have changed places with another. This lecture asks what we can follow when the objects counted are curves in a threefold or particles made by wrapping a membrane. Lecture, 15 pages. [PDF](curves_particles_and_symmetry/main.pdf) · [LaTeX source](curves_particles_and_symmetry/) · [Paper page](https://bwuebben.github.io/papers/curves-particles-and-symmetry/) · [Zenodo](https://doi.org/10.5281/zenodo.25583590).
+
+**What belongs to a curve? Multiple covers, circle exchange and elementary states**. An isolated genus-two curve can have two moving families of double covers. Reversing one rotation subtracts two copies of the genus-four class. The support map separates two triplets of cohomology classes that the numerical count combines. What would identify them with bound states of two membranes? Survey, 19 pages. [PDF](what_belongs_to_a_curve/main.pdf) · [Source and checks](what_belongs_to_a_curve/) · [Paper page](https://bwuebben.github.io/papers/what-belongs-to-a-curve/) · [Zenodo](https://doi.org/10.5281/zenodo.25583592).
+
+## Foundational papers
+
 1. **Universal curve counting under conifold transitions** — [PDF](paper/main.pdf),
    [source](paper/main.tex), [abstract and citation](https://bwuebben.github.io/papers/universal-conifold-counting/).
    18 pages. A rational universal specialization theorem for projective conifold

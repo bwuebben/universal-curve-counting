@@ -1,0 +1,1512 @@
+\pdfoutput=1
+\documentclass[11pt]{amsart}
+\usepackage[margin=1.2in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,adjustbox}
+\usepackage{tikz}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\setlength{\emergencystretch}{2em}
+\hypersetup{pdftitle={What belongs to a curve? Multiple covers, circle exchange and elementary states},
+pdfauthor={Bernd Johannes Wuebben},pdfsubject={A programme in enumerative and equivariant geometry}}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\C}{\mathbb C}
+\newcommand{\PP}{\mathbb P}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\A}{\mathbb A}
+\newcommand{\J}{\mathsf J}
+\newcommand{\cmn}{\mathsf C}
+\DeclareMathOperator{\Pic}{Pic}
+\DeclareMathOperator{\Tot}{Tot}
+\DeclareMathOperator{\Hilb}{Hilb}
+\DeclareMathOperator{\Tr}{Tr}
+\DeclareMathOperator{\PE}{PE}
+\DeclareMathOperator{\Gr}{Gr}
+\DeclareMathOperator{\Ext}{Ext}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\zen}[1]{\href{https://doi.org/10.5281/zenodo.#1}{doi:10.5281/zenodo.#1}}
+\title[What belongs to a curve?]{What belongs to a curve?\\ Multiple covers, circle exchange\\ and elementary states}
+\author{Bernd Johannes Wuebben}
+\date{December 23, 2026\protect\endgraf\noindent\hspace*{1em}This version: December 23, 2026}
+\subjclass[2020]{14N35 (primary); 14C05, 14F43, 53D45, 81T30 (secondary)}
+\keywords{Universal curve counting, local curves, stable pairs, BPS states, circle exchange}
+\begin{document}
+\begin{abstract}
+A curve in a Calabi--Yau threefold can be isolated even when
+its double moves in two families. Which contributions of the double
+belong to the original curve? For a balanced local curve of genus
+two, replacing scalar by antidiagonal normal weights subtracts two
+copies of the genus-four class in the universal cycle algebra.
+We describe the two families and recover the numerical image of
+this difference by removing the charge-one contribution from the
+partition function. The antidiagonal factors give an integral
+product for compact Calabi--Yau threefolds.
+For balanced local curves of positive genus, exchanging two fixed
+loci in a fivefold interchanges the counting and rotation variables
+in the modified stable-pair index over the Picard variety.
+The genus-four coefficient reappears in a character with two
+gradings. For the general balanced genus-two double the perverse
+filtration on the support map separates two triplets which the
+numerical count combines. We explain why the orientation matters,
+how square-integrable spinors enter the problem in every charge,
+and what one would have to show to identify the triplets with
+bound states of two wrapped membranes.
+\end{abstract}
+\maketitle
+
+\section{A curve that cannot move}
+
+Let $C$ have genus two. Embed it in a threefold so that it has no
+infinitesimal displacement. Draw a small neighbourhood around
+it. A natural first description of the curves of twice its class in
+this neighbourhood would begin with the double covers of $C$.
+Every one of these maps has the same image cycle, $2[C]$.
+
+Now allow the two sheets to separate in a normal direction.
+There may be room for them to go round a branch point and exchange
+places even though neither sheet can move on its own. In the example
+below there are precisely two ways to do this, one in each of two
+normal lines. Each gives a family of smooth curves of genus four.
+The families meet at $2[C]$.
+
+Suppose the final count is to be written as a product, with one
+factor for each kind of elementary curve. We must decide how much
+of the count in class $2[C]$ is already included in the factor for
+$C$. If we put a moving genus-four curve there, we must take it out
+somewhere else. Even a perfect count of the total would leave us with
+this question.
+
+Two familiar rules for making the assignment agree in degree one.
+In degree two their difference, in Pardon's rational algebra of
+universal curve classes~\cite{pardon},
+is \cite[Prop.~8.1]{product}
+\begin{equation}\label{transfer}
+                a_{2,2}-x_{2,2}=-2x_{4,1}.
+\end{equation}
+The first subscript is the genus of the core curve, the second its
+multiplicity. The symbols $a$ and $x$ refer to opposite and equal
+weights on the normal lines. Each family accounts for one negative
+copy on the right. The equality holds before taking a numerical curve
+count. What could make one of these rules preferable to the other?
+
+There are two reasons to take the question seriously. The first
+comes from arithmetic. On a single compact Calabi--Yau threefold,
+one rule can require fractions with arbitrarily large denominators.
+The other gives integers in every class. The second reason comes
+from a change of viewpoint suggested by M-theory. Imagine that the
+elementary contribution is a trace on a space of states. It should
+then be possible to ask about a state individually, to keep track of
+its weights, and to follow it when the curve moves. A trace by itself
+forgets much of this information.
+
+The two main results we survey involve different uses of a
+circle. In Section~\ref{sec:product} changing the normal weights
+changes the local factor. The integral product works because a
+comparison ordered by multiplicity has leading coefficient one.
+In Section~\ref{sec:circles} we keep the balanced geometry and
+exchange two fixed loci in a fivefold. This preserves an index.
+The proof uses one operator that exchanges the weights of both
+kinds of steps along a Young diagram.
+
+A third use of a circle will concern us in
+Sections~\ref{sec:ten}--\ref{sec:balance}. Two states that we
+cannot tell apart by their total weight may have different
+weights under one of the two rotations. Can we recover that
+information from the geometry of the support map?
+We shall follow the integer $-2$ from a difference of
+classes to a coefficient of a character and finally to a test of
+what it means for two particles to be bound.
+
+\subsection*{Where the two families come from}
+Write $K=K_C$ and let $\iota$ be the hyperelliptic involution.
+Choose two points $p,r$ such that $p,r,\iota p,\iota r$ are distinct.
+Choose $L^2\simeq\OO(p+r)$, put $M=KL^{-1}$, and take
+\[
+                X=\Tot_C(L\oplus M).
+\]
+The determinant condition makes $X$ Calabi--Yau. The unique sections
+up to scale of $L^2$ and $M^2$ vanish at $p+r$ and
+$\iota p+\iota r$, respectively. Call them $s$ and $s'$. A nonzero
+section of $L$ would square to a section with a double zero. There
+is none, and the same holds for $M$. Thus $H^0(C,N_{C/X})=0$.
+
+Over a general point of $C$ a cycle of degree two has a pair of
+points in the normal plane. Their sum is a section of $L\oplus M$,
+so the points have to be $(u,v)$ and $(-u,-v)$. The three quadratic
+expressions that survive this ambiguity of sign extend over $C$.
+Consequently
+\[
+      u^2=\alpha s,\qquad v^2=\beta s',\qquad
+      uv=d\in H^0(C,K),\qquad d^2=\alpha\beta\,ss'.
+\]
+The four simple zeros on the right make a square impossible unless
+$\alpha\beta=0$. Conversely each axis gives a family of cycles.
+This describes the underlying space of cycles near the double.
+It says nothing yet about nilpotents in a moduli scheme.
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[scale=.92,every node/.style={font=\small}]
+\definecolor{cfirst}{RGB}{28,78,119}
+\definecolor{csecond}{RGB}{147,64,31}
+\draw[cfirst,very thick] (-3.15,0)--(3.15,0);
+\draw[csecond,very thick] (0,-1.16)--(0,1.3);
+\fill (0,0) circle (2.5pt) node[below left] {$2[C]$};
+\fill[cfirst] (2,0) circle (2.1pt) node[below] {$u^2=\alpha s,\ v=0$};
+\fill[csecond] (0,1) circle (2.1pt) node[right] {$v^2=\beta s',\ u=0$};
+\node[cfirst,left] at (-3.15,0) {$\alpha$};
+\node[csecond,above] at (0,1.3) {$\beta$};
+\end{tikzpicture}
+\caption{Each axis is a complex line. Away from the origin the branch
+divisor is fixed along each axis, but the embedding varies.}
+\label{axes}
+\end{figure}
+
+Each nonzero point represents a connected double cover with two
+simple branch points. Riemann--Hurwitz gives $2h-2=2(2g-2)+2=6$,
+hence $h=4$. This explains the genus on the right of
+\eqref{transfer}. For the sign one needs the way the axes are
+counted. The two independent fibre scalings act on the amplitudes
+with twice the respective weights. Restricting their equivariant
+classes along the diagonal or the antidiagonal changes the oriented
+comparison at the common origin. The calculation with Thom classes
+in \cite[\S8]{product} gives \eqref{transfer}. The stable-pair
+calculation in \cite[Thm.~4.1]{poles} separates the same two changes
+one coefficient at a time. Simply counting the axes would never
+have determined the sign.
+
+\section{An integral answer for compact threefolds}\label{sec:product}
+
+The argument with the two sheets was entirely local. To see the
+force of \eqref{transfer}, put the calculation into a language in
+which local contributions on different threefolds can be compared.
+
+Pardon's universal curve counting \cite[\S\S2--3]{pardon} retains
+classes associated with spaces of effective one-cycles in families.
+A useful way to think of such a class is to postpone the decision
+about which invariant to evaluate. An equality of universal classes
+then gives an equality in each theory that evaluates them. The
+product describes putting cycles together in disjoint regions.
+Write $H_{\Z}$ for the part of the integral algebra in first Chern
+number and virtual dimension zero. We use $H_{\Q}$ for its
+rationalization.
+
+Fix a curve of genus $h$, a line $L$ of degree $h-1$, and its partner
+$K L^{-1}$. We call this choice of degrees \emph{balanced}. The circle
+acting by $(z,z^{-1})$ is the \emph{antidiagonal} circle. The normalized
+equivariant Thom classes at the multiple zero sections give
+\[
+                 A_h(v)=1+\sum_{m\geq1}a_{h,m}v^m .
+\]
+The scalar circle $(z,z)$ gives the classes $x_{h,m}$ used above.
+An entire power series has been assigned to a single core. In
+particular, choosing $A_h$ makes a decision at every multiplicity.
+
+\subsection*{The integral product}
+The classes $a_{h,m}$, $h\geq0$ and $m\geq1$, freely generate
+$H_{\Z}$ as a polynomial algebra \cite[Thm.~1.1]{integral}.
+For the following version of the product, let $Y$ be a smooth
+projective complex threefold with trivial canonical bundle and
+$H^1(Y,\OO_Y)=H^2(Y,\OO_Y)=0$. Write $U_{Y,\beta}$ for the universal
+class associated with the full space of effective cycles of class
+$\beta$, and $\Gamma_Y$ for the monoid of effective classes. Then
+\begin{equation}\label{global}
+ \sum_{\beta\in\Gamma_Y}U_{Y,\beta}Q^\beta
+   =\prod_{0\ne\beta\in\Gamma_Y}\prod_{h\geq0}
+        A_h(Q^\beta)^{n_{\beta,h}(Y)},\qquad n_{\beta,h}(Y)\in\Z .
+\end{equation}
+Here $U_{Y,0}=1$, the completion is by ample degree, and only finitely
+many genera occur in each class. The exponents are unique for these
+factors. They agree with the signed elementary-cluster multiplicities
+of Ionel and Parker \cite[\S\S3,8]{ip} in the comparison of
+\cite[Thm.~1.1]{product}. The integral theorem
+\cite[Thm.~1.2]{integral} also applies to Chern-number-zero classes
+on compact K\"ahler threefolds with first Chern class nonnegative on
+curves.
+
+One point in the proof explains how a local model can work in every
+multiplicity. Order the comparisons by multiplicity. On isolating a
+holomorphic multiple and comparing it with the equivariant model,
+the leading coefficient comes from the embedded curve with its
+complex orientation. It is one. The other terms involve smaller
+multiplicities. Thus one can solve the successive comparisons over
+the integers. A leading coefficient of two would already have
+put this argument in jeopardy.
+
+The danger is real. For a core of odd genus $2k+1$, the scalar
+class of its triple has exact denominator $3^k$ in the integral
+algebra. On one smooth projective Calabi--Yau threefold the scalar
+product exponents have unbounded denominators even on classes of
+divisibility three \cite[Thms.~1.1--1.2]{denom}. A choice made in
+the two-dimensional normal plane has arithmetic consequences on a
+compact threefold.
+
+\subsection*{What uniqueness leaves undecided}
+Consider the identity
+\[
+ A_2(v) A_4(v^2)^b
+     =\bigl(A_2(v) A_4(v^2)^k\bigr) A_4(v^2)^{b-k}
+                         \qquad (b,k\in\Z).
+\]
+The expression in parentheses has the same linear coefficient as
+$A_2$ and a different quadratic coefficient. In this formal example
+we can change the elementary factor and compensate in
+the doubled class. Equation~\eqref{transfer} exhibits a change of
+exactly this form through degree two in actual geometry. Of course
+the identity alone gives no geometric interpretation to an arbitrary
+$k$. The interesting question is how many of these changes geometry
+allows.
+
+One can also change the local equation while keeping an embedded
+curve. In a deformation, a cover can acquire a normal displacement
+and a new image can appear. Wall-crossing formulae
+\cite{wall,branch} measure how much count moves between images.
+The unramified double-cover wall already involves the entire
+contribution upstairs in even covering degrees. This supplies a
+reason to examine the neighbourhood of a cycle in a family before
+assigning the count to its special fibre.
+
+\section{Exchanging a count and a rotation}\label{sec:circles}
+
+There is another way to arrive at the same antidiagonal circle.
+Start by asking what an integer in a generating function might
+measure. In one description it is an Euler characteristic, so it
+distinguishes different moduli spaces. In another it is the weight
+of a rotation on a single moduli problem. A suggestion of the
+membrane picture of Nekrasov and Okounkov \cite{no} is to put the
+two problems inside the same fivefold and change which circle one
+uses to describe it.
+
+Return to a smooth projective complex curve $C$ of genus $g\geq1$.
+Write $b=g-1$, $B=\Pic^b(C)$, and let $L$ vary over $B$, using a
+Poincar\'e line on $C\times B$. The fivefold over a point of $B$
+is the total space over $C$ of
+\[
+ \underbrace{y L\ \oplus\ (\kappa/y) K L^{-1}}_{\text{first plane}}
+ \quad\oplus\quad
+ \underbrace{x\OO\ \oplus\ (\kappa^{-1}/x)\OO}_{\text{second plane}}.
+\]
+A monomial in front of a line specifies the character on its fibres.
+The four characters have product one and the four lines have product
+$K$. The volume form is preserved. Rotating the second plane fixes
+$X=\Tot_C(L\oplus KL^{-1})$. Rotating the first fixes
+$X'=C\times\A^2$. Even $X'$ remembers $L$ through its normal
+directions in the fivefold.
+
+A stable pair consists of a pure one-dimensional sheaf $F$ of proper
+support with a section generating it away from finitely many points
+\cite{pt}. Fix the degree $m$ of its cycle over the curve. Consider
+the coefficient of $x^j y^k$ in the two modified indices, with
+counting monomials $(-x)^{\chi(F)}$ on $X$ and
+$(-y)^{\chi(F)+mb}$ on $X'$. The comparison is
+\[
+\begin{array}{c|cc}
+        & \chi(F) & \text{rotation weight}\\ \hline
+ X      & j       & k\\
+ X'     & k-mb    & j .
+\end{array}
+\]
+For instance, for the genus-two double the coefficient
+$(j,k)=(-2,1)$ pairs Euler characteristics $-2$ and $-1$.
+There is no reason to expect the two spaces of stable pairs to
+look alike.
+
+\subsection*{The circle exchange theorem}
+Use the square roots of the virtual canonical lines and determinant
+modifications of \cite[\S5]{exchange}. Write $\mathcal I_m$ and
+$\mathcal I'_m$ for the resulting equivariant indices pushed to $B$.
+For $\sigma^2=\kappa$ and $D_m=bm(m+1)/2$, one has
+\begin{equation}\label{eq:exchange}
+       \sigma^{mb}\mathcal I_m=\sigma^{mb}\mathcal I'_m
+       \quad\text{in}\quad
+       x^{-D_m}K^0(B)[\kappa^{\pm1}][[x,y]]
+                   \qquad (m\geq1).
+\end{equation}
+This is \cite[Thm.~1.1]{exchange}. Here $K^0$ is the integral
+Grothendieck ring of algebraic vector bundles. In particular one
+may set $\kappa=1$, when the two directions of the first plane have
+opposite weights, as in \eqref{global}. The genus-zero factors of
+that product lie outside this theorem.
+
+Why keep $B$? Put $A=R\pi_*L$ for the projection to $B$. The degree-one
+index contains the exterior-power quotient
+\[
+       \frac{\lambda_{-\kappa^{-1}y}(A)}{\lambda_{-y}(A)}
+             =1+(1-\kappa^{-1})y A+O(y^2).
+\]
+Riemann--Roch says that $A$ has rank zero at every point. Locally
+it is a map between two bundles of the same rank. The determinant
+of the map vanishes precisely where a section appears, along the
+theta divisor $\Theta$. Hence $\det A=\OO_B(-\Theta)$. An observer
+who evaluated the coefficient numerically on every single curve
+would miss this divisor. An observer who put $\kappa=1$ at the
+outset would miss the term as well.
+
+\subsection*{Where the choice of circle disappears}
+At a generic point of $C$ a torus-fixed thickening is a monomial
+scheme in the normal plane. The surviving monomials form a Young
+diagram of $m$ boxes. The changes at a point of $C$ are recorded
+by filling the boxes with nonnegative integers weakly increasing
+along rows and columns. The sum of the entries is the length added
+there.
+
+Take two boxes in a row. There is one filling of length one,
+$(0,1)$, and two of length two, $(0,2)$ and $(1,1)$. In the
+coefficient of $xy^2$ of the normalized local comparison, the one
+filling on the first side matches both fillings on the other.
+For example, put the two deformation parameters $(c,s)$ of the
+disk formula \cite[\S2]{exchange} equal to $(2,-1)$ on the left
+and $(-1,2)$ on the right. Expanding the three normalized terms gives
+\[
+   \underbrace{\frac{10}{27}}_{(0,1)}
+       =\underbrace{-\frac{20}{27}}_{(0,2)}
+          +\underbrace{\frac{10}{9}}_{(1,1)} .
+\]
+The equality even involves a cancellation. A bijection of fillings
+could never prove it.
+
+Read the boundary of the diagram as a sequence of horizontal and
+vertical steps. Each step acts on partitions recording the slices
+of a filling. The proof finds a single operator intertwining both
+kinds of steps, using the factorization of the quantum toroidal
+$R$-matrix by slope. Moving the operator through the sequence
+exchanges the length and fibre variables and interchanges the two
+deformation parameters. The parameter of the disk is their product
+and stays fixed. This is where the equality is won, on a disk for
+each diagram, before summing over diagrams on the curve
+\cite[Thm.~1.2]{exchange}.
+
+The distinction between a formal identity and a statement about
+functions matters here. The formal exchange extends to arbitrary
+framing rank \cite{framed}. For the Hilbert scheme of points in
+the plane, the mirror transformation of meromorphic vertex
+functions involves a matrix of elliptic stable envelopes
+\cite{mirror}. Already for two points this matrix mixes the two
+diagrams. Insisting on a diagram-by-diagram meromorphic identity
+would lose the mirror transformation.
+
+\subsection*{Can one see the same object twice?}
+An index allows cancellation between adjacent degrees. Even a
+complex pushed to $B$ may have forgotten how its pieces were
+attached over a cycle. In degree one there is a common complex on
+a product of symmetric powers of $C$. Its two projections give the
+two descriptions with specified twists and shifts
+\cite[Thm.~1.1]{before}. Here the effective divisors recording
+zeros of sections can be kept on the same space.
+
+For the genus-two double at $(-2,1)$ the comparison of complexes
+also works after projection. In the course of the calculation two
+nonzero extension classes disappear on forgetting the determinant
+of the rank-two direct image on $C$
+\cite[Thms.~1.1 and 7.1]{before}. Thus we know the precise place
+in one example where evidence for a stronger assertion can be
+lost. A common construction over the space of cycles in every
+degree is open. It would have to tell us how the two axes in
+Figure~\ref{axes} are attached.
+
+\section{Removing the contribution of one particle}\label{sec:assembly}
+
+A term of charge two can arise from two particles of charge one,
+from the second winding of a particle of charge one, or from a new
+particle. This language comes from the Gopakumar--Vafa interpretation
+of the topological string \cite{gv,dw}. There is a precise algebraic
+operation that removes what charge one already predicts. It can
+be performed whether or not there are particles behind the answer.
+
+\subsection*{A calculation with two boxes}
+We change variables to the character convention used below.
+Let $q$ record spatial weight, put $s=2+q+q^{-1}$, and give a
+genus-$h$ contribution the weight $s^{h-1}$. In the usual
+trigonometric convention $q=-e^{iu}$, this is $s=4\sin^2(u/2)$.
+Consider again the balanced genus-two curve with opposite weights.
+The first two coefficients of the unrefined partition function are
+\begin{equation}\label{twohooks}
+         Z_1=s,\qquad Z_2=2s^2(4-s).
+\end{equation}
+Indeed the hook factors for the row and the column of two boxes
+are identical. Each has one hook of length one contributing $s$
+and one of length two contributing
+$2-q^2-q^{-2}=s(4-s)$
+\cite[\S8]{bp}, \cite[\S6]{anti}.
+
+The symmetric square contribution is determined by two operations
+on the tensor square, the identity and the transposition. In our
+sign convention the second Adams operation squares $-q$, so that
+$\psi_2(q)=-q^2$. The part already prescribed by charge one is
+\[
+        \frac{Z_1^2+\psi_2(Z_1)}{2}
+            =\frac{s^2+s(4-s)}2=2s .
+\]
+Subtract this from $Z_2$ and divide out the common genus-two factor
+$s$. The reduced answer is
+\begin{equation}\label{reduced}
+                 \Omega_2=-2+8s-2s^2 .
+\end{equation}
+Before division the three terms occur in genera two, three and
+four. The scalar calculation gives $Z_2=8s^2$ and the same $Z_1$
+\cite[\S6, eq.~(10) and the preceding calculation]{anti}.
+The subtraction is identical. The difference before division is
+$-2s^3$, precisely the numerical image of \eqref{transfer}.
+We have recovered by a calculation with two boxes what we first
+saw by following two families of curves.
+
+\subsection*{All charges}
+The calculation with two boxes extends to an arbitrary number
+of boxes \cite[Prop.~2.1]{nilpotent}. We give the prescription
+since two geometric constructions will have to reproduce it.
+Allow
+\[
+       L_+ L_-=K_C,\qquad \deg L_\pm=g-1\pm a,\quad a\in\Z .
+\]
+Keep the two rotation variables $q,t$ and one pair of reciprocal
+weights $u_i,u_i^{-1}$ for each handle. These are the variables of
+the refined local partition function. In particular $t$ here records
+a second weight, distinct from the fibre variable $y$ of
+\eqref{eq:exchange}. Write
+\[
+      \cmn(w)=
+       \frac{w^{1-g}\prod_{i=1}^g(1+u_iw)(1+u_i^{-1}w)}
+            {(1-wt)(1-w/t)} .
+\]
+The numerator contains the exterior algebra of the first cohomology
+of the curve. The two denominators account for the common motion.
+For a box of a diagram $\lambda$, let $h$ be one plus the number
+of boxes to its right and below it, and let $\delta$ be the number
+to its right minus the number below. With
+$\|\lambda\|^2=\sum_i\lambda_i^2$ and $\lambda'$ the transpose, put
+\begin{equation}\label{hook}
+ Z_m=\sum_{\lambda\vdash m}
+ q^{-a(\|\lambda\|^2-\|\lambda'\|^2)/2}
+ t^{-a(\|\lambda\|^2+\|\lambda'\|^2)/2}
+          \prod_{\square\in\lambda}\cmn(q^ht^\delta).
+\end{equation}
+At $a=0$, $g=2$, $u_i=1$ and $t=-1$ this gives \eqref{twohooks}.
+The general reduced characters are defined by
+\begin{equation}\label{PE}
+  1+\sum_{m\ge1} Z_m Q^m
+       =\PE\left[\cmn(q)\sum_{m\ge1}\Omega_m Q^m\right],
+ \qquad \PE[f]=\exp\left(\sum_{r\ge1}\frac{\psi_r(f)}r\right).
+\end{equation}
+Here $Q$ is a formal variable for multiplicity. The operation $\psi_r$
+raises $-q,-t,u_i,Q$ to their $r$th powers. Thus $\Omega_1=t^{-a}$,
+and the quadratic term of the exponential gives exactly the
+subtraction above.
+
+In this form one can use Mellit's integrality theorem for
+Hausel--Letellier--Villegas kernels, including both directions of
+the operator $\nabla$ \cite[Thm.~7.1 and Cors.~6.3--6.4]{mellit}.
+It controls the two possible denominators of the logarithm.
+Why can we also divide by the factors in the numerator of
+$\cmn(q)$? Every nonempty diagram has a corner with $h=1$ and
+$\delta=0$. The corresponding handle factors divide each summand
+and survive the Adams operations, since $1-z$ divides $1-z^r$.
+The resulting integrality statement is
+\[
+          \Omega_m\in
+    \Z[q^{\pm1},t^{\pm1},u_1^{\pm1},\ldots,u_g^{\pm1}]
+              \qquad(m\ge1,\ g\ge0,\ a\in\Z).
+\]
+Monavari's refined local formula \cite[Thm.~1.4 and Cor.~1.8]{mon}
+identifies the specialization $u_i=-t$ with stable pairs. Precisely,
+the refined pair series in class $m[C]$ at $-q$ is
+$(-1)^{m(g-1+a)}Z_m(q,t;-t,\ldots,-t)$ in these conventions.
+The independent handle variables retain more information than
+this specialization.
+
+Laurent integrality removes a first objection to interpreting a
+coefficient as a multiplicity. The stronger question is whether
+the unspecialized character is the trace on an actual finite
+space, with no cancellations. The next two constructions approach
+this question from opposite directions.
+
+\section{Ten classes on two axes}\label{sec:ten}
+
+Keep the handle variables in the two-box calculation. At
+$g=m=2$, $a=0$, equations \eqref{hook}--\eqref{PE} give
+\[
+ \Omega_2=(t+t^{-1})(q^2+1+q^{-2})+
+                     u_1+u_1^{-1}+u_2+u_2^{-1}.
+\]
+Which variables should we forget? The pair specialization
+$u_i=-t$ gives $(t+t^{-1})(q^2-1+q^{-2})$. If we simply forget
+the action on the handles, we obtain instead
+\begin{equation}\label{ten}
+       \Omega_2(q,t;1,1)=(t+t^{-1})(q^2+1+q^{-2})+4 .
+\end{equation}
+There are ten terms counted with multiplicity. At $t=-1$
+both specializations give
+\[
+       4-2(q^2+1+q^{-2})=-2+8s-2s^2 .
+\]
+The two spatial spin-one triplets at opposite weights together
+contribute
+$-2s^3+8s^2-6s$ after the common factor is restored. The four
+singlets add $4s$. The coefficient of $s^3$ alone cannot tell
+us the weights of the triplets. What geometric measurement could tell
+the triplets apart?
+
+\subsection*{From a sheaf to a pair of commuting fields}
+A sheaf finite over $C$ can be described by its direct image $E$
+and the action of the two fibre coordinates. These give commuting
+maps $\phi_\pm:E\to E\otimes L_\pm$. The joint eigenvalues give the
+support cycle. Over a smooth double cover, a line bundle on the
+cover gives a rank-two bundle on $C$. Fixing its determinant leaves
+a translate of the connected kernel of the norm map on Jacobians,
+a Prym variety. Its dimension here is $4-2=2$.
+
+\subsection*{What one variable can measure}
+Set $L=L_+$ and $M=L_-$. A particularly accessible part of
+the problem concerns a single nilpotent field $\phi_-$.
+What positivity condition should one impose on the bundle?
+Consider the first thickening in the $M$ direction. As a bundle
+it is $\OO_C\oplus M^{-1}$, with a negative quotient when
+$\deg M=1$. But the unit generates the whole algebra. In fact
+the sheaf of generators
+\[
+    G_0=\operatorname{coker}(E\otimes M^{-1}
+                                  \xrightarrow{\phi_-} E)
+\]
+is just $\OO_C$. It is on $G_0$ that we require every quotient
+of positive rank to have nonnegative degree.
+
+Over $\mathbb F_v$, count such $(E,\phi_-)$ with weight the
+reciprocal of the order of the automorphism group. Write
+$B_{r,d}$ for this count in rank $r$ and degree $d$. Put
+$T=\sqrt v$, $p=-\deg M$, and set
+\[
+ B=1+\sum_{r\ge1,\,d\in\Z}(-T)^{pr^2}B_{r,d}w^rz^d .
+\]
+In the plethystic logarithm use counts over field extensions.
+For all twists and all sufficiently large $d$ in each rank $m$,
+\cite[Thm.~1.1]{nilpotent} gives
+\begin{equation}\label{equal}
+ \begin{split}
+ (v-1)[w^mz^d]\operatorname{Log} B
+   &=(-1)^{pm}T^{1-g}\#\operatorname{Jac}(C)(\mathbb F_v)\\
+   &\quad{}\cdot\Omega_m(T^{-1},T^{-1};
+                         -\alpha_1/T,\ldots,-\alpha_g/T),
+ \end{split}
+\end{equation}
+where $\alpha_i,v/\alpha_i$ are the pairs of Frobenius roots.
+No coprimality is needed. The connection with counts of twisted
+Higgs bundles \cite{mellithiggs,mo} comes from varying the twist.
+Fix the ranks $b_0,b_1,\ldots$ of the successive quotients in
+the image filtration of the nilpotent field. The contribution
+to $B$ changes from its value at $p=0$ by the factor
+$((-T)^{\sum b_i^2}z^{\sum i b_i})^p$. In rank two the factors
+are $T^{4p}$ and $T^{2p}z^p$. At each rank there are only
+finitely many such powers, hence a linear recurrence in $p$.
+One can run it backwards from $p\ge3$ even though the comparison
+there holds only in large degree. Each backward step shifts
+errors towards lower degrees or leaves their degrees unchanged.
+
+There is a separate comparison over $\C$. Return to the two
+commuting fields, impose stability, and suppose $(m,d)=1$.
+For weights $(1,-1)$ the limit at zero requires $\phi_-$
+nilpotent. Use the critical presentation adapted to this field.
+The compactly supported Hodge--Deligne polynomial of the
+normalized vanishing-cycle integral of \cite[Thm.~1.2]{nilpotent}
+is, with $T^2=xy$,
+\[
+ T^{-g}(1-x)^g(1-y)^g
+       \Omega_m(T^{-1},T^{-1};-x/T,\ldots,-x/T).
+\]
+For the limit at infinity it is $\phi_+$ that must be nilpotent.
+Adapting the presentation to this field changes the first two
+arguments to $T,T$. In both formulas the order of operations
+matters. With independent handle variables the common factor
+$\cmn(q)$ has a pole at $q=t$. We first divide it out of the
+logarithm and only then specialize the Laurent polynomial.
+
+The diagonal $q=t$ obscures a distinction which we can already
+read off in \eqref{ten}. A class of bidegree $(-2,1)$ and another
+of bidegree $(0,-1)$ both acquire total degree $-1$. Knowing
+\eqref{equal} even over every finite extension would leave the
+question of how to divide that degree between the two variables.
+
+\subsection*{The second measurement}
+Work now over $\C$ with rational coefficients. The use of vanishing
+cycles and the support map in defining curve invariants goes back
+here to Maulik and Toda \cite{mt}. For the degree-two local theory
+and the role of the normal bundle see Davison and Koseki \cite{dk}.
+Vanishing cycles record the change in topology of a local defining
+function as one crosses its critical value. They make it possible
+to count a singular moduli space with information about how the
+branches meet.
+
+Take the general lines of Section~1, fix a determinant of degree
+one, and take invariants for $\Gamma=\operatorname{Jac}(C)[2]$
+acting by tensor product. These operations remove the common
+Jacobian. Write $\pi$ for the proper support map, $\phi$ for the
+oriented perverse sheaf of vanishing cycles, and $B_{\rm sp}$ for
+the spectral base. The reduced support consists of the two axes
+of Figure~\ref{axes}. Let $i:B_-\hookrightarrow B_{\rm sp}$ be
+the inclusion of the axis on which the first field is nilpotent.
+Put $\mathcal F=(R\pi_*\phi)^\Gamma$.
+
+There are two operations to perform. First filter the direct image
+by perverse degree on the whole base. Then restrict to the attracting
+axis and take compactly supported cohomology. In formulas the
+filtration on $\mathcal H^k=H^k_c(B_-,i^*\mathcal F)$ is
+\[
+ P_j\mathcal H^k=\operatorname{im}\left(
+ H^k_c(B_-,i^*\,{}^p\tau_{\le j}\mathcal F)
+               \longrightarrow\mathcal H^k\right).
+\]
+Count $\Gr_j^P\mathcal H^k$ with weight $q^jt^{k-j}$. The order
+of operations matters. A sheaf supported at the crossing and one
+extending along an axis can give the same stalk at the crossing.
+Their different supports enter the perverse filtration before
+restriction. In examples where the attracting base is a point,
+filtering only after restriction would give back ordinary degree.
+
+\subsection*{The class that survives the gluing}
+For the general genus-two lines, the reduced fixed-determinant
+space has three pieces. Two are families of Prym surfaces completed
+over the origin. The third is the moduli space of stable bundles
+with both fields zero. All three meet in a surface of bundles
+admitting a field. Transversely the critical function has the local
+form $z_1z_2z_3$, whose critical set is the union of the three
+coordinate axes. Thus there are \emph{three} branches upstairs
+over the \emph{two} branches of the cycle space.
+
+The middle cohomology of a smooth Prym surface has dimension six.
+The specialization and gluing maps at the common surface have rank
+five in the middle calculation. One line, represented by the ample
+class, survives from the six. Keeping the central contribution gives
+the following ranks. The entries are dimensions at fixed perverse
+degree $j$ and residual degree $e=k-j$.
+\begin{center}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{crrrrr}
+\toprule
+ & $j=-2$ & $-1$ & $0$ & $1$ & $2$\\
+\midrule
+$e=1$  &1&0&1&0&1\\
+$e=0$  &0&0&4&0&0\\
+$e=-1$ &1&0&1&0&1\\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{center}
+In particular the two classes of total degree $-1$ land separately
+where \eqref{ten} predicts. The zero columns and the three-row
+range leave no room for higher differentials in the perverse
+spectral sequence.
+
+Here one can see why the residual degrees are opposite.
+A constant perverse sheaf on $B_-$ contributes in degree $1$
+by compact supports on the line. Its counterpart on $B_+$
+contributes in degree $-1$ by its stalk at the crossing.
+The four central classes come from $H^3$ of the moduli space
+of stable bundles with fixed determinant.
+
+The table uses the Calabi--Yau orientation supplied by the
+global critical chart of Kinjo and Masuda
+\cite[Thm.~5.6 and Prop.~5.7]{km}. The result holds on either
+axis and in every odd degree \cite[Thms.~1.1--1.2 and \S2]{double}.
+Varying the determinant restores a factor $q^{-2}(1+q)^4$.
+One can test how much depends on the orientation by twisting it
+by a nontrivial sign system from the determinant. This replaces
+$\Gamma$-invariants by another character space. Each of the
+fifteen alternatives gives just $q^{-1}+q$ in the reduced answer.
+The agreement with \eqref{ten} concerns graded dimensions.
+It gives neither a preferred splitting of the filtration nor a
+map to a second space of states.
+
+There is a sharp next test. For general balanced lines in genus
+two at charge three, the coefficient at each of $q^5$ and $q^{-5}$
+should be $t^3+t^{-3}$. An extra class supported at the origin
+could supply a term of weight zero. In degree one a calculation
+in progress excludes two possible sources of such a class.
+On a seven-dimensional family a loop reverses the orientation
+local system. On the locus of bundles with both fields zero the
+decisive fact is connectedness of the locus admitting at least
+two independent trace-free fields in one normal direction.
+A power of a relative ample class then pairs the two extreme
+perverse degrees. This argument gives the predicted outer
+coefficients subject to verification of the equivariant
+oriented critical structure and the naturality of the
+vanishing-cycle identifications. The middle degrees remain open.
+
+\section{When does a character count states?}\label{sec:dirac}
+
+There is a second way to try to produce the ten classes. Forget
+the curve for a moment and take $m$ points in a plane. Allow them
+to collide while remembering the limiting subscheme, and remove
+their common translation. The result is the centred Hilbert scheme
+$X_m$ in
+\[
+              \Hilb^m(\C^2)=\C^2\times X_m .
+\]
+For $m=2$ the unordered difference of the two points belongs
+to $\C^2/\{\pm1\}$. Resolving its vertex replaces it by a projective
+line of directions of approach. The smooth surface $X_2$ is
+$T^*\PP^1$. The two constituents can still be arbitrarily far apart.
+This last fact changes the meaning of a count of states.
+
+\subsection*{A Dirac operator at positive level}
+Give $X_m$ its complete hyperk\"ahler quotient metric at positive
+real parameter $\zeta$ and complex parameter zero. Let $V$ be the tautological
+bundle, with fibre the coordinate ring of the length-$m$ scheme.
+Use the quotient connections and the lift in which the coordinate
+functions have characters $qt,t/q$. The data of the curve return
+as the twist
+\[
+ E_m=(t^m\det V)^{-a}\otimes
+           \bigotimes_{i=1}^g\Lambda^\bullet_{u_i/t} T^*X_m .
+\]
+Here $\Lambda^\bullet_z$ weights exterior degree $r$ by $z^r$.
+Define $D_m=\sqrt2(\bar\partial+\bar\partial^*)$ on $(0,\bullet)$
+forms with these coefficients. The assertion of
+\cite[Thm.~1.1]{diracker} for all
+$m\geq1$, $g\geq0$ and $a\in\Z$ is that
+$\mathcal K_m=\ker_{L^2}D_m$ is finite dimensional, lies entirely
+in degree $m-1$, and satisfies
+\begin{equation}\label{kernel}
+ \Omega_m(q,t;u)=
+       t^{m-1}(u_1\cdots u_g)^{1-m}
+                 \Tr_{\mathcal K_m}(q,t;u).
+\end{equation}
+This gives nonnegative coefficients before the signed
+specializations. For $m=1$ the centred space is a point and the
+line contributes $t^{-a}$, as required. At charge two the two
+triplets and four singlets give the example of Section~\ref{sec:ten}.
+
+Why should taking a logarithm in \eqref{PE} have anything to do
+with square integrability? For $m>1$ zero lies in the essential
+spectrum. Spinors of unit norm and arbitrarily small Dirac norm
+can be made by spreading the points farther and farther apart.
+Even after a rotation the heat operator is not trace class.
+
+Instead take an even Schwartz function $f$ with $f(0)=1$ and
+Fourier transform supported in $[-1,1]$. The kernel of
+$\gamma f(sD_m)$ can contribute on the diagonal only where
+$d(x,\gamma x)\le s$, by finite propagation. For a generic
+rotation $\gamma$ this is a compact set. Its integrated
+supertrace is independent of $s$. At small $s$ one sees the
+fixed points indexed by Young diagrams. At large $s$ one sees
+groups of points moving freely relative to one another. Each
+group carries its own square-integrable kernel. Restoring the
+common translation and permuting equal groups produces the
+signed power operations of \eqref{PE}. Taking the logarithm
+isolates the contribution of a single group.
+
+The difficulty is that three points can separate at distances
+of orders $R$ and $R^2$ simultaneously. At scale $R^2$ the
+first pair looks like one point. Why should its internal state
+lie in the kernel? For the internal operator $D$, remove the
+projection onto its kernel. The estimate for the remainder,
+with $r$ the internal radius, is
+\[
+ \|v_s\|+s\|Dv_s\|\le1,\quad v_s\perp\ker_{L^2}D
+ \quad\Longrightarrow\quad
+ \limsup_{s\to\infty}\|v_s\|_{L^2(r<\delta s)}\le C\delta .
+\]
+It applies with the third point still a variable. The proof in
+\cite[Thm.~5.1, Prop.~6.1 and \S\S7--8]{diracker} uses this
+estimate inductively and a uniform count of low eigenvalues
+to pass to the trace. These are the analytic steps on which the
+all-charge conclusion depends.
+
+One consequence reaches a different counting problem. Put
+$a=g-1$, $q=w/z$ and $t=1/(zw)$. The unpunctured hook polynomial
+of Carlsson and Rodriguez-Villegas satisfies
+\[
+ \mathbb H_m(\mathbf u;-z,w)
+   =t^{g-1}\prod_{i=1}^g(z+u_iw)(z+u_i^{-1}w)\,
+                         \Omega_m(q,t;\mathbf u).
+\]
+Concentration of the kernel in one degree thus gives the
+nonnegativity in \cite[Conj.~1.0.5(1)]{crv}, with independent
+handle variables \cite[Cor.~2.1]{diracker}. Identifying a mixed
+Hodge structure would require more.
+
+Two physical inferences remain. The first would identify the kernel with the states of a specified framed
+gauge theory at positive $\zeta$. The second would explain what
+happens to those states in the physical problem of an isolated
+curve. A framing adds degrees of freedom. Turning off a resolution
+parameter and removing those degrees of freedom are distinct
+operations. We return to this issue in Section~\ref{sec:physics}.
+
+\section{What selects the normal degrees?}\label{sec:balance}
+
+We can now ask a question that the integral product alone could
+not settle. Keep the opposite weights but give one normal line
+one more degree and the other one less. The determinant, the genus
+and the total normal degree have stayed fixed. If integrality is
+what selects the balanced model, some coefficient must cease to
+be integral.
+
+\subsection*{Arithmetic and reflection}
+The calculation gives a different answer. For the genus-two double
+with degrees $(2,0)$, the analogue of \eqref{reduced} is
+\[
+                       2+7s-6s^2+s^3 .
+\]
+Indeed the two hooks now carry reciprocal powers of $q$, and the
+degree-one character has changed sign at $t=-1$. The extra power of
+$s$ allows genus five. All coefficients remain integral.
+
+For the evaluated local Gromov--Witten series there is a precise
+answer \cite[Thm.~1.1]{localweights}. For $g\ge2$ and any split
+the integral product condition selects the ratio $-1$ among all
+nonzero rational ratios of the normal weights. Here one
+requires integral exponents with finite genus support at each
+multiplicity. With this ratio, choosing a split in each genus
+still gives integral generators. Passing from the evaluated series
+to the corresponding geometric classes at unequal degrees uses
+the hypothesis that the Gromov--Witten evaluation identifies the
+residue series with those classes in analytic families. This
+distinction is unnecessary for the balanced theorem
+\eqref{global}, which has its own geometric proof.
+
+A symmetry of the character is more discriminating. Exchanging
+the two normal lines reverses $a$. Transposing the diagram in
+\eqref{hook} shows that this has the effect of inverting $t$.
+At $a=0$ the character therefore has a reflection. The converse
+holds already at any \emph{one}
+charge $m\geq2$ in genus $g\geq2$. In the convention $u_i=1$,
+\[
+ \exists c\in\Z\quad
+   t^c\Omega_m^{(a)}(q,t)=t^{-c}\Omega_m^{(a)}(q,t^{-1})
+                 \quad\Longleftrightarrow\quad a=0 .
+\]
+The same test works with independent $u_i$ and with $u_i=-t$,
+specializing before inverting $t$ \cite[Thm.~6.1]{localweights}.
+Allowing $c$ matters. A single weight, for instance $\Omega_1=t^{-a}$,
+can always be centred. At charge three in genus two and $a=1$ the
+outer spatial coefficient is $t^{-9}$. The shift by nine centres
+it, but two spatial weights inward the shifted coefficient is
+$1+4t+t^2$. No one shift centres both.
+
+There is a caution even at balance. The predicted outer coefficient
+$t^{-3}+t^3$ of Section~\ref{sec:ten} is symmetric. A representation
+of $\mathrm{SU}(2)$ containing weight three would also contain
+weight one. The reflection alone cannot be promoted to a second
+commuting $\mathrm{SU}(2)$ on this character. This elementary
+distinction places a restriction on the physical meaning of the
+second grading.
+
+\subsection*{What isolation can tell us}
+On the original curve $\chi(L_\pm)=\pm a$. If neither line has
+sections, $a=0$. Conversely, at balance the lines have no sections
+off the theta divisor. This is also precisely the condition for
+a normalizable zero-mass vacuum in the free model of one wrapped
+membrane, once common motion has been removed. A holomorphic
+normal section supplies a free noncompact direction in that model.
+A constant wavefunction along it is not square-integrable.
+
+Two qualifications lead back to geometry. First, even at balance
+\[
+                 h^0(L_+^2)\ \geq\ \chi(L_+^2)=g-1 .
+\]
+Isolation of a single curve is compatible with the moving doubles
+that began this article. Second, the normal equation of a
+pseudoholomorphic curve can have an antilinear part. On a fixed
+smooth normal bundle the space of real Cauchy--Riemann operators
+injective on every cover has infinitely many path components,
+including examples for each imbalance $a\geq0$
+\cite[Thm.~1.1]{rigid}. Injectivity of the final equation alone
+will not select the degrees.
+
+There is a stronger test. Start with an acyclic complex-linear
+normal equation and deform the almost complex structure, fixing
+it along the curve, to an equation coupling two lines of canonical
+product by the positive antilinear pairing of
+\cite[Thm.~1.1]{isolate}. Require the curve to remain the only
+nearby image in degrees one and two through source genus $3g-1$,
+locally uniformly at positive parameters. For $g\geq2$ the two
+final degrees must be equal, and the initial holomorphic bundle
+is an extension of acyclic lines of degree $g-1$. Such an extension
+can be nonsplit even on a smooth quintic. The history of nearby
+images has supplied information that was absent from the final
+operator. Equality of degrees, holomorphic splitting and a choice
+of circle are three different conclusions.
+
+\section{Two objects with the same critical value}\label{sec:fan}
+
+The other starting point of this programme was a question in
+equivariant quantum geometry. If a symmetry exchanges two critical
+points with the same critical value, can we tell which object is
+attached to each point? The smallest example explains why the
+question returns in the study of a double curve.
+
+On the mirror of the square $\PP^1\times\PP^1$ take
+\[
+                   W=x+x^{-1}+y+y^{-1}.
+\]
+The points $(1,-1)$ and $(-1,1)$ both have value zero. The single
+number zero cannot specify which ruling of the square to use.
+In the quantum connection it is the exponential of the asymptotic
+solution that this number controls. The integral class of the
+solution can still distinguish the two points.
+
+The fan symmetry theorem gives a full exceptional collection
+permuted by the fan automorphisms of a smooth projective toric
+Fano variety \cite[Thm.~1.1]{fan}. The part relevant here is the
+individual identification by Gamma classes
+\cite[Thm.~6.1 and \S11]{fan}. At phase $\pi/4$ and in the stated
+rank convention the two middle objects on the square are
+$\OO(-1,0)$ and $\OO(0,-1)$. They are orthogonal in both directions.
+For the ruling projections $p_1,p_2$,
+\[
+\begin{array}{c|cc}
+ & Rp_{1*} & Rp_{2*}\\ \hline
+ \OO(-1,0)&\OO(-1)&0\\
+ \OO(0,-1)&0&\OO(-1)
+\end{array}
+\]
+because both cohomology groups of $\OO_{\PP^1}(-1)$ vanish.
+Thus the same critical value can conceal two different answers
+to the geometric question of which projection kills an object.
+
+\subsection*{Why the square appears in a collision}
+The centred two-point surface $T^*\PP^1$ of Section~\ref{sec:dirac}
+occurs as a central fibre in a threefold
+$\Tot_{\PP^1}(\OO(-1)\oplus\OO(-1))$. Contracting its zero section
+gives the ordinary threefold double point. There are two small
+resolutions. The exceptional divisor of their common blowup is
+exactly the square, and its two projections are the maps above.
+Its normal line in the blowup is $\OO(-1,-1)$. Replacing this
+neighbourhood by the total space of the canonical bundle of the
+square would change the problem.
+
+On either exceptional line the surviving object is $\OO(-1)$.
+It tests the determinant twist of degree $a$ by the complex
+\[
+                    R\Gamma(\PP^1,\OO(-a-1)).
+\]
+This vanishes precisely at $a=0$. Correspondingly, applying the
+ordinary flop functor in each direction fixes the determinant
+line precisely at balance. Conjugating the transports by line
+bundle twists moves the fixed degree. Taking an equivalence and
+its inverse would fix every object. One must say what transport
+the geometry requires.
+
+One can ask for a condition independent of a particular formula
+for the transport. In work in progress, for an equivalence over
+the node fixing the structure sheaf, compatibility with derived
+duality on an object is equivalent to descent of that object
+from a perfect complex on the node. The determinant line then
+has to have degree zero on the contracted curve. Requiring this
+compatibility of a physical vacuum is a further hypothesis.
+
+There is a related test directly on $T^*\PP^1$. Write $\mathcal L_a$
+for the pullback of $\OO(a)$. The two orders of the normal lines
+give $\mathcal L_a$ and $\mathcal L_{-a}$. For $a>0$,
+\[
+ \dim\Ext^1(\mathcal L_a,\mathcal L_{-a})
+   =\sum_{k\geq0}h^1(\PP^1,\OO(2k-2a))
+   =(2a-1)+(2a-3)+\cdots+1=a^2 .
+\]
+Each line by itself has no degree-one self-extensions. Taking both
+orders together detects the imbalance. The twist $E_m$ in the
+Dirac problem, however, uses one ordered determinant power. What
+would require the two to be transported together?
+
+\subsection*{A test away from the square}
+On the mirror of the plane blown up at the three torus fixed
+points take $W=\sum_{i=1}^3(x_i+x_i^{-1})$ with $x_1x_2x_3=1$.
+The six critical points give just three values, $6,-2,-3$, of
+multiplicities $1,3,2$. All lie on the compact torus, where $W$
+is real. Jerby's degeneration \cite{jerby} gives the underlying
+collection of line bundles. Fan symmetry gives equivariance and
+orthogonality within a block of equal values
+\cite[Thm.~14.1]{fan}. What distinguishes the two objects over
+$-3$?
+
+Write $H$ for the pullback of a line in the plane and
+$E_i$ for the three exceptional divisors. Blowing down the
+other three disjoint exceptional curves gives a second plane,
+with $H'=2H-E_1-E_2-E_3$. The involution exchanging the planes
+acts on the mirror by inversion. It exchanges the two minima,
+preserving both $W$ and the logarithmic volume form. Thus even
+the scalar periods over their vanishing disks agree as functions.
+
+The difference $H'-H$ changes sign. With the ray $x_i$
+corresponding to $H-E_j-E_k$ and $x_i^{-1}$ to $E_i$, this
+class has values
+\[
+ x_i-x_i^{-1}=
+ \begin{cases}
+    i\sqrt3 & x_1=x_2=x_3=\omega,\\
+   -i\sqrt3 & x_1=x_2=x_3=\bar\omega,
+ \end{cases}
+ \qquad \omega=e^{2\pi i/3}.
+\]
+To decide the order, put $R=H'-H$. For real divisor logarithms
+and the convention $e^{-W/z}$, the difference of the Gamma-framed
+sections of $\OO(H')$ and $\OO(H)$ is $iR\,e^{3/z}$. Pairing
+with $R$ gives $-2i\,e^{3/z}$ since $R^2=-2$. On the negative
+imaginary axis the normalized Gaussian at either minimum has
+leading coefficient $-1/\sqrt3$ in the unit pairing. Inserting
+$R$ therefore gives $-i$ at $\omega$ and $i$ at $\bar\omega$.
+Their difference in this order is precisely $-2i$.
+
+Thus with positive ranks and $-\pi<\arg z<0$ the two labels
+are respectively $\OO(H'),\OO(H)$. In the upper half-plane
+exchange the two and dualize \cite[Thm.~1.1]{hexagon}.
+
+The normalized periods also give a wall for the point sheaves
+on the zero section of the local threefold. Over the real
+interval $-2<U<6$ in the mirror parameter they are strictly
+semistable, stable just below and unstable just above
+\cite[Thms.~1.2 and 4.1]{hexagon}. Transport of the stability
+condition from large radius remains open.
+
+The square supplies actual objects and maps for the collision.
+The hexagon tests how far one can follow individual labels in
+a different geometry. Neither calculation enters the proof of
+\eqref{eq:exchange} or supplies the analytic estimate needed in
+\eqref{kernel}. Their relevance is to the extra information one
+should demand when a numerical invariant fails to distinguish
+two contributions.
+
+\section{From a prescribed cycle to a whole class}\label{sec:global}
+
+The factor $A_h$ of \eqref{global} uses a particular local threefold.
+What should we expect if we choose an actual curve in a compact
+threefold and count everything supported there? Two experiments
+separate two difficulties. In the first we keep the curve fixed
+and change the ambient equation. In the second we keep the
+ambient threefold fixed and allow the support to move.
+
+\subsection*{One curve in four quintics}
+There are four smooth quintic threefolds containing the very same
+smooth genus-two curve of degree five with the same embedded
+second infinitesimal neighbourhood \cite[Thm.~1.1]{quintics}.
+On the common surface of genus-four finite double covers there
+are two points admitting first-order normal displacements.
+Changing cubic terms in the ambient equation varies two local
+lengths independently. Write these lengths as $\ell_1,\ell_2$.
+The virtual zero-cycle of the finite-cover component, after
+identification on the reduction and coarse pushforward, is
+\[
+                        \ell_1[p_1]+\ell_2[p_2]
+                         \quad\text{in rational Chow}.
+\]
+Now fix a stable bundle of rank two and degree three on the curve.
+Push it forward into the four threefolds and evaluate the Behrend
+function of the respective sheaf moduli spaces at these four points
+\cite[Thm.~1.1]{weights}. The results can be compared column by column.
+\begin{center}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lrrrr}
+\toprule
+$(\ell_1,\ell_2)$ & $(1,1)$ & $(1,2)$ & $(2,1)$ & $(2,2)$\\
+\midrule
+Virtual degree of the finite covers &2&3&3&4\\
+Behrend weight at the chosen sheaf &7&9&9&11\\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{center}
+
+The middle two columns look identical. The zero-cycles can differ
+in rational Chow, and a second choice of bundle distinguishes the
+two sheaf calculations. Even in these four examples, passing to
+a number twice hides a difference that can be recovered.
+
+The first row is an integral over a component. The second is the
+value of a constructible function at a point. One would need to
+integrate over sheaves before seeking a numerical correspondence. For $(2,2)$ the vanishing cycles give a third
+quantity. With the Calabi--Yau orientation the specified summand
+fixed by the cube of twisted monodromy has hypercohomology of
+dimension $768$ on the compact component over twice the curve
+\cite[Thm.~1.2]{weights}. This is one summand. The full invariant
+in the doubled homology class would require the other contributions
+as well.
+
+There is a further integral difficulty in isolating such pieces.
+For stable pairs on a triple curve in a Weierstrass threefold,
+Euler integration over an exceptional locus can give a constant
+function on the curve while a localization boundary of order
+three obstructs an integral direct summand realizing the full
+restriction there \cite{triple}. An additive formula for numerical
+contributions need not come from a splitting of the complex.
+
+\subsection*{Two elliptic curves that can smooth}
+Start with two
+smooth plane cubics meeting transversely. Blow up eight of their
+nine intersections and one further point $p_i$ on each cubic.
+The proper transforms $E_1,E_2$ on the resulting rational surface
+$S$ meet at the remaining point $p$. Take $\OO_{E_i}(p-p_i)$
+nontorsion. Both curves have square zero. Their
+sum moves in a pencil with smooth genus-two members $C_\tau$.
+In $Y=\Tot(K_S)$ the two elliptic components are individually
+infinitesimally rigid for the choices above. On a smooth member
+the normal degrees are
+\[
+             (C_\tau^2,K_S\cdot C_\tau)=(2,0).
+\]
+Thus two balanced components smooth to an unbalanced curve.
+The degrees that gave the extra power of $s$ in
+Section~\ref{sec:balance} have appeared in a family.
+
+Prescribe a cycle $D$ in the zero section. Count stable pairs
+with cycle exactly $D$ using the Behrend function of the
+\emph{ambient} pair space restricted to that fibre. Why is the
+word ambient important? A deformation of a pair can move its
+cycle. Such a direction still enters the sign even when we
+integrate over a single cycle.
+
+At every pair $\OO_Y\to F$ fixed by dilation of the canonical
+fibres the value of this function is
+$(-1)^{\chi(F)+K_S\cdot\beta}$, where $\beta$ is the projected
+class \cite[Thm.~1.1]{cycles}. The proof uses Toda's description
+in families \cite[Lemmas~4.1.1 and 4.5.10]{toda} and the open
+immersion for stable pairs \cite[Prop.~2.1]{cycles}.
+For $D=m[C]$ with $C$ smooth one obtains the antidiagonal series
+for degrees $(C^2,K_S\cdot C)$. For nodal reduced support one
+sums over a partition of the multiplicity on each component.
+Each node contributes a normalized two-leg vertex using the
+partitions on its branches, the same partition twice for a
+self-intersection \cite[Thm.~1.2]{cycles}.
+
+Here are the first three coefficients for two members of our pencil.
+\begin{center}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lrrr}
+\toprule
+Prescribed cycle & $\chi=-4$ & $\chi=-3$ & $\chi=-2$\\
+\midrule
+$2[C_\tau]$ on a smooth member &1&2&0\\
+$2[E_1]+2[E_2]$ at the crossing &1&1&2\\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{center}
+At $\chi=-2$ there are two mixed thickenings. Thicken the first
+elliptic curve inside the surface and the second in the canonical
+fibre, or interchange them. A smooth member has no such choice.
+This is a contribution one can point to at the node.
+
+How soon can the product detect the crossing? Take two curves of genera $g_1,g_2\geq1$ meeting
+transversely once, with multiplicities $i,j\geq1$. Take a
+connected unramified cover of each, choose a point above the
+node on each cover, and join the chosen points. The genus is
+\[
+                    i(g_1-1)+j(g_2-1)+2 .
+\]
+This is the first genus with a nonzero mixed exponent in the
+product of balanced factors. Its absolute value is the product
+of the numbers of index-$i$ and index-$j$ subgroups of the
+respective fundamental groups. These count precisely the
+pointed covers just described.
+
+For a connected nodal curve with $r\ge2$ components, let $g_v\ge1$
+be the genera of their normalizations and $m_v\ge1$ their
+multiplicities. The first genus involving every component is
+$\sum_v m_v(g_v-1)+r$. To obtain the absolute value of the
+exponent, multiply the product of subgroup counts by
+\[
+             \sum_{T}\prod_v m_v^{\deg_T(v)-1},
+\]
+where $T$ runs over the spanning trees of the dual graph
+\cite[Thm.~1.3]{cycles}. Once one lift is marked, each additional
+edge at $v$ has $m_v$ choices. A triangle therefore gives
+$m_1+m_2+m_3$. The surface hypothesis matters even for one
+crossing. A rigid node in a different threefold can already
+give the opposite sign in bidegree $(1,1)$.
+
+\subsection*{How much of the doubled class have we seen?}
+
+Return to the pencil and remove the requirement that the support
+be a double. The pencil is $\PP^1$. Sums of two members fill a plane
+$\operatorname{Sym}^2\PP^1=\PP^2$ and the doubles trace its diagonal
+conic. The full linear system $|2C|$ is $\PP^4$. At $\chi=-4$
+the doubles account for the Euler characteristic of the conic,
+namely two. The full system contributes five. At $\chi=-3$ the
+corresponding answers are $-15$ and $-52$. For the latter count
+the universal curve is a $\PP^3$-bundle over the surface, which
+has Euler characteristic $3+10=13$. With the sign this gives
+$-4\cdot13$. The calculation uses the bound $\chi\geq-2$ for
+fixed supports with more than one layer in the canonical direction
+in this class.
+
+At $\chi=-2$ take the ten ordered points very general. The
+doubles contribute two, the whole class
+\[
+                      322=3\cdot104+6+2+2 .
+\]
+The Hilbert square of $S$ has Euler characteristic $104$.
+A subscheme of length two normally imposes two conditions on
+$\PP^4$, leaving a plane of choices. Where it imposes just one,
+the plane grows to a projective three-space. This exceptional
+locus in the Hilbert square has Euler characteristic six.
+
+One unit of the six deserves a closer look. The map defined by
+$|2C|$ sends the two elliptic curves two-to-one onto different
+lines. Above the intersection of the lines lie $p$ and one
+further point $r_i$ on each curve. The pairs $\{p,r_i\}$ belong
+to the two families of fibres. But $\{r_1,r_2\}$ imposes just
+one condition too. Looking separately on the two curves misses
+this pair.
+
+The last two summands count doubles in the canonical direction
+over the pencil and the two mixed thickenings at the crossing
+\cite[Thm.~1.4 and Prop.~7.1]{cycles}. These are direct counts.
+Passing to exponents for the whole class in
+\cite[Cor.~7.2]{cycles} assumes a product with finite genus
+support in each class.
+
+Varying a double through every member of the pencil still explores
+only a conic in a four-dimensional space. A theory assigning
+states to one curve and its multiples has to say what happens
+when a path in the space of supports leaves that conic.
+
+\section{What would the membrane have to explain?}\label{sec:physics}
+
+In the Gopakumar--Vafa picture an M2-brane wrapped on a curve
+gives a particle in five dimensions. Supersymmetry singles out
+states saturating a mass bound, the BPS states. Their protected
+spin trace enters the topological string after compactification on
+a circle. The worldline of a single particle can wind several
+times around that circle. This is why one expects a multiple-cover
+operation on the trace of a single particle \cite{gv,dw}. It is
+also why extracting the coefficient of $Q^2$ without subtracting
+the contribution predicted by $Q$ would give the wrong question.
+
+There is a more ambitious proposal. Perhaps the trace of the
+particles associated with \emph{one particular curve} picks out
+its entire series $A_g$, with its prescribed rule at every
+multiplicity. The stronger proposal would explain a choice of
+generators in an integral algebra. Charge measured at infinity
+only records the homology class. In the pencil of the preceding
+section the conic and its complement have the same charge.
+A mechanism distinguishing them must do more than measure it.
+
+\subsection*{The threshold test}
+Take the two triplets of \eqref{ten}. Their proposed realization is
+in a framed problem at positive resolution parameter. To call
+them bound states of the wrapped curve, remove common translation
+and specify a physical supercharge, its domain, the gauge
+projection and the action whose trace is to be taken. If $H_{\rm rel}$
+is the resulting nonnegative relative Hamiltonian, a state at
+threshold has to lie in $\ker_{L^2}H_{\rm rel}$. A normalized
+sequence of wavefunctions can have energy tending to zero while
+its entire mass leaves every compact set.
+
+A useful test on any fixed compactly supported relative probe $f$
+is
+\[
+         \lim_{\beta\to\infty}
+             \langle f,e^{-\beta H_{\rm rel}}f\rangle
+                     =\|P_{\ker H_{\rm rel}}f\|^2 .
+\]
+This follows immediately from the spectral theorem. The test
+detects a nonzero component of a normalizable state even when
+the continuous spectrum begins at zero. One vanishing matrix
+element cannot exclude a state orthogonal to the probe. An
+integrated relative heat trace, with a subtraction at infinity,
+can retain a boundary contribution even when all such matrix
+elements vanish. The boundary condition must come from the
+physical problem if that contribution is to be predictive.
+
+A calculation in progress gives a warning about the proposed
+identification. In a flat interacting gauge model with four real
+supercharges retaining the gauge scalar, the zero-level Ward
+identity forces all square-integrable supersymmetric ground states
+to be singlets under the Higgs rotations. In this model the
+Higgs group acts on the ordinary hypermultiplets and fixes the
+gauge scalar and the twisted bosons. Its circle would measure
+the opposite $t$-weights in \eqref{ten}, up to inversion. The
+proposed charged triplets cannot survive there with those weights. In a separate
+analysis of the traceless fields a decaying tail occurs even in
+a comparison sector known to have empty kernel. Matching through
+the interior is essential. Neither test derives the unframed
+Hamiltonian of wrapped membranes.
+
+\subsection*{A question with two possible answers}
+Does the genus-four term $-2s^3$ survive in the relative
+square-integrable index of two wrapped membranes, with charges
+and boundary conditions specified independently of the answer?
+Recovering this coefficient would be a first test. To establish
+survival of the proposed triplets one must also find a spatial
+spin-one representation at \emph{each} of Higgs weights $1$ and
+$-1$ in the odd relative kernel, with the predicted multiplicities.
+One could then ask how these states are transported as the support
+moves. If the relative kernel is empty in the required sector,
+one can instead ask whether a derived continuum term or a
+redistribution over other supports gives the same protected total.
+These alternatives make different assertions about the states,
+even when they produce the same number.
+
+There is a mathematical version of the question which can be
+pursued independently. Construct an object over the space of
+cycles whose two reductions give circle exchange, and determine
+its restriction and specialization along the two axes of
+Figure~\ref{axes}. Then carry it through a family in which the
+supports leave the doubled locus. Does it single out the
+balanced factor, or is only the total over the family intrinsic?
+
+We began with a curve that could not move. Its double could move,
+and the two ways it could move accounted for the first difference
+between two rules of counting. The integral product tells us how
+to count consistently. Circle exchange tells us how much of that
+answer survives a change in the meaning of a variable. What we
+still want to know is how far one can follow an individual
+contribution before it ceases to belong to the curve where we
+first found it.
+
+\begin{thebibliography}{W26m}
+\raggedright
+\bibitem[BP08]{bp} J.~Bryan and R.~Pandharipande,
+\emph{The local Gromov--Witten theory of curves}, J. Amer. Math. Soc.
+\textbf{21} (2008), 101--136. \arx{math/0411037}.
+
+\bibitem[CRV16]{crv} E.~Carlsson and F.~Rodriguez-Villegas,
+\emph{Vertex operators and character varieties}, \arx{1603.09267v1}.
+
+\bibitem[DK24]{dk} B.~Davison and N.~Koseki,
+\emph{Degree two Gopakumar--Vafa invariants of local curves},
+preprint, 2024. \arx{2408.11698}.
+
+\bibitem[DW16]{dw} M.~Dedushenko and E.~Witten,
+\emph{Some details on the Gopakumar--Vafa and Ooguri--Vafa formulas},
+Adv. Theor. Math. Phys. \textbf{20} (2016), 1--133. \arx{1411.7108}.
+
+\bibitem[GV98]{gv} R.~Gopakumar and C.~Vafa,
+\emph{M-theory and topological strings--II}, preprint, 1998.
+\arx{hep-th/9812127}.
+
+\bibitem[IP18]{ip} E.-N.~Ionel and T.~H.~Parker,
+\emph{The Gopakumar--Vafa formula for symplectic manifolds},
+Ann. of Math. (2) \textbf{187} (2018), 1--64.
+\href{https://doi.org/10.4007/annals.2018.187.1.1}{doi:10.4007/annals.2018.187.1.1}.
+
+\bibitem[Jer13]{jerby} Y.~Jerby,
+\emph{On Landau--Ginzburg systems, quivers and monodromy},
+preprint, 2013. \arx{1310.2436}.
+
+\bibitem[KM24]{km} T.~Kinjo and N.~Masuda,
+\emph{Global critical chart for local Calabi--Yau threefolds},
+Int. Math. Res. Not. IMRN (2024), no.~5, 4062--4093. \arx{2112.10052v2}.
+
+\bibitem[MT18]{mt} D.~Maulik and Y.~Toda,
+\emph{Gopakumar--Vafa invariants via vanishing cycles},
+Invent. Math. \textbf{213} (2018), 1017--1097. \arx{1610.07303}.
+
+\bibitem[Mel16]{mellit} A.~Mellit, \emph{Integrality of HLV kernels},
+preprint, 2016. \arx{1605.01299v2}.
+
+\bibitem[Mel17]{mellithiggs} A.~Mellit, \emph{Poincar\'e polynomials of
+moduli spaces of Higgs bundles and character varieties (no punctures)},
+preprint, 2017. \arx{1707.04214}.
+
+\bibitem[Mon26]{mon} S.~Monavari,
+\emph{The refined local Donaldson--Thomas theory of curves},
+Geom. Topol. \textbf{30} (2026), 3423--3484. \arx{2506.14359v3}.
+
+\bibitem[MO19]{mo} S.~Mozgovoy and R.~O'Gorman,
+\emph{Counting twisted Higgs bundles}, preprint, 2019. \arx{1901.02439}.
+
+\bibitem[NO16]{no} N.~Nekrasov and A.~Okounkov,
+\emph{Membranes and sheaves}, Algebr. Geom. \textbf{3} (2016),
+320--369. \arx{1404.2323}.
+
+\bibitem[PT09]{pt} R.~Pandharipande and R.~P.~Thomas,
+\emph{Curve counting via stable pairs in the derived category},
+Invent. Math. \textbf{178} (2009), 407--447. \arx{0707.2348}.
+
+\bibitem[Par25]{pardon} J.~Pardon,
+\emph{Universally counting curves in Calabi--Yau threefolds},
+preprint, 2025. \arx{2308.02948v3}.
+
+\bibitem[Tod21]{toda} Y.~Toda,
+\emph{Categorical Donaldson--Thomas theory for local surfaces},
+preprint, 2021. \arx{1907.09076v4}.
+
+\bibitem[W26a]{anti} B.~J.~Wuebben,
+\emph{Antidiagonal local curves and integral exponents in universal curve counting},
+preprint, 2026. \zen{24432700}.
+
+\bibitem[W26b]{weights} B.~J.~Wuebben,
+\emph{Behrend functions and vanishing cycles for one curve on four quintic threefolds},
+preprint, 2026. \zen{25419678}.
+
+\bibitem[W26c]{branch} B.~J.~Wuebben,
+\emph{Branched triple covers and wall crossing for local curve counts},
+preprint, 2026. \zen{24510974}.
+
+\bibitem[W26d]{before} B.~J.~Wuebben,
+\emph{Circle exchange before taking the stable-pair index},
+preprint, 2026. \zen{25159313}.
+
+\bibitem[W26e]{exchange} B.~J.~Wuebben,
+\emph{Circle exchange for stable pairs on balanced local curves},
+preprint, 2026. \arx{2612.13019}.
+
+\bibitem[W26f]{fan} B.~J.~Wuebben,
+\emph{Fan symmetries and exceptional collections on toric Fano varieties},
+preprint, 2026. \arx{2612.13018v2}.
+
+\bibitem[W26g]{framed} B.~J.~Wuebben,
+\emph{Formal vertex exchange in arbitrary framing rank},
+preprint, 2026. \zen{25426748}.
+
+\bibitem[W26h]{product} B.~J.~Wuebben,
+\emph{A geometric product formula for universal curve counting on Calabi--Yau threefolds},
+preprint, 2026. \zen{24455518}.
+
+\bibitem[W26i]{rigid} B.~J.~Wuebben,
+\emph{The homology of the space of super-rigid Cauchy--Riemann operators},
+preprint, 2026. \zen{25322587}.
+
+\bibitem[W26j]{localweights} B.~J.~Wuebben,
+\emph{Integral generators and the normal weights of local curves},
+preprint, 2026. \zen{25582941}.
+
+\bibitem[W26k]{integral} B.~J.~Wuebben,
+\emph{Integral generators for curve counting on threefolds},
+preprint, 2026. \zen{24510962}.
+
+\bibitem[W26l]{hexagon} B.~J.~Wuebben,
+\emph{Integral labels and vanishing periods on the degree-six del Pezzo mirror},
+preprint, 2026. \zen{25582952}.
+
+\bibitem[W26m]{isolate} B.~J.~Wuebben,
+\emph{Isolated pseudoholomorphic curves and the degrees of their normal lines},
+preprint, 2026. \zen{25322709}.
+
+\bibitem[W26n]{mirror} B.~J.~Wuebben,
+\emph{Mirror symmetry for vertex functions of the Hilbert scheme of points in the plane},
+preprint, 2026. \zen{25426756}.
+
+\bibitem[W26o]{nilpotent} B.~J.~Wuebben,
+\emph{Refined stable pairs and nilpotent Higgs fields on local curves},
+preprint, 2026. \zen{25582943}.
+
+\bibitem[W26p]{poles} B.~J.~Wuebben,
+\emph{Spectral covers and poles of the stable-pair index on balanced local curves},
+preprint, 2026. \zen{25108832}.
+
+\bibitem[W26q]{diracker} B.~J.~Wuebben,
+\emph{Square-integrable Dirac kernels on centred Hilbert schemes and positivity of hook polynomials},
+preprint, 2026. \zen{25582954}.
+
+\bibitem[W26r]{triple} B.~J.~Wuebben,
+\emph{Stable pairs over a triple curve and an obstruction to integral splitting},
+preprint, 2026. \zen{25163757}.
+
+\bibitem[W26s]{cycles} B.~J.~Wuebben,
+\emph{Stable pairs over prescribed cycles on local surfaces},
+preprint, 2026. \zen{25582949}.
+
+\bibitem[W26t]{denom} B.~J.~Wuebben,
+\emph{Triple curves and unbounded denominators in threefold curve counting},
+preprint, 2026. \zen{24510966}.
+
+\bibitem[W26u]{double} B.~J.~Wuebben,
+\emph{Two gradings on the vanishing cycles of a genus-two double},
+preprint, 2026. \zen{25582945}.
+
+\bibitem[W26v]{wall} B.~J.~Wuebben,
+\emph{Unramified covers and wall crossing for local Gromov--Witten invariants},
+preprint, 2026. \zen{24510972}.
+
+\bibitem[W26w]{quintics} B.~J.~Wuebben,
+\emph{Virtual classes of double covers of a genus-two curve on quintic threefolds},
+preprint, 2026. \zen{25418542}.
+\end{thebibliography}
+\end{document}
