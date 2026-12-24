@@ -1,0 +1,117 @@
+\section{The comparison in increasing genus}\label{sec:range}
+
+The low-degree comparison has a uniform version which is
+independent of the marked trace. The bound eleven in Proposition~\ref{thm:map} is the first
+instance of a range of freeness growing with the genus. A cancellation between diagrams supplies the first
+possible tautological relation, while a bound on pole orders
+controls the first possible Laurent boundary.
+
+Keep rank three with a single mark of type $(2,1)$, now with
+$g\ge2$. Put $f=8g-6$, $i=k-f$, $j=f+k-d$. Use $g$ exterior
+slots indexed by $\mathbf a=(a_1,\ldots,a_g)$ and let
+$n=\sum a_\nu$. On the same centred Hilbert cube set
+\[
+ \widehat F_{\mathbf a}
+   =L^{1-g}\otimes V^*\otimes\bigotimes_\nu\Omega^{a_\nu}_X,
+ \qquad F_{\mathbf a}
+   =L^{1-g}\otimes(V')^*\otimes\bigotimes_\nu\Omega^{a_\nu}_X .
+\]
+Shift the torus character by $t^{4-2g-n}$ and take the same
+spatial torus as in Section~\ref{sec:cube}. Thus
+$\widehat{\mathcal D}_{d,k},\mathcal D_{d,k}$ are now defined
+using $H^2$ in unshifted coordinate degrees
+\begin{equation}\label{eq:range}
+ 2I=n+d-2k+2g-4,\qquad 2J=n+d-14g+8 .
+\end{equation}
+
+\begin{theorem}\label{thm:range}
+For $g\ge2$ the partial tautological algebra has no relations
+beyond the formal rank and flag identities through degree
+$8g-5$. Its first two degrees of relations are $8g-4$ and
+$8g-3$, with dimensions $2$ and $6g$, respectively.
+Through degree $8g-5$ the two isomorphisms of
+Proposition~\ref{thm:map}, including the operator assertions,
+hold independently of the marked trace formula. In that range
+the coherent groups have square-integrable harmonic
+representatives at positive resolution.
+\end{theorem}
+
+\begin{proof}
+First compute the two initial losses on the curve. Use $s=z^{-1}$
+and put all $u_\nu=1$. By Theorem~\ref{thm:one} and the two
+Kostka multiplicities, the ordinary series of the invariant partial
+resolution is the value at $w=1$ of
+\[
+ s^{2f}[m_{(2,1)}]H_3(s^{-1},w)/P(s^{-1},w).
+\]
+The flag over zero residue accounts for the different centering
+of the row in this expression. The free series, with the two
+odd families of dimension $2g$, is
+\[
+ F(s)=(1+s^2+s^4)
+ \prod_{a=1,2}\frac{(1+s^{2a+1})^{2g}}
+ {(1-s^{2a+2})(1-s^{2a})}.
+\]
+We compute over $\Q(w)$ before specializing. After removing the
+power $s^{-2(g-1)(2a+1)}$ from a box with arm $a$ and leg $l$,
+its factor is
+\[
+ G_{al}=\frac{(1+w^{2l+1}s^{2a+1})^{2g}}
+ {(1-w^{2l}s^{2a+2})(1-w^{2l+2}s^{2a})}.
+\]
+The row of three gives exactly $F(s)$ after specialization.
+Indeed its monomial coefficient is $1+s^{-2}+s^{-4}$, and
+$G_{00}$ cancels the scalar denominator and the logarithm
+prefactor after centering. The next two terms in the ordinary
+logarithm are the diagram $(2,1)$ and minus the product of the
+row of two with a singleton. Their monomial coefficients are
+$1+w^2+s^{-2}$ and $2+s^{-2}$. These three coefficient formulas
+follow for example from the one-letter subtraction in
+\cite[Corollary~6.4]{MelSpec}, since $[m_{(2,1)}]$ sums the row
+and $(2,1)$ Schur coefficients. The third Adams operation has
+zero coefficient here. All remaining terms have squared row
+lengths summing to three and no negative powers of $s$ in their
+puncture coefficients. They start at order $12(g-1)+4$.
+
+The two terms with squared row lengths summing to five contribute
+\[
+ s^{8(g-1)+2}G_{00}
+ \left((1+(1+w^2)s^2)G_{11}-(1+2s^2)G_{10}\right).
+\]
+The parenthesis is
+$(w^4-1)s^2+2g(w^3-w)s^3+O(s^4)$, and
+$G_{00}=(1+2gws+O(s^2))/(1-w^2)$. The two indicated coefficients
+are regular at $w=1$. The later terms cannot contribute to them,
+since the full series is regular there coefficientwise by
+Proposition~\ref{prop:cancel} and $P(s^{-1},w)^{-1}=
+s^{2g}(1+ws)^{-2g}$. We obtain
+\[
+ \sum_d s^d\dim H^d(M)^\Gamma
+   =F(s)-2s^{8g-4}-6g s^{8g-3}+O(s^{8g-2}).
+\]
+Surjectivity in Lemma~\ref{lem:C} proves the assertion on relations.
+In particular the partial algebra is free in the asserted range.
+The same is true for the row through degree $8g-9$, since a
+relation there would give one upon multiplication by the nonzero
+Euler polynomial in the free partial algebra.
+
+On the plane take \eqref{eq:vacuum} with $g-1$ inverse determinant
+factors and $g$ copies of $dB_1\wedge dB_2$. Its unshifted degrees
+are $(2g-2,4-6g)$, giving precisely the unit by \eqref{eq:range}.
+The proof with exterior multiplication and contraction now uses
+a polarization $H_\C=\C^g\oplus(\C^g)^*$ and works slot by slot.
+The marked endomorphisms and trace line are unchanged.
+For a frame on $U_2$ one has $n-2e_2\le 4g+2g=6g$.
+Consequently $2(J-e_2)\le d-8g+8\le3$. For the constant dual
+the bound improves by two and precludes a pole. For the other
+frames a source requires a simple pole and $J=e_2+1$.
+As $e_1+e_2=n-2g+1$, this forces
+\[
+ 2I\ge2(e_1-2)=n+10g-8-d>n+2g-4.
+\]
+The last inequality holds for $d\le8g-5$, $g\ge2$.
+This contradicts \eqref{eq:range} and $2k\ge d$.
+Thus there are no boundaries, proving the comparisons.
+
+The harmonic assertion follows from Theorem~\ref{thm:harmonic}.
+\end{proof}

@@ -1,0 +1,183 @@
+\section{A missing relation in rank four}\label{sec:four}
+
+There is a second difficulty at four points, already for an
+unmarked line bundle. In the proof of Theorem~\ref{thm:max}
+we extended principal parts through a point of codimension four.
+For four points the relevant local cohomology is in degree three.
+To extend by depth alone we would need codimension five.
+We first identify exactly where an extra condition can enter.
+
+There is a version of Theorem~\ref{thm:max} in every rank which
+isolates the extra equations. Use $X_m$, $m\ge2$, set $r=m-1$
+and write $Z$ for the punctual fibre, $Y$ for the configurations
+on the fixed line. Let $N$ be the noncurvilinear locus of $Z$.
+The open set where $y$ generates the algebra has coordinates
+given by the $r$ nonleading free coefficients of the centred
+monic polynomial of $y$ and by the $r$ nonconstant coefficients
+expressing $x$ in terms of $y$. Its constant coefficient is fixed
+by the trace. Thus $Z$ and $Y$ are again transverse coordinate
+planes in this chart.
+
+\begin{theorem}\label{thm:divisor}
+For an equivariant bundle $E$ on $X_m$ take a finite-dimensional
+scalar-graded $\mathfrak{sl}_2$-quotient of $H^r_Y(X_m,E)$.
+Its dual determines punctual principal parts on the curvilinear
+locus. The quotient factors through $H^r(X_m,E)$ if and only if
+these principal parts extend at the generic point of every
+component of $N$ of dimension $m-2$. In particular, components
+of smaller dimension impose no further condition.
+\end{theorem}
+\begin{proof}
+We give the dimension bounds used in this argument.
+Present a punctual scheme by commuting nilpotent matrices and
+a cyclic vector modulo change of basis. If the $y$ matrix has
+$l$ Jordan blocks and centralizer of dimension $c$, its orbit
+has dimension $m^2-c$ and the nilpotent choices of $x$ in the
+centralizer have dimension $c-l$. Indeed the endomorphism
+algebra of the Jordan module modulo its nilpotent radical is
+the product of the matrix algebras on the multiplicity spaces
+of equal blocks. This follows by taking on each block length
+the maps on the corresponding primitive quotient
+$\ker y^j/(\ker y^{j-1}+y\ker y^{j+1})$. In the kernel a long
+product vanishes, since passages back and forth between distinct
+lengths or a step at equal length gain powers of $y$.
+The nilpotent cones in the matrix factors have total codimension
+$l$. Adding the cyclic vector and subtracting the free change
+of basis gives dimension at most $m-l$. Thus $\dim Z=r$ and
+$\dim N\le r-1$. Products of this estimate at distinct support
+points bound the dimensions of all other Hilbert--Chow fibres
+by $r-1$.
+
+Use the chart residue pairing as in \eqref{eq:resdu}, now with
+$r$ variables on each side. Each weight space is finite since
+the nonconstant coefficients of $x$ have first weight one and
+the polynomial coefficients of $y$ have strictly positive second
+weight and first weight zero. The proof by translation in
+Theorem~\ref{thm:max} gives sections of the degree-$r$ local
+cohomology sheaf for $E^\vee\otimes K_{X_m}$ on $X_m\setminus N$.
+If the indicated generic extensions exist, they agree wherever
+both are defined, by vanishing in degree $r$ for supports of
+codimension at least $r+1$. For clarity, a germ extending at a
+generic point can be represented in a neighbourhood and agreement
+can be checked after removing $N$ there. On the curvilinear locus
+the original sections are bounded principal parts on finitely many
+charts. Equality at the generic points of their support implies
+equality there by the local free description on the smooth
+coordinate planes. The remaining closed set has codimension
+at least $r+2$ in $X_m$. Vanishing in degrees $r$ and $r+1$
+extends uniquely across it. The local-to-global sequence applies
+in degree $r$ since all lower sheaves vanish by depth.
+Pairing the extension by the trace gives factorization.
+
+Conversely $R^r$ under Hilbert--Chow is supported at the vertex
+by the dimension estimate. Formal functions identify its sections
+with the inverse limit of the degree-$r$ cohomologies on the
+infinitesimal fibres. The transition maps are surjective by
+dimension, so the finite-dimensional limit implies stabilization.
+A functional on ordinary cohomology therefore comes from a
+thickening. Serre duality for sheaves with proper support identifies
+the dual there with degree-$r$ $\operatorname{Ext}$ into the
+canonical bundle of the smooth $2r$-fold, using the restriction
+of $E$ to the thickening as first argument. This can be computed
+on a smooth proper compactification. The limit of these
+$\operatorname{Ext}$ groups gives supported cohomology, with
+restriction paired by the chart residue. This proves necessity.
+\end{proof}
+
+
+One might try to recover the next Hilbert scheme simply by
+requiring finite spatial strings. There is a counterexample
+even with no punctures and no holomorphic differential factors.
+
+\begin{proposition}\label{prop:four}
+On the centred Hilbert scheme $X_4$ let $Y$ be the schemes on
+$x=0$, and put $L=\det V_4$. For every odd $a\ge3$ there is
+a homogeneous $\mathfrak{sl}_2$-invariant functional on
+$H^3_Y(X_4,L^{-a})$ which does not factor through
+$H^3(X_4,L^{-a})$.
+\end{proposition}
+
+\begin{proof}
+Let $Z$ be the reduced punctual fibre. On its curvilinear part
+with $y$ a generator write
+\[
+        y^4=0,\qquad x=u y+v y^2+w y^3,\qquad
+        \ell=1\wedge y\wedge y^2\wedge y^3 .
+\]
+Here the chart of the ambient scheme has three more coordinates,
+the nonleading coefficients of the centred quartic. They cut out
+$Z$, while $u,v,w$ cut out $Y$ on the chart. As in
+\eqref{eq:resdu}, the ordinary coordinate residue pairs the
+vertical principal parts with punctual principal parts. The
+subsheaf of the latter annihilated by the ideal of $Z$ is
+$K_Z\otimes L^a$ on the smooth part, by adjunction. Consider
+\[
+             v^{2a-3}\,du\wedge dv\wedge dw\otimes\ell^a .
+\]
+This gives a nonzero homogeneous functional. It is spatially
+invariant. Indeed for $y'=c x+d y$ in a determinant-one change
+of variables set $h=cu+d$. The new slope has derivative $h^{-2}$
+in $u$, the new quadratic coefficient is $v h^{-3}$ and the
+new cubic coefficient has derivative $h^{-4}$ in $w$. The
+Jacobian is $h^{-9}$ and $\ell'=h^6\ell$. The powers cancel.
+
+A functional coming from ordinary cohomology would extend as
+a punctual principal part over the whole fibre by
+Theorem~\ref{thm:divisor}.
+
+The noncurvilinear punctual algebras have Hilbert function
+$(1,2,1)$. Their multiplication is a nonzero symmetric form on
+two generators up to scalar, so they form a projective plane.
+In particular their codimension in $X_4$ is four. A degree-three
+local cohomology section supported there vanishes by depth.
+The extension would therefore still be annihilated by the
+reduced ideal of $Z$, since this holds on the translated charts.
+Near the general point of that plane it must be a section of
+$\omega_Z\otimes L^a$, where $\omega_Z$ is the dualizing sheaf.
+This follows from the local complete intersection description
+below, or the Koszul formula for the annihilator.
+
+Use the basis $1,y,x,y^2$ and work where the coefficient of
+$y^2$ in $xy$ is $A$, in $x^2$ is $B$, and $A^2-B\ne0$.
+On the curvilinear open set
+\[
+ A=u-v^2/w,\qquad B=u^2-2uv^2/w,\qquad
+ t=v/w,\quad r=ut,\qquad u^2-2Au+B=0 .
+\]
+The reduced punctual chart has equation
+\[
+                    r^2-2Atr+Bt^2=0.
+\]
+Indeed $xy=Ay^2+tx-ry$ and
+$x^2=By^2+2rx-2(2Ar-Bt)y$ recover the stated parameters.
+Also $y^3=(x-uy-vy^2)/w$, with
+$1/w=t(r-At)/(A^2-B)$ and $u/w=r(r-At)/(A^2-B)$.
+These formulas express the multiplication matrices regularly
+on the hypersurface, including $xy^2=y(xy)$.
+Associativity holds by density. Conversely if $y^3=0$ and
+$y^2\ne0$ in a curvilinear algebra of length four, its order
+would have to be at least two, forcing $y^2=0$. Thus this
+description includes all curvilinear points of the chart,
+and $t=r=0$ gives the indicated noncurvilinear forms.
+At a general point there are two smooth branches meeting in
+an ordinary node transverse to the plane.
+
+Put $c=w/v^2$ on the normalization. The branches at the divisor
+are interchanged by $(u,c)\mapsto(u-2/c,-c)$ since
+$A=u-1/c$, $B=u^2-2u/c$. The new determinant frame is
+$-w\ell$. In this frame the proposed section has, up to a
+constant sign, the expression
+\[
+        c^{-a}\,du\wedge\frac{dv}{v}\wedge dc ,
+                 \qquad v=1/(ct).
+\]
+Its two residues must sum to zero in the same determinant frame.
+Indeed in transverse coordinates $s_1s_2=0$ a generator of the
+dualizing module restricts to $ds_1/s_1$ and $-ds_2/s_2$ times
+the base volume form. Pullback of $c^{-a}du\wedge dc$ by the
+branch interchange multiplies it by $(-1)^{a+1}$. For odd $a$
+the residues agree and are nonzero. This contradicts extension.
+\end{proof}
+
+Thus for $a=3$, the exponent in genus four, local finiteness
+alone misses the residue condition. A comparison imposing it remains open.

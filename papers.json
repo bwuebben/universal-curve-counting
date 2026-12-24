@@ -729,6 +729,24 @@
       "archive_url": "https://doi.org/10.5281/zenodo.25583592",
       "website_url": "https://bwuebben.github.io/papers/what-belongs-to-a-curve/",
       "version": "1.0"
+    },
+    {
+      "slug": "hitchin-dirac-three-points",
+      "title": "Hitchin cohomology and Dirac kernels on the Hilbert scheme of three points",
+      "author": "Bernd Johannes Wuebben",
+      "orcid": "0009-0002-4588-3284",
+      "date": "2026-12-24",
+      "revision_date": "2026-12-24",
+      "status": "Preprint",
+      "pdf": "hitchin_dirac_three_points/main.pdf",
+      "pages": 56,
+      "sha256": "ef6a595c37d7f3da9f02e345e8b32e8117449f1f2890be00d4c4a13b897b2da3",
+      "doi": "10.5281/zenodo.25612907",
+      "concept_doi": "10.5281/zenodo.25612907",
+      "version_doi": "10.5281/zenodo.25612908",
+      "archive_url": "https://doi.org/10.5281/zenodo.25612907",
+      "website_url": "https://bwuebben.github.io/papers/hitchin-dirac-three-points/",
+      "version": "1.0"
     }
   ]
 }

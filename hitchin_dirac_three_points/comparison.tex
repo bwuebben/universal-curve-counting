@@ -1,0 +1,200 @@
+\subsection{The partial flag and the trace summand}\label{sec:map}
+
+We can match the classes through degree eleven without the
+trace formula. For this purpose keep the summand with residue
+zero until after applying the marked operators.
+
+Keep $g=2$, $m=3$ and fix the symplectic identification
+$H_\C=\C^2\oplus(\C^2)^*$ of Section~\ref{sec:statement}. Work over
+$\C$. Put
+\[
+ \widehat F_{ab}=L^{-1}\otimes V^*\otimes\Omega_X^a\otimes\Omega_X^b .
+\]
+Let $\widehat{\mathcal D}_{d,k}$ be the sum of
+$H^2(X,\widehat F_{ab})$ over $a,b$ in the weights
+\eqref{eq:IJ} for $i=k-10$, $j=10+k-d$. Use $\mathcal D_{d,k}$
+for the same sum with $F_{ab}$, the annihilator of the constant
+section in the dual factor. Denote by $X_*,Y_*$ precomposition
+of a functional on the tautological algebra with multiplication
+by the plane coordinates $x,y$, respectively. They act on the
+coefficient bundle.
+
+\begin{proposition}\label{thm:map}
+The free tautological algebra $\mathcal A$ surjects onto
+$\widehat{\mathcal D}$ as a graded vector space. The map
+intertwines the symplectic action, the unmarked universal
+operators described below and the marked operators
+\[
+ \xi\longmapsto Y_*,\qquad D\longmapsto-X_* .
+\]
+The submodule $(3\xi^2-b_2/2)\mathcal A_0$ maps onto the summand
+of the trace functional. For $d\le11$ the construction gives
+isomorphisms
+\begin{align*}
+ \Gr^P_k H^d(M,\C)^\Gamma &\longrightarrow\widehat{\mathcal D}_{d,k},\\
+ \Gr^P_k\IH^d(Y_{(2,1)},\C)^\Gamma &\longrightarrow\mathcal D_{d,k}.
+\end{align*}
+The first intertwines all the indicated operators, the second
+the unmarked ones, whenever both ends are in range. In particular
+the maps identify the two quadratic actions on the spaces of
+multiplicities two and four.
+\end{proposition}
+
+\begin{proof}
+
+Use the cyclic vector \eqref{eq:generator} with the partial
+flag projection of Section~\ref{sec:supports}.
+
+Write $v_0,v_1,v_2$ for
+the dual frame of $1,y,y^2$. Start in the middle term of
+\eqref{eq:cell}, now with the full dual coefficient. Map $1$
+to the class
+\begin{equation}\label{eq:vacuum}
+ \frac{(1\wedge y\wedge y^2)^\vee\otimes v_2\otimes
+          (dB_1\wedge dB_2)^{\otimes2}}{B_1 B_2}.
+\end{equation}
+Its $(d,k)$-bidegree is $(0,0)$. This choice fixes an overall scalar.
+
+The operations of Table~\ref{tab:action} apply verbatim.
+Only the ordered coefficient changes.
+
+For the root operator the chart equation gives
+\[
+ Y_*v_2=v_1,\qquad Y_*^2v_2=v_0+A_1v_2,\qquad
+ (3Y_*^2-A_1)v_2=3v_0+2A_1v_2=\Tr .
+\]
+The cubic satisfied by $Y_*$ is precisely the characteristic
+equation in $\mathcal A$. The three columns $v_2,Y_*v_2,Y_*^2v_2$
+are a basis over the coordinate ring. These operations give an
+isomorphism from $\mathcal A$ to the entire middle term of
+\eqref{eq:cell}, summed over exterior patterns. Differentiation
+creates all negative powers with nonzero factorials. The two
+power sums generate the polynomial ring in $A_0,A_1$.
+Contraction removes any subset of the four $dB$ factors and
+exterior multiplication inserts any subset of the four $dA$
+factors. Thus, in the indicated three-column basis, every frame
+monomial occurs exactly once up to a nonzero scalar. The degrees
+from \eqref{eq:IJ} agree with the table in Section~\ref{sec:generators}.
+
+To identify the modification use the second chart equation,
+\begin{equation}\label{eq:heis}
+ -X_*=-B_1Y_*-3B_2(Y_*^2-2A_1/3).
+\end{equation}
+Both $B$ coordinates kill the simple double pole in local
+cohomology. The commutators of \eqref{eq:heis} with
+$\partial_{B_1}$ and $\partial_{B_2}/3$ are $Y_*$ and
+$Y_*^2-2A_1/3$, respectively. It commutes with all other
+generators. This determines its action on the cyclic module
+and agrees with \eqref{eq:der}. Both coordinate endomorphisms
+are global. In particular the kernel of passage to ordinary
+cohomology is stable under the modification derivation.
+
+The trace functional divided by three splits off the constant
+line in the dual. It is fixed by both shears. The displayed
+formula for the Euler class identifies its entire summand with
+the image of $E\mathcal A_0$, $E=3\xi^2-b_2/2$. Thus the two
+full-support quotients come from the common free module
+\begin{equation}\label{eq:common}
+ \mathcal F=\mathcal A/(E\mathcal A_0)
+       =\mathcal A_0\cdot1\oplus\mathcal A_0\cdot \xi .
+\end{equation}
+Here we use the Gysin calculation after Proposition~\ref{thm:seven}
+for the curve. The denominator is a submodule. In particular
+we do not impose $\xi E=0$. The unmarked operators respect the
+submodule, whereas the two marked operators need not.
+
+It remains to locate the first possible boundary. Put $n=a+b$.
+Then $2J=n+d-20$, $2I=n+d-2k\le n$, since the free algebra
+has $2k\ge d$. On $U_2$, for a dual frame vector other than the
+dual of $1$, the weights satisfy $e_1+e_2=n-3$. A differential
+of second weight $h$ contributes $1-2h$ to $n-2e_2$. The four
+possibilities in one exterior slot are $1,3,-3,-1$. Together
+the slots contribute at most eight, and the two bundle factors
+at most four. Thus for $d\le11$,
+\[
+ 2(J-e_2)=n-2e_2+d-20\le3.
+\]
+A source monomial requires $J-e_2\ge1$. Hence the pole is simple
+and the exponents of $\gamma_1,\gamma_2$ vanish. It follows
+that $I\ge e_1-2=(n+12-d)/2>n/2$, a contradiction. For the dual
+of $1$ the upper bound on $n-2e_2$ improves to ten, which makes
+$J-e_2<1$ directly. There is no boundary in the asserted range.
+The relation count on the curve gives the same freeness there.
+\end{proof}
+
+There is no incoming raising map in the two weights of
+the quadratic comparison, since $2k-d=1$. In degree thirteen
+there is such a map. We must therefore specify the quotient
+before we can compare the last relation.
+
+\subsection{A test on the primitive quotient}\label{sec:twolines}
+At $(13,8)$ work on standard symplectic multiplicities. In
+\eqref{eq:common} the free dimension is twelve, and four
+directions are multiples of $A$. Each side has one relation.
+Modulo $A$ the free space has dimension eight with generators
+\[
+ pr^2,\quad \xi p^2r,\quad b_2p^3,\quad B b_3p,\quad b_2Br,\quad b_2B\xi p ,
+\]
+the first two with multiplicity two. On each side the relation
+survives modulo $A$, by injectivity of raising on the four incoming
+copies. On the plane the relation is the image of the single
+principal part in Section~\ref{sec:cube}. Thus in this eight-dimensional space we can test the
+all-degree comparison by computing both lines independently.
+
+One can also test the relation by multiplication by $b_2$.
+At $(d,k)=(9,6)$ the standard multiplicity is five. Its quotient
+by the two incoming copies is represented by $p^3,Br,B\xi p$,
+one copy each. Since $b_2$ commutes with raising, it maps this
+three-dimensional quotient to the seven-dimensional primitive
+quotient at $(13,8)$. The following bounds use the counts on
+the curve. The explicit relation in Theorem~\ref{thm:lines}
+will give rank three on both sides.
+
+\begin{corollary}\label{cor:three}
+On the Hilbert scheme the map on these quotients has rank three.
+On the curve the preceding counts bound its rank between two and
+three. Its rank is three if and
+only if the remaining relation modulo $A$ is outside the span of
+$b_2p^3,b_2Br,b_2B\xi p$.
+\end{corollary}
+\begin{proof}
+Before the last relation the three images are independent.
+On the Hilbert side the coefficient used in
+Proposition~\ref{thm:cube} contains no power of $A_1$ and has a
+simple $B_1$ pole. Thus it vanishes on the image of multiplication
+by $2A_1$ and on the image of $\partial_{B_1}$, and takes a
+nonzero value on the boundary. The boundary in pattern $(1,2)$
+does belong to the standard symplectic summand, since in pattern
+$(1,0)$ there is no boundary at this weight. This proves the
+first assertion. On the curve a single relation can remove at
+most one of the copies, giving the criterion.
+\end{proof}
+
+One can also test the modification on the relation itself.
+In the free module, write $[v,u,h,k,l;\theta]$ for the coefficient
+at $v A_0^u A_1^h B_1^{-k}B_2^{-l}$ with differential frame
+$\theta$ and the usual determinant frame. Use
+$\theta_j=dB_j\otimes(dB_1\wedge dB_2)$. For the boundary in
+Proposition~\ref{thm:cube} the only terms with a nonsimple pole have
+the following coefficients, with the orientation used there.
+{\small\[
+\begin{array}{c|ccccc}
+ (v,u,h,k,l;j)&(v_1,0,1,2,1;1)&(v_1,0,1,1,2;2)&
+ (v_2,0,1,1,2;1)&(v_2,1,0,2,1;1)&(v_2,0,2,2,1;2)\\ \hline
+ &1&1&-1/3&-6&4
+\end{array}
+\]}
+For example these five entries are obtained by taking the two
+$B$ derivatives of $\alpha_2$, multiplying by the $B$ Jacobian
+of $(\alpha_1,\alpha_2)$ and by
+$-(v_1-B_1v_2/(3B_2))/(3B_2\alpha_2^2)$, then discarding
+nonnegative exponents. Substitution into \eqref{eq:heis} gives
+at $(13,7)$, in the same simple-pole convention, the vector
+\[
+ 6v_1 A_0\theta_1-5v_1 A_1^2\theta_2
+       -\tfrac23 v_2 A_1^2\theta_1-3 v_2 A_0 A_1\theta_2 .
+\]
+In particular the derivative is nonzero before passage to
+cohomology. This is a constraint on an extension of the map on
+the entire weight space. Differentiation alone cannot identify
+the relation, since it kills all expressions without $A$ or $B$.

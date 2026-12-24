@@ -1,0 +1,199 @@
+\section{Flag resolutions and the action of the symplectic group}
+\label{sec:flags}
+
+Two operations on the curve will enter the construction.
+Resolving a nilpotent residue replaces a partition by a flag.
+Varying the curve promotes the action on $H^1(C)$ to an action
+on the cohomology of the resolution. We need both operations
+also for the dimension formula, so we work in arbitrary rank.
+
+\subsection{Flags over a common space}
+First allow the trace and determinant to vary. We indicate this by a
+superscript $+$, and put $N_\lambda=f_\lambda+g$. For each partition
+tuple $\mu$ let $M_\mu^+$ carry flags with successive dimensions of
+the quotients given by $\mu^p$ at $p$. Require the residues to lower
+the flags strictly. Use rational weights sufficiently close to a
+common value at each mark, in the strict order prescribed by the flag.
+For degree $-1$ the ordinary slope inequalities have a uniform gap
+from equality for every proper rank. More explicitly, after cancelling
+the common weights, a perturbation smaller than $1/(2m^2(b+1))$ changes
+any difference of slopes by less than $1/m^2$. Hence parabolic stability
+is equivalent to stability of the underlying meromorphic Higgs pair.
+All profiles use the same unflagged space $Y^+$ of pairs with nilpotent
+residues. We assume $b>0$ by the row convention.
+
+Let $\pi_\mu:M_\mu^+\to Y^+$ forget the flags. Write
+$K_{\lambda\mu}=\prod_p K_{\lambda^p\mu^p}$ for the product of Kostka
+numbers, so $s_\lambda=\sum_\mu K_{\lambda\mu}m_\mu$ in the product
+alphabets. Let $\mathbb T=\Q(-1)$.
+
+\begin{lemma}\label{lem:spr}
+The spaces $M_\mu^+$ are smooth of dimension $2N_\mu$ when nonempty.
+In the category of polarizable Hodge modules one has
+\begin{equation}\label{eq:spr}
+ R\pi_{\mu *}\Q[2N_\mu]\simeq
+ \bigoplus_{\lambda:\,K_{\lambda\mu}>0}
+ \IC_{Y_\lambda^+}\otimes
+ \mathbb T^{N_\mu-N_\lambda}\otimes\Q^{K_{\lambda\mu}} .
+\end{equation}
+The formula is compatible with variation of the pointed curve.
+It holds also at fixed determinant and zero trace with $N$ replaced by $f$.
+\end{lemma}
+
+\begin{proof}
+Choose frames at the marked fibres before imposing nilpotence.
+The residue map is smooth to the space of $b$ matrices with sum of
+traces zero. Indeed the deformation complex of a framed pair is
+\[
+ \End(E)(-S)\xrightarrow{[\theta,-]}\End(E)\otimes K_C(S).
+\]
+Its obstruction group is dual to commuting endomorphisms vanishing
+at the marks, hence zero. The kernel complex for the residue
+differential has $\End(E)\otimes K_C$ on the right. Its obstruction
+group is dual to all commuting endomorphisms and has dimension one.
+The residue theorem accounts for this one equation. For fixed
+determinant, trace-free endomorphisms give surjectivity to the
+product of traceless matrix spaces.
+
+In frames the incidence diagram is thus a smooth pullback of the
+product of the partial Springer maps
+$T^*\operatorname{Flag}_{\mu^p}\to\mathcal N_m$ to the nilpotent cone.
+The framed dimension before imposing the orbit conditions is
+$2m^2(g-1+b)$. Subtract the target dimension $bm^2-1$, add twice
+the sum of the flag dimensions, and subtract $bm^2-1$ for the
+effective frame group. This gives $2N_\mu$. The dense orbit in
+each local image has the transpose Jordan type. Smoothness also
+shows that inverse images of these orbit closures are the closures
+of the corresponding strata. All statements allow an empty inverse image.
+
+For one mark the multiplicity over the orbit of type $\lambda'$
+is, by the single-eigenvalue case of \cite[Example~2.24 and
+Theorem~2.26]{Bal}, after translation by the identity,
+\[
+ \dim\Hom_{\mathfrak S_m}
+  \bigl(\operatorname{Ind}_{\prod_a\mathfrak S_{\mu_a}}^{\mathfrak S_m}
+  \mathrm{sgn},[\lambda']\bigr)=K_{\lambda\mu}.
+\]
+The equality follows by twisting both arguments by sign and applying
+Young's rule. For the semismall decomposition the coefficient spaces
+are the top cohomology of fibres of dimension $N_\mu-N_\lambda$.
+The component classes give the displayed Tate twist. Centralizers
+of matrices in $\GL_m$ are connected, being unit groups in algebras
+of endomorphisms. Thus changes of conjugating frames induce trivial
+permutations of the components. The same conclusion holds with
+determinant-compatible frames, since arbitrary frames can be adjusted
+by scalars locally and those scalars act trivially on flags.
+This proves descent, including in families with ordered marks.
+The projective decomposition theorem gives \eqref{eq:spr}
+\cite[\S\S3--4]{dCM}. Equivalently one can project onto each strict
+support in the semisimple perverse direct image. This description
+makes compatibility with changes of the curve explicit.
+\end{proof}
+
+\subsection{Removing the determinant and trace}\label{sec:cover}
+
+After choosing the determinant, tensoring by a degree-zero line bundle
+and adding a scalar regular differential give a finite cover
+\[
+ \operatorname{Pic}^0(C)\times H^0(K_C)\times Y_\lambda
+ \longrightarrow Y_\lambda^+
+\]
+with group $\Gamma$. A root of the determinant ratio gives the inverse
+after base change by multiplication by $m$. Nilpotent residues ensure
+that the trace has no pole. Translations act trivially on the
+cohomology of the Jacobian, and the centered ordinary character of
+the two smooth factors together is
+$\sum_a z^{2g-a}\ch\Lambda^a H=P(z,1)$.
+
+Here $P(z,w)$ is the product in \eqref{eq:R}. The same
+cover with $M_\mu$ in place of $Y_\lambda$ applies to each
+resolution. In particular on the invariant part the degree-one
+classes from the Picard variety account for the mixed component
+of the scalar Chern root. We shall have to remove their contribution
+to lowering as well as their contribution to the character.
+
+\subsection{Tautological generators and monodromy}\label{sec:monodromy}
+We recall the construction used to keep the handle variables.
+In a family of pointed curves consider the rank $2g$ local system
+$\mathcal V=R^1p_*\Q$ of the universal curve $p$. Work first with
+full flags. Cohomology is generated by the K\"unneth components of
+the universal Chern classes and by the Chern roots of the flag quotients
+\cite[Theorem~4.1]{Rings}. See also \cite[Corollary~3.12 and the
+discussion following Corollary~1.3]{LL} for strongly parabolic
+full flags, including the extension to several marks, and
+\cite[Corollary~8.11]{HMMS} for $g>1$. For the generic weights in the first reference see the
+small-genus argument in Section~\ref{sec:small}.
+We explain why trace-free roots and the degree-one classes of
+the determinant torus suffice. On full flags tensor the universal
+bundle on the stack by the inverse of the first flag line at
+one chosen mark. This cancels the scalar action, giving a lift
+on the coarse space. For this lift the first root there is zero.
+Consequently the component of the mean root from the moduli space
+is the negative of the first trace-free root there. Its mixed
+component is supplied by the determinant map to the Picard variety,
+and its component from the curve is fixed by the degree. Thus
+all the Chern classes of this lift are recovered. The trace-free
+classes themselves are independent of the lift.
+
+We record why the same assertion about generation suffices for all
+partial flags. On the full resolution impose strict lowering for the
+coarser flag. The resulting subvariety $Z$ maps by $p_0$ to the
+partial resolution with fibre the variety of refinements. If the fibre has
+dimension $e$, the inclusion $\iota$ of $Z$ has codimension $e$.
+Its normal bundle is the relative cotangent bundle of $p_0$.
+Indeed in cotangent flag coordinates one restricts to covectors
+annihilating the tangent space along the refinements. Consequently
+\begin{equation}\label{eq:pushpull}
+ (p_0)_*\iota^*\iota_*(p_0)^*
+   =(-1)^e\chi(\text{variety of refinements})\,\mathrm{id}.
+\end{equation}
+The scalar is nonzero. Integration of polynomials in the flag roots
+along $p_0$ gives polynomials in the Chern classes of the partial
+flag quotients. The projection formula proves the assertion.
+
+In a fixed ordinary degree these generators exhibit cohomology as a
+quotient of a finite direct sum of tensor powers of $\mathcal V$, its
+dual and Tate objects. The construction uses only Chern classes,
+K\"unneth projection and integration on the curve. It is available
+in rational and in $\ell$-adic cohomology. To see the monodromy
+assertion precisely, take a fine level cover of the moduli of ordered
+pointed curves over a number field, adjoining auxiliary marks for
+stability if necessary. Work on a connected component and shrink to
+a nonempty open over which the cohomology sheaves are lisse and
+formation commutes with base change. This is possible by
+constructibility and generic base change, using duality for smooth
+fibres. The algebraic maps just described are surjective at a complex
+geometric fibre and hence on the lisse sheaves. They extend after
+spreading out and further shrinking. Equivalently use the compactly
+supported sheaves dual to the ordinary ones.
+
+The geometric monodromy on $\mathcal V$ is Zariski dense in $\Sp_{2g}$.
+Indeed the mapping class group surjects onto the integral symplectic
+group by the transvections of nonseparating twists, and a level
+condition passes to a subgroup of finite index. Removing a proper
+closed subset preserves density. The multiplier of arithmetic
+monodromy is the Tate character, with infinite image, so the
+arithmetic group is Zariski dense in $\GSp_{2g}$. Here and below
+we use geometric Frobenius, with $\mathbb T$ of eigenvalue the
+residue cardinality. Thus every kernel in the tensor presentations
+above is invariant under the algebraic group. Cohomology has the
+resulting algebraic representation, with a scalar $s$ acting in
+ordinary degree $d$ by $s^d$. This follows also from the degrees
+of the tautological maps, since $\mathbb T$ has scalar weight two.
+Duality gives scalar weight $d$ on $H_c^d$ as well.
+
+These representations compute the characters for every complex curve.
+For clarity, in the smooth flagged family the ordinary cohomology is
+locally constant even over the part removed in spreading out. Locally
+on the parameter space truncate the proper Hitchin map by a ball in
+the ambient bundle of characteristic coefficients. The boundary is
+transverse on every fibre since positive dilations increase the
+squared norm away from zero. The truncated family is a proper
+submersion with boundary and each fibre retracts onto its truncation
+by dilations. This proves the assertion. Here the deformation
+calculation in Lemma~\ref{lem:spr} also gives smoothness over pointed
+curves. For the characteristic coefficient bundle one may add
+auxiliary row marks so that the degrees are large, imposing zero
+residue at them. The summands of \eqref{eq:spr} inherit local
+constancy by the relative incidence diagram. In genus zero use
+the Tate torus alone, since all the generators then have even degree.

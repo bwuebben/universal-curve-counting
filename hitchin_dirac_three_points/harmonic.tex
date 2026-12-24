@@ -1,0 +1,376 @@
+\section{Harmonic representatives on the Hilbert cube}\label{sec:harmonic}
+
+Equip $X$ with its hyperk\"ahler quotient metric at positive real
+level and zero complex level. Use the quotient metric on $V$, the
+induced metrics on $L,V'$ and the cotangent metric.
+Write $\cH^{0,2}_{(2)}(X,F)$ for square-integrable harmonic forms
+for the Dolbeault Laplacian. There is a natural class map
+\[
+ \kappa:\cH^{0,2}_{(2)}(X,F)\longrightarrow H^2(X,F).
+\]
+On the right we identify algebraic and analytic cohomology in this
+degree. In fact the higher direct image $R^2$ under Hilbert--Chow is
+supported at the origin by the fibre dimension bound. Relative
+GAGA and the Stein property of the analytic base give the identification.
+
+Use any number of marks. The bundle we need in each summand is
+\begin{equation}\label{eq:coeff}
+ E=L^{1-g}\otimes\bigotimes_h\Lambda^{p_h}(V')^\vee
+                        \otimes\bigotimes_\nu\Omega^{a_\nu}_X,
+                 \qquad 0\le p_h\le2 .
+\end{equation}
+These are also the summands in \eqref{eq:fullE}, by the hook
+case of Theorem~\ref{thm:procesi}. Give the latter the orthogonal
+sum metric, using invariant metrics on the finite group factors.
+
+\begin{theorem}\label{thm:harmonic}
+For every bundle \eqref{eq:coeff} the map $\kappa$ is surjective
+in all weights.
+\end{theorem}
+
+There are two issues. A class on a noncompact space need not
+admit any square-integrable representative. Even if it does,
+orthogonal projection to the harmonic space subtracts a limit
+of exact forms, so preservation of the ordinary class needs proof.
+We treat these issues in this order.
+
+We use scalar dilation for estimates, although only the circle
+acts isometrically. In ordered configuration coordinates take the
+constant evaluation and differential frames. Call the homogeneous
+degree of the coefficient in this frame the flat degree. Thus one
+subtracts $\sum a_\nu$ from the unshifted scalar weight.
+Write the flat degree as $-J_0$. At comparable large separations a
+homogeneous angular representative has size $O(R^{-J_0-2})$.
+This estimate suffices when $J_0\ge3$. We first show that the other
+classes have compactly supported representatives.
+
+\subsection{What can reach infinity?}
+Remove the vertex of the centred symmetric cube and write $\pi$
+for Hilbert--Chow over the resulting base $U$. The ordered cover of
+$U$ is $\C^4\setminus0$ with the permutation action. Its double
+diagonals are disjoint off zero. We claim that $\pi_*E$ is the
+invariant direct image of the constant coefficient bundle on the
+ordered cover. The assertion away from the diagonals follows from
+evaluation. To check extension across a diagonal use the product of
+a free centre plane and a centred Hilbert square.
+
+On the square the internal determinant is $\mathcal O(1)$ pulled
+back from $\PP^1$, and the surface is the total space of
+$\mathcal O(-2)$. The algebra modulo constants of the triple
+splits as a constant line and the internal determinant line.
+The exterior factors split off the centre differentials. Decomposing
+tensor powers of the internal cotangent bundle by the alternating
+volume form reduces the assertion to
+\[
+     (\det V_2)^{-a}\otimes\Sym^s\Omega^1_{X_2},
+                    \qquad a\ge g-1,\quad 0\le s\le g.
+\]
+This uses the constant symplectic volume, removing its degree
+also from the count of differential slots. In particular $a\ge s-1$.
+
+Write a point of the ordered internal plane as $(r,rD)$ and put
+$A'=r^2$. In internal flat degree $e$ put $n=(e+a+s)/2$.
+The homogeneous direct image on the direction sphere is zero
+unless $n$ is a nonnegative integer. Otherwise it is
+\[
+       \mathcal O(e-s+u)\otimes\Sym^u(\C^2)^*,
+                   \qquad u=\min(n,s).
+\]
+Indeed the allowed tensors in the chart are the products
+$(A')^{n-l}(dA')^l(dD)^{s-l}$ times the inverse determinant
+frame, $0\le l\le u$. In constant covectors they are divisible
+by the $(s-u)$th power of the annihilator of the direction.
+This line is $\mathcal O(-1)$. The determinant frame introduces
+one power of $r$ and a sign under the deck action. This proves
+the formula, including the parity requirement.
+
+For $e\ge0$ of the allowed parity, $2n\ge2s-1$ forces $u=s$.
+All flat polynomial sections therefore extend and there is no
+first cohomology in these degrees. Conversely every regular
+section off the diagonal extends on the ordered plane by Hartogs.
+The calculation applies to the sheaves along the diagonal by
+completion, expanding in the internal variables with the centre
+as parameter. The degree-one direct image is supported on a
+finite thickening there, by coherence. Its internal weights all
+have $e\le-1$. The product description of this thickening is global
+along the punctured diagonal, since the double point is unique and
+translation trivializes the internal family. More explicitly the
+disjoint-union map from the product, restricted to the locus with
+disjoint supports, is \'etale and identifies the reduced diagonal
+and hence all its infinitesimal neighbourhoods. The same description
+with the internal sign action applies to the ordered cover.
+
+It follows that $H^2(U,\pi_*E)=0$ by finite descent and the
+vanishing in degree two on $\C^4\setminus0$. There is no second
+direct image on $U$. Leray thus embeds $H^2(\pi^{-1}U,E)$ in
+$H^1(U,R^1\pi_*E)$. In the latter group the punctured centre plane
+contributes degrees at most $-2$, by the two-coordinate Laurent
+expansion. Together with $e\le-1$ this gives $J_0\ge3$.
+All calculations here may be made algebraically. A class restricting
+to zero algebraically is analytically exact off the punctual fibre.
+Subtract the differential of a primitive cut off to equal that
+primitive outside a compact neighbourhood of the fibre. This proves
+the assertion about compact support.
+
+
+\subsection{Metric estimates in holomorphic coordinates}
+The restriction calculation used the algebraic splitting
+of the triple near the double diagonal. To estimate forms in
+the same frame we need metric bounds in the holomorphic chart
+itself. In a region where all three
+points are mutually separated at scale $R\gg1$, the metric in
+ordered point coordinates is uniformly equivalent to the Euclidean
+metric and the evaluation frame of $V$ is uniformly bounded with
+bounded inverse. If a pair has centre $(v,w)$, internal radius
+$\rho$ and third point $(-2v,-2w)$, put $R_0=|(v,w)|$.
+For $\rho<\epsilon R_0$ and $R_0$ large the metric and tautological
+norms in the holomorphic disjoint-union chart are uniformly equivalent
+to the product norms. We use the pair chart
+\[
+ y=w\pm\sqrt{a},\qquad x=v\pm D\sqrt{a},\qquad |D|\le C,\qquad
+ \rho=(1+|a|)^{1/2}.
+\]
+The equations mean $(y-w)^2=a,\ x-v=D(y-w)$ also at $a=0$.
+In this chart the pair cotangent norms of $da,dD$ are bounded by
+$C\rho,C/\rho$ respectively. In the pair algebra the frame
+$1,(y-w)/\rho$ is uniformly conditioned.
+
+Here is a verification for these particular charts. Use commuting
+matrix data $(B_x,B_y,I)$ with real moment map equation
+$\sum[B_i,B_i^*]+II^*=\zeta\,1$, $\zeta>0$. For a centred pair
+one can take
+\[
+ B_y=\begin{pmatrix}0&a/b\\ b&0\end{pmatrix},\quad
+ B_x=D B_y,\quad I=(\sqrt{2\zeta},0)^t,\quad
+ (1+|D|^2)(b^2-|a|^2/b^2)=\zeta,\quad b>0 .
+\]
+Then $b\asymp\rho$, giving the assertion on $V$. The explicit
+positive root gives the metric upper bound
+$C(\rho^{-2}|da|^2+\rho^2|dD|^2)$ by differentiation. The
+holomorphic symplectic volume gives the reverse bound since
+$\Tr(dB_x\wedge dB_y)$ is a nonzero constant multiple of
+$da\wedge dD$.
+
+For completeness, take the direct sum of the centred real solutions
+translated to the chosen centres, and concatenate the framing
+vectors. The complex equations hold and the real error $R$ is
+off-diagonal, of bounded norm. We check that the positive complex
+gauge taking this point to the real level has bounded norm and
+inverse. Write $L$ for the separation of the blocks. For a Hermitian
+matrix $u$ of norm one let $u_o$ be its off-diagonal part and put
+\[
+ K(u)^2=\sum_i\|[u,B_i]\|^2+\|uI\|^2 .
+\]
+The commutators on the off-diagonal blocks have joint norm at
+least $cL\|u_o\|$, since their scalar part is the difference of
+centres and the remaining part costs $O(\epsilon L+1)$.
+On a diagonal block the corresponding infinitesimal action is
+bounded below uniformly. To see this, diagonalize a Hermitian
+matrix of norm one there and choose a gap of fixed positive
+size between successive absolute eigenvalues, including zero.
+Tracing the moment map on the subspace above the gap bounds
+a positive constant by the sum of squared cross-block entries
+of the two matrices and squared framing entries on that subspace.
+The commutator and the action on the frame control these terms.
+Rescale for a block of arbitrary norm. The off-diagonal contribution
+to $uI$ costs at most $C\|u_o\|$. Consequently $K(u)\ge c$ and
+$|\Tr(uR)|\le C K(u)/L$.
+
+Along $\exp(tu)$ the moment map potential is, up to a constant,
+\[
+ \tfrac12\sum_i\|e^{tu}B_i e^{-tu}\|^2+
+ \tfrac12\|e^{tu}I\|^2-t\zeta\Tr u .
+\]
+Its derivative at zero is $\Tr(uR)$ and its second derivative
+for $0\le t\le1$ is at least $cK(u)^2$, by diagonalizing $u$.
+The potential on positive gauges has an interior minimum in the
+unit ball of logarithms for all large $L$, by the outward derivative.
+At that minimum the real equation holds, since the potential is
+unitary invariant on the left and its derivatives in all Hermitian
+directions are the moment map pairings. This proves the norm
+comparison for the tautological bundle.
+
+For the metric upper bound take horizontal tangent lifts on the
+individual blocks, concatenate, and apply the fixed gauge at the
+point. The norm of the quotient tangent is at most the norm of
+this lift, by orthogonal projection off the complex orbit.
+Derivatives of the gauge itself belong to the orbit. The
+holomorphic symplectic form in the disjoint-union chart is the
+sum of the block forms and the weighted centre form, by evaluation
+on distinct points and extension. Equality of volume forms up to
+a fixed constant now gives the lower metric bound. This argument
+needs no estimate of the derivative of a transition between two
+different partitions.
+
+\subsection{The two angular cutoffs}
+Take a monomial representative in the middle term of \eqref{eq:cell}.
+Choose a smooth function $R\ge1$ of $(A_0,A_1)$ equal to
+$(|A_0|^4+|A_1|^6)^{1/12}$ outside a compact set. For a smooth
+cutoff $\chi$ equal to one near zero and zero past a fixed positive
+radius, multiply the meromorphic representative by
+\begin{equation}\label{eq:cut}
+ \dbar\chi(|B_1|)\wedge\dbar\chi(R|B_2|).
+\end{equation}
+This is the usual Dolbeault image of the two principal parts, up
+to the fixed choice of orientation of the boundary. It follows by
+taking the two connecting maps with cutoff extensions. Equivalently
+one can use the product of the two one-variable resolutions of the
+fractions. The supports have $|B_1|\asymp1$ and $|B_2|\asymp R^{-1}$.
+Extension by zero is smooth since bounded $y$-spectrum on this
+support keeps all four chart coordinates bounded.
+
+On the support the largest $y$-separation is comparable with $R$
+at infinity, and $|x_i-x_j|\le C|y_i-y_j|$ by the chart equations.
+Where all $y$-separations are comparable with $R$, scale down to a
+compact set of distinct points. In the flat frame the holomorphic
+coefficient degree is $-J_0$. The two antiholomorphic covectors cost
+two further inverse lengths. Hence the bound is $O(R^{-J_0-2})$,
+which is square-integrable in real dimension eight for $J_0>2$.
+
+It remains to consider a close pair. To avoid confusion with
+exterior degrees use $a$ only for the pair coordinate in what follows.
+In this region $|w|\asymp R_0\asymp R$ and $D$ is bounded. Put
+$u=v/w$, $\eta=a/w^2$. Direct substitution gives
+\[
+ A_1=3w^2+a,\qquad A_0=-2w(w^2-a),\qquad
+ wB_2=(u-D)/(\eta-9),\qquad B_1=D-6wB_2.
+\]
+In particular $R/|w|$ is smooth in $\eta$ near zero, and $D,u$
+are bounded on the support. The following correction works for
+any number of exterior factors.
+
+\subsection{Removing the nonsummable terms}
+
+The ratio $\eta$ is holomorphic wherever $w\ne0$. We want to
+expand in $\eta$ and solve a $\dbar$ equation in the centre
+direction for each coefficient. The angular cutoffs also depend
+on $\bar\eta$, which would spoil this separation of variables.
+
+\paragraph{Freezing the angular variables.}
+In this region write the cutoff functions as $\chi_1,\chi_2$.
+First freeze just the two smooth functions at $\eta=0$.
+This can be done by a Dolbeault coboundary. If $\chi'_i$ are
+their frozen versions, the difference of the wedge products is
+the differential of
+\[
+       (\chi_1-\chi'_1)\dbar\chi_2
+                   -(\chi_2-\chi'_2)\dbar\chi'_1 .
+\]
+Multiply by the holomorphic fraction and cut the primitive off
+to the close-pair region. First work in $|\eta|<\delta$ with
+$\delta$ small. The two arguments at zero, before absolute values
+and up to a fixed positive factor in the second, are
+$(D+2u)/3$ and $(D-u)/9$. Every pair formed by taking one version
+of each argument, frozen or unfrozen, is uniformly invertible for
+small $\delta$ (discard a unit phase in the second). In each
+nonzero term the derivative puts one argument in an annulus.
+The difference bounds at least one version of the other.
+Thus $|u|,|D|\le M$ uniformly. Shrinking $\delta$ keeps the
+changed argument away from zero as well, since the difference
+vanishes when both versions are in the constant inner disc.
+
+Now take the ratio cutoff
+to be one for $\rho<\epsilon R_0/2$, zero for $\rho>\epsilon R_0$,
+and a second cutoff to $R_0$ large. Choose
+$\epsilon^2(1+M^2)<\delta/2$. On this support
+$|\eta|\le\epsilon^2(1+|u|^2)$, so the primitive extends by zero
+before reaching $|\eta|=\delta$ or $w=0$. Choose the lower
+threshold on $R_0$ large enough that the ratio cutoff is constant
+near $a=0$, where $|a|$ need not be smooth.
+On the ratio transition the two
+separations are comparable. The primitive there is bounded by
+$C R_0^{-J_0-1}$ in flat norm, and differentiation of the cutoff
+costs $C/R_0$. This error is square-integrable.
+
+\paragraph{The centre direction.}
+The antiholomorphic part is now $d\bar D\wedge d\bar u$ times a
+smooth compactly supported function of $D,u$. Take block frames for
+the two constant functions on the blocks and the internal element
+$y-w$, and use $dv,dw,da,dD$. Splittings, duals and exterior powers
+give frames for \eqref{eq:coeff}. Use constant centre covectors even
+when changing the affine coordinate of the centre direction.
+The holomorphic changes of frame are regular near $\eta=0$,
+since the block separation determinant is, up to sign, $9w^2-a$.
+Let $e$ be the internal degree of a frame after subtracting the
+number of its internal holomorphic differential slots.
+The scalar factor of its coefficient is
+\[
+            w^{-J_0-e} h(u,D,\eta)
+\]
+with $h$ smooth in $u,D$ and holomorphic in $\eta$. The internal
+norm of the frame is bounded by $C\rho^e$, since the internal
+determinant has norm comparable to $\rho$ and $da,dD$ have norms
+bounded by $C\rho,C/\rho$. Holomorphic functions of the chart
+coordinates in the fraction have been included in $h$.
+
+A Taylor term of order $l$ has factor $a^l w^n$, where
+$n=-J_0-e-2l$. For fixed internal variables the centre covector costs
+$R_0^{-1}$ and a dyadic shell of the centre plane has volume
+of order $R_0^4$. Thus a term of centre degree $n$ costs
+$R_0^{2n+2}$ in squared norm on such a shell. Even $n=-1$
+can cause divergence. We remove every term with $n\ge-1$.
+
+For fixed $D$
+its centre part is a smooth $(0,1)$-form on the sphere of centre
+directions with values in $\mathcal O(n)$. Its first cohomology
+vanishes. Apply a fixed Dolbeault right inverse on this sphere
+and lift the result to the punctured plane. This depends smoothly
+on $D$ and retains compact support in $D$. The factor $d\bar D$
+kills the derivative in $\bar D$ and $a^l$ is holomorphic.
+The centre frame and internal tensors extend independently of
+the chosen centre direction. The solution can spread to $w=0$.
+There the homogeneous lift is still smooth by the other chart of
+$\mathcal O(n)$, and the block frames are defined by disjoint
+union even where $y$ is no longer a generator. Thus we have a
+primitive on the close-pair region. Cut it off as above. At comparable separations
+its norm is at most $C R_0^{-J_0-1}$, so the cutoff error again
+has the required decay.
+
+\paragraph{Summing the shells.}
+There are only finitely many removed terms in every frame. For
+the remainder let $l$ be the first retained order and $e'=e+2l$.
+Taylor's bound gives the same estimate as for that term. We have
+$J_0+e'\ge2$. The squared integral over a dyadic product of shells
+is bounded by
+\[
+           C R_0^{\,2-2(J_0+e')}\rho^{\,2+2e'} .
+\]
+Indeed the volume is at most $C R_0^4\rho^4$ and the two
+antiholomorphic factors cost $1/R_0$ and $1/\rho$.
+At $\rho=1$ the bound is $O(R_0^{-2})$, and at $\rho\asymp R_0$
+it is $O(R_0^{4-2J_0})$. Both exponents are at most $-2$.
+The logarithmic number of intermediate shells is harmless.
+This constructs closed square-integrable representatives in
+every remaining weight.
+
+
+\subsection{The ordinary class of the harmonic projection}
+\begin{proof}[Proof of Theorem~\ref{thm:harmonic}]
+It remains to check that harmonic projection retains the ordinary
+class. The smooth exact forms are closed in the space of smooth
+closed forms in degree two for the topology of convergence on
+compact sets with all derivatives. Indeed adjoining finitely many
+representatives of a basis of ordinary cohomology to the source
+of $\dbar$ gives a continuous surjection of Fr\'echet spaces.
+By the open mapping theorem the coordinate map to this finite
+basis is continuous.
+
+By the Hilbert complex decomposition on the complete metric, the
+difference $u$ between our smooth closed representative and its
+harmonic projection belongs to the closure in $L^2$ of the exact
+forms. Approximate it by $\dbar f_n$ with $f_n$ smooth and compactly
+supported, using completeness. If $\Delta$ is the Dolbeault
+Laplacian, $e^{-\Delta}\dbar f_n=\dbar e^{-\Delta}f_n$ converges to
+$e^{-\Delta}u$ smoothly on compact sets by spectral bounds and
+interior elliptic estimates. Thus the latter is ordinarily exact.
+So is
+\[
+ u-e^{-\Delta}u=\dbar\dbar^*\int_0^1 e^{-s\Delta}u\,ds,
+\]
+since $u$ is closed and the integral is locally smooth by elliptic
+regularity. This proves surjectivity. Local elliptic estimates on
+harmonic forms also make the class map continuous, so its kernel
+is closed. Projection to the relevant compact group types commutes
+with the class map. In particular its restriction to the orthogonal complement of
+the kernel is an isomorphism.
+\end{proof}

@@ -8,6 +8,8 @@ An equivariant fixed point sum for two points can come entirely from free motion
 
 For the counting interpretation of the diagonal specialization see [Refined stable pairs and nilpotent Higgs fields on local curves](../elementary_characters/).
 
+For the comparison with perverse graded intersection cohomology and the extension to marked points see [Hitchin cohomology and Dirac kernels](../hitchin_dirac_three_points/).
+
 ## Reproduction
 
 The calculations use the Python 3.10 standard library. Run the following commands from this directory. Check the hashes first because rebuilding the PDF can change its metadata.

@@ -1,0 +1,83 @@
+\subsection{The plane calculation in the same weights}\label{sec:cube}
+In this subsection $x,y$ denote the plane coordinates, of weights
+$t/q,tq$ as in the introduction. By Section~\ref{sec:supports}
+the coefficient for the support $(2,1)$ is
+\[
+ F_{ab}=L^{-1}\otimes(V')^*\otimes\Omega_X^a\otimes\Omega_X^b .
+\]
+At $g=2$ the scalar shift is $t^{-a-b}$. The spin torus
+weight in this exterior pattern is $(a-2,b-2)$.
+
+Let $U_{j,i}$ denote the multiplicity of $H_\C$ in the sum of
+$H^2(X,F_{ab})$ at shifted character $t^{-j}q^i$.
+Thus the unshifted coordinate bidegree $(I,J)$ is
+\begin{equation}\label{eq:IJ}
+ I=(a+b-j-i)/2,\qquad J=(a+b-j+i)/2.
+\end{equation}
+Let $B_y$ be multiplication by the sum of the squares of the three
+$y$-coordinates, equivalently the trace of multiplication by $y^2$
+on $V$.
+
+\begin{proposition}\label{thm:cube}
+The dimensions of $U_{7,-6},U_{5,-4},U_{5,-2}$ are $2,4,11$
+respectively. Multiplication by $B_y$ from the first to the second
+has rank two. In particular the primitive quotient at $j=5$
+and spatial weight $-2$ has dimension seven.
+\end{proposition}
+
+\begin{proof}
+Only the exterior patterns $(1,2)$ and $(1,0)$ need be computed.
+Indeed their symplectic torus weights are $(-1,0)$ and $(-1,-2)$.
+The only odd highest weights in the two-by-two rectangle are
+$(1,0)$ and $(2,1)$. The latter representation has multiplicity two
+at $(-1,0)$ and one at $(-1,-2)$, as follows by decomposing
+$H\otimes\Lambda^2_0H$. Thus we subtract twice the second pattern
+from the first. This works on images of equivariant maps as well.
+
+Use the charts and the boundary \eqref{eq:cell} of
+Section~\ref{sec:charts}.
+
+On the dual quotient the two basis vectors become
+$(y^2)^\vee/(3B_2)$ and $y^\vee-B_1(y^2)^\vee/(3B_2)$.
+
+We give the weight counts for \eqref{eq:cell}.
+For a frame of weight $(e_1,e_2)$ on $U_3$, the monomials in
+the middle group are $A_0^u A_1^v B_1^{-k}B_2^{-l}$ with
+\[
+ k+l=e_1-I,\quad 3u+2v=J-e_2-k-2l,\quad k,l>0,\quad u,v\ge0.
+\]
+On $U_2$ the source monomials
+$\alpha_1^a\gamma_1^b\gamma_2^c\alpha_2^{-r}$ satisfy
+$a-b-2r=I-e_1$, $2b+c+r=J-e_2$, with $r>0$, $a,b,c\ge0$.
+The differential weights are the coordinate weights.
+The inverse determinant contributes $(0,-3)$ or $(-1,-1)$
+respectively, and the dual factors contribute the negatives
+of the nonconstant basis weights. Substitution gives
+\[
+\begin{array}{cc|rr|rr}
+ &&\multicolumn{2}{c|}{(1,2)}
+   &\multicolumn{2}{c}{(1,0)}\\
+ j&i&\text{source}&\text{middle}&\text{source}&\text{middle}\\\hline
+ 7&-6&0&2&0&0\\
+ 5&-4&0&4&0&0\\
+ 5&-2&1&16&0&2
+\end{array}
+\]
+Suppressing the inverse determinant frame, the sole source vector is
+\[
+ y^\vee\,\frac{d\alpha_2\otimes(d\alpha_1\wedge d\alpha_2)}
+                  {\alpha_2^2}.
+\]
+Its coefficient at
+$y^\vee dA_1\otimes(dB_1\wedge dB_2)/(B_1B_2)$ is one up to
+orientation. Indeed at $A_0=A_1=0$ the derivative of $\alpha_2$
+in $A_1$ is $3B_1B_2$ and the two-by-two Jacobian in $B_1,B_2$
+is $-B_1^4/(9B_2^3)$. Multiplying these by
+$9B_2^2/B_1^6$ and $-1/(3B_2)$ gives $1/(B_1B_2)$.
+This leaves $16-1-2\cdot2=11$ copies.
+Finally $B_y=2A_1$, so it carries the first two monomials
+injectively to distinct multiples in the second row.
+The spatial representation is finite-dimensional since the
+second higher direct image under Hilbert--Chow is supported at
+the origin. Its weight difference gives the asserted seven.
+\end{proof}

@@ -1,0 +1,167 @@
+\section{The seven three-dimensional strings}\label{sec:seven}
+
+For $g=2$ and one mark of type $(2,1)$ we use the algebra
+$\mathcal A$ of Section~\ref{sec:generators}. Eliminating $b_3$ gives
+\[
+  \mathcal A=\Q[A,B,b_2,\xi]\otimes\Lambda(H_p\oplus H_r),\qquad
+  b_3=3\xi^3-\tfrac32 b_2 \xi .
+\]
+The utility of the modification is that it rules out relations
+which the alternating count might miss.
+
+\begin{lemma}\label{lem:inv}
+For $D=\xi\partial_A+(\xi^2-b_2/3)\partial_B$ on $\mathcal A$ one has
+\[
+ \ker D=\Q[\xi,b_2,\xi B-(\xi^2-b_2/3)A]\otimes\Lambda(H_p\oplus H_r).
+\]
+Every invariant of ordinary degree thirteen has index at most eight.
+\end{lemma}
+\begin{proof}
+Work coefficientwise in the exterior basis. Over $\Q(\xi,b_2)$,
+$D$ is a constant directional derivative. Its invariant generator
+$L=\xi B-(\xi^2-b_2/3)A$ is primitive over $\Q[\xi,b_2]$ because its
+two coefficients are coprime. Each $L^j$ is primitive as well.
+Separating degrees in $(A,B)$ and applying Gauss's lemma proves the
+formula. A factor $L$ has bidegree $(6,4)$. Two such factors
+leave degree one, which is impossible. With one, the remaining
+degree seven admits index at most four. With none, a monomial
+of degree thirteen has at most three odd factors, each contributing
+one to $2k-d$. This gives $k\le8$ again.
+\end{proof}
+
+Recall that $V_{d,k}$ denotes the multiplicity space of the
+standard symplectic representation on the specified support.
+
+\begin{proposition}\label{thm:seven}
+In this example $\dim\IH^*(Y_{(2,1)})^\Gamma=1811$.
+For
+\[
+ V_{d,k}=\Hom_{\Sp(H)}
+      (H,\Gr^P_k\IH^d(Y_{(2,1)})^\Gamma)
+\]
+one has
+\[
+ \dim V_{7,4}=2,\qquad \dim V_{11,6}=4,\qquad \dim V_{13,8}=11 .
+\]
+In particular the primitive quotient $V_{13,8}/\alpha V_{11,6}$
+has dimension seven, where $\alpha$ is a relative Lefschetz class.
+The second power sum of the trace-free Chern roots at the mark
+acts injectively from $V_{7,4}$ to $V_{11,6}$.
+\end{proposition}
+
+Here the cup action is that of ordinary classes pulled back from the
+space without flags. The assertion has no need of a ring structure
+on intersection cohomology.
+
+\begin{proof}[Proof of Proposition~\ref{thm:seven}]
+All multiplicities in this proof refer to the representation $H$.
+We give the argument from the two counts. The proof by fixed
+families in Section~\ref{sec:fixedproof} uses only the first count
+and independently gives the indices used below.
+The free algebra in Section~\ref{sec:generators} has ordinary series
+\[
+ \frac{(1+t^2+t^4)(1+t^3)^4(1+t^5)^4}
+ {(1-t^2)(1-t^4)^2(1-t^6)}.
+\]
+Comparison with \eqref{eq:betti} shows that the ideal of relations
+in the associated graded vanishes through degree eleven. In degrees
+twelve and thirteen it has dimensions $171-169=2$ and $228-216=12$.
+Without the flag the free series lacks the factor $1+t^2+t^4$ and
+agrees with the ordinary system through degree nine.
+
+The ideal is $\Sp(H)$-stable. Indeed the relations are kernels of
+maps constructed in families from the tautological generators,
+and the filtration is the span filtration of Lemma~\ref{lem:C}.
+On degree thirteen the central involution acts by $-1$.
+The only irreducible of $\Sp_4$ with this central character and
+dimension at most twelve is $H$. This follows at once from
+$(a+1)(b+1)(a+b+2)(a+2b+3)/6$ for highest weight
+$a\omega_1+b\omega_2$. Thus exactly three copies occur.
+
+Since $d\le2k$ for every monomial, the first term of
+\eqref{eq:loss} puts one degree-twelve relation in index six.
+At index seven write $u$ for the number of relations in degree
+twelve, $v$ for the multiplicity in degree thirteen and $h$ for
+the number in degree fourteen. Then
+\[
+ u-4v+h=-5,\qquad 0\le u\le1,\quad 0\le h\le4.
+\]
+Indeed the only free monomials of degree fourteen at this
+index are $\xi^{7-2i}b_2^i$, $0\le i\le3$.
+These bounds force $v=2$. The third copy has index at least
+eight. If it had index nine or larger, its derivative under
+\eqref{eq:der} would be a relation one index lower, where no
+relation of degree thirteen remains. Lemma~\ref{lem:inv} excludes
+this possibility. Thus exactly one copy is lost at index eight.
+
+For clarity the free multiplicities used in the subtraction are
+\[
+\begin{array}{c|rrr}
+ (d,k)&(7,4)&(11,6)&(13,8)\\ \hline
+ \mathcal A&3&5&15\\
+ \mathcal A_0\text{ at }(d-4,k-2)&1&1&3
+\end{array}
+\]
+They can be obtained by expanding in the two exterior degrees
+$a,b$. For $a+b$ odd the multiplicity of $H$ in
+$\Lambda^aH\otimes\Lambda^bH$ is one, increased to two if
+$a=2$ or $b=2$. For even sum it is zero. This uses
+$\Lambda^2H=\Q\oplus\Lambda^2_0 H$ and $\Lambda^3H\simeq H$
+as symplectic representations. For example, modulo $A$ the
+products at $(13,8)$ are
+\begin{equation}\label{eq:ten}
+ pr^2,\quad \xi p^2r,\quad \xi^2p^3,\quad B\xi^2r,\quad
+ B b_3p,\quad b_2p^3,\quad b_2Br,\quad b_2B\xi p .
+\end{equation}
+Here powers of the letters $p,r$ mean exterior powers of the
+corresponding generator spaces. The first two products contribute
+two copies each, the other six one each. Multiplying the five
+copies at $(11,6)$ by $A$ gives the other five.
+
+In Lemma~\ref{lem:spr} the partial resolution contributes the
+full-support intersection complex and the zero-residue system
+with multiplicity one. The latter is shifted by four ordinary
+degrees and two uncentered perverse indices. This follows from
+$f-f_0=2$ and the absence of a perverse shift in \eqref{eq:spr}.
+Its contribution to total dimension is $429$. We obtain
+$2240-429=1811$ and the three multiplicities
+$3-1=2$, $5-1=4$ and $15-1-3=11$.
+The perverse summands are symplectic representations. Alternatively
+one can see the summand over zero residue directly. Its inclusion
+comes from pullback to the projective plane bundle over $M_0$
+followed by the Gysin map into $M$. The normal bundle along the
+fibre is its cotangent bundle, so the reverse correspondence has
+composite three. These are morphisms over the Hitchin base and
+are equivariant in families.
+
+The class $A$ is a nonzero multiple of the determinant of cohomology
+polarization on the unflagged fixed-determinant Higgs space, by
+Grothendieck--Riemann--Roch with the mean root removed. To recall
+relative ampleness, a spectral sheaf on the finite spectral curve
+is polarized by the pullback of a positive line bundle on $C$.
+The determinant linearization is the combination of determinants
+of cohomology of two sufficiently large twists cancelling scalar
+weight. Its first Chern class on a fixed determinant fibre is a
+nonzero multiple of the integral of the second Chern character.
+It descends along the stable quotient and restricts to the orbit
+closure. Relative hard Lefschetz on this intersection complex
+makes multiplication by $A$ injective from weight $-4$ to $-2$.
+The projection formula preserves the strict-support decomposition
+for classes from the unflagged space. In particular $b_2$ acts
+injectively from $(7,4)$ to $(11,6)$ on the full-support part,
+since it acts injectively in the free algebra in these degrees.
+This gives all the assertions.
+\end{proof}
+
+There is a more concrete description of the quotient in Proposition~\ref{thm:seven}.
+The differential of the residue in the normal directions to zero
+identifies the normal bundle with the relative cotangent bundle
+of the flag plane. Its Euler class on the zero-residue bundle is
+$3\xi^2-b_2/2$. The same formula represents the Gysin image of the
+unit on $M$, since the residue is a transverse section of this
+rank-two bundle. Thus in \eqref{eq:ten} one divides out the two
+copies obtained by multiplying $p^3,Br$ by $3\xi^2-b_2/2$,
+and the one remaining geometric relation. This describes the
+seven-dimensional space as a quotient of a specified ten-dimensional
+space. For the coefficients of the last relation we will use lowering
+in Section~\ref{sec:vectors}.

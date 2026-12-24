@@ -135,6 +135,8 @@ The product formula uses two normal directions of equal degree. What could force
 
 **Square-integrable Dirac kernels on centred Hilbert schemes and positivity of hook polynomials**. An equivariant fixed point sum for two points can come entirely from free motion at infinity. For any number of points at positive resolution level, a plethystic logarithm isolates the square-integrable Dirac kernel. Its character gives unpunctured hook positivity with independent Laurent variables. Preprint, 25 pages. [PDF](dirac_hilbert_schemes/main.pdf) · [Source and checks](dirac_hilbert_schemes/) · [Paper page](https://bwuebben.github.io/papers/dirac-hilbert-schemes/) · [Zenodo](https://doi.org/10.5281/zenodo.25582954).
 
+**Hitchin cohomology and Dirac kernels on the Hilbert scheme of three points**. A character can tell us that a representation occurs seven times. Which harmonic form corresponds to a given cohomology class? In genus two, the same relation among eight candidates gives the seven copies on both sides. The comparison identifies perverse graded Hitchin cohomology with square-integrable Dirac kernels at positive level and proves Carlsson–Rodriguez-Villegas positivity in rank three for every genus and puncture type. Preprint, 56 pages. [PDF](hitchin_dirac_three_points/main.pdf) · [Source and checks](hitchin_dirac_three_points/) · [Paper page](https://bwuebben.github.io/papers/hitchin-dirac-three-points/) · [Zenodo](https://doi.org/10.5281/zenodo.25612907).
+
 ## Reproduce the calculations
 
 The computations use Python 3, SymPy 1.14.0 and SageMath (verified with 10.9).

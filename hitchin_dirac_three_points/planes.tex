@@ -1,0 +1,205 @@
+\section{The universal locally finite quotient}\label{sec:max}
+
+Here we need only the geometry of the centred Hilbert scheme
+$X$ of three points. Let $Y$ consist of subschemes contained
+in $x=0$, and let $Z$ be the punctual fibre over the origin.
+Write $G=\SL_2$ for the group acting by changes of plane coordinates
+and $\mathfrak g$ for its Lie algebra. For a $G$-equivariant
+algebraic vector bundle $E$ put
+\[
+                         T(E)=H^2_Y(X,E).
+\]
+Although the group moves $Y$, its Lie algebra acts on $T(E)$.
+Indeed infinitesimal changes of variables over the dual numbers
+preserve the underlying closed support. Equivalently the
+infinitesimal operators act on the localizations computing
+cohomology with supports.
+
+\begin{theorem}\label{thm:max}
+For every such $E$ the ordinary cohomology group $H^2(X,E)$
+is finite-dimensional and the forgetful map
+$\pi:T(E)\to H^2(X,E)$ is surjective. For every locally finite
+complex $\mathfrak g$-module $M$, composition with $\pi$ induces
+a bijection
+\[
+  \Hom_{\mathfrak g}(H^2(X,E),M)
+        \ \xrightarrow{\ \sim\ }\ \Hom_{\mathfrak g}(T(E),M).
+\]
+No grading on $M$ is required.
+\end{theorem}
+
+Local finiteness means that every vector belongs to a
+finite-dimensional submodule. The issue is to show that a map
+to such a module must kill all the boundaries in a chart
+calculation. We first exhibit one boundary in both descriptions.
+
+\subsection{Principal parts on the line}\label{sec:charts}
+
+There are three affine charts with respective bases
+$(1,x,x^2)$, $(1,x,y)$ and $(1,y,y^2)$, denoted by $U_1,U_2,U_3$.
+Indeed either $1,x,y$ are independent or the algebra is generated
+by a single coordinate. Use the following centred equations on $U_3$,
+\[
+ y^3=A_1 y+A_0,\qquad x=3B_2y^2+B_1y-2A_1B_2.
+\]
+On $U_2$ take the nonconstant coefficients of $x^2,y^2$ in the
+ordered basis $x,y$, say $\alpha_1,\alpha_2,\gamma_1,\gamma_2$.
+They are free coordinates. The nonconstant coefficients of $xy$
+are $-\gamma_2,-\alpha_1$ by the trace equations. Associativity
+then determines the constants in $x^2,xy,y^2$ as
+$2(\alpha_1^2-\alpha_2\gamma_2)$,
+$\alpha_2\gamma_1-\alpha_1\gamma_2$ and
+$2(\gamma_2^2-\alpha_1\gamma_1)$ respectively.
+In the overlap one finds
+\begin{align*}
+ \alpha_1&=B_1^2/(3B_2)-A_1B_2,&
+ \alpha_2&=-B_1^3/(3B_2)+3A_1B_1B_2+9A_0B_2^2,\\
+ \gamma_1&=1/(3B_2),&
+ \gamma_2&=-B_1/(3B_2).
+\end{align*}
+The determinant frames transform by $-3B_2$ from $U_2$ to $U_3$.
+
+The complement of the first chart inside $U_1\cup U_2$ is the
+divisor $\alpha_2=0$ in $U_2$. The complement of $U_1\cup U_2$ in $X$
+is $Y$, given by $B_1=B_2=0$ in $U_3$. Excision and the exact sequences of
+cohomology with supports give, since $U_1$ is affine, for any vector bundle $F$,
+\begin{equation}\label{eq:cell}
+ H^1_{(\alpha_2)}(U_2,F)\longrightarrow
+ H^2_{(B_1,B_2)}(U_3,F)\longrightarrow H^2(X,F)\longrightarrow0.
+\end{equation}
+To see the boundary explicitly, represent a principal part in
+$\alpha_2$ on $U_1\cap U_2$. On $U_3$ the two preceding opens
+are given by inverting $B_2$ and by inverting the determinant for
+$1,x,x^2$, proportional to $B_2\alpha_2$.
+Modulo $B_2$ this determinant is a nonzero multiple of $B_1^3$.
+Thus the class of the principal part on the intersection is computed
+by expanding $(B_2\alpha_2)^{-1}$ at $B_2=0$ and retaining terms
+negative in both variables. Equivalently work first modulo a power
+of $B_2$ exceeding the pole order. In that quotient localization
+at the determinant equals localization at $B_1$, and the finite
+geometric expansion computes the same boundary.
+
+In particular the middle term is $T(F)$ by excision.
+The right-hand term is finite-dimensional. Indeed under
+Hilbert--Chow the second higher direct image is coherent and
+supported at the origin, since all other fibres have dimension
+at most one and the base is affine.
+
+\begin{example}\label{ex:doublet}
+Take $E=L^{-2}$, where $L=\det V$, and let $\ell=1\wedge y\wedge y^2$.
+In $T(E)$ take
+\[
+ v=\frac{\ell^{-2}}{B_1B_2},\qquad
+ A=y\partial_x=\partial_{B_1}.
+\]
+The Cartan weights of $A_1,A_0,B_1,B_2$ are $2,3,-2,-3$.
+Since $\ell$ has weight three, $v$ has weight $-1$, the lowest
+weight of $T(E)$. The vector $A^2v$ is nonzero in $T(E)$.
+But in a finite-dimensional image the image of $v$ is a lowest
+vector of weight $-1$ or zero. Either way $A^2v$ must vanish.
+
+In the chart calculation this prediction reads
+\[
+ \frac{(1\wedge x\wedge y)^{-2}}{\alpha_2}
+ =\frac{-\ell^{-2}}
+ {3B_2(B_1^3-9A_1B_1B_2^2-27A_0B_2^3)}
+ \ \longmapsto\ -\frac{\ell^{-2}}{3 B_1^3 B_2}
+ =-\tfrac16 A^2v .
+\]
+Only the constant term after factoring out $B_1^3$ contributes
+to the principal part. Both $v$ and $Av$ survive. Their degrees
+for scaling $y$ alone are $-3,-2$, whereas a left-hand monomial
+in \eqref{eq:cell} has $y$-degree at least $-2+1=-1$.
+Thus the two surviving classes generate the standard representation.
+\end{example}
+
+\subsection{The dual principal parts}
+\begin{proof}[Proof of Theorem~\ref{thm:max}]
+We must prove the factorization. In the cyclic chart $U_3$ the
+reduced punctual plane is $A_0=A_1=0$. It meets $Y$ transversely
+in one point. This places the dual of $T(E)$ on precisely the
+support where we can take a proper trace.
+
+First consider the Cartan grading alone. For the trivial bundle
+a basis of $T(\cO)$ consists of
+\[
+      A_0^u A_1^v B_1^{-k}B_2^{-l},
+      \qquad u,v\ge0,\quad k,l\ge1 .
+\]
+Its weights $3u+2v+2k+3l$ are bounded below and each weight space
+is finite. The same assertions hold for $E$ since on the affine
+chart its module of sections is a graded summand of a finite sum
+of shifts of the coordinate ring. Indeed choose homogeneous
+generators and take the degree-zero part of a splitting. If $b_*$ is
+a lower bound for the weights, any locally finite image has weights
+at most $-b_*$, by symmetry in the finite-dimensional module
+generated by each vector. The image is therefore finite-dimensional.
+
+Take the direct sum of the duals of the Cartan weight spaces,
+with opposite weights. There is a residue identification
+
+\begin{equation}\label{eq:resdu}
+ T(E)^\vee_{\rm gr}=H^2_{Z\cap U_3}(U_3,E^\vee\otimes K_X).
+\end{equation}
+Indeed the two sets of monomials have negative exponents in the
+$B$'s and in the $A$'s respectively, with nonnegative exponents
+in the other variables. Pair their product with the coordinate
+volume form by extracting the coefficient with all four exponents
+$-1$.
+
+For a bundle use the graded splitting above. The pairing is
+intrinsic, since it is induced by evaluation and the residue of
+the resulting top form. The Lie algebra actions are contragredient
+by the product rule and the vanishing of the residue of a total
+derivative.
+
+Let $W$ be the image of the dual of the finite-dimensional image
+under consideration. This is a finite-dimensional submodule of
+the right side of \eqref{eq:resdu}.
+
+Integrate the Lie algebra on $W$ to $G$.
+We extend the inclusion $s$ of $W$ to supported sections on the
+translates of the chart by the rule
+\[
+                    s_g(v)=g\,s(g^{-1}v).
+\]
+To check gluing, the local cohomology sheaf is concentrated in
+degree two in this chart, by the regular sequence $A_0,A_1$.
+Each of our finitely many sections is killed by a common power of
+the ideal of $Z$. On an overlap one may therefore work in a
+coherent sheaf, the annihilator of this power in the local
+cohomology sheaf. For example in the chart it is the finite
+module of bounded principal parts over the $B$-plane.
+Fix a point of $Z$ in the original chart. The set of $g$ for
+which the translated chart contains this point is a nonempty
+Zariski open in $G$, hence connected. In every finite jet at
+the point the displayed expression has zero derivative there
+as a function of $g$. Indeed differentiating the two actions
+gives opposite terms by infinitesimal equivariance of $s$.
+The coefficients in these jets depend regularly on $g$ locally, by
+algebraic change of coordinates on bounded principal parts.
+They are constant. Equality of all jets gives equality of germs
+by the intersection theorem for a finite module over a local
+ring. Translating the argument proves the overlap assertion.
+
+A punctual algebra of length three is generated by a linear
+coordinate unless its maximal ideal is two-dimensional with
+square zero. In the latter case the ideal is $(x,y)^2$.
+Thus the translates cover $Z$ except for this single point $o$.
+The local-to-global sequence on $X\setminus\{o\}$ identifies the
+glued sections with supported cohomology of degree two there.
+Since $X$ is smooth of dimension four, local cohomology of a
+vector bundle at $o$ vanishes in degrees two and three. The
+sequence for nested supports extends the sections uniquely to
+$H^2_Z(X,E^\vee\otimes K_X)$.
+
+Finally pair an extended section with an ordinary degree-two class
+and take the trace with proper support. On classes coming from $Y$
+this is precisely \eqref{eq:resdu}. Indeed the product is supported
+at the transverse intersection, and the trace there is the local
+residue. Equivalently one can take a smooth proper compactification,
+map cohomology supported on $Z$ to ordinary top cohomology of its
+canonical bundle and use the trace normalized by the coordinate
+residue. Thus every vector of $W$ annihilates the kernel of
+$T(E)\to H^2(X,E)$. The original map factors through $\pi$, uniquely by surjectivity.
+\end{proof}

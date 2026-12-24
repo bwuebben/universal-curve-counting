@@ -1,0 +1,420 @@
+\section{Introduction}
+
+If a representation occurs seven times in Hitchin cohomology
+and seven times in a space of harmonic forms, even the complete
+character leaves a $\GL_7$ of choices. Which harmonic form
+corresponds to a given class?
+
+Take rank three on a genus-two curve $C$ with one marked point
+and square-zero residue of rank at most one. Consider $H^1(C)$ tensored with
+the three-dimensional Lefschetz representation. In the primitive
+quotient of Section~\ref{sec:exampleintro} its seven copies come from
+eight tautological classes subject to one relation. On the centred
+Hilbert scheme of three points the eight candidates are Laurent
+fractions. One linear combination is a boundary. Do the two
+relation lines coincide?
+
+We prove that they do. In rank three, for all genera and nilpotent
+residue conditions, taking ordinary classes identifies the full
+square-integrable kernel with second coherent cohomology.
+We map the latter isomorphically to the perverse graded of
+the Hitchin system.
+
+Why should a Hilbert scheme enter a question about a curve?
+Varying the determinant restores the Jacobian up to a finite
+cover (Section~\ref{sec:cover}), and varying the centre of mass
+restores the plane. Take one symplectic pair of weights $u,u^{-1}$
+in $H^1(C)$ and two translation covectors of weights $q,q^{-1}$
+under plane rotations. Their shifted exterior characters satisfy
+\[
+ \frac{(1+qu)(1+q/u)}{q}
+     =q^{-1}+u+u^{-1}+q
+     =\frac{(1+uq)(1+u/q)}{u}.
+\]
+With scalar dilations suppressed, degree $a$ has Lefschetz
+weight $q^{a-1}$ on the left and spin weight $u^{a-1}$ on
+the right. Degree one on either side gives degrees zero and two
+on the other.
+
+Since the cohomology of the Jacobian
+is the exterior algebra of $H^1(C)$, the calculation suggests
+taking $g$ copies of the exterior algebra of the cotangent bundle
+on the Hilbert scheme, one for each symplectic pair.
+
+A single partition sum explains why these exterior algebras
+enter the problem. In the formula of Carlsson and
+Rodriguez-Villegas \cite[(1.0.1)--(1.0.2)]{CRV}
+one sums over partitions and takes a plethystic logarithm.
+Mellit \cite[Corollary~7.9]{Mel} shows that the monomial
+coefficients of the normalized logarithm specialize, up to powers
+of the field size, to counts of stable parabolic Higgs bundles
+over finite fields. The variables $u$ record normalized Frobenius
+eigenvalues on $H^1(C)$. On the plane, the summands
+\emph{before} taking the logarithm have a geometric meaning.
+The partitions of $m$ index the monomial ideals of colength $m$.
+The arm and leg lengths give the cotangent weights, and the
+modified Macdonald functions at the marks give the Frobenius
+characteristics of the fibres of the Procesi bundle
+\cite[\S2.2 and (3.0.19)]{CRV}, \cite{Hai}. Thus the rank on the
+curve becomes
+the length on the plane. Each pair of Frobenius eigenvalues
+supplies one exterior factor in the fixed point formula
+for the twisted Dirac operator.
+
+Why should a logarithm enter on the plane? Two points can stay
+close while a third recedes to infinity. Even a square-integrable
+mode of the pair leaves its centre free to move relative to the
+third point. In the equivariant Dirac trace the contributions of
+all such decompositions, with permutations of equal clusters,
+form a plethystic exponential. In the absence of marks,
+removing translations and shifting the gradings therefore turn
+the logarithm into the character of the square-integrable kernel
+on the centred scheme \cite[Theorem~1.1 and Corollary~2.1]{Dir}.
+We extend this calculation to hook partitions at the marks
+in Proposition~\ref{prop:markedindex}.
+
+These two interpretations suggest where to look for the seven
+copies. To compare individual classes we first resolve the
+residue conditions by full flags. The unit on this smooth space generates the invariant
+cohomology under tautological operations. On the Hilbert scheme
+a principal part supported on subschemes of a line plays the role
+of the unit. Which principal parts become zero in ordinary
+cohomology? We will show that all these relations are forced
+by a single requirement on the action of
+$\mathfrak{sl}_2$ by changes of the two plane coordinates. Each
+vector must generate a finite-dimensional representation.
+
+\subsection{The correspondence}\label{sec:statement}
+Let $C$ be a smooth complex projective curve of genus $g$, let
+$S$ be the sum of $b$ distinct ordered points and put
+$H=H^1(C,\Q)$ with its intersection form. At each point $h$
+choose a partition $\lambda^h$ of $m$. Write $\lambda$ for the tuple.
+Let $Y_\lambda$ be the reduced moduli space of stable trace-free
+$K_C(S)$-valued Higgs bundles of rank $m$, with a fixed determinant
+of degree $-1$. At $h$ require the residue to lie in the closure
+of the nilpotent orbit with Jordan partition $(\lambda^h)'$.
+Thus a row imposes zero residue. Stability is ordinary slope
+stability for Higgs bundles. On the flag resolutions this agrees
+with parabolic stability for the small weights specified in
+Section~\ref{sec:flags}. Put
+\[
+ \Gamma=\operatorname{Pic}^0(C)[m],\qquad
+ f_\lambda=(m^2-1)(g-1)+
+ \tfrac12\sum_h\bigl(m^2-\sum_a(\lambda_a^h)^2\bigr).
+\]
+We take invariants under tensoring by $\Gamma$.
+A nonempty $Y_\lambda$ has dimension $2f_\lambda$.
+Intersection cohomology is indexed as ordinary cohomology on
+a smooth space. The filtration $P_k$ is perverse truncation
+at $k-f_\lambda$ of the Hitchin direct image of the perversely
+normalized intersection complex. Empty spaces contribute zero.
+
+For rank three let $X$ be the fibre over zero of the sum map
+$\operatorname{Hilb}^3(\C^2)\to\C^2$. Its tautological algebra $V$
+has fibre $H^0(\xi,\cO_\xi)$ at a subscheme $\xi$. Put
+$V'=V/\cO\cdot1$ and $L=\det V$. Each label has the form
+$\lambda^h=(3-p_h,1^{p_h})$. For $0\le a_\nu\le4$ set
+\begin{equation}\label{eq:introE}
+ E_{\mathbf a,\mathbf p}
+ =L^{1-g}\otimes\bigotimes_h\Lambda^{p_h}(V')^\vee
+       \otimes\bigotimes_{\nu=1}^g\Omega^{a_\nu}_X .
+\end{equation}
+In order of increasing $p_h$ the three possible factors at a mark
+are $\cO,(V')^\vee,L^{-1}$. Equip $X$ with its hyperk\"ahler
+quotient metric at positive real level and zero complex level.
+Use the quotient metric on $V$ and the induced metrics throughout.
+Let $\mathcal K_{\mathbf a,\mathbf p}$ be the entire $L^2$ kernel of
+the Dolbeault--Dirac operator with these coefficients.
+
+Fix coordinates $x,y$ with function weights $t/q,tq$.
+Thus the shear $y\partial_x$ raises the spatial weight by two.
+Fix a symplectic identification $H_\C=\C^g\oplus(\C^g)^*$.
+On the direct sum over $\mathbf a$, the symplectic group of $H$
+acts by the spin action on the exterior factors
+(Section~\ref{sec:spin}). On the curve it acts by change of
+symplectic frame on the tautological generators
+(Section~\ref{sec:monodromy}). Shift each plane summand by
+$t^{4-2g-\sum_\nu a_\nu}$. A subscript $(j,i)$ denotes the
+weight $t^{-j}q^i$ after this shift. The translation of degrees is
+\begin{equation}\label{eq:dictionary}
+       i=k-f_\lambda,\qquad j=f_\lambda+k-d .
+\end{equation}
+
+The Procesi bundle is the algebra of functions on the finite
+isospectral cover, which over distinct points orders the three
+points (Section~\ref{sec:cyclic}). For the full flag resolution
+we use its dual at each mark. A functional on this algebra can
+be precomposed with multiplication by any labelled coordinate.
+
+\begin{theorem}\label{thm:correspondence}
+For $m=3$, every $g\ge0$ and every tuple $\lambda$, the kernels
+are concentrated in antiholomorphic degree two. There are
+isomorphisms
+\[
+ \left(\bigoplus_{\mathbf a}\mathcal K_{\mathbf a,\mathbf p}\right)_{j,i}
+ \xrightarrow{\ \kappa\ }
+ \left(\bigoplus_{\mathbf a}H^2(X,E_{\mathbf a,\mathbf p})\right)_{j,i}
+ \xrightarrow{\ \Phi\ }
+ \Gr^P_k\IH^d(Y_\lambda,\C)^\Gamma .
+\]
+The map $\kappa$ takes the ordinary class. The maps intertwine
+spatial $\mathfrak{sl}_2$ with relative Lefschetz
+$\mathfrak{sl}_2$ and are $\Sp(H_\C)$-equivariant on the sums
+of the indicated weights. In particular $y\partial_x$ corresponds
+to multiplication by the integral over $C$ of half the second
+power sum of the trace-free Chern roots.
+
+On the full flag resolution $\Phi$ takes the cyclic principal part
+of \eqref{eq:generator} to the unit. Precomposition by multiplication
+by an ordered $y$-coordinate corresponds to its flag
+root. The negative of precomposition by its $x$-coordinate corresponds
+to the elementary modification derivation \eqref{eq:der}.
+The operations of Table~\ref{tab:action} that do not use a marked
+coordinate descend to each strict support.
+\end{theorem}
+
+Extracting the appropriate symmetric group multiplicities gives \eqref{eq:introE} and the
+intersection complex of the indicated orbit closure. In making
+this extraction we fix a scalar in each multiplicity-one
+identification. We use the ring on the resolution throughout.
+On a single support the comparison concerns graded spaces with
+operators. The operators on harmonic forms are transported by
+$\kappa$. In particular no domain assumption on multiplication of
+an arbitrary $L^2$ form by a polynomial is needed.
+
+\subsection{Why the maps exist}
+Mellit's proposal \cite[\S7]{Rings} suggests how to recognize
+tautological classes on the plane. Consider the quadratic
+power sum of the trace-free Chern roots divided by two.
+On the locus of three distinct centred points put
+\[
+  f=\tfrac12\sum_i y_i^2,\qquad
+  H_f=\sum_i y_i\partial_{x_i},\qquad
+  \iota_{H_f}\sum_i dx_i\wedge dy_i=df .
+\]
+The restriction of the quadratic class to a point of the curve
+acts on the plane by multiplication by $f$. Its integral over
+the curve acts by the Lie derivative along $H_f$, precisely the
+raising operator for changes of plane coordinates. The two
+components for a symplectic pair act by contraction with $H_f$
+and exterior multiplication by $df$. Thus a single Hamiltonian
+accounts for the different operations attached to the same
+characteristic class (Table~\ref{tab:action}).
+
+Mellit's Conjecture~5.3 in \cite{Rings} concerns a dual local cohomology group on the
+uncentred Hilbert scheme and Borel--Moore homology of a Higgs stack.
+Here the support used for principal parts consists of schemes
+\emph{contained} in $x=0$. We pass to ordinary cohomology on the
+centred scheme and compare with the stable moduli space.
+
+Write $Y$ for this plane of subschemes and $Z$ for the punctual
+fibre. In a chart they are transverse coordinate planes in affine
+four-space. For any equivariant algebraic vector bundle $E$, the map
+\[
+                H^2_Y(X,E)\longrightarrow H^2(X,E)
+\]
+is universal for maps to locally finite $\mathfrak{sl}_2$-modules
+(Theorem~\ref{thm:max}). The source has finite weight spaces and
+its weights are bounded below. In any locally finite image the
+symmetry of each finite-dimensional string gives a common upper
+bound as well. The image is therefore finite-dimensional. The
+residue pairing realizes its dual by principal parts
+along the other plane, open in $Z$. Rotations extend them to the
+part of $Z$ where some linear coordinate generates the algebra.
+Only the ideal $(x,y)^2$ is missing. Depth in the smooth fourfold
+supplies the extension there. Pairing by the trace on the proper
+fibre now kills every boundary.
+
+How do we apply this fact to the Hitchin system? A polynomial in
+the tautological generators on full flags can first be read as a
+principal part. Differentiation in the two normal coordinates
+creates the poles, while the two power sums give the polynomial
+coordinates along $Y$. After the rank and flag identities are
+imposed, the resulting monomials give a basis of principal
+parts, even over collisions \eqref{eq:cyclic}. We can therefore
+send each basis element back to the corresponding product on
+the curve, giving a surjection. To descend it we must match the opposite
+shear $x\partial_y$ with Lefschetz lowering. Both become operators
+of order two on the algebra of generators. Their values on single
+generators and their double commutators determine them on all
+products.
+
+One coefficient illustrates the force of the comparison. Write $B$
+for the integral of one third of the cubic power sum and $\omega_p$
+for the symplectic contraction of the odd quadratic generators.
+In the double commutator with $B,B$ the spatial action contributes
+$4\omega_p/3$, whereas the Hamiltonian action of Hausel, Mellit,
+Minets and Schiffmann \cite{HMMS} with variable determinant
+contributes $4\omega_p$. The Jacobian lowering operator contributes
+exactly the excess $8\omega_p/3$. Setting the determinant generators
+to zero before taking this commutator would lose it.
+
+To obtain the curve action we start with the Hecke bracket
+of \cite[Corollary~7.3]{HMMS}. At this stage poles are allowed
+and the eigenvalues are unordered (Section~\ref{sec:flagslie}).
+Twisting spectral
+sheaves by the ordered points supplies the flag operators.
+After identifying bundle degrees by the geometric mean of
+these twists, Hecke operators depend polynomially on the length
+of modification on each cohomological degree. A second
+derivative at length zero gives
+lowering. At Euler characteristic zero the
+inverse determinant of cohomology on the compactified Jacobian
+gives the required polarization, even for singular integral
+spectral curves. Smoothness in the eigenvalues then allows us
+to specialize the filtration to nilpotent residues
+(Section~\ref{sec:small}). The calculation
+in Proposition~\ref{prop:inter} then gives the surjection $\Phi$.
+
+For $\kappa$ the direction of the construction is reversed.
+Starting with a coherent class, one must find an $L^2$ representative.
+The difficulty occurs when two points stay close as the third
+goes to infinity. A Taylor expansion transverse to this end gives
+forms on the projective line of centre directions. For fixed
+internal variables a term of centre degree $n$ contributes to
+the squared norm on a dyadic shell of radius $R$ at order
+$R^{2n+2}$. The volume contributes $R^4$ and the angular
+covector costs $R^{-1}$ in norm. Summability can fail precisely
+for $n\ge-1$, the range in which $H^1(\PP^1,\cO(n))$ vanishes.
+Subtracting primitives on that projective line removes the dangerous
+terms, including the logarithmic endpoint. Harmonic projection
+retains the ordinary class (Theorem~\ref{thm:harmonic}).
+
+It remains possible at this stage that an ordinarily exact harmonic
+form is nonzero. Two independent dimension formulas settle the
+question. A count on the curve and a trace on the plane give the
+same total dimension at the two ends. Both surjections must
+therefore be isomorphisms (Section~\ref{sec:both}). We give the
+formulas next.
+
+\subsection{The character formula}
+Let $\mathbf u=(u_1,\ldots,u_g)$ denote torus coordinates for
+$\Sp(H)$ with eigenvalues $u_\nu,u_\nu^{-1}$ on $H$.
+Use an alphabet $X_h$ for each mark.
+
+For a box of arm $a$ and leg $l$ put $v=Z^{2a+1}$, $y=w^{2l+1}$.
+The series in \cite[(1.0.1)--(1.0.2)]{CRV}, with a rank variable $T$,
+is
+\[
+ \mathcal Z=\sum_\rho T^{|\rho|}
+ \prod_{\square\in\rho}
+ \frac{\prod_{\nu=1}^g(v-u_\nu y)(v-u_\nu^{-1}y)}
+ {(Z^{2a+2}-w^{2l})(Z^{2a}-w^{2l+2})}
+ \prod_{p=1}^b\widetilde H_\rho[X_p;Z^2,w^2].
+\]
+Here $\widetilde H$ denotes the modified Macdonald function.
+Define the signed coefficient
+\[
+ H_m(z,w)=[T^m]\left.
+ (Z^2-1)(1-w^2)\Log\mathcal Z\right|_{Z=-z}.
+\]
+The logarithm is plethystic. Thus its order-$r$ term is $\mu(r)/r$
+times the ordinary logarithm after raising every letter, including
+$Z$, to the $r$th power. The final sign is inserted only after these
+operations. The calculation starts in the rank completion over a
+rational function field. Specializations on singular divisors of the
+box formula are taken on the resulting coefficients.
+
+For a tuple $\lambda$ of partitions of $m$ set
+\begin{equation}\label{eq:R}
+ P(z,w)=\prod_{\nu=1}^g(z+u_\nu w)(z+u_\nu^{-1}w),\qquad
+ R_\lambda(z,w)=P(z,w)^{-1}[\textstyle\prod_p s_{\lambda^p}]H_m(z,w).
+\end{equation}
+With no marks one may insert a row, since evaluation at one letter
+commutes with power operations and $\widetilde H_\rho[1]=1$.
+
+The factor removed in \eqref{eq:R} is just the product from
+the opening calculation. Indeed with $q=w/z$ and $t=(zw)^{-1}$,
+\[
+ P(z,w)=(zw)^g\prod_{\nu=1}^g(q^{-1}+u_\nu+u_\nu^{-1}+q),
+ \qquad t^{-j}q^i=z^{2f_\lambda-d}w^{2k-d}
+\]
+by \eqref{eq:dictionary}. Thus setting $w=1$ forgets the perverse
+grading.
+\begin{corollary}\label{cor:character}
+In rank three one has
+\[
+ R_\lambda(z,w)=\sum_{d,k}z^{2f_\lambda-d}w^{2k-d}
+       \ch_{\Sp(H)}\Gr^P_k\IH^d(Y_\lambda,\C)^\Gamma .
+\]
+\end{corollary}
+
+Two parts of the argument hold in every rank.
+The first retains the individual Frobenius eigenvalues in Mellit's
+count \cite[Corollary~7.9]{Mel} and uses variation of the curve
+to recover the symplectic representation.
+
+\begin{theorem}\label{thm:one}
+For every $m\ge1$, $g\ge0$ and every tuple of partitions of $m$,
+\begin{equation}\label{eq:one}
+ R_\lambda(z,1)=\sum_d z^{2f_\lambda-d}
+ \ch_{\Sp(H)}\IH^d(Y_\lambda)^\Gamma .
+\end{equation}
+The right hand side is a polynomial in $z$. The full Schur coefficients
+at $w=1$ and their monomial expansions also have nonnegative integral
+symplectic multiplicities in each degree.
+\end{theorem}
+
+The second is a two-variable formula for tuples of hooks,
+proved in Proposition~\ref{prop:markedindex}. We extend the
+unmarked Dirac trace calculation of \cite{Dir} to exterior powers.
+During separation into clusters one must keep the entire
+tautological dual. Removing constants first would leave extra
+relative constant lines. The trace gives nonnegative joint spatial
+and symplectic multiplicities for the Schur coefficients of hooks
+in every rank.
+
+The coefficients in
+\cite[(1.0.2), Conjecture~1.0.5(1)]{CRV} use the monomial basis.
+In rank three every partition is a hook, so multiplication by
+$P$ and the nonnegative Kostka change of basis give the conjectured
+positivity. We mean polynomials in $z,w$ with nonnegative
+integral Laurent coefficients in the $u_\nu$, as required
+already by the rank-one factor $P$. Indeed $P$ is the exterior character
+$\sum_a z^{2g-a}w^a\ch\Lambda^a H$. In rank four the monomial
+indexed by $(2,1,1)$ already receives a contribution from the
+non-hook Schur function indexed by $(2,2)$.
+
+\subsection{The relation among eight classes}\label{sec:exampleintro}
+Return to $g=2$ and one mark of type $(2,1)$. Here $f_\lambda=10$.
+Write
+\[
+ V_{d,k}=\Hom_{\Sp(H)}
+       (H,(\Gr^P_k\IH^d(Y_{(2,1)}))^\Gamma) .
+\]
+The three multiplicities at $(7,4),(11,6),(13,8)$ are $2,4,11$.
+At the last two positions $j=5$ and $i=-4,-2$. Each string
+meeting weight $-4$ continues to $-2$, so $11-4=7$ strings
+start at $-2$. They have dimension three. Count instead using
+the formal tautological algebra of the partial resolution at
+$(13,8)$. There are fifteen copies before relations. Removing the
+three from zero residue and the four incoming from raising on
+the remaining support leaves eight candidates. Only fourteen
+of the original fifteen survive in cohomology. Which direction
+is lost among the eight?
+
+Section~\ref{sec:twolines} exhibits the eight candidates on
+both sides. A projection along Lefschetz strings in the proof
+of Theorem~\ref{thm:lines} gives a polynomial $M_8$.
+Its image spans the common relation line after
+removing the zero-residue summand and dividing by the image
+of raising. Section~\ref{sec:fixedproof} gives an independent
+calculation on the curve.
+Fourteen families of fixed Higgs bundles detect all the relations
+in ordinary degrees twelve and thirteen. In particular, for the
+point power sums $b_2,b_3$ one obtains
+\[
+                         5b_2^3+24b_3^2=0 .
+\]
+An expansion on the Hilbert scheme gives the same relations,
+including the one cutting eight down to seven. This calculation
+does not need the trace or the identification of lowering operators.
+
+Section~\ref{sec:range} determines the first two degrees of
+relations as the genus increases. The last two sections examine
+what changes with the rank. For non-hook labels a natural
+quotient metric fails the curvature condition used in the trace.
+Even with no marks the quotient theorem fails for four points.
+There the missed locus is a divisor in the punctual fibre,
+and the two branches of a node impose a residue condition
+invisible to the Lie algebra.

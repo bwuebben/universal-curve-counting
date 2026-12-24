@@ -1,0 +1,267 @@
+\section{The trace for hook labels and the proof of the correspondence}\label{sec:equal}
+
+It remains to compute the harmonic end of the comparison. The
+trace knows the spatial weights as well as the scalar weights.
+Once the maps are isomorphisms this additional information
+will recover perverse degree on the curve.
+
+\subsection{The trace with exterior powers}
+Use $q=w/z$, $t=(zw)^{-1}$, $U=\prod_\nu u_\nu$.
+We use the geometric and analytic estimates of
+\cite[\S\S3--7 and Appendix~A]{Dir} at a fixed strictly positive
+level. We specify the extension of the argument, since the theorem
+there concerns the unmarked bundle.
+
+\begin{proposition}\label{prop:markedindex}
+Let $m\ge1$, $g\ge0$ and $\lambda^h=(m-p_h,1^{p_h})$ at each
+mark. Put $r=m-1$ and $V'_m=V_m/\cO$. On the centred scheme $X_m$
+let $\mathcal K_{\mathbf a,\mathbf p}$ be the square-integrable
+Dolbeault--Dirac kernel with coefficient
+\[
+  (\det V_m)^{1-g}\otimes\bigotimes_h\Lambda^{p_h}(V'_m)^\vee
+                       \otimes\bigotimes_\nu\Omega^{a_\nu}_{X_m}.
+\]
+It is finite-dimensional, in antiholomorphic degree $r$, and
+\begin{equation}\label{eq:markedindex}
+ R_\lambda(z,w)=
+ t^{g-1+r-m(g-1)} U^{-r}
+ \sum_{\mathbf a}\prod_\nu (u_\nu/t)^{a_\nu}
+                   \ch_{q,t}\mathcal K_{\mathbf a,\mathbf p}.
+\end{equation}
+The right hand side has nonnegative joint spatial and symplectic
+multiplicities at each scalar weight.
+\end{proposition}
+\begin{proof}
+Use the twist of \cite[(2)]{Dir} with parameter $a=g-1$.
+Its determinant factor is $t^{-m(g-1)}(\det V_m)^{1-g}$.
+Tensor it with
+$\bigotimes_h\Lambda^\bullet_{v_h} V_m^\vee$.
+Here $\Lambda^\bullet_v$ denotes the sum of ordinary exterior
+powers weighted by $v^p$. The full bundle is important. Under
+a separation into $l$ clusters the quotient by constants would
+retain $l-1$ additional relative constant lines. Denote the
+resulting graded kernel by $K_m^+$. Only antiholomorphic degree
+gives spin parity.
+
+\paragraph{The two scales of the trace.}
+The proof in \cite{Dir} computes one equivariant supertrace
+at small and large length scales. At small scale finite propagation
+localizes the trace near fixed ideals. At large scale the trace
+is a sum over permutations of separated clusters. Strictly
+smaller clusters bring their own kernels, and the centre variables
+give a flat operator. Comparing scales is what makes an ordinary
+logarithm with Adams operations occur. We check first that the
+estimates identifying the large-scale limit persist with the
+new coefficients.
+
+\paragraph{Curvature and separation.}
+The horizontal formula \eqref{eq:curv} holds for $V_m$ and its
+curvature is uniformly bounded by the bound on
+$(\rho^*\rho)^{-1}$ in \cite[Appendix~A]{Dir}. It is of type
+$(1,1)$ for every complex structure. A connection difference
+or curvature matrix on the dual exterior power is the sum of
+$p$ negative transpose insertions, restricted to the alternating
+subspace. Its norm is at most $p$ times the original bound.
+Thus the Weitzenb\"ock bound and the commutation of the spin
+Laplacian with the parallel symplectic wedge and contraction
+in \cite[Proposition~3.1]{Dir} apply. The same linear-growth
+primitive for the symplectic form and expanding cutoffs kill
+its wedge on harmonic forms. Applying the adjoint argument gives
+concentration in degree $m-1$.
+
+On the ordered chart of a partition $(m_i)$ use the unitary
+identification of $V_m$ with $\bigoplus V_{m_i}$ in
+\cite[Proposition~3.2 and Appendix~A]{Dir}. The connection
+difference is $O(d^{-2})$, $d$ the least intercluster separation.
+Wedging in the order of the blocks is unitary on the new factors.
+The estimate above multiplies the connection bound by at most
+$1+bm$. The symbol and density comparisons are unchanged.
+In particular on $d\ge L$ one has, with the same domain
+identifications,
+\[
+ |(D_{\rm lift}-D_{\rm prod})v|
+       \le C d^{-2}(|\nabla v|+|v|),\qquad
+ \|D_{\rm prod}v\|\le C(\|D_{\rm lift}v\|+L^{-2}\|v\|).
+\]
+The centre operator is still flat. These estimates suffice for
+the induction on length in \cite[\S\S4--6]{Dir}, as follows.
+
+On a test profile with separated centres at scale $L$, the
+rescaled operator error is $O(L^{-1})$ by the integrated gradient
+bound on internal kernels. The cost of cutting off an internal
+kernel vector $\psi_i$ is bounded after rescaling by
+$C\epsilon_L^{-2}\|\psi_i\|_{\rho_i>\epsilon_L^2 L/2}$, with
+$\rho_i$ its internal radius. Choose $\epsilon_L$ decreasing
+sufficiently slowly using compactness of the finitely many
+smaller kernel unit spheres, starting at length one. This gives
+the same graph convergence on the flat core away from the
+codimension-four diagonals.
+
+Here is the estimate needed for compactness on an annulus.
+Take a sequence with $\|u_L\|+L\|D_m u_L\|\le M$.
+Localize the lift to a compact set of separated rescaled centres
+$z/L$ and to $\max_i\rho_i<\delta_0 L$, with $\delta_0$ fixed
+and small. Use cutoffs with derivatives $O(L^{-1})$ as in
+\cite[\S5]{Dir} and extend by zero in the ordered product.
+For the resulting section $h_L$, the graph estimate and
+anticommutation of the product operators give
+\[
+ \|h_L\|^2+L^2\|\nabla_z h_L\|^2+
+             L^2\sum_i\|D_i h_L\|^2\le C .
+\]
+Here $D_i$ is the operator with the induced twists on the $i$th
+internal factor. Let $P_i$ project onto its kernel and put
+$P=\prod_i P_i$. After rescaling the centres, Rellich compactness
+applies to $Ph_L$ since the internal kernels are finite-dimensional
+by induction.
+
+Write $(1-P)h_L=\sum_i w_{i,L}$ with
+$w_{i,L}=(1-P_i)\prod_{j<i}P_j h_L$. This term is perpendicular
+to the kernel in factor $i$ and satisfies
+$\|w_{i,L}\|+L\|D_i w_{i,L}\|\le C'$ since the other projections
+commute with $D_i$. Apply the induction hypothesis corresponding
+to \cite[Theorem~5.1(2)]{Dir} in this factor, with the other
+variables as Hilbert space coefficients. For $0<\delta<\delta_0/2$
+we obtain
+\[
+ \limsup_{L\to\infty}
+ \|(1-P)h_L\|_{L^2(\max_i\rho_i<\delta L)}
+ \le \sum_i\limsup_{L\to\infty}
+      \|w_{i,L}\|_{L^2(\rho_i<\delta L)}
+ \le C''\delta .
+\]
+The constant is independent of $\delta$ because the graph
+estimate used the fixed outer cutoff. The projections need
+not preserve its support.
+
+Thus the annular argument, the weighted flat Hardy estimate and
+the logarithmic partition in that proof apply with these new
+projections. They give finiteness and the same compactness and
+thin-region assertions at length $m$. In particular this step
+does not require a spectral gap in an internal factor.
+The Dirichlet count of \cite[\S6]{Dir} uses that compactness
+on rescaled balls and the product graph estimate on escaping
+balls. The polynomial exponent $4(m-1)$ is unchanged.
+
+Consequently the finite-propagation trace comparison of
+\cite[\S7]{Dir} applies with the extended internal kernels.
+The symbol speed and displacement bound are unchanged. For
+an even Schwartz function with compact Fourier support and value
+one at zero, the preceding
+compactness gives operator norm convergence with the radial
+cutoffs, and the count bounds the singular values by
+$C_k j^{-2k/(4(m-1))}$ for $m>1$. Taking $2k>4(m-1)$ gives
+the required trace norm convergence. At small scale the extra
+connection freezes at the fixed point. These are the analytic
+uses of the earlier paper.
+
+\paragraph{Exchange of equal clusters.}
+Keep $q$ as in the introduction. In the diagram sum the
+column and row weights are $(qt)^{-1}$ and $(t/q)^{-1}$,
+respectively. Hence the first box coordinate now corresponds
+to the dual of the coordinate of spatial weight $+1$.
+This orders the axes for a trace only. In the operators
+of Table~\ref{tab:action}, $y$ still has spatial weight $+1$.
+
+For the algebraic comparison let $Z_m^+$ be the sum in
+\cite[(4)]{Dir}, equivalently the ordinary diagram sum of the
+introduction evaluated at $Z=-z$ without puncture alphabets,
+with the additional factor at diagram $\rho$
+\[
+              \prod_h\prod_{(i,j)\in\rho}
+               (1+v_h (qt)^{-j}(t/q)^{-i}),
+\]
+where rows and columns start at zero. This is the fixed point
+trace on the added factors. Put
+\[
+ c_*=\frac{\prod_\nu(1+u_\nu q)(1+u_\nu/q)}
+               {(1-qt)(1-t/q)},\qquad C_*=-t c_*/U .
+\]
+Restoring translations as in \cite[\S8]{Dir} gives
+$c_* I_m=(-U/t)^m Z_m^+$ for the centred orbital supertrace
+$I_m$. On a cycle of length $l$ of blocks of size $n$, the
+extra sign is $(-1)^{(l-1)\sum_h d_h}$, from reordering exterior
+factors in each copy separately. Here $d_h$ is the degree at
+mark $h$ on one repeated block, so the cycle contributes $l d_h$
+to the total degree there. Thus with $S_n$ the supertrace
+on $K_n^+$ the permutation sum is
+\[
+ 1+\sum_{m\ge1} c_* I_m \xi^m
+   =\exp\left(\sum_{l\ge1}\frac1l
+       \Psi_l\left(c_*\sum_{n\ge1} S_n\xi^n\right)\right),
+\]
+where $\Psi_l$ raises $q,t,-u_\nu,-v_h,(-1)^{g-1}\xi$
+to their $l$th powers. Indeed the determinant exchange on two
+blocks has sign $(-1)^{(g-1)n}$, and the spin permutation
+is absorbed by the supertrace. The central element $q=t=-1$
+acts trivially on $V_n$. A kernel weight
+$q^\alpha t^\beta\prod u_\nu^{a_\nu}$ still satisfies
+$\alpha+\beta\equiv (g-1)n+\sum a_\nu\bmod2$.
+On $c_*$ simultaneous negation of $q,t$ just negates the $u_\nu$.
+Hence the same rule raises $-q,-t,u_\nu,-v_h,\xi$ to powers.
+Set $\xi=-tU^{-1}T$. With this power convention the plethystic
+logarithm of $1+\sum Z_m^+T^m$ has coefficient
+$C_*t^{m-1}U^{1-m}\ch K_m^+$, by concentration in degree $m-1$.
+
+\paragraph{Extracting the hooks.}
+By \cite[Corollary~6.4]{MelSpec} the evaluation of the modified
+Macdonald function in zero-based box coordinates is
+\[
+ \widetilde H_\rho[1-v;Z^2,w^2]=(1-v)
+ \prod_{(i,j)\in\rho\setminus\{(0,0)\}}(1-vZ^{2j}w^{2i}).
+\]
+The Schur evaluation for a hook
+$(m-p,1^p)$ is $(1-v)(-v)^p$, while other shapes vanish.
+
+Substitute the virtual alphabet $1-v$ at each puncture
+before the sign changes, so its $l$th power sum is $1-v^l$.
+Put $v=-v_h$ after taking powers. The Macdonald evaluation above gives exactly the additional fixed point
+factor, since $qt=z^{-2}$ and $t/q=w^{-2}$. The hook evaluation
+is $(1+v_h)v_h^{p_h}$ and the other shapes vanish. The constant
+line in $V_m$ is parallel by the horizontal argument in
+Lemma~\ref{lem:hol}. Its exterior contribution cancels $1+v_h$
+on the kernel itself. Now $(z^2-1)(1-w^2)C_*=t^{g-1}P(z,w)$.
+This proves \eqref{eq:markedindex}. The reversal of the spatial
+torus does not change its character. The parallel spin action
+with vacuum normalization $U^{-r}$ commutes with spatial rotations
+and the operator, proving the last assertion.
+\end{proof}
+
+\subsection{The two surjections are isomorphisms}\label{sec:both}
+
+\begin{proof}[Proof of Theorem~\ref{thm:correspondence}]
+Take any genus and any labels. When needed, insert row
+marks as in Section~\ref{sec:small}. The ordered construction
+and the projection in Section~\ref{sec:supports} are compatible
+with removing them. By
+Theorem~\ref{thm:harmonic} and Corollary~\ref{cor:onto}, on the
+specified multiplicity spaces we have surjections
+\begin{equation}\label{eq:both}
+ \bigoplus_{\mathbf a}\mathcal K_{\mathbf a,\mathbf p}
+ \ \xrightarrow{\ \kappa\ }\ 
+ \bigoplus_{\mathbf a} H^2(X,E_{\mathbf a,\mathbf p})
+ \ \xrightarrow{\ \Phi\ }\ 
+ \bigoplus_{d,k}\Gr^P_k\IH^d(Y_\lambda,\C)^\Gamma .
+\end{equation}
+Theorem~\ref{thm:one} and Proposition~\ref{prop:markedindex}
+give the same total dimension $R_\lambda(1,1)$ with all
+$u_\nu=1$ at the two ends. Evaluation is after polynomial
+cancellation. Both arrows are isomorphisms. The character identity
+follows in the stated grading. The action of the universal
+operators on harmonic forms is transport through the ordinary
+class map. In particular it imposes no unproved domain assertion
+about multiplying an arbitrary harmonic form by an unbounded
+polynomial.
+
+\end{proof}
+
+\begin{proof}[Proof of Corollary~\ref{cor:character}]
+In rank three the scalar prefactor in \eqref{eq:markedindex}
+is $t^{4-2g}U^{-2}$. In a summand $\mathbf a$ the remaining
+powers of the handle variables give its spin weight
+$\prod_\nu u_\nu^{a_\nu-2}$ and the scalar shift is precisely
+$t^{4-2g-\sum a_\nu}$. Theorem~\ref{thm:correspondence}
+identifies $t^{-j}q^i$ with the summand of degree $(d,k)$.
+Substitution of $t=(zw)^{-1}$ and $q=w/z$ gives
+$z^{2f_\lambda-d}w^{2k-d}$, as asserted.
+\end{proof}

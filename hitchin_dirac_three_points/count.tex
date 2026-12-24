@@ -1,0 +1,233 @@
+\section{Two counts on the partial resolution}\label{sec:count}
+
+We return to the seven copies in the introduction. The general
+proof has identified the two spaces without naming a single
+relation. Here we determine the first relations in coordinates.
+There are two ways to find their indices. We give a short argument
+from an alternating count and a modification, and then an independent
+calculation by restriction to fixed families. Only the latter decides
+whether the initial relations themselves vanish in ordinary cohomology.
+Both use the ordinary Betti numbers below.
+
+We keep $\xi$ for the marked root as in Section~\ref{sec:generators}.
+On the plane it acts by $Y_*$, precomposition with multiplication
+by the coordinate $y$.
+
+Write $M$ for the partial resolution in genus two with one flag
+of block sizes $(2,1)$, and $M_0$ for the ordinary rank-three
+Hitchin system. The flag records a plane, or equivalently a quotient
+line. We take the distinguished root $\xi$ of that quotient. We use
+the degree-one convention for the chain calculation, obtained from
+degree $-1$ by dualizing and reversing flags as necessary. More
+precisely, in degree $-1$ one may take the dual order of the blocks.
+Both resolutions have the same direct image in Lemma~\ref{lem:spr},
+with the same actions of classes from the space without flags.
+The second power sum is invariant under duality.
+In all dimensions below the trace and determinant have been removed
+and torsion invariants taken.
+
+\subsection{Ordinary degrees by fixed chains}
+We give details of the count to make the input independent of
+the hook polynomial. Use the fixed point method of
+Garc\'ia-Prada, Gothen and Mu\~noz \cite[\S3]{GGM}.
+Their full flag computation motivates the following enumeration
+with repeated flag grades. Let $t$ count ordinary cohomological
+degree and put
+\[
+ J=(1+t)^4,\qquad [a]=\sum_{i=0}^{a-1}t^{2i},\qquad
+ S_h=\sum_{i=0}^{\min(4,h)}\binom4i t^i[h-i+1].
+\]
+Set $S_h=0$ for $h<0$ and $[a]=0$ for $a\le0$.
+The last polynomial is that of $\Sym^h C$, by taking permutation
+invariants in $H^*(C^h)$. We calculate first for variable determinant
+and divide by $J$ using the scalar cover. For locally closed pieces
+the calculation uses the compactly supported Hodge polynomial
+evaluated at $(-t,-t)$. It is additive, gives $t^2$ on the affine
+line, and gives the ordinary Poincar\'e polynomial on smooth
+projective fixed loci. The Morse shift is applied to the cohomology
+of each fixed locus.
+
+Label the flag grades by the multiset $(0,0,1)$ for $M$ and
+$(0,0,0)$ for $M_0$. A residue can go from grade $a$ to grade
+$b$ precisely when $a>b$. The negative tangent dimension at a
+chain $E_0\to E_1\to\cdots$ is
+\begin{equation}\label{eq:index}
+ -\sum_{i<j}\chi(\operatorname{ParHom}(E_i,E_j))
+ +\sum_{i+1<j}\chi(\operatorname{SParHom}(E_i,E_j)\otimes K_C(S)).
+\end{equation}
+Indeed the two terms of the deformation complex have circle weights
+$i-j$ and $1+i-j$ on these blocks. Infinitesimal automorphisms and
+obstructions have no negative weight, by stability and duality.
+The first sheaf imposes a vanishing at the mark when the target
+grade is larger. The second allows a pole only when the target
+grade is strictly smaller. A component of negative dimension index
+$\nu$ in \eqref{eq:index} contributes with factor $t^{2\nu}$.
+
+\paragraph{Zero Higgs field.}
+For completeness the bundle factor is obtained by the
+Atiyah--Bott recursion \cite[\S\S2,7,9]{AB}. Write
+\[
+ G_n=\prod_{j=1}^n\frac{(1+t^{2j-1})^4}{1-t^{2j}}
+                  \prod_{j=2}^n(1-t^{2j-2})^{-1}.
+\]
+From $G_n$ subtract
+$t^{2c}\prod_i G^{ss}_{n_i,d_i}$ for every proper ordered type
+with sums $(n,d)$ and strictly decreasing slopes, where
+$c=\sum_{i<j}(n_i n_j+n_jd_i-n_id_j)$.
+This defines $G^{ss}_{n,d}$ recursively, starting with $G_1$.
+The contribution is $(1-t^2)G^{ss}_{3,1}/J$ times the flag
+polynomial, respectively $[3]$ and $1$. Truncation at degree
+twenty suffices by the dimension of the fixed loci and
+\eqref{eq:index}.
+
+\paragraph{One line mapping to a plane bundle.}
+Write $d$ for the total degree, $L$ for the line of degree $l$
+and $F$ for the bundle of rank two. Let $S'$ be the saturation of
+the image in $F$ after removing the Higgs twist, $s=\deg S'$,
+$Q=F/S'$, $q=\deg Q=d-l-s$. Set $B_0=\lfloor2d/3\rfloor$,
+$c_0=\lfloor d/3\rfloor$. The stability conditions are
+\[
+ l\ge d-B_0,\qquad l-3\le s\le B_0-l,\qquad
+ \deg R\le c_0\quad\text{for every line }R\subset F.
+\]
+The lower bound on $s$ is existence of the map. The other bounds
+test $F$, $L\oplus S'$ and the lines in $F$. These tests suffice,
+since the maximal destabilizing subbundle would be graded.
+In these ranges $s\le c_0<q$ for $d=1,-1$.
+
+The extension class lies in $\PP H^1(S'Q^{-1})$ with polynomial
+$[1+q-s]$. A split extension is unstable. A destabilizing line has
+the form $Q(-D')$ for an effective divisor of length $h<q-c_0$.
+The kernel of pullback on extension classes has dimension $h$ by
+the exact sequence for $D'$ and the strict inequality $q-h>s$.
+There is at most one saturated destabilizing line, since two
+distinct ones would have sum of degrees greater than $\deg F$.
+A lift of $Q(-D')$ is unique when it exists and factors through
+this saturation. Consequently the polynomial for the allowed
+extensions is
+\[
+ U(s,q)=[1+q-s]-\sum_{0\le h<q-c_0}D_h,\qquad
+ D_h=S_h[h]-\sum_{i<h}D_i S_{h-i}.
+\]
+Indeed the incidence space of lifts of length $h$ is a projective
+bundle over $\Sym^h C$. A lift of saturated length $i$ contributes
+the free choice of an additional divisor of length $h-i$.
+All kernels have constant rank over the indicated bases, and the
+saturation stratification works in families on each degree stratum.
+Thus the subtraction uses additive classes even when the strata
+are not projective.
+
+Choose the grade $a$ of $L$ once for each distinct possibility,
+leaving grades $b\le c$ on $F$. Write $V=[1+\mathbf1_{b\ne c}]$
+and put $W=V$ if $c<a$, $W=\mathbf1_{b<a}$ otherwise. A map
+with genuine pole requires its saturated line at the mark to lie
+strictly earlier in the flag. This accounts for $W$ instead of $V$.
+With $h=s-l+3$, sum
+\[
+ t^{2(2-d+3l+\mathbf1_{b>a}+\mathbf1_{c>a})}
+ J U(s,q)\bigl(S_{h-1}V+(S_h-S_{h-1})W\bigr)
+\]
+over the indicated degrees and grades. The divisor of the map
+determines $S'$ from $L$. The two free Picard factors for $L,Q$
+leave one $J$ after reduction. To count a plane mapping to a line
+use the same formula with degree $-1$ and negated flag grades,
+by duality.
+
+\paragraph{Three lines.}
+For each distinct word $a,b,c$ in the grades put
+$u=\mathbf1_{a>b}$ and $v=\mathbf1_{b>c}$.
+Sum over integers $l,m',n$ of sum one with $l>1/3$, $n<1/3$ and
+$h=m'-l+2+u$, $k=n-m'+2+v$ nonnegative. The two terminal
+subchains give the two slope tests. The two divisors and the first
+line determine the chain. After cancellation of the Picard factor
+its contribution is
+\[
+ t^{2(4+l-n+\mathbf1_{b>a}+\mathbf1_{c>b}+\mathbf1_{a\ne c})}
+ S_h S_k.
+\]
+The exponent follows from \eqref{eq:index}, including the
+degree-one differential from the first line to the third.
+
+The four sums give the following totals.
+\[
+\begin{array}{c|rrrr|r}
+ &3&1+2&2+1&1+1+1&\text{total}\\\hline
+ M_0&96&48&160&125&429\\
+ M&288&368&752&832&2240
+\end{array}
+\]
+For the low-degree calculation we give all coefficients used below.
+\begin{equation}\label{eq:betti}
+\begin{array}{c|rrrrrrrrrrrrrr}
+d&0&1&2&3&4&5&6&7&8&9&10&11&12&13\\\hline
+ M_0&1&0&1&4&3&8&10&16&29&32&48&64&67&68\\
+ M&1&0&2&4&5&12&14&28&42&56&88&120&169&216
+\end{array}
+\end{equation}
+
+\subsection{Chern indices by the finite group character table}
+
+For the second count we use
+the weight counterpart on the Betti space with generic semisimple
+monodromies corresponding to the flags and weights. For partial flags we use the statement in
+\cite[Theorems~4.2 and 4.3]{Rings}, and for full flags see also
+\cite[Proposition~8.17]{HMMS}. The span of products of index at
+most $k$ is $W_{2k}$ under nonabelian Hodge theory, and the weight
+quotients are of type $(k,k)$ by \cite[Theorem~1.5]{Toric}.
+The calculation by restriction in Section~\ref{sec:fixedproof}
+gives the relation indices without this Betti-space input.
+For instance the choice of extension of a characteristic class
+across a puncture can change it by classes of lower index.
+
+Let $E(q)$ be the alternating sum in ordinary cohomology with
+$q$ recording Chern index. Take a split semisimple local
+monodromy with eigenvalues $a,a,a^{-2}$, where $a^j\ne1$
+for $1\le j\le3$. For example the parabolic weights
+$5/8,5/8,3/4$ give degree $-2$, equivalent to degree one by
+tensoring, with stability determined by the ordinary slope
+(the deviation of the weight sum on a proper subspace from its
+proportional share is at most $1/12$). The two possible block
+orders give the same calculation by \eqref{eq:spr}.
+
+Use the finite field counting theorem of
+\cite[\S\S2.4 and 5.2]{HLRV}, with the indicated generic split
+classes, and the weight description above.
+Here are details of the character sum, independent of a hook expansion.
+Write $G=\GL_3(\mathbb F_q)$, $D=q^2+q+1$,
+$O=|G|/(|\GL_2(\mathbb F_q)|(q-1))$, and $s=\diag(a,a,a^{-2})$.
+The genus-two commutator count, divided by $|\mathrm{PGL}_3|$
+and by $(q-1)^4$ for the determinant characters, gives the compact
+polynomial
+\begin{align}
+ E_c(q)&=\frac{|G|^2O}{(q-1)^2}\,
+              \frac{1}{q-1}\sum_\chi\frac{\chi(s)}{\chi(1)^3},\label{eq:finite}\\
+ \frac{1}{q-1}\sum_\chi\frac{\chi(s)}{\chi(1)^3}
+ &=1+\frac{q+1}{(q^2+q)^3}+\frac q{q^9}
+ -\frac{q+2}{D^3}-\frac{2q+1}{(qD)^3}
+ +\frac{q+1}{((q+1)D)^3}.\nonumber
+\end{align}
+To check the second line, group the characters as in Steinberg
+\cite{Ste}. Determinant twists of the three unipotent characters
+have values $1,q+1,q$. For two equal inducing characters the
+invariant plane can be the repeated eigenspace or one of the
+$q+1$ mixed planes. The two representations on the plane are the
+trivial and the Steinberg representation, of values respectively
+$1,1$ and $q,1$ on these two kinds of plane. Summing the inducing
+characters with unequal labels gives $-(q-1)$ in each case.
+For three distinct inducing characters the ordered sum at
+$(a,a,a^{-2})$ is $2(q-1)$ by inclusion-exclusion. There are
+$q+1$ choices inside the plane and a factor $1/2$ for interchanging
+its labels. The rank-two cuspidal inductions sum to zero on the
+simple eigenvalue and vanish on mixed planes. Rank-three
+cuspidals vanish on this semisimple class.
+
+The polynomial $E(q)=q^{20}E_c(q^{-1})$ therefore begins
+\[
+ 1+q-q^2-4q^3-3q^4+3q^5+5q^6+8q^7+O(q^8).
+\]
+The free algebra has alternating series
+$(1+q+q^2)(1-q^2)^2(1-q^3)^2$.
+The alternating series of the relation ideal consequently begins
+\begin{equation}\label{eq:loss}
+ q^6-5q^7+O(q^8).
+\end{equation}
