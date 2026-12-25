@@ -1,0 +1,176 @@
+\section{Where does an extra tangent appear?}\label{sec:tangent}
+
+Write $\mathfrak D$ for the Douady space of compact analytic subspaces
+of $U$ \cite[\S9, Th\'eor\`eme 1]{Dou}. We use its entire germ at
+$Z=Z_z$. Its tangent vectors are homomorphisms $I_Z\to\mathcal O_Z$.
+Our sign convention assigns to a local equation $g-\epsilon h$ the
+value $h$ modulo $I_Z$, with $\epsilon^2=0$. For a flat family over
+a base the same description gives its embedded first-order
+deformations over the split square-zero extension of the base by
+itself. Indeed lifting generators in the ideal and taking their
+first variations defines a homomorphism by flatness. Conversely a
+homomorphism defines the ideal of all $g-\epsilon h$ with
+$g\in I_Z$ and $h$ representing its value. This quotient is flat
+over the extended base by the square-zero flatness criterion.
+
+\subsection{Matching over a double point}
+Assume $z\ne\pm c$. Then $Z=D\cup E_2$ is a local complete
+intersection, and $W=D\cap E_2$ has ring $\mathbb C[y]/(y^2)$.
+Put $N_Z=\mathcal Hom(I_Z/I_Z^2,\mathcal O_Z)$. Tensoring the union
+sequence with this locally free sheaf gives
+\begin{equation}\label{eq:match}
+ H^0(N_Z)=\ker\left(H^0(N_Z|_D)\oplus H^0(N_Z|_{E_2})
+                     \longrightarrow H^0(N_Z|_W)\right).
+\end{equation}
+Use the generators $w-f_z(x)y,xy^2$ at the node, and put
+\[
+ d(z)=f_z'(0),\qquad H(z)=d(z)+\alpha_1-2\alpha_2 .
+\]
+
+\begin{proposition}\label{prop:jump}
+For $z\ne\pm c$ the tangent space has dimension one if $H(z)\ne0$
+and two if $H(z)=0$. More precisely, one free parameter is tangent
+to the family. The other is a residue $r$ subject to $H(z)r=0$.
+This equation also holds for first-order deformations of the family
+after replacing $z$ by $z+t$ over $\mathbb C[t]/(t^2)$.
+\end{proposition}
+\begin{proof}
+We describe the two summands of \eqref{eq:match}. On the ribbon
+away from $p$, an embedded variation consists of three data,
+\[
+ n\in N_1,\qquad u\in\operatorname{Hom}(M,N_1/M),\qquad
+ \delta\in M^{\otimes2}.
+\]
+Here these symbols denote local sections. The first is the variation
+of the centre, the second the variation of the line, and the third
+the first variation of the centred square. For a frame $(1,f)$
+in coordinates $(y,w)$ this means
+\begin{equation}\label{eq:ribbon}
+ w-fy=\epsilon(n_w-fn_y+u y),\qquad
+ y^2=\epsilon(2n_y y+\delta).
+\end{equation}
+These are the four coefficients of two arbitrary elements of the
+ribbon algebra with basis $1,y$. Intrinsically the centre is half
+the trace of the tautological fibre vector. The trace-free part
+is a generator of the trace-free line times a vector spanning the
+deformed direction. Squaring that part gives the third datum, since
+a trace-free element in a quadratic algebra has scalar square.
+This proves the transformation rules in the displayed bundles.
+
+Near $p$ the second generator is multiplied by $x$. A homomorphism
+on the punctured ribbon extends to $N_Z|_D$ precisely when
+\[
+ n_w-f_z n_y,\quad u,\quad xn_y,\quad x\delta
+ \quad\text{are regular}.
+\]
+In particular $n$ has a possible simple pole of residue $rv$, so
+$n=r n_v$. Also $\delta\in H^0(M^2(p))=0$ by degree. The line
+motion lies in $H^0(M^{-2})$ since $\det N_1$ is trivial. This
+space has dimension two and evaluation at $p$ is onto by
+Riemann--Roch. On $W$ the two values of the homomorphism are
+\begin{equation}\label{eq:one}
+ \big(r(\alpha_1-d(z))+u(p)y,\ 2ry\big).
+\end{equation}
+The factor two comes from differentiating the square.
+
+On $E_2$ let the displacement away from $p$ be $(\xi,\omega)$
+in coordinates $(x,w)$. The values on the two equations are
+\begin{equation}\label{eq:two}
+ \omega-d(z)y\xi,\qquad y^2\xi .
+\end{equation}
+They must be regular. Write the principal part of $\xi$ as
+$r_2/y^2+r_1/y$. Then $\omega$ has principal part $d(z)r_2/y$.
+These two parameters specify a unique section with the indicated
+poles, since $H^0(N_2)=H^1(N_2)=0$. Matching the second equation
+with \eqref{eq:one} gives $r_2=0$, $r_1=2r$. The constant term of
+the first equation is now $2r(\alpha_2-d(z))$. Equality with the
+other constant term gives precisely
+\begin{equation}\label{eq:key}
+ r\big(d(z)+\alpha_1-2\alpha_2\big)=0.
+\end{equation}
+The linear term determines $u(p)$ and can always be matched.
+
+The kernel of evaluation on the line motions is one dimensional.
+Varying $z$ gives a nonzero element of it, because the line bundle
+$\mathcal O_E(-[z])$ itself varies with nonzero derivative in
+$\operatorname{Pic}^{-1}(E)$. This proves the assertion about the
+family tangent.
+
+The calculation works over the dual numbers along that family.
+Indeed \eqref{eq:lci} keeps the intersection $W$ flat and the
+normal bundle locally free. Formulas \eqref{eq:ribbon}--\eqref{eq:two}
+are identities over this base. The principal part maps for $N_i$
+remain isomorphisms by tensoring over $\mathbb C$. The vanishing
+for $M^2(p)$ persists by the exact sequence of reduction modulo
+$t$, and sections of $M^{-2}$ and $M^{-2}(-p)$ lift because
+their first cohomology vanishes. In particular \eqref{eq:key}
+holds with $d(z+t)$, including its linear term.
+\end{proof}
+
+\subsection{Four branch values}
+The derivative of the line in \eqref{eq:line}, expressed in the
+$(y,w)$ frame by $M_1^{-1}$, gives
+\begin{align}
+ d(z)&=\kappa_1\left(
+ \frac{\varphi_{-c}'(-z)}{\varphi_{-c}(-z)}
+ -\frac{\varphi_c'(-z)}{\varphi_c(-z)}\right)\notag\\
+ &=\kappa_1\big(Z_1(z-c)-Z_1(z+c)\big).\label{eq:slope}
+\end{align}
+Here the $y$ component at zero is one and the $w$ component vanishes.
+At $z=p$ the frame $x n_v$ gives $d(p)=\alpha_1$.
+By \eqref{eq:derivative} the difference in \eqref{eq:slope}
+is meromorphic. It is even and elliptic with two simple poles,
+at $c,-c$, since $2c\ne0$ and $\kappa_1\ne0$. Thus $d$ has degree
+two and factors through the quotient of $E$ by negation, inducing
+an isomorphism of that quotient with $\mathbb P^1$. Its four
+ramification points are $E[2]$. Oddness and periodicity of $Z_1$
+give $d(h)=-2\kappa_1 Z_1(c+h)$ for $h\in E[2]$. Hence
+\begin{equation}\label{eq:branch}
+ H(p)=2(\alpha_1-\alpha_2),\qquad
+ H(h)=2(\alpha_1^h-\alpha_2)\quad (h\in E[2]\setminus\{0\}).
+\end{equation}
+The four rigidity inequalities therefore say exactly that $H$ has
+two distinct simple zeros $b,-b$ away from $E[2]$.
+
+\subsection{The two limiting ribbons}
+\begin{lemma}\label{lem:end}
+The Douady space is smooth of dimension one at $Z_c$ and $Z_{-c}$.
+\end{lemma}
+\begin{proof}
+At $Z_c$ use the flat coordinates $a,b$ on $N_1$ and set
+$s=v_b/v_a\ne0$. The ribbon has ideal $(b,a^2)$ and the second
+branch has ideal $(x,b-sa)$. Their union has generators
+\[
+ g_1=a(b-sa),\qquad g_2=xb,\qquad g_3=b(b-sa)
+\]
+with relations $bg_1=ag_3$ and $xg_3=(b-sa)g_2$.
+Indeed the generators are the maximal minors, up to signs, of the
+matrix of these two relations, and the ideal has height two.
+Equivalently, one first factors $b-sa$ from the terms in the
+intersection not divisible by $x$, then uses $b,a^2$ on the ribbon.
+
+Compute a homomorphism from this ideal separately on $D$ and on
+$E_2$ and equate its values at the reduced intersection. On $E_2$
+the relations impose $\gamma_3=s\gamma_1$ on the three images.
+The first two are $a\omega,sa\xi$ for displacements in $b-sa,x$.
+Thus the section is a section of $N_2(p)$ and its values at $p$
+detect both residues.
+
+On $D$ write the images of $b,a^2$ away from $p$ as
+$\alpha=\alpha_0+\alpha_1' a$ and $\beta=\beta_0+\beta_1 a$.
+The three images are
+\[
+ a\alpha-s\beta,\qquad x\alpha,\qquad -sa\alpha .
+\]
+Regularity allows just $\alpha_1'$ a simple pole, and forces the
+other three coefficients to be regular. Restriction away from $p$
+is injective since $x$ is a nonzerodivisor on $D$.
+The centre has no sections in $N_1$ and the square has none in
+$L^2$. Only the line motion in $H^0(L^{-2}(p))$ remains.
+It has dimension one and all three images vanish at $p$ after
+reduction. Consequently both residues on $E_2$ vanish, leaving
+the zero section there. This proves that the tangent space is
+one dimensional. The family supplies a curve through this point,
+so the germ is smooth. Interchanging $a,b$ and $L,L^{-1}$ treats
+$Z_{-c}$.
+\end{proof}

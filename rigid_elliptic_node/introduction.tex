@@ -1,0 +1,127 @@
+\section{Introduction}
+
+An elliptic curve parametrizes the stable pairs in this paper. Its
+Euler characteristic is zero. The stable-pair count is four.
+
+The difference is visible at two points of the parameter curve.
+At each, the curve acquires a transverse tangent vector in the
+ambient moduli space. A tangent vector alone says little about the
+count. A second branch, an embedded point and a thicker embedded
+point can all have the same tangent plane. We determine the
+analytic equations at both points. In a coordinate $t$ along the
+elliptic curve and a transverse coordinate $\xi$ they are
+\begin{equation}\label{eq:germ}
+ t\xi=0,\qquad \xi^2=0 .
+\end{equation}
+Each point changes the ambient Behrend weight from $-1$ to $+1$.
+
+\subsection{The curve and the count}
+Let two smooth elliptic curves $E_1,E_2$ meet in one ordinary node
+$p$ in a smooth complex threefold with trivial canonical bundle.
+We prescribe the cycle
+\[
+                     2E_1+E_2 .
+\]
+A stable pair is a pure one-dimensional coherent sheaf $F$ of
+compact support together with a section $s\colon\mathcal O\to F$
+of zero-dimensional cokernel, possibly zero \cite{PT}. We ask
+for the smallest possible Euler characteristic of $F$ and for
+the weighted Euler characteristic of the pairs attaining it.
+The weight is Behrend's function of the ambient moduli germ,
+evaluated on the locus of pairs with the given cycle. Thus in
+finding the weight we allow the support to deform. We write
+$P_n$ for the weighted count at $\chi(F)=n$, using topological
+Euler characteristic with compact supports. Only the germs at
+the minimum will be needed.
+
+Why might the embedding matter? Place the two elliptic axes of
+$E_1\times E_2$ in the zero section of its canonical bundle.
+Doubling the first axis in the surface gives a curve meeting
+the second axis in length two. The structure sheaf of the union
+has Euler characteristic $-2$. The prescribed-cycle formula for
+local surfaces \cite[Theorem 1.2]{W} gives the full series
+$q^{-2}+q^2$ for these axes, as we recall in Section~\ref{sec:count}.
+In our examples the second branch
+makes a nonzero angle with each of the two degree-zero normal
+summands of the first. Neither double in those directions meets
+the second branch in length two. A moving family of negative-degree
+lines in the normal bundle does admit this contact. Its members
+give Euler characteristic $-1$.
+
+We specify the neighbourhood. Take flat unitary line bundles $L_i$
+on $E_i$, with $L_1^2$ and $L_2$ nontrivial. Glue small tubes about
+the zero sections of $L_i\oplus L_i^{-1}$ in a common coordinate
+chart $(x,y,w)$, with $x,y$ the respective base coordinates and
+with constant unitary changes from $(y,w)$ and $(x,w)$ to the
+respective flat fibre coordinates. The precise open sets are given
+in Section~\ref{sec:geometry}. Require that the tangent to $E_2$
+at the node have nonzero projection to both summands of $N_{E_1/U}$,
+where $U$ denotes this threefold.
+
+There are three connected \'etale double covers of $E_1$ up to
+isomorphism. Join each to $E_2$ by identifying one point over $p$
+with $p$ on $E_2$. The deck involution interchanges the two choices.
+This gives three maps to $U$ from nodal curves. Each is locally an
+embedding. We say that such a map is infinitesimally rigid if its
+normal sheaf has no global sections.
+
+\begin{theorem}\label{thm:main}
+Let $U$ be a gluing as above. Suppose the inclusion of $E_1\cup E_2$
+and the three joined maps are infinitesimally rigid. For cycle
+$2E_1+E_2$ there are no stable pairs with $\chi(F)<-1$. The pairs
+with $\chi(F)=-1$ form a family with reduced parameter space
+$\operatorname{Pic}^1(E_1)$. The ambient analytic moduli germ
+is a smooth curve except at two distinct members, where it has
+equations \eqref{eq:germ}. Consequently
+\[
+                         P_{-2}=0,\qquad P_{-1}=4 .
+\]
+\end{theorem}
+
+Example~\ref{ex:square} gives an explicit gluing satisfying all
+four conditions. The theorem computes a weighted Euler characteristic
+in a noncompact complex manifold. It requires neither a virtual class
+on a global space of analytic pairs nor a comparison with stable maps.
+
+\subsection{Why four rigidity conditions give two points}
+At the minimum every section is surjective. Its curve consists of a
+ribbon on $E_1$ joined to $E_2$. Two members are the ribbons in
+the degree-zero summands. They are smooth points of the moduli
+space. As one approaches either of them the intersection length
+drops from two to one, compensating for the change in degree.
+It is the union with $E_2$ that varies in a flat family.
+For every other member the line defining the double has the
+form $M=\mathcal O_{E_1}(-[z])$.
+The contact condition at $p$ fixes its direction there. Measure how
+that direction turns along $E_1$ by writing the line as $w=f_z(x)y$
+near $p$ and putting $d(z)=f_z'(0)$. The point $z$ varies on $E_1$.
+
+The first surprise is that the infinitesimal motion of the double
+is controlled by a single value of $d$. On the ribbon the centre
+may develop a simple pole at the node. If its residue is $r$,
+then the displacement on the second branch must have residue $2r$,
+since the local equation is $xy^2=0$. Matching the remaining normal
+coordinate gives
+\[
+                    r\big(d(z)+\alpha_1-2\alpha_2\big)=0 ,
+\]
+where the constants $\alpha_i$ are regular values of normal sections
+with prescribed residues. The function $d$ is an even elliptic
+function of degree two. Its four branch values give exactly the
+four rigidity tests. Thus the required value is taken at two
+points, both simple and neither a point of order dividing two.
+
+There are two separate reasons why the new direction cannot persist.
+The matching equation has a simple zero, so the transverse vector
+cannot be carried even to first order along the family. This forces
+a mixed quadratic term in the ideal. To find the other equation,
+try to extend a transverse vector to second order in its own
+direction. The square of the difference of the two sheets, divided
+by four, is well defined without ordering the sheets. Its
+second-order coefficient would be a section of $M^2$ with a double
+pole at $p$. The leading coefficient is $r^2$, independent of
+every second-order choice. But
+$M^2(2p)=\mathcal O_{E_1}(2[p]-2[z])$ has no nonzero section at
+either of the two points. Together these tests force the full
+ideal \eqref{eq:germ}. They also explain why a calculation of the
+reduced family alone misses the count.

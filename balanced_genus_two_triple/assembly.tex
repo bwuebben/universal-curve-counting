@@ -1,0 +1,156 @@
+\section{Recovering the two gradings}\label{sec:assembly}
+
+\subsection{Outgoing strings}
+We now have all the information needed to recover the negative
+residual degrees. Here are the new starting directions, modulo
+raises from earlier degrees. In the table a class stands for
+its image after multiplication by $u$ and restriction.
+\begin{equation}\label{eq:starts}
+\begin{array}{r|rr|c|l}
+ k&j&e&\text{type}&\text{class}\\ \hline
+ -8&-5&-3&\one&1\\
+ -5&-3&-2&H&p_2\\
+ -4&-3&-1&\one&B_2\\
+ -4&-2&-2&\one&G\\
+ -3&-2&-1&H&p_3\\
+ -2&-1&-1&\one&W\bmod TB_2\\
+ -2&-1&-1&V&Q(V)\\
+ -1& 0&-1&H&Gp_2\bmod Tp_3
+\end{array}
+\end{equation}
+
+We justify first the indices. The unit has base degree zero.
+The classes $B_2,p_3,Q,Gp_2$ have base degree at least two,
+so their surviving symbols have base degree two. For $G$ the
+degree-one component is nonzero. Otherwise in total degree
+four it would have fibre degree at most two. But
+$\int_Y hT^2G^2=2$ by \eqref{eq:even}. The perverse filtration
+of \eqref{eq:decomp} is self-dual about fibre degree five,
+$h$ preserves it and $T^2$ raises it by at most four. Thus
+the two factors could reach at most eight, below ten.
+Likewise a combination of $p_2$ with base degree at least
+two would have fibre degree at most one, while the other
+$p_2$ has at most two. Their product paired with $hT^3$
+would be zero since $1+2+6<10$, contrary to the nondegenerate
+pairing $-9\int_C ab$ in \eqref{eq:odd}. Neither degree-one
+symbol can be a height multiple. This argument uses the
+filtered pairing, without a multiplicative splitting.
+Equation~\eqref{eq:indices} now gives the indices by strictness
+in Lemma~\ref{lem:image}.
+
+For exhaustion, by Proposition~\ref{prop:flags} we need only
+list polynomials up to degree seven. The even lists, starting
+in degree zero, are
+\[
+ 1,\qquad T,\qquad (T^2,B_2,G),\qquad
+                 (T^3,TB_2,TG,Q,R).
+\]
+The odd lists in degrees three, five and seven are
+\[
+ p_2,\qquad (Tp_2,p_3),\qquad (T^2p_2,Tp_3,Gp_2,B_2p_2).
+\]
+After \eqref{eq:discard}, independence in degrees six and
+seven follows from \eqref{eq:even}--\eqref{eq:odd}. Lower
+degrees follow by multiplication by $T$. In each new degree
+the previous raises have the asserted indices by
+Proposition~\ref{prop:lefschetz}. The additional directions
+of base degree two have the smallest possible outgoing
+index $j=k+1$, so independence there is already independence
+of symbols. Taking the primitive projection within that row
+accounts for the two quotients displayed in \eqref{eq:starts}.
+For $k\ge0$ all outgoing terms are raises. This proves
+\eqref{eq:starts} and determines the length of every string.
+
+\subsection{The compact image}
+The proof works in the opposite order too. To clarify this
+point for the flag construction, in \eqref{eq:polar} take
+the subcomplex for $\mathfrak p L_-$ in place of
+$\mathfrak u L_-$. Its annihilator in the transposed
+resolution represents $\mathfrak u L_+$ by duality. Indeed
+dualize the quotient complex and use the trace pairing.
+This imposes strict lowering on the plus field and preservation
+on the minus field. The dimension and transverse calculation
+are unchanged after exchanging the two bundles and the two
+orders. Hence the opposite ranks are the same. Verdier
+duality and hyperbolic localization identify the incoming
+terms with the dual opposite outgoing terms, reversing both
+indices. There is no modified duality twist on these terms.
+The summand with vanishing-cycle eigenvalues different from
+one is zero on both punctures, by the paired transverse form
+there. It is supported over the vertex and contributes only to
+the compact image. To obtain the signed terms dualize the second sequence of
+\eqref{eq:triangles} and use the first for the opposite order.
+
+For $-8\le k\le2$ this gives
+\begin{equation}\label{eq:ranks}
+\begin{array}{c|rrrrrrrrrrr}
+ k&-8&-7&-6&-5&-4&-3&-2&-1&0&1&2\\ \hline
+ \dim E^k&1&0&1&4&4&12&18&28&37&28&18\\
+ \operatorname{rk}\alpha_k&1&0&1&4&3&8&9&12&9&8&2\\
+ \dim I^k&0&0&0&0&1&4&7&8&19&8&7
+\end{array}
+\end{equation}
+The outgoing ranks vanish above two and $\dim I^k=\dim I^{-k}$.
+For instance at $k=-1$ the seven copies of $H$ lose three
+outgoing and two incoming copies. At zero the available
+$12\cdot\one+3V+S$ loses $4\cdot\one+V$ twice. The same subtraction
+in every degree in \eqref{eq:rec}, using both projective
+bundles, both chains and the mixed point, gives the middle
+column of Theorem~\ref{thm:main}. The calculations are in
+the Grothendieck group of pure Hodge structures in each
+weight. Polarizability makes the result an isomorphism type.
+In particular the two primitive scalar copies specify no
+preferred pair of generators.
+
+\subsection{Comparison with the hook expression}
+Here is a direct algebraic check of the character, independent
+of the rank calculation. Write $u_1,u_2$ for formal torus
+parameters and $A=u_1+u_1^{-1}+u_2+u_2^{-1}$. Replace $H$
+by $A$, $V$ by $1+(u_1+u_1^{-1})(u_2+u_2^{-1})$, and $S$
+by $(A^2+\psi_2 A)/2$, where $\psi_l$ raises each $u_i$
+to its $l$th power. Put
+\[
+ P(X)=\frac{\prod_{\nu=1}^2(1+u_\nu X)(1+u_\nu^{-1}X)}
+                 {X(1-Xt)(1-X/t)},\qquad P_{ij}=P(q^{i+j+1}t^{i-j}).
+\]
+With $Z_1=P_{00}$ the two partitions of two and the three of
+three give
+\[
+ Z_2=Z_1(P_{10}+P_{01}),\qquad
+ Z_3=Z_1(P_{20}P_{10}+P_{02}P_{01})+Z_1^2 P_{11}.
+\]
+The polynomial of Theorem~\ref{thm:main} is
+\begin{equation}\label{eq:hook}
+ \frac{Z_3-Z_1Z_2+Z_1^3/3-\psi_3(Z_1)/3}{Z_1},
+\end{equation}
+where $\psi_3$ cubes $q,t$ as well. To verify, use
+$P(X)=(X^{-1}+A+(V+1)X+AX^2+X^3)/
+(1-(t+t^{-1})X+X^2)$, interpreting $V$ as its character.
+Here are details for a polynomial check. For
+$X=x/y=q^{1+i+j}t^{i-j}$ put the positive $t$ powers in
+$x$ and the negative ones in the denominator $y$. Write
+$U_\nu=u_\nu+u_\nu^{-1}$. The numerator of $P_{ij}$ is
+$t\prod_\nu(x^2+U_\nu xy+y^2)$ and its denominator is
+$xy(y-xt)(yt-x)$. For $\psi_3$ cube $x,y,t$ and replace
+$U_\nu$ by $U_\nu^3-3U_\nu$. Multiply the proposed identity
+by $3q^5t^3Z_1$ and clear these denominators, using the
+$00$ denominator cubed and each of the other six once.
+Expansion in $q,t,U_1,U_2$ gives 5397 identical nonzero
+coefficients on the two sides. Equivalently the coefficients
+before clearing at $e=-3,-2,-1$ are
+\[
+ \chi_5,\qquad \chi_2+A\chi_3,\qquad
+ \chi_3+\chi_1+A(\chi_2+1)+V\chi_1 .
+\]
+The constant coefficient is
+$\chi_4+\chi_2+2+A(\chi_3+\chi_1)+V\chi_2+S$.
+Inversion of $t$ gives the other coefficients.
+
+Taking \cite[Theorem~1.1]{W3} as an additional input at
+$m=3,g=2,a=0$ identifies the character with $t^2(u_1u_2)^{-2}$ times that of the
+square-integrable Dirac kernel on the centred Hilbert scheme
+of three points of the plane, with its positive-level metric
+and two exterior factors. Only this last interpretation uses
+the analytic theorem. Equality of the Laurent polynomials
+does not specify a map on representatives, even on the
+two-dimensional space of primitive scalars.

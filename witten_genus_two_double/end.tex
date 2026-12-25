@@ -1,0 +1,161 @@
+\section{A Witten differential on the critical chart}\label{sec:end}
+
+We want norms for the \emph{same} class at different parameters.
+For this purpose an equality of dimensions between a kernel and
+a relative cohomology group is insufficient. We will represent
+the maps \eqref{eq:ab} by changing a condition at infinity.
+
+\subsection{One ambient manifold}
+Take a sufficiently high quotient
+\[
+ 0\to K_C D_0^{-1}\to L_+\oplus L_-\to D_0\to0
+\]
+with functional $\ell\in H^0(C,D_0^2)^\vee$ by Serre duality.
+On the smooth stable trace-free $D_0$-Higgs space $Y$ of determinant
+$\Lambda$, set
+\[
+ n=\dim_{\C}Y=3\deg D_0,\quad H_Y=\tfrac12\operatorname{tr}(\psi^2),
+ \quad f=\ell H_Y,\quad h=2\operatorname{Re} f,\quad r=\|H_Y\|.
+\]
+Here $\psi$ is the projected field and the norm is Hermitian.
+We use the global critical chart of Kinjo--Masuda
+\cite[Theorem~5.6, Proposition~5.7]{KM} and Kinjo--Koseki
+\cite[Lemma~3.4, Propositions~3.6 and~3.10]{KK}, with the reduction
+of \cite[\S2.2]{W}. In particular $X=\operatorname{Crit}(f)$.
+The high degree ensures stability under projection and vanishing
+of the dual obstruction space by slope. Riemann--Roch gives $n$.
+The determinant separates on the multiplication-by-two cover of
+the Jacobian. The scalar quadratic form $z\mapsto\ell(z^2)$ is
+nondegenerate by acyclicity of $L_+\oplus L_-$. We keep its fixed
+vanishing line as a common factor, trivialized once at our chosen
+presentation, and suppress it from the notation. It has trivial
+$\Gamma$-action. We make no assertion about transport between
+presentations.
+
+The twisted Hitchin map $H_Y$ is proper. Indeed the monic spectral
+family over its base is finite over the curve times the base.
+Use projective relative moduli of pure sheaves on the family
+\cite[Theorem~1.21]{Sim}, imposing characteristic polynomial and
+determinant as closed conditions. Semistability is stability by
+coprimality. Positive dilation $\delta_c$ of the field by $\sqrt c$
+multiplies $r$ and $f$ by $c$. On $X$ the zero fibre of $r$ is
+$\pi^{-1}(0)$, since at most one field is nonzero and each of the
+two quotient sections is nonzero. On $r>0$ we have the product
+with the compact smooth section $S_1=\{r=1\}$, and $h=ru$ there
+with $u=h|_{S_1}$ in product coordinates. In particular the two
+parts $J_\pm$ of $X\cap S_1$ over the punctured lines are disjoint
+compact sets.
+
+\subsection{Three boundary faces}
+Let $T_0=\{|h|\le1\}$ with faces $T_\pm$ at $h=\pm1$.
+The exteriors are products by the coordinates
+$(s,\delta_{1/s}y)$, $s=|h|$. At large $r$ inside $T_0$ use
+\[
+                  t=\log r-\kappa(h)
+\]
+where $\kappa$ is smooth, zero near zero and $\log|h|$ near
+the faces. This is a proper submersion sufficiently far out,
+also on each face. Indeed a critical point requires
+$h\kappa'(h)=1$ and $du=0$ at a small nonzero value of $u$.
+There are no such values by semialgebraicity and Sard's theorem.
+In a face collar $t$ depends only on the projection to the face.
+Choose a lift of $\partial_t$ there fixing $s$ and independent of
+$s$. Near $h=0$, where $\kappa=0$, prescribe instead
+$r\partial_r$ in the dilation product, so the flow preserves each
+critical ray. Extend by partition of unity and average over $\Gamma$.
+This identifies the end with a half-cylinder with compact section
+$F$ and boundary $F_\pm$.
+
+Take $dt^2+g_F$ on this end, product also in the $s$ collars.
+Extend smoothly across the compact part with the same collar
+condition and use $ds^2+g_{T_\pm}$ outside. All choices are
+$\Gamma$-invariant. The metric is complete since a path of finite
+length keeps both $t$ and $s$ bounded, continuing $t$ constantly
+in $s$ outside. Compactify the cylinder by $1/t=0$, obtaining a
+compact manifold with corners $M$ with faces $F,D,D'$ at infinity,
+$h=-1,h=1$, respectively.
+
+\begin{lemma}\label{lem:pairs}
+There is a smooth invariant function $v$ on $F$, product in the face
+collars, with zero regular also on $\partial F$, such that for
+$A=\{v\le0\}$ and $m=n+k$ the diagram
+\begin{equation}\label{eq:pairs}
+ H^m(M,D\cup F)\longrightarrow H^m(M,D\cup A)
+                         \longrightarrow H^m(M,D)
+\end{equation}
+on invariants identifies with \eqref{eq:ab}. This identification
+respects multiplication by invariant classes on $Y$.
+\end{lemma}
+
+\begin{proof}
+First consider the last group. Clamping $|h|$ to one by dilation
+and retracting the negative part onto $T_-$ identify it with
+$H^m(Y,\{h<0\})$. Use the half-space definition of vanishing
+cycles, choosing the ray so that
+\[
+ \mathcal V=R\underline\Gamma_{\{h\ge0\}}\C_Y,\qquad
+                   \Phi=(\mathcal V|_{f^{-1}(0)})[n].
+\]
+This restriction is supported on $X$ by the local half-ball
+calculation at a submersion. Restriction on global sections is an
+isomorphism after the shift. Indeed the neighborhoods $r<\epsilon$
+are cofinal about the compact zero fibre by properness.
+On the pair their inclusions induce equivalences by positive
+radial compression, fixing a smaller neighborhood. On vanishing
+cycles the same holds by the radial product outside that fibre.
+Passing to the limit computes restriction to the same compact
+set, which lies in $f^{-1}(0)$. This proves the assertion for
+ordinary cohomology.
+
+We need the actual restriction to the end. Interpolate $t$ with
+$\log r$ by replacing $\kappa$ by $\theta\kappa$, $0\le\theta\le1$.
+The submersion argument is uniform, so lifting $\partial_\theta$
+on the compact family of high sections gives an isotopy of pairs,
+chosen stationary near $h=0$ where the sections already coincide.
+On the straight section $r=R$ we have the strip $|u|\le1/R$ in
+$S_1$ with negative face $u=-1/R$.
+
+Choose a smooth invariant separator on $S_1$, negative near $J_-$,
+positive near $J_+$. Choose its cutting value close to zero,
+regular also on the smooth locus $\{u=0\}\setminus X$, by Sard.
+At $u=0$ all critical points of $u$ belong to $X$ by radial
+homogeneity and holomorphicity. Thus the boundary of the resulting
+negative domain $P$ meets $u=0$ transversely. On this boundary
+there are no critical values of $u$ sufficiently close to zero,
+by compactness. For $P$ or for $S_1$ itself, denoted by $Q$, we get
+for small $\epsilon>0$
+\begin{equation}\label{eq:strip}
+ H^m(Q\cap\{|u|\le\epsilon\},Q\cap\{u=-\epsilon\})
+       \simeq \HH^k(Q\cap X,\Phi).
+\end{equation}
+To see this replace the negative edge by the open negative part
+of the strip, using regular levels. Take the cone of restriction
+from the strip to this negative part, shifted by $-1$. As the
+strip shrinks both ordinary terms have isomorphic restriction maps
+by the level products on either side of zero. The first limit is
+cohomology of the compact zero set by continuity. The second is
+cohomology there of the derived direct image from $u<0$, by the
+same neighborhood formula. Their shifted cone is the restriction
+of $\mathcal V$ to the zero set, using the radial product.
+At $\partial P$ the half-neighborhood computes the same stalks
+by transversality. Off $X$ the cone vanishes. This proves
+\eqref{eq:strip}, with the original ambient shift, by restriction
+throughout. In particular the map from the bulk is the restriction
+of vanishing cycles. No contraction of the singular fibre was used.
+
+Carry the cut in the strip to $F$ by the isotopy. Near its boundary
+make the defining function constant in the collar coordinate,
+interpolating to its old value in a small collar. Its differential
+along the face remains nonzero on the moving cut by compactness.
+This gives the asserted $v$, up to an isotopy preserving the faces.
+The two end restrictions now compute restriction to $J_+\sqcup J_-$
+and to $J_-$ alone. Ordinary restriction from $X$ to $Z$ is an
+equivalence on these sections by the same compact-zero-fibre
+argument. On both spaces compact supports are computed by the
+shifted cone of restriction to the corresponding link, by the
+radial product. Taking these cones for the two nested cuts gives
+\eqref{eq:pairs}. All comparisons use restrictions of pairs or
+their isotopies and therefore respect the ordinary cup action.
+Proper base change for $\pi$ and exactness of invariants give
+the claimed diagram.
+\end{proof}

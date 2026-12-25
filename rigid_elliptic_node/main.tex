@@ -1,0 +1,48 @@
+\pdfoutput=1
+\documentclass[11pt]{amsart}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[margin=1.2in]{geometry}
+\usepackage{microtype,xcolor}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\hypersetup{pdfauthor={Bernd Johannes Wuebben},pdftitle={Stable pairs on two elliptic curves meeting in a Calabi--Yau threefold},bookmarksopen=true}
+\setlength{\emergencystretch}{2em}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\begin{document}
+\title[Stable pairs on two elliptic curves]{Stable pairs on two elliptic curves\\ meeting in a Calabi--Yau threefold}
+\author{Bernd Johannes Wuebben}
+\date{December 25, 2026}
+\subjclass[2020]{14N35 (primary); 14B12, 14J32, 32G10 (secondary)}
+\keywords{Stable pairs, Behrend function, elliptic curves, ribbons, Douady space}
+\begin{abstract}
+We compute the first stable-pair count over the cycle $2E_1+E_2$
+for two elliptic curves meeting in one node in a noncompact
+Calabi--Yau threefold. We glue tubes in flat unitary bundles
+$L_i\oplus L_i^{-1}$ with $L_1^2$ and $L_2$ nontrivial. The
+second branch projects nontrivially to both normal summands of
+the first. We assume infinitesimal rigidity of the union and of
+the three maps obtained by replacing $E_1$ by a connected
+\'etale double cover. The minimum Euler characteristic is $-1$.
+The reduced parameter space of the minimizing pairs is an elliptic
+curve. The ambient moduli space has two embedded points, each
+with local ideal $(t\xi,\xi^2)$ in a smooth surface germ. Its
+Behrend-weighted Euler characteristic along the curve is four.
+The rigidity conditions locate the two points at simple zeros of
+an elliptic function. At either zero the discriminant of the two
+sheets obstructs every transverse deformation at second order.
+\end{abstract}
+\maketitle
+\input{introduction}
+\input{geometry}
+\input{family}
+\input{matching}
+\input{obstruction}
+\input{count}
+\input{references}
+\end{document}

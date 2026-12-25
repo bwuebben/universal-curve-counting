@@ -1,0 +1,210 @@
+\section{The coefficient and the total degrees}\label{sec:fixed}
+
+\subsection{A presentation on all stable triples}
+We specify the coefficient used throughout, including over
+unstable underlying bundles. Use the polar presentation of
+\cite[\S5]{W1}, with determinant fixed and traces removed.
+We recall the construction to make the orientation and the
+two orders of integration explicit.
+
+The underlying bundles are bounded. A gap larger than one in
+their Harder--Narasimhan slopes makes the upper part invariant
+under both fields. Choose a smooth frame atlas of this bounded
+open of the bundle stack by using bases of sections after a large
+twist, and divide out scalar changes of frame. We impose fixed
+determinant as a point in the Picard variety. The frame group
+acting effectively is projective linear, of dimension $d$ say,
+and the atlas has dimension $8+d$. The adjoint bundle is
+unaffected by this rigidification. Take a reduced divisor $D_0$
+large enough to kill first cohomology after twisting by $D_0$.
+The two terms of the resulting resolution of
+$R\Gamma(\ad E\otimes L_-)$ are
+\[
+ U=H^0(\ad E\otimes L_-(D_0)),\qquad
+ W=H^0((\ad E\otimes L_-(D_0))|_{D_0}).
+\]
+They have common rank $r$. On the smooth total space of
+$U\oplus W^\vee$ take the function
+\begin{equation}\label{eq:polar}
+                f(v,y)=\langle y,\partial v\rangle
+\end{equation}
+where $\partial$ takes polar parts. Fibre derivatives make $v$
+regular and identify $y$ by duality with the other field. Variation
+of the bundle by a cocycle $\gamma$ then gives
+$\langle \gamma,[\phi_-,\phi_+]\rangle$, since the obstruction to
+moving the first field is its commutator with $\gamma$. This
+argument, using the resolution and relative duality, also gives
+the equations over test rings. The stable open in the critical
+locus is the frame torsor over $X$.
+
+Use perverse vanishing cycles $\phi_f[-1]\Q[8+d+2r]$ on that
+open and descend, removing the smooth shift $d$. This defines
+$\Phi$. For weights use the normalization by the half dimension
+after descent, a twist by $4+r$. On a smooth eight-dimensional
+piece the constant coefficient then reads $\Q[8](4)$.
+We suppress Tate twists in tables.
+Here are details concerning the use of charts.
+\begin{itemize}
+\item On changing frames the function is unchanged. The usual
+smooth pullback isomorphisms for vanishing cycles satisfy the
+cocycle identity \cite[\S2]{BBDJS}. Equivalently, on the open
+where the frame action has trivial stabilizer take the smooth
+quotient algebraic space locally along the stable critical
+locus. Such neighborhoods can also be obtained by taking
+transverse smooth slices to the frame orbits, with the action
+map from group times slice \'etale near the orbit. Its restriction
+to the critical loci is the smooth frame presentation above.
+The relative canonical factor of the torsor is the determinant
+of the adjoint representation of the frame group, hence trivial.
+Thus the critical structure and the square root given by the
+ambient canonical line descend, with the group action. This
+description uses no stability assumption on $E$ alone.
+\item Enlarging $D_0$ adds a common quotient in both terms of
+the resolution with identity differential. Local splittings
+separate its standard hyperbolic form. Its vanishing line is
+trivialized by the first summand, with complex Thom orientation.
+Splittings differ by triangular changes joined to the identity.
+This also follows from the stabilization isomorphism
+\cite[Theorem~5.4]{BBDJS}. Tensor product by $\Gamma$ acts
+through the same adjoint bundles. The action
+$(\phi_-,\phi_+)\mapsto(z\phi_-,z^{-1}\phi_+)$ lifts to
+\eqref{eq:polar} with the indicated weights.
+\item Over the open of stable $L_-$-pairs, integrate in $y$.
+All critical points over such a pair are stable. Cohomological
+dimensional reduction gives the constant complex shifted by eight
+on $X_{L_-}$. In the frame atlas this is the bundle-section
+calculation of \cite[(3.3), Theorem~3.1]{Ki}, with base dimension
+$8+d+r$ and $r$ equations. The comparison is natural for smooth
+base change, so descends on the torsor of pairs. For the other
+order use $W^\vee\to U^\vee$, the resolution of
+$R\Gamma(\ad E\otimes L_+)$ by Serre duality. Thus both orders
+use the \emph{same function}. In particular on either puncture
+$\Phi$ is the shifted constant since the omitted field vanishes.
+\end{itemize}
+This fixes the convention without identifying it with any
+independently prescribed orientation of a moduli problem.
+
+\subsection{Fixed loci and shifts}
+The determinant of the ambient canonical line also fixes the
+orientation in hyperbolic localization. The action is linearizable
+locally by the equivariant projective embedding over the affine
+base. The variety admits a filtration of the attracting locus by
+the limit weights of this embedding. Indeed a cutoff in the
+weights imposes vanishing of all lower projective coordinates
+when taking the limit at zero. At a given weight the inverse
+images of the different connected components of the fixed
+locus are open and closed in that stratum. Existence of the
+limit is exactly the condition $\pi(x)\in B_-$ by properness.
+Thus we may apply Descombes' localization theorem
+\cite[Theorem~4.2]{De} to each such stratum and use open-closed
+sequences.
+
+Here is the full list. Write $N=SU_C(3,\Lambda)$. The last two
+columns give the shifts $b$ for contributions $H^{k+b}$ to
+$E^k$, with a dash when the row has no second copy.
+\begin{equation}\label{eq:fixed}
+\begin{array}{c|c|cc}
+ &\text{dimension}&L_-&L_+\\ \hline
+ N &8&8&-\\
+ F_L &3&4&2\\
+ D_L &1&2&0\\
+ \text{common kernel}&0&0&-
+\end{array}
+\end{equation}
+Indeed a fixed bundle is graded, with arrows between adjacent
+weights. The lift of the torus is unique up to a common weight
+by stability. A missing edge disconnects the grading and violates
+stability. On an edge between a line and a plane the opposite
+arrows cannot both occur, by the commutator on the plane.
+On three lines use the end equations first. These arguments
+also kill first-order variations of the reverse arrows, since
+a nonzero map on each edge stays of maximal rank over the
+function field. Single-field diagrams are precisely the split
+graded versions of \eqref{eq:square} and \eqref{eq:chain}.
+Two arrows entering one line would give a common image with
+split quotient, impossible since the two coefficients of the
+modification must be nonzero. Two arrows leaving the middle
+line give $D^3=\Lambda K_C$ and the two isomorphisms onto the
+twisted outer lines. These 81 points form one free $\Gamma$-orbit.
+
+In particular the fixed schemes are smooth. The descriptions
+by surjections and simple zeros identify their functors also for
+graded infinitesimal deformations. On a single-field diagram the
+weight-zero function is the dual pairing with the graded equations
+of that field. These equations are transverse. A cokernel would
+give a reverse arrow commuting with the diagram, just excluded.
+Hence the transverse Hessian is a sum of paired equations and
+dual variables. Its line is constant by the complex orientation
+of the equation bundle. On $N$ this follows directly from the
+absence of weight-zero field variables. This computes the induced
+orientations of \cite[Lemma~4.1]{De}, since removing the moving
+canonical factors from the oriented ambient chart leaves its
+fixed canonical line. It also proves triviality under tensor
+product. On the free orbit no choice of a generator affects
+the one-dimensional invariant space.
+
+For the shifts, subtract the positive moving dimension from
+the negative one and add the fixed dimension. Paired quadratic
+directions cancel. For \eqref{eq:polar} the difference is that
+of the virtual character
+\begin{equation}\label{eq:tangent}
+       -R\Gamma(\ad E)+zR\Gamma(\ad E\otimes L_-),
+\end{equation}
+since replacing $W^\vee$ by $-W$ with the field weight preserves
+the difference. The frame tangent is subtracted with its action
+at the graded point. On $F_-$ use weights $0,1$ on $A,F$,
+and on $D_-$ use $0,1,2$ in flag order. The negative and
+positive ranks are $(3,2)$ and $(4,3)$ respectively. For example
+on the chain the strictly negative bundle terms have ranks
+$1,2,2$ and the distance-two field term has rank $-1$.
+Reversing the order of integration reverses the difference
+for the plus diagrams. At the mixed point use degrees $0,1,0$
+in increasing weight order. The two adjacent contributions of
+opposite degrees cancel and the difference is zero.
+This proves \eqref{eq:fixed}. With the indicated Hodge
+normalization each contribution to $E^k$ is pure of weight $k$.
+Indeed the fixed dimension plus the moving difference is even
+in every row, and the localization twist is half the resulting
+shift. The odd dimensional fixed pieces are thus accompanied by
+odd moving differences. Connecting maps vanish by weights.
+This proves purity of $E^k$, without purity of the entire
+complex on the support base.
+
+\subsection{How many classes are available?}
+Write $A_i(s)=\sum_{a=0}^4s^{ia}\Lambda^a H$, where $H=H^1(C)$.
+The invariant cohomology of $N$ through ordinary degree eight
+has series
+\begin{equation}\label{eq:rec}
+ \frac{A_3 A_5}{(1-s^2)(1-s^4)^2(1-s^6)}
+ -\frac{(s^6+s^8)A_1 A_3}{(1-s^2)^2(1-s^4)(1-s^6)}
+                 \pmod {s^9}.
+\end{equation}
+For precision, the free rank-$r$ bundle stack contributes
+$\prod_{i=1}^r A_{2i-1}/((1-s^{2i})(1-s^{2i-2}))$ with the
+factor $1-s^0$ omitted. This follows from the universal generators
+and equivariant perfection of Atiyah--Bott \cite[\S\S9--10]{AB}.
+Subtract the products for decreasing slope types with twice
+the codimension
+$\sum_{i<j}2(r_i r_j+r_j d_i-r_i d_j)$ as degree shift.
+Only a plane or a line of degree one enters, in codimension
+three or four. For the plane, its own unstable correction begins
+four degrees later. For the line term only degree zero of the
+remaining factor is needed. Divide out the scalar and Jacobian
+factor $A_1/(1-s^2)$ using the determinant cover. This gives
+\eqref{eq:rec} and also shows that the normalized universal
+classes generate the invariant ring.
+
+For $F_L$ take $(1+s^2)A_1$ and for $D_L$ take
+$1+sH+s^2$ by the cube-root action. These computations may be
+made in Hodge structures, with twists fixed by the total degree.
+Equivalently one keeps the symplectic character in the bundle
+recursion. The Thom maps have the complex orientation, and all
+maps in the recursion commute with transport of the marked
+curve and the universal classes. In particular at degrees
+$-8$ through zero \eqref{eq:fixed} gives
+\begin{equation}\label{eq:available}
+       1,\ 0,\ 1,\ 4,\ 4,\ 12,\ 18,\ 28,\ 37.
+\end{equation}
+The dimensions in positive degrees are obtained by reversal.
+For example the middle term is $12\cdot\one+3V+S$, with
+$V=\Lambda^2_0H$ and $S=\operatorname{Sym}^2 H$.

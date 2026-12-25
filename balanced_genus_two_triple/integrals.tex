@@ -1,0 +1,202 @@
+\section{Intersection numbers on the quotient}\label{sec:integrals}
+
+We compute on either puncture with $L$ its normal line.
+We first give the integration rule, then the two matrices
+that determine the ranks.
+
+\subsection{A projective compactification}
+The one-field space $X_L$ is a local complete intersection.
+The meromorphic presentation has expected dimension eight
+and no stratum of larger dimension, by \S\ref{sec:spectra}.
+Form the proper stack
+\[
+ \mathcal X=\big[\{(x,s)\in X_L\times\mathbb A^1:
+                         (\pi(x),s)\ne0\}/\mathbb G_m\big]
+\]
+with simultaneous scaling of field and $s$. The linearized
+embedding descends to a projective embedding over
+$\PP(2,3,3,1)$ in a smooth projective bundle. The residual
+torus scales the field alone. Its fixed pieces are $Y$ at
+infinity and $N,F_L,D_L$ in $s=1$. The fixed obstructions
+vanish by the fixed equation calculation in \S\ref{sec:fixed}.
+In particular, at a two-step point a commuting opposite arrow
+has weight $-2$ or $-1$, never zero. Thus their virtual classes
+are the fundamental classes.
+
+Use virtual localization \cite{GP}, taking cycle classes before
+capping with odd insertions. Extend $h$ by the character line
+with extra residual weight one. It has weight zero at infinity
+and restricts to the residual parameter $z$ on the finite
+chart. Every insertion of degree fourteen integrates to zero
+on the eightfold. At infinity the normal weight is $-1$, so
+the contribution is $-z^{-1}$ times the required integral.
+Only the leading reciprocal term can contribute by dimension.
+The finite terms also have total power $z^{-1}$. Consequently
+\begin{equation}\label{eq:cut}
+ \int_Y P=\sum_{Z=N,F_L,D_L}
+    \left.\int_Z P\,e(\mathrm{moving\ tangent})^{-1}
+       \right|_{z=1}.
+\end{equation}
+Here $P$ is evaluated equivariantly using \eqref{eq:classes}.
+
+\subsection{The three summands}
+We spell out the calculation with Chern characters. Write $w$
+for the point class on $C$, $x$ for the normalized Poincar\'e
+class on $C\times J$ and $D=-\int_C x^2/2$, so $\int_J D^2=2$.
+For a virtual bundle $A$ set
+\[
+ e_a(A)=a^{\operatorname{rk} A}
+  \exp\left(\sum_{j>0}(-1)^{j-1}(j-1)!\ch_j(A)a^{-j}\right).
+\]
+For each ordered pair of roots with target minus source $d$
+and weight difference $a$, the factor from \eqref{eq:tangent} is
+\[
+      e_a(R\Gamma(d))\,e_{a+1}(R\Gamma(d+L))^{-1},
+\]
+omitting each factor of subscript zero. The two characters
+inside are $\int_C e^d(1-w)$ and $\int_C e^d$ respectively.
+The trace gives no moving factor since $H^\bullet(L)=0$.
+For the insertions add each weight to its root before
+normalizing.
+
+On $F_L$ the roots and weights are $(x,k-2x,x+w)$ and
+$(0,1,1)$ where $k$ is the hyperplane class for lines of
+extensions in \eqref{eq:square}. Their bundle has character
+$-\int_C e^{-3x-w}(1-w)=2+9D$. Thus $k,k^2,k^3$ push to
+$1,-9D,81D^2/2$. In particular the ordinary class $T$ here
+is $6D+k/3$.
+
+On $D_L$ take roots $(0,w-\Delta,2w-\Delta)$ with weights
+$(0,1,2)$, dropping a common twist. Here $\Delta$ is the
+diagonal on $C\times C_q$. Integrate on the second copy and
+multiply by 81. In particular $\int\Delta^2=-2$.
+
+On $N$ the reciprocal factor is $e_1(R\Gamma(\ad E\otimes
+L))^{-1}$, starting with $1+6T$. We reduce the required
+integrals to a rank-two calculation as follows. Parametrize
+$A\to E$ nonzero up to scale on $N\times J$. Stability makes
+the image saturated with stable quotient of rank two and degree
+one. Conversely every nonsplit extension of such a quotient
+by $A$ is stable. This gives a smooth projective sevenfold,
+so the pole equations in the projective bundle have expected
+codimension. Their pushforward to $N\times J$ is
+$c_3(-R\Gamma(E A^{-1}))$. Formally set $c_1(E)=w$, permissible
+since this class in virtual rank two is invariant under base
+twists. The first character of the negative index is $T+3D$.
+Its second character has Jacobian degree at most one, and
+the third at most two, since $x^2$ consumes the curve degree
+and $c_1(E)$ has no base part. Only $\ch_1^3/6$ in $c_3$
+contributes on integrating over $J$. Thus the sevenfold pushes
+to
+\begin{equation}\label{eq:divisor}
+                             9T .
+\end{equation}
+Every top product on $N$ needed below has a factor $T$, either
+in the insertion or from the moving factor.
+
+Pass along multiplication by two on $J$ to write the quotient
+as $F_0 A^{-1/2}$ with $\det F_0=\Lambda$. Use the pullback
+of the original $x$ and divide by the cover degree. The
+rank-two moduli space is the intersection of two quadrics
+in $\PP^5$ \cite{New,DR}. Write $H_2$ for the hyperplane,
+$\int H_2^3=4$. Its normalized universal second character is
+\[
+ b=-H_2^2/4+\sum_{i=1}^4 e_i\otimes Y_i-wH_2/2,\qquad
+ Y_1Y_2=Y_3Y_4=-H_2^3/4,
+\]
+with other pairings zero and $H_2Y_i=0$. Indeed the normalized
+rank-two character is $2+b+b^2/12$ and the adjoint character
+is $3+4b+4b^2/3$ in the required degrees. Compare
+$-R\Gamma(\ad F_0)$ with the tangent character
+$6e^{H_2}-1-2e^{2H_2}$. The first two degrees give the pure
+terms, the third gives $\int_C(\sum e_i\otimes Y_i)^2=H_2^3$.
+The pairing is symplectic invariant by transport of the
+universal classes over marked curves and the full symplectic
+action on first cohomology. The minus sign comes from moving
+an odd coefficient past a curve generator.
+
+For lines of extensions in $V'=-R\Gamma(F_0^\vee A^{3/2})$
+let $k$ denote the hyperplane class, with the same formal
+normalization $c_1(F_0)=w$ for $V'$ and $k$. We obtain
+\begin{equation}\label{eq:extension}
+\begin{aligned}
+ \ch(V')&=-\int_C e^{3x/2-w/2}(2+b+b^2/12)(1-w),\\
+ \bch(E)&= e^d+e^{-d/2}(2+b+b^2/12),\qquad
+               d=x+k-(w+k)/3 .
+\end{aligned}
+\end{equation}
+In the second line the extension has class
+$A(k)+F_0 A^{-1/2}$. Push $k^{2+i}$ by the degree-$i$ Segre
+class of $V'$, using $s(V')=c(V')^{-1}$. This completes
+\eqref{eq:cut}.
+
+\subsection{The rank tests}
+For clarity we give the arithmetic in matrix form. In each
+entry integrate the row times the column, with the indicated
+extra factor. All odd pairings are written for $\int_C ab=1$,
+the first insertion on the row. The formulas above contract
+the curve generators only by this alternating form. First,
+for $h^2T^5,hB_2T^4,hQ(a\wedge b)T^3$ one obtains
+$60,-36,-9$ respectively. For example the first sum is
+$118/3-17/24+171/8$. Thus \eqref{eq:height} applies.
+
+Use rows $h^2T,hG,T(B_2+3hT/5),W+3hT^2/10$ and columns
+$T^3,TB_2,TG,W$. With an extra $T$ the result is
+\begin{equation}\label{eq:even}
+ \begin{pmatrix}
+ 60&0&0&0\\
+ 0&0&2&0\\
+ 20&12/5&0&16/5\\
+ 4&16/5&2/3&-2/5
+ \end{pmatrix},
+ \qquad\det=1344 .
+\end{equation}
+The primitive exterior square pairs separately by the wedge
+product, with factor
+\begin{equation}\label{eq:four}
+              \int_Y T\prod_{i=1}^4 p_2(e_i)
+                      =4/3+7/6+0=5/2 .
+\end{equation}
+Here is a check on the odd signs. Write $x=\sum e_i x_i$.
+After using \eqref{eq:divisor}, the integral of
+$T^2\prod p_2(e_i)$ on $N$ is the integral of
+\[
+       \tfrac19(3D/2+k/3+H_2/2)\prod_{i=1}^4(kx_i+Y_i).
+\]
+The change from mixed coefficients to slants has determinant
+one. In \eqref{eq:extension} the first Segre term is
+$-H_2/2-9D/2$. The pure $H_2$ parts of the next two are
+$-H_2^2/4,3H_2^3/8$. The mixed odd part of the second is
+$\tfrac32\sum_{i=1,3}(x_iY_{i+1}-x_{i+1}Y_i)$. Terms with no
+$Y_i$ cancel, as do those with two, the latter by
+$3D/2-3D/2=0$ after pushforward. Each single $Y_i$ gives
+$1/8$ times $H_2^3$ and the Jacobian volume before division
+by nine. Thus the value is $2/9$ and the moving factor
+multiplies it by six. On $F_L$ take the linear coefficient
+of $(-1-2k)^4(k-1)(-1/2)/3$ after the four insertions have
+used the Jacobian volume. The chain contributes zero.
+
+Finally pair $hTp_2,Tp_3,Gp_2$ against $T^2p_2,Tp_3,Gp_2$.
+There is no extra factor. We get
+\begin{equation}\label{eq:odd}
+       \begin{pmatrix}
+        -9&0&0\\
+        1/2&1/3&1/2\\
+        1/3&1/2&1/6
+       \end{pmatrix},\qquad \det=7/4 .
+\end{equation}
+Each row in these tests is killed by $h$ by \eqref{eq:height}.
+Thus the columns are independent modulo $h$, including their
+$T$ multiples in the even tests. In contrast the pairing of
+all four odd polynomials against themselves on $Y$, including
+$B_2p_2$ last, is
+\[
+ \begin{pmatrix}
+  2&1/2&1/3&7\\
+  1/2&1/3&1/2&0\\
+  1/3&1/2&1/6&0\\
+  7&0&0&0
+ \end{pmatrix}.
+\]
+Its nonzero determinant $343/36$ cannot detect the loss of
+the last column in \eqref{eq:discard}.

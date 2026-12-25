@@ -1,0 +1,157 @@
+\section{The obstruction at three points}\label{sec:three}
+
+For three points one would like to decide whether a class supported
+on the punctual surface can vanish in ordinary cohomology. We do
+this without choosing generators of the supported group. The key is
+that the same ordinary group occurs on opposite sides of two
+dimension inequalities.
+
+\subsection{The two inputs from the curve}
+Fix $g\ge2$ and $a=g-1$. Choose a smooth projective complex curve
+$D$ of genus $g$. Write $M$ for the moduli space of stable trace-free
+rank-three Higgs bundles on $D$ with fixed determinant of degree
+$-1$. Put $\Gamma=\operatorname{Pic}^0(D)[3]$, acting by tensor
+product. We use the finite-dimensional space
+\[
+ B=\bigoplus_{d,k}\operatorname{Gr}^P_k
+             \big(IH^d(M,\mathbb C)^\Gamma\big),
+\]
+where $P$ is the perverse Leray filtration for the Hitchin map.
+Only the total dimension of $B$ will enter. We recall separately
+the geometric and the arithmetic statements of \cite{W2} that
+we use.
+
+First, there is a surjection
+\begin{equation}\label{eq:onto}
+ H^2(X_3,E_3)\longrightarrow B .
+\end{equation}
+For clarity, the quotient in \cite[Corollary 6.2]{W2} is initially
+formed with full flags. To obtain \eqref{eq:onto}, insert one
+auxiliary flag and take the sign multiplicity for the permutation
+of its three roots. On the curve the sign selects zero residue by
+the Springer correspondence. A Higgs field with at most a simple
+pole and zero residue is regular. On the plane the Procesi algebra
+is the algebra of the finite isospectral cover ordering the three
+points. The cyclic generator in its dual used in the quotient
+construction changes sign under permutations, so
+the same projection selects the trivial multiplicity in the Procesi
+algebra. The unit identifies this multiplicity with the
+structure sheaf on $X_3$. The flag shifts
+disappear on returning to the unmarked grading, as in
+\cite[\S6.5]{W2}. Taking the indicated multiplicities is exact.
+Thus the source after descent is precisely
+\[
+ \bigoplus_{0\le p_1,\ldots,p_g\le4}
+ H^2\!\left(X_3,L_3^{1-g}\otimes
+                   \bigotimes_{\nu=1}^g\Omega^{p_\nu}_{X_3}\right).
+\]
+Both the determinant on the curve and the mean on the plane are
+fixed. Interchanging the plane coordinates and omitting the
+character shifts have no effect on this dimension.
+
+Second, the arithmetic specialization of \cite[Theorem 1.3]{W2}
+gives
+\begin{equation}\label{eq:count}
+ \dim B=\Omega_3^{(g-1)}(1,1;\mathbf1).
+\end{equation}
+We spell out the normalization because the one-box contribution
+has a pole at the point of evaluation. In the convention of
+Carlsson and Rodriguez-Villegas \cite[(1.0.1)--(1.0.2)]{CRV} set
+\[
+ \mathcal H_\lambda(z,w)=
+ \prod_{\square\in\lambda}
+ \frac{\prod_\nu
+ (z^{2i+1}-u_\nu w^{2j+1})(z^{2i+1}-u_\nu^{-1}w^{2j+1})}
+ {(z^{2i+2}-w^{2j})(z^{2i}-w^{2j+2})}.
+\]
+Let $\mathbb H_m(z,w)$ be $(z^2-1)(1-w^2)$ times the coefficient
+of $Q^m$ in the plethystic logarithm of
+$\sum_\lambda\mathcal H_\lambda(z,w)Q^{|\lambda|}$, including the
+empty partition, with ordinary powers of $z,w,\mathbf u,Q$.
+The reduced coefficient with no marked points in rank three is
+\[
+ R_{\varnothing}(z,w;\mathbf u)=
+ \frac{\mathbb H_3(-z,w)}
+ {\prod_\nu(z+u_\nu w)(z+u_\nu^{-1}w)} .
+\]
+The arithmetic theorem identifies $R_{\varnothing}(z,1;\mathbf u)$
+with the ordinary cohomological character, with degree $d$ carrying
+the power $z^{16(g-1)-d}$. Its value at $z=1,\mathbf u=\mathbf1$
+is $\dim B$.
+
+To compare with \eqref{eq:log} set $q=w/z$, $t=(zw)^{-1}$.
+Then $X_\square=w^{2j+1}/z^{2i+1}$. In \eqref{eq:Z} the determinant
+factor of the box becomes $(z^{2i+1}w^{2j+1})^{g-1}$, so the
+summand becomes $\mathcal H_\lambda(-z,w)$. The signed Adams
+operations agree because $-q,-t$ are monomials in $-z,w$.
+Multiplying $C$ by $(z^2-1)(1-w^2)$ now gives
+$t^{g-1}\prod_\nu(z+u_\nu w)(z+u_\nu^{-1}w)$. Hence
+\begin{equation}\label{eq:convert}
+ R_{\varnothing}(z,w;\mathbf u)
+       =t^{g-1}\Omega_3^{(g-1)}(q,t;\mathbf u),
+\end{equation}
+as in \cite[Corollary 2.1]{W1}. By Proposition~\ref{prop:two} and
+Theorem~\ref{thm:log} the right side is already Laurent polynomial.
+Evaluation of \eqref{eq:convert} after cancellation proves
+\eqref{eq:count}.
+
+\subsection{The dimension comparison}
+\begin{proof}[Proof of Theorem~\ref{thm:range}]
+For $a=g-1$ the comparisons in lengths one and two are isomorphisms.
+Apply \eqref{eq:positive} at three points and set all characters
+equal to one. Equations \eqref{eq:onto} and \eqref{eq:count} give
+\begin{equation}\label{eq:squeeze}
+ \dim B\ \le\ \dim H^2(X_3,E_3)
+       \ =\ \dim B-\dim K_3 .
+\end{equation}
+Consequently $K_3=0$ and the surjection \eqref{eq:onto} is an
+isomorphism. Only the algebraic quotient and the arithmetic
+specialization of \cite{W2} have been used. In particular the
+$2g-1$ independent supported classes of Proposition~\ref{prop:sharp}
+at this twist remain independent in ordinary cohomology.
+
+Now keep $a\ge g-1$ fixed and take $G=a+1$ copies of the exterior
+algebra. We have just proved injectivity for this number of copies,
+since $a=G-1$. Take exterior degree zero in the last $G-g$ copies.
+This is a direct summand of the coefficient bundle preserved by
+the map forgetting supports. It proves injectivity for $g$ copies
+on the same $X_3$. Theorem~\ref{thm:extension} now applies at
+length three and Theorem~\ref{thm:log} at length four.
+
+Finally, if $2a>3(g-1)$, then $m(a-g+1)>2(g-1)$ for every $m\ge4$.
+Proposition~\ref{prop:bound} and induction give the comparisons at
+all lengths. Equation \eqref{eq:positive} reduces to the character
+of ordinary top cohomology in every length $m\ge2$.
+\end{proof}
+
+\begin{remark}
+For $g=0$ and $a\ge-1$, or $g=1$ and $a>0$, the strict bound
+\eqref{eq:bound} holds already for $m\ge2$. For $g=1,a=0$ apply
+Fu's decomposition \cite[Proposition 5.6]{Fu} on the projective
+plane and restrict to the affine plane. In degree $i$ each summand
+is the finite image of reflexive differential forms on a product
+of symmetric powers, indexed by a partition of length $m-i$.
+It equals the direct image of its restriction to $O_i$ since the
+omitted diagonals have codimension two on that product. Thus the
+canonical maps \eqref{eq:map} are again isomorphisms.
+\end{remark}
+
+\begin{remark}
+Transposing the diagram in \eqref{eq:Z} gives
+$\Omega_m^{(a)}(q,t^{-1};\mathbf u)
+=\Omega_m^{(-a)}(q,t;\mathbf u)$.
+This transfers positivity to the opposite twist. Extension for
+that twist is a separate question, already decided in length two
+by Proposition~\ref{prop:two}.
+\end{remark}
+
+\subsection{The first unresolved equality in the bound}
+Take $g=3,a=3$. At $m=4$ the estimate in
+Proposition~\ref{prop:bound} leaves just \eqref{eq:boundary} as
+a possible generator. Does this fraction extend to a supported
+class on $X_4$ and, if it does, does its image in $H^3(X_4,E_4)$
+survive? The sheaf description holds at every length unless
+the fraction extends and maps to zero. Indeed, for every $m>4$
+the bound is strict. In the exceptional case the first missing
+extension would occur in $\mathcal R_4^2$, and the normalized hook
+coefficient would acquire one additional weight.

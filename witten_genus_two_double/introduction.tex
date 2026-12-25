@@ -1,0 +1,166 @@
+\section{Introduction}
+
+Put six one-dimensional spaces in the following degrees, and let
+each arrow raise degree by two.
+\[
+\begin{array}{rrrrrrr}
+ -3&\longrightarrow&-1&\longrightarrow&1&&\\
+ &&-1&\longrightarrow&1&\longrightarrow&3
+\end{array}
+\]
+Suppose this is the action of a divisor on the associated graded
+of a filtered space. Start in degree $-3$. After two
+multiplications we have reached the end of the first line.
+What happens if we multiply once more?
+
+The diagram leaves room for a third step. A lift of the first
+line can end on the second, and changing the lifts need not
+remove this last step. We compute it for vanishing cycles on a
+local curve. In natural generators the answer is $1/2$.
+We then give the classes norms depending on a parameter
+$\lambda>0$. The norm of the third power tends to zero, although
+its coefficient stays equal to $1/2$. The two lines can be
+recognized by the different growth of the norms of their classes.
+
+\subsection{The geometric question}
+Let $C$ be a smooth projective complex curve of genus two,
+$\Lambda$ a line bundle of degree one and $(L_+,L_-)$ an ordered
+pair of line bundles of degree one such that
+\begin{equation}\label{eq:general}
+ L_+L_-=K_C,\quad H^0(C,L_\pm)=0,\quad L_+\not\simeq L_-,
+ \quad L_\pm^2\not\simeq\mathcal O_C(2p)\quad(p\in C).
+\end{equation}
+These are open conditions on the choice of one normal line with
+the other determined by it. On the total space of $L_+\oplus L_-$
+consider stable sheaves of class twice the zero section with
+pushforward of determinant $\Lambda$. Equivalently the moduli
+space $X$ parametrizes rank-two bundles $E_C$ of this determinant
+with commuting fields $\phi_\pm:E_C\to E_C L_\pm$. Stability
+requires every common invariant line subbundle to have degree
+at most zero. The fields are trace-free. At least one vanishes,
+and the projective support map is
+\[
+ \pi:X\longrightarrow B=B_+\cup B_-,
+ \quad B_\pm=H^0(C,L_\pm^2),\qquad
+             \pi=(-\det\phi_+,-\det\phi_-),
+\]
+where the two lines meet at the origin in their direct sum.
+Use the vanishing cycles $\Phi$ of the smooth critical chart
+in \S\ref{sec:end}, with perverse shift, over $\C$. Set
+\[
+ \Gamma=\operatorname{Pic}^0(C)[2],\quad
+ \cK=(R\pi_*\Phi)^\Gamma,\quad Z=\pi^{-1}B_-,\quad
+ E^k=\HH_c^k(B_-,i_-^*\cK)
+\]
+where $i_-$ is the inclusion and $\Gamma$ acts by tensor product.
+The locus $Z$ is selected by requiring a limit as the two fields
+scale by $(z^{-1},z)$ for $z\to0$.
+
+Truncate $\cK$ perversely on the union of lines before taking
+compact supports on $B_-$. Write $P_j E^k$ for the image from
+the truncation at $j$. The earlier calculation
+\cite[Theorem~1.1]{W} gives exactly the following dimensions
+of $\Gr_j^P E^k$.
+\begin{equation}\label{eq:table}
+\begin{array}{c|ccc}
+ &\multicolumn{3}{c}{k-j}\\
+ j&-1&0&1\\ \hline
+ -2&1&0&1\\
+ 0 &1&4&1\\
+ 2 &1&0&1
+\end{array}
+\end{equation}
+The two outer columns have the weights of two three-dimensional
+representations of $\mathfrak{sl}_2$. Can their raising operator
+be realized on $E$ itself by the determinant class?
+
+Let $\mathcal E$ denote a local universal bundle on the curve
+times the parameter space. The adjoint bundle of trace-free
+endomorphisms is global. Use
+\[
+              T=-\tfrac14\int_C\ch_2(\ad\mathcal E),
+               \qquad L=T\smile- .
+\]
+To describe the filtration without a splitting consider
+\begin{equation}\label{eq:ab}
+ \HH_c^*(B,\cK)\xrightarrow{a} E
+                       \xrightarrow{b}\HH^*(B,\cK).
+\end{equation}
+Here $a$ restricts to the closed line and $b$ restricts to the
+origin and inverts ordinary restriction from $B$. This restriction
+is invertible because the support complex is constant along
+positive radial rays on each punctured line. Their composite
+forgets compact supports. Put $K=\ker b$, $U=\im a$, $I=\im(ba)$.
+
+\begin{theorem}\label{thm:main}
+Under \eqref{eq:general}, $L$ has Jordan lengths $4,2,1,1,1,1$
+on $E$. Its cube from degree $-3$ to degree $3$ has period $1/2$
+under the stable bundle identifications of \S\ref{sec:cube}.
+The filtration $0\subset K\subset U\subset E$ has steps
+$P_{k-1}E^k,P_kE^k,E^k$ in degree $k$. On its associated graded
+the lengths are $3,3,1,1,1,1$. The four singleton classes form
+$U/K\simeq I\simeq H^3(SU_C(2,\Lambda))$ in degree zero.
+\end{theorem}
+
+In particular no splitting intertwines these operators. To
+compute the cube we remove two families with contributions in
+degrees $-1$ and $1$. On what remains, a restriction and a Gysin
+map cancel two pairs of terms. The divisor calculation then takes
+place on an intersection of two quadrics. The removed families
+could still affect the map between the middle degrees. We settle
+that question on the two smooth Prym fibres in \S\ref{sec:supports}.
+
+\subsection{An analytic way to find the filtration}
+Use the Witten differential $d_p=d+dp\wedge$ \cite{Wi} on the
+smooth complex $n$-fold $Y$ presenting $X$ as the critical locus
+of $f$. We construct a complete metric with a cylindrical end
+in the region $|h|\le1$, $h=2\operatorname{Re}f$. A perturbation
+$p_\lambda=h+\lambda b_\infty$ grows linearly in the cylindrical
+coordinate with negative slope near the minus branch and positive
+slope near the plus branch. The same Hilbert space is used for
+all $\lambda$. Invariants and the orientation convention are
+as above.
+
+\begin{theorem}\label{thm:analytic}
+For the metric and perturbation of \S\S\ref{sec:end}--\ref{sec:cohomology},
+the invariant square-integrable harmonic forms in degree $n+k$
+represent $E^k$ for $\lambda>0$ and $I^k$ for $\lambda=0$.
+Their projections converge strongly as $\lambda\downarrow0$.
+For the harmonic representative $s_\lambda(x)$ of a fixed
+nonzero class the norms satisfy
+\begin{equation}\label{eq:norms}
+ \begin{array}{c|c}
+ x\in K & \|s_\lambda(x)\|\asymp\sqrt{\lambda}\\
+ x\in U\setminus K & \|s_\lambda(x)\|\longrightarrow\|s_0(bx)\|>0\\
+ x\notin U & \|s_\lambda(x)\|\asymp1/\sqrt{\lambda}.
+ \end{array}
+\end{equation}
+For $x\in U$ the representatives converge in norm to $s_0(bx)$.
+\end{theorem}
+
+Thus vanishing norm and bounded norm recover the two steps.
+The estimates concern fixed cohomology classes, before rescaling
+the forms to unit length. A primitive cut off over length
+$1/\lambda$ accounts for the first rate. A nonzero period on
+every section of that same cylinder forces the last.
+
+The first difficulty is to follow a class while the differential
+changes. We replace the problem by three relative cohomology groups
+on one compact space. At infinity one can impose a relative condition
+on the entire section, near one of the two critical links, or nowhere.
+The resulting maps of pairs are precisely \eqref{eq:ab}.
+For strong convergence one further needs two approximations to each
+limiting harmonic form. Closed approximations control its component
+in the closure of coexact forms. Coclosed approximations control the
+other error.
+
+For related comparisons see Braverman--Silantyev
+\cite[Theorem~4.9]{BS} on a conical end and Dai--Yan
+\cite[Theorem~1.3]{DY} for a tame Morse function at large
+parameter. Here the critical set is singular and noncompact,
+and the additional parameter tends to zero. We use no uniform
+spectral gap. The choice of end matters even with $h$ fixed.
+Formula~\eqref{eq:metric} gives complete metrics with four, eight
+and twenty-two harmonic forms at zero parameter. The theorems
+concern this specified de Rham model. Which metric, if any,
+describes a wrapped membrane remains open.

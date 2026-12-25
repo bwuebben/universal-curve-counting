@@ -1,0 +1,121 @@
+\section{Two different Jordan forms}\label{sec:supports}
+
+The cube detects one long string. There could still be two isolated
+classes in degrees $-1$ and $1$. To see whether they are connected,
+we use the smooth fibres on \emph{both} lines.
+
+Put $Q_j={}^pH^j\cK$, taking perverse cohomology on $B$.
+Write $S_\pm=\C_{B_\pm}[1]$ extended by zero, and $\delta$ for
+the skyscraper at zero. We recall the precise input from
+\cite[\S\S5.2--5.4, Lemma~5.1]{W}. The extreme sheaves are
+$Q_{-2}=Q_2=S_+\oplus S_-$. The two odd rows consist of
+intermediate extensions of sign systems on the punctured lines.
+Their stalks and costalks at zero vanish since $-1-1$ is invertible.
+No other row occurs apart from $Q_0$.
+
+\subsection{The square on a Prym}
+The restriction of $T$ to either smooth spectral fibre is a
+polarization. Here are the normalization details. For its double
+cover $\rho:\widetilde C\to C$, the fibre is a translate of the
+Prym in $\operatorname{Pic}^2(\widetilde C)$. Take a Poincar\'e
+line $\mathcal F$ normalized at a point and set
+$\mathcal E=\rho_*\mathcal F$, suppressing the parameter.
+On the translate the determinant is fixed and its base Chern class
+vanishes, as one sees by evaluating at an unramified fibre of $\rho$.
+Consequently $-\frac14\int_C\ch_2(\ad\mathcal E)
+=-\int_C\ch_2(\mathcal E)$. Riemann--Roch for the finite map
+gives
+\[
+ T=-\tfrac12\int_{\widetilde C}c_1(\mathcal F)^2
+\]
+on this fibre. Indeed the Todd correction has no base class
+to multiply. The mixed component of $c_1(\mathcal F)$ is the
+universal pairing, so in a symplectic integral basis the last
+expression is the sum of the paired dual products. The minus
+sign compensates the interchange of the middle two degree-one
+factors. This is the principal theta class restricted from the
+Jacobian. In particular its square has nonzero degree on the
+Prym surface.
+
+Cup product induces $Q_j\to Q_{j+2}$ and shifts the perverse
+filtration by at most two. Its square $Q_{-2}\to Q_2$ is an
+isomorphism, since this holds off the origin and both sides
+are intermediate extensions. By the table in the introduction it
+induces an isomorphism on each of the two outside columns. The two
+successive arrows in each column must therefore be nonzero. In
+particular the map $L:E^{-1}\to E^1$ is invertible on the two
+graded lines, hence invertible. Together with \eqref{eq:cube} this
+gives
+\begin{equation}\label{eq:ranks}
+       \operatorname{rank}(L,L^2,L^3,L^4)=(4,2,1,0),
+\end{equation}
+where ranks are taken separately. The ranks on the associated
+graded are $4,2,0,0$.
+
+\subsection{Forgetting one end at a time}
+We calculate the maps $a,b$ of \eqref{eq:ab} to identify exactly
+which filtration the analytic estimates must recover. For a row
+$Q_j$ take compact cohomology on $B$, compact cohomology after
+restriction to $B_-$, and ordinary cohomology on $B$,
+in that order. The last map is evaluation at the origin followed
+by inverse restriction. Indeed positive real dilation gives a
+product on each punctured line in the radial direction, so
+restriction to the vertex computes ordinary cohomology. Dually,
+compact cohomology is the costalk.
+
+Here is the middle row calculation. The layers of $Q_0$ from
+bottom to top are
+\begin{equation}\label{eq:layers}
+ \delta D,\qquad S_+V_+\oplus S_-V_-\oplus\delta H^3(N),
+ \qquad \delta D^\vee ,
+\end{equation}
+where $S_\pm V_\pm$ denotes tensor product. Each $V_\pm$ is
+the six-dimensional second cohomology of the corresponding Prym.
+The two lower extension maps $c_\pm:V_\pm\to D$ are onto a common
+five-space. In \cite[Lemma~5.1]{W} these are the quotients of
+$H^2(\Theta)^\Gamma$ first by the respective normal line class
+and then by the plane spanned by the two normal classes. The
+upper maps are dual.
+
+On the stalk both six-spaces occur in degree $-1$, so their joint
+kernel has dimension seven. The remaining group, in degree zero,
+is an extension of $D^\vee$ by $H^3(N)$. On the costalk the
+dual calculation gives dimensions nine and seven in degrees zero
+and one. On taking compact supports on $B_-$ the plus six is in
+degree $-1$ and the minus six is in degree one. Thus we have
+\[
+\begin{array}{c|ccc}
+ e & H_c^e(B,Q_0)&H_c^e(B_-,i_-^*Q_0)&H^e(B,Q_0)\\ \hline
+ -1&0&1&7\\
+ 0 &9&4&9\\
+ 1 &7&1&0
+\end{array}
+\]
+with entries denoting dimensions. All arrows between nonzero
+entries have full possible rank. In degree $-1$ the single kernel
+maps into the joint kernel by inclusion. In degree one the joint
+cokernel projects to the single cokernel. In degree zero the lower
+$D$ dies on restriction and the upper $D^\vee$ has no lift
+from the costalk. The maps through the four are induced by the
+identity on the punctual $H^3(N)$ in \eqref{eq:layers}.
+
+For each extreme row replace the first line of the table by
+$(0,1,2)$, the last by $(2,1,0)$ and omit the middle line.
+The sign systems give nothing. These row calculations survive
+to the associated graded for all three functors. Indeed the only
+possible differential across $-1\le e\le1$ changes the row by
+one and meets a zero term. This gives dimensions $20,10,20$.
+
+In total degree $k$ compact supports have perverse indices at
+most $k$ and ordinary supports at least $k$. The surjections
+in columns $e=0,1$ and injections in columns $e=-1,0$ thus give
+\begin{equation}\label{eq:fil}
+ K^k=\ker b^k=P_{k-1}E^k,\qquad
+ U^k=\im a^k=P_k E^k,\qquad U/K\simeq H^3(N)
+\end{equation}
+with the last space in degree zero. In particular $a,b,ba$ have
+ranks $7,7,4$. This proves Theorem~\ref{thm:main}.
+The order of the strings in the filtration is worth observing.
+The one ending in degree three is a subspace. The one beginning
+in degree $-3$ is a quotient. Multiplication three times goes
+from the latter to the former.

@@ -1,0 +1,235 @@
+\section{The upper bound by flags}\label{sec:flags}
+
+On putting $d=8+k$ the target of $\alpha_k$ is
+$H^d(M_+)^\Gamma(4)$. Call a class universal if it is a
+polynomial in \eqref{eq:classes}.
+
+\begin{proposition}\label{prop:flags}
+For $0\le d\le7$ the image consists precisely of the universal
+classes of degree $d$.
+\end{proposition}
+
+\subsection{Classes that restrict to zero}
+Use flags of subbundles of $E$ with successive ranks
+$(3),(1,2)$ or $(1,1,1)$ and all proper steps of degree zero.
+Write $\mathfrak p$ for the traceless endomorphisms preserving
+a flag and $\mathfrak u$ for those strictly lowering it.
+Consider the incidence
+\begin{equation}\label{eq:flag}
+       \phi_-\in H^0(\mathfrak u L_-),\qquad
+       \phi_+\in H^0(\mathfrak p L_+).
+\end{equation}
+A nontrivial flag excludes integral plus spectra, since the
+generic spectral module there is simple. We explain how to use
+this fact for classes with vanishing coefficients.
+
+Work with \eqref{eq:polar}. On the smooth flag stack let
+$U',W'$ be the subbundles for $\mathfrak u L_-$. One can
+enlarge $D_0$ uniformly, since the flag Quot schemes over the
+bounded set of bundles are of finite type. The stack is smooth
+by $H^2(C,\mathfrak p)=0$. On
+$S'=\operatorname{Tot}(U'\oplus(W')^\perp)$ the function
+vanishes identically. Write $a$ for its map to the zero fibre.
+The preimage of the stable critical part is exactly
+\eqref{eq:flag}. Indeed $\mathfrak u^\perp=\mathfrak p$ under
+trace. Annihilating the polar parts imposes the preserving
+condition on $D_0$, hence everywhere by boundedness. This
+incidence is proper over $X$. In a limit in the flag Quot
+scheme both fields preserve the limiting subsheaves and their
+saturations. A positive saturation length would contradict
+stability. Thus all quotients stay locally free.
+
+In the following formula suppress the frame dimension on both
+sides. Put $m=8+2r$. The canonical map from shifted vanishing
+cycles to the restriction of $\Q[m]$, followed by pullback
+and duality, gives
+\[
+         \Q_{S'}[2\dim S'-m]\longrightarrow a^!\Phi .
+\]
+Here we use Betti coefficients and extend $\Phi$ by zero on
+the zero fibre of an ambient open with stable critical part.
+Apply $Ra_*$ and then the counit, since on the support of
+$a^!\Phi$ the map is proper. The class has supports in the
+image of \eqref{eq:flag}, hence defines a class by
+\eqref{eq:braden}. These operations commute with changes of
+frame. An insertion of degree $l$ gives degree
+\[
+ k=l+m-2\dim S'=l-\Big(\sum r_i^2-1\Big)
+\]
+for successive ranks $r_i$. Indeed $\dim S'=-\chi(\mathfrak p)
++r+\chi(\mathfrak u L_-)$, in which the off-diagonal degrees
+cancel. Take invariants throughout.
+
+For the trivial flag $v=0$ the resulting class $u\in E^{-8}$
+restricts to the unit on $M_+$ up to orientation sign. Locally
+the transposed section is transverse there and this is the
+Thom isomorphism. Normalize the sign to give the unit. Thus
+all universal classes lift by multiplying $u$.
+
+\subsection{What the flags remove}
+Let $O\subset X$ be the open on which the minus pair is stable.
+Forgetting the plus field gives a map to $X_{L_-}$. On $O$
+the support in \eqref{eq:braden} is the inverse image of
+the minus nilpotent cone $Z$. Dualizing compact dimensional
+reduction of \S\ref{sec:fixed} with these supports gives
+\begin{equation}\label{eq:bm}
+ H^k_{\pi^{-1}(B_+)\cap O}(O,\Phi)^\Gamma
+        = H^{\BM}_{8-k}(Z)^\Gamma
+\end{equation}
+up to twists. This uses the whole cone, including pairs with
+unstable underlying bundle. It suffices to compute the image
+here, since the integral plus locus with stable bundle lies
+in $O$.
+
+We detail the multiplicity of a flag class in \eqref{eq:bm}.
+At a smooth minus pair of the expected dimension eight the
+equations $s=\partial v$ are transverse. Suppose the flagged
+equations in $U'$ are transverse in $W'$ and the zero scheme
+maps isomorphically to the reduced stratum locally. Then $U'\to U$
+over the flag-forgetting map is a local immersion. Its
+differential on the kernel of the equations is injective and
+the equation directions inject by $W'\subset W$. Split
+$s=(s',s'')$ accordingly. The image lies in $s''=0$, transverse
+there to $s'=0$. Choose further coordinates $x',x''$ adapted
+to the stratum. Locally the function and source become
+\[
+       f=s'y'+s''y'',\qquad S'=\{x''=s''=y'=0\}.
+\]
+For one product $xy$ the supported map from an axis gives a
+generator. Indeed restriction of shifted vanishing cycles
+to that axis followed by compact integration is precisely the
+one-equation dimensional reduction, and the two axes are
+interchanged by symmetry. Dualize and take products. The
+$x''$ directions give the ordinary fundamental class. Thus
+the multiplicity is a unit up to sign.
+
+We now subtract classes in decreasing order of nilpotency.
+\begin{enumerate}
+\item The regular stratum has dimension five. In the range
+$8-k=16-d\ge9$ we need only its top two homology groups.
+By \eqref{eq:chain} these come from degrees zero and one of
+$D_-$, hence of $C$ on invariants. Both are supplied by the
+full flag. The last quotient satisfies
+$(R')^3=\Lambda L_-^3(-q)$, so its Abel map supplies all the
+degree-one insertions. The closed immersion above
+identifies the flagged scheme with the reduced regular
+stratum. The extension description in \S\ref{sec:spectra} is smooth of
+the expected dimension $-\chi(\mathfrak p)+
+\chi(\mathfrak u L_-)=5$, and the ambient pair has no opposite
+field. The multiplicity calculation applies.
+\item After subtraction the localization sequence gives a
+class supported on the square-zero locus. Off zero its
+homology in question corresponds to degrees zero through
+three on $F_-$. The two-step flag gives the fundamental class.
+Indeed the image line recovers the unique flag, the expected
+dimension is six and a general pair has no opposite field.
+The top class is determined on this dense open. For insertions
+use the whole nonzero stratum. The image line is defined
+there in families, and every commuting field preserves it.
+The projection formula with supports therefore identifies
+insertions from $A$ and $T$ with cap products on that entire
+stratum. They suffice by the projective bundle formula since
+$T$ has degree $1/3$ on the extension line
+(see \S\ref{sec:integrals}).
+\item The remainder comes from $N$. In degree $-8$ the
+symbol of $u$ is its fundamental class up to sign. Indeed
+a general stable bundle carries no nonzero minus field.
+The nonnilpotent locus has dimension eight with scaling
+orbits of dimension one over bundles, and the nonzero
+nilpotent loci have dimension at most six. At such a general
+bundle the same transverse calculation applies. The projection
+formula and \eqref{eq:rec} give the assertion in all required
+degrees on the zero section.
+\end{enumerate}
+The subtracted classes for nontrivial flags vanish over integral
+plus spectra. This proves the upper bound there for stable bundles.
+
+\subsection{Restoring the excluded loci}
+We give details because deleting the unstable bundles can lose
+a class in degree six and its odd insertions in degree seven.
+Let $D$ be the unstable-bundle locus in $M_+$ over the integral
+spectra. An adjacent slope gap greater than one is impossible
+and three distinct integral slopes with gaps one cannot sum
+to one. The destabilizing term is therefore a line or plane
+of degree one.
+
+In the line case the arrow from that line gives a degree-zero
+subline $Q$ of the semistable quotient. If the final line is
+$A$, stability requires $Q\to AL_+$ nonzero, so
+$Q=AL_+(-q)\ne A$. In the plane case the quotient is a line
+$A$ of degree zero. The stable plane maps onto $AL_+$ since
+a zero would give a positive line in the plane. These flags
+give the limits under scaling to zero. Indeed the associated
+graded arrows define the stable chain and two-step diagrams
+already described, so the Rees families compute the limits.
+
+On the chain the positive tangent rank is three, so the
+corresponding locus has dimension at most four. Along $F_+$
+the virtual positive rank is two by \eqref{eq:tangent}.
+An opposite commuting field occurs only on a locus of
+dimension at most one. For a common image the plane must be
+the elementary modification of $AL_+\oplus AL_-$ with both
+coefficients nonzero, determined up to isomorphism by its
+point and a cube root. For a common kernel the condition is
+$R=AL_+L_-^{-1}$ in \eqref{eq:square}, allowing the extension
+line over finitely many $A$. Each kind of opposite field
+has dimension at most one, by restriction to $R$ or
+factorization through $AL_+$ respectively. Their union is a
+vector space, hence has dimension at most one. Even at such
+a point the fibre of attraction has dimension at most three,
+since its tangent at the limit has only positive weights
+and every component contracts to that point.
+
+Elsewhere over $F_+$ the attracting locus is an affine-plane
+bundle by the smooth attracting-set theorem \cite{BB}. Here one
+can apply the theorem in the invariant smooth open, using the
+linearized embedding. Its points have the quotient $A$.
+Indeed in the Rees description the weights on the graded
+bundle give the plane as a subbundle and $A$ as quotient.
+Equivalently the equivariant family on the affine line gives
+the filtration by orders of extension of sections, with
+locally free graded terms. Thus outside a set of dimension
+at most four, $D$ is open in this affine bundle. It has at
+most one component of dimension five.
+
+By duality the kernel of deletion comes from
+$H^{\BM}_{16-d}(D)(-8)$. We need only its lowest weight by
+purity of the source, purity of universal classes and
+strictness. In degrees ten and nine restriction in homology
+to the smooth open just described is injective by dimension.
+There the required classes come from $1$ and $H^1(J)$ via
+the quotient line. Indeed removing a codimension-two subset
+from $F_+$ leaves $H^1$ unchanged, and further open restriction
+of the smooth affine bundle can add only weights at least
+two in degree one.
+
+To see the images of these classes, form the projective
+incidence of maps $E\to A$, $A\in J$. Every nonzero map
+is onto by the slope list. In the plane case it is unique up
+to scale, and in the line case there are at most two choices
+since $Q\ne A$. The incidence thus has dimension at most five.
+Use a two-term pole resolution for $R\Gamma(E^\vee A)$ on the
+product with $J$, and impose the equations on the projective
+bundle of lines in its first term. The virtual rank is $-4$,
+so the expected dimension is $8+2-5=5$. If nonempty this
+is a regular zero scheme. Its fundamental class pushes with
+positive multiplicity on the unique five-dimensional component,
+and the insertions have the prescribed restrictions there.
+The projective bundle formula gives their images
+\[
+                 \int_J \eta\, c_5(-R\Gamma(E^\vee A)),
+               \qquad \eta\in H^0(J)\oplus H^1(J).
+\]
+These are universal by Riemann--Roch. A twist from the base
+changes neither the incidence nor its pushforward, so one may
+use normalized Chern roots. This restores the unstable locus.
+
+Finally deleting the reducible spectra is injective on lowest
+weights. On $U_+$ split the pure projective direct image. By
+full support in \S\ref{sec:spectra} every perverse summand has
+extraordinary restriction to the deleted line in perverse
+degrees at least one, hence ordinary degrees at least zero.
+Restriction is therefore injective in residual degrees $e<0$.
+Higher residual degrees have strictly higher weights by
+Lemma~\ref{lem:image} and its proof. This completes the proof
+of Proposition~\ref{prop:flags}.

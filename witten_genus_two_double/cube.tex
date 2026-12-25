@@ -1,0 +1,135 @@
+\section{Multiplying three times}\label{sec:cube}
+
+Write $X$ for the fixed determinant space in the introduction.
+If $W\subset X$ is locally closed and invariant, abbreviate
+$\HH_c^*(W,\Phi|_W)^\Gamma$ to $E(W)$. Thus $E=E(Z)$.
+All restrictions in this notation are ordinary derived pullbacks.
+All the groups are modules for $H^*(X)^\Gamma$.
+We will calculate a subquotient on which we can multiply without
+knowing how the support filtration splits.
+
+\subsection{Two sets to remove}
+The geometry we need is as follows \cite[\S\S2--3]{W}.
+At most one field is nonzero. On the moduli space
+$N=SU_C(2,\Lambda)$ of stable bundles, either field is possible over
+the same smooth divisor $\Theta$ and each space of fields there is
+one-dimensional. These spaces form line bundles by base change.
+The closures $X_\pm$ of the two nonzero field loci are smooth
+threefolds. The three components $N,X_+,X_-$ meet pairwise in $\Theta$.
+
+First remove from $Z$ the closed union $S$ of the following sixteen
+sections over $B_-$, with $L_0=L_-$,
+\begin{equation}\label{eq:section}
+ A^2=\Lambda L_0^{-1},\qquad
+ E_C=A\oplus AL_0,\qquad
+ \phi_-=\begin{pmatrix}0&1\\b&0\end{pmatrix},
+ \qquad b\in H^0(C,L_0^2).
+\end{equation}
+Here $E_C$ denotes the underlying bundle. We act on columns, so the lower left entry is a section of $L_0^2$.
+Sections are closed by
+separatedness. These account for every unstable underlying bundle
+on the minus branch. Indeed off zero a line of degree at least one
+pulls back to a line mapping to the spectral line of degree two,
+hence by equality of degrees induces an isomorphism. At zero use
+the description of the kernel below.
+
+In $Z'=Z\setminus S$ remove the open set $R$ where $\phi_+\ne0$.
+Such a field is nilpotent. With $L_0=L_+$, its kernel $A$ has
+degree at most zero by stability, and the induced map
+$\Lambda A^{-1}\to AL_0$ forces degree at least zero. The map
+is an isomorphism. With the quotient identified by this very map,
+the parameter of
+\[
+                   0\to A\to E_C\to AL_0\to0
+\]
+is an element of $H^1(C,L_0^{-1})=\C^2$. The common scalar on the
+ends acts trivially. Only the origin gives an unstable bundle.
+Thus $R$ consists of sixteen planes, including their origins.
+This calculation works also for the minus nilpotents in
+\eqref{eq:section}. In particular, just taking the locus of stable
+underlying bundles in $Z$ would leave almost all of $R$.
+
+Both $S$ and $R$ miss $\Theta$. On each the coefficient is a line
+shifted by three, and $\Gamma$ acts simply transitively on the
+components. They contribute one invariant class each, in degrees
+$-1$ and $1$, respectively.
+
+\subsection{What is left over the stable bundles?}
+Let $W=Z'\setminus R$. It consists of $N$ and the total space
+$V_-$ of the minus field line over $\Theta$, joined along its zero
+section. Write $p:W\to N$ for the bundle projection.
+
+\begin{lemma}\label{lem:stable}
+There is an isomorphism of $H^*(N)$-modules
+$E^k(W)\simeq H^{k+3}(N)$, using $p$ for the action on the left.
+\end{lemma}
+\begin{proof}
+We use the filtration of $\Phi$ in \cite[Proposition~4.2]{W}.
+Its successive layers from bottom to top are
+\[
+ \C_\Theta[2],\quad
+ \C_N[3]\oplus\C_{X_+}[3]\oplus\C_{X_-}[3],\quad
+ \C_\Theta[2].
+\]
+The first differential goes down one layer and up one cohomological
+degree. Its maps are Gysin from the top and restriction to the
+bottom, with nonzero scalar coefficients. The scalars matter here
+only through nonvanishing. In the transverse model $sxy$ the three
+circles in the Milnor torus have a unique relation with all three
+coefficients nonzero. This gives the restriction maps, and duality
+gives the Gysin maps. The cited result includes the natural actions
+on these constant sheaves for the indicated orientation.
+
+Restrict the triangles to $W$ and take compact supports and
+invariants. In total degree $k$ the three middle summands are now
+\begin{equation}\label{eq:three}
+ H^{k+3}(N),\qquad H^{k+3}(\Theta)^\Gamma,\qquad
+ H_c^{k+3}(V_-)^\Gamma .
+\end{equation}
+Here $\Gamma$ acts trivially on $H^*(N)$
+\cite[\S3.1]{W}. The second summand maps isomorphically to the
+bottom in degree $k+1$, since $X_+\cap W=\Theta$.
+The top in degree $k-1$ maps isomorphically to the third summand.
+Indeed $V_-$ is open in $X_-$ and the zero-section Gysin map
+$H^{k+1}(\Theta)\to H_c^{k+3}(V_-)$ is Thom's isomorphism.
+
+In the middle kernel subtract the unique incoming element which
+kills the third coordinate. The second coordinate is now determined
+by the first, and every first coordinate is possible. This
+elimination commutes with cup products from $N$, by the projection
+formula. Only this one layer survives, so there is no extension left
+to split. The identification uses a common normalization of the
+constant coefficient on $N$.
+\end{proof}
+
+The dimensions of $H^i(N)$ for $0\le i\le6$ are $1,0,1,4,1,0,1$.
+The total dimension ten of $E$ from \cite[Theorem~1.1]{W} therefore
+exhausts the sum of the three bounds $1+8+1$. Every connecting map
+in the two open-closed sequences vanishes. We obtain exact sequences
+of graded modules for $T$,
+\begin{equation}\label{eq:sequences}
+ 0\to E(Z')\to E\to E(S)\to0,\qquad
+ 0\to E(R)\to E(Z')\to E(W)\to0 .
+\end{equation}
+The restriction of $T$ to $W$ is pulled back from $N$, since its
+definition uses only $E_C$. In degrees $-3$ and $3$ both
+comparisons with $E(W)$ are isomorphisms.
+
+\subsection{The period}
+By Newstead and Desale--Ramanan \cite{New,DR}, $N$ is a smooth
+intersection of two quadrics in $\mathbb P^5$. Write $H$ for the
+hyperplane class. For the universal adjoint bundle on $C\times N$
+and the projection $p_N$, we have $Rp_{N*}\ad\mathcal E=-TN$ in
+$K$-theory by simplicity and deformation theory. Since
+$c_1(\ad\mathcal E)=0$, Grothendieck--Riemann--Roch gives
+\[
+             4T|_N=c_1(TN)=2H .
+\]
+The second equality is adjunction. Thus under \eqref{eq:sequences}
+the cube takes the unit to a multiple of the integral point class,
+and that multiple is
+\begin{equation}\label{eq:cube}
+                 \int_N(T|_N)^3=\frac{4}{8}=\frac12 .
+\end{equation}
+Changing the common normalization in Lemma~\ref{lem:stable}
+changes neither the coefficient nor its sign.

@@ -1,0 +1,176 @@
+\section{Two points and the vanishing of the source}\label{sec:source}
+
+There are two rather different ways in which the obstruction can
+vanish. On the exceptional divisor for two points we can read off
+the precise order of a pole. In larger lengths it is useful to ask
+which weights can occur at all in cohomology with support.
+
+\begin{proposition}\label{prop:two}
+The map $\Phi_2^0$ is an isomorphism exactly when $a\ge g-1$.
+For $g=2$ and $a=0$ the centred cokernel is the space of constant
+symmetric two-tensors on the plane, in exterior bidegree $(1,1)$.
+\end{proposition}
+\begin{proof}
+By translation and \eqref{eq:exact} it suffices to extend sections
+on $X_2\setminus F_2$. This space is the quotient of the punctured
+plane of differences $(\xi,\eta)$ by simultaneous negation.
+On the ordered cover let $e_1,e_2$ be the idempotents of the two
+points and put $\varepsilon=e_1\wedge e_2$. Every section is a sum of
+products in the $g$ copies of
+\[
+ 1,\qquad d\xi,\qquad d\eta,\qquad d\xi\wedge d\eta
+\]
+times $\varepsilon^{-a}$, with polynomial coefficients by extension
+over the origin. We take invariants for the involution, which also
+negates $\varepsilon$.
+
+On the open set where $1,x$ form a basis, the subscheme has equations
+$x^2=A$, $y=Bx$. Write $A=\zeta^2$, so $\xi=2\zeta$ and
+$\eta=2B\zeta$. The regular frame $\sigma=1\wedge x$ of $L_2$ and
+the regular differentials satisfy
+\[
+ \sigma=-2\zeta\varepsilon,\qquad
+ d\xi=\zeta^{-1}dA,\qquad
+ d\eta=B\zeta^{-1}dA+2\zeta\,dB,\qquad
+ d\xi\wedge d\eta=2\,dA\wedge dB.
+\]
+In the regular frames all coefficients have powers of $\zeta$
+at least $a-g$. Invariance makes these powers even. If $a\ge g-1$
+they are nonnegative. Interchanging $x,y$ covers the other chart.
+Conversely, if $a\le g-2$, take $e\in\{0,1\}$ congruent to $g-a$
+modulo two. The invariant
+$\varepsilon^{-a}\xi^e(d\xi)^{\otimes g}$ has order $a+e-g\le-2$
+in $\zeta$.
+
+For $g=2$ and $a=0$ a negative power requires two one-forms and
+a constant coefficient. Write their tensor as
+$\sum c_{ij}\,d\xi_i\otimes d\xi_j$ with $(\xi_1,\xi_2)=(\xi,\eta)$.
+The coefficient of $A^{-1}dA\otimes dA$ is
+\[
+ c_{11}+(c_{12}+c_{21})B+c_{22}B^2.
+\]
+The kernel consists of the alternating tensors, which extend on
+both charts. This gives the asserted cokernel.
+\end{proof}
+
+\begin{proposition}\label{prop:bound}
+For $m\ge2$ one has
+\begin{equation}\label{eq:bound}
+ m(a-g+1)>2(g-1)\quad\Longrightarrow\quad
+ H^{m-1}_{F_m}(X_m,E_m)=0 .
+\end{equation}
+At equality the group has dimension at most one, in exterior degree
+$m-1$ in each copy and of weight zero for the natural two-dimensional
+torus acting on the plane.
+\end{proposition}
+\begin{proof}
+Take the chart $D$ where $1,y,\ldots,y^{m-1}$ form a basis. Its
+affine coordinates $A_0,\ldots,A_{m-2}$ and $B_1,\ldots,B_{m-1}$
+are given by
+\[
+ y^m=\sum_{k=0}^{m-2}A_k y^k,\qquad
+ x=b_0+\sum_{k=1}^{m-1} B_k y^k .
+\]
+The coefficient of $y^{m-1}$ in the first equation vanishes by
+centring, and the trace of $x$ determines $b_0$. The intersection
+$F_m\cap D$ is given set-theoretically by $A=0$. It is nonempty.
+By irreducibility of $F_m$ its complement in $F_m$ has codimension
+at least $m$ in $X_m$. The exact sequence for nested supports
+therefore gives an injection
+\begin{equation}\label{eq:chart}
+ H^{m-1}_{F_m}(X_m,E_m)\hookrightarrow
+ H^{m-1}_{F_m\cap D}(D,E_m).
+\end{equation}
+
+Give the functions $x,y$ weights $(1,0),(0,1)$ respectively.
+Then $A_k,B_k$ have weights $(0,m-k),(1,-k)$, and the frame
+$\sigma=1\wedge y\wedge\cdots\wedge y^{m-1}$ has weight
+$(0,\binom m2)$. The group on the right of \eqref{eq:chart} has
+a basis of Laurent monomials
+\[
+ A^{-\alpha}B^\beta\,\sigma^{-a}\,\omega,\qquad
+ \alpha_k\ge1,\quad\beta_k\ge0,
+\]
+where $\omega$ ranges over products of exterior monomials in the
+$dA_k,dB_k$ in the $g$ copies. This is the top \v Cech quotient for
+the functions $A_k$.
+
+Put $T=2+\cdots+m$. Every such weight $(i,j)$
+satisfies
+\[
+ i\ge0,\qquad
+ j\le -T+gT-a\binom m2
+    =\frac{m-1}{2}\big(2(g-1)-m(a-g+1)\big).
+\]
+Indeed, in each exterior algebra the largest second weight comes
+from taking every $dA_k$ and no $dB_k$.
+
+The group on the left of \eqref{eq:chart} is preserved by
+interchanging $x$ and $y$. The same bounds therefore hold there
+with $i,j$ interchanged. A negative upper bound is impossible.
+At equality both weights must be zero, and the only candidate in
+the chart is
+\begin{equation}\label{eq:boundary}
+ \frac{(dA_0\wedge\cdots\wedge dA_{m-2})^{\otimes g}}
+      {A_0\cdots A_{m-2}}\,\sigma^{-a}.
+\end{equation}
+\end{proof}
+
+The two estimates already give all lengths for $g\ge2$ and
+$a>5(g-1)/3$. Indeed, the strict inequality in \eqref{eq:bound}
+then holds starting at $m=3$. To improve the range one must handle
+three points even when the source is nonzero. We can see the
+difficulty on two affine charts.
+
+\begin{proposition}\label{prop:sharp}
+For three points put $b=5(g-1)-3a$. If $b\ge0$, then
+$H^2_{F_3}(X_3,E_3)$ has dimension at least $b+1$. In particular,
+the strict inequality in \eqref{eq:bound} is necessary for
+vanishing in length three.
+\end{proposition}
+\begin{proof}
+On the chart generated by $y$ write
+\[
+ v_y=\frac{(dA_0\wedge dA_1)^{\otimes g}}{A_0A_1}\,\sigma_y^{-a},
+ \qquad \sigma_y=1\wedge y\wedge y^2.
+\]
+Define $v_x$ on the chart generated by $x$ in the same way.
+On the punctual locus of this second chart write
+$y=b_1x+b_2x^2$. The overlap there is given by $b_1\ne0$,
+and $B_1=b_1^{-1}$. We claim that in local cohomology
+\begin{equation}\label{eq:transition}
+ B_1^r v_y=b_1^{b-r} v_x .
+\end{equation}
+In fact, on the punctual locus $\sigma_y=b_1^3\sigma_x$.
+The two normal coordinates in the first chart are
+$A_0=\operatorname{tr}(y^3)/3$ and
+$A_1=\operatorname{tr}(y^2)/2$, where the trace is in the
+tautological algebra. In the second chart put
+$C_0=\operatorname{tr}(x^3)/3$ and $C_1=\operatorname{tr}(x^2)/2$.
+Modulo $(C_0,C_1)^2$ we have
+\[
+ A_0=b_1^3 C_0,\qquad A_1=b_1^2 C_1+3b_1b_2 C_0 .
+\]
+Indeed $x^3=C_1x+C_0$ and the constant term of $y$ is
+$-2b_2 C_1/3$ by centring. Thus the conormal determinant is
+$b_1^5$. Each numerator wedge supplies this determinant, while
+the simple local cohomology fraction supplies its inverse.
+For the latter assertion one may use the Koszul resolution of
+the common ideal of the two normal coordinates. In its top
+dual term the change of basis acts by the inverse determinant,
+and the map to the \v Cech quotient sends its generator to the
+simple fraction. This fraction is killed by the normal ideal,
+so all remaining factors may be evaluated on the punctual locus.
+This proves \eqref{eq:transition}.
+
+For $0\le r\le b$ both expressions are regular multiples of the
+respective fractions. They glue by the Mayer--Vietoris sequence
+for supports, since the groups in degree one vanish. The only
+punctual scheme in neither chart is defined by $(x,y)^2$.
+Indeed, if the maximal ideal has embedding dimension one, either
+$x$ or $y$ generates it. In embedding dimension two its square
+vanishes by length. The omitted
+point has codimension four, so removing it does not change
+cohomology with punctual support in degree two. The $b+1$
+classes are independent on the first chart.
+\end{proof}

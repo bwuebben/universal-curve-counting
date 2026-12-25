@@ -1,0 +1,111 @@
+\section{Following a fixed class}\label{sec:norms}
+
+Return to the cylinder $c=1$. Let $\Pi_\lambda$ denote the
+orthogonal projection onto the joint kernel in the original
+unweighted invariant Hilbert space, and write $s_\lambda(x)$
+for the harmonic representative of $x\in E$ at $\lambda>0$.
+The notation $s_0$ refers to the image $I$ of $ba$.
+We first prove strong convergence. Only then will we estimate
+how rapidly the norm of a class changes.
+
+\subsection{Approximation on both sides}
+Every zero-parameter harmonic form $u$ can be approximated
+in norm by $d_h$-closed forms on whose support $b_\infty$ is
+bounded. Indeed represent its class by a relative form for
+$(M,D\cup F)$ zero for large $t$, straighten the collars,
+extend as in \S\ref{sec:collars}, and multiply by $e^{-h}$.
+The positive extension is square integrable, with $b_\infty$
+constant in $s$. The difference from $u$ is in the closure
+of exacts, for which compactly supported smooth primitives suffice.
+Applying the same argument to $-h$ and using Hodge star gives
+coclosed approximations with the same boundedness property.
+
+If $w$ is a closed approximation, $e^{-\lambda b_\infty}w$ is
+$d_{p_\lambda}$-closed and converges to $w$. For a coclosed
+approximation use $e^{\lambda b_\infty}$. It follows separately
+that the projections of $u$ onto closures of coexacts and exacts
+tend to zero. Thus $\Pi_\lambda u\to u$. On the other hand any
+weak limit of bounded harmonic vectors for parameters tending
+to zero is harmonic at zero, by testing on compactly supported
+forms and using equality of minimal and maximal domains. For
+$z\perp\im\Pi_0$ this gives
+$\|\Pi_\lambda z\|^2=\langle z,\Pi_\lambda z\rangle\to0$.
+We have proved strong convergence on the whole space.
+
+For $x\in U$ take the extended representative $w$ of a compact
+lift as above. The comparisons of pairs give
+\begin{equation}\label{eq:strong}
+ s_\lambda(x)=\Pi_\lambda e^{-\lambda b_\infty}w
+                 \longrightarrow \Pi_0w=s_0(bx).
+\end{equation}
+In degree $k=0$ these are all four classes. In all other degrees
+every weak limit of unit harmonic vectors is zero. Interior
+elliptic estimates for $d_{p_\lambda}+d_{p_\lambda}^*$ are uniform
+on each compact set since the coefficients converge smoothly
+there. Local compactness therefore gives convergence to zero in
+local $L^2$ in those degrees. Global operator norm convergence of
+the projections is impossible because the ranks drop.
+
+\subsection{Two estimates with opposite powers}
+The norm of a class is the infimum over closed representatives.
+It is uniformly comparable to its slab infimum by
+\S\ref{sec:collars}. In the following estimates the class is
+fixed, including its scale. Every class costs at most
+$C_x\lambda^{-1/2}$ for small $\lambda$. Indeed straighten a
+relative representative in \eqref{eq:pairs}. Its tail is
+independent of $t$ and supported where $v\ge\epsilon_x>0$.
+Integrating $e^{-2\lambda t\epsilon_x}$ proves the bound.
+The complementary relative problem has the same upper bound.
+By the perfect pairing every nonzero class therefore costs at
+least $c_x\lambda^{1/2}$.
+
+For $0\ne x\in K\subset U$ take a representative $\alpha$ from
+compact supports, zero far out. Its ordinary relative class
+vanishes, so $\alpha=d\beta$ with $\beta$ smooth relative to $D$
+and constant tangentially on the tail by the product homotopy.
+Choose $\chi=1$ up to one and zero beyond two. Subtract
+\[
+                         d\big(\chi(\lambda t)\beta\big)
+\]
+from $\alpha$, using cutoff one on the core. This does not
+change the class. What remains has size $O(\lambda)$ on a strip
+of length $1/\lambda$ with bounded weight. This attains the
+lower order $\sqrt{\lambda}$.
+
+For $x\notin U$, $bx$ has nonzero restriction to $(F,F_-)$,
+since the kernel of this restriction is $I$ and $b^{-1}I=U$.
+Every representative therefore has tangential norm bounded
+below on almost every slice by pairing with a fixed smooth
+complementary relative test form. To justify this for weak forms,
+average the pairing against any smooth compactly supported
+density in $t$. This is continuous at fixed $\lambda$ on the
+bounded interval, kills relative exacts by integration by parts,
+and on a smooth representative gives the period times the
+integral of the density. Arbitrary densities give the assertion
+almost everywhere. Integration up to $1/\lambda$, where the
+weight stays bounded below, proves the remaining lower bound.
+Together with \eqref{eq:strong} this proves
+Theorem~\ref{thm:analytic}.
+
+\subsection{The norm of the cube}
+The class $T$ extends to $Y$ by the adjoint family. Choose a
+bounded closed representative $\omega$ by pulling back from
+a compact truncation of the slab, straightening the collars,
+extending constantly in $s$ and averaging. The slab inclusion
+is a homotopy equivalence and these product extensions are bounded.
+Wedge multiplication preserves the graph complex by the product
+rule. On straightened representatives it induces the cup action
+by Lemma~\ref{lem:pairs}. Hence the compression
+$L_\lambda=\Pi_\lambda(\omega\wedge-)\Pi_\lambda$ on harmonic
+forms acts by $L$, and its powers act by the corresponding
+cup powers. The cube has a single one-dimensional source and
+target in orthogonal degrees. With the generators in
+\eqref{eq:cube} we obtain
+\[
+     \|L_\lambda^3\|
+       =\frac{\|s_\lambda([\mathrm{pt}])\|}
+                      {2\|s_\lambda(1)\|}
+       \asymp\lambda .
+\]
+Thus the third multiplication retains its full period at every
+positive parameter even as its operator norm tends to zero.

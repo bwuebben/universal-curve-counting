@@ -1,0 +1,196 @@
+\section{Extension across the small diagonal}\label{sec:extension}
+
+Write $B_m^0$ for the fibre of the mean map $B_m\to S$ over zero.
+Translation by the mean gives product decompositions
+\[
+ B_m=S\times B_m^0,\qquad
+ Y_m=S\times X_m,\qquad
+ \pi_m=1_S\times\pi_m^0 .
+\]
+The tautological algebra pulls back from $X_m$ under this identification.
+For a module $D$ on $B_m^0$ define
+\[
+ \mathcal T(D)=
+ \left(\mathcal O_S\otimes
+ \bigwedge\nolimits^\bullet((\mathbb C^2)^*\otimes\mathbb C^g)\right)
+ \boxtimes D.
+\]
+On the affine scheme $B_m^0$ we identify modules and quasi-coherent
+sheaves. In particular, with $n=m-1$,
+\begin{equation}\label{eq:translate}
+ \mathcal H_m=\mathcal T\big(H^n(X_m,E_m)\big).
+\end{equation}
+Indeed, the punctual Hilbert scheme $F_m$ is irreducible of dimension
+$n$ by Brian\c con's theorem \cite{Br,ES}. Over a cycle with $s$
+distinct points the fibre is a product of punctual Hilbert schemes,
+of total dimension $m-s$. The theorem on formal functions gives
+$\mathcal R_m^i=0$ near such a cycle for $i>m-s$, since the infinitesimal
+neighbourhoods of the fibre have the same dimension as the fibre.
+Thus the module inside $\mathcal T$ in \eqref{eq:translate} is coherent
+and supported at the origin. It has finite length. Its module structure
+will matter even though, as a module over the position of the centre,
+$\mathcal H_m$ is free.
+
+\subsection{The extension from distinct positions}
+For a partition $\lambda=(k_1,\ldots,k_s)$ of $m$ let $u_\lambda$
+add the cycles on $\prod_j B_{k_j}$. This is a finite map, obtained
+by passing from the quotient by a Young subgroup to the quotient by
+the symmetric group. Let $\Gamma_\lambda$ permute the factors of each
+given size. Put
+\begin{equation}\label{eq:expected}
+ \mathcal G_\lambda=
+ \left(u_{\lambda *}\mathop{\boxtimes}_j\mathcal H_{k_j}\right)^{\Gamma_\lambda},
+ \qquad
+ \mathcal G_m^i=\bigoplus_{\ell(\lambda)=m-i}\mathcal G_\lambda .
+\end{equation}
+We use the permutation action induced by the direct sums of the
+tautological and cotangent bundles and by the cohomological cross
+product. Order equal parts consecutively. An adjacent transposition
+of two blocks of size $k$, of
+total exterior degrees $d,e$, acts by the interchange with sign
+\begin{equation}\label{eq:sign}
+ (-1)^{ka+de+(k-1)^2}.
+\end{equation}
+The determinant of the interchange of two $k$-planes is $(-1)^{k^2}$.
+The other two exponents come from exterior multiplication and the
+degrees of the two cohomology classes. For a general permutation
+one multiplies these signs over its inversions.
+
+Let $O_i$ be the open set of cycles with at least $m-i$ distinct points,
+$j_i\colon O_i\hookrightarrow B_m$ its inclusion, and $\Delta\subset B_m$
+the small diagonal of cycles $m[p]$.
+
+\begin{lemma}\label{lem:depth}
+Restriction induces $\mathcal G_m^i\simeq j_{i*}j_i^*\mathcal G_m^i$.
+Moreover
+\[
+ H^p_\Delta(B_m,\mathcal G_m^i)=0
+ \qquad\text{for }p\ne 2(m-i-1).
+\]
+\end{lemma}
+\begin{proof}
+It suffices to work before taking the finite direct image and
+invariants. Indeed a \v Cech complex for generators of a support ideal
+computes local cohomology after finite pushforward, and averaging
+is an exact projection. Write $s=m-i$. By \eqref{eq:translate} the
+module on the product is finite free over the polynomial ring in
+$s$ positions in $S$. In the remaining variables it is annihilated
+by a power of the ideal of the product of the origins in the centred
+bases. Modulo its annihilator the radical of a pulled back support
+ideal is therefore determined on $S^s$. We may compute with equations
+for its reduced inverse image there.
+
+For $B_m\setminus O_i$ this inverse image is the union of the pairwise
+diagonals. It has codimension two when nonempty. Local cohomology in
+degrees zero and one vanishes, giving the first assertion by the
+restriction sequence, also after localization. For $\Delta$ the inverse
+image is the single diagonal cut out by the $2(s-1)$ coordinate
+differences from the first position. These form a regular sequence
+in the position ring. The \v Cech complex of this sequence on a free
+module has cohomology only in its last degree.
+\end{proof}
+
+On the open subset of $\prod B_{k_j}$ where the cycles have disjoint
+supports, $u_\lambda$ is \'etale. This follows also by completing at
+a cycle, where the stabilizer of an ordering of its points already
+lies in the Young subgroup. Over this open set the universal subscheme
+is the disjoint union of the universal subschemes of the factors.
+The bundle $\mathcal A_m$ becomes their exterior product of coefficient
+bundles. Flat base change and the K\"unneth formula give the direct
+sum of products of the $\mathcal R_{k_j}^{i_j}$ for $\sum i_j=i$.
+
+At a cycle with $m-i$ positions take one factor per position.
+The bounds $i_j\le k_j-1$ force equality in each factor. Over cycles
+with more positions both sides vanish. The identifications descend
+on $O_i$, since the ambiguity in ordering equal factors is precisely
+\eqref{eq:sign}. In more detail, near a cycle of this type the ordered
+lifts in the support of $u_{\lambda *}\mathop{\boxtimes}_j\mathcal H_{k_j}$
+form a free orbit, and the disjoint charts identify each lift with
+the corresponding product, including its infinitesimal neighbourhood.
+We obtain the canonical map
+\begin{equation}\label{eq:map}
+ \Phi_m^i\colon\mathcal R_m^i\longrightarrow
+ j_{i*}j_i^*\mathcal R_m^i\simeq\mathcal G_m^i .
+\end{equation}
+In top degree it is the identity.
+
+\begin{lemma}\label{lem:proper}
+If all the comparisons in lengths less than $m$ are isomorphisms,
+then $\Phi_m^i$ is an isomorphism on $U=B_m\setminus\Delta$.
+\end{lemma}
+\begin{proof}
+Cover $U$ by the disjoint charts with at least two groups. On such
+a chart substitute \eqref{eq:expected} for every smaller direct image
+in the K\"unneth formula. A summand of the resulting product has
+$\sum_j(k_j-i_j)=m-i$ positions. Before the finite maps and the
+averaging projections, the locus lost on restricting to $O_i$ is a
+union of diagonals among positions in the same group. Each has
+codimension two. The first argument of Lemma~\ref{lem:depth} shows
+that the summand is the direct image of its own restriction. This
+proves the assertion, since the restriction map in \eqref{eq:map}
+commutes with flat base change to these charts.
+\end{proof}
+
+\subsection{What is lost on removing the punctual fibre?}
+We prove the precise form of Theorem~\ref{thm:extension}. Write
+\[
+ K_m=\ker\big(H^n_{F_m}(X_m,E_m)\longrightarrow H^n(X_m,E_m)\big).
+\]
+Under the shorter length hypothesis the exceptional degree fits into
+the exact sequence
+\begin{equation}\label{eq:exact}
+ 0\longrightarrow\mathcal R_m^{n-1}
+ \xrightarrow{\ \Phi_m^{n-1}\ }\mathcal G_m^{n-1}
+ \longrightarrow\mathcal T(K_m)\longrightarrow0 .
+\end{equation}
+
+\begin{proof}[Proof of Theorem~\ref{thm:extension}]
+Set $Y^\circ=\pi_m^{-1}(U)$. We first compute $H^i(Y^\circ,\mathcal A_m)$
+through degree $n-1$. By Lemma~\ref{lem:proper} the Leray sequence
+over $U$ has terms
+\[
+ E_2^{p,q}=H^p(U,\mathcal G_m^q|_U),\qquad 0\le q<n,
+\]
+and all other rows vanish. Since $B_m$ is affine, Lemma~\ref{lem:depth}
+and the local cohomology sequence give
+\[
+ E_2^{0,q}=\Gamma(B_m,\mathcal G_m^q),\qquad
+ E_2^{p,q}=0\quad\text{for }p>0,\ p\ne 2(n-q)-1 .
+\]
+Thus, in a positive column, the smallest possible total degree is
+$n$. It occurs only at $(1,n-1)$. No differential from column zero
+can reach that position, since every differential from the second
+page onwards moves at least two columns. Consequently the edge map
+gives
+\begin{equation}\label{eq:edge}
+ H^i(Y^\circ,\mathcal A_m)\simeq\Gamma(B_m,\mathcal G_m^i)
+ \qquad (i\le n-1).
+\end{equation}
+In length three, for example, the only possible positive columns
+in rows zero and one are three and one, respectively. The class of
+a double point together with a singleton belongs to $(0,1)$ and
+survives.
+
+Now $Y_m$ is smooth of dimension $2m$ by Fogarty's theorem \cite{Fo},
+and $Z=Y_m\setminus Y^\circ=S\times F_m$ has codimension $n$.
+Local freeness gives $H^i_Z(Y_m,\mathcal A_m)=0$ for $i<n$.
+The restriction sequence therefore gives isomorphisms below $n-1$
+and an exact sequence
+\[
+ 0\longrightarrow H^{n-1}(Y_m,\mathcal A_m)
+ \longrightarrow H^{n-1}(Y^\circ,\mathcal A_m)
+ \longrightarrow H^n_Z(Y_m,\mathcal A_m)
+ \longrightarrow H^n(Y_m,\mathcal A_m).
+\]
+Under \eqref{eq:edge} the restriction maps are the global sections
+of \eqref{eq:map}, by naturality of the edge map and affineness of
+$B_m$. The last arrow is obtained from the centred map by tensoring
+with the polynomial differential forms in the translation variables,
+one exterior algebra for each copy. This follows by taking a complex
+for sections with support on $X_m$ and tensoring over $\mathbb C$.
+We obtain \eqref{eq:exact} as an exact sequence of modules over the
+affine base. In particular $K_m$ is finitely generated over the
+centred base, by restricting the cokernel to mean zero and taking the
+summand of translation degree zero. It is supported at the origin,
+hence finite dimensional. This proves the theorem.
+\end{proof}

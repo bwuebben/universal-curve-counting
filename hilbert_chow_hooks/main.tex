@@ -1,0 +1,51 @@
+\pdfoutput=1
+\documentclass[11pt]{amsart}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[margin=1.2in]{geometry}
+\usepackage{microtype,xcolor}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\hypersetup{pdfauthor={Bernd Johannes Wuebben},pdftitle={Higher direct images under Hilbert--Chow and positivity of hook polynomials},bookmarksopen=true}
+\setlength{\emergencystretch}{2em}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\begin{document}
+\title[Higher direct images under Hilbert--Chow]{Higher direct images under Hilbert--Chow\\ and positivity of hook polynomials}
+\author{Bernd Johannes Wuebben}
+\date{December 25, 2026}
+\subjclass[2020]{14C05 (primary); 14F06, 14D20, 05E05 (secondary)}
+\keywords{Hilbert scheme of points, Hilbert--Chow morphism, local cohomology, hook polynomials}
+\begin{abstract}
+We give a recursive criterion for extending products of coherent
+cohomology classes across the diagonals of the symmetric powers
+of the complex plane. On the Hilbert scheme we take $g$ copies
+of the exterior algebra of forms with total twist $(\det V)^{-a}$
+for the tautological bundle $V$. If the Hilbert--Chow direct images
+are recovered from products of top direct images in all smaller
+lengths, the only possible defect in length $m\ge2$ is a cokernel
+in degree $m-2$. Up to translations it is the kernel of forgetting
+punctual support in degree $m-1$. The corresponding normalized
+coefficient in the plethystic logarithm of the hook series is
+the sum of the characters of centred top cohomology and this
+kernel. For $g\ge2$ we prove extension in every length when
+$2a>3(g-1)$ and through length three when $a\ge g-1$, giving
+coefficient positivity through length four in the latter range.
+At three points and $a=g-1$ we use a previously established
+surjection from centred second cohomology onto the invariants
+of rank-three Hitchin cohomology under Jacobian three-torsion.
+The resulting lower bound equals the upper bound from the logarithm.
+\end{abstract}
+\maketitle
+\input{introduction}
+\input{extension}
+\input{weights}
+\input{characters}
+\input{three}
+\input{references}
+\end{document}

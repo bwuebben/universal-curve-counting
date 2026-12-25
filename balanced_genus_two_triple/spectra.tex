@@ -1,0 +1,224 @@
+\section{The two supports}\label{sec:spectra}
+
+We work over $\C$ with rational coefficients. Write $X$ for
+the moduli space in the introduction. Its points are bundles $E$
+of determinant $\Lambda$ with two commuting fields
+$\phi_\pm:E\to EL_\pm$. Indeed the support is finite over $C$,
+purity makes the pushforward locally free, and multiplication by
+the fibre coordinates gives the two fields. Stability means that
+every proper nonzero invariant subbundle has degree at most zero.
+It is equivalent to semistability by coprimality. Both traces
+vanish since the two lines have no sections.
+
+Put $B_L=H^0(L^2)\oplus H^0(L^3)$ for either normal $L$.
+Write $G_L$ for a generator of $H^0(L^2)$. We use the following
+open conditions in addition to $H^0(L_\pm)=0$ and
+$L_+\not\simeq L_-$. The zeros of $G_L$ are distinct,
+$|L^3|$ is a base-point-free trigonal pencil with simple
+ramification, and its ramification avoids these zeros. Failure
+of the first two conditions requires $L^2=\OO(2p)$,
+$L^3=K_C(p)$ or $L^3=\OO(3p)$. For the last, write
+$L^2=\OO(p+q)$ and $L^3=\OO(2p+r)$. Then
+$p+2r\sim3q$ and $L=\OO(p+r-q)$. For fixed $q$ there are
+only finitely many divisors with a double point in the pencil
+$|3q|$, also when it has a base point, since its moving part
+then has degree two. All these exclusions have dimension at
+most one in the Picard surface.
+
+\begin{lemma}\label{lem:spectra}
+For general $L_+$, the simultaneous spectral cycle lies on
+one of the two surfaces $\operatorname{Tot}L_\pm$. Away from
+the triple zero section, one field vanishes and the other has
+reduced spectral curve.
+\end{lemma}
+\begin{proof}
+A degree-one component is the zero section. If both coordinates
+are nonzero on the cycle, they are therefore nonzero on the
+same integral component of degree $r=2$ or $3$. For its
+normalization $\rho:\widetilde C\to C$ write
+$\rho_*\OO=\OO\oplus W$ by trace. We get two maps
+$L_\pm^{-1}\to W$. A line subbundle $A\subset W$ has
+degree at most zero by pullback. In degree zero it has exact
+order $r$ and the cover is \'etale. Indeed a trace-free generator
+upstairs has no zeros, its norm trivializes $A^r$, and $A$
+cannot be trivial. Since $r$ is prime all intermediate
+coefficients vanish and the generator defines the cyclic cover.
+
+If the two lines have the same saturation its degree is $-1$
+or zero. The former makes the lines equal. The latter excludes
+only translates of the curve by torsion of order two or three.
+Otherwise $r=3$ and $L_+^{-1}\oplus L_-^{-1}\subset W$.
+The branch degree is $-2\deg W$, hence four, two or zero.
+
+In degree four the inclusion is equality. Squaring the first
+coordinate gives just a section of $L_+^2$, since $L_+$ and
+$L_+^3K_C^{-1}$ have no sections. The coordinate would generate
+an extension of degree at most two inside a cubic extension,
+contrary to trace zero.
+
+In degree two the quotient has length one at $c$, so the branch
+divisor lies in $|K_C^2(-2c)|$. This system is a point except
+at the six Weierstrass points, where it is a pencil. The covers
+thus form at most a one-dimensional family, since there are
+finitely many covers for each branch divisor. For each $W$ only
+finitely many degree $-1$ sublines occur up to isomorphism.
+Indeed they are saturated and one of them gives a nonsplit
+extension of a degree-zero line $D$ by $A$. Every other
+isomorphism type is $D(-q)$ for some $q$. The nonzero extension
+functional on the two-space $H^0(K_C D A^{-1})$ must kill all
+sections vanishing at $q$. Thus $q$ is among the zeros of one
+fixed section.
+
+In degree zero there are only finitely many covers. Discarding
+the torsion translates above, fix one saturated subline $A$ of
+degree $-1$ if any, now with quotient $D$ of degree one.
+The same argument gives $D(-Z)$ with $Z$ of length two in the
+divisor of a member of the pencil cut out by the extension
+functional on $H^0(K_C D A^{-1})$. Again this is at most one
+parameter. These dimension bounds give proper algebraic exclusions,
+by constructibility of the cover and subline incidences.
+
+Finally a repeated root of a cubic over the function field is
+rational, hence a global section by integrality. It must be
+zero, which by trace zero forces the triple zero polynomial
+$x^3$. Thus a noncentral spectrum $x^3+aG_L x+s=0$ is reduced.
+Over the function field its module is free of rank one over
+the reduced cubic algebra. A commuting field with zero
+eigenvalues must vanish there, hence everywhere.
+\end{proof}
+
+The support map $\pi:X\to B=B_+\cup B_-$ is projective. Impose
+the two monic characteristic equations on the corresponding
+coordinates over $C\times B$. The resulting finite family is
+projective over $B$. Apply Simpson's relative construction
+\cite[Theorem~1.21]{Sim} and impose the characteristic coefficients
+and determinant as closed conditions. Cayley--Hamilton gives the
+converse on reduced bases, which suffice for the support map.
+Equivalently record all joint coefficients before reduction.
+The diagonal action scaling one field and inversely scaling
+the other gives a linearization through the same construction.
+
+\subsection{The punctured spaces}
+For each $L$ let $X_L$ be the ordinary stable one-field space
+with the same determinant. Write $U_L=B_L\setminus0$ and
+$M_L$ for the inverse image. We use subscripts $+$ and $-$
+for these spaces as well. On $M_L$ the dual obstruction space
+is the space of traceless commuting fields in $K_C/L$, by
+duality of the deformation complex
+$[\ad E\to\ad E\otimes L]$. Any such field would give a stable
+triple, hence is zero by Lemma~\ref{lem:spectra}. Thus $M_L$
+is smooth of dimension eight, and the other field gives no
+infinitesimal directions there.
+
+We will use full support of the decomposition theorem on
+$U_L$. Here is the verification. With determinant restored this
+is a family of fine compactified Jacobians of reduced planar
+curves of arithmetic genus seven. The polarization from the base
+curve is general for the given Euler characteristic, by
+coprimality. Restoring the determinant adds a smooth Jacobian
+factor \'etale locally. A reducible spectral curve has a linear
+factor, hence $s=0$. It consists of the zero section and a
+smooth double cover meeting in two nodes. The two smoothing
+parameters are independent since evaluation of $H^0(L^3)$
+at the two zeros of $G_L$ has kernel $H^0(L)=0$.
+At integral curves smoothness of the relative compactified
+Jacobian gives transversality to the conductor subspace. Here
+one may test the pushforward of a line bundle from the
+normalization, as in \cite[Theorem~4.11 and the paragraph
+following Conjecture~4.15]{MSV}. Thus the relative Hilbert
+schemes are smooth by \cite[Theorem~4.16]{MSV}. The support
+theorem \cite[Theorem~1.7]{MSV} for families with smooth relative
+Hilbert schemes therefore applies in both cases. We use
+the Betti version over $\C$, equivalently the support
+assertion after comparison with $\ell$-adic coefficients.
+The finite cover obtained by tensoring with the degree-zero
+Jacobian $J$ has group $\Gamma=J[3]$ acting by translations on
+$J$. The invariant fixed-determinant direct image is a direct
+summand after restoring determinant, with the evident shift.
+Hence its perverse sheaves are intermediate extensions from
+the smooth spectral locus. There they come from the exterior
+powers of the first cohomology of a Prym of dimension five,
+by the norm map and the determinant cover.
+
+\subsection{Nilpotent fields}
+We record some details since flags of nilpotents will later
+account for the kernel of a restriction. A rank-one nilpotent
+of square zero has saturated image $A$ after untwisting, and
+line quotient by its kernel mapping to $AL$. For a stable
+single pair the quotient has degree at least one and $A$
+degree at most zero. Thus $\deg A=0$ and the map is an
+isomorphism. We have
+\begin{equation}\label{eq:square}
+ 0\to R\to F\to AL\to0,\qquad R=\Lambda A^{-2}L^{-1},
+       \qquad 0\to A\to E\to F\to0 .
+\end{equation}
+The first extension must be nonsplit, since the inverse image
+of a positive subline of $F$ destabilizes. Conversely stability
+of $F$ implies stability of the pair. An invariant subbundle
+is either in the kernel, an extension of degree-zero lines,
+or contains the image generically. This proves the converse.
+The nonsplit extensions form a projective line bundle $F_L$
+over $J$, and after fixing the arrow the last extension varies
+in a rank-three vector bundle there. Only its zero section
+has unstable underlying bundle. Indeed a positive subbundle
+would have to split the quotient onto $F$.
+
+For a regular nilpotent the kernels of the first two powers
+give a flag with successive lines $A,M,R'$ of degrees $a,b,c$.
+We have $a\le0$, $a+b\le0$, $c\le b+1$, $b\le a+1$
+and $a+b+c=1$. Thus $(a,b,c)=(0,0,1)$, and
+\begin{equation}\label{eq:chain}
+ M=AL(-q),\qquad R'=ML,\qquad A^3=\Lambda L^{-3}(2q).
+\end{equation}
+The choices form a finite \'etale cover $D_L$ of $C$.
+With the adjacent arrows fixed, the extension parameters form
+successive affine bundles of dimensions two and two. Indeed
+the compatibility of the two adjacent extensions takes values
+in $\Ext^1(R',AL)$, and the component from $\Ext^1(M,A)$
+is an isomorphism since $R'=ML$. Choose freely the extension
+in $\Ext^1(R',M)$ and then the lift in a torsor for
+$\Ext^1(R',A)$. There are no strictly lowering automorphisms,
+and the possible additional field entry is in $H^0(AL/R')=0$.
+These descriptions hold for the \emph{flagged} schemes in
+families, using the surjective arrow or the moving simple
+zero. They identify the reduced strata of square-zero and
+regular fields as smooth of dimensions six and five respectively.
+Indeed forgetting the flag is proper on each indicated stratum
+by saturation as in \S\ref{sec:flags}. It is universally
+injective and unramified. With the field held fixed, even over
+dual numbers the required image line or kernel flag is forced
+over the generic point of $C$. A tangent to the flag of
+subbundles that is zero there is zero everywhere, since it
+is a section of a vector bundle. The proper unramified
+universally injective morphism is a closed immersion, with
+the reduced stratum as image since its source is smooth.
+
+This distinction is necessary. At $q$ in \eqref{eq:chain}
+the square of the field is zero. The derivative of the cubic
+coefficient, given up to sign by the trace against that square,
+therefore vanishes at $q$. The full zero fibre can have
+additional infinitesimal directions. We only use the reduced
+strata for Borel--Moore homology.
+
+For a stable triple the other field preserves the kernel flag
+of a regular nilpotent. It is generically a polynomial in it
+with zero constant. The component from $R'$ to $M(K_C/L)$
+vanishes because the normals differ, and then only the entry
+from $R'$ to $A(K_C/L)$ remains. This too vanishes since
+$L^3\ne K_C(q)$. Two proportional rank-one fields are excluded
+by the quotient argument for \eqref{eq:square}. Independent
+commuting rank-one nilpotents have both products zero and
+either a common image or a common kernel. In the first case
+$E/A$ embeds in $AL_+\oplus AL_-$ with colength one, by
+degrees and stability. Both projections must be onto since
+their kernels are invariant. The quotient at the modification
+point therefore uses both coordinates. In the second case
+the quotient line $D$ has degree one and
+$DL_+^{-1}\oplus DL_-^{-1}$ is the kernel, by the same
+degree bounds. At fixed determinant these families have
+dimension at most five and four respectively. For the first,
+choose the point, a ratio of nonzero coefficients and an
+extension of dimension three, with $A$ determined up to cube
+root. For the second only the two extensions of dimension two
+vary. In particular a general single square-zero pair admits
+no opposite field.

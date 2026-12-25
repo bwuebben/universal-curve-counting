@@ -1,0 +1,123 @@
+\section{What the restriction measures}\label{sec:image}
+
+Put $\cK=(R\pi_*\Phi)^\Gamma$. With $i_-:B_-\hookrightarrow B$
+write
+\[
+ \mathcal{F}^k(A)=H_c^k(B_-,i_-^* A),\qquad E^k=\mathcal{F}^k(\cK).
+\]
+The filtration $P_j$ is by the images from $ {}^p\tau_{\le j}$
+on $B$ before applying $\mathcal F$. We use the functors of
+mixed Hodge modules \cite{SaM}. For simultaneous dilation the
+function is homogeneous of degree two. Its vanishing cycles are
+monodromic along the orbits, which suffices for contraction to
+the vertex. For opposite scaling they are equivariant. Thus
+\begin{equation}\label{eq:braden}
+ E^k= H^k_{B_+}(B,\cK)
+    = H^k_{\pi^{-1}(B_+)}(X,\Phi)^\Gamma .
+\end{equation}
+Indeed Braden's theorem \cite[Theorem~1]{Br} identifies compact
+restriction on the attracting branch with ordinary corestriction
+on the repelling branch. Here this also follows by excision.
+The map restricting supports to the attracting branch compares
+the triangles for deleting $U_-$ on $B$ and on $B_-$. Both
+ordinary terms contract to the same stalk. On $B_-$ cohomology
+supported at zero equals compact cohomology. The last equality
+in \eqref{eq:braden} is proper base change. In particular we have
+two exact sequences at $E^k$,
+\begin{equation}\label{eq:triangles}
+\begin{aligned}
+ H^k_{\{0\}}(B,\cK)&\longrightarrow E^k
+                 \xrightarrow{\alpha_k} H^k(U_+,\cK),\\
+ H_c^k(U_-,\cK)&\xrightarrow{\beta_k}E^k
+                 \longrightarrow H^k(\cK_0).
+\end{aligned}
+\end{equation}
+The maps through $E^k$ from costalk to stalk compose to the
+usual map.
+
+\begin{lemma}\label{lem:image}
+In \eqref{eq:triangles}, $\ker\alpha_k=P_k$ and
+$\im\beta_k=P_{k-1}$. The filtration induced on $\im\alpha_k$
+agrees with the perverse filtration from $U_+$. In particular
+\[
+ \Gr^P_k E^k=I^k:=
+ \im\big(H^k_c(X,\Phi)^\Gamma\longrightarrow H^k(X,\Phi)^\Gamma\big).
+\]
+\end{lemma}
+\begin{proof}
+The costalk bound gives $\ker\alpha_k\subset P_k$, and the
+stalk bound gives $P_{k-1}\subset\im\beta_k$. A row
+$ {}^pH^j\cK$ on either puncture is pure of weight $j$ by
+projectivity and smoothness of $M_\pm$. Its cohomology in
+degree $e\ge0$ has weights at least $j+e+1$. Indeed take its
+intermediate extension to the origin. The stalk there vanishes
+in nonnegative degrees. By contraction the group in question
+identifies with degree $e+1$ of the costalk, giving the bound.
+Dually compact cohomology in $e\le0$ has weights at most
+$j+e-1$.
+
+Thus in degree $k$ the restriction to $U_+$ from the
+truncation through $k$ takes values in weights at least $k+1$.
+Its image from $P_k$ is zero by purity and strictness. Likewise
+$\im\beta_k/P_{k-1}$ embeds in $\mathcal F^k({}^p\tau_{\ge k}\cK)$
+and is covered there by weights at most $k-1$, so is zero.
+For $j\ge k$ project to $ {}^p\tau_{>j}\cK$. Its degree-$k$
+costalk vanishes, hence restriction to $U_+$ in this truncated
+problem is injective. This proves strictness on the image
+by the truncation triangle. For $j<k$ it follows from the
+weight bound. Finally the costalk and stalk on $B$ compute
+compact and ordinary cohomology by simultaneous contraction.
+Now use the composite in \eqref{eq:triangles}.
+\end{proof}
+
+\subsection{The determinant action}
+For the universal bundle $\mathcal E$ put
+$\bch=\ch(\mathcal E)\exp(-c_1(\mathcal E)/3)$. It descends
+regardless of a base twist. With $p\in C$ and $a\in H$ use
+\begin{equation}\label{eq:classes}
+ T=-\int_C\bch_2,\quad B_2=\bch_2|_p,\quad
+ G=\int_C\bch_3,\quad R=\bch_3|_p,\quad
+ p_i(a)=\int_C a\,\bch_i .
+\end{equation}
+A nonzero rational multiple of $T$ is relatively ample.
+Indeed Riemann--Roch for the determinant of cohomology of
+$\mathcal E(n)$ gives $-T+P(n)\lambda/3$ where $\lambda$ is
+the base part of $c_1$ and $P$ the Hilbert polynomial.
+The second term cancels in the Simpson polarization.
+
+\begin{proposition}\label{prop:lefschetz}
+There are canonical isomorphisms
+\[
+ \Gr^P_j E^{j+e}=\mathcal{F}^e({}^pH^j\cK),\qquad
+ T^a:\Gr^P_{-a} E^{-a+e}\xrightarrow{\sim}
+                \Gr^P_a E^{a+e}(a)\quad(a\ge0).
+\]
+The action on $I^\bullet$ is cup product. For $k\ge0$,
+$\im\alpha_k=T\im\alpha_{k-2}$.
+\end{proposition}
+\begin{proof}
+Here it matters which version of relative hard Lefschetz is
+used. The coefficient on the full space need not be pure.
+By \cite[(2.25), Theorem~6.9 and \S6.4]{BBDJS}, the oriented
+vanishing cycles carry the strong polarizations. Split off the
+generalized eigenvalue one of vanishing-cycle monodromy over
+$\Q$. On this part and its complement the ordinary weight
+centres after normalization are respectively zero and $-1$.
+The filtration on each is the shifted monodromy filtration,
+with the primitive pairings given by the duality and powers
+of the logarithm. Apply Saito's projective theorem for strongly
+polarized filtered modules \cite[Proposition~1(ii), p.~855,
+and \S5.3]{Sa} separately. One may embed over a smooth ambient
+base into a projective bundle by a relative power, using exact
+closed pushforward. This gives $T^a:{}^pH^{-a}\cK\simeq
+{}^pH^a\cK(a)$, also after the commuting invariant projector.
+
+On the page of perverse cohomology every differential lowers
+$j$ and commutes with raising. Such a map vanishes. A primitive
+at $-a$ is killed by $T^{a+1}$, which is injective below $-a$.
+Repeat on each page to obtain the first two assertions.
+Lemma~\ref{lem:image} is natural for cup product. Finally every
+symbol of index $j>k\ge0$ is a raise since $j>0$. Subtract
+lifts of these raises in descending order until the remainder
+belongs to $P_k$.
+\end{proof}

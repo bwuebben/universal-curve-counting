@@ -1,0 +1,134 @@
+\section{The two elliptic curves}\label{sec:geometry}
+
+Let $\Lambda_i=\mathbb Z+\tau_i\mathbb Z$ with $\operatorname{Im}\tau_i>0$
+and let $E_i=\mathbb C/\Lambda_i$, with origin $p$. On such a curve
+let $L_c$ be the line bundle with multipliers
+\[
+ \chi_c(\omega)=\exp\!\left(-2\pi i\,
+ \frac{\operatorname{Im}(\bar c\omega)}{\operatorname{Im}\tau}\right),
+ \qquad \omega\in\Lambda .
+\]
+The corresponding action on the total space sends $(x,a)$ to
+$(x+\omega,\chi_c(\omega)a)$. Choose $c_i\in E_i$ and unitary matrices
+$M_i$, writing
+\[
+ L_i=L_{c_i},\quad N_i=L_i\oplus L_i^{-1},
+ \quad v_i=M_i\binom10,\quad
+ \kappa_i=\frac{(v_i)_1(v_i)_2}{\det M_i}.
+\]
+The standing restrictions are
+\begin{equation}\label{eq:data}
+ 2c_1\ne0,\qquad c_2\ne0,\qquad \kappa_1\ne0 .
+\end{equation}
+We will write $E=E_1$, $L=L_1$, $c=c_1$ and $v=v_1=(v_a,v_b)^t$.
+
+\subsection{Gluing the tubes}
+Take the open tubes $V_i$ of radius $\varepsilon$ about the zero
+sections of $N_i$. Choose $r>\varepsilon$ smaller than the injectivity
+radius of either elliptic curve. Use the flat frames over the discs
+of radius $r$ about $p$. In coordinates $(x,y,w)$ the two maps to
+these tubes are
+\[
+ (x,y,w)\longmapsto (x,M_1(y,w)^t),\qquad
+ (x,y,w)\longmapsto (y,M_2(x,w)^t).
+\]
+Identify their images where both maps are defined, that is, where
+\[
+ |y|^2+|w|^2<\varepsilon^2,\qquad
+ |x|^2+|w|^2<\varepsilon^2.
+\]
+Denote the resulting complex threefold by $U$. The graph of the
+identification is closed in $V_1\times V_2$. Indeed, for a convergent
+pair of lifts the two base coordinates have absolute value at most
+$\varepsilon<r$, and membership in the respective tubes gives both
+strict inequalities at the limit. Thus the open gluing is Hausdorff.
+Unitarity makes the flat K\"ahler metrics agree. The three-form
+$dx\wedge dy\wedge dw$ extends to each tube, since the two fibre
+multipliers are reciprocal. The overlap is convex, so the classes
+of the zero sections freely generate $H_2(U,\mathbb Z)$.
+The two sections meet in the ordinary node with ideal $(xy,w)$.
+Write $C=E_1\cup E_2$.
+
+\subsection{A residue and a value}
+For $c\ne0$ there is a unique meromorphic section $\varphi_c$ of
+$L_c$ regular off $p$ with principal part $1/x$ in the flat frame.
+For later computations write
+\begin{equation}\label{eq:phi}
+ \varphi_c(x)=e^{2\pi i x\,\operatorname{Im}c/\operatorname{Im}\tau}
+ \frac{\theta'(0)\theta(x+c)}{\theta(x)\theta(c)}
+ =\frac1x+Z(c)+O(x),
+ \qquad Z(c)=\frac{\theta'(c)}{\theta(c)}
+          +2\pi i\frac{\operatorname{Im}c}{\operatorname{Im}\tau}.
+\end{equation}
+Here $\theta(x)=\theta_1(\pi x,e^{\pi i\tau})$, with derivatives
+in the period-one variable. The theta translations give the
+multipliers $\chi_c(1)$ and $\chi_c(\tau)$
+\cite[\S\S20.2, 20.5]{DLMF}. The divisor is $[-c]-[p]$.
+In particular $L_c$ has no cohomology, proving uniqueness.
+The function $Z$ is periodic and odd, and
+\begin{equation}\label{eq:derivative}
+ \frac{\varphi_c'(x)}{\varphi_c(x)}=Z(x+c)-Z(x).
+\end{equation}
+We use subscripts on $Z_i$ to specify the lattice.
+
+On $E_1$ allow a section of $N_1$ a simple pole in the $y$ direction
+with residue one. The unique resulting section is
+\[
+ n_v=(v_a\varphi_c,v_b\varphi_{-c}).
+\]
+Its $w$ component is regular and takes the value
+$\alpha_1=-2\kappa_1Z_1(c)$ at $p$, by the second row of $M_1^{-1}$.
+Define $\alpha_2=-2\kappa_2Z_2(c_2)$ on the other branch, using
+the $x$ direction for the pole. A normal section of $C$ on the
+first branch is such a meromorphic section with arbitrary residue,
+since the local generators are $xy,w$. Evaluation at the node
+records the residue and the regular value. Thus the two evaluation
+lines in the common normal fibre are spanned by $(1,\alpha_i)$.
+The normalization sequence gives
+\[
+ H^0(C,N_{C/U})=0\quad\Longleftrightarrow\quad\alpha_1\ne\alpha_2.
+\]
+
+There are three connected \'etale double covers of $E$, indexed
+by $h\in E[2]\setminus\{0\}$. Use the sublattice $\ker\chi_h$ and
+join the lift of $p$ at the origin to $E_2$. Denote the resulting
+map to $U$ by $f_h$. The normal sheaf here is the dual of the
+kernel of $f_h^*\Omega_U^1\to\Omega^1_{\operatorname{dom}(f_h)}$.
+The map is locally an embedding at every source point. Over the
+other lift of $p$ there is no modification of the normal bundle.
+
+The pullback of $L$ to the cover is nontrivial by $2c\ne0$. On
+this cover the section with a simple pole of residue one at the
+chosen lift is $(\varphi_c+\varphi_{c+h})/2$. The two terms have
+the same multipliers on the sublattice, and their residues cancel
+at the other lift. The inverse line has the analogous formula.
+Consequently the new constant and the criterion are
+\begin{equation}\label{eq:joined}
+ \alpha_1^h=-\kappa_1\big(Z_1(c)+Z_1(c+h)\big),\qquad
+ H^0(N_{f_h})=0\quad\Longleftrightarrow\quad\alpha_1^h\ne\alpha_2 .
+\end{equation}
+In each case the normal bundle on the modified elliptic branch
+has degree one. Matching the two values costs two in Euler
+characteristic. Hence when the two lines differ, the first
+cohomology of the normal sheaf vanishes as well.
+
+\begin{example}\label{ex:square}
+Take both lattices square, $\tau_1=\tau_2=i$, and
+$c_1=c_2=\sqrt{2}/5$. Put
+\[
+ M_1=\frac15\begin{pmatrix}3&-4\\4&3\end{pmatrix},
+ \qquad M_2=M_1\begin{pmatrix}1&0\\0&i\end{pmatrix}.
+\]
+Here $\kappa_1=12/25$ and $\kappa_2=-i\kappa_1$. Complex conjugation
+commutes with $Z$ on the square lattice by \eqref{eq:phi}.
+Each half-period is fixed modulo the lattice by conjugation, so
+$\alpha_1$ and all $\alpha_1^h$ are real. For $0<c<1/2$ real the
+theta product gives
+\[
+ Z(c)=\pi\cot(\pi c)+4\pi\sin(2\pi c)
+ \sum_{n\ge1}\frac{e^{-2\pi n}}
+ {1-2e^{-2\pi n}\cos(2\pi c)+e^{-4\pi n}}>0
+\]
+by \cite[(20.5.10)]{DLMF}. Thus $\alpha_2$ is purely imaginary and
+nonzero. This proves all four inequalities.
+\end{example}

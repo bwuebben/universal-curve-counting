@@ -1,0 +1,139 @@
+\section{The first discrepancy in the hook logarithm}\label{sec:hooks}
+
+We now keep all the exterior degrees. Give the coordinate functions
+$x,y$ weights $qt,t/q$ and the $g$ basis vectors of $\mathbb C^g$
+weights $u_\nu/t$. In length $m$ multiply the linearizations of
+$\mathcal A_m$ and $E_m$ by $t^{-ma}$. All characters of their
+cohomology, including that of $K_m$, use these conventions from now
+on. We use ordinary characters in exterior degree. Put
+\[
+ U_0=\prod_{\nu=1}^g u_\nu,\qquad
+ c=\frac{\prod_\nu(1+u_\nu q)(1+u_\nu/q)}{(1-qt)(1-t/q)},
+ \qquad C=-tU_0^{-1}c .
+\]
+Thus $c$ is the character of the translation factor in
+\eqref{eq:translate}. For a box of arm $i$ and leg $j$ in a Young
+diagram put $X_\square=q^{i+j+1}t^{i-j}$. With $R_\lambda=\sum i$,
+$S_\lambda=\sum j$ define
+\begin{align}
+ P(X)&=X^{1-g}\frac{\prod_\nu(1+u_\nu X)(1+u_\nu^{-1}X)}
+                          {(1-Xt)(1-X/t)},\qquad P(q)=C, \label{eq:P}\\
+ Z_m&=\sum_{\lambda\vdash m}
+ q^{-a(R_\lambda-S_\lambda)}t^{-a(m+R_\lambda+S_\lambda)}
+ \prod_{\square\in\lambda}P(X_\square). \label{eq:Z}
+\end{align}
+Over $\mathbb Q(q,t,\mathbf u)[[Q]]$ let $\psi_r$ raise
+$-q,-t,u_\nu,Q$ to their $r$th powers. Thus $\psi_2(q)=-q^2$.
+The functions $\Omega_m=\Omega_m^{(a)}(q,t;\mathbf u)$ are determined by
+\begin{equation}\label{eq:log}
+ 1+\sum_{m\ge1}Z_mQ^m
+ =\operatorname{Exp}\left(C\sum_{m\ge1}\Omega_mQ^m\right),
+ \qquad
+ \operatorname{Exp}(f)=\exp\left(\sum_{r\ge1}\frac{\psi_r(f)}r\right)
+\end{equation}
+for $f$ of positive $Q$-order. In particular $\Omega_1=t^{-a}$.
+We will compare \eqref{eq:log} with the same construction applied to
+the sheaves $\mathcal G_m^i$.
+
+\begin{lemma}\label{lem:fixed}
+For $Q'=-tQ/U_0$ one has
+\[
+ Z_m Q^m=(Q')^m\sum_i(-1)^i\operatorname{ch}H^i(Y_m,\mathcal A_m).
+\]
+\end{lemma}
+\begin{proof}
+The cohomology groups are finite modules over the coordinate ring
+of $B_m$. The two plane functions have positive $t$-degree, so the
+characters expand at $t=0$ with finite multiplicities. The fixed
+point formula for the Hilbert scheme of the plane
+\cite[Propositions 3.1 and 3.2]{Ha} expresses the Euler character
+as a sum over monomial ideals. A box contributes cotangent weights
+$(qt)^{i+1}(t/q)^{-j}=tX_\square$ and
+$(qt)^{-i}(t/q)^{j+1}=t/X_\square$. The tautological algebra has
+the monomials of the diagram as basis. The sums of their horizontal
+and vertical exponents equal the sums of arms and legs, respectively.
+This gives the determinant monomial in \eqref{eq:Z}, including the
+shift $t^{-ma}$. Finally
+\[
+ -\frac{t}{U_0}
+ \frac{\prod_\nu(1+u_\nu X)(1+u_\nu/X)}{(1-tX)(1-t/X)}
+ =P(X).
+\]
+Multiplication over the boxes proves the formula.
+\end{proof}
+
+\begin{lemma}\label{lem:cycles}
+Write $h_k=\operatorname{ch}H^{k-1}(X_k,E_k)$. Then
+\[
+ 1+\sum_{m\ge1}(Q')^m\sum_i(-1)^i
+       \operatorname{ch}\Gamma(B_m,\mathcal G_m^i)
+ =\operatorname{Exp}\left(C\sum_{k\ge1}t^{k-1}U_0^{1-k}h_k Q^k\right).
+\]
+\end{lemma}
+\begin{proof}
+Consider first blocks of one fixed size $k$. Their space of sections
+has character $c\,h_k$. Compute the projection onto permutation
+invariants by averaging traces. Choose a homogeneous weight basis.
+For an $r$-cycle only a tensor with the same basis vector at all
+$r$ places contributes to the trace. If its exterior degree is $d$,
+the sign of this contribution, including the Euler sign, is
+\[
+ (-1)^{(r-1)(ka+d+k-1)}\,(-1)^{r(k-1)}
+       =(-1)^{k-1+(r-1)(ka+d)}
+\]
+by \eqref{eq:sign}. For a vector of weight
+$q^At^B\mathbf u^{\mathbf b}$ we have $A+B\equiv ka+d\bmod 2$.
+Indeed the two plane functions contribute even sums, the shift
+contributes $-ka$ and the exterior characters contribute $-d$.
+Hence the signed cycle trace with its counting variable is
+$\psi_r((-1)^{k-1}c\,h_k(Q')^k)$, where $c\,h_k$ denotes a product
+and $\psi_r(Q')=(Q')^r$.
+
+The traces multiply over disjoint cycles, as one sees by placing
+each cycle on consecutive factors. Permutations with $b_r$ cycles
+of length $r$ for each $r$ have proportion
+$\prod_r(r^{b_r}b_r!)^{-1}$ in the corresponding symmetric group.
+Summing and then multiplying over $k$ gives the exponential with
+argument $\sum_k(-1)^{k-1}c\,h_k(Q')^k$. Substituting for $Q'$
+proves the assertion.
+\end{proof}
+
+\begin{theorem}\label{thm:log}
+Suppose all comparisons in lengths less than $m$ are isomorphisms,
+where $m\ge2$. Then
+\begin{equation}\label{eq:positive}
+ t^{1-m}U_0^{m-1}\Omega_m
+ =\operatorname{ch}H^{m-1}(X_m,E_m)+\operatorname{ch}K_m .
+\end{equation}
+In particular $\Omega_m$ belongs to
+$\mathbb Z_{\ge0}[q^{\pm1},t^{\pm1},u_1^{\pm1},\ldots,u_g^{\pm1}]$.
+\end{theorem}
+\begin{proof}
+The two series in Lemmas~\ref{lem:fixed} and \ref{lem:cycles}
+agree below degree $m$. At degree $m$ the actual Euler character
+minus the proposed one is
+\[
+ -(-1)^{m-2}c\,\operatorname{ch}K_m .
+\]
+Here the minus sign comes from the cokernel in \eqref{eq:exact}.
+In the coefficient of $Q^m$ of a plethystic exponential, the
+coefficient of $Q^m$ of its argument occurs once and every other
+term uses lower coefficients. Subtracting the arguments at this
+degree therefore gives
+\[
+ C\big(\Omega_m-t^{m-1}U_0^{1-m}h_m\big)
+ =(-t/U_0)^m(-1)^{m-1}c\,\operatorname{ch}K_m.
+\]
+This is \eqref{eq:positive}. Both terms on the right of
+\eqref{eq:positive} are finite characters.
+\end{proof}
+
+\begin{example}
+For $g=2$ and $a=0$, Proposition~\ref{prop:two} gives
+$\operatorname{ch}K_2=u_1u_2(q^2+1+q^{-2})$.
+The three polar coefficients contribute $t(q^2+1+q^{-2})$ to
+$\Omega_2$. They would be lost by replacing the logarithm by top
+cohomology alone. At the next length the proof would also require
+a description of what happens to these three coefficients in a
+product with a singleton.
+\end{example}

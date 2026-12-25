@@ -1,0 +1,84 @@
+\section{The ambient weight}\label{sec:count}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+Proposition~\ref{prop:family} gives the lower bound on $\chi(F)$
+and identifies the pairs attaining it. We first explain why the
+ambient germ for such a pair is $\mathfrak D$.
+In a flat family of pairs with support proper over the base, a
+surjective section stays surjective after shrinking the base.
+Indeed the projection of the support of its cokernel is closed.
+Thus the family is the structure sheaf of a flat family of compact
+subspaces, including over nonreduced bases. Conversely the
+universal family on the Douady germ has pure fibres by the preceding
+section, and its structure sheaf with unit section is a family of
+pairs. These operations are inverse. This identifies the local
+moduli functor at the given pair without imposing a cycle constraint
+on its deformations.
+
+For these germs we use the normal cone definition of Behrend's
+function \cite[\S1, Definition 1.4]{Be}. In a smooth embedding
+of a germ $X$ take the cycle
+\[
+ \mathfrak c_X=\sum_T(-1)^{\dim\pi(T)}
+                \operatorname{mult}_T[T_{\rm base}],
+ \qquad T_{\rm base}=\overline{\pi(T)},
+\]
+where $T$ runs through the components of the normal cone and
+$\pi$ is its projection to $X$. The function is the local Euler
+obstruction of this cycle. Only smooth supports occur below, so each
+contributes its coefficient on its support. The germs here are
+analytic germs of polynomial models. The cone computation is
+intrinsic also in the analytic category. Indeed after adding smooth
+ambient coordinates, the two embeddings are locally related by
+graph embeddings, by lifting each system of coordinates to the
+other ambient space. Subtracting the graph functions makes the new
+coordinates zero. This adds a vector space factor to the cone and
+preserves both multiplicities and projected supports.
+
+At a smooth point of the family the weight is $-1$. At either
+exceptional point put $I=(t\xi,\xi^2)$ in $\mathbb C\{t,\xi\}$.
+The normal cone has ring
+\[
+ \operatorname{gr}_I\mathbb C\{t,\xi\}
+   =\big(\mathbb C\{t,\xi\}/I\big)[A,B]/(\xi A-tB).
+\]
+Indeed multiplication by $\xi^j$ in degree $j$ identifies the
+Rees algebra of $(t,\xi)$ with that of $I$. The two generators
+of $(t,\xi)$ form a regular sequence, and reduction of the Rees
+algebra modulo $I$ gives the assertion. Over the punctured line
+the cone has multiplicity one. Over the origin it has a plane
+component. At its generic point $B$ is invertible, so
+$t=\xi A/B$ and the only remaining equation is $\xi^2=0$.
+The multiplicity is two. Thus
+\[
+ \mathfrak c_X=-[\xi=0]+2[0],\qquad \nu_X(0)=1 .
+\]
+Finally, $\chi_{\rm top}(E)=0$, and we have two exceptional points.
+Integration gives
+\[
+  -\chi_{\rm top}(E)+2\big(1-(-1)\big)=4 .
+\]
+\end{proof}
+
+\subsection{Comparison with the product surface}
+Let $S=E_1\times E_2$ and take the two elliptic axes in the zero
+section of $\operatorname{Tot}(K_S)$. The same cycle $2E_1+E_2$
+now has a different count. Both self-intersections are zero.
+The prescribed-cycle formula \cite[Theorem 1.2]{W} has component
+factors one and two choices of partition $\lambda$ on $E_1$.
+For $y=-q$ the node factor against the singleton on $E_2$ is
+\[
+ 1-(1-y)(1-y^{-1})\sum_{(i,j)\in\lambda}y^{j-i}.
+\]
+Indeed the Schur function of the singleton is the first power sum.
+For the row and the column, respectively, we obtain
+\[
+ y^2-y+y^{-1},\qquad y^{-2}-y^{-1}+y .
+\]
+The two terms of degree $-1$ cancel. The surface series is $q^{-2}+q^2$.
+In the glued threefold of Theorem~\ref{thm:main}, the direction
+of the second branch lies in neither degree-zero summand of the
+normal bundle of the first. This excludes the length-two
+intersection for those two ribbons and removes the $q^{-2}$ term.
+At the next order the two extra tangent directions contribute
+four to a family whose ordinary Euler characteristic is zero.

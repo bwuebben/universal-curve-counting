@@ -1,0 +1,103 @@
+\section{The elliptic family}\label{sec:family}
+
+We first describe the pairs with cycle $2E_1+E_2$ and smallest Euler
+characteristic. This step places no restriction on infinitesimal
+deformations of their supports.
+
+\begin{proposition}\label{prop:family}
+Under \eqref{eq:data} one has $\chi(F)\ge-1$. Equality holds
+precisely for the structure sheaves, with their unit sections,
+of a flat family of curves $Z_z$ indexed without repetition by
+$z\in E$. Each curve is a union of $E_2$ and a double structure
+on $E$. For $z\ne\pm c$ the double meets $E_2$ in length two.
+At $z=\pm c$ the intersection is reduced.
+\end{proposition}
+\begin{proof}
+The image of the section is the structure sheaf of a curve $Z$
+without embedded points by purity. Thus
+$\chi(F)=\chi(\mathcal O_Z)+\operatorname{length}(\operatorname{coker}s)$,
+as in the stable-pair description of Pandharipande and Thomas
+\cite[(1.7)]{PT}. Let $D$ be the closure of $Z$ away from $E_2$,
+obtained by removing the component on $E_2$ by saturation. This
+gives a pure double structure on $E$. The other component is $E_2$
+with its reduced structure, since it is generically reduced and pure.
+The surjection $\mathcal O_Z\to\mathcal O_{D\cup E_2}$ is an
+isomorphism because its kernel is supported at $p$.
+
+Generically the square of the ideal of $E$ vanishes on $D$, hence
+it vanishes everywhere by purity. Thus $I_E/I_D$ is a torsion-free
+rank-one quotient of $N_1^\vee$. It is a line bundle $M^\vee$,
+dual to a subbundle $M\subset N_1$. Conversely the quotient defines
+$D$, the first infinitesimal neighbourhood of $E$ in the total
+space of $M$. Such a double is called a ribbon. The union sequence
+gives
+\begin{equation}\label{eq:minimum}
+ \chi(\mathcal O_Z)=-\deg M-\ell,\qquad
+ \ell=\operatorname{length}(D\cap E_2)
+ =\begin{cases}2& M_p=\mathbb Cv,\\1&\text{otherwise}.\end{cases}
+\end{equation}
+Indeed the equations of the ribbon restrict to $y^2$ and a linear
+multiple of $y$ on $E_2$.
+
+A line subbundle has degree at most zero. In degree zero the only
+possibilities are the two summands, since $L^2$ is nontrivial.
+Both give $\ell=1$ by $\kappa_1\ne0$. This proves the bound.
+The only other way to attain it is $\deg M=-1$ and $M_p=\mathbb Cv$.
+Write $M\simeq\mathcal O_E(-[z])$. Its two maps to $L$ and $L^{-1}$
+are determined up to scalars by sections with simple zeros at
+$z-c$ and $z+c$ respectively. These zeros are distinct. Both maps
+must be nonzero for a subbundle, and their ratio is uniquely
+determined at $p$ unless $z=c$ or $z=-c$, when no ratio works.
+
+For $z\notin\{p,c,-c\}$ the line is spanned by the meromorphic section
+\begin{equation}\label{eq:line}
+ U_z(x)=\left(v_a\frac{\varphi_c(x-z)}{\varphi_c(-z)},
+              v_b\frac{\varphi_{-c}(x-z)}{\varphi_{-c}(-z)}\right).
+\end{equation}
+At $z=p$ use $n_v$ from Section~\ref{sec:geometry}. These lines vary
+holomorphically, including at $p$. Indeed, locally at $(x,z)=(0,0)$
+multiply \eqref{eq:line} by $(x-z)/(-z)$ to obtain a regular frame
+with limit $x n_v$. At a moving pole away from the origin multiply
+by $x-z$. Near the node the line has equation $w=f_z(x)y$ with
+$f_z(0)=0$, and the union has equations
+\begin{equation}\label{eq:lci}
+ w-f_z(x)y=0,\qquad xy^2=0 .
+\end{equation}
+These equations are flat in $z$. Away from the node the family is
+locally the double of a subbundle or the constant second branch.
+
+It remains to insert the two degree-zero ribbons. We check the
+limit at $z=c$ in the ideal of the union. Write $s=z-c$ and put
+$\ell_s=s(U_{z,2}a-U_{z,1}b)$, where $a,b$ are the two flat fibre
+coordinates on $N_1$. This is regular near the node. At $s=0$ it
+is a unit times $xb$, since $\varphi_c$ has a simple zero at $-c$.
+For every $s$ the coefficient of $y$ is divisible by $x$. Take
+the ideal
+\begin{equation}\label{eq:limit}
+ (\ell_s,xy^2,yw,w^2).
+\end{equation}
+For $s\ne0$ it gives \eqref{eq:lci}. For $s=0$ it gives the union
+of $(b,a^2)$ with the second branch. To see flatness, first divide
+by the three monomials in \eqref{eq:limit}. The resulting ring is
+$s$-torsion-free and the two fibre variables annihilate $\ell_s$.
+Every multiple of $\ell_s$ therefore has the form $h(x,s)\ell_s$.
+If this is divisible by $s$, then $h(x,0)xb=0$ in the monomial
+quotient. Its linear part in the fibre variables forces $h(x,0)=0$.
+The final quotient is still $s$-torsion-free, hence flat over the
+parameter disc.
+
+Away from the node the line tends to $L$, since after the same
+rescaling the first component is nowhere zero there in local frames
+of $\mathcal O_E(-[z])$. The limit at $-c$ exchanges the two
+summands and gives the ribbon in $L^{-1}$. This constructs the
+asserted family. Equation \eqref{eq:minimum} leaves no room for
+a nonzero cokernel of the section.
+\end{proof}
+
+The map from $E$ to the Douady space of $U$ is proper and injective
+on points. It is therefore a homeomorphism onto its image. We will
+determine the analytic germs of the ambient space along this image.
+The parameter $z$ identifies $E$ with $\operatorname{Pic}^1(E)$
+by $z\mapsto\mathcal O_E([z])$. At the two endpoints this parameter
+records the limit of the family, since the conormal quotient of the
+limiting ribbon itself has degree zero.

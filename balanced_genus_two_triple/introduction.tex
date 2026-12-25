@@ -1,0 +1,171 @@
+\section{Introduction}
+\enlargethispage{3pt}
+
+How much of the cohomology of sheaves on a multiple curve
+can be seen by moving the support? Consider three copies of
+a smooth genus-two curve $C$ in the total space of two line
+bundles of canonical product. We call the cycle $3[C]$ the
+triple and the choice of normals balanced when both have
+degree one. For a general such choice the cycle can move in
+two families.
+Each is an affine three-space of cubic equations and the two
+meet only at the triple curve. A class taken with compact
+supports over the first family restricts to the triple curve.
+Since the second base contracts to the triple curve, ordinary
+cohomology on it is calculated at the vertex. We can therefore
+restrict further to the punctured second family.
+We determine the image of this map, including the degree in
+which each class occurs in the perverse filtration.
+
+The distinction is already substantial in one degree. In
+degree $-1$ there are seven copies of $H^1(C)$. Three reach
+the other family, two come from compact supports away from
+the triple curve in the first family, and two remain in the
+image of compact in ordinary cohomology. An intersection
+calculation that seems to give \emph{four} copies reaching
+the other family explains one of the difficulties of the
+problem.
+
+\subsection{The two degrees}
+Let $C$ be smooth projective of genus two over $\C$. Choose
+$L_+$ general of degree one and put $L_-=K_C L_+^{-1}$.
+Fix $\Lambda\in\operatorname{Pic}^1(C)$. Let $X$ parametrize
+stable pure one-dimensional sheaves of proper support on
+$\operatorname{Tot}(L_-\oplus L_+)$ of class $3[C]$ whose
+pushforward to $C$ has determinant $\Lambda$. Use slope
+stability for the polarization from $C$ and remove scalar
+automorphisms. Set $J=\operatorname{Pic}^0(C)$ and
+$\Gamma=J[3]$, acting by tensor product.
+
+The support morphism $\pi:X\to B$ records the spectral cycle.
+Its base is the union of
+\[
+ B_\pm=H^0(C,L_\pm^2)\oplus H^0(C,L_\pm^3)
+\]
+at their origins. Let $\Phi$ denote the perverse sheaf of
+vanishing cycles with the orientation from the polar
+presentation of \S\ref{sec:fixed}. Its normalization on either
+punctured branch is $\Q[8](4)$ upstairs. Write
+$\cK=(R\pi_*\Phi)^\Gamma$ and take
+\[
+ E^k=H^k_c(B_-,\cK|_{B_-}),\qquad
+ E^{j,e}=\Gr^P_j E^{j+e}.
+\]
+Here $P$ comes from perverse truncation on the \emph{whole}
+base before restriction. We refer to $e$ as residual degree.
+We want to distinguish how much of total degree comes from
+variation along a fibre and how much comes from the base.
+Over a smooth spectral curve the fibre with determinant fixed
+is a torsor under a Prym of dimension five. The shifts are
+then $j=i-5$ for fibre degree $i$ and $e=b-3$ for base
+degree $b$. What makes these conventions useful at the triple
+curve is that residual degree zero has a description without
+any choice of branch.
+
+Put $H=H^1(C,\Q)$, $V=\Lambda^2_0 H$ the kernel of contraction,
+$S=\operatorname{Sym}^2 H$, and
+$\chi_a=q^{-a}+q^{-a+2}+\cdots+q^a$. A type in weight $k$
+is Tate twisted to that weight. Thus $\one$ in even weight
+$k$ denotes $\Q(-k/2)$.
+
+\begin{theorem}\label{thm:main}
+For general ordered normals as above, $E^{j,e}$ is pure of
+weight $j+e$. Its Hodge structures are given by the following
+table. Each entry is a polynomial in perverse degree $q$.
+A column $r>0$ occurs in both residual degrees $r$ and $-r$.
+\begin{equation}\label{eq:answer}
+\begin{array}{c|cccc}
+ & e=0&|e|=1&|e|=2&|e|=3\\ \hline
+ \one&\chi_4+\chi_2+2\chi_0&\chi_3+\chi_1&\chi_2&\chi_5\\
+ H&\chi_3+\chi_1&\chi_2+\chi_0&\chi_3&0\\
+ V&\chi_2&\chi_1&0&0\\
+ S&\chi_0&0&0&0
+\end{array}
+\end{equation}
+Each $\chi_a$ is a Lefschetz string for the determinant class.
+There are canonical isomorphisms
+\[
+ E^{k,0}\simeq
+ \im\big(H^k_c(X,\Phi)^\Gamma\longrightarrow H^k(X,\Phi)^\Gamma\big).
+\]
+This image has dimension $59$, of which $19$ occur in degree
+zero. Each strict sign of residual degree accounts for $57$ dimensions.
+\end{theorem}
+
+\subsection{A test that loses a column}
+We explain how the numbers can be found without knowing the
+table in advance. Scale the two fields with opposite weights.
+Localization counts $173$ dimensions in all, with the total
+degrees given in \eqref{eq:available}. It forgets the maps
+between the two branches. Write $M_+$ for the space over
+$B_+\setminus0$. The missing information is in the restrictions
+\[
+       \alpha_k:E^k\longrightarrow H^{8+k}(M_+,\Q)^\Gamma(4).
+\]
+The kernel is exactly $P_k$. Indeed a punctured row in
+nonnegative residual degree has weights too high to receive
+classes from $E^k$, and the costalk at the vertex accounts
+for the reverse inclusion. Thus these images give the
+negative residual degrees. Exchanging the branches gives
+the positive ones by duality. Subtracting both determines
+the compact image.
+
+On $M_+$ there are universal Chern classes. For example, take
+the normalized second Chern character of the pushforward
+bundle on $C$, and evaluate at a point, slant by $H^1(C)$,
+or integrate over $C$. These give $B_2,p_2,-T$ respectively.
+Use $p_3,G$ for the slant and integral of the third character.
+In ordinary degree seven the candidates are
+\[
+                 T^2p_2,\qquad Tp_3,\qquad Gp_2,\qquad B_2p_2.
+\]
+Why are there no other classes in the image? Integration along the opposite field takes the problem
+to homology of the nilpotent cone. For a regular nilpotent
+use its kernel flag, and for a nonzero field of square zero
+use its image line. The corresponding supported classes
+reach the opposite puncture only where the opposite field
+preserves the flag. On integral cubic curves this is
+impossible. Removing such classes leaves the zero field,
+where the cohomology of the stable bundle space is generated
+by universal classes. One has to put back both reducible curves
+and unstable bundles. The latter first affect the calculation
+in ordinary degree six.
+
+Why do only three candidates survive? Divide $M_+$ by scaling
+to integrate on a proper sevenfold. Pair the four classes
+against themselves using a symplectic pair on $C$. The
+determinant is $343/36$. But the quotient has a new class
+$h$, the first Chern class of the scaling character. The last
+candidate is divisible by $h$ and pulls back to zero.
+Pairing instead with classes annihilated by $h$ detects the
+first three with determinant $7/4$. This is the last degree
+in which a new outgoing class can occur. Relative hard
+Lefschetz on the full vanishing complex determines all the
+higher ranks.
+
+\subsection{Context and comparison}
+The use of vanishing cycles and a support morphism follows
+the approach to curve counting of Maulik and Toda \cite{MT}.
+Local curves admit critical presentations \cite{KM,KK}.
+For the double in \cite{W2} the two supports are lines and
+the punctured calculation is over a single scaling orbit.
+At multiplicity three the quotient base is a surface. Its
+discriminant and the monodromy of the Prym now enter even
+in deciding whether a universal class is zero.
+
+The three partitions of three give an independent prediction.
+Take their hook products, subtract the contributions of lower
+multiplicities by the plethystic logarithm and remove the
+common corner factor. We show in \S\ref{sec:assembly} that
+the resulting Laurent polynomial agrees with \eqref{eq:answer}
+with variable $t$ in residual degree and both curve variables
+retained. Using the analytic theorem of \cite{W3} as an additional
+input identifies this polynomial with the normalized character
+of a twisted Dirac kernel on the centred Hilbert scheme of
+three points of the plane. The comparison
+is at determinant power zero. The geometric calculation makes
+no use of the analytic formula. It also leaves a question
+that characters cannot answer. In the middle of the table
+there are four scalar copies, two belonging to longer strings
+and two primitive. Which representatives on the Hilbert
+scheme should correspond to the two primitive classes?

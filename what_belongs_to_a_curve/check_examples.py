@@ -72,3 +72,52 @@ assert e_hilbert_square == 104
 assert -4*e_surface == -52
 assert 3*e_hilbert_square + 6 + 2 + 2 == 322
 print("Pencil arithmetic agrees.")
+
+# The double. In the letter model the map sends c to f. The
+# associated graded sets only that entry to zero.
+from sympy import zeros, Rational, simplify, sqrt, atan, pi, diff
+
+arrows = zeros(6)
+for i,j in [(0,1),(1,2),(2,5),(3,4),(4,5)]:
+    arrows[j,i] = 1
+assert [(arrows**i).rank() for i in range(1,5)] == [4,2,1,0]
+arrows[5,2] = 0
+assert [(arrows**i).rank() for i in range(1,5)] == [4,2,0,0]
+assert 4*Rational(1,2)**3 == Rational(1,2)
+S = 1+q**2+q**-2
+pole = (u/t)*(v/t)*((q*t)**2+t**2+(t/q)**2)
+assert cancel(t*pole/(u*v)-t*S) == 0
+ordinary = cancel(balanced-t*S)
+assert cancel(ordinary-S/t-4) == 0
+assert ordinary.subs({q:1,t:1}) == 7
+print("Cube, normalized pole and other seven weights agree.")
+
+# The triple. Forget handle weights in the Hodge table. The rows
+# below enumerate, for each type, its Lefschetz lengths minus one.
+types = (1,4,5,10)
+rows = [((4,2,0,0),(3,1),(2,),(0,)), ((3,1),(2,0),(1,),()),
+        ((2,),(3,),(),()), ((5,),(),(),())]
+def character(row):
+    return expand(sum(dim*sum(q**j for a in strings for j in range(-a,a+1,2))
+                      for dim,strings in zip(types,row)))
+polys = [character(row) for row in rows]
+assert [p.subs(q,1) for p in polys] == [59,32,19,6]
+table = expand(polys[0]+sum(polys[i]*(t**i+t**-i) for i in range(1,4)))
+assert table.subs({q:1,t:1}) == 173
+assert table.coeff(q,5) == t**3+t**-3
+assert polys[0].coeff(q,0) == 19
+assert [sum(polys[abs(e)].coeff(q,-1-e) for e in group)
+        for group in [range(-3,0),[0],range(1,4)]] == [12,8,8]
+print("Triple, perverse extremes, middle and degree minus one agree.")
+
+# Single elliptic crossing. Here q records the Euler characteristic.
+def node(y, content):
+    return 1-(1-y)*(1-1/y)*sum(y**c for c in content)
+assert expand(node(-q,(0,1))+node(-q,(0,-1))) == q**-2+q**2
+assert -0+2*(1-(-1)) == 4
+# Prepared energy. The antiderivative vanishes at zero.
+E = symbols("E",positive=True)
+cdf = 2/pi*(atan(sqrt(E))+sqrt(E)/(1+E))
+assert simplify(diff(cdf,E)-2/(pi*sqrt(E)*(1+E)**2)) == 0
+assert simplify(cdf.subs(E,1)-Rational(1,2)-1/pi) == 0
+print("Surface cancellation, weight jump and energy CDF agree.")

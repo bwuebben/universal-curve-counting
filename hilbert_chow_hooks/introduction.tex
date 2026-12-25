@@ -1,0 +1,151 @@
+\section{Introduction}
+
+Let two points of the plane approach one another. Write $\xi,\eta$
+for the differences of their coordinates. The tensor $d\xi\otimes d\xi$
+and the form $d\xi\wedge d\eta$ are both unchanged when the points
+are interchanged. On the Hilbert scheme the direction of approach
+is retained. In the chart with direction $B=\eta/\xi$ and transverse
+coordinate $A=\xi^2/4$ we have
+\[
+ d\xi\otimes d\xi=\frac{dA\otimes dA}{A},
+ \qquad
+ d\xi\wedge d\eta=2\,dA\wedge dB.
+\]
+The tensor has a pole. In fact, with one differential in each of
+two exterior algebras, the three coefficients of a binary quadratic
+form measure exactly the failure of extension.
+
+There is a version of this question in every cohomological degree.
+For instance, place a length-two subscheme at one point and a
+singleton at another. A first cohomology class of the double can be
+multiplied by a section at the singleton. Does the product extend
+when the singleton meets the double? The locus where the two
+positions agree has codimension two in the space of positions.
+Hartogs extension there gives a natural candidate for the answer.
+The calculation above explains why it is necessary to check the
+answer on the Hilbert scheme itself.
+
+\subsection{The extension problem}
+Let $S=\mathbb A^2_{\mathbb C}$ and let
+$\pi_m\colon Y_m=\operatorname{Hilb}^m S\to B_m=\operatorname{Sym}^m S$
+be the Hilbert--Chow morphism. Write $V_m$ for the tautological
+algebra, with fibre $H^0(\xi,\mathcal O_\xi)$ at a subscheme $\xi$,
+and $L_m=\det V_m$. Fix integers $g\ge0$ and $a$. Set
+\[
+ \mathcal A_m=L_m^{-a}\otimes
+       \bigwedge\nolimits^\bullet(\Omega^1_{Y_m}\otimes\mathbb C^g),
+ \qquad
+ \mathcal R_m^i=R^i\pi_{m*}\mathcal A_m,\qquad
+ \mathcal H_m=\mathcal R_m^{m-1}.
+\]
+The $g$ copies have independent exterior degrees. The extension maps
+preserve these degrees. Over a cycle with $s$ distinct points the fibre has
+dimension $m-s$. In degree $i=m-s$ every one of the $s$ factors
+must therefore contribute its top direct image. This determines
+$\mathcal R_m^i$ on the open set $O_i$ of cycles with at least $m-i$
+positions.
+
+There is a canonical candidate $\mathcal G_m^i$ on the whole
+symmetric product. For each partition of $m$ into $m-i$ parts,
+take the exterior product of the $\mathcal H_k$ for its parts $k$,
+push forward by addition of cycles, and take invariants under
+permutations of equal parts with the signs in \eqref{eq:sign}.
+Sum over the partitions. In particular
+$\mathcal G_3^1$ is the direct image of
+$\mathcal H_2\boxtimes\mathcal H_1$ by addition. We show that
+$\mathcal G_m^i$ is the direct image of $\mathcal R_m^i|_{O_i}$
+by the open immersion. Thus restriction gives a comparison
+$\Phi_m^i\colon\mathcal R_m^i\to\mathcal G_m^i$.
+We say that extension holds in length $m$ if all these comparisons
+are isomorphisms.
+
+Let $X_m\subset Y_m$ be the subscheme of mean zero, and
+$F_m=\pi_m^{-1}(m[0])\subset X_m$ the punctual fibre. Their
+dimensions are $2(m-1)$ and $m-1$, respectively. Define
+\[
+ E_m=L_m^{-a}|_{X_m}\otimes
+       \bigwedge\nolimits^\bullet(\Omega^1_{X_m}\otimes\mathbb C^g),
+ \qquad
+ \iota_m\colon H^{m-1}_{F_m}(X_m,E_m)\longrightarrow H^{m-1}(X_m,E_m).
+\]
+
+\begin{theorem}\label{thm:extension}
+Suppose extension holds in every length less than $m$, where $m\ge2$.
+Then $\Phi_m^i$ is an isomorphism for $i\ne m-2$. In degree $m-2$
+it is injective. Its cokernel is obtained from the finite-dimensional
+module $\ker\iota_m$ by restoring the plane of translations and its
+$g$ exterior algebras of forms. In particular extension holds in
+length $m$ if and only if $\iota_m$ is injective.
+\end{theorem}
+
+The reason for the single exceptional degree is the difference
+between two codimensions. To bring $s$ positions together costs
+$2(s-1)$ equations in the space of positions. On the Hilbert
+scheme the entire inverse image of the small diagonal has
+codimension $m-1$. Removing it first, we can compute cohomology
+through degree $m-2$ from the products on the complement. When
+we put it back, the restriction sequence reaches the first
+possible group with support in precisely the next degree.
+
+\begin{theorem}\label{thm:range}
+Let $g\ge2$. Extension holds through length three for $a\ge g-1$.
+It holds in every length for $2a>3(g-1)$.
+\end{theorem}
+
+The bound $a\ge g-1$ is necessary even in length two. Each exterior
+algebra can supply one pole in a square root of the transverse
+coordinate. The determinant twist absorbs $a$ such powers and
+invariance excludes a remaining simple pole. In higher lengths
+we bound the weights of the group with punctual support by
+restricting to a single affine chart and interchanging the two
+coordinates of the plane. In the range of the second
+assertion this proves vanishing from length four onwards. At three
+points and $a=g-1$ we exhibit $2g-1$ independent classes with
+punctual support. We must show that none of their nonzero linear
+combinations, or indeed any other nonzero supported class, vanishes
+in ordinary cohomology.
+
+\subsection{What the logarithm counts}
+The fixed point formula for the Euler characteristics of
+$\mathcal A_m$ gives a sum over Young diagrams. When $a=g-1$ this
+is the unpunctured hook series of Carlsson and Rodriguez-Villegas
+\cite{CRV} after a change of variables. A logarithm that removes
+symmetric products should leave the contribution of a single
+position. But products enter this prescription even when they fail
+to extend. What becomes of a missing product?
+
+Let $\Omega_m$ be the coefficient in the plethystic logarithm
+after division by the translation factor, with the conventions
+of \eqref{eq:P}--\eqref{eq:log}. Under the shorter length hypothesis
+of Theorem~\ref{thm:extension}, Theorem~\ref{thm:log} gives, up to
+an explicit monomial, the ordinary character of
+\[
+ H^{m-1}(X_m,E_m)\ \oplus\ \ker\iota_m .
+\]
+The obstruction has a positive sign because a missing class is
+subtracted one degree below the top. Thus for $a\ge g-1$ we
+obtain an algebraic proof of positivity through length four,
+including the length where injectivity is still unknown in
+general. The analytic argument of \cite{W1} gives positivity in
+every length. The question here is which individual coherent
+direct images account for the logarithm.
+
+Conversely the logarithm helps settle extension. At three points
+and $a=g-1$ it bounds $\dim H^2(X_3,E_3)$ from above. The
+algebraic quotient of \cite{W2} bounds this same dimension from
+below by the dimension of invariant rank-three Hitchin cohomology.
+The arithmetic calculation in that paper identifies the two
+bounds. Every missing product would make the upper bound strict.
+This proves the first assertion of Theorem~\ref{thm:range} at the
+boundary, and taking degree zero in additional exterior factors
+gives the other twists.
+
+For one exterior algebra without the determinant twist, Fu
+\cite[Proposition 5.6]{Fu} gives a derived decomposition by Hodge
+modules. The example of two points shows what changes on tensoring
+two algebras of forms. We work with the individual cohomology
+sheaves throughout. Another use of local cohomology for hook
+series occurs in Mellit's conjecture \cite[Conjecture 5.3]{Me}
+with support over cycles on a line. Here the support consists of
+subschemes concentrated at one specified point, and the map that
+forgets this support is part of the question.

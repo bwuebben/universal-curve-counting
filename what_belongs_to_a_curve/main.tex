@@ -26,30 +26,31 @@ pdfauthor={Bernd Johannes Wuebben},pdfsubject={A programme in enumerative and eq
 \newcommand{\zen}[1]{\href{https://doi.org/10.5281/zenodo.#1}{doi:10.5281/zenodo.#1}}
 \title[What belongs to a curve?]{What belongs to a curve?\\ Multiple covers, circle exchange\\ and elementary states}
 \author{Bernd Johannes Wuebben}
-\date{December 23, 2026\protect\endgraf\noindent\hspace*{1em}This version: December 23, 2026}
+\date{December 23, 2026\protect\endgraf\noindent\hspace*{1em}This version: December 25, 2026}
 \subjclass[2020]{14N35 (primary); 14C05, 14F43, 53D45, 81T30 (secondary)}
 \keywords{Universal curve counting, local curves, stable pairs, BPS states, circle exchange}
 \begin{document}
 \begin{abstract}
-A curve in a Calabi--Yau threefold can be isolated even when
-its double moves in two families. Which contributions of the double
-belong to the original curve? For a balanced local curve of genus
-two, replacing scalar by antidiagonal normal weights subtracts two
-copies of the genus-four class in the universal cycle algebra.
-We describe the two families and recover the numerical image of
-this difference by removing the charge-one contribution from the
-partition function. The antidiagonal factors give an integral
-product for compact Calabi--Yau threefolds.
-For balanced local curves of positive genus, exchanging two fixed
-loci in a fivefold interchanges the counting and rotation variables
+An isolated curve can have moving doubles. Which contributions
+of the doubles belong to the original curve? We survey this
+question for local curves with normal bundle split into two
+lines of degree $g-1$ and canonical product, where $g$ is the
+genus. In genus two, replacing equal normal weights by opposite
+weights subtracts two genus-four classes in the rational
+universal cycle algebra. We recover the numerical difference
+by removing the charge-one contribution. Opposite weights give
+an integral product on smooth projective threefolds with trivial
+canonical bundle and $H^1(\OO)=H^2(\OO)=0$. In positive genus
+circle exchange interchanges counting and rotation variables
 in the modified stable-pair index over the Picard variety.
-The genus-four coefficient reappears in a character with two
-gradings. For the general balanced genus-two double the perverse
-filtration on the support map separates two triplets which the
-numerical count combines. We explain why the orientation matters,
-how square-integrable spinors enter the problem in every charge,
-and what one would have to show to identify the triplets with
-bound states of two wrapped membranes.
+We describe an obstruction to identifying a geometric
+operator with spatial raising for stable sheaves on a general
+genus-two double. We fix a determinant of degree one, use the
+global critical chart orientation and take two-torsion invariants
+in compactly supported vanishing cohomology over one branch.
+Multiplication by the normalized determinant
+class has nonzero cube on this space. Its cube vanishes on the
+perverse graded space, which carries two triplets and four singlets.
 \end{abstract}
 \maketitle
 
@@ -115,6 +116,20 @@ information from the geometry of the support map?
 We shall follow the integer $-2$ from a difference of
 classes to a coefficient of a character and finally to a test of
 what it means for two particles to be bound.
+
+Here is one way in which the test can fail even when all
+multiplicities are right. The predicted character for the double
+has the weights of two spatial spin-one triplets and four singlets.
+Spatial raising cubed must therefore vanish. Yet on the ten
+vanishing cohomology classes of the sheaf problem the candidate
+raising operation has a nonzero cube. Only on passing to the
+graded space of the support filtration does this cube vanish.
+Moreover, the bundle used to compute the character on the centred
+Hilbert scheme of two points of the plane has only seven dimensions
+in first coherent cohomology. A pole at the collision of two points
+accounts for the other three. In Sections~\ref{sec:ten}
+and~\ref{sec:dirac} we explain the calculations of \cite{norms,extensions}. They give two reasons for specifying
+the space on which an operation is to act.
 
 \subsection*{Where the two families come from}
 Write $K=K_C$ and let $\iota$ be the hyperelliptic involution.
@@ -640,7 +655,8 @@ Jacobian. Write $\pi$ for the proper support map, $\phi$ for the
 oriented perverse sheaf of vanishing cycles, and $B_{\rm sp}$ for
 the spectral base. The reduced support consists of the two axes
 of Figure~\ref{axes}. Let $i:B_-\hookrightarrow B_{\rm sp}$ be
-the inclusion of the axis on which the first field is nilpotent.
+the inclusion of the axis on which the first field is nilpotent,
+selected by the limit at infinity for weights $(1,-1)$.
 Put $\mathcal F=(R\pi_*\phi)^\Gamma$.
 
 There are two operations to perform. First filter the direct image
@@ -670,11 +686,21 @@ coordinate axes. Thus there are \emph{three} branches upstairs
 over the \emph{two} branches of the cycle space.
 
 The middle cohomology of a smooth Prym surface has dimension six.
-The specialization and gluing maps at the common surface have rank
-five in the middle calculation. One line, represented by the ample
-class, survives from the six. Keeping the central contribution gives
-the following ranks. The entries are dimensions at fixed perverse
-degree $j$ and residual degree $e=k-j$.
+Call the common surface $\Theta_0$ and its two normal classes
+in the completed Prym families $n_\pm$. In the middle calculation
+the two gluing maps are quotients
+\[
+ H^2(\Theta_0)^\Gamma/\langle n_\pm\rangle
+       \longrightarrow H^2(\Theta_0)^\Gamma/\langle n_+,n_-\rangle
+\]
+of rank five, with six-dimensional sources identified with
+the middle cohomologies of the Pryms \cite[Lemma~5.1]{double}.
+On the minus axis we retain the kernel of the plus map in
+degree $-1$ and the dual of the kernel of the minus map in degree
+$1$. Each kernel is spanned by the image of the ample class from
+the stable bundle space. Including the central contribution gives
+the following dimensions at perverse degree $j$ and residual
+degree $e=k-j$.
 \begin{center}
 \begin{adjustbox}{max width=\linewidth}
 \begin{tabular}{crrrrr}
@@ -710,23 +736,131 @@ by a nontrivial sign system from the determinant. This replaces
 $\Gamma$-invariants by another character space. Each of the
 fifteen alternatives gives just $q^{-1}+q$ in the reduced answer.
 The agreement with \eqref{ten} concerns graded dimensions.
-It gives neither a preferred splitting of the filtration nor a
-map to a second space of states.
+It leaves open both the splitting of the filtration and the
+construction of a map to a second space of states.
 
-There is a sharp next test. For general balanced lines in genus
-two at charge three, the coefficient at each of $q^5$ and $q^{-5}$
-should be $t^3+t^{-3}$. An extra class supported at the origin
-could supply a term of weight zero. In degree one a calculation
-in progress excludes two possible sources of such a class.
-On a seven-dimensional family a loop reverses the orientation
-local system. On the locus of bundles with both fields zero the
-decisive fact is connectedness of the locus admitting at least
-two independent trace-free fields in one normal direction.
-A power of a relative ample class then pairs the two extreme
-perverse degrees. This argument gives the predicted outer
-coefficients subject to verification of the equivariant
-oriented critical structure and the naturality of the
-vanishing-cycle identifications. The middle degrees remain open.
+\subsection*{A third multiplication}
+
+Keep the minus axis and the same global critical chart and
+orientation as in the table. We trivialize the fixed vanishing
+line of the scalar quadratic form at this presentation and
+extend scalars to $\C$. This makes no identification between
+orientations in different presentations. There is a test of a proposed
+splitting which uses just the bottom and top entries of the table.
+For a local universal bundle $\mathcal E$ on $C$ times the moduli
+space, define the normalized determinant class $T$ and its action $L$ by
+\[
+  T=-\frac14\int_C\operatorname{ch}_2(\operatorname{End}_0\mathcal E),
+  \qquad L=T\smile - .
+\]
+The adjoint bundle is global. On the perverse graded space $L$
+raises $j$ by two at fixed $e$. It gives exactly the two triplets.
+In particular $L^3$ acts there by zero. What is $L^3$ on
+$\mathcal H$?
+
+In \cite[Thm.~1.1 and Lemma~2.1]{norms} the two extreme groups
+in degrees $-3$ and $3$ are identified with the unit and point
+lines on $N=SU_C(2,\Lambda)$, the space of stable bundles of
+the fixed degree-one determinant $\Lambda$. One first removes sixteen sections of the minus branch and
+then sixteen planes of nilpotent fields in the other direction.
+Their invariant contributions lie in intermediate degrees.
+On the remaining stable locus a restriction and a Gysin map
+cancel the extra terms at the crossing. This identifies the extreme
+map with the cube on $N$. Now $N$ is the intersection of two
+quadrics in $\PP^5$, and $4T|_N=c_1(TN)=2H$ with $H$ the
+hyperplane class. Hence
+\[
+              \int_N (T|_N)^3=\frac18\int_N H^3=\frac12 .
+\]
+The two nontrivial Jordan blocks on $\mathcal H$ have lengths
+four and two. Any map intertwining $L$ with spatial raising
+on the proposed ten must kill the image of this cube.
+
+Which subspaces should one use to recover the triplets?
+Consider the maps
+\[
+ H^*_c(B_{\rm sp},\mathcal F)\xrightarrow{\alpha}\mathcal H
+        \xrightarrow{\beta}H^*(B_{\rm sp},\mathcal F).
+\]
+The first restricts to the closed axis. The second restricts
+to the origin, which computes ordinary cohomology by contraction.
+Their ranks are seven and seven and the composite has rank four.
+In degree $k$, $\ker\beta=P_{k-1}$ and
+$\operatorname{im}\alpha=P_k$. The quotient of the latter by
+the former is the four-dimensional image of compact supports in
+ordinary cohomology. The two triplets are a subspace and a quotient.
+
+In an auxiliary Witten deformation of the critical function one
+can find these subspaces by measuring lengths
+\cite[Thm.~1.2]{norms}. Use a cylindrical metric near the zero
+level at infinity and a perturbation of strength $\lambda>0$
+with opposite slopes at the two ends. For a fixed nonzero class
+the harmonic norm has the following behaviour as $\lambda$ tends
+to zero.
+\[
+\begin{array}{c|c}
+ \ker\beta & \text{of order }\sqrt\lambda\\
+ \operatorname{im}\alpha\setminus\ker\beta & \text{positive finite limit}\\
+ \mathcal H\setminus\operatorname{im}\alpha & \text{of order }1/\sqrt\lambda
+\end{array}
+\]
+Thus the norm of $L^3$ has order $\lambda$ even though its
+coefficient is still $1/2$. The filtration retains ten dimensions,
+whereas the harmonic space at zero parameter has only four.
+To use this construction for particles one would have to derive
+the metric and the behaviour at infinity independently.
+
+\subsection*{The middle of the triple}
+
+Take the general ordered pair of degree-one lines again and
+replace the double by $3[C]$. In the fixed degree-one determinant
+problem take $\operatorname{Jac}(C)[3]$-invariants. The following
+calculation uses the orientation from the critical presentation by
+polar parts in \cite[\S3]{cubic}.
+The two bases are now the affine three-spaces
+$H^0(C,L_\pm^2)\oplus H^0(C,L_\pm^3)$, meeting at the origin.
+Truncate on their union before taking compact supports on the
+minus branch as before.
+
+Write $\chi_i=q^{-i}+q^{-i+2}+\cdots+q^i$. After forgetting
+the action on the handles, the ranks in \cite[Thm.~1.1]{cubic}
+give the following polynomials in $q$ for each residual degree.
+Each line with $r>0$ occurs once for each sign of $e$.
+\[
+\begin{array}{c|l|r}
+ r=|e|& \text{perverse character}&\text{dimension}\\ \hline
+ 3&\chi_5&6\\
+ 2&\chi_2+4\chi_3&19\\
+ 1&\chi_3+\chi_1+4(\chi_2+1)+5\chi_1&32\\
+ 0&\chi_4+\chi_2+2+4(\chi_3+\chi_1)+5\chi_2+10&59
+\end{array}
+\]
+In particular the coefficient of $q^5$ is $t^3+t^{-3}$,
+and $173=57+59+57$. Again the middle part is the image of
+compact supports in ordinary cohomology on the full space.
+
+Here is one place where the computation could have overcounted.
+Restrict from the minus branch to the vertex and then, by
+contraction, to the punctured plus branch. This detects the
+negative residual degrees. In total degree $-1$ there are seven
+copies of $H^1(C)$ up to Tate twists. Four families of universal
+classes appear to reach the puncture. They even have nonsingular
+intersection matrix after quotienting the puncture by scaling.
+But the first Chern class of the scaling character becomes zero
+on pullback. One family is a multiple of that class. Pairing
+against its annihilator detects precisely three families.
+The upper bound uses kernel and image flags for nilpotent fields
+to show that the universal classes suffice
+\cite[\S\S4--7]{cubic}. Of the other four copies, two are in the
+middle and two have positive residual degree.
+
+The resulting character agrees with \eqref{hook}--\eqref{PE}
+at $a=0$, even with the two handle variables restored
+\cite[\S8]{cubic}. The comparison leaves a concrete ambiguity.
+Among the nineteen dimensions at $j=e=0$, four are scalars for
+the symplectic group of $H^1(C)$. Two are in longer strings.
+The two primitive scalars still have identical symmetry labels.
+The character does not identify their individual representatives.
 
 \section{When does a character count states?}\label{sec:dirac}
 
@@ -821,7 +955,99 @@ nonnegativity in \cite[Conj.~1.0.5(1)]{crv}, with independent
 handle variables \cite[Cor.~2.1]{diracker}. Identifying a mixed
 Hodge structure would require more.
 
-Two physical inferences remain. The first would identify the kernel with the states of a specified framed
+\subsection*{Where three dimensions go}
+
+A harmonic form has an ordinary analytic Dolbeault class.
+On a noncompact variety its relation to algebraic cohomology
+requires proof. Even the dimensions deserve a check. Consider algebraic coherent
+cohomology with the same bundle $E_m$, and let $F_m\subset X_m$
+be the fibre of Hilbert--Chow over $m[0]$. Put
+\[
+  K_m=\ker\left(H^{m-1}_{F_m}(X_m,E_m)\longrightarrow
+                                  H^{m-1}(X_m,E_m)\right).
+\]
+The map forgets supports. In length two a section outside $F_2$
+has a boundary class in $K_2$, zero precisely when the section
+extends. This is the restriction sequence for the complement.
+
+Take $g=2$, $a=0$. Write $\xi,\eta$ for the two differences
+of coordinates of the ordered points. In a chart of the
+resolution put $A=\xi^2/4$ and $B=\eta/\xi$. Then
+\[
+   d\xi\wedge d\eta=2\,dA\wedge dB,\qquad
+   d\xi\otimes d\xi=\frac{dA\otimes dA}{A}.
+\]
+The second tensor uses one differential in each exterior algebra.
+Invariance under interchange allows both expressions. Only the
+first extends. In fact the residue of the pole of a constant
+tensor $(c_{ij})$ is measured by the quadratic
+$c_{11}+(c_{12}+c_{21})B+c_{22}B^2$. All three coefficients
+occur. Higher polynomial coefficients allowed by invariance
+cancel the pole. Thus $K_2$ has character
+$u_1u_2(q^2+1+q^{-2})$ \cite[Prop.~3.1]{extensions}.
+
+Why count a failure to extend with a positive sign? At two points,
+in the Euler characteristic the missing products are subtracted
+in degree zero. The remaining first cohomology already has a minus
+sign. After the common sign and translation factors are removed,
+one obtains
+\begin{equation}\label{eq:lost}
+   t^{1-m}(u_1\cdots u_g)^{m-1}\Omega_m
+     =\operatorname{ch} H^{m-1}(X_m,E_m)+\operatorname{ch}K_m .
+\end{equation}
+For $m=2$ this is unconditional. In the conventions of
+\eqref{ten}, the second term accounts for the triplet with
+coefficient $t$ and the first for the other seven dimensions.
+It is the \emph{character} that has been accounted for.
+The formula alone does not specify a map from the harmonic forms
+to these two summands.
+
+For $m>2$ the hypothesis of \eqref{eq:lost} is that all
+shorter lengths have $K_i=0$ for $2\le i<m$
+\cite[Thms.~1.1 and 4.3]{extensions}. The proof compares higher
+direct images under Hilbert--Chow with products of their top
+direct images at distinct positions. The shorter comparisons
+already settle the question off the small diagonal. Its preimage
+has codimension $m-1$, so the first possible failure of
+extension is a cokernel in degree $m-2$. After removing
+translations and their exterior factors this cokernel is $K_m$.
+
+For $g\ge2$, $a\ge g-1$, the groups $K_2,K_3$ vanish
+\cite[Thm.~1.2]{extensions}. This gives an algebraic proof of
+positivity through length four, even though $K_4$ need not be
+known. If $2a>3(g-1)$ the extension holds in every length.
+Observe that the balanced example above lies outside both ranges.
+
+\subsection*{A comparison of classes at another twist}
+
+For three points there is a setting in which one can follow
+a class all the way to a harmonic form. Take $g\geq 2$ and $a=g-1$.
+On the curve take stable trace-free $K_C$-valued Higgs bundles
+of rank three and fixed determinant of degree $-1$, and take
+invariants under tensoring by three-torsion. The unmarked case
+of \cite[Thm.~1.1]{hitchin} identifies the perverse graded
+space of this Hitchin system with the sum over exterior degrees
+of $H^2(X_3,E_3)$, forgetting the character shifts. Taking the
+ordinary class gives an isomorphism to that same space from
+the square-integrable kernel. Spatial raising corresponds to a
+relative Lefschetz operator.
+
+One can use the algebraic part of this comparison to understand
+why $K_3$ vanishes. The map from coherent cohomology onto the
+Hitchin graded space gives a lower bound on its dimension.
+The independent arithmetic calculation gives the dimension of
+that same graded space for the left side of \eqref{eq:lost}. Thus $K_3$ has dimension
+zero. Only the algebraic surjection and the independent count
+are needed here \cite[\S5]{extensions}.
+
+In genus two the determinant power in this Hitchin comparison
+is $-1$ and the dimension is $429$ \cite[\S\S10--11]{hitchin}. In the balanced calculation
+of Section~\ref{sec:ten} the power is zero and the dimension
+is $173$. Substituting the former correspondence for the missing
+map in the latter problem would change the operator.
+
+Two physical inferences remain. The first would identify the
+kernel with the states of a specified framed
 gauge theory at positive $\zeta$. The second would explain what
 happens to those states in the physical problem of an isolated
 curve. A framing adds degrees of freedom. Turning off a resolution
@@ -879,7 +1105,7 @@ outer spatial coefficient is $t^{-9}$. The shift by nine centres
 it, but two spatial weights inward the shifted coefficient is
 $1+4t+t^2$. No one shift centres both.
 
-There is a caution even at balance. The predicted outer coefficient
+There is a caution even at balance. The outer coefficient
 $t^{-3}+t^3$ of Section~\ref{sec:ten} is symmetric. A representation
 of $\mathrm{SU}(2)$ containing weight three would also contain
 weight one. The reflection alone cannot be promoted to a second
@@ -983,13 +1209,15 @@ bundle twists moves the fixed degree. Taking an equivalence and
 its inverse would fix every object. One must say what transport
 the geometry requires.
 
-One can ask for a condition independent of a particular formula
-for the transport. In work in progress, for an equivalence over
-the node fixing the structure sheaf, compatibility with derived
-duality on an object is equivalent to descent of that object
-from a perfect complex on the node. The determinant line then
-has to have degree zero on the contracted curve. Requiring this
-compatibility of a physical vacuum is a further hypothesis.
+One condition on the determinant line can be tested on either
+resolution separately. Suppose the line descends from a line
+bundle on the node. Its restriction to the exceptional curve is
+then the pullback of a single fibre, hence has degree zero.
+Conversely, the resolution is the total space of a vector bundle
+over $\PP^1$, so restriction to the zero section identifies its
+Picard group with $\operatorname{Pic}(\PP^1)$. A line of degree
+zero there is therefore trivial on the resolution and descends.
+Why should a physical vacuum satisfy this descent condition?
 
 There is a related test directly on $T^*\PP^1$. Write $\mathcal L_a$
 for the pullback of $\OO(a)$. The two orders of the normal lines
@@ -1183,8 +1411,9 @@ This is a contribution one can point to at the node.
 
 How soon can the product detect the crossing? Take two curves of genera $g_1,g_2\geq1$ meeting
 transversely once, with multiplicities $i,j\geq1$. Take a
-connected unramified cover of each, choose a point above the
-node on each cover, and join the chosen points. The genus is
+connected unramified cover of degree $i$ of the first curve
+and one of degree $j$ of the second. Choose a point above the
+node on each cover and join the chosen points. The genus is
 \[
                     i(g_1-1)+j(g_2-1)+2 .
 \]
@@ -1206,8 +1435,40 @@ where $T$ runs over the spanning trees of the dual graph
 \cite[Thm.~1.3]{cycles}. Once one lift is marked, each additional
 edge at $v$ has $m_v$ choices. A triangle therefore gives
 $m_1+m_2+m_3$. The surface hypothesis matters even for one
-crossing. A rigid node in a different threefold can already
-give the opposite sign in bidegree $(1,1)$.
+crossing. We can see its effect even before taking a logarithm.
+
+\subsection*{An elliptic family of weighted count four}
+
+For comparison take the two elliptic axes on $S=E_1\times E_2$
+and prescribe $2E_1+E_2$ in $\Tot(K_S)$. With $y=-q$ the row
+and column at $E_1$ contribute respectively
+\[
+       y^2-y+y^{-1},\qquad y^{-2}-y^{-1}+y .
+\]
+Here $q$ records $\chi(F)$. The two terms of degree $-1$ cancel.
+The coefficients at $-2$ and $-1$ are therefore one and zero.
+
+Keep the two elliptic curves and change the neighbourhood of
+their crossing. In \cite[Thm.~1.1 and \S6]{elliptic} the threefold
+is obtained by gluing tubes in flat bundles $L_i\oplus L_i^{-1}$
+with $L_1^2,L_2$ nontrivial. The tangent to $E_2$ has nonzero
+projection to both summands normal to $E_1$. The union and each
+of the three maps obtained by joining a connected unramified
+double cover of $E_1$ to $E_2$ are required to be infinitesimally
+rigid. The construction gives explicit examples. Neither of the
+two degree-zero ribbon directions now gives length-two contact
+with $E_2$.
+
+The minimum of $\chi(F)$ rises to $-1$. The reduced parameter space
+there is $\Pic^1(E_1)$, of Euler characteristic zero. At two points
+the ambient analytic germ in a parameter $z$ and a transverse
+coordinate $\xi$ has equations $z\xi=\xi^2=0$. In the normal cone
+the component over the point has multiplicity two, so the
+Behrend weight changes from $-1$ to $+1$ at each point.
+The two coefficients are now zero and $2(1-(-1))=4$.
+This is a weighted Euler characteristic in a noncompact analytic
+threefold. A global virtual class or a comparison with counts
+of maps would require further arguments.
 
 \subsection*{How much of the doubled class have we seen?}
 
@@ -1303,22 +1564,55 @@ can retain a boundary contribution even when all such matrix
 elements vanish. The boundary condition must come from the
 physical problem if that contribution is to be predictive.
 
-A calculation in progress gives a warning about the proposed
-identification. In a flat interacting gauge model with four real
-supercharges retaining the gauge scalar, the zero-level Ward
-identity forces all square-integrable supersymmetric ground states
-to be singlets under the Higgs rotations. In this model the
-Higgs group acts on the ordinary hypermultiplets and fixes the
-gauge scalar and the twisted bosons. Its circle would measure
-the opposite $t$-weights in \eqref{ten}, up to inversion. The
-proposed charged triplets cannot survive there with those weights. In a separate
-analysis of the traceless fields a decaying tail occurs even in
-a comparison sector known to have empty kernel. Matching through
-the interior is essential. Neither test derives the unframed
-Hamiltonian of wrapped membranes.
+\subsection*{Following one state}
+
+In a Cartesian $\mathrm U(2)$ gauge model with one framing and
+two twisted adjoints, a rotation identity forces all normalizable
+ground states at zero Fayet--Iliopoulos level to be Higgs singlets
+\cite[Prop.~2.1]{scattering}. Here one imposes Gauss' law,
+keeps the trace of the gauge scalar $\sigma$ and sets masses and determinant source
+to zero. The Higgs circle would measure the two opposite
+$t$-weights in \eqref{ten}, up to inversion. The proposed triplets
+cannot persist at the wall with those weights.
+
+Suppose one prepares a unit member of a charged triplet at
+positive level $\zeta$ and suddenly sets the level to zero.
+The new energy has mean $\zeta^2$ since each of the four
+supercharges changes by $\zeta$ times a Clifford involution.
+What is the probability of measuring less than the mean?
+
+There is a conditional answer \cite[Thms.~5.1 and 7.1]{scattering}.
+It assumes simple chamber triplets invariant under rotations
+of the twisted copies, exponential integrability, tightness, a
+vanishing signed moment and estimates for transverse states and
+their transport, including exclusion of escape on intermediate
+scales. These inputs remain open. As $\zeta\downarrow0$ each
+state then has profile $2e^{-2r}$ on its own ray of the trace
+coordinate $r=\zeta|\Tr\sigma|/2$. The states and their images
+under the wall charges have controlled limits. Their rotations
+supply independent endpoint values on the two rays. Squaring
+the limiting supercharges gives the Neumann condition on the
+Higgs doublet. Hence the cosine transform gives the momentum
+amplitude $4\sqrt{2/\pi}/(4+k^2)$. A separate long-time
+comparison identifies the incoming and outgoing waves.
+
+With $E=k^2/4$ the limiting energy in units of $\zeta^2$ has law
+\[
+   \frac{2\,dE}{\pi\sqrt E(1+E)^2},\qquad
+   \Pr(E<1)=\frac12+\frac1\pi .
+\]
+The relative heat integral on one limiting ray, subtracting the
+two Dirichlet partners from the two Neumann components, is one
+per spatial polarization at every positive time. The prepared
+state instead gives a strictly decreasing Laplace transform.
+Neither quantity computes the full continuum contribution of
+the gauge theory. The unframed Hamiltonian of wrapped membranes
+has yet to be derived.
 
 \subsection*{A question with two possible answers}
-Does the genus-four term $-2s^3$ survive in the relative
+Set $t=-1$ as in Section~\ref{sec:ten}. In the reduced character
+the term is $-2s^2$. After restoring the common factor $s$,
+does the genus-four term $-2s^3$ survive in the relative
 square-integrable index of two wrapped membranes, with charges
 and boundary conditions specified independently of the answer?
 Recovering this coefficient would be a first test. To establish
@@ -1340,6 +1634,37 @@ Figure~\ref{axes}. Then carry it through a family in which the
 supports leave the doubled locus. Does it single out the
 balanced factor, or is only the total over the family intrinsic?
 
+\subsection*{Three questions about the same states}
+
+Is circle exchange the enumerative manifestation of
+three-dimensional mirror symmetry? Okounkov
+\cite[\S\S5.5.2--5.5.5]{ok} describes the mirror transformation
+associated with exchanging the two pairs of normal directions.
+An explanation of \eqref{eq:exchange} in these terms should
+already recover the theta class in degree one. A calculation
+of the numerical indices on every fibre could miss it.
+
+Which three-dimensional theory supplies the states? One
+possibility is a correspondence between the wrapped-membrane
+theory and a Rozansky--Witten model \cite{rw} with target a
+Hilbert scheme of points. For a related construction see
+Bullimore, Ferrari and Kim \cite[\S\S4.1, 6]{bfk}, who study
+mirror twists and a limit of the twisted index giving a
+Rozansky--Witten invariant of the Higgs branch. A correspondence
+for the wrapped curve would have to determine the determinant
+twist on the plane. In genus two even its first change replaces
+the problem with $173$ dimensions by the one with $429$.
+
+Finally, could the asymptotic behaviour of a supersymmetric
+system determine a canonical filtration on geometric BPS
+cohomology, with the particle representations on its successive
+quotients? On the double we can ask for $\ker\beta$ and
+$\operatorname{im}\alpha$ as subspaces of the original ten
+before using the expected spins. On the triple, recovering the
+three pieces of dimensions $57,59,57$ would still leave several
+different residual degrees in each outer piece. What additional
+operation separates them?
+
 We began with a curve that could not move. Its double could move,
 and the two ways it could move accounted for the first difference
 between two rules of counting. The integral product tells us how
@@ -1349,8 +1674,14 @@ still want to know is how far one can follow an individual
 contribution before it ceases to belong to the curve where we
 first found it.
 
-\begin{thebibliography}{W26m}
+\raggedbottom
+\begin{thebibliography}{W26aa}
 \raggedright
+\bibitem[BFK19]{bfk} M.~Bullimore, A.~E.~V.~Ferrari and H.~Kim,
+\emph{Twisted indices of 3d $\mathcal N=4$ gauge theories and enumerative
+geometry of quasi-maps}, J. High Energy Phys. (2019), no.~7, 014.
+\arx{1812.05567}.
+
 \bibitem[BP08]{bp} J.~Bryan and R.~Pandharipande,
 \emph{The local Gromov--Witten theory of curves}, J. Amer. Math. Soc.
 \textbf{21} (2008), 101--136. \arx{math/0411037}.
@@ -1405,6 +1736,10 @@ Geom. Topol. \textbf{30} (2026), 3423--3484. \arx{2506.14359v3}.
 \emph{Membranes and sheaves}, Algebr. Geom. \textbf{3} (2016),
 320--369. \arx{1404.2323}.
 
+\bibitem[Oko18]{ok} A.~Okounkov,
+\emph{Takagi lectures on Donaldson--Thomas theory},
+preprint, 2018. \arx{1802.00779}.
+
 \bibitem[PT09]{pt} R.~Pandharipande and R.~P.~Thomas,
 \emph{Curve counting via stable pairs in the derived category},
 Invent. Math. \textbf{178} (2009), 407--447. \arx{0707.2348}.
@@ -1412,6 +1747,10 @@ Invent. Math. \textbf{178} (2009), 407--447. \arx{0707.2348}.
 \bibitem[Par25]{pardon} J.~Pardon,
 \emph{Universally counting curves in Calabi--Yau threefolds},
 preprint, 2025. \arx{2308.02948v3}.
+
+\bibitem[RW97]{rw} L.~Rozansky and E.~Witten,
+\emph{Hyper-K\"ahler geometry and invariants of three-manifolds},
+Selecta Math. (N.S.) \textbf{3} (1997), 401--458. \arx{hep-th/9612216}.
 
 \bibitem[Tod21]{toda} Y.~Toda,
 \emph{Categorical Donaldson--Thomas theory for local surfaces},
@@ -1445,68 +1784,93 @@ preprint, 2026. \arx{2612.13018v2}.
 \emph{Formal vertex exchange in arbitrary framing rank},
 preprint, 2026. \zen{25426748}.
 
-\bibitem[W26h]{product} B.~J.~Wuebben,
+\bibitem[W26h]{scattering} B.~J.~Wuebben,
+\emph{From bound states to scattering channels at a Fayet--Iliopoulos wall},
+unpublished manuscript, December 25, 2026.
+
+\bibitem[W26i]{product} B.~J.~Wuebben,
 \emph{A geometric product formula for universal curve counting on Calabi--Yau threefolds},
 preprint, 2026. \zen{24455518}.
 
-\bibitem[W26i]{rigid} B.~J.~Wuebben,
+\bibitem[W26j]{extensions} B.~J.~Wuebben,
+\emph{Higher direct images under Hilbert--Chow and positivity of hook polynomials},
+preprint, 2026. \zen{25635759}.
+
+\bibitem[W26k]{hitchin} B.~J.~Wuebben,
+\emph{Hitchin cohomology and Dirac kernels on the Hilbert scheme of three points},
+preprint, December 24, 2026. \zen{25612907}.
+
+\bibitem[W26l]{rigid} B.~J.~Wuebben,
 \emph{The homology of the space of super-rigid Cauchy--Riemann operators},
 preprint, 2026. \zen{25322587}.
 
-\bibitem[W26j]{localweights} B.~J.~Wuebben,
+\bibitem[W26m]{localweights} B.~J.~Wuebben,
 \emph{Integral generators and the normal weights of local curves},
 preprint, 2026. \zen{25582941}.
 
-\bibitem[W26k]{integral} B.~J.~Wuebben,
+\bibitem[W26n]{integral} B.~J.~Wuebben,
 \emph{Integral generators for curve counting on threefolds},
 preprint, 2026. \zen{24510962}.
 
-\bibitem[W26l]{hexagon} B.~J.~Wuebben,
+\bibitem[W26o]{hexagon} B.~J.~Wuebben,
 \emph{Integral labels and vanishing periods on the degree-six del Pezzo mirror},
 preprint, 2026. \zen{25582952}.
 
-\bibitem[W26m]{isolate} B.~J.~Wuebben,
+\bibitem[W26p]{isolate} B.~J.~Wuebben,
 \emph{Isolated pseudoholomorphic curves and the degrees of their normal lines},
 preprint, 2026. \zen{25322709}.
 
-\bibitem[W26n]{mirror} B.~J.~Wuebben,
+\bibitem[W26q]{mirror} B.~J.~Wuebben,
 \emph{Mirror symmetry for vertex functions of the Hilbert scheme of points in the plane},
 preprint, 2026. \zen{25426756}.
 
-\bibitem[W26o]{nilpotent} B.~J.~Wuebben,
+\bibitem[W26r]{nilpotent} B.~J.~Wuebben,
 \emph{Refined stable pairs and nilpotent Higgs fields on local curves},
 preprint, 2026. \zen{25582943}.
 
-\bibitem[W26p]{poles} B.~J.~Wuebben,
+\bibitem[W26s]{poles} B.~J.~Wuebben,
 \emph{Spectral covers and poles of the stable-pair index on balanced local curves},
 preprint, 2026. \zen{25108832}.
 
-\bibitem[W26q]{diracker} B.~J.~Wuebben,
+\bibitem[W26t]{diracker} B.~J.~Wuebben,
 \emph{Square-integrable Dirac kernels on centred Hilbert schemes and positivity of hook polynomials},
 preprint, 2026. \zen{25582954}.
 
-\bibitem[W26r]{triple} B.~J.~Wuebben,
+\bibitem[W26u]{triple} B.~J.~Wuebben,
 \emph{Stable pairs over a triple curve and an obstruction to integral splitting},
 preprint, 2026. \zen{25163757}.
 
-\bibitem[W26s]{cycles} B.~J.~Wuebben,
+\bibitem[W26v]{cycles} B.~J.~Wuebben,
 \emph{Stable pairs over prescribed cycles on local surfaces},
 preprint, 2026. \zen{25582949}.
 
-\bibitem[W26t]{denom} B.~J.~Wuebben,
+\bibitem[W26w]{elliptic} B.~J.~Wuebben,
+\emph{Stable pairs on two elliptic curves meeting in a Calabi--Yau threefold},
+preprint, 2026. \zen{25635768}.
+
+\bibitem[W26x]{denom} B.~J.~Wuebben,
 \emph{Triple curves and unbounded denominators in threefold curve counting},
 preprint, 2026. \zen{24510966}.
 
-\bibitem[W26u]{double} B.~J.~Wuebben,
+\bibitem[W26y]{double} B.~J.~Wuebben,
 \emph{Two gradings on the vanishing cycles of a genus-two double},
 preprint, 2026. \zen{25582945}.
 
-\bibitem[W26v]{wall} B.~J.~Wuebben,
+\bibitem[W26z]{wall} B.~J.~Wuebben,
 \emph{Unramified covers and wall crossing for local Gromov--Witten invariants},
 preprint, 2026. \zen{24510972}.
 
-\bibitem[W26w]{quintics} B.~J.~Wuebben,
+\bibitem[W26aa]{cubic} B.~J.~Wuebben,
+\emph{Vanishing cycles of a balanced genus-two triple},
+preprint, 2026. \zen{25635791}.
+
+\bibitem[W26ab]{quintics} B.~J.~Wuebben,
 \emph{Virtual classes of double covers of a genus-two curve on quintic threefolds},
 preprint, 2026. \zen{25418542}.
+
+\bibitem[W26ac]{norms} B.~J.~Wuebben,
+\emph{Witten deformation and the determinant class on a genus-two double},
+preprint, 2026. \zen{25635771}.
+
 \end{thebibliography}
 \end{document}

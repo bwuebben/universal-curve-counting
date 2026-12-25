@@ -1,0 +1,201 @@
+\section{Which cohomology does the norm measure?}\label{sec:cohomology}
+
+Extend $b_\infty=tv$ from the large cylinder to the slab by
+cutting it off towards the core, keeping it independent of $s$
+in the collars. Extend constantly in $s$ to the exteriors. Put
+\[
+       p_\lambda=h+\lambda b_\infty,\qquad
+       d_p=e^{-p}d e^p,\qquad
+       \mathcal H_\lambda^k=\big(\ker d_{p_\lambda}
+                  \cap\ker d_{p_\lambda}^*\big)^{\Gamma}_{n+k}.
+\]
+We use the closed differential on complex $L^2$ forms. The
+minimal and distributional domains agree by completeness.
+Indeed exhaustion cutoffs with derivative tending uniformly to
+zero commute with the potential and have commutator with $d$
+bounded by this derivative. Local smoothing after conjugation
+then suffices. Orthogonal projection identifies the joint kernel
+with closed forms modulo the \emph{closure} of exact forms.
+This is also the kernel of the nonnegative operator defined by
+the closed sum of squares. Multiplication by $e^p$ is unitary
+onto the ordinary de Rham complex with squared weight $e^{-2p}$.
+
+\subsection{Removing the two exteriors}\label{sec:collars}
+We give the argument also for a family of metrics used below.
+In the slab replace the cylinder metric sufficiently far out by
+\begin{equation}\label{eq:warp}
+                 dt^2+c(t)^2g_F,\qquad 0<c(t)\le1 ,
+\end{equation}
+where $c$ is smooth and equals one towards the core. In the
+exteriors replace $ds^2$ by $c^2ds^2$ with $c$ continued from the
+seam at fixed face point. These metrics are complete, since
+bounded $t$ bounds $c$ away from zero. We use $c=1$ whenever
+$\lambda>0$.
+
+In these coordinates we can replace the full weighted complex
+by the slab complex with relative differential at $T_-$ and
+maximal differential at $T_+$. The maps in both directions are
+bounded in form norm uniformly for $0\le\lambda\le1$. Here are
+the details needed at the seams. Write a form as $A_0+ds\wedge B_0$.
+On the negative and positive sides respectively use
+\begin{equation}\label{eq:collar}
+ K_-=-\int_s^\infty B_0(u)\,du,\qquad
+ K_+=\int\rho(a)\int_a^s B_0(u)\,du\,da ,
+\end{equation}
+with a smooth probability density inside the inner positive collar.
+Their anticommutators with $d$ are the identity and the identity
+minus constant extension of the averaged tangential restriction.
+The latter is bounded by Cauchy--Schwarz. Conjugating the integrals
+by the square root of the weight bounds the infinite parts by
+one-sided convolution with a decaying exponential. The angular
+weight is unchanged. The factors in the squared norms at a fixed
+face point are $c$ for tangential forms and $c^{-1}$ for the
+$ds$ term. Thus the gain $c$ in the integral estimate also pays
+for wedging the result with a bounded multiple of $ds$.
+
+Take a cutoff $\chi$ zero at the inner edge and one from just
+before the seam onward. Subtract $d\chi K+\chi Kd$ from the
+identity, with $d\chi K$ here meaning $d\circ(\chi K)$.
+The resulting bounded chain map replaces the negative tail by
+zero and the positive one by a tangential constant. These
+identities extend weakly by approximation. Restrict after the
+negative replacement. In reverse straighten both slab collars by
+the same formulas, with upper limit one on the negative collar
+by the zero tangential condition, and extend by zero and by
+the constant. Choose the latter negative straightening inside
+the previous zero collar. The composites are homotopic to the
+identity by the indicated cutoff homotopies. Indeed the whole-space
+composite makes both replacements, and for the slab composite the
+negative integral has no contribution beyond the seam. The
+bounded factor $e^{-2h}$ on the slab may now be discarded.
+
+For clarity about weak boundary conditions, reflect the slab
+independently in its two disjoint faces, making four copies.
+Take the character odd at $T_-$ and even at $T_+$. The interface
+term in the distributional derivative is the jump of the
+tangential trace. Odd reflection requires this trace to vanish,
+and even reflection requires nothing. Projecting smooth graph
+approximations on the double gives the mixed domain just used.
+In ordinary cohomology this character computes the relative pair,
+as one sees by cellular cochains on a compatible subdivision.
+
+\subsection{The signed end for positive parameter}
+We claim that for $\lambda>0$ the slab computes the middle group
+of \eqref{eq:pairs}. Work first on the double. On its compactification
+take the complex of locally weighted square-integrable forms
+with weak derivative in the same space, including integrability
+up to infinity. It is fine since smooth partitions have bounded
+differential in the cylindrical metric. In the interior it resolves
+constants by the local weak Poincar\'e lemma, obtained on boxes
+by integration in one variable at a time with averaged anchors.
+
+On an angular box with $v<-\epsilon$ integrate from radial
+infinity as in \eqref{eq:collar}. After conjugation the kernel
+is bounded by $e^{-\lambda\epsilon(u-t)}$ for $u\ge t$.
+This is a contraction. Where $v>\epsilon$ use an averaged anchor
+in a finite radial interval and constant extension. This leaves
+the ordinary cohomology of the box. Both identities hold on weak
+forms since before conjugation the integrals commute with angular
+differentiation with the graded sign. For the infinite integral
+one can first cut off radially and let the cutoff errors tend
+to zero on the strict negative strip.
+
+There is a difficulty at $v=0$. An angular primitive on
+$-d<z=v<d$ may integrate towards smaller $z$. Its conjugated
+kernel then grows exponentially in $t$. First apply the radial
+contraction with cutoff supported in $z<-d/4$, equal to one
+on $z<-d/2$, subtracting the anticommutator as above. The result
+vanishes for $z<-d/2$. Integrate this result from $-2d/3$ in
+the increasing $z$ direction and set the primitive to zero on
+the left. There is no jump. The kernel is now bounded by
+\[
+                      e^{-\lambda t(z-z')}\le1
+                  \qquad(z'\le z).
+\]
+The interval is bounded, so this contracts the complex across
+the cut. Equivalent product norms on the boxes suffice.
+
+Consequently inclusion of locally constant sections extended
+by zero across $A$ on the doubled face is a quasi-isomorphism.
+Taking the character gives $H^m(M,D\cup A)$. One can use smooth
+relative forms vanishing near the relative set and straightened
+to be tangential and constant in $t$ near infinity, by the collar
+homotopy. Such forms give the same comparison by the local
+calculation. The construction includes the cases $v$ constant
+negative or positive. Ordered weights act on these representatives
+by inclusion, giving exactly the maps of pairs.
+
+No class disappears upon taking the closure of the exact forms.
+Pair with the opposite weight, interchanging reflection characters
+since each reflection reverses orientation. The two relative sets
+are $D\cup A$ and $D'\cup\{v\ge0\}$. The smooth representatives
+have disjoint supports sufficiently far out. Their wedge integral
+is the perfect Poincar\'e--Lefschetz pairing for the divided
+boundary, also on invariants by averaging. The norms have reciprocal
+weights, so this pairing is continuous and annihilates closures
+of exact forms by compact approximation on the double. This proves
+the claim for reduced cohomology.
+
+\subsection{The unperturbed end}\label{sec:zero}
+We include a direct argument in order to measure the dependence
+on the metric. For $c=1$ the image description is the cylindrical
+end theorem of Atiyah--Patodi--Singer \cite[Proposition~4.9]{APS}.
+Let $F_d$ be the doubled section and put $w_j=c^{2n-1-2j}$.
+For $m\le n$ the ordinary class identifies reduced cohomology
+of the double with the whole ordinary group if $\int^\infty w_m$
+is finite and with the kernel of restriction to $F_d$ otherwise.
+
+Indeed the ordinary class is detected by pairing with smooth
+compactly supported complementary closed forms. The harmonic
+part of the tangential restriction on the fixed compact $F_d$
+is constant in $t$ by closedness. Its squared norm has weight
+$w_m$. Conversely straighten a smooth ordinary representative on
+the end to the pullback of this harmonic component by an exact
+change, using the product homotopy. This proves the image assertion.
+
+For injectivity take a smooth harmonic representative $\omega$
+which is ordinarily exact, say $\omega=d\eta$ with smooth $\eta$.
+Use the Hodge contraction $K_F=d_{F_d}^*G_{F_d}$ on $F_d$ and
+harmonic projection $P_F$, with the graded tensor convention.
+Thus $\{d,K_F\}=1-P_F$. The operator $K_F$ gains a factor $c$
+in form norm since it lowers tangential degree. With $\zeta$
+one far out and zero towards the core, replace $\eta$ by
+$\eta-d(\zeta K_F\eta)$. On the far end this is
+$K_F\omega+P_F\eta$. Subtract $d(\zeta K_F\omega)$ from $\omega$
+and $\zeta K_F\omega$ from the modified primitive. This exact
+change is in the graph domain since $dK_F\omega=\omega-P_F\omega$
+on the end. We are left with a primitive equal to $P_F\eta$
+far out.
+
+Only the tangential part $b_1(t)$ of this last primitive enters
+a radial cutoff error. Its derivative has finite squared integral
+with weight $w_{m-1}$. In the variable
+\[
+       z=\int_{t_0}^t w_{m-1}^{-1}\,du\longrightarrow\infty
+\]
+this says $db_1/dz\in L^2(dz)$, so $b_1=o(\sqrt z)$ by
+Cauchy--Schwarz starting arbitrarily far out. A cutoff from
+$z=N_0$ to $2N_0$ costs at most
+$O(N_0^{-2})\int_{N_0}^{2N_0}|b_1|^2 dz=o(1)$ in squared norm.
+The derivative of the primitive is therefore in the closure of
+exacts. Degree zero is immediate. Separating $K_F\omega$ before
+cutting off avoids any bound on $dz/dt$.
+
+For $m>n$ Hodge star interchanges the characters and replaces $m$
+by $2n-m$. The map $\psi\mapsto i\psi$ exchanges the faces and
+preserves $r$ and $\Gamma$, so the ordinary and link computations
+for the two choices agree. On the cylinder the ordinary image
+description in every degree also follows directly from the same
+primitive proof since $w_j=1$ for all $j$.
+Taking the mixed character in \eqref{eq:pairs} proves the
+identification at $\lambda=0$. The ordinary dimensions from
+\S\ref{sec:supports} are $2,7,9,2$ in degrees $-3,-1,0,1$.
+Since $w_n=c^{-1}$, the middle contributes exactly four.
+The only other possible contributions come in dual pairs. Thus
+the total for \eqref{eq:warp} at fixed potential $h$ is
+\begin{equation}\label{eq:metric}
+             4+4\,\mathbf1_{\int^\infty c^5<\infty}
+               +14\,\mathbf1_{\int^\infty c<\infty}.
+\end{equation}
+For $c=(1+t)^{-a}$ on the tail this gives four for $0\le a\le1/5$,
+eight for $1/5<a\le1$, and twenty-two for $a>1$.
