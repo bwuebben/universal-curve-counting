@@ -1,0 +1,126 @@
+\section{The waiting-time experiment}\label{sec:time}
+
+Can the sign change be seen by varying only the waiting time?
+There is a sharp answer for an ordinary detector whose sensitivity
+decreases with radius.
+
+\begin{theorem}\label{thm:time}
+For a smooth radial cutoff as in section~\ref{sec:experiment},
+put $\tau=t/(4L^2)$ and
+\begin{equation}
+ F(\tau)=\int_0^\infty e^{-\tau q^2}\,d(B_\chi(q)^2),
+ \qquad F(0)=1,\quad F(\infty)=0.
+\end{equation}
+Then
+\begin{equation}
+ \lim_{L\to\infty}\sup_{0\le t\le\infty}
+   \left|72 M_L(t)-\big(2-F(t/(4L^2))\big)\right|=0 .
+ \label{eq:uniform}
+\end{equation}
+If $\chi$ is nonincreasing, the limiting reading $2-F(\tau)$
+increases strictly from one to two. With $R_1,R_2$ independent
+radii of law $\mu=-d\chi$, its endpoint laws are
+\begin{align}
+ 2-F(\tau)&=1+4\tau\,\E\big[\min(R_1,R_2)^{-2}\big]+o(\tau)
+                       &&(\tau\downarrow0),\nonumber\\
+ 2-F(\tau)&=2-\frac{(\E R_1^2)^2}{32\tau^2}
+                      +o(\tau^{-2})&&(\tau\to\infty).
+ \label{eq:endpoint}
+\end{align}
+\end{theorem}
+
+To prove uniformity, first discard both ends of the scaled
+positive spectrum using \eqref{eq:dyadic}. On a fixed compact
+positive band the exponentials $e^{-\tau q^2}$, including their
+zero limit at infinite time, form a compact family in the uniform
+norm. Convergence for step functions by \eqref{eq:law} and
+uniformly bounded variation give uniform convergence on that
+family by a finite net. Add the zero projection \eqref{eq:double}.
+This gives \eqref{eq:uniform}.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{profile.pdf}
+\caption{Both amplitudes in units of the direct answer. The left
+panel excludes zero energy. The right includes it. The dashed
+lines mark the final cumulative continuum contribution and the
+two limiting readings. Here $-d\chi$ has density proportional
+to $\exp[-1/(1-v^2)]$ for $|v|<1$, zero outside, with
+$v=(r-1.5)/0.35$ in scaled radius. The cumulative amplitude
+reaches about $-1.25$ near $q=3.44$. At $\tau=0.1,1$ the
+full readings are approximately $1.228,1.905$. The curves
+evaluate \eqref{eq:phi} and \eqref{eq:average}.}
+\label{fig:signal}
+\end{figure}
+
+\subsection{A spherical average in four dimensions}
+
+The spectral density changes sign, so positivity of the heat
+multiplier alone says little about monotonicity. Assume now
+$\mu$ is positive. Let $X,Y$ be independent isotropic random
+vectors in $\R^4$ of radii $R_1,R_2$. They are auxiliary variables
+for the detector and carry no particle interpretation. Integrate
+by parts, put $a=1/(4\tau)$ and $g(v)=(1-e^{-v})/v$, $g(0)=1$.
+Then
+\begin{align}
+ F(\tau)&=\int_0^\infty e^{-u}B_\chi(\sqrt{u/\tau})^2\,du\nonumber\\
+ &=1-2\E g(a|X|^2)+\E g(a|X-Y|^2).
+ \label{eq:average}
+\end{align}
+Indeed $\varphi^2$ is the characteristic function of $X-Y$.
+For a fixed radius $d$, put $z=d\sqrt{u/\tau}$. Integrating
+the series for $2J_1(z)/z$ against $e^{-u}\,du$ gives $g(ad^2)$.
+The absolute term integrals are summable for bounded $d$ at
+fixed $\tau>0$.
+
+Set
+\begin{equation}
+ H_*(v)=-vg'(v)=\frac{1-(1+v)e^{-v}}v,\quad H_*(0)=0,\qquad
+ h_*(z)=H_*(|z|^2).
+\end{equation}
+The derivative of \eqref{eq:average} with respect to $\log a$
+is the expectation of
+\begin{equation}
+ h_*(x)+h_*(y)-h_*(x-y),\qquad x=\sqrt a X,\quad y=\sqrt a Y .
+\end{equation}
+We prove strict positivity after averaging directions at any two
+fixed positive radii. Order their squares $u=|y|^2\le v=|x|^2$.
+
+For $u\le1$, using the ordinary Euclidean Laplacian with positive
+second derivatives,
+\begin{equation}
+ \Delta h_*(z)=4(1-|z|^2)e^{-|z|^2}.
+\end{equation}
+Among balls of radius $s\le\sqrt u$ the integral of this function
+is strictly largest at the origin for $s>0$. Its positive part
+is strictly decreasing inside the unit ball and the remainder
+is nonpositive. The derivative of a spherical mean with respect
+to radius equals the integral of the Laplacian on the ball divided
+by the sphere area. Integrating from $0$ to $\sqrt u$ therefore
+bounds the angular mean of $h_*(x-y)-h_*(x)$ strictly by
+$h_*(y)-h_*(0)$.
+
+For $1\le u\le v$, the mean of $h_*(x-y)$ is at most
+$\min(1/e,1/v)$. Indeed $H_*(s)$ is the average of $t e^{-t}$
+on $[0,s]$ and is also bounded by $1/s$. The spherical mean
+of $|x-y|^{-2}$ is $1/v$ by harmonicity, including equal radii
+by the integrable angular singularity. On $[1,\infty)$,
+$s H_*(s)$ is increasing and concave and its values at 1 and 2
+exceed $1/4$ and $1/2$, respectively. Interpolate on $[1,2]$
+and use monotonicity thereafter. Thus
+\begin{equation}
+ H_*(s)>\min\{1/4,1/(2s)\},\qquad
+ H_*(u)+H_*(v)>\min\{1/2,1/v\}.
+\end{equation}
+This proves the strict sign in the second case as well. Since
+$a$ decreases with time, the full reading increases.
+
+For small $\tau$, use $a g(ad^2)\to d^{-2}$ under the expectation
+by the same spherical mean bound. Subtracting the inverse square
+of the larger radius from the sum of the two inverse squares
+leaves the inverse square of the smaller. For large $\tau$ use
+$B_\chi(q)=(\E R_1^2)q^2/8+O(q^4)$ and the global bound
+$|B_\chi(q)|\le Cq^2$ in \eqref{eq:average}. This proves
+\eqref{eq:endpoint}. These are asymptotics of the limiting curve.
+Uniform convergence alone gives neither a derivative estimate
+nor monotonicity for each finite $L$.

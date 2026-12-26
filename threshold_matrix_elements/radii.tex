@@ -1,0 +1,199 @@
+\section{Changing just one detector}\label{sec:radii}
+
+There is a way to test whether both insertion tails are being
+measured. Keep the shorter radius fixed in scaled units and let
+the other detector extend arbitrarily far. For sharp balls put
+$B(q)=1-2J_1(q)/q$. In units of the direct answer the predictions
+are
+\begin{equation}
+ \setlength{\arraycolsep}{7pt}\renewcommand{\arraystretch}{1.24}
+ \begin{array}{c|c|c}
+ \text{radii}&\text{cumulative continuum}
+                  &\text{deficit from two at large }\tau\\ \hline
+ L,L &-B(q)^2 &1/(32\tau^2)+o(\tau^{-2})\\
+ L,L_2\ \ (L_2/L\to\infty)&-B(q)&1/(8\tau)+o(\tau^{-1}) .
+ \end{array}
+ \label{eq:power}
+\end{equation}
+The small-$q$ power changes from four to two. In the second
+experiment the entire limiting reading has the elementary form
+\begin{equation}
+             1+4\tau\big(1-e^{-1/(4\tau)}\big).
+ \label{eq:ball}
+\end{equation}
+The radius limit precedes the late-time expansion. At any fixed
+finite ratio the inverse square eventually prevails.
+Section~\ref{sec:crossover} locates the transition.
+
+Allow each operation in \eqref{eq:paths} its own cutoff
+$\chi_i(r/L_i)$, either smooth as before or a ball indicator.
+Keep the cutoff with its operation when reversing their order.
+Put $L=\min(L_1,L_2)\to\infty$, $s_i=L_i/L\to\sigma_i\in[1,\infty]$.
+The scale of energy and time always uses $L$. In \eqref{eq:law}
+and the integral for $F$, replace $B_\chi(q)^2$ by
+\begin{equation}
+          B_{\chi_1}(\sigma_1 q)B_{\chi_2}(\sigma_2 q),
+          \qquad B_{\chi_i}(\infty)=1 .
+ \label{eq:asym}
+\end{equation}
+The ground term is unchanged by absolute convergence in
+\eqref{eq:one}. A spatial step need not preserve the form
+domain, so \eqref{eq:sharp} for smooth insertions cannot
+simply be invoked for this experiment.
+
+\subsection{Uniformity in the larger radius}
+
+On the scaled band $P_b=\ind_{[b,2b]}(H_L)$ decompose the
+projection into its exact and coexact parts,
+\begin{equation}
+ X_b=QQ^*H_L^{-1}P_b,\qquad Y_b=Q^*QH_L^{-1}P_b .
+\end{equation}
+Here all operators are scaled and the degree of the Laplacian
+is understood from its argument. These orthogonal projections
+sum to $P_b$ by $Q^2=0$ and spectral intertwining. Since $S_1$
+exchanges them, the variation of one path on the band is bounded by
+\begin{equation}
+         \|X_b u\|\|Y_b v\|+\|Y_b u\|\|X_b v\| .
+ \label{eq:cross}
+\end{equation}
+Indeed bounded spectral multipliers $m(H_L)$ preserve both
+ranges. Take the supremum over $|m|\le1$ on the band. For a
+smooth leg $u$ with relative radius $s$ set $x=s\sqrt b$. Then
+\begin{align}
+ \|X_b u\|&\le b^{-1/2}\|P_b Q^* u\|\le C\min(x,1),\nonumber\\
+ \|Y_b u\|&\le b^{-1/2}\|P_b Q u\|\le C\min(x,x^{-1}).
+ \label{eq:parts}
+\end{align}
+The first inequalities follow by squaring and inserting
+$H_L^{-1}P_b$ between the derivatives. For the second,
+the $L^1$ bounds in \eqref{eq:sources} become $Cs$ by integrating
+$\rho^{-3}$ to $2s$. The shell derivative has $L^2$ norm
+at most $C/s$, and the split of the adjoint derivative at
+$b^{-1/2}$ still gives $C\sqrt b$ for its projected norm,
+including when the splitting radius exceeds one. Use
+\eqref{eq:nash} for the $L^1$ bounds. One leg has $s=1$, so
+\eqref{eq:cross} gives variation $O(\sqrt b)$ below one
+and $O(b^{-1/2})$ above one.
+
+For a ball, smooth the transition over $[s,(1+\epsilon)s]$
+with derivative bounded by $C/(\epsilon s)$. The undifferentiated
+error has norm $O(\sqrt\epsilon)$ by integrating $d\rho/\rho$.
+Both derivative $L^1$ bounds stay $Cs$, proving the $Cx$ bounds
+by passage to the limit at fixed band. For $x\ge1$, comparison
+with a fixed smooth transition bounds $X_b u$ by a constant.
+For $Y_b u$ the shell derivative costs $C/(s\sqrt\epsilon)$
+in $L^2$. Hence
+\begin{equation}
+ \|Y_b u\|\le C\big(\sqrt\epsilon+1/(x\sqrt\epsilon)\big)
+                 \le C' x^{-1/2}\qquad(\epsilon=1/x).
+\end{equation}
+The high-band variation is now $O(b^{-1/4})$, still summable
+over dyadic bands. On any fixed compact positive band the norm
+of the other leg \emph{on that band} is uniformly bounded.
+Smoothing either jump therefore costs $O_{\rm band}(\sqrt\epsilon)$
+in the pairing. Using the full norm would lose a logarithm.
+
+\subsection{One factor for each operation}
+
+It remains to take the fixed-band limit with smooth cutoffs.
+In addition to discarding the core as in section~\ref{sec:core},
+truncate the differentiated sources beyond a large fixed $T$.
+The adjoint derivative there costs at most $C/T$ in norm.
+For a receding detector the shell derivative itself tends to zero
+in norm as $1/s$. This proves the same annular reduction even
+when $s$ tends to infinity. In the flat problem one can restore
+a temporary outer cutoff on that leg at radius $T$ with the
+same $O(1/T)$ cost on the band.
+
+Now use the two radial transforms of section~\ref{sec:waves}
+separately. For the temporary annular profiles $\psi_i$,
+\begin{equation}
+ \Phi_{0,1}\Phi_{0,2}-\Phi_{2,1}\Phi_{2,2}
+       =k\frac{d}{dk}\big(B_{\psi_1} B_{\psi_2}\big).
+\end{equation}
+This follows by the product rule. Remove the inner cutoff, send
+any temporary outer radius to infinity, and take the spatial
+step limit on the band. Equation~\eqref{eq:phi} gives a factor
+one for a receding detector and the stated Bessel function for
+a ball. The two summable band bounds complete \eqref{eq:asym}
+and give uniform heat convergence by the proof of
+theorem~\ref{thm:time}.
+
+For nonincreasing detectors of finite limiting ratio, take $X,Y$
+independent with the respective scaled shell laws in
+\eqref{eq:average}. Replace $2\E g(a|X|^2)$ by the sum of the
+two expectations. The strict spherical inequality used only
+the two lengths, so monotonicity persists. The leading large-time
+deficit is $\E|X|^2\,\E|Y|^2/(32\tau^2)$. If the second radius
+ratio is infinite, assume only that the first detector is nonincreasing.
+The deficit $1-\E g(a|X|^2)$ then decreases strictly with $\tau$
+and has leading term $\E|X|^2/(8\tau)$. For a unit ball
+$|X|=1$, proving \eqref{eq:power} and \eqref{eq:ball}.
+
+\subsection{When does the larger ball matter?}\label{sec:crossover}
+
+A large finite ball should look infinite until the diffusion
+length reaches its radius. How accurate is this approximation?
+Let $2-F_s(\tau)$ be the limiting reading for two balls of
+radius ratio $s\ge1$, with $\tau=t/(4L^2)$ as before. By
+\eqref{eq:average} and \eqref{eq:asym},
+\begin{equation}
+ F_s(\tau)=\int_0^\infty e^{-u}
+   B(\sqrt{u/\tau})\,B(s\sqrt{u/\tau})\,du .
+ \label{eq:two-balls}
+\end{equation}
+For every $\tau>0$ and $1\le s\le\infty$ we have
+\begin{equation}
+ D_s(\tau)=\frac{1-e^{-s^2/(4\tau)}}{8\tau},\qquad
+ 0\le D_s(\tau)-F_s(\tau)\le\frac{D_s(\tau)}{8\tau}.
+ \label{eq:crossover}
+\end{equation}
+Thus the absolute error is at most
+$\min(1,s^2/\tau)/(64\tau^2)$. This estimate compares limiting
+curves. The extension of \eqref{eq:uniform} to two balls controls
+the absolute error at finite $L$ and gives no rate relative
+to the shrinking deficit.
+
+The argument of the second factor in \eqref{eq:two-balls}
+can stay large at late times. Expand only the first. For a
+coordinate $Z$ of a uniform point on $S^3$ we have
+$B(q)=\E(1-\cos(qZ))$, with $\E Z^2=1/4$ and $\E Z^4=1/8$.
+Integrating $0\le 1-\cos x\le x^2/2$ twice gives
+\begin{equation}
+ B(q)\ge0,\qquad 0\le q^2/8-B(q)\le q^4/192 .
+ \label{eq:ball-error}
+\end{equation}
+For finite $s$ put $\lambda=s^2/(4\tau)$. Multiplying by the
+second factor and integrating gives
+\[
+ 0\le \frac{I_1}{8\tau}-F_s\le\frac{I_2}{192\tau^2},
+ \qquad I_j=\int_0^\infty u^j e^{-u}B(2\sqrt{\lambda u})\,du .
+\]
+
+The weight $ue^{-u}$ is the density of $|W|^2$ for a vector
+$W$ of density $\pi^{-2}e^{-|W|^2}$ in $\R^4$. Averaging first
+over its direction gives
+\begin{align}
+ I_1&=1-\E\cos(2\sqrt\lambda W_1)=1-e^{-\lambda},\nonumber\\
+ I_2&=2-\E\big[|W|^2\cos(2\sqrt\lambda W_1)\big]
+      =2I_1+\lambda e^{-\lambda}\le3I_1 .
+\end{align}
+The second identity follows by applying $-\Delta_\xi$ to
+$e^{-|\xi|^2/4}$ at $\xi=(2\sqrt\lambda,0,0,0)$.
+The inequality uses $1+\lambda\le e^\lambda$. For $s=\infty$
+the second ball contributes the constant one, so the two
+integrals are simply 1 and 2.
+This proves \eqref{eq:crossover}.
+
+The relative bound is sharp even at $s=1$. For fixed finite
+$s$, the integrand of $\tau^3(D_s-F_s)$ tends to
+$s^2u^3e^{-u}/1536$ by Taylor expansion and is bounded by this
+same function by \eqref{eq:ball-error}. Thus
+$\tau^3(D_s-F_s)\to s^2/256$ and $\tau(D_s-F_s)/D_s\to1/8$.
+
+Let $\tau\to\infty$. If $\tau/s^2\to0$ the deficit is
+asymptotic to $1/(8\tau)$. If $\tau/s^2\to\infty$ it is
+asymptotic to $s^2/(32\tau^2)$, giving $1/(32\tau^{3/2})$
+along $s=\tau^{1/4}$. At the transition, taking $s=2\sqrt\tau$
+gives $8\tau F_s\to 1-e^{-1}$. Expanding both factors to
+quadratic order would have given one.

@@ -1,0 +1,110 @@
+\section{The continuum from the exterior wave}\label{sec:waves}
+
+The preceding reduction permits us to forget the metric in the
+interior. It also allows a calculation that never subtracts
+the projected answer from the direct one. In this section $x,y,r$
+denote the dilated flat coordinates and radius. Write $\psi(r)$
+for $\chi(r)$ times the temporary inner cutoff. By
+\eqref{eq:tail} the four sources in \eqref{eq:paths}, in order
+and omitting $\psi$, are
+\begin{equation}
+ \frac{\beta\,x\,dy}{3},\qquad
+ \frac{\beta(x\,dy-y\,dx)}{12},\qquad
+ \frac{\beta\,y\,dy}{6},\qquad -\frac{\beta\,x\,dx}{6}.
+ \label{eq:four}
+\end{equation}
+For example, $df_z=(y\,dx+x\,dy)/2$ and
+$\Pi(dx,dy)=1$. The common factor $\beta$ is in the form
+slot. Every term has homogeneity $-2$ in its scalar components.
+
+\subsection{Two partial waves}
+
+Only angular degrees zero and two occur, since each numerator
+is quadratic. Strip off $r^{-2}$. Using the mean $1/2$ of
+$|x|^2$ on the unit sphere, the constant components are
+\begin{equation}
+ \frac{d\bar y\,dy}{6},\quad
+ \frac{d\bar y\,dy+d\bar x\,dx}{24},\quad
+ -\frac{d\bar x\,dy}{12},\quad -\frac{d\bar y\,dx}{12}.
+\end{equation}
+Contract the first pair and subtract the contraction of the last
+pair. With the form determinant of section~\ref{sec:experiment}
+the result is $-1/144-1/144=-1/72$. On the other hand the
+full contraction vanishes at every angle, since both form slots
+are proportional to $\beta$. Orthogonality fixes the integrated
+degree-two contraction to be $+1/72$. It is the different radial
+transforms of these two partial waves that we measure.
+
+For a spherical harmonic $Y_j$ the unitary four-dimensional
+Fourier transform of $r^{-2}\psi(r)Y_j$ is
+$(-i)^j k^{-2}\Phi_j(k)Y_j(\hat k)$ with
+\begin{equation}
+ \Phi_j(k)=k\int_0^\infty \psi(r)J_{j+1}(kr)\,dr ,
+\end{equation}
+where $k$ now denotes the momentum magnitude. This follows by
+integrating the plane wave over the unit sphere, giving
+$(2\pi)^2(-i)^j J_{j+1}(kr)Y_j(\hat k)/(kr)$.
+Both degrees are even, so reversing the momentum of one factor
+in bilinear Plancherel does not change the sign. The quotient
+volume gives radial measure $k^3dk$. The result on
+$k_1<k\le k_2$ is
+\begin{equation}
+ -\frac1{72}\int_{k_1}^{k_2}
+       \big(\Phi_0(k)^2-\Phi_2(k)^2\big)\frac{dk}{k}.
+ \label{eq:planch}
+\end{equation}
+It has an elementary primitive. The sum and difference of
+$J_1,J_3$ are $4J_2(x)/x$ and $2J_2'(x)$, respectively. Thus
+\begin{equation}
+ B_\psi(k)=2\int_0^\infty\psi(r)J_2(kr)\,\frac{dr}r
+   =\tfrac12(\Phi_0+\Phi_2),\qquad
+ kB_\psi'(k)=\Phi_0-\Phi_2 .
+\end{equation}
+The integral in \eqref{eq:planch} is the increment of
+$B_\psi^2$. The inner cutoff can now be removed since
+$J_2(x)=O(x^2)$ near zero. Finally let the lower edge tend to
+zero using \eqref{eq:dyadic}. This proves the following spectral law.
+
+\begin{theorem}\label{thm:energy}
+For the states and common smooth cutoff in \eqref{eq:paths},
+the positive-energy contribution is absolutely continuous at
+each finite radius. For every $q>0$,
+\begin{equation}
+ \boxed{\displaystyle
+     \lim_{L\to\infty}72\,\nu_L((0,q^2/4])=-B_\chi(q)^2 .}
+ \label{eq:law}
+\end{equation}
+The convergence is on intervals, with uniformly small variation
+in the two tails in scaled energy. The limiting total is $-1/72$.
+\end{theorem}
+
+The assertion about the total follows by taking $q\to\infty$
+using the other end of \eqref{eq:dyadic} and the limit of
+$B_\chi$ below. In particular the $-1/72$ is fixed by the
+waves \eqref{eq:four} with no use of \eqref{eq:double}. The
+compact sphere enters this calculation through the two factors
+of $1/3$ in \eqref{eq:tail}.
+
+\subsection{An unavoidable change of sign}
+
+Write $\mu(ds)=-\chi'(s)ds$, a measure of mass one, positive
+for a nonincreasing cutoff. Since $(J_1(x)/x)'=-J_2(x)/x$,
+\begin{equation}
+ B_\chi(q)=1-\varphi(q),\qquad
+ \varphi(q)=\int\frac{2J_1(qs)}{qs}\,\mu(ds).
+ \label{eq:phi}
+\end{equation}
+Here $\varphi$ is the ordinary characteristic transform of the
+rotationally invariant shell in $\R^4$ with radial measure $\mu$.
+That shell has a smooth density supported away from the origin.
+Consequently $\varphi$ decreases rapidly in magnitude at infinity,
+$B_\chi(\infty)=1$, and by inversion at the origin
+\begin{equation}
+                 \int_0^\infty q^3\varphi(q)\,dq=0 .
+\end{equation}
+But $\varphi(0)=1$. Somewhere $\varphi$ must be negative.
+The cumulative continuum amplitude must therefore go below
+its final value and come back. Its limiting density changes
+sign even when the detector decreases monotonically to zero.
+The shape depends on the detector. The total and the existence
+of the overshoot do not.

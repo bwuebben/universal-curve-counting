@@ -1,0 +1,264 @@
+\section{Introduction}
+
+One way to isolate the ground states of a quantum system is
+to let it evolve for a long Euclidean time between two operations.
+How long is long enough? Suppose the initial and final states
+are themselves ground states. Keep them fixed and allow the
+operators to act farther and farther out in configuration space.
+
+For the radial cutoffs we consider, doubling the range of
+both operators quadruples the time needed to reach the same
+point on the limiting transition curve. At any fixed separation, summing over
+intermediate ground states alone gives \emph{twice} the full
+amplitude as the range tends to infinity. The missing term
+comes from a continuum of states whose energies approach zero.
+We determine its distribution in energy and trace its coefficient
+to periods on a compact two-sphere.
+
+\subsection{The experiment}
+
+Consider a particle in supersymmetric quantum mechanics on
+Eguchi--Hanson space. Prepare it in a ground state $\psi_{\rm in}$.
+Create one fermion in an internal degree of freedom, let the system
+evolve for a Euclidean time $t$, then annihilate one fermion and
+take the overlap with a second ground state $\psi_{\rm out}$.
+Repeat with annihilation first and add the two amplitudes. Each
+application of an operator at a specified time is called an
+\emph{insertion}. Writing $A_L$ for annihilation and $B_L$ for
+creation, we measure
+\[
+ M_L(t)=\langle\psi_{\rm out}|
+     A_L e^{-tH} B_L+B_L e^{-tH} A_L
+                         |\psi_{\rm in}\rangle .
+\]
+Both external states have one fermion in the set of modes on
+which we act. The two orders thus sample different intermediate
+sectors, with two fermions or none in these modes. The particle
+itself is present throughout. Section~\ref{sec:experiment} shows
+why both sectors have the same propagation on ordinary $(1,1)$
+forms.
+
+We vary two parameters. The radius $L$ sets the range in
+configuration space over which the operators act. The time $t$
+controls which intermediate energies we see. A state of energy
+$E$ contributes with weight $e^{-tE}$. At $t=0$ we measure the
+anticommutator. At fixed $L$ the operators are bounded and as
+$t\to\infty$ the heat operator converges strongly to the ground
+projection $P_0$, even without a gap. Knowing the matrix elements of $A_L$ and $B_L$ between
+ground states therefore gives us $M_L(\infty)$. To find what
+this sum misses, we need a second way to measure the same
+transition at zero separation.
+
+\subsection{Why these two operators?}
+
+We choose the operators so that their anticommutator is a
+familiar observable. Eguchi--Hanson space resolves the relative
+configuration space of two identical points in $\C^2$. Write
+$x,y$ for their relative coordinates on the ordered cover.
+Exchange sends $(x,y)$ to $(-x,-y)$, so the simplest nonconstant
+holomorphic polynomials on the quotient are the quadratics
+$x^2/2,xy/2,y^2/2$. They form the holomorphic moment map
+for $SL(2,\C)$.
+
+In the Dolbeault quantum mechanics we use, a fermion is created
+by exterior multiplication by a covector and annihilated by
+contraction with a vector. A holomorphic function $g$ supplies
+the covector $dg$. The symplectic form $dx\wedge dy$ associates
+to a second function $f$ the Hamiltonian vector field
+$X_f=f_x\partial_y-f_y\partial_x$. The reason for adding
+the two orders is the elementary identity
+\[
+ \iota_{X_f}(dg\wedge\Psi)+dg\wedge\iota_{X_f}\Psi
+      =dg(X_f)\Psi=\{f,g\}_{\rm P}\Psi .
+\]
+Thus two changes of fermion number together measure a function
+of position, the Poisson bracket. Its antisymmetry rules out
+using the same function twice if we want a nonzero answer.
+We choose two components whose bracket returns the first,
+\[
+ f=x^2/2,\qquad g=xy/2,\qquad
+ dg(X_f)=d(xy/2)(x\partial_y)=x^2/2 .
+\]
+In this pair the annihilation operator removes a $dy$ fermion
+with coefficient $x$. The symbol $\partial_y$ in the contraction
+does not differentiate the wave function. The creation operator
+adds the combination $(y\,dx+x\,dy)/2$. These operators are
+not Hermitian adjoints.
+
+This choice also has a surface interpretation. In the description
+of the fermion zero modes on a genus-two surface, contraction and
+exterior multiplication represent a pair of cycles crossing once
+on one handle. The bracket is the observable at their intersection.
+We can therefore test whether a relation between cycle and point
+observables survives restriction to normalizable ground states.
+We define the operators directly in quantum mechanics. Their
+origin in a wrapped-membrane theory is a separate question.
+
+Both operators grow linearly with the relative distance $r$.
+To give them finite range, multiply each by a smooth real
+function $\chi_L=\chi(r/L)$, equal to one for $r\le L$ and
+zero for $r\ge 2L$. Explicitly,
+\[
+ A_L=\chi_L\,\iota_{x\partial_y},\qquad
+ B_L=\chi_L\,d(xy/2)\wedge,\qquad
+ M_L(0)=\langle\psi_{\rm out}|\chi_L^2\,x^2/2|\psi_{\rm in}\rangle .
+\]
+We choose a transition on which this last matrix element is
+nonzero. In the notation of sections~\ref{sec:experiment}
+and~\ref{sec:states}, $A_L=I_1^L$, $B_L=E_z^L$,
+$\psi_{\rm in}=\alpha_z$ and $\psi_{\rm out}=S_2\alpha_1$.
+Here $1$ and $z=y/x$ label vector fields on the exceptional
+sphere. The harmonic states $\alpha_1,\alpha_z$ are normalized
+by their periods there, and $S_2$ denotes Serre conjugation.
+
+\subsection{What the ground states miss}
+
+Supersymmetry suggests that $M_L(t)$ might become independent
+of $t$ as we remove the cutoff. The uncut operators are
+holomorphic and formally anticommute with the supercharge
+$Q=\bd$. Differentiating in $t$ brings down
+$-H=-(QQ^*+Q^*Q)$. Moving $Q$ to the left in the first term
+and to the right in the second would kill both terms against
+the external ground states. If the uncut operators also gave
+normalizable intermediate states in the required domains,
+we could take $t\to\infty$ and compute the point matrix
+element by summing over ground states alone.
+
+Here is what happens at unit resolution. In the period
+normalization just described, as $L\to\infty$ we find
+\begin{equation}
+ \renewcommand{\arraystretch}{1.24}
+ \begin{array}{c@{\quad}c@{\quad}c}
+  M_L(0)&M_L(\infty)&M_L(0)-M_L(\infty)\\
+  \text{point observable}&\text{ground states}&\text{positive energies}\\ \hline
+  1/72&1/36&-1/72 .
+ \end{array}
+ \label{eq:first}
+\end{equation}
+For unit states the first entry is $\sqrt2/8$ by \eqref{eq:norm}.
+In units of the direct answer the three numbers are $1,2,-1$.
+The two operators are not adjoints, so the contribution from
+positive energies can be negative. In fact, it tends to minus
+one at \emph{every fixed} $t$. The two orders of limits give
+\[
+ \lim_{t\to\infty}\lim_{L\to\infty}72M_L(t)=1,\qquad
+ \lim_{L\to\infty}\lim_{t\to\infty}72M_L(t)=2 .
+\]
+
+The obstruction is visible in the wave function. A period on
+the exceptional sphere fixes an $r^{-3}$ tail of a ground state.
+Acting once produces an $r^{-2}$ tail whose squared norm diverges
+as $\int^\infty dr/r$ in four real dimensions. There is no fixed
+normalizable intermediate vector to which we can apply the
+large-time projection argument after removing the cutoff. At
+finite $L$, commuting $Q$ past either operator differentiates
+$\chi_L$ on the shell $L\le r\le2L$. Acting on either external
+state, the resulting term has norm $O(L^{-1})$. How can a term
+that small account for the entire discrepancy?
+
+\subsection{A prediction for a variable detector}
+
+A small term in the time derivative can accumulate if the
+energy is low enough. We therefore ask where the minus one
+lies in energy. Section~\ref{sec:ac} establishes separately
+that the positive spectrum in the intermediate sectors is
+absolutely continuous. Replace the heat operator in $M_L(t)$ by
+the spectral projection onto $0<E\le q^2/(4L^2)$. In units of
+the direct answer, the limit for each $q>0$ is
+\begin{equation}
+ -B_\chi(q)^2,\qquad
+ B_\chi(q)=2\int_0^\infty\chi(\rho)J_2(q\rho)\frac{d\rho}{\rho}.
+ \label{eq:opening}
+\end{equation}
+Here $J_2$ is the Bessel function of order two and
+$B_\chi(\infty)=1$. Thus doubling the detector radius gives
+the same cumulative amplitude at a quarter of the energy.
+We compute this continuum contribution from the exterior
+waves alone, independently of the ground projection. Their
+two angular components have opposite contractions and different
+Fourier transforms. The difference of their contributions gives
+the square in \eqref{eq:opening}.
+
+The corresponding time law holds uniformly in $t$,
+\begin{equation}
+ 72 M_L(t)=2-\int_0^\infty e^{-tq^2/(4L^2)}\,d(B_\chi(q)^2)+o(1).
+ \label{eq:openingtime}
+\end{equation}
+For a nonincreasing cutoff the limiting curve rises strictly
+from one to two as a function of $\tau=t/(4L^2)$. Thus, as
+$L\to\infty$, the error in the ground-state sum tends to zero
+if and only if $t/L^2\to\infty$. Indeed on every bounded
+interval of scaled times the limiting curve stays strictly
+below two. In our units both $t=L$ and $t=L^3$ tend to infinity,
+yet the normalized amplitude tends to one in the first case
+and two in the second.
+
+The cumulative continuum amplitude in \eqref{eq:opening}
+must go below minus one before returning to it.
+Figure~\ref{fig:signal} shows both predictions for the same
+detector. The rise in time requires an explanation beyond
+positivity of a spectral measure.
+
+We can test the role of each operator by changing the range
+of just one. Take two balls and measure time in units of the
+square of the smaller radius. For equal radii the limiting
+deficit from two decays as inverse time squared. If the radius
+ratio tends to infinity before the late-time limit, the decay
+changes to inverse time. For a large finite ratio $s$,
+section~\ref{sec:crossover} explains how the two laws meet
+when $\tau$ is of order $s^2$.
+
+\subsection{The issue with cutting a cylinder}
+
+Cutting the Euclidean cylinder between the two operations
+amounts to inserting a complete set of intermediate states.
+Rozansky and Witten anticipated the difficulty in summing over
+states on a cut with noncompact target. They pointed to the
+continuum of nearly supersymmetric states starting at zero
+energy and illustrated the obstruction by a nonintegral
+partition function \cite[section~5, before (5.3) and after
+(5.15)]{RW}. Their proposed surface state space for compact
+targets, equation (5.8), motivates the fermions here. The
+distinction between a noncompact branch and a theory with real
+masses is central also to the study of ground states on a
+Riemann surface in ref.~\cite[sections~6.2--6.4, eqs.~(6.5)--(6.10)]{BFK}. The local
+secondary product in the Rozansky--Witten twist
+\cite[sections~5.2--5.3]{Secondary} and the intersection
+relations for descendants \cite[eqs.~(2.36)--(2.47)]{Ferrari}
+motivate the pair of insertions.
+
+A closely related spectral argument occurs in Muramatsu's
+study of a two-D0-brane bound state
+\cite[version 2, sections~3.1--3.3]{Muramatsu}. There too,
+rescaled annuli and resolvents permit comparison with free
+motion at infinity. A fixed probe of finite positive strength
+gives a leading power at small energy. Here the vectors vary
+with the cutoff and their signed contribution in a shrinking
+positive energy interval has a nonzero limit.
+
+Section~\ref{sec:products} derives \eqref{eq:first} by direct and
+projected multiplication. The delicate step in deriving
+\eqref{eq:opening} is excluding a contribution of the shrinking
+interior after dilation. In section~\ref{sec:spectrum} we move
+one supercharge onto each source before taking the limit. The
+resulting propagators obey scalar heat bounds, which the original
+middle-degree problem would not give by the same argument.
+Section~\ref{sec:waves} evaluates the surviving waves, and
+section~\ref{sec:time} proves the uniform time law and strict
+monotonicity. Section~\ref{sec:caps} changes the preparation in
+a separate experiment to exhibit the boundary term directly.
+
+Does the geometry of a curve predict the factor of two?
+Section~\ref{sec:curve} tests a proposed common origin for
+point, cycle and surface observables on a genus-two curve
+wrapped twice. If all three moment components act on the ten
+states in question and the brackets in \eqref{eq:test} close
+there, two geometric periods force the cycle bracket to have
+twice the coefficient of the surface-point bracket. This
+requirement precedes the calibration of the surface operator
+used to realize it in quantum mechanics. Integrating the
+universal class over different cycles supplies only one
+moment component. For its ordered pair of cycle operations
+the direct and projected matrix elements agree in the block
+we study. Choosing distinct components is what makes the
+discrepancy visible in our experiment.

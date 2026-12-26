@@ -844,6 +844,42 @@
         "sha256": "8643967da09994390621a4948d21a49a0bef81348fbec0cbaec4c5486147ca77",
         "size_bytes": 1055174
       }
+    },
+    {
+      "slug": "threshold-matrix-elements",
+      "title": "Threshold Contributions to Supersymmetric Matrix Elements on Eguchi–Hanson Space",
+      "author": "Bernd Johannes Wuebben",
+      "orcid": "0009-0002-4588-3284",
+      "date": "2026-12-26",
+      "revision_date": "2026-12-26",
+      "status": "Preprint",
+      "pdf": "threshold_matrix_elements/main.pdf",
+      "pages": 31,
+      "sha256": "530e49121ab053695600e0ae9584a72330aea3c4bcecc2802b9ca6829c68fda0",
+      "doi": "10.5281/zenodo.25664854",
+      "concept_doi": "10.5281/zenodo.25664854",
+      "version_doi": "10.5281/zenodo.25664855",
+      "archive_url": "https://doi.org/10.5281/zenodo.25664854",
+      "website_url": "https://bwuebben.github.io/papers/threshold-matrix-elements/",
+      "version": "1.0"
+    },
+    {
+      "slug": "two-quaternionic-branches",
+      "title": "Absence of Normalizable Ground States in a Model with Two Quaternionic Branches",
+      "author": "Bernd Johannes Wuebben",
+      "orcid": "0009-0002-4588-3284",
+      "date": "2026-12-26",
+      "revision_date": "2026-12-26",
+      "status": "Preprint",
+      "pdf": "two_quaternionic_branches/main.pdf",
+      "pages": 14,
+      "sha256": "5f552b740e8ba87e94f98154216e6649b8b3f0dd47025075b07845710d5ce4f7",
+      "doi": "10.5281/zenodo.25664885",
+      "concept_doi": "10.5281/zenodo.25664885",
+      "version_doi": "10.5281/zenodo.25664886",
+      "archive_url": "https://doi.org/10.5281/zenodo.25664885",
+      "website_url": "https://bwuebben.github.io/papers/two-quaternionic-branches/",
+      "version": "1.0"
     }
   ]
 }

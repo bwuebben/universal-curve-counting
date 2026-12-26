@@ -1,0 +1,124 @@
+\section{The two insertions}\label{sec:experiment}
+
+We specify the quantum mechanics and the measurement separately. The
+target $X=T^*\PP^1$ is the centred Hilbert scheme of two points in
+$\C^2$. It has the Eguchi--Hanson metric at unit resolution. In
+coordinates with tautological form $w\,dz$ put
+\begin{align}
+ h&=1+|z|^2,& p&=dz/h,& l&=h\,dw+2w\bar z\,dz,\nonumber\\
+ W&=hw,& u&=|W|^2,& R&=\sqrt{1+4u},\qquad
+ g=R|p|^2+R^{-1}|l|^2 .\label{eq:metric}
+\end{align}
+The other chart has $z'=-1/z$, $w'=z^2 w$. The Kähler condition
+reduces to $dR/du=2/R$, and the determinant is one. In particular
+$\eta=l\wedge p=dw\wedge dz$ is parallel. Integrate with
+$d^2z\,d^2w/\pi^2$, with $d^2z$ ordinary plane area. Thus the base
+has measure $d\sigma=d^2z/(\pi h^2)$ of mass one, the fibre phase
+is uniform and the radial measure is $du=R\,dR/2$.
+
+On the double cover off the zero section set
+\begin{equation}
+ w=x^2/2,\qquad z=y/x,\qquad r^2=|x|^2+|y|^2,\qquad R^2=1+r^4 .
+ \label{eq:cover}
+\end{equation}
+Exchange sends $(x,y)$ to $(-x,-y)$ and acts on the tensor slots
+as well. Here $\eta=dx\wedge dy$. For invariant integrands the
+measure on the cover is $d^2x\,d^2y/(2\pi^2)$, or $r^3dr$ times
+angular probability. At infinity $dx,dy$ become orthonormal as
+complex covectors. Our kinetic convention is $\bd f=f_{\bar x}d\bar
+x+f_{\bar y}d\bar y$. In real Fourier coordinates dual to the real
+and imaginary parts, the flat Dolbeault Hamiltonian has symbol
+$\gamma |k|^2$, $\gamma=1/4$. Equivalently we use the real metric
+$2\operatorname{Re}g$ in the identity $H=\Delta_d/2$ on ordinary
+forms, with $\Delta_d$ nonnegative.
+
+\subsection{Fermions and the Hilbert space}
+
+Let $U=T^{*1,0}X$. A polarization of the cycles of a genus-two
+surface gives two sets of creation operators. We take
+\begin{equation}
+ \mathscr H=L^2\Omega^{0,*}\big(X,\Lambda(U_1\oplus U_2)\big),
+ \qquad Q=\bd,\qquad H=QQ^*+Q^*Q,\qquad P_0=\ind_{\{0\}}(H).
+ \label{eq:system}
+\end{equation}
+There is no determinant twist. Constant vacuum lines are suppressed.
+This is the fermion space suggested by the surface zero modes
+of ref.~\cite{RW}, equation~(5.8), using $\eta$ to identify tangent
+and cotangent. We take \eqref{eq:system} as the definition at all
+energies considered here. The complete metric gives the closed
+Dolbeault complex with compactly supported smooth forms a core.
+Indeed radial cutoffs with bounded, vanishingly small derivative
+give graph approximation, followed by local smoothing. We always
+use the nonnegative operator of its closed quadratic form.
+
+Write $\Pi(l,p)=1$ for symplectic contraction. To
+$V(z)\partial_z$, a holomorphic vector field of degree at most two
+in the affine frame, associate
+\begin{equation}
+ f_V=wV(z),\qquad I_V=\iota_{\Pi(df_V,-)},\qquad E_V=df_V\wedge .
+ \label{eq:cycles}
+\end{equation}
+Act in the first slot unless specified. Parity is total Dolbeault
+plus exterior degree modulo two. We use exterior signs
+between slots. The two operations represent cycles of intersection
+$+1$ on that handle. Direct differentiation gives
+\begin{equation}
+ \{I_V,E_W\}=f_{[V,W]},\qquad [V,W]=VW'-WV' .
+ \label{eq:cliff}
+\end{equation}
+Here and below a polynomial in a subscript such as $E_W$ is
+independent of the local coordinate $W$ of \eqref{eq:metric}.
+This normalization fixes the point insertion as well as the product
+of the two cycle normalizations. The usual Koszul signs for passing
+an odd operator through the form degree cancel in the two paths.
+
+The incoming state has one fermion of each kind. Embed $\Sym^2 U$
+isometrically by $ab\mapsto(a_1\wedge b_2+b_1\wedge a_2)/2$. Put
+\begin{equation}
+ k_V(ab)=\tfrac12\big(\Pi(df_V,a)b+\Pi(df_V,b)a\big).
+\end{equation}
+On this summand $I_V$ gives $k_V$ in slot two and $E_V$ gives
+$\eta_1 k_V$. Consequently the middle propagation in both paths
+is that of an ordinary $(1,1)$ form. We denote the Hamiltonian
+there by $H_1$.
+
+\subsection{Phases and the measured amplitude}
+
+We use two bilinear integrals $[-,-]_m$ on middle Dolbeault degree
+with coefficients in $\Sym^m U$ for $m=1,2$. Contract coefficient
+slots by $\Pi$ in each factor, and take the determinant of the form
+slots in the order $\bar p,\bar l$. Thus
+$p^2\cdot l^2=1$, $pl\cdot pl=-1/2$. The order of the form slots
+corresponds to $-d\bar x\wedge d\bar y$ on the cover. With the
+Hermitian product linear on the right,
+\begin{equation}
+ [a,b]_m=\langle S_m a,b\rangle .
+\end{equation}
+These are isometric Serre identifications. In a unitary frame the
+alternating matrices and their symmetric powers are unitary and the
+volume form is parallel. Integration by parts against compact tests
+pairs $Q$ with $Q^*$ under the corresponding complementary-degree
+identifications, up to unit signs. Thus $S_m$ commutes with $H$ and
+interchanges the two derivative norms on its form domain.
+
+Let $\alpha_V$ be the harmonic representatives constructed in
+section~\ref{sec:states}. Write $\chi_L=\chi(r/L)$ with $\chi$ smooth,
+real, one through radius one and zero from radius two on. We take
+the same cutoff on each insertion. For bounded Borel $m$ define
+\begin{align}
+ \cM_L(m)&=[\alpha_1,(I_1^L m(H) E_z^L+
+                                E_z^L m(H) I_1^L)\alpha_z]_2
+ \nonumber\\
+ &=[d_{1,1},m(H_1)d_{z,z}]_1-
+               [d_{z,1},m(H_1)d_{1,z}]_1,\qquad
+ d_{V,U_0}=\chi_L k_V\alpha_{U_0}. \label{eq:paths}
+\end{align}
+Superscript $L$ means multiplication by $\chi_L$. In the first
+line only the symmetric component is paired. To check the relative
+sign, $I_V\eta_1=-df_V$ and
+$[\alpha,df_V\,\xi]_2=-[k_V\alpha,\xi]_1$ for a symmetric product.
+Both signs occur on the first path, only the second on the other.
+Equivalently the outgoing Hilbert vector is $S_2\alpha_1$.
+We use $M_L(t)=\cM_L(e^{-t\,\cdot})$ and write $M_L(\infty)$
+for insertion of $P_0$. Every finite-$L$ insertion is bounded.
+No product of uncut operators is implicit in this notation.

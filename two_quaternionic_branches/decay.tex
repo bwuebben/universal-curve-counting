@@ -1,0 +1,150 @@
+\section{Decay of a putative zero mode}\label{sec:decay}
+
+Let $\Psi\in\ker H$. Away from $x=0$ write
+\[
+ \Psi(x,y)=u(x)\otimes\phi_x(y)+v(x,y),\qquad P v=0 .
+\]
+Equations \eqref{rotation} and \eqref{transport} and
+Lemma~\ref{singlet} give $u(xh)=u(x)$ for every $h$. Thus $u$ is
+a function of $r$ alone. We use normalized angular measure in $x$
+throughout this section, dropping the same sphere area from every
+squared norm. Write $V(r)$ for the norm of $v(rn,y)$ in the angular
+and $y$ variables, including spin.
+
+\subsection{The radial estimate}
+
+In the projected equation of \cite[app.~B.3, eq.~(B.5)]{Muramatsu}
+the radial derivative occurs in the combination $b'+9b/r$.
+Here the parallel frame and the singlet condition leave only $u'$.
+We first justify the projection for a weak solution.
+
+On every exterior $r>R>0$ the commutator \eqref{derivative} is bounded.
+For a smooth section of compact support in this exterior the projection
+has compact $x$ support and is rapidly decreasing in $y$. Both the
+projection and its complement consequently preserve graph convergence
+of such tests. In particular, after multiplication by a radial cutoff
+which vanishes near the inner boundary, the projection identities extend
+to $\Psi$ by the approximation of section~\ref{sec:rotation}. One can
+first cut off all coordinates at large distance and then mollify, staying
+inside the exterior. This argument also applies when the radial cutoff
+is bounded with bounded derivative and is one near infinity.
+
+On a compact annulus in $x$, let $u_j$ be the vacuum coefficients
+of such approximants, with the cutoff equal to one near the annulus.
+In the parallel frame \eqref{transport} the coefficient of
+$PDP$ applied to the $j$-th approximant is $D_Xu_j$. Hence both
+$u_j$ and $D_Xu_j$ converge in $L^2$ there. Localizing once more
+and using the free Dirac estimate gives $u\in H^1_{\rm loc}$ away
+from $x=0$.
+
+Projecting $D\Psi=0$ onto the vacuum now gives
+\[
+ PD(P\Psi)=-\ii\gamma_X(n)u'(r)\otimes\phi_x,\qquad
+ PDv=-[D,P]v .
+\]
+Thus no derivative of $v$ occurs in the source of the radial equation.
+Since $\gamma_X(n)$ is unitary, \eqref{derivative} yields
+\begin{equation}
+ r|u'(r)|\le C V(r).
+ \label{source}
+\end{equation}
+The radial coefficient $u$ has a locally absolutely continuous
+representative on $r>0$.
+
+Denote the $L^2$ norm for $r>R$ by $\|\cdot\|_R$, using $r^3\dd r$
+for radial coefficients. There is a sequence $L\to\infty$ with
+$L^4|u(L)|^2\to0$ by integrability against $\dd L/L$ of this expression.
+Integrating the derivative of $r^4|u|^2$ gives
+\[
+ 4\|u\|_R^2+R^4|u(R)|^2
+ =-2\operatorname{Re}\int_R^\infty r^4\langle u,u'\rangle\,\dd r
+ \le 2\|u\|_R\|ru'\|_R.
+\]
+The integral converges by \eqref{source}. In particular,
+\begin{equation}
+ 2\|u\|_R\le\|ru'\|_R\le C\|v\|_R,\qquad
+ \|\Psi\|_R\le C'\|v\|_R .
+ \label{hardy}
+\end{equation}
+The favorable sign of the inner boundary term allows the estimate at
+every positive radius without prescribing a boundary value.
+
+\subsection{An estimate on the complement}
+
+We need a bound for the full charge on sections perpendicular to the
+transverse vacuum. This requires control of the term produced by
+differentiating $T_x$.
+\begin{lemma}\label{gap}
+For sufficiently large $R$, every smooth compactly supported map
+$w$ from $\{x:|x|>R\}$ into $\scs(\R^4_y,S)$ with $Pw=0$ satisfies
+\begin{equation}
+ \|Dw\|^2\ge |g|R\|w\|^2 .
+ \label{gapineq}
+\end{equation}
+\end{lemma}
+\begin{proof}
+Using the split of the charge, we have
+\[
+ \|Dw\|^2=\|D_Xw\|^2+\|T_xw\|^2+
+ \left\langle w,-\ii g\sum_\mu\gamma_X(e_\mu)
+                         \gamma_L(e_\mu y)w\right\rangle .
+\]
+At fixed $x$ use a subscript $y$ for the fibre norm. The gap in
+\eqref{fast} gives $2a\|w\|_y^2\le\|T_xw\|_y^2$. Since the spin term
+in \eqref{fast} is bounded below by $-4a$,
+\[
+ a^2\||y|w\|_y^2\le \|T_xw\|_y^2+4a\|w\|_y^2
+                 \le 3\|T_xw\|_y^2.
+\]
+The absolute value of the mixed term at $x$ is at most
+\[
+ 4|g|\|w\|_y\||y|w\|_y
+ \le 4\sqrt{3/2}\,|g|^{-1/2}r^{-3/2}\|T_xw\|_y^2 .
+\]
+Choose $R$ so the last coefficient is at most $1/2$. Integration
+leaves half the transverse gap, which proves \eqref{gapineq}.
+\end{proof}
+
+\subsection{Iteration on the two branches}
+
+Let $\zeta_R(r)$ vanish in a neighborhood of $r\le R$, equal one for
+$r\ge 2R$ and have derivative bounded by $C/R$. Apply $1-P$ to
+compact smooth graph approximants of $\zeta_R\Psi$ in the exterior.
+By \eqref{derivative} the resulting sections converge to $\zeta_R v$
+in the graph norm of $D$, so Lemma~\ref{gap} applies to this vector.
+Since $D\Psi=0$ we have
+\[
+ D(\zeta_R v)=[D,\zeta_R]v-\zeta_R[D,P]\Psi.
+\]
+Consequently
+\begin{equation}
+ (|g|R)^{1/2}\|v\|_{2R}\le\|D(\zeta_R v)\|
+                  \le (C/R)\|\Psi\|_R .
+\end{equation}
+Combining this with \eqref{hardy} at $2R$ proves \eqref{tail}.
+
+For any $N>0$ the factor on the right of \eqref{tail} is at most
+$2^{-N-1}$ beyond some radius. Summing over dyadic annuli shows
+$|x|^N\Psi\in L^2$. To obtain the same conclusion for $y$, change
+variables by $(x,y)\mapsto(\bar y,\bar x)$ and simultaneously transform
+the Clifford systems by
+\[
+ \gamma_X(q)\longleftrightarrow\gamma_Y(\bar q),\qquad
+ \gamma_L(q)\longmapsto\gamma_L(\bar q).
+\]
+This orthogonal change of generators is unitarily implemented on
+the complex irreducible module. The combined map takes $D_b$ to
+$D_{\bar b}$ and hence preserves the zero space.
+
+We have proved that every polynomial multiple of $\Psi$ lies in $L^2$.
+The same holds for every derivative. Indeed, let $D_{\rm free}$
+denote the derivative part of $D$. Apply it to a polynomial multiple
+of $\partial^\alpha\Psi$. The equation
+$D_{\rm free}\Psi=-g\gamma_L(xy)\Psi$ expresses the result using
+polynomial multiples of derivatives of order at most $|\alpha|$.
+The Fourier identity $\|\nabla f\|=\|D_{\rm free}f\|$ then gives
+the next derivative by induction. Sobolev embedding now yields
+\begin{equation}
+ \ker H\subset \scs(\R^8,S).
+ \label{rapid}
+\end{equation}

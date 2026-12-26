@@ -1,0 +1,318 @@
+\section{What does the curve fix?}\label{sec:curve}
+
+Consider a curve wrapped twice, described geometrically by
+sheaves of multiplicity two over the curve. We call this the
+double. Pushing down to the curve gives a rank-two bundle with
+two fields describing motion in the normal directions. There
+is a natural operation for a point, one for each of four cycles
+and one for the whole surface. All come from \emph{one} invariant
+polynomial of the bundle. In \eqref{eq:paths} we used two different
+polynomials. We will ask what follows if the other components of
+the moment map act on the same states. Nothing in the spectral
+argument depends on this extension.
+
+\subsection{The comparison to be tested}
+
+For a rank-two universal bundle $\mathcal E$ on a curve times a
+moduli space consider the single class
+\begin{equation}
+ \cD=-\tfrac14\ch_2(\ad\mathcal E).
+\end{equation}
+The adjoint removes the ambiguity of a scalar twist. Denote its
+integrals over a point, an oriented cycle $i$, and the curve by
+$P,A_i,T$, respectively. These classes, also called slants,
+act by cup product of degrees $4,3,2$. Order the cycles
+$a_1,b_1,a_2,b_2$ with intersection $\Omega_{a_i b_j}=\delta_{ij}$.
+
+To see the motivation for using a single class, take the
+cohomological gauge multiplet $Q_{\rm g}A=\psi$,
+$Q_{\rm g}\psi=D_A\phi$, $Q_{\rm g}\phi=0$.
+Suppress factors of $2\pi i$ and take traceless fields and
+fundamental trace. With $Q_{\rm g}$ acting on coefficients the
+descent equations have representatives
+\begin{equation}
+ O_0=-\tfrac12\tr\phi^2,\quad O_1=-\tr(\phi\psi),\quad
+ O_2=-\tr(\phi F_A+\tfrac12\psi\wedge\psi).
+\end{equation}
+Indeed $Q_{\rm g}O_{j+1}=d_C O_j$ by invariance of trace and
+$Q_{\rm g}F_A=D_A\psi$. With curve forms first and total
+differential $d_C+(-1)^jQ_{\rm g}$ in curve degree $j$, the
+closed combination is $O_0+O_1-O_2$. This sign is needed in
+passing from the raw second descendant to the surface component.
+The invariant polynomial is $-(d_1-d_2)^2/4$ on two Chern roots,
+as follows from the opposite adjoint roots. For the relation of
+gauge observables to universal classes on a smooth quotient see
+ref.~\cite{Witten}, section~3, in particular (3.57)--(3.60).
+We fix signs below using the cohomological slants of $\cD$.
+
+If half the eigenvalue difference is identified with $y/\sqrt2$
+in \eqref{eq:cover}, the point becomes $-y^2/2=-wz^2$.
+This identification is an extra physical input. Use the basis
+\begin{equation}
+ e=-z^2,\quad h=2z,\quad f=1,\qquad
+ [e,h]=-2e,\quad [e,f]=h,\quad [h,f]=-2f
+\end{equation}
+of vector fields, with $h$ here a Lie algebra generator.
+Suppose that the even points $M_g$ and odd cycles $L_{g,i}$ for
+all three components act on the same space, complex linearly in
+$g$, with $M_e=P$ and
+$L_{e,i}=A_i$. Test the relations
+\begin{equation}
+ [T,M_g]=sM_{[e,g]},\qquad
+ \{L_{g,i},L_{k,j}\}=b\,\Omega_{ij}M_{[g,k]},\qquad sb\ne0 .
+ \label{eq:test}
+\end{equation}
+In a common local descent prescription with no end or contact
+correction, the surface crossing a point and two cycles crossing
+once sweep the same oriented linking sphere. This motivates
+$s=b$ in the common bracket convention
+\cite{Secondary,Ferrari}. An orientation choice could change a
+sign but could not double a coefficient. We impose no other
+surface brackets. In particular we make no identification of a
+second descendant with a pure rotation.
+
+\subsection{Inputs from the genus-two double}
+
+We specify the geometric inputs so the proposed physical
+identification can be separated from a linear algebra test.
+Let $C$ have genus two, let $\Lambda$ have degree one, and let
+the ordered normal lines $L_\pm$ have degree one and product
+$K_C$. Assume $H^0(L_\pm)=0$, $L_+\not\simeq L_-$ and
+$L_\pm^2\not\simeq\mathcal O_C(2p)$ for every $p\in C$.
+Take stable pairs of commuting fields with these twists on
+rank-two bundles of determinant $\Lambda$, with the compatible
+trace orientation of ref.~\cite{Double}. The support map $\pi$
+given by their negative determinants has base the cross
+$B=B_+\cup B_-$ of the two lines $H^0(L_\pm^2)$.
+For the perversely shifted vanishing cycles $\Phi$, put
+\begin{equation}
+ \mathcal K=(R\pi_*\Phi)^{\operatorname{Pic}^0(C)[2]},\qquad
+ E^j=\HH_c^j(B_-,\mathcal K|_{B_-}) .
+\end{equation}
+We work over $\C$. The chamber means the choice of the minus
+axis for compact supports. Use ordinary derived restriction.
+From ref.~\cite{Double}, theorem~1.1 and sections~2--3, we need
+the following facts.
+\begin{itemize}
+\item The dimensions in degrees $-3,-1,0,1,3$ are $1,2,4,2,1$.
+The four $W=E^0$ have opposite parity to the six. Multiplication
+$T:E^{-1}\to E^1$ is invertible and for a bottom vector $v$,
+$t=T^3v\ne0$. Write $y=Tv$ in this section.
+\item In $\HH_c^*(B,\mathcal K)\xrightarrow{a} E
+ \xrightarrow{\beta_0}\HH^*(B,\mathcal K)$ the second map
+uses evaluation at the origin and conical contraction.
+$K=\ker\beta_0$ lies in $\operatorname{im}a$ and has one
+length-three string in degrees $-1,1,3$ linked by $T$.
+Write $X\in K^{-1}$ with $T^2 X=t$. Then $X,y$ are independent.
+The ordinary group in degree one is detected on the two
+punctured axes. Indeed only the perverse row at index two
+contributes, with a shifted constant summand on each axis.
+\item Products from bottom to top can be compared with products
+on $N=SU_C(2,\Lambda)$, the stable bundle threefold. In detail,
+first remove the sixteen closed minus sections with unstable
+underlying bundle and then the open family of sixteen plus
+nilpotent planes. The shifted lines on the sections and planes
+contribute one invariant each in degrees $-1$ and $1$,
+respectively, by transitivity of the two-torsion action.
+The excision sequences are isomorphisms at both extremes.
+The remainder has cohomology $H^{*+3}(N)$ as an $H^*(N)$-module
+by the stable-bundle calculation of ref.~\cite{Double}, section~2.2.
+All slants pull back there from $N$ because the adjoint depends
+only on the underlying bundle. Naturality of cup product in both
+sequences therefore compares the extreme maps without a ring
+isomorphism in the intermediate degrees.
+\end{itemize}
+
+\subsection{Two periods and the point action}
+
+Let $H_N$ be the hyperplane class of the intersection of two
+quadrics $N\subset\PP^5$ \cite{DR}, with $\int_N H_N^3=4$.
+For $p:C\times N\to N$ simplicity and deformation theory give
+$Rp_*\ad\mathcal E=-TN$ in $K$-theory. The tangent sequence gives
+\begin{equation}
+ \ch(TN)=6e^{H_N}-1-2e^{2H_N}
+       =3+2H_N-H_N^2-5H_N^3/3 .
+\end{equation}
+Odd adjoint characters vanish and $\ch_4=\ch_2^2/12$ for the
+adjoint roots $0,\pm(d_1-d_2)$. Riemann--Roch with
+$\operatorname{td}(C)=1-[\mathrm{pt}]$ thus gives, on $N$,
+\begin{equation}
+ 4T=2H_N,\qquad 4P=H_N^2,\qquad
+ \tfrac43 p_*\cD^2=\tfrac53 H_N^3 .
+\end{equation}
+For the mixed component of $\cD$ take the period-dual basis of
+one-forms. A degree-three slant must pass through a one-form.
+Consequently
+\begin{equation}
+ 10T^3=p_*\cD^2=2TP-2\sum_{i=1}^2 A_{a_i}A_{b_i}.
+\end{equation}
+The periods of $T^3$ and the sum of ordered products are
+$1/2$ and $-2$. The pairing obtained by integrating the mixed
+products over $N$ is invariant under marked-curve monodromy.
+Indeed the adjoint is unchanged by twisting to move the
+determinant, so this calculation varies over curves with a
+marked point. Dehn twists on each handle act by the symplectic
+transvections, killing the cross terms, and exchange of the
+handles equates the two coefficients. This argument concerns
+only $N$. Transferring the extreme products gives
+\begin{equation}
+ TPv=t,\qquad A_i A_j v=-2\Omega_{ij} t .
+ \label{eq:geometry}
+\end{equation}
+
+The identity $P=T^2$ on $N$ does not extend to the chamber.
+On a smooth spectral fibre the two evaluations of the spectral
+line over an unbranched point have algebraically trivial ratio
+on the Prym. The adjoint roots therefore vanish in cohomology
+there. Detection on the punctures in degree one gives
+$Pv\in K^1$. By \eqref{eq:geometry} and $T^2X=t$,
+\begin{equation}
+                   Pv=TX,\qquad Py=t,\qquad PX=0 .
+ \label{eq:pointch}
+\end{equation}
+For the last equality, take the opposite chamber with primes.
+Verdier duality gives a perfect opposite pairing under which
+$K$ annihilates $\operatorname{im}a'$. Indeed the dual of
+compact restriction to the minus line is cohomology with
+supports on that line, the shifted cone of restriction from
+$B$ to the punctured plus line. Conical contraction identifies
+its first term with ordinary cohomology of the plus line.
+The cone then computes the costalk there, equivalently compact
+cohomology of the plus line. The dual of $\beta_0$ is $a'$ by
+the same restriction of cones. Here we use self-duality with
+compatible orientation, proper pushforward and finite invariants.
+Even cup transposes, so $PX$ pairs with $v'$ as $X$ pairs with
+$Pv'\in K'^1\subset\operatorname{im}a'$. The latter pairing is
+zero. This proves \eqref{eq:pointch}.
+
+\subsection{Eliminating the other two components}
+
+We can now test \eqref{eq:test} without assigning degrees to
+the auxiliary operators beyond parity. Put
+\begin{equation}
+ H_0=M_h,\quad F_0=M_f,\quad B_i=L_{h,i},\quad C_i=L_{f,i},
+ \quad n_i=A_i v .
+\end{equation}
+Let $\ell$ extract the $X$ coefficient in the basis $y,X$ and
+vanish in every other degree. Then $\ell T=0$.
+Since $A_i y=0$ and $C_j y\in W$, the relation
+$\{A_i,C_j\}y=b\Omega_{ij}H_0 y$ puts $H_0y$ in the top line.
+Taking degree one in $[T,H_0]v=-2sPv$ and inverting the middle
+$T$ gives $(H_0v)_{-1}=-2sX$. Applying $\ell$ to
+$[T,F_0]v=sH_0v$ gives $\ell F_0y=2s^2$.
+
+Next apply $\ell$ to the anticommutators of $A_i$ with $C_j$
+and $B_j$ on $v$. We find
+\begin{equation}
+        \ell C_j n_i=-2bs\Omega_{ij},\qquad \ell B_j n_i=0 .
+\end{equation}
+The $n_i$ span $W$, the $\ell C_j$ separate it and the $\ell B_j$
+annihilate it. In $\{B_i,C_j\}y=-2b\Omega_{ij}F_0 y$ only the
+second term survives application of $\ell$. Thus
+$\ell C_j B_i y=-4bs^2\Omega_{ij}$, forcing $B_i y=2s n_i$.
+Finally $\{A_i,B_j\}y=-2b\Omega_{ij}Py$ gives
+\begin{equation}
+     A_i A_j v=-(b/s)\Omega_{ij}t,\qquad
+                      \boxed{b/s=2} .
+ \label{eq:ratio}
+\end{equation}
+The last equality uses the stable periods. Equal constants
+would give $-2t$ in the sum over handles in place of $-4t$.
+No common rescaling of order-$j$ descendants by $k u^j$
+changes this test. It multiplies both constants by $ku^2$.
+Closure on the ten states is essential in the separation of
+$W$ by four functionals.
+
+\subsection{A simultaneous realization and its limitation}
+
+We give a realization of the required ratio, keeping the point
+normalization fixed. On the chamber define $D_c$ by $D_c v=X$,
+$D_c X=0$, commuting with $T$ and zero on $W$. This prescription
+is consistent since $T^2 X=t$ and $T^3X=0$. By
+\eqref{eq:pointch},
+\begin{equation}
+ D_c^2=0,\qquad J=T-D_c/3,\qquad J^3=0,\qquad P=JD_c .
+\end{equation}
+The two length-three $J$ strings starting at $v,X$ span the six.
+
+On the resolution use $\alpha^{(j)}=\alpha_{z^j}$ and let
+$\delta_j$ in the conjugate triplet be bilinear duals,
+$[\alpha^{(i)},\delta_j]_2=\delta_{ij}$. Let $\nu_i$ be the four
+neutral states of norm squared $1/2$ with signs given by
+contraction and exterior multiplication, respectively, on
+each handle in this order. For $g=\sum g_j z^j$, let $\cP_g$
+and $\cL_{g,i}$ be the point and single-cycle matrices with
+projection before cutoff removal. Equations~\eqref{eq:point}
+and \eqref{eq:one} give all their nonzero blocks,
+\begin{align}
+ [\alpha^{(i)},\cP_g\alpha^{(j)}]_2
+   &=(j-i)d_{i+j-1}g_{i+j-1}/24,\nonumber\\
+ \cL_{g,i}\alpha^{(j)}&=d_jg_j\nu_i,\qquad
+ \cL_{g,i}\nu_k=\tfrac12\Omega_{ik}\sum_j d_jg_j\delta_j .
+ \label{eq:matrices}
+\end{align}
+Use zero outside range. The outgoing coefficient divides by
+$[\omega,\omega]_1$, the return coefficient does not. The two
+return signs are those of \eqref{eq:paths}.
+
+Let $J_g$ act on the first triplet by the dual of $[g,-]$
+under $D$, on its bilinear dual by negative transpose, and by
+zero on the four. For example $J_e$ takes $\alpha^{(2)}$ to
+$-2\alpha^{(1)}$ and $\alpha^{(1)}$ to $-\alpha^{(0)}$.
+The intertwiner $D_r$ from the first to the second triplet
+with $\cP_g=J_gD_r$ is
+\begin{equation}
+ D_r\alpha^{(2)}=-\delta_0/72,\quad
+ D_r\alpha^{(1)}=\delta_1/144,\quad
+ D_r\alpha^{(0)}=-\delta_2/72 .
+\end{equation}
+Extend by zero. These identities follow by applying
+\eqref{eq:matrices} to $e,h,f$. For the surface take
+$\mathcal T=J_e+D_r/3$. Within $J_e+cD_r$ this coefficient
+is \emph{calibrated} by the geometric relation
+$\mathcal T^3=\mathcal T\cP_e\ne0$, since the two sides are
+$3cJ_e^2D_r$ and $J_e^2D_r$. The surface has not been derived
+from a local insertion.
+
+For a single change of basis take $v_r=\alpha^{(2)}$,
+$X_r=D_r v_r$, $n_{i,r}=\cL_{e,i}v_r=-\nu_i/3$. Then
+\begin{equation}
+ t_r=\mathcal T^3v_r=-\delta_2/36,\qquad
+ \cL_{e,i}n_{j,r}=\Omega_{ij}\delta_2/18=-2\Omega_{ij}t_r .
+\end{equation}
+Send $J^k v,J^k X$ to $J_e^k v_r,J_e^k X_r$ for $k=0,1,2$
+and $n_i$ to $n_{i,r}$. This intertwines $P,T$ and every $A_i$.
+It is complex linear with no claim of unitarity. Moreover
+\eqref{eq:matrices} gives
+\begin{equation}
+ [\mathcal T,\cP_g]=\cP_{[e,g]},\qquad
+ \{\cL_{g,i},\cL_{k,j}\}=2\Omega_{ij}\cP_{[g,k]} .
+\end{equation}
+The point cannot be doubled to repair the second bracket without
+spoiling the nonzero cube relation.
+
+There is a useful control. The ordered $e,e$ product by itself
+does \emph{not} distinguish intermediate projection from direct
+composition. In the indicated polarization put
+$d=k_e\alpha^{(2)}$. Its tail is $\beta\,y\,dx/3$.
+Subtract $QZ$ with $Z=-\bar x\,dx/(3r^2)$ times a smooth
+function equal to one at infinity and vanishing near the
+exceptional sphere. Then $\xi=d-QZ$ is closed and $O(r^{-4})$.
+The self-pairing of $QZ$ vanishes by the common $dx$, and the
+cross term with $\xi$ vanishes after cutoff removal by Stokes,
+with shell bound $O(L^{-2})$. The same estimate applies against
+$\omega$. For the $L^2$ closed remainder the exact part pairs
+to zero against closed forms by graph approximation. Hence
+\begin{equation}
+ \lim_{L\to\infty}[\chi_L d,\chi_L d]_1
+   =[\xi,\xi]_1=2[\omega,\xi]_1^2=2(-1/6)^2=1/18 .
+\end{equation}
+This is precisely the projected ordered entry. Under the axial
+pullback $(x,y)\mapsto(e^{i\theta}x,e^{-i\theta}y)$ on the flat
+cover, $\alpha^{(j)}$ has weight $2j-2$ and
+each $e$ operation has weight $-2$. Hence only the two labels
+$j=k=2$ can contribute in this block. The curve fixes
+the ratio in \eqref{eq:ratio} \emph{if} the other moment components
+and their cycles close on the ten. It supplies neither their
+existence nor a choice of intermediate prescription from the
+single component alone.

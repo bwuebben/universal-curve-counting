@@ -1,0 +1,83 @@
+
+\providecommand{\href}[2]{#2}\begingroup\raggedright\begin{thebibliography}{10}
+
+\bibitem{RW}
+L.~Rozansky and E.~Witten, \emph{{Hyper-K\"ahler geometry and invariants of
+  three-manifolds}}, \href{https://doi.org/10.1007/s000290050016}{\emph{Selecta
+  Math.} {\bfseries 3} (1997) 401}
+  [\href{https://arxiv.org/abs/hep-th/9612216}{{\ttfamily hep-th/9612216}}].
+
+\bibitem{BFK}
+M.~Bullimore, A.E.V.~Ferrari and H.~Kim, \emph{{Supersymmetric ground states of
+  3d $\mathcal N=4$ gauge theories on a Riemann surface}},
+  \href{https://doi.org/10.21468/SciPostPhys.12.2.072}{\emph{SciPost Phys.}
+  {\bfseries 12} (2022) 072}
+  [\href{https://arxiv.org/abs/2105.08783}{{\ttfamily 2105.08783}}].
+
+\bibitem{Secondary}
+C.~Beem, D.~Ben-Zvi, M.~Bullimore, T.~Dimofte and A.~Neitzke, \emph{{Secondary
+  products in supersymmetric field theory}},
+  \href{https://doi.org/10.1007/s00023-020-00888-3}{\emph{Annales Henri
+  Poincar\'e} {\bfseries 21} (2020) 1235}
+  [\href{https://arxiv.org/abs/1809.00009}{{\ttfamily 1809.00009}}].
+
+\bibitem{Ferrari}
+A.E.V.~Ferrari, \emph{{Supersymmetric ground states of 3d $\mathcal N=4$ SUSY
+  gauge theories and Heisenberg algebras}},
+  \href{https://doi.org/10.21468/SciPostPhys.14.4.063}{\emph{SciPost Phys.}
+  {\bfseries 14} (2023) 063}
+  [\href{https://arxiv.org/abs/2205.06216}{{\ttfamily 2205.06216}}].
+
+\bibitem{Muramatsu}
+T.~Muramatsu, ``{Threshold response and absolute normalization of the
+  two-D0-brane bound state in Matrix theory}.''
+  \href{https://arxiv.org/abs/2612.14822v2}{arXiv:2612.14822v2}, 2026.
+
+\bibitem{Bianchi}
+M.~Bianchi, F.~Fucito, M.~Martellini and G.C.~Rossi, \emph{{ALE instantons in
+  string effective theory}},
+  \href{https://doi.org/10.1016/0550-3213(94)00552-P}{\emph{Nucl. Phys. B}
+  {\bfseries 440} (1995) 129}
+  [\href{https://arxiv.org/abs/hep-th/9409037}{{\ttfamily hep-th/9409037}}].
+
+\bibitem{Hitchin}
+N.~Hitchin, \emph{{$L^2$ cohomology of hyperk\"ahler quotients}},
+  \href{https://doi.org/10.1007/s002200050806}{\emph{Commun. Math. Phys.}
+  {\bfseries 211} (2000) 153}
+  [\href{https://arxiv.org/abs/math/9909002}{{\ttfamily math/9909002}}].
+
+\bibitem{LTY}
+K.~Lee, D.~Tong and S.~Yi, \emph{{The moduli space of two $U(1)$ instantons on
+  noncommutative $\mathbb R^4$ and $\mathbb R^3\times S^1$}},
+  \href{https://doi.org/10.1103/PhysRevD.63.065017}{\emph{Phys. Rev. D}
+  {\bfseries 63} (2001) 065017}
+  [\href{https://arxiv.org/abs/hep-th/0008092}{{\ttfamily hep-th/0008092}}].
+
+\bibitem{Dirac}
+B.J.~Wuebben, ``{Square-integrable Dirac kernels on centred Hilbert schemes and
+  positivity of hook polynomials}.''
+  \href{https://doi.org/10.5281/zenodo.25582954}{Zenodo
+  10.5281/zenodo.25582954}, 2026.
+
+\bibitem{Malmendier}
+A.~Malmendier, ``{The eigenvalue equation on the Eguchi--Hanson space}.''
+  \href{https://arxiv.org/abs/math/0210081}{arXiv:math/0210081}, 2002.
+
+\bibitem{Witten}
+E.~Witten, \emph{{Two dimensional gauge theories revisited}},
+  \href{https://doi.org/10.1016/0393-0440(92)90034-X}{\emph{J. Geom. Phys.}
+  {\bfseries 9} (1992) 303}
+  [\href{https://arxiv.org/abs/hep-th/9204083}{{\ttfamily hep-th/9204083}}].
+
+\bibitem{Double}
+B.J.~Wuebben, ``{Witten deformation and the determinant class on a genus-two
+  double}.'' \href{https://doi.org/10.5281/zenodo.25635771}{Zenodo
+  10.5281/zenodo.25635771}, 2026.
+
+\bibitem{DR}
+U.V.~Desale and S.~Ramanan, \emph{{Classification of vector bundles of rank 2
+  on hyperelliptic curves}},
+  \href{https://doi.org/10.1007/BF01408570}{\emph{Invent. Math.} {\bfseries 38}
+  (1976) 161}.
+
+\end{thebibliography}\endgroup

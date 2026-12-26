@@ -1,0 +1,75 @@
+\section{A boundary term in state preparation}\label{sec:caps}
+
+So far both external states have been exactly harmonic. A second
+experiment shows directly where the argument with a $Q$-exact
+variation fails. This time use a single point insertion and
+prepare the two states by Euclidean evolution of length $t$
+from specified end states, which we call caps. For real $c$ set
+\begin{align}
+ \beta_V(c)&=\beta_V+c\,Q Z_V,\qquad
+ \gamma_V(t,c)=e^{-tH}\beta_V(c),\nonumber\\
+ I(t,L;c)&=[\gamma_1(t,c),\chi_L w\,\gamma_z(t,c)]_2 .
+\end{align}
+At $c=0$ we have pullbacks, at $c=1$ harmonic states. For every
+$c$ the two vectors converge in Hilbert norm to the same respective
+harmonic states as $t\to\infty$. The outgoing cap uses $S_2$ as
+before. Each cap specifies a vector, with no assumption of a boundary
+action in a field theory.
+
+At $t=0$ replace $X_j$ by $cX_j$ in \eqref{eq:primitive}. The
+primitive at infinity is
+\begin{equation}
+ (1+2cX_1)cX_2+c^2X_1^2/4\ \longrightarrow\
+ (1-2c/3)c/24+c^2/36=c/24 .
+\end{equation}
+After angular integration and cutoff removal the answer is $c/72$. A compact
+radial change of the two potentials does not affect it. In
+particular the zero for pullbacks holds for \emph{all} polarizations,
+since their two form slots lie on the same complex curve.
+
+Why does this boundary value survive any finite time? Write
+$H^{(0)}=Q^*Q$ on degree zero in the symmetric coefficient.
+Closure of the initial state under $Q$ gives
+\begin{equation}
+ \gamma_V(t,c)=\beta_V(c)-Q b_V(t),\qquad
+ b_V(t)=\int_0^t e^{-sH^{(0)}}Q^*\beta_V(c)\,ds .
+ \label{eq:heatcap}
+\end{equation}
+This follows from the closed-complex intertwining. The bound
+$\|Qe^{-sH^{(0)}}\|\le C s^{-1/2}$ justifies the endpoint
+in $L^2$. Extend $r$ smoothly and positively inside a compact
+set for the following estimate. Both $r b_V$ and $rQ b_V$
+are square integrable at each finite $t$. Indeed for $u(s)$
+the integrand of \eqref{eq:heatcap}, $r u(0)\in L^2$ by
+\eqref{eq:bounds}. Use $b=\min(r,M)$ in the quadratic form.
+The multiplier preserves the form domain and $|db|$ is bounded
+independently of $M$. The product rule gives
+\begin{equation}
+ \tfrac12\partial_s\|bu\|^2\le
+       -\tfrac12\|bQu\|^2+C\|u\|^2 .
+\end{equation}
+Integrate, use contraction, let $M\to\infty$ and apply
+Cauchy--Schwarz in time. This bound need not be uniform in time.
+
+Replace the evolved states by their initial values one at a time.
+By compactly supported Stokes, closedness of the opposite state
+$\xi$ and holomorphicity of $w$, the absolute error is bounded by
+\begin{equation}
+ C\|r b_V\|_{L^2(L<r<2L)}\|\xi\|_{L^2(L<r<2L)} .
+\end{equation}
+Here $|w|=O(r^2)$ and the only derivative is $O(L^{-1})$ on the
+shell. The error tends to zero. Thus
+\begin{equation}
+ \lim_{L\to\infty}\lim_{t\to\infty} I(t,L;c)=1/72,\qquad
+ \lim_{t\to\infty}\lim_{L\to\infty} I(t,L;c)=c/72 .
+ \label{eq:caps}
+\end{equation}
+The same proof allows unequal finite lengths and uniformly
+bounded smooth radial cutoffs with this shell derivative bound.
+For the pulled-back caps, divide by the product of the norms
+of the two evolved states. It tends to $1/(9\sqrt2)$ by
+\eqref{eq:norm}, giving $\sqrt2/8$ and zero. The primitive of heat evolution has
+the weighted bound needed for Stokes at finite time. The
+primitive $Z_V$ of the change in the cap itself has only
+borderline decay. Its boundary term is precisely what the
+calculation retains.

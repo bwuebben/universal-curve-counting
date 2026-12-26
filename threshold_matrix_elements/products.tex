@@ -1,0 +1,116 @@
+\section{Why the ground states give twice the answer}\label{sec:products}
+
+There are two short calculations of the experiment with no time
+evolution. One uses the pointwise algebra, the other the matrix
+of a single insertion on normalizable ground states. Their
+difference will later be computed a third way, from positive
+energies alone.
+
+\subsection{The point}
+
+At $t=0$, \eqref{eq:cliff} reduces the sum in \eqref{eq:paths}
+to multiplication by $\chi_L^2 w$. More generally the weak point
+matrix for polynomials $V,U_0,U_1$ is
+\begin{equation}
+ \lim_{L\to\infty}[\alpha_{U_0},\chi_L^2 f_V\alpha_{U_1}]_2
+       =\frac1{24}D(V,[U_0,U_1]).
+ \label{eq:point}
+\end{equation}
+To see the factorization, take the determinant of the two
+antiholomorphic rows in \eqref{eq:rows}, using the symmetric
+contraction on the columns. The factor $w$ at the pole cancels
+$\bar w/u$. The angular factor is the product of the value of
+$V$ and the conjugate of the antisymmetrized first jet of the
+two external polynomials in the moving frame. The connection
+terms in this jet cancel, leaving $V\overline{[U_0,U_1]}/h^2$.
+After fibre angle integration the radial differential is
+\begin{align}
+ (1+2X_1)\,dX_2+\tfrac12(X_1+4X_2)\,dX_1
+    &=d\big((1+2X_1)X_2+X_1^2/4\big) \nonumber\\
+    &=\frac{(R-1)(2R+3)}{36 R^4}\,dR .
+ \label{eq:primitive}
+\end{align}
+The primitive goes from zero to $1/24$. Thus the result is
+absolutely convergent in this block. Any uniformly bounded
+fibre-invariant cutoffs tending pointwise to one give the same
+weak point matrix, since the other blocks vanish by charge at
+finite cutoff. Absolute convergence of every uncut component
+before fibre averaging is unnecessary. Taking $V=U_0=1$, $U_1=z$
+gives
+\begin{equation}
+                 \lim_{L\to\infty}M_L(0)=1/72 .
+\end{equation}
+
+\subsection{One cycle at a time}
+
+For one insertion, the only required neutral period is
+\begin{equation}
+ [\omega,k_V\alpha_{U_0}]_1=[\omega,k_V\beta_{U_0}]_1
+     =\tfrac12 D(V,U_0).
+ \label{eq:one}
+\end{equation}
+Indeed the dual test has size $O(r^{-3})$, hence is in $L^2$.
+It kills compactly supported exact corrections by holomorphicity
+of $k_V$ and closedness of $\omega$, and therefore kills their
+closure. On the pullback we have
+$k_V\beta_{U_0}=(V\bar U_0/h^2)\bar p\,p$. The radial integral
+is $\int_1^\infty R^{-3}(R/2)dR=1/2$. In particular this single
+measurement depends only on reduced cohomology.
+
+Since $[\omega,\omega]_1=\|\omega\|^2$, the neutral projection
+is $\xi\mapsto2[\omega,\xi]_1\omega$. From the two paths one obtains
+\begin{equation}
+ \lim_{L\to\infty}M_L(\infty)
+ =\tfrac12\big(D(1,1)D(z,z)-D(z,1)D(1,z)\big)=1/36 .
+ \label{eq:double}
+\end{equation}
+Thus the omitted part is $-1/72$. For unit external states
+multiply all three numbers by $9\sqrt2$ by \eqref{eq:norm}.
+
+The ratio holds on the entire responding block. With polynomials
+$z^i,z^j$ and external labels $z^k,z^\ell$ the projected and
+direct answers are respectively
+\begin{equation}
+ \tfrac12(D_{ik}D_{j\ell}-D_{jk}D_{i\ell}),\qquad
+ \frac{(j-i)(\ell-k)}{24}D_{i+j-1,k+\ell-1}.
+ \label{eq:all}
+\end{equation}
+The first equals twice the second by \eqref{eq:D}, or by
+multiplicity one of spin one in the alternating square of
+spin one. The charges allow only the first triplet to the
+second. Exchanging handles gives two exterior signs which
+cancel in the product. Distinct handles cannot return to the
+symmetric coefficient after one operation in each. These sign
+conventions will also fix the ordered products in
+section~\ref{sec:curve}.
+
+\subsection{Why waiting need not help}\label{sec:wait}
+
+The formal argument for projection would take $L$ to infinity,
+then apply strong convergence of the heat semigroup to $P_0$.
+Already $k_1\alpha_1$ has a nonzero tail of order $r^{-2}$,
+by \eqref{eq:tail}. Its squared norm diverges logarithmically.
+There is no fixed Hilbert vector on which to use that convergence.
+
+There is nevertheless a small quantity. Each uncut source is
+closed under $Q$, and its covariant derivative is $O(r^{-3})$.
+Hence each cutoff source $d$ of \eqref{eq:paths} satisfies
+\begin{equation}
+ \|Qd\|\le C/L,\qquad \|Q^*d\|\le C .
+ \label{eq:two}
+\end{equation}
+In the first estimate only the shell $L\le r\le2L$ enters.
+On $S_1d$ the bounds are reversed. Differentiate a path
+$[d,e^{-tH_1}e]_1$ in the quadratic form. Intertwining heat
+evolution with $Q,Q^*$ bounds the absolute derivative by
+$\|Qd\|\|Q^*e\|+\|Q^*d\|\|Qe\|$. Consequently
+\begin{equation}
+ |M_L(t)-M_L(0)|\le Ct/L,\qquad
+ \lim_{t\to\infty}\lim_{L\to\infty} M_L(t)=\frac1{72},\qquad
+ \lim_{L\to\infty}\lim_{t\to\infty} M_L(t)=\frac1{36}.
+ \label{eq:orders}
+\end{equation}
+The second order of limits uses the spectral theorem at fixed
+$L$. Neither requires a gap. The estimate shows persistence
+at every fixed separation. To find the time actually needed
+for projection one must resolve the spectrum.

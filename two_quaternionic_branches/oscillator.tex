@@ -1,0 +1,79 @@
+\section{The transverse vacuum and the essential spectrum}\label{sec:osc}
+
+\subsection{A parallel frame}
+
+Fix $x=rn$ with $r>0$ and $n\in\spn(1)$. Set $a=|g|r$ and split
+\begin{equation}
+ D=D_X+T_x,\qquad D_X=\gamma_X\cdot p_x,\qquad
+ T_x=\gamma_Y\cdot p_y+g\gamma_L(xy).
+\end{equation}
+Use $S=S_X\otimes S_{YL}$ with dimensions $4$ and $16$. The $Y,L$
+matrices carry the chirality of the first factor so that they
+anticommute with the $X$ matrices. Their even products act on the
+second factor alone. In particular
+\begin{equation}
+ T_x^2=-\Delta_y+a^2|y|^2+a\sum_\mu K_\mu(n),\qquad
+ K_\mu(n)=-\ii\sgn(g)\gamma_Y(e_\mu)\gamma_L(ne_\mu).
+ \label{fast}
+\end{equation}
+The four $K_\mu$ are commuting Hermitian involutions. Conjugation
+by $\gamma_Y(e_\mu)$ reverses just the $\mu$-th sign. The joint
+eigenspaces in $S_{YL}$ thus all have dimension one. The oscillator
+has lowest eigenvalue $4a$ and spacing $2a$. It follows that the
+all-negative line cancels the lowest energy and that the gap of the
+square above zero is $2a$.
+
+Choose a unit spinor $t_1$ on this line for $n=1$. Define
+\begin{equation}
+ \phi_x(y)=\frac{a}{\pi}\exp(-a|y|^2/2)\, S_Y(n^{-1})t_1,
+ \qquad P_x=\boldsymbol 1_{S_X}\otimes|\phi_x\rangle\langle\phi_x| .
+ \label{frame}
+\end{equation}
+In fact conjugating $\sum_\mu K_\mu(1)$ by $S_Y(n^{-1})$ replaces
+$e_\mu$ by $n^{-1}e_\mu$ in the $Y$ slot. Using this as the
+summation basis gives $\sum_\mu K_\mu(n)$. The Gaussian is normalized
+in $L^2_y$, so $P_x$ projects onto $\ker T_x$. We write $P$ for the
+fibrewise projection. For later use,
+\begin{align}
+ S_Y(h)\phi_{xh}&=\phi_x,\qquad
+ \langle\phi_x,\partial_{x_\mu}\phi_x\rangle_{L^2_y}=0,
+ \label{transport}\\
+ \|\partial_{x_\mu}\phi_x\|_{L^2_y}&\le C/r,\qquad
+ \|[D,P](x)\|_{\mathrm{op}}\le C/r .
+ \label{derivative}
+\end{align}
+The first identity uses $(nh)^{-1}=h^{-1}n^{-1}$. For the second,
+the real normalized Gaussian has zero connection. The logarithmic
+derivative of the spin rotation is a sum of products
+$\gamma_Y(e_\mu)\gamma_Y(e_\nu)$ with $\mu\ne\nu$. Each has zero
+expectation in $t_1$ because it anticommutes with $K_\mu(1)$.
+Differentiating the Gaussian in $r$ multiplies it by
+$(1-a|y|^2/2)/r$, whose mean square in that Gaussian is $O(r^{-2})$
+by scaling. The angular factor is smooth on the unit sphere.
+Finally $P$ commutes with $\gamma_X$ and $T_xP=PT_x=0$, leaving
+only $-\ii\sum_\mu\gamma_X(e_\mu)\partial_{x_\mu}P_x$ in the
+commutator. Its norm in \eqref{derivative} is on $L^2_y$ including spin.
+
+\subsection{Escaping packets at every energy}
+
+For any $\lambda\in\R$ choose $k\in\R^4$ of length $|\lambda|$ and
+a unit $v_0\in S_X$ with $\gamma_X(k)v_0=\lambda v_0$. Both signs
+occur for $k\ne0$ by anticommutation with a perpendicular unit vector.
+Let $h$ be smooth of unit $L^2$ norm supported in $1<|x|<2$. The sections
+\begin{equation}
+ \Psi_R(x,y)=R^{-2}h(x/R)e^{\ii k\cdot x}\,v_0\otimes\phi_x(y)
+ \label{packet}
+\end{equation}
+belong to the domain of $D$ and have norm one. The transverse charge
+kills them. The derivative of the exponential gives $\lambda\Psi_R$.
+Differentiating $h$ or the transverse spinor costs $O(R^{-1})$ in
+norm by \eqref{derivative}. Hence
+$\|(D-\lambda)\Psi_R\|\to0$, while $\Psi_R$ tends weakly to zero
+by escape of its support.
+
+By the Weyl criterion $\sigma_{\rm ess}(D)=\R$. Every neighborhood
+of $\lambda^2$ pulls back under squaring to a set containing a
+neighborhood of $\lambda$. Its spectral projection for $H=D^2$
+therefore has infinite rank. Positivity proves the spectral equalities
+in \eqref{result}. In particular the packets with $k=0$ have form
+energy $O(R^{-2})$.

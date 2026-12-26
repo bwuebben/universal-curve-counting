@@ -1,0 +1,219 @@
+\section{At what energy is the missing amplitude?}\label{sec:spectrum}
+
+Delete the zero projection before rescaling. Define a finite
+transition measure on positive scaled energies by
+\begin{equation}
+ \nu_L(I)=\cM_L\big(\ind_{I\cap(0,\infty)}(L^2\,\cdot)\big).
+\end{equation}
+For the real polynomial labels in \eqref{eq:paths} the measure is
+real. Indeed pullback by $(z,w)\mapsto(\bar z,\bar w)$ followed
+by complex conjugation preserves types, commutes with the
+Laplacian and fixes the sources. It conjugates the tensor pairing.
+We use total variation for estimates. A bound for the integral
+over a band alone would allow large cancellations within it.
+
+\subsection{A sharp energy cut}
+
+Write $D=Q$ or $Q^*$ on the intermediate forms and $H_D$ for
+the Hamiltonian on its target. If $m$ is bounded Borel and
+zero below $b>0$, then
+\begin{equation}
+ [d,m(H_1)e]_1
+ =\sum_{D=Q,Q^*}
+ \left\langle D S_1d,\left(\frac{m(\lambda)}{\lambda}\right)
+                         (H_D)D e\right\rangle .
+ \label{eq:move}
+\end{equation}
+Use zero on the kernel. Indeed insert $H_1$ in the quadratic
+form against $(m(\lambda)/\lambda)(H_1)e$. The bounded sign of
+$Q+Q^*$ commutes with the spectral projections of its square.
+Separating the two outgoing degrees and restoring the square root
+of the energy gives the intertwining on the form domain, also
+used in section~\ref{sec:wait}. In particular no smoothing of a
+spectral edge is needed. By \eqref{eq:two},
+\begin{equation}
+ \sup_{|m|\le\ind_{[b,\infty)}}|\cM_L(m)|\le C/(Lb).
+ \label{eq:sharp}
+\end{equation}
+Already the unscaled interval $0<E<L^{-1/2}$ therefore carries
+the whole limiting $-1/72$. Equation~\eqref{eq:sharp} alone
+does not identify the correct scale.
+
+\subsection{Why the positive spectrum is continuous}\label{sec:ac}
+
+The nature of the spectrum is an independent issue. We give the
+argument because a signed remainder tending towards zero energy
+could also arise from discrete levels in another system.
+The untwisted Kähler identities on ordinary forms give
+$\Delta_\partial=\Delta_{\bd}=\Delta_d/2$. On the positive
+spectrum apply the sign of $\bd+\bd^*$ to bidegree $(1,1)$,
+then that of $\partial+\partial^*$. The first maps isometrically
+to the sum of $(1,0)$ and $(1,2)$, the second into
+$(0,0),(2,0),(0,2),(2,2)$. Both intertwine spectral projections.
+The four latter lines have parallel frames. It suffices to
+prove absolute continuity for the scalar Laplacian at positive
+energy.
+
+For separation and scattering phases on this space see
+ref.~\cite{Malmendier}. We include the short argument for
+spectral type. Set $A=R/r^2$.
+Relative to the round metric in polar coordinates the factors
+are $A^{-1}$ in the radial and Hopf directions and $A$ on
+horizontal directions. This follows at $y=0$ from
+\eqref{eq:metric} and hence everywhere by invariance. In a round
+spherical harmonic with eigenvalue $\lambda$ and Hopf weight $m$
+(even on the quotient) the radial operator divided by $\gamma$
+is
+\begin{equation}
+ -r^{-3}\partial_r(r^3 A\partial_r)+
+      \frac{\lambda-m^2}{r^2 A}+\frac{m^2 A}{r^2}.
+\end{equation}
+Indeed the angular operator is the sum of a multiple of the
+round Laplacian and a multiple of the squared Hopf generator.
+Put $ds=A^{-1/2}dr$, $b=r^{3/2}A^{1/4}$. Multiplication by
+$b$ takes the radial measure to $ds$ and gives the
+one-dimensional Schrödinger operator with the two displayed
+angular terms and $b''/b$, now differentiated in $s$.
+Its potential $V$ is $O(s^{-2})$ at infinity.
+
+At the zero section the smooth radial solution is unique up to
+scale. In the normal polar radius proportional to $r^2$ the
+indicial powers of the original radial function are $\pm|m|/2$
+with a logarithmic second solution for $m=0$. Multiplication by
+$b$ shifts both powers by $1/2$. Smoothness selects the regular power. The equation
+has a regular singular point with analytic coefficients after
+these powers are removed, so the regular solution varies
+continuously with the spectral parameter, with real values for
+real energy. For $k$ in a compact positive interval and just
+above it, the outgoing solution is obtained by iterating
+\begin{equation}
+ u_+(s)=e^{iks}+
+       \int_s^\infty\frac{\sin k(t-s)}k\,V(t)u_+(t)\,dt .
+\end{equation}
+After removing $e^{iks}$ the kernel is bounded times $|V(t)|$.
+The ordered iterates are bounded by the exponential series,
+also giving continuity of the derivative by differentiating
+the integral. At real $k>0$ the outgoing flux is nonzero,
+so its Wronskian with the real regular solution cannot vanish.
+The Green kernel, their product on the two sides of the source
+divided by the oriented Wronskian, has continuous boundary values
+on compact interior test supports. Spectral inversion therefore
+gives absolutely continuous measures there. Compact tests away
+from the zero section are dense, and the sum of harmonic sectors
+is countable. This proves the assertion for $H_1$ on $(0,\infty)$.
+No estimate as $k\to0$ was used.
+
+\subsection{Uniform control at both ends of the scaled spectrum}
+
+The advantage of \eqref{eq:move} is that its propagators act on
+one- and three-forms. Ricci flatness and Hodge duality remove the
+curvature term in their Weitzenböck formula. A scalar heat estimate
+is thus available without any bound on the curvature of a
+shrinking two-sphere.
+
+Give $X$ the metric $g_L=L^{-2}g$ and set $\rho=r/L$.
+The $L^2$ norm of a two-form is unchanged. In these units
+$H_{1,L}=L^2H_1$, $Q_L=Q$, $Q_L^*=L^2 Q^*$, and $S_1$ is
+unchanged. Each term in the rescaled \eqref{eq:move} has one
+differentiated source $U_L$ supported on $1\le\rho\le2$ and
+one $V_L$ which can extend to the core. With all norms now
+taken for $g_L$,
+\begin{align}
+ \|U_L\|_1+\|U_L\|_2+\|V_L\|_1&\le C,\qquad \|V_L\|_2\le C L,
+ \nonumber\\
+ \|\ind_{\rho<s}V_L\|_1&\le C(s+L^{-1}),\qquad
+ \|\ind_{\rho\ge s}V_L\|_2\le C/s,\quad 0<s\le1 .
+ \label{eq:sources}
+\end{align}
+Indeed the shell derivative multiplies an $O(\rho^{-2})$
+two-form there. The other derivative is $O(\rho^{-3})$ outside
+a core of radius $O(L^{-1})$, and $O(L^3)$ in that core of volume
+$O(L^{-4})$. These powers follow for both outgoing degrees,
+including the extra $L^2$ in the adjoint.
+
+On either destination we claim
+\begin{equation}
+ \|\ind_{[0,2b]}(H_{D,L})u\|_2\le C b\|u\|_1 .
+ \label{eq:nash}
+\end{equation}
+For compactly supported scalars $\|f\|_4\le C\|df\|_2$ on
+$X$. Apply Euclidean Sobolev on the lifted outer region with
+a fixed inner cutoff. Its annular error is controlled by
+integrating the radial derivative from infinity and using
+$\int_r^\infty t^{-3}dt=1/(2r^2)$. On the compact remainder
+ordinary Sobolev and Poincaré with the annular norm give the same
+conclusion. This inequality is scale invariant. Interpolation
+gives $\|f\|_2^3\le C\|f\|_1\|df\|_2^2$. Apply it to scalar heat
+flow, use $L^1$ contraction and differentiate the squared $L^2$
+norm to obtain the $1\to2$ bound $C/t$. For connection heat
+flow the pointwise norm is a subsolution of the scalar heat
+equation by the metric connection identity applied to
+$(|u|^2+\epsilon^2)^{1/2}$, followed by $\epsilon\downarrow0$.
+Comparison, first with Dirichlet exhaustion, gives the same
+estimate. At time $1/b$ the heat multiplier is at least $e^{-2}$
+on the chosen band. This proves \eqref{eq:nash}.
+
+For $b\le1$ use \eqref{eq:nash} on both factors in
+\eqref{eq:move}. For $b\ge1$ use the shell $L^2$ bound and split
+$V_L$ at $s=b^{-1/2}$. Its projected norm is $O(\sqrt b)$ by
+\eqref{eq:nash} inside and \eqref{eq:sources} outside when
+$s\ge L^{-1}$. For smaller $s$ the global $CL$ suffices.
+Division by the lower band energy and a supremum over all
+multipliers of modulus at most one prove
+\begin{equation}
+ |\nu_L|([b,2b])\le C\min(b,b^{-1/2}).
+ \label{eq:dyadic}
+\end{equation}
+Thus the variation below $\epsilon$ is $O(\epsilon)$ and that
+above $M$ is $O(M^{-1/2})$, uniformly in $L$. In physical units
+every positive window $(0,\lambda_L]$ with $L^2\lambda_L\to\infty$
+captures the same limiting total.
+
+\subsection{Can the shrinking interior change the answer?}\label{sec:core}
+
+Fix a compact band inside $(0,\infty)$ in scaled energy. Discard
+the part of $V_L$ with $\rho<s$ using a smooth cutoff. By
+\eqref{eq:nash} and \eqref{eq:sources} this costs $O(s+L^{-1})$
+in the matrix element. Both remaining tests converge smoothly
+on compact annuli after dilation by $L$. The metric there tends
+to the flat quotient metric and \eqref{eq:tail} gives precisely
+the differentiated homogeneous sources.
+
+For two such tests, resolvent matrix elements of $H_{D,L}$
+at $-z<0$ converge to the flat ones. To see this, the resolvent
+output has uniformly bounded $L^2$ norm. Take a weak limit on
+successive annuli. It is globally $L^2$ on the flat quotient,
+and satisfies the flat resolvent equation away from zero by
+moving the operator onto a smooth test there. Lift to the cover
+with the prescribed parity. Any error in the full equation
+is supported at zero and belongs locally to $H^{-2}(\R^4)$.
+Even a delta is excluded, since
+\begin{equation}
+ \int_{\R^4}(1+|k|^2)^{-2}\,d^4 k=\infty .
+\end{equation}
+A nonzero polynomial Fourier transform cannot do better.
+The limit therefore solves the full flat equation, which has a
+unique $L^2$ solution. This argument requires no convergence of
+the norm inside the collapsing region.
+
+Partial fractions and uniform difference quotients for repeated
+poles show that the closed linear span of $(\lambda+z)^{-1}$,
+$z>0$, is an algebra dense in $C_0([0,\infty))$. Thus the
+matrix elements converge for continuous functions vanishing at
+infinity. Polarize the positive measures of sums of the two
+annular tests to pass to sharp intervals. Flat Fourier
+transformation excludes atoms at the endpoints. On our band
+division by energy in \eqref{eq:move} is harmless. We can now
+let $s$ go to zero.
+
+One final step permits the use of undifferentiated Fourier
+transforms. In the flat calculation multiply the homogeneous
+sources by a smooth inner cutoff vanishing below radius
+$\epsilon$ and equal to one above $2\epsilon$. Its extra
+derivative is $O(\epsilon^{-3})$ on a shell of volume
+$O(\epsilon^4)$. It costs $O(\epsilon)$ in $L^1$, as does the
+removed part of the other derivative. By the flat version of
+\eqref{eq:nash} both errors disappear on the fixed band. With
+both cutoffs in place we can reverse \eqref{eq:move}. Reversing
+it before restricting the energy would have introduced
+non-square-integrable sources at the origin.

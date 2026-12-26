@@ -1,0 +1,189 @@
+\section{Restriction to the branches and a global primitive}\label{sec:cross}
+
+A rapidly decreasing state could still be bound at the intersection.
+As in Muramatsu's proof of nonvanishing of the tail
+\cite[app.~B.4]{Muramatsu}, we seek a primitive for a complex
+supercharge by descending from the highest form degree. The
+primitive must be smooth at the intersection and grow slowly enough
+at infinity to pair with \eqref{rapid}. Here the descent leaves a
+polynomial vector whose values on the two branches decide exactness.
+
+\subsection{Holomorphic coordinates}
+
+Represent $x$ by the complex matrix
+\[
+ X=\begin{pmatrix}
+ x_0+\ii x_1 & x_2+\ii x_3\\
+ -x_2+\ii x_3 & x_0-\ii x_1
+ \end{pmatrix}
+\]
+and similarly represent $y$ by $Y$. In this convention
+$I=\operatorname{diag}(\ii,-\ii)$. Let $z$ be the first column of
+$X$ and $w^t$ the first row of $Y$. The complex structures are right
+multiplication by $I$ on $x$ and left multiplication by $I$ on $y$.
+The corresponding pairs of real directions are $(1,I),(-J,K)$
+for $x$ and $(1,I),(J,K)$ for $y$. In particular,
+\begin{equation}
+ X(1-\ii I)Y=2z w^t .
+ \label{outer}
+\end{equation}
+
+Use the equivalent spin representation
+$\Lambda^{0,*}\C^4\otimes\C^4$ for the eight kinetic and four remaining
+generators. More explicitly, pair each real coordinate direction $e$
+with its complex partner $\mathcal J e$. Write $\epsilon$ for exterior
+multiplication by the corresponding $\dd\bar z_j$ or $\dd\bar w_j$,
+declaring these four forms orthonormal, and $\iota$ for its adjoint.
+Take $\gamma(e)=\epsilon+\iota$ and
+$\gamma(\mathcal J e)=\ii(\epsilon-\iota)$ for the kinetic system.
+The coefficients of the two momenta in $D_1-\ii D_I$ are then
+$2\epsilon$ and $2\ii\epsilon$. For the last four generators set
+\[
+ \gamma_L(q)=\Gamma\otimes
+ \begin{pmatrix}0&q\\ \adju(q)&0\end{pmatrix},
+ \qquad \Gamma=(-1)^{\deg},
+\]
+where $q$ denotes its quaternion matrix. The adjugate is the Hermitian
+adjoint on real quaternions and extends \emph{complex linearly} to
+all two by two matrices. This distinction matters in \eqref{outer}.
+It gives
+\begin{equation}
+ Q=\frac{D_1-\ii D_I}{-4\ii}=\bd+c\Gamma M,\qquad
+ c=\frac{\ii g}{2},\qquad
+ M=\begin{pmatrix}0&z w^t\\ \adju(z w^t)&0\end{pmatrix}.
+ \label{complex}
+\end{equation}
+The entries of $M$ are holomorphic and $M^2=0$ since $\det(zw^t)=0$.
+The sign $\Gamma$ makes $Q^2=0$. Each vector in $\ker H$ satisfies
+both $Q\Psi=0$ and $Q^*\Psi=0$, with $Q^*$ the formal adjoint.
+
+\subsection{Which polynomial classes can be supported at the crossing?}
+
+Write $\cR=\C[z_1,z_2,w_1,w_2]$ and put
+$z^\perp=(-z_2,z_1)^t$, $w^\perp=(-w_2,w_1)^t$. The lower block of $M$
+is $w^\perp(z^\perp)^t$. Consider first the complex with differential
+$M$ on $\cR^2\oplus\cR^2$.
+
+\begin{lemma}\label{axes}
+Restriction of closed polynomial vectors to $w=0$ in the upper pair
+and $z=0$ in the lower pair induces an isomorphism
+\begin{equation}
+ \ker M/\operatorname{im} M
+ \ \longrightarrow\
+ z\,\C[z_1,z_2]\ \oplus\ w^\perp\C[w_1,w_2] .
+ \label{restriction}
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+For a closed vector $(f,h)^t$ with two-component entries we have
+$z_1 f_2=z_2 f_1$ and $w_1h_1=-w_2h_2$. Relative primality in each
+pair implies $f=z A$ and $h=w^\perp B$ with $A,B\in\cR$. The upper
+images are precisely $z(w_1,w_2)\cR$, and the lower images are
+$w^\perp(z_1,z_2)\cR$. Restriction takes the two quotients by these
+ideals, proving \eqref{restriction}.
+\end{proof}
+
+For example the closed vector with upper component $z$ and lower
+component zero represents a nonzero class. Multiplication by $w_1$
+makes it exact. Thus the polynomial complex has many classes, but
+none invisible on both branches.
+
+\subsection{Control of the primitive}
+
+We give the passage from smooth forms to this polynomial calculation.
+Let $\cA$ be the space of tempered distributions on $\R^8$ whose real
+Fourier transforms are sums of a compactly supported distribution and
+a Schwartz function. Its elements are smooth with all derivatives
+polynomially bounded, by the finite order bound for the distribution
+on a compact set applied to the Fourier exponential. Differentiation
+and polynomial multiplication preserve $\cA$.
+
+\begin{lemma}\label{primitive}
+Every $\bd$-closed $(0,j)$-form with coefficients in $\cA$, $j>0$,
+has a $\bd$-primitive with coefficients in $\cA$.
+\end{lemma}
+
+\begin{proof}
+In Fourier space the differential is exterior multiplication by a
+linear covector $\ell(\xi)$ with $|\ell(\xi)|=|\xi|/2$. At nonzero
+frequency the homotopy is contraction by its Hermitian dual divided
+by $|\ell|^2$. Applied to the transform of the given form, this
+produces a primitive off zero which is Schwartz at infinity.
+
+For clarity, each entry $m$ of this homotopy is smooth and homogeneous
+of degree $-1$ off zero. If $T$ is a coefficient of the given transform
+of order at most $N$ near zero, extend $mT$ by testing $T$ on
+\[
+ m(\xi)\big(\varphi(\xi)-\rho(\xi)\operatorname{Tay}_{N+2}\varphi(\xi)\big).
+\]
+Here $\rho$ is a smooth compactly supported cutoff equal to one near
+zero and the Taylor polynomial is taken at zero. The displayed function
+extends by zero at the origin as a $C^N$ function. Indeed derivatives
+of order $k\le N$ there are bounded by a constant times
+$|\xi|^{N+2-k}$ near zero. Localize to a neighborhood where $T$
+has order at most $N$. There the finite order bound extends its
+action by density to compactly supported $C^N$ tests. Away from zero
+the displayed test is smooth. This gives a distribution agreeing with
+$mT$ off zero and retaining its Schwartz tail.
+
+After subtracting the differential of the resulting primitive the
+closed remainder has Fourier support at the origin. It is therefore
+a polynomial in position, since a distribution supported at a point
+is a finite sum of delta derivatives. On a homogeneous piece of
+antiholomorphic degree $d$ and form degree $j$, the anticommutator
+of $\bd$ with contraction by the antiholomorphic Euler field equals
+$d+j$. Dividing the contraction by this positive integer gives the
+remaining polynomial primitive.
+\end{proof}
+
+\begin{proposition}\label{exact}
+For $g\ne0$ every Schwartz form $\Psi$ with $Q\Psi=0$ can be written
+$\Psi=Q\eta$ with coefficients of $\eta$ in $\cA$.
+\end{proposition}
+
+\begin{proof}
+If the largest remaining form degree is $j>0$, its component is
+$\bd$-closed since $M$ preserves form degree. By Lemma~\ref{primitive}
+we can write that component as $\bd\eta_{j-1}$. Subtract
+$Q\eta_{j-1}$. This preserves closedness and reduces the largest
+degree. After at most four steps we have
+\[
+ \Psi=Q\eta'+F,\qquad \deg F=0,\qquad \bd F=0,\qquad MF=0 .
+\]
+Here $\eta'$ and $F$ have coefficients in $\cA$. The last two equations
+come from the two different degrees of $QF$. The holomorphic vector $F$
+is polynomial by its growth and the Cauchy estimates.
+
+Taking form degree zero in the last decomposition gives
+\[
+ F=\Psi_0-cM\eta'_0.
+\]
+Since $\eta'_0$ is smooth even at the intersection, $F$ agrees with
+$\Psi_0$ at every point of each axis. Its two restrictions are polynomials
+which decrease rapidly, hence vanish identically. Lemma~\ref{axes}
+gives $F=MG$ for a polynomial vector $G$. Thus
+$\eta=\eta'+c^{-1}G$ has the required property.
+\end{proof}
+
+\begin{proof}[Completion of the proof of Theorem~\ref{thm}]
+For $\Psi\in\ker H$, \eqref{rapid} and Proposition~\ref{exact} give
+$\Psi=Q\eta$. Use the cutoff $\chi_R$ of section~\ref{sec:rotation}.
+Then
+\[
+ \langle\Psi,\chi_R\Psi\rangle
+ =\langle Q^*\Psi,\chi_R\eta\rangle
+       -\langle\Psi,[Q,\chi_R]\eta\rangle .
+\]
+The first term vanishes. In the second, the derivative of the cutoff
+costs $C/R$ on the annulus, the primitive grows polynomially, and
+$\Psi$ decreases rapidly. Letting $R$ tend to infinity gives
+$\|\Psi\|^2=0$. Section~\ref{sec:osc} proved the spectral assertion.
+\end{proof}
+
+The primitive in this argument need not lie in the Hilbert space.
+Square integrability enters first through the rotation and radial
+estimate and finally through the adjoint equation paired with rapid
+decay. The intervening restriction calculation uses the interaction
+all the way to the common origin. The two transverse spectra by
+themselves could not decide binding there.

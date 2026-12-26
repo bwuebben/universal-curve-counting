@@ -1,0 +1,240 @@
+\section{Preparing the external states}\label{sec:states}
+
+The normalization can be fixed on a compact two-sphere. That same
+normalization can be read arbitrarily far from the sphere. We give
+both calculations, since only the second one explains how the
+external states enter the low-energy continuum.
+
+The zero modes have an earlier description. In the standard
+embedding, the complex adjoint of the holonomy $SU(2)$ is
+the symmetric square of its doublet. The holomorphic tangent
+and cotangent bundles are parallel-isomorphic. With the
+parallel half-form understood, the triplet Dirac problem of
+Bianchi et al.~\cite[section~4, eqs.~(4.22)--(4.25)]{Bianchi}
+is therefore the symmetric coefficient problem here. They
+give six normalizable solutions. We need representatives
+adapted to periods and a definite relative phase between the
+two triplets.
+
+\subsection{Three periods and their harmonic extensions}
+
+For a polynomial $V$ of degree at most two, put
+\begin{equation}
+ A=\bar V/h,\qquad B=\overline{V'}-2z A,\qquad
+ \beta_V=A\,\bar p\,p^2,\qquad
+ D(U_0,V)=\int_{\PP^1}\frac{U_0\bar V}{h^2}\,d\sigma .
+\end{equation}
+The closed form $\beta_V$ pulls back the Serre representative on
+the exceptional sphere. Its periods against $1,z,z^2$ give the
+matrix $D$ in that basis,
+\begin{equation}
+ D_{ij}=d_i\delta_{ij},\qquad
+ d_j=\int_0^\infty\frac{s^j\,ds}{(1+s)^4},\qquad
+ (d_0,d_1,d_2)=(1/3,1/6,1/3).
+ \label{eq:D}
+\end{equation}
+Extend $D_{ij}$ by zero out of range. The horizontal form by itself
+is not coclosed. Seek a correction $Q Z_V$ with unchanged tangential
+restriction. With two unknown radial coefficients set
+\begin{equation}
+ Z_V=\frac{X_1}{u}\bar W A\,pl+
+      \frac{X_2}{u^2}\bar W^2 B\,l^2,\qquad
+ \alpha_V=\beta_V+Q Z_V .
+ \label{eq:corr}
+\end{equation}
+The tensors have been chosen to be fibre invariant. Under a compact
+Möbius rotation with simultaneous transport of $V$, $p$ changes by
+a phase, $l,W,A$ by its inverse and $B$ is scalar. It thus suffices
+to find a solution of this form and check the full adjoint at
+$z=0$.
+
+Write $V=v_0+v_1z+v_2z^2$ and $(a,b,c)=(\bar v_0,\bar v_1,\bar
+v_2)$. Dots denote $u$ derivatives. At this pole the components of
+\eqref{eq:corr} are
+\begin{equation}
+\setlength{\arraycolsep}{5pt}\renewcommand{\arraystretch}{1.22}
+\begin{array}{c|ccc}
+ &p^2&pl&l^2\\ \hline
+ \bar p &(1+2X_1)a &(X_1+4X_2)b\bar w/u &2X_2c\bar w^2/u^2\\
+ \bar l &0&\dot X_1a&\dot X_2 b\bar w/u .
+\end{array}
+\label{eq:rows}
+\end{equation}
+In particular $\partial_{\bar z}l=2w\,dz$ contributes to the
+horizontal row. For primes now denoting $R$ derivatives put
+$d=R^2-1$. The two residuals of the divergence equation are
+\begin{align}
+ E_1&=X_1''-(1+2X_1)/R^2-2(X_1+4X_2)/d,\nonumber\\
+ E_2&=(16R^2 X_2'/d)'-8(X_1+4X_2)/d-32R^2 X_2/d^2 .
+ \label{eq:div}
+\end{align}
+Here is one way to check that no equation has been lost by taking
+the pole. Use the holomorphic coordinate frame, let $G$ be the
+vector metric (antilinear in the first argument) and let $K$ be
+the restriction of $(G^{-1})^t\otimes(G^{-1})^t$ to symmetric
+tensors in the mean-product basis. If $\alpha_{\bar i}$ are
+the coefficient columns, integration by parts gives the numerator
+of $-Q^*\alpha$ at the pole as
+\begin{equation}
+ \left.\sum_{j,i}\partial_j\big((G^{-1})_{ji}K\alpha_{\bar i}\big)
+ \right|_{z=0}
+   =\left(0,\frac{2\bar w a}{R}E_1,\frac{\bar w^2 b}{R}E_2\right)^t .
+\end{equation}
+For example, in doing the horizontal derivative use
+$l=h(dw+k\,dz)$, $k=2w\bar z/h$.
+The derivative of $(G^{-1})_{zw}=-h^2\bar k/R$
+cancels the derivative of $\bar k$ in the vertical contribution
+to $\alpha_{\bar z}$. The remaining derivatives act on $K$ and
+the horizontal coefficients, with $\partial_j R=2\partial_j u/R$.
+The constant volume determinant removes any density term.
+
+Smoothness suggests factoring out $R-1$ and $(R-1)^2$ respectively.
+Trying constants times the corresponding powers of $1-1/R$ in
+\eqref{eq:div} gives
+\begin{equation}
+ X_1=-\frac{R-1}{3R},\qquad X_2=\frac{(R-1)^2}{24R^2}.
+ \label{eq:solution}
+\end{equation}
+Substitution kills both residuals. The ratios in \eqref{eq:corr}
+are smooth at $u=0$. Moreover on $r\gg1$,
+\begin{equation}
+ |Z_V|=O(r^{-2}),\qquad
+ |\beta_V|+|\alpha_V|=O(r^{-3}),\qquad
+ |\nabla\beta_V|+|\nabla\alpha_V|=O(r^{-4}).
+ \label{eq:bounds}
+\end{equation}
+For derivative estimates on $r\sim r_0$ use $w=r_0^2\tilde w$
+in bounded base charts. The metric divided by $r_0^2$ has
+uniformly bounded derivatives and inverse there, and $|\tilde w|$
+is bounded above and away from zero. These estimates also justify
+differentiated expansions below.
+
+Thus $\alpha_V$ belongs to the harmonic domain. Although $Z_V$
+need not be in $L^2$, $Q(\chi_L Z_V)$ tends to $Q Z_V$ in $L^2$.
+The term with differentiated cutoff has norm $O(L^{-1})$.
+This proves $P_0\beta_V=\alpha_V$. Pairing with the pullback
+now suffices for the norm. By the first entry of \eqref{eq:rows},
+\begin{equation}
+ \|\alpha_V\|^2=\langle\beta_V,\alpha_V\rangle
+ =D(V,V)\int_1^\infty\frac{1+2X_1}{2R^2}\,dR=\tfrac13 D(V,V).
+ \label{eq:norm}
+\end{equation}
+In particular the squared norms in monomial order are
+$1/9,1/18,1/9$. These three states form one rotation triplet.
+Their Serre partners form a second.
+
+\subsection{Charge and the neutral line}
+
+Give $w$ fibre weight one by pullback. In $\Sym^2 U$ the forms
+$\alpha_V$ have weight zero. The determinant of the antiholomorphic
+slots has weight $-1$ and the two coefficient contractions use
+two holomorphic determinants of weight one. Hence the paired weights
+sum to one. The partners have weight one. For the rotation
+$(x,y)\mapsto(\lambda x,\lambda y)$ we use twice the fibre weight
+minus the exterior degree plus one. The triplets then have charges
+$-1,+1$. Both $I_V$ and $E_V$ raise charge by one and $f_V$ by two.
+
+In the middle propagation the harmonic form is
+\begin{equation}
+ \omega=R^{-1}\bar p\,p-R^{-3}\bar l\,l,\qquad
+ [\omega,\omega]_1=\|\omega\|^2
+ =\int_1^\infty 2 R^{-4}(R/2)\,dR=1/2 .
+ \label{eq:neutral}
+\end{equation}
+Indeed it is primitive and real up to phase as a two-form.
+For $a(u)\bar p\,p+b(u)\bar l\,l$, closedness under $\bd$ at
+the pole requires $\dot a=2b$. Thus $\omega$ is closed and
+anti-self-dual. The positive sign of its tensor pairing includes
+$\Pi(p,l)=-1$. It is neutral both alone and with a determinant
+in the other slot.
+
+For clarity we give the uniqueness argument (see also
+refs.~\cite{Hitchin,LTY} for the Eguchi--Hanson harmonic form,
+in particular (35) of ref.~\cite{LTY} up to orientation).
+An exact $L^2$ harmonic two-form $\xi=d\zeta$ has a smooth
+primitive. On a large link the restricted primitive can be
+replaced, in the Stokes integral for $\int|\xi|^2$, by one of
+norm at most $Cr\|\xi\|_{L^2(\text{link})}$. Indeed Hodge theory
+on the rescaled links gives a uniform bound for the least-norm
+primitive since the metrics converge smoothly and $H^1(\mathbb{RP}^3;\C)=0$. The difference is exact and pairs to zero with
+the restriction of $*\bar\xi$. Thus the interior squared norm
+is bounded by $Cr\|\xi\|^2_{L^2(\text{link})}$, tending to zero
+along a sequence by coarea. The harmonic space injects into
+$H^2(X;\C)=\C$. This proves uniqueness.
+
+There are four copies of this line, in exterior bidegrees
+$(1,0),(0,1),(2,1),(1,2)$. To assert that the six and four
+exhaust all ground states we use the twisted kernel count of
+ref.~\cite{Dirac}, theorem~1.1 and the two-point example
+($m=g=2$, determinant exponent zero, all exterior weights set
+to one). It gives ten in antiholomorphic degree one.
+
+To check the metric in this import, take level one in the
+quotient of ref.~\cite{Dirac}, section~2.1. The cyclic chart has
+$J=0$, $I=(\sqrt2,0)^t$ and
+\begin{equation}
+ B_1=\begin{pmatrix}0&w/b\\b&0\end{pmatrix},\qquad
+ B_2=zB_1,\qquad h(b^2-|w|^2/b^2)=1,\qquad b>0 .
+\end{equation}
+Indeed the matrices commute, are traceless and proportional
+on this chart. The displayed representative solves the real
+equation and has the required cyclic invariants. At $z=0$ the
+variation in $z$ varies only $B_2$ and is horizontal. Its
+squared norm is $b^2+|w|^2/b^2=R$. It is orthogonal to the
+fibre variation. The reduced holomorphic symplectic form is
+$dw\wedge dz$, since $\tr(B_1^2)/2=w$. Thus the other metric
+coefficient is reciprocal. Rotation gives \eqref{eq:metric}
+everywhere, up to the common metric convention. The
+matrix element \eqref{eq:paths} needs only the explicit external
+states and uniqueness in its intermediate slots.
+
+\subsection{Reading the period far from the exceptional sphere}\label{sec:period}
+
+On the flat cover let
+\begin{equation}
+ \beta=\frac{\bar x\,d\bar y-\bar y\,d\bar x}{r^4},\qquad
+ S_V=\bar v_0\,dy^2-\bar v_1\,dx\,dy+\bar v_2\,dx^2 .
+\end{equation}
+The letter $S_V$ here denotes a tensor, distinct from the
+antiunitaries $S_m$. At $x=r$, $y=0$, one has $p=dy/r$, $l=r\,dx$.
+The three coefficients in the horizontal row of \eqref{eq:rows},
+after extracting $r^{-3}$ and the polynomial coefficients, tend to
+$1/3,-1/3,1/3$. The vertical row is $O(r^{-5})$.
+Rotation covariance gives, with differentiated error,
+\begin{equation}
+ \alpha_V=\tfrac13\beta S_V+O(r^{-5}).
+ \label{eq:tail}
+\end{equation}
+The flat equations $\bd\beta=\bd^*\beta=0$ off zero leave its
+coefficient arbitrary. How does the interior fix it?
+
+For $U_0(z)=\sum u_jz^j$, use the symmetric contravariant tensor
+$T_{U_0}=u_0\partial_y^2-u_1\partial_x\partial_y+
+u_2\partial_x^2$. If $\psi$ is smooth and closed under $\bd$ and
+its tangential part on the sphere is $b\,d\bar z\,dz^2$, then
+\begin{equation}
+ \frac1{2\pi^2}\int_{S_r^3/\{\pm1\}}\eta\wedge
+       (T_{U_0}\mathbin{\lrcorner}\psi)
+     =\int_\C U_0 b\,\frac{d^2z}{\pi}.
+ \label{eq:link}
+\end{equation}
+Indeed the integrand is closed on the end. Shrink the link to
+a tube using
+\begin{equation}
+ T_{U_0}=\frac{U_0(z)}{2w}\partial_z^2
+       -U_0'(z)\partial_w\partial_z+2u_2 w\partial_w^2 .
+\end{equation}
+Only the simple pole survives. The vertical part of $dw/w$ is
+$i\,d\vartheta$, $dz\wedge d\bar z=-2i\,d^2z$, and
+$dw\wedge d\bar w=O(|w|^2)$ on the tube. This gives
+\eqref{eq:link} with outward normal first. At $x=r,y=0$ the
+restriction of $\eta\wedge\beta$ is $2/r^3$ times the oriented
+Euclidean area form. The quotient link has area $\pi^2r^3$.
+Thus a leading term $c\beta S_V$ gives
+$c(u_0\bar v_0+u_1\bar v_1/2+u_2\bar v_2)$, whereas the right side
+for our periods is $D(U_0,V)$. This recovers $c=1/3$ without
+solving the radial equations. Averaging the link over any fixed
+annulus with a smooth weight of integral one gives a bounded
+$L^2$ functional annihilating the closure of the exact forms.
+It measures a period. More general representatives with that
+period can have additional terms of the same order at infinity.
