@@ -121,3 +121,29 @@ cdf = 2/pi*(atan(sqrt(E))+sqrt(E)/(1+E))
 assert simplify(diff(cdf,E)-2/(pi*sqrt(E)*(1+E)**2)) == 0
 assert simplify(cdf.subs(E,1)-Rational(1,2)-1/pi) == 0
 print("Surface cancellation, weight jump and energy CDF agree.")
+
+# At the first weight of failure, compare the spatial characters.
+# Derive both using independent descriptions of the representations.
+plane = 2 + q + 1/q
+periods = expand(S*plane**2)
+assert periods.subs(q, 1) == 48
+assert expand(polys[0]-periods) == 11
+def singlets(p):
+    return p.coeff(q,0)-p.coeff(q,2)
+assert (singlets(polys[0]),singlets(periods)) == (12,1)
+harm = [int(polys[abs(e)].subs(q,1)) for e in range(-3,4)]
+ord_dims = harm[:3]+[11,0,0,0]
+assert sum(ord_dims)==68 and sum(harm)-sum(ord_dims)==105
+assert [h-o for h,o in zip(harm,ord_dims)] == [0,0,0,48,32,19,6]
+print("Triple class map, twelve spatial singlets and one singlet in its kernel agree.")
+
+# Cosine transform with E=k^2/4. Check both orders against the point.
+from sympy import Matrix, limit, oo
+k = symbols("k", positive=True)
+amp = 4*sqrt(2/pi)/(4+k**2)
+assert simplify(amp.subs(k,2*sqrt(E))**2/sqrt(E)-diff(cdf,E)) == 0
+assert limit(cdf,E,oo)==1
+x,y = symbols('x y')
+assert Matrix([0,x]).dot(Matrix([diff(x*y/2,z) for z in (x,y)])) == x*x/2
+assert Rational(1,36)-Rational(1,72)==Rational(1,72)
+print("Energy normalization, contraction and signed amplitude agree.")
