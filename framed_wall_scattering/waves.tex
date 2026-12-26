@@ -1,0 +1,151 @@
+\section{Scattering on the selected channels}\label{sec:waves}
+
+The order of limits matters. We first take the scattering
+limit at fixed physical momentum, in Hilbert norm on packets.
+Only then do we dilate the momenta towards zero. In this
+section we use (B)--(D) and \eqref{eq:frame} from Theorem~\ref{thm:ends}.
+
+Use $\mathcal W$ for multiplication by $W(s)$ in the physical
+coordinate. On each ray $\varepsilon$ let
+$P_\pm=(1\pm\varepsilon c_*)/2$ be the outward and inward
+velocity projections. Since $\Gamma$ anticommutes with $c_*$,
+the unitary map
+\begin{equation}\label{eq:unfold}
+ U:\bigoplus_{\varepsilon=\pm1}L^2(\R,dz;P_+M)\longrightarrow\cA,
+ \qquad (Ub)(\varepsilon r)=b_\varepsilon(r)+\Gamma b_\varepsilon(-r)
+\end{equation}
+unfolds each ray separately. Indeed the terms are orthogonal,
+and their projections recover the two halves of the line.
+The trace condition \eqref{eq:domain} is equality of the
+two traces of $b_\varepsilon$. Thus
+$d_1(0)U=U D_{\rm tr}$ for $D_{\rm tr}=p_z/2$ with domain
+$H^1(\R)$ on each line. Use $U$ also at physical length.
+
+\subsection{Translations of arbitrary length}
+
+Consider an envelope $f$ with $c_* f=e_v f$, $e_v=\pm1$,
+supported in $\varepsilon s>A$. Translate it by
+$f_t(s)=f(s-e_v t/2)$ in the direction
+$\varepsilon e_v t\ge0$. The comparison state is
+\[
+                    G f_t+G_{\rm d} f'_t .
+\]
+Why introduce its derivative? Subtracting $i\partial_t$ from
+the action of $Q$ gives
+\begin{align}
+ &(\mathcal E G)f_t+
+  \{\mathcal E G_{\rm d}-\tfrac i2(c_*G-Gc_*)\}f'_t
+              -\tfrac i2(c_*G_{\rm d}-G_{\rm d}c_*) f''_t .
+ \label{eq:cancel}
+\end{align}
+The last coefficient vanishes \emph{identically}. Both others
+are integrable in time in sup norm on the translated support.
+By \eqref{eq:gj} the corrected state tends to $\mathcal W f_t$
+in norm at large time. Cook's argument therefore gives the
+limits
+\begin{equation}\label{eq:omega}
+ \Omega_\pm=\mathop{\rm s\!-\!lim}_{t\to\pm\infty}
+               e^{itQ}\mathcal W U e^{-itD_{\rm tr}} .
+\end{equation}
+For a compact smooth unfolded packet translate first until it
+lies on the required side, then use \eqref{eq:cancel}. The
+product rule applies in the weak graph domain, and the corrected
+packet is differentiable in the Hilbert space. The uncorrected
+maps are isometries, so density proves existence everywhere.
+Time translation gives intertwining. In particular the ranges
+reduce $Q$ and $H_0$ and have absolutely continuous spectrum
+for both.
+
+For an unfolded packet $b$ supported on $\pm z>A$ this proof
+gives, with the corresponding time sign,
+\begin{equation}\label{eq:uniform}
+       \|\Omega_\pm b-\mathcal W U b\|
+                    \le C A^{-\delta}\|b\|_{H^1}.
+\end{equation}
+The bound follows by integrating
+$C(A+|t|/2)^{-1-\delta}\|b\|_{H^1}$ and including the
+initial correction. Smooth approximation with a slightly
+smaller margin removes the compact support assumption. It
+is essential that the estimate is independent of packet length.
+
+Let $L_R b(z)=R^{-1/2}b(z/R)$. Then
+\begin{equation}\label{eq:omegaR}
+                \|\Omega_\pm L_R b-W_R U b\|\longrightarrow0 .
+\end{equation}
+For compact smooth $b$ choose a fixed signed time $T$ moving
+its support beyond distance one on the appropriate side.
+Apply \eqref{eq:uniform} at time $RT$ after dilation, so $A$
+can be taken proportional to $R$. Return by the exact group
+on the wave range and use \eqref{eq:calc} with
+$g(x)=e^{iTx}$ on the placed state. Extend by density.
+
+\subsection{Physical time}
+
+Use the Fourier convention with inverse waves
+$e^{ikz}/\sqrt{2\pi}$. Let
+$\mathcal C=L^2(\R_+,dk;M\oplus M)$ with one copy per ray.
+Put $H_{\rm f}=k^2/4$ and define the contractions
+\[
+ (\mathcal I_{\rm in/out}a)(\varepsilon r)
+   =\frac1{\sqrt{2\pi}}\int_0^\infty e^{\mp ikr}
+                                     a_\varepsilon(k)\,dk .
+\]
+Here $r$ is physical distance. The wave operators
+\begin{equation}\label{eq:physical}
+ \begin{split}
+ Y_{\rm in}&=\mathop{\rm s\!-\!lim}_{t\to-\infty}
+          e^{itH_0}\mathcal W\mathcal I_{\rm in} e^{-itH_{\rm f}},\\
+ Y_{\rm out}&=\mathop{\rm s\!-\!lim}_{t\to+\infty}
+          e^{itH_0}\mathcal W\mathcal I_{\rm out} e^{-itH_{\rm f}}
+ \end{split}
+\end{equation}
+exist and are isometries. The following table specifies the
+Fourier coefficients on the unfolded line and which operator
+in \eqref{eq:omega} to apply after Fourier inversion. Add the
+two outputs. In each column $k>0$.
+\begin{equation}\label{eq:table}
+\begin{array}{c|cc}
+ &+k&-k\\ \hline
+ Y_{\rm in}a&\Gamma P_-a(k)\ \text{via }\Omega_-
+                   &P_+a(k)\ \text{via }\Omega_+\\
+ Y_{\rm out}a&P_+a(k)\ \text{via }\Omega_+
+                   &\Gamma P_-a(k)\ \text{via }\Omega_-
+\end{array}
+\end{equation}
+
+Indeed a smooth Fourier packet supported in a compact interval
+of strictly positive or strictly negative momenta, evolved by
+$D_{\rm tr}^2$, lies up to $o(1)$ in $H^1$ in a slightly
+enlarged interval of velocities $z/t=k/2$. Outside, the phase
+derivative $z-tk/2$ is bounded below in modulus by a positive
+multiple of $|z|+|t|$. Repeated integrations by parts also
+apply to the differentiated envelope. Cut off smoothly in
+$z/t$ and use \eqref{eq:uniform} with $A$ proportional to
+$|t|$. At negative time the positive momenta lie on $z<0$,
+so \eqref{eq:unfold} supplies $\Gamma$ and changes the wave to
+$e^{-ikr}$. The negative momenta lie on $z>0$. At positive
+time the roles reverse. This proves both rows by intertwining
+and density. Their two entries are orthogonal within each row
+because the $Q$ spectra have opposite signs. This proves
+isometry without assuming completeness of the selected channels.
+
+With $(\mathscr D_R a)(k)=\sqrt R\,a(Rk)$, formula
+\eqref{eq:omegaR} and the two rows imply
+\begin{equation}\label{eq:reflection}
+  \|Y_{\rm in}\mathscr D_R a-
+                Y_{\rm out}\mathscr D_R\Gamma a\|\longrightarrow0.
+\end{equation}
+For example $\Gamma P_-=P_+\Gamma$ aligns the positive
+momentum entries. This is a mean-square threshold statement.
+Indeed the compression $Y_{\rm out}^*Y_{\rm in}$ commutes with
+$H_{\rm f}$, hence acts by a contraction matrix $S(k)$. Test
+\eqref{eq:reflection} on the indicator of $(0,1)$ times each
+element of an orthonormal basis. Projection onto the outgoing
+range and its orthogonal complement gives
+\begin{equation}\label{eq:meansquare}
+ \lim_{\lambda\downarrow0}\frac1\lambda\int_0^\lambda
+ \left\{\|S(k)-\Gamma\|_{\rm HS}^2+
+              \Tr(1-S(k)^*S(k))\right\}\,dk=0 .
+\end{equation}
+There is no claim of pointwise convergence at individual
+energies.

@@ -1,0 +1,206 @@
+\section{Bounds in the Cartesian variables}\label{app:est}
+
+Use the dilated units of section~\ref{sec:charges}, with $r$
+the full radius. Let $R_x$ be the spatial circle generator on
+$B$, with $R_x^2=-1$, and extend $V=R_xB$ by zero elsewhere.
+We allow an auxiliary magnetic field
+\[
+ P_{k,t,l}=P_{k,l}+t\psi(\bar l V),\qquad t\ge0,\qquad
+ P_{k,t}=P_{k,t,1}.
+\]
+When $t>0$ work at spatial weight $+2$. At $t=0$ no such
+restriction is needed. The field preserves the common square.
+Indeed the change is
+\[
+ t(V,p_B)+2t S_x^{\psi_B}+kt(V,K_\sigma B)+t^2|V|^2/2 ,
+\]
+where $S_x^{\psi_B}$ is the spin on those labels.
+This follows by differentiation since $R_x$ commutes with left
+multiplication. The added term in the twisted rotation identity
+vanishes by $\sum_l lI\bar l=0$. Thus the kernels are still
+$C$ singlets. Essential self-adjointness follows as before.
+The orbital generator in the first term is the spatial weight
+minus bounded spin matrices.
+
+\subsection{Selecting a colour}
+
+Set
+\begin{equation}\label{eq:pot}
+ |U_t|^2=|\mu-eI|^2+|\nu|^2+
+ |K_\sigma X+(t/k)V|^2+|D_\sigma Y|^2
+              +\sum_\alpha |K_{Y^\alpha}X|^2 .
+\end{equation}
+The sum runs over the eight real adjoint components of
+$Y$. For tests on $r\le C_0 L$, $L\ge1$, we have
+\begin{equation}\label{eq:rough}
+ \|\nabla v\|^2+k^2\||U_t|v\|^2
+ \le 2\|P_{k,t}v\|^2+C(kL+t)\|v\|^2 .
+\end{equation}
+Indeed the remaining orbital cross term contracts the gauge
+generator with $\sigma$. Its scalar part is zero and on
+invariants the other orbital parts reduce to spin. The
+differentiated coefficients are $O(kL+t)$. For a bounded
+equivariant Hermitian matrix $A$ the anticommutators with
+$\lambda(AI_j l)$, averaged over $l$, give
+\begin{equation}\label{eq:colour}
+ k\left|\int (\delta_{1j}\Tr A-(\mu_j,A))|v|^2\right|
+ \le C\|P_{k,t}v\|\||A|v\|+C\int |dA|\,|v|^2 .
+\end{equation}
+Here $\lambda$ contracts the colour index as well. The average
+removes $\nu$ and the real momentum is perpendicular to the
+chosen label. The absolute value stands outside the integral.
+
+On $r\asymp L$, $T>d_0r$ for fixed $d_0>0$, some component
+$T_1$ of $\sigma,Y$ has size comparable to $L$. When both
+eigenvalues are large in absolute value take $A=e$. Otherwise
+take the rank-one projector onto the large eigenvalue, separated
+from the other by at least $c_{d_0}L$. Use a finite smooth
+partition with sum of squares one to make these choices.
+Then $|dA|\le C_{d_0}/L$ and
+\[
+ |(\mu_I,A)|\le C|K_A X|^2\le C_{d_0}L^{-2}|K_{T_1}X|^2 .
+\]
+The nonzero frequencies of $K_A$ have modulus one and
+those of $K_{T_1}$ on these planes are at least $c_{d_0}L$.
+By \eqref{eq:rough}, on a unit test with charge norm $E$
+the integrated moment is at most
+$C_{d_0}((E/(kL))^2+1/(kL)+(t/k)^2)$ for $t\le k$.
+Since $\Tr A\ge1$, \eqref{eq:colour} is incompatible with
+$E<c_{d_0} k$ for $k\ge1$, $L$ large and $t$ sufficiently
+small. Summing the partition and then a dyadic partition costs
+$O_{d_0}(L^{-2})$ on each shell in squared norm. We obtain
+\begin{equation}\label{eq:cone}
+ \|P_{k,t}v\|\ge c_{d_0} k\|v\|,\qquad
+                r>A_{d_0},\quad T>d_0r .
+\end{equation}
+
+For odd $C$ parity first take a compact test of definite
+$C$ circle weight. Its modulus is at least one. Insert
+$wT_l$ in the second identity of \eqref{eq:ward}, where
+$w=\min(1,A_0^2/r^2)$. Using the symbol norm $1/\sqrt2$
+and the four multiplier norms $\beta r/\sqrt8$ gives
+\begin{equation}
+ \int(w-|rw'|\beta)|v|^2\le C\|P_{k,t}v\|\|rwv\|,
+ \qquad \beta^2=\frac{|\sigma|^2+|X|^2/16+|Y|^2/4}{r^2}.
+\end{equation}
+Sum over the weights by orthogonality of the common form.
+Choose $d_0$ so small that $2\beta<3/4$ on $T<2d_0r$.
+The only possible loss is on $r>A_0$, $T\ge2d_0r$.
+Apply \eqref{eq:cone} to $\chi\sqrt w\,v$, with $\chi=1$
+there, supported on $r>A_0/2$, $T>d_0r$, and
+$|d\chi|\le C_{d_0}/r$. The loss is bounded by
+$C_{d_0}(\|P_{k,t}v\|^2+A_0^{-2}\|\sqrt w v\|^2)$.
+Take $A_0$ large and use $rw\le A_0\sqrt w$. This proves
+\eqref{eq:inv}, also with the field, uniformly for $k\ge1$
+and small $t$. Approximation gives the graph-domain assertion.
+
+\subsection{A separated pair}
+
+On a large shell the homogeneous ordinary moment equation
+implies $x=0$ and commuting $B$. Indeed in complex notation
+a nonzero framing would have column and row of equal norm
+and zero pairing. In a unitary basis they would be $(a,0)^t,
+(0,b)$ with $ab\ne0$. The complex commutator would be a
+nonzero multiple of $E_{12}$. Its trace pairing with each
+matrix vanishes, forcing both matrices to be upper triangular.
+The first real diagonal equation then adds $|a|^2$ to the
+squared upper entries and cannot vanish. At zero framing
+triangularize the commuting pair and apply the same equation.
+Thus \eqref{eq:rough} localizes low energy in scaled probability
+to these ordinary configurations.
+
+On a patch where a real component of $B$ has length at least
+$cL$, diagonalize it. Write $B=H b+F_B$ with $H$ unit
+traceless diagonal and $b\in\HH$. Write $F_D$ for the
+off-diagonal parts of $\sigma,Y$, and $d_i=(s_i,Y_i)$
+for their diagonal entries. The two rows of
+$F_{\rm rt}=(F_B,F_D)$ omit the distinguished component.
+Assume $|F_B|\le\epsilon L$ with $\epsilon$ sufficiently small.
+The slice density is a constant times the square of the
+distinguished component. Its logarithmic derivative costs
+$O(1/L)$. For unit sections of bounded charge norm at $k\ge1$,
+\eqref{eq:rough} gives
+\begin{equation}\label{eq:root}
+ \|F_Bv\|\le C(L^{-1}+(kL)^{-1/2}),\qquad
+ \||x|^2v\|\le C(1+\sqrt{L/k}) .
+\end{equation}
+In fact the adjoint moment bounds $cL|F_B|$. Its three
+components per colour pair are proportional to the imaginary
+components of the product of one quaternionic row with the
+conjugate of the other, of squared norm the squared area of
+that pair. Use the pairs with the Cartan row and the omitted
+component. The framing costs $C|x|^2$, while its two diagonal
+moments have lengths $|x_i|^2/2$ and the adjoint diagonal costs
+$C|F_B|^2$. Absorb the latter in $L|F_B|$.
+For $t=0$ also $L|F_D|\le C|U_0|$ by the brackets with
+the distinguished component.
+
+Let $M_i$ be the framing moment of row $i$.
+Insert the three entries of $(M_i-I)/(1+|x_i|^2)$ times
+the corresponding colour projector in \eqref{eq:colour}.
+The derivatives are bounded, including the frame variation
+$O((1+|x|)/L)$. It follows that
+\begin{equation}\label{eq:diag}
+ \int\frac{|M_i-I|^2}{1+|x_i|^2}|v|^2
+ \le C(k^{-1}+\|F_Bv\|^2),\qquad \||x|v\|\le C .
+\end{equation}
+For a patch cutoff breaking spatial symmetry, commute the
+orbital generator through the cutoff. A smooth angular cutoff
+has bounded angular derivative. In a contradiction argument we
+select a patch of positive limiting norm, so this extra cost
+is bounded also after normalization.
+
+\subsection{Uniform decay in the trace direction}
+
+Return to original units, with $k=1$, $t=0$ and $eI$
+replaced by $\zeta eI$. We claim an exterior bound
+$\|Q_1(\zeta)v\|\ge c\zeta\|v\|$ for $T>A/\zeta$,
+uniformly for $0<\zeta\le1$. Otherwise use dyadic partitions
+in $r,T$ to obtain unit tests of charge norm $o(\zeta)$
+with $r\asymp L$, $T\asymp M$, $\zeta M\to\infty$.
+The commutator costs $O(1/M)$. If $M/L$ stays bounded
+below, the selected moment and its derivative error above
+are $O(1/L)=o(\zeta)$, contradicting \eqref{eq:colour}.
+Otherwise pass to $M/L\to0$ and the separated patch.
+Equations \eqref{eq:root}--\eqref{eq:diag} hold with the
+level inserted. We have
+\[
+ \|\nabla v\|\le C\sqrt L,\qquad
+ \|F_{\rm rt}v\|\le C/\sqrt L,\qquad \||x|v\|\le C .
+\]
+Select $|d_i|\ge cM$ for one row. This costs $O(1/M)$
+including the variation of the diagonalizing frame.
+
+The full gradient estimate is too large when $L\gg M$.
+Keep just the fundamental momentum and fundamental Fermi
+terms in $Q_1(\zeta)$, calling their sum $A_x$.
+Its anticommutator with the remaining charge is multiplication
+of size $O(|x|)$. Only derivatives of the fundamental moment
+and derivatives in $\sigma,Y$ of the fundamental couplings
+survive. Thus $\|A_xv\|^2\le\|Q_1(\zeta)v\|^2+C\||x|v\|\le C$.
+Applying \eqref{eq:rough} to $|x|v$ gives
+$\||x|\,|F_D|v\|\le C(L^{-1/2}+\|Q_1(\zeta)v\|)$,
+using $|x|\le CL$. Hence replacing the fields in $A_x$
+by their diagonals costs bounded norm.
+
+The diagonal square contains
+\[
+ \tfrac12|p_x|^2+\tfrac12\sum_j |d_j|^2 |x_j|^2
+                  +\sum_j s_j(x_j I,p_{x_j})
+\]
+and a spin term bounded by $CM$. Use the two residual Gauss
+constraints separately. Each fundamental orbital generator
+is minus a root rotation and bounded spin. The former, with
+the scalar coefficient, costs at most
+$CM\|F_{\rm rt}v\|\|p_{F_{\rm rt}}v\|\le C'M$ in expectation.
+Thus $\||x_i|v\|^2\le C/M$. The diagonal moment in the
+selected colour is now $O(1/M+1/L)$ in expectation and
+the derivative of the colour projector costs $O(1/L)$.
+Equation \eqref{eq:colour} contradicts $\zeta M\to\infty$.
+
+Apply the exterior bound to a cutoff beyond $A/\zeta$
+times $\exp(c\zeta\min(T,N))u$. Its exponential derivative
+is absorbed for small $c$ and the fixed transition costs
+$O(\zeta)$. Remove a full-radius cutoff first, then let
+$N\to\infty$. This proves \eqref{eq:exp}. The proof works
+on bounded positive intervals with changed constants.

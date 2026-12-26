@@ -1,0 +1,349 @@
+\subsection{Changing the level}
+
+Let $u$ be any unit zero of $H_{1/R}$ of Higgs weight
+$m=\pm1$. Throughout this section $\avg{\cdot}$ denotes
+expectation in the initial state. The part of the Higgs
+generator acting on the central gaugino is
+\[
+ J_0=-\tfrac12(ic_1c_I+ic_Jc_K).
+\]
+The two involutions commute. Both have value $-m$ on the
+$J_0=m$ line. Write $z_\perp=(\sigma',B,x,Y)$,
+$\rho=|z_\perp|$, and put
+\begin{equation}\label{eq:delta}
+ \delta_R=\|(J_0-m)u\|+\|\min(1,\rho/R)u\|,\qquad
+ \mathcal E_{R,\xi}=R^2H_{\xi/R}.
+\end{equation}
+Let $P=\one_{\{m\}}(J_0)$. Up to numerical constants,
+$\delta_R^2$ is the sum of $\langle1-P\rangle$ and
+$\langle\min(1,\rho^2/R^2)\rangle$, since the nonzero spin
+gaps are one and two. Both are measured before the change of level. The
+first tests where the Higgs weight is carried. The second
+tests whether the other bosons spread on the scale of the
+trace. For the two triplets both errors tend to zero by
+Proposition~\ref{prop:law} and Theorem~\ref{thm:ends}.
+
+\begin{theorem}\label{thm:quench}
+For every real $\xi$ the mean of $\mathcal E_{R,\xi}$ is
+$(1-\xi)^2$. For $q>1$ put $\kappa=\sqrt{q^2+\xi^2}$. Then
+\begin{equation}\label{eq:stieltjes}
+ \left|\left\langle(\mathcal E_{R,\xi}+q^2)^{-1}\right\rangle
+ -\frac{\kappa+2-\xi}{(\kappa+1)^2(\kappa-\xi)}\right|
+ \le C_{\xi,q}\,\delta_R^2 ,
+\end{equation}
+with a constant independent of $R$, $m$ and the ground state.
+If $\delta_R\to0$ along a sequence with $R\to\infty$, the
+energy laws converge weakly and in first moment to
+\begin{align}
+ d\nu_\xi(E)&=p_\xi\,d\delta_0(E)
+ +\frac{2(1-\xi)^2\sqrt{E-\xi^2}}{\pi E(1+E-\xi^2)^2}
+                    \,\one_{E>\xi^2}\,dE,\label{eq:detuned}\\
+ p_\xi&=\begin{cases}4\xi/(1+\xi)^2,&\xi>0,\\0,&\xi\le0.\end{cases}
+ \nonumber
+\end{align}
+Here $\delta_0$ denotes unit mass at zero.
+\end{theorem}
+
+The estimate involves a single state. It requires neither a
+multiplicity statement nor a choice of transverse eigenvectors.
+At $\xi=1$ it gives the unchanged state. At $\xi=0$ the
+continuum reaches zero and the atom disappears. Stopping at
+$\xi=1/2$ or crossing to $\xi=-1/2$ gives the same continuum
+threshold $1/4$ in the limit. The respective weights above
+threshold are $1/9$ and $1$. A limiting atom need not count
+exact zeros of the finite-$R$ Hamiltonian. We return to that
+point at the end of the section.
+
+\subsection{A scalar consequence of the rotation identity}
+
+Set $z=-2mf/R$ and $r=z/4$. Thus $r=-ms/R$ is signed, and
+is positive on the ray selected by the state. Write
+$\chi=\chi_0(\rho/R)$ with a smooth cutoff equal to one up
+to one and zero from two onwards, $0\le\chi_0\le1$. Split
+\[
+ S_l=\tfrac14 f c_{Il}+S'_l,\qquad |S'_l|\le C\rho.
+\]
+We first show that for every smooth bounded $G$ with bounded
+first derivative,
+\begin{equation}\label{eq:scalar}
+ \avg{G(z)}=\overline G+O_G(\delta_R^2),\qquad
+ \overline G=\int_0^\infty e^{-x}G(x)\,dx .
+\end{equation}
+In particular the estimate makes no preliminary assumption
+about the tails of the trace.
+
+Use the first identity in \eqref{eq:ward} at level $1/R$,
+inserting $\chi\phi(z)$ in front of $S_l$. Suppose $\phi$,
+$\phi'$, $z\phi$ and $z\phi'$ are bounded. The commutator
+$[Q_l,f]=-ic_l$ gives
+$\sum_l[Q_l,f]c_{Il}/4=J_0$. Thus after division by $m$
+the trace derivative contributes $\chi z\phi'(z)mJ_0$,
+up to terms involving $S'_l$. The latter terms contain
+$[Q_l,z]S'_l$. Its $P$-diagonal is zero since $S'_l$ commutes
+with $J_0$ and a single central Clifford matrix changes the
+extreme weight. In each surviving pairing put $1-P$ on one
+side and the factor $\chi\rho/R$ on the other. The bound is
+$C_\phi\|(1-P)u\|\,\|\chi\rho u/R\|=O_\phi(\delta_R^2)$.
+Derivatives of $\chi$ cost $O(1/R)$ where $R\le\rho\le2R$.
+There $f\phi/R$ is bounded and the probability is at most
+$\delta_R^2$. One can first cut off at $|z|\le N$ with transition up to
+$2N$. The extra commutators are bounded on this transition
+and tend to zero in expectation for fixed $R$. Replacing
+$mJ_0$ by one costs $O_\phi(\delta_R^2)$ because their
+difference kills $P$ on both sides. Removing $\chi$ now gives
+\[
+ \avg{(1-z)\phi(z)+z\phi'(z)}=O_\phi(\delta_R^2).
+\]
+To obtain \eqref{eq:scalar} use the regular solution
+\[
+ \phi(z)=\frac{e^z}{z}\int_0^z e^{-x}(G(x)-\overline G)\,dx .
+\]
+At zero the singularity is removable. For $z>0$ integrate
+back from infinity to bound $z\phi$, and for $z<0$ use the
+displayed integral. The differential equation bounds $z\phi'$.
+
+\subsection{Why a Robin condition occurs}
+
+Put $A=RQ_1(\xi/R)$, $c=c_I$ and
+$\|w\|_q^2=\|Aw\|^2+q^2\|w\|^2$. Then $Au=(\xi-1)cu$,
+which proves the assertion about the mean as a quadratic
+form identity. We seek the resolvent vector among multiples
+of $u$. For a smooth bounded real function $g(r)$ with bounded
+derivatives write
+\[
+ v=\chi g(r)u,\qquad h=\tfrac12 g'+(\xi-1)g .
+\]
+Since $[A,r]=imc_1/2$ and $imc_1=c$ on the $J_0=m$ line,
+\begin{equation}\label{eq:firstaction}
+             Av=\chi h(r)c u+O_{g,\xi}(\delta_R)
+\end{equation}
+in norm. We will also need the sharper scalar estimate
+\begin{equation}\label{eq:squaredaction}
+       \|Av\|^2=\avg{h^2}+O_{g,\xi}(\delta_R^2).
+\end{equation}
+In the square, all terms involving the derivative of $\chi$
+are bounded by a constant times the probability of $\rho\ge R$.
+The other error in \eqref{eq:firstaction} is
+$\chi g'(imc_1-c)u/2$. Its cross term with $\chi hcu$
+contains $c(imc_1-c)=-imc_1c-1$, which annihilates $P$
+on both sides. This gives the second power of the error.
+
+There is a difficulty in applying the charge again. With
+$\mu_e=\sum_a(e,T_a)(I,\mu_a)$ we have
+$\{A,c\}=2\xi-R\mu_e$. Only the fundamental contributes to
+$\mu_e$. In distributions,
+\begin{equation}\label{eq:secondaction}
+ A(\chi h c u)=\chi\big((1+\xi)h-\tfrac12 h'\big)u
+                    -R\mu_e\chi h u+O_{g,\xi}(\delta_R),
+\end{equation}
+where the error is again in norm, since $imc_1c=-1$ on that
+line. The factor $R\mu_e$ can be large even when
+$\rho/R$ is small.
+
+To control this term, subtract the anticommutators of
+$f c_{Il}/4$ from \eqref{eq:ward}. For $Q_l=Q_l(1/R)$ this gives
+\begin{equation}\label{eq:subtracted}
+       \sum_l\{Q_l,S'_l\}=J_I^H-J_0+f\mu_e .
+\end{equation}
+The extra factor $f$ is useful provided we arrange
+\begin{equation}\label{eq:robintrial}
+                     h(0)=0 .
+\end{equation}
+Indeed $b=\chi R h(r)/f$ then extends smoothly across zero,
+$|b|\le C_{g,\xi}$ and $|db|\le C_{g,\xi}/R$. Pair \eqref{eq:subtracted}
+on $u$ with $b w$ for a compact core vector $w$. Each $Q_l$
+kills $u$. Move the other occurrence onto $bw$, using
+\[
+ \|Q_l w\|\le R^{-1}\big(\|Aw\|+|1-\xi|\|w\|\big),\qquad
+ \|\one_{\rho\le2R} S'_l u\|\le C R\delta_R .
+\]
+The first inequality uses equality of the four squared forms
+at the initial level. The spin difference on $u$ costs at most
+$\delta_R$. By density this proves
+\begin{equation}\label{eq:dual}
+       |\langle w,R\mu_e\chi h u\rangle|
+                    \le C_{g,\xi,q}\delta_R\|w\|_q
+\end{equation}
+in the dual of the form domain. The same dual norm controls
+the charge applied to the error in \eqref{eq:firstaction}.
+In particular no derivative estimate on the spin leakage
+is needed.
+
+It remains to solve a scalar equation on $r\ge0$,
+\begin{equation}\label{eq:forced}
+ -\tfrac12h'+(1+\xi)h+q^2g
+          =-\tfrac14g''+g'+(\kappa^2-1)g=1 .
+\end{equation}
+Its bounded solution satisfying \eqref{eq:robintrial} is
+\[
+ g(r)=\frac{1}{\kappa^2-1}
+ \left(1-\frac{1-\xi}{\kappa-\xi}e^{2(1-\kappa)r}\right).
+\]
+Keep this formula down to $r=-1$ and cut it off smoothly to
+zero by $r=-2$. The squared error in \eqref{eq:forced} is a
+smooth bounded function supported in $r\le-1$. Its expectation
+is $O_{\xi,q}(\delta_R^2)$ by \eqref{eq:scalar}. Also
+$\|(1-\chi)u\|\le\delta_R$. Combining the two charge
+calculations, the functional $(A^2+q^2)v-u$ on the form
+domain has norm $O_{\xi,q}(\delta_R)$.
+
+Write $v_*=(A^2+q^2)^{-1}u$. By the definition of the form,
+$\|v-v_*\|_q$ equals the last dual norm. The error
+enters the measured quantity only through its square, since
+\[
+ \langle u,v_*\rangle=2\operatorname{Re}\langle u,v\rangle
+                       -\|v\|_q^2+\|v-v_*\|_q^2 .
+\]
+Apply \eqref{eq:squaredaction} and \eqref{eq:scalar}. Up to
+$O_{\xi,q}(\delta_R^2)$ the result is
+\[
+ \int_0^\infty 4e^{-4r}(2g-h^2-q^2g^2)\,dr
+ =\int_0^\infty 4e^{-4r}g\,dr
+ =\frac{\kappa+2-\xi}{(\kappa+1)^2(\kappa-\xi)} .
+\]
+The first equality follows by multiplying \eqref{eq:forced}
+by $4e^{-4r}g$ and integrating by parts using $h(0)=0$.
+This proves \eqref{eq:stieltjes}.
+
+\subsection{Resolving the spectrum}
+
+The scalar calculation has a direct interpretation. On
+$L^2(\R_+,dr)$ let $B_\xi=\tfrac12\partial_r+\xi$ on $H^1$.
+Its adjoint has domain $H^1_0$. For $a(r)=2e^{-2r}$,
+$B_\xi(ga)=ha$. Thus \eqref{eq:robintrial} is the Robin
+condition $(ga)'(0)=-2\xi(ga)(0)$ and
+$(B_\xi^*B_\xi+q^2)ga=a$ on the half-line. This identifies
+the scalar resolvent in \eqref{eq:stieltjes}. It does not
+assert convergence of operators on a channel.
+
+The kernel contributes $|\langle a,2\sqrt\xi e^{-2\xi r}
+\rangle|^2$ for $\xi>0$ and is absent otherwise. The partner
+$B_\xi B_\xi^*=-\partial_r^2/4+\xi^2$ has Dirichlet boundary
+condition. By polar decomposition, take the normalized sine
+transform of $B_\xi a=(\xi-1)a$ and divide its squared modulus
+by $E=k^2/4+\xi^2$. This gives
+\[
+ \frac{32(1-\xi)^2 k^2}{\pi(k^2+4)^2(k^2+4\xi^2)}\,dk,
+                   \qquad k>0 .
+\]
+Changing variables gives \eqref{eq:detuned}. Its mean is
+$\|B_\xi a\|^2=(1-\xi)^2$. The exact means imply tightness,
+and the Stieltjes transform on $q>1$ determines every weak
+limit uniquely. This completes the proof of
+Theorem~\ref{thm:quench}.
+
+\subsection{Return to the initial state}
+
+A time measurement distinguishes two meanings of survival.
+At physical time $R^2t$, ask for the probability of finding
+the system in its initial state. If $\delta_R\to0$, the
+limiting amplitude at each fixed scaled time is
+\begin{equation}\label{eq:return}
+ \begin{aligned}
+ L_\xi(t)&=\lim_{R\to\infty}\langle u,e^{-it\mathcal E_{R,\xi}}u\rangle\\
+ &=p_\xi+\frac{4(1-\xi)^2}{\pi}e^{-it\xi^2}
+ \int_0^\infty \frac{x^2e^{-itx^2}}{(x^2+\xi^2)(1+x^2)^2}\,dx .
+ \end{aligned}
+\end{equation}
+Here $x=\sqrt{E-\xi^2}$ in the continuum. For large positive
+$t$,
+\begin{align}
+ L_0(t)&=\frac{2e^{-i\pi/4}}{\sqrt{\pi t}}+O(t^{-3/2}),\nonumber\\
+ L_\xi(t)&=p_\xi+
+ \frac{(1-\xi)^2 e^{-it\xi^2-3i\pi/4}}{\sqrt\pi\,\xi^2t^{3/2}}
+                   +O_\xi(t^{-5/2})\qquad(\xi\ne0).
+ \label{eq:edges}
+\end{align}
+Indeed rotate the integration ray by $-\pi/4$, crossing no
+pole, and put $x=e^{-i\pi/4}y/\sqrt t$. The Gaussian then
+allows expansion of the rational factor at zero with the
+stated remainder. The return probability at the wall decays
+as $4/(\pi t)$. After crossing it decays as $t^{-3}$. After
+halving the level the return probability approaches $64/81$,
+although the zero-energy weight is $8/9$. Figure~\ref{fig:return}
+compares the three measurements.
+
+\begin{figure}[tb]
+ \centering
+ \includegraphics[width=.94\linewidth]{return.pdf}
+ \caption{Return to the initial state after a sudden change of
+ level from $1/R$ to $\xi/R$. The curves show the limiting
+ law \eqref{eq:return} on logarithmic axes. Stopping at half
+ the original level leaves a plateau. Reaching the wall and
+ crossing it give different powers of time.}
+ \label{fig:return}
+\end{figure}
+
+The factor $\xi^{-2}$ signals the time scale on which one can
+resolve the displacement from the wall. In the limiting law,
+set $\xi=b/\sqrt t$. The same rotation gives
+\begin{equation}
+ \lim_{t\to\infty}\sqrt t\,L_{b/\sqrt t}(t)
+ =4\max(b,0)+\frac{4e^{-ib^2-i\pi/4}}{\pi}
+    \int_0^\infty\frac{-iy^2}{b^2-iy^2}e^{-y^2}\,dy .
+\end{equation}
+The fraction has modulus at most one, so dominated convergence
+also covers $b=0$. These are long-time statements about the
+limiting law. The limit in $R$ was taken first. They give no
+long-time estimate at a fixed initial level.
+
+\subsection{How much of the spin is carried by the supercharges?}
+\label{sec:wallspin}
+
+The phase of the triangle detects the full Higgs weight. Some
+of it might be carried by degrees of freedom commuting with
+the wall supercharges. There is a second measurement that
+distinguishes these possibilities. It uses no concentration
+assumption.
+
+On the positive spectral subspace of $H_0$ put
+$G_l=Q_l(0)H_0^{-1/2}$, defined by spectral truncation.
+The four bounded operators satisfy the Clifford relations
+$\{G_l,G_k\}=2(l,k)$ and commute with the wall spectral
+projections. Their contribution to the Higgs weight is
+\[
+        J_*=-\tfrac i2(G_1G_I+G_JG_K).
+\]
+Indeed $[J_*,G_l]=iG_{Il}$, so the remaining generator
+commutes with the four normalized charges. The possible
+weights of $J_*$ are $1,0,-1$.
+
+Write $E=R^2H_0$, $P_D=\one_D(E)$ and let $u$ be either
+prepared state. For each real unit label $l$ we have
+\begin{equation}\label{eq:weightedpartner}
+ c_{Il}u=-G_l\sqrt E\,u,\qquad
+     \|P_D c_{Il}u\|^2=\langle u,E P_Du\rangle .
+\end{equation}
+This is just the chamber equation. The first equality excludes
+a zero component of the partner as well. The second is a
+form identity for arbitrary Borel sets. Thus the normalized
+fermion partner has the original energy distribution multiplied
+by $E$. In particular its probability below $x$ is $O(x^{3/2})$
+uniformly for $R\ge1$, by Theorem~\ref{thm:wall}.
+
+Now use two circular polarizations of the central fermion,
+\[
+    w_1=\tfrac12(c_I-imc_1)u,\qquad
+    w_2=\tfrac12(c_K-imc_J)u .
+\]
+Use separate preparations and count both intensities before
+normalization, including the probability of success of each
+contraction. Their sum measures an energy-weighted mean
+deficit. It is bounded by two and does not separate all
+three spin populations. For every bin,
+\begin{equation}\label{eq:spintest}
+ \sum_{j=1}^2\|P_D w_j\|^2
+     =\langle u,E P_D(1-mJ_*)u\rangle,\qquad
+ \sum_{j=1}^2\|w_j\|^2=\langle u,(1-mJ_0)u\rangle .
+\end{equation}
+Indeed the first vector equals $-(G_1+imG_I)\sqrt E\,u/2$,
+and similarly for the pair $J,K$. Squaring gives the first
+identity. Squaring in the original Clifford algebra gives
+the second. A nonvanishing limiting intensity in even one
+bin would exclude complete transfer of the weight to the
+central spin. Conversely, if the total intensity $p$ is
+small, the probability in $u$ that $J_*\ne m$ is bounded by
+$C\sqrt x+p/x$ for every $x>0$, by separating the energies
+below $x$. Thus it is $O(p^{1/3})$. The bound concerns the
+normalized charges at the wall, independently of any choice
+of scattering states.

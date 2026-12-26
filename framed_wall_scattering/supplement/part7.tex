@@ -1,0 +1,348 @@
+\parttitle{Propagation on the ends}
+There are two errors to integrate along a ray. One comes from
+variation of the transverse state, the other from differentiating
+the longitudinal envelope. We construct the two corrections in
+that order. The commutator in \hyperref[calc:waves_uniform]{section 50}
+removes the dependence of the error bound on the length of the packet.
+
+\calculation{A differentiable transverse comparison at infinity}{waves_frozen}
+A graph comparison for a single scaled test does not produce waves at arbitrarily large time. In particular its correction may vary too rapidly with the trace coordinate. We construct a differentiable correction to the transverse frame using a bounded change of a Hilbert differential. All assumptions concern the singly framed two-handle system without a determinant source of (84), (95) at zero level. This step uses (82), (84)–(85), (94), (97)–(99) and their proofs. The norm comparison of chamber states is needed later, at the origin.
+
+\subsection*{The estimate}
+
+Write $D(s)=D_1(s)$ on each constrained transverse Hilbert space, and
+\[
+Q=Q_1(0)=\tfrac12 c\, p_s+D(s)+V_0,\qquad
+        c=\sqrt2\lambda_0(1),\quad V_0=-\lambda_0(\mu_0(x)).
+\]
+
+Thus $c=c^*$, $c^2=1$ and both $D(s),V_0$ anticommute with $c$. The scalar has measure $ds$ as in (95). Let $W(s)$ be the \textbf{uncut} isometric frame in that equation with all spatial and central spin indices retained. We use the same letter $c$ on the central spin factor of the input. Norms of columns are transverse $L^2$ norms or operator norms from the fixed finite-dimensional spin and spatial space.
+
+There exists a field $G_0(s)$ on both ends $|s|\gg1$, preserving the $c$ eigenvalue, locally continuously differentiable in the physical Hilbert space, with values in the frozen graph domain. For some $\eta_1>0$,
+\[
+\begin{aligned}
+  \|G_0-W\|+|s|\big(\|G_0'-W'\|+\|D(s)G_0\|+
+                          \|V_0(G_0-W)\|\big)
+                       \le C |s|^{-\eta_1}.
+ \end{aligned}\tag{257}
+\]
+
+The derivative is in \textbf{physical} variables at fixed $x,y,Z$. In (257) only $D$ acts on the corrected frame. The remaining terms $-ic W'/2+V_0 W$ at order $1/|s|$ will be treated separately.
+
+\subsection*{Variation in the scalar}
+
+Fix $S$ large, $S/2<|s|<4S$ on one ray. Here and throughout the proof $S$ is fixed when taking derivatives. Put $q(s)=(D_1(s)+iD_I(s))/2$. The graph is that of the closed Hilbert differential with its weak domain. Indeed the four common squared forms of (84) polarize on compact tests, giving $q^2=0$ there. The identity extends to the weak differential by localization and smoothing, since the principal symbol is constant, coefficients are smooth and the constraint is compact. The sum $q+q^*$ on the intersection is the frozen $D(s)$, with $\{q,q^*\}=D(s)^2$. These assertions also follow on bounded positive spectral bands of the common square. Explicitly the weak domain is exhausted by radial cutoffs with bounded commutator tending to zero and then convolution on compact sets and gauge averaging. This gives the compact core, including for the formal adjoint. Closedness of both terms and the identity $\|D u\|^2=\|q u\|^2+\|q^* u\|^2$ on that core give the domain assertion by essential self-adjointness of $D$.
+
+For the real quadratic $g(x)=(x,IJx)/2$ one has
+\[
+\partial_s q(s)=[q(s),g].
+\]
+
+Indeed $Jx=xI$ commutes with left $I$, so $\nabla g=IJx$. In the ordinary symbol the map $1-iI$ satisfies $(1-iI)I=i(1-iI)$. Hence the commutator is precisely $\psi_F((1-iI)Jx)/2$ by the Cartesian formula. This argument also works for negative $s$.
+
+Let $0<\beta<1/16$ be fixed later, $\rho_x=S^{-1/2+\beta}$. Truncate $g$ smoothly to $g_S$ equal to $g$ on $|x|\le4\rho_x$ and zero past $5\rho_x$. For a fixed $s_0$ in this slab form the actual Hilbert differential and real charge
+\[
+\mathfrak q(s)=e^{-(s-s_0)g_S}q(s_0)e^{(s-s_0)g_S},
+       \qquad \mathfrak D(s)=\mathfrak q(s)+\mathfrak q(s)^* .
+\]
+
+The domain of the differential is fixed on the slab since the multipliers and their first derivatives are bounded for fixed $S$. The commutator formula makes the change a bounded zeroth-order term. Nilpotence is preserved. The real charge is self-adjoint, agrees with $D(s)$ up to $4\rho_x$, and still anticommutes with $c$. Denote $P_S(s)=(1+S^2\mathfrak D(s)^2)^{-1}$.
+
+We claim, for $j=0,1,2$,
+\[
+\|(s\partial_s)^j P_S(s)\|\le C_j S^{2j\beta}.\tag{258}
+\]
+
+To see the point about the graph, let $q=\mathfrak q(s)$ in this paragraph. By the orthogonal decomposition into the harmonic subspace and the closures of the two ranges,
+\[
+P_S=(1+S^2q^*q)^{-1}+(1+S^2qq^*)^{-1}-1 .
+\]
+
+On the closure of either range the opposite nonnegative summand of $\mathfrak D^2$ vanishes, and on the kernel both vanish. This identity uses no spectral gap. The two resolvents on the right are the upper left blocks of the projections to the graphs of $S q$ and $S q^*$. For a nearby $s'$ the first graph is the image of the graph at $s$ by the same $B=e^{-(s'-s)g_S}$ on both slots. Use $B^{-1}$ for the other graph. If $U$ is the isometry of a reference graph into the two slots, its new projection is
+\[
+BU (U^*B^*BU)^{-1} U^* B^*
+\]
+with $B$ understood diagonally. Differentiating at $s'=s$ gives (258) since $\|Sg_S\|\le C S^{2\beta}$. This calculation avoids estimating a derivative of the scaled charge in the unweighted operator norm.
+
+\subsection*{The small graph error}
+
+For any $v$ with $\|v\|+S\|\mathfrak D(s)v\|\le C$ and fixed $0<d\ll1$ we may restrict to the tube $r_0=(|Z|^2+|y|^2)^{1/2}<d S$ and $|x|<2\rho_x$, at frozen graph cost $O(1/S)$. The only large derivative of this cutoff is in $x$. In a shell around $|x|=\rho_x$ within $r_0<2d S$, the first oscillator estimate used in (85) gives on a cut field $a$
+\[
+\|a\|\le C S^{-1/2-\beta}\|D(s)a\| .
+\]
+
+Here the $\sqrt S$ term has been absorbed. Take nested cutoffs with margins in $\rho_x/2<|x|<3\rho_x$ and in $r_0<3d S$. Each iteration bounds the inner norm by $C S^{-3/2-\beta}$ plus $C S^{-2\beta}$ times the next norm. A fixed number of iterations, depending on $\beta$, gives
+\[
+\|v\|_{\rho_x<|x|<2\rho_x,\ r_0<d S}\le C_\beta S^{-3/2-\beta}.\tag{259}
+\]
+
+The loss from a derivative there is $O(S^{-1-2\beta})$. The whole enlarged region was inside the set of agreement. The same argument works with fixed slightly enlarged margins.
+
+For each column of $W(s)$ there is $\eta>0$ independent of sufficiently small fixed $\beta$ such that
+\[
+\sup_{\|v\|^2+S^2\|\mathfrak D(s)v\|^2\le1}
+            |\langle W(s),S\mathfrak D(s)v\rangle|
+                       \le C_\beta S^{-\eta}.\tag{260}
+\]
+
+Write $h=S^{-1/4}$ and $L=1/h$. In the pairing replace $W$ by its cut version on $|Z|\le2L$, $|y|\le2h^{-3}$, $|x|\le\rho_x/2$ with the usual smaller interiors. The change of the unscaled frame is $O(h^b+h^{2p})$ by (82),(97) and Gaussian tails for $b<3/2$, $p<3$. The $y$ derivative of this cutoff costs $O(h^{3+2p})$ before multiplying by $S$. The $x$ derivative has arbitrary power decay. Cut $v$ to a larger interior by (259), then move $D(s)$ to the cut frame. Retain the spatial triplet and handle singlet, then the $T=-1$ part of the localized input. This is legitimate by (86), since the cut frame has $T=+1$ and the radial cutoffs preserve the actions.
+
+For each dyadic $|y|/L\asymp A$, including the inner ball $A=1$, (94) and (87) give (98) on the frozen input itself. They used only the frozen norms. Use (99). Differentiating the internal cutoff costs $C h^{1+b}A^{-p}M_A$ by (82). The internal charge kills the uncut triplet and the pure Landau term vanishes. The $y$ derivative cancels the compressed central Fermi term. The remaining central Fermi pairing is bounded by $Ch^4 A^{2-p}M_A$ by (99). The off-Landau couplings of the traceless scalar and twisted fields cost $Ch^5(1+A)A^{-p}M_A$ by the first internal moment and (99). The scalar has zero Landau compression. The projected twisted coupling costs $Ch^{1+b}A^{-p}M_A$ by section 51. The traceless moment costs $Ch^4 A^{-p}M_A$. Together they cost at most
+\[
+C\!\!\sum_{1\le A\lesssim h^{-2}\ {\rm dyadic}}\!\!
+        \big(h^{1+b} A^{-p}+ h^4 A^{2-p}
+                 +h^5(1+A)A^{-p}+h^4 A^{-p}\big)
+               h^{(3+\alpha)/2} A^{(1+\alpha)/2}.
+\]
+
+The four mechanisms are the cutoff and off-kernel traceless coupling, the discarded central Landau part, the remaining off-Landau linear couplings and the traceless moment. The projected central equation is exact. The extra cutoffs commute with the longitudinal symmetries. For the Landau identities one can discard the $x$ cutoff on these tested columns with arbitrary power error, since $y,Z$ are polynomially bounded and $\sqrt{|s|}\rho_x\gtrsim S^\beta$. Take $0<\alpha<1/4$ as allowed in (94), $b=3/2-\alpha/4$ and $p=11/4$. All dyadic powers are strictly summable. The worst term is $O(h^{4+\alpha/4})$. This proves (260), for example with $\eta=\alpha/20$.
+
+\subsection*{Interpolation and gluing}
+
+The supremum on the left of (260) is $\|(1-P_S)^{1/2} W(s)\|$ for each column by the spectral theorem. Thus
+\[
+\|P_SW-W\|+S\|\mathfrak D P_S W\|\le C_\beta S^{-\eta}.
+\]
+
+Choose $0<\beta<\eta/8$. Multiply $P_S W$ by smooth fixed-slab cutoffs to $r_0<d S$ and $|x|<2\rho_x$ with the same interiors as in (259). Call the result $G_{0,S}$. The $r_0$ commutator costs $C/S$ times the norm in the cutoff region, which is $O(S^{-\eta})$ by the preceding bound and the tails of $W$. The $x$ commutator is $O(S^{-1-2\beta})$ by (259). It follows that
+\[
+\|G_{0,S}-W\|\le C S^{-\eta},\quad
+ \|D(s)G_{0,S}\|\le C S^{-1-2\beta},\quad
+ \|V_0(G_{0,S}-W)\|\le C S^{-1+2\beta-\eta}.
+\]
+
+For the last inequality use $|V_0|\le C|x|^2$ on the support and the Gaussian for the remaining part of $W$.
+
+The frame $W$ has two bounded logarithmic derivatives. Here are details for the second. In \hyperref[calc:trace_placement]{section 36, after (97)}, \hyperref[calc:threshold]{(T) of section 4} with slope three gives $\|\langle v\rangle^4 Q_e\kappa\|<\infty$, using a cutoff away from $v=0$ for $Q_e$. The square of $D_*$ is $-\Delta_v/4$ plus the active-letter square and a bounded matrix. Thus $\|\langle v\rangle^2\Delta_v\kappa\|<\infty$ by the second moment of $\kappa$ and the fourth moment just stated on the active component. Apply the flat second derivative estimate to $\langle v\rangle^2\kappa$ using (97) for the commutator. This bounds both powers of the dilation generator. The Gaussian $x$ factors pose no issue.
+
+By (258) and these bounds the difference $G_{0,S}-W$ has second logarithmic derivative of norm $O(S^{4\beta})$. On a slightly smaller slab, use a difference quotient in $\log|s|$ with step $S^{-\eta/2-2\beta}$. Its first derivative has norm $O(S^{-\eta/2+2\beta})$. A smooth dyadic partition of unity in $|s|$ glues these fields on the two ends. The differentiated partition acts only on the differences. This proves (257), for instance with $\eta_1=\beta$. All products of the columns with compact longitudinal tests are in the Cartesian graph by the distributional equation, local graph bounds and the maximal-domain assertion for the original charge. The auxiliary capped differential is no longer used after this construction.
+
+\calculation{The correction of order inverse distance}{waves_transport}
+Use the wall charge $Q$ and the matrix $c$ of (257). A profile of eigenvalue $e=\pm1$ of $c$ moves with scalar velocity $e/2$ in the free problem. We shall use translates in the \textbf{first-order} evolution. Time here is conjugate to $Q$, not to the Hamiltonian $Q^2$.
+
+\subsection*{The two terms at inverse radius}
+
+We claim that a single locally differentiable column map $G(s)$ on the ends satisfies, for some $\delta>0$,
+\[
+\|G-W\|\le C |s|^{-\delta},\qquad
+  \|cG-Gc\|\le C |s|^{-3/4},\qquad
+  \|\mathcal E(s)\|\le C |s|^{-1-\delta},\tag{261}
+\]
+where
+\[
+\mathcal E(s)=-\tfrac i2 cG'(s)+(D(s)+V_0)G(s).
+\]
+
+The first norm is on all columns, the second only sees the part that changes velocity. In particular small distance from $W$ alone would not suffice.
+
+Here is a direct correction of (257). On either fixed ray put $h=|s|^{-1/4}$. Denote by $\mathcal U_s$ the unitary map taking fixed variables $u=\sqrt{|s|}\overline{xI}$, $v=y/(2^{3/4}|s|^{1/4})$, $Z$ to the physical fibre. Use the corresponding polarization of the \hyperref[calc:trace_placement]{leading frame}. Then
+\[
+\begin{aligned}
+ \mathcal U_s^*D(s)\mathcal U_s&= h^{-2} A+B_0+h M+h^2 E+h^4 V',\\
+ \mathcal U_s^*V_0\mathcal U_s&=h^4 V,\qquad
+ W(s)=\mathcal U_s W_*,\\
+ s\mathcal U_s^*(\partial_s\mathcal U_s)&=
+     \mathcal L=(u\cdot\partial_u+4)/2-(v\cdot\partial_v+4)/4 .
+ \end{aligned}\tag{262}
+\]
+
+All fixed operators here are defined by this scaling of the terms in the Cartesian formula at (95). Thus $A$ is the signed central Landau operator, $M$ the central twisted derivative and central Fermi term with their actual coefficients, $E$ the terms linear in $u$ and $Z$, and $V',V$ the traceless and trace moment terms quadratic in $u$. Write $P$ for the constrained Landau projection. On the finite polynomial Gaussian columns used below the inverse $A^{-1}(1-P)$ is taken on the complement. It maps each such finite space into another finite polynomial Gaussian space. Indeed the squared oscillator is diagonal in the creation modes with spin occupations, and $A$ changes their degrees by at most one. The central charge constraint is preserved.
+
+By (257) we need to solve the transverse equation with right side $h^4\mathcal U_s a$, where
+\[
+a=\tfrac i2(\operatorname{sign}s)c\,\mathcal L W_* - V W_* .
+\]
+
+Both terms have the same traceless factor as $W_*$, including its invariant contraction. The column $a$ has finitely many $u$ modes and
+\[
+\|\langle v\rangle a\|+\|\langle v\rangle\nabla_v a\|<\infty .
+\]
+
+Indeed (97) and the weighted second derivative argument following (260) give $\|\langle v\rangle^2\nabla_v\kappa\|+\|\langle v\rangle^2\nabla_v^2\kappa\|<\infty$. The two direct compressions in the proof of (95) give $W_*^*a=0$. In detail the infinitesimal $u$ dilation has zero Landau compression, the real dilation in $v$ has zero expectation on the harmonic line, and the central moment is a Higgs vector.
+
+On $P$ with this traceless factor write $M_*=\overline{PMP}$ for the self-adjoint closure in that space of the formal compression on smooth compact $v$ tests. This is the physical constant multiple of the transverse Dirac operator in \hyperref[calc:threshold]{(U) of section 4}, with the graded spectator factors. We do not impose an uncompressed $M$ domain on $b$ in (263). Only $b_h$ below is tested that way. The colour of the letters must still be the triplet, since the fixed internal factor is a colour triplet, the perturbations in $a$ act trivially on it and the constraint is invariant. Its kernel on this space is precisely the range of $W_*$. There exists $b$ on that same subspace such that
+\[
+M_* b=P a,\quad b\perp\ker M_*,
+                         \qquad \|b\|+\|\nabla_v b\|<\infty.\tag{263}
+\]
+
+To see existence, the functional $\langle Pa,f\rangle$ is bounded by $C\|M_*f\|$ on its domain by (U) and orthogonality, using the first moment just proved. Represent it on the closure of the range. Self-adjointness gives (263), and (U) gives the gradient. This is an inverse on a particular source, without a bounded inverse on the entire orthogonal complement.
+
+Take a fixed smooth radial cutoff $\theta$ equal to one up to one and zero from two, and write
+\[
+b_h=\theta(h^{3/4}|v|) b,\qquad
+ d_h=A^{-1}(1-P)(a-M b_h),\qquad
+             G_1(s)=\mathcal U_s(h^3 b_h+h^6 d_h).
+\]
+
+All of $a,b_h,d_h$ are annihilated by $B_0$. The $v$ derivative part of $M$ commutes with $P$ in the ordinary sense and hence does not enter $(1-P)M b_h$. In particular
+\[
+\begin{aligned}
+  \|Pa-M_* b_h\|&=O(h^{3/4}),\\
+  \|d_h\|+\|\partial_v d_h\|&=O(h^{-3/4}),\\
+  \||v|d_h\|+\|\mathcal L d_h\|&=O(h^{-3/2}).
+ \end{aligned}
+\]
+
+The first line uses the moment of $a$ and a cutoff derivative of size $h^{3/4}$. The rest follows from the single factor of $v$ on the cut field, its gradient in (263) and the bounds on $a$. Logarithmic $h$ derivatives of $b_h,d_h$ without spatial derivatives cost $O(1),O(h^{-3/4})$, respectively. All these bounded columns also have one $Z$ moment with the same bounds by (82).
+
+It follows from (262) that
+\[
+\|G_1\|=O(h^3),\quad
+ \|sG_1'\|=O(h^{9/4}),\quad
+ \|D(s)G_1-h^4\mathcal U_s a\|=O(h^{9/2}).
+\]
+
+Indeed the terms at $h^4$ give $M b_h+A d_h$, cancelling the discarded Landau part exactly. The $E$ term on $h^3 b_h$ costs $O(h^5)$, and $h^7 M d_h$ costs $O(h^{11/2})$. The moment term on the correction itself costs $O(h^7)$. These estimates use the actual physical variables for differentiation. The graph-domain assertions follow by distributional testing and the maximal domain, with all polynomial multiplications accounted for as above. Taking $G=G_0+G_1$ proves (261), with $\delta=\min(\eta_1,1/8)$. In particular $G_0$ preserves velocity exactly and only $G_1$ is needed in the velocity commutator.
+
+\calculation{A comparison uniform in the length of the moving packet}{waves_uniform}
+For evolution by the square, a packet of fixed momentum width can spread over a length proportional to elapsed time. A second correction applied to the derivative of the packet gives
+\[
+\|\Omega f-W f\|\le C A^{-\delta_0}\|f\|_{H^1},
+                  \qquad \operatorname{supp} f
+                        \subset\{\varepsilon s\ge A\},\tag{267}
+\]
+with $\delta_0>0$ and no condition on the support length. Here $f$ has velocity $e/2$ for the first-order comparison and $\Omega f=\Omega_{\varepsilon e} U^{-1}f$ in the notation of section 6 of the main text. The left side uses $W$ on the physical ray. All norms in the estimate include the full output. The correction below will have the same velocity as $f$, so the second derivative of the translating packet will cancel exactly.
+
+\subsection*{Two weighted inversions}
+
+Use (262)–(263). For the second inversion we need
+\[
+\|\langle v\rangle^{8/3}a\|<\infty,\qquad
+       \|\langle v\rangle^{5/3} b\|<\infty .
+\]
+
+In the proof of \hyperref[calc:trace_placement]{(97) in section 36} the bound \hyperref[calc:threshold]{(T) of section 4} holds for the moving line and complementary space with logarithmic slopes $0\le j<4$. In particular for a solution $M_* f=l$ with $f\in L^2$, $\langle v\rangle^j l\in L^2$, it gives on the end
+\[
+\|\langle v\rangle^{j-1}f\|+
+               \|\langle v\rangle^{j}\nabla_v f\|<\infty .\tag{268}
+\]
+
+For the gradient on the line use the free equation with the $O(1/|v|)$ off-diagonal entry and the flat gradient identity on the weighted coefficient. The weight derivative and that of the unit column cost the first term in (268). These bounds use a fixed inner cutoff and powers clipped at a finite height, then an exterior cutoff tending out first, as in (97). The first norm for $a$ follows by using $j=11/3$ on $\kappa$ and (262). Apply (268) with $j=8/3$ to (263) to get the second. We keep the actual transverse metric throughout.
+
+Use the same cutoff and column as in section 49. The velocity error is
+\[
+\tfrac i2(cG-G c)
+       =\mathcal U_s\big(h^3\theta(h^{3/4}|v|)b_1+O(h^{6-3/4})\big),
+                     \qquad b_1=\tfrac i2(cb-bc).
+\]
+
+The endomorphisms on the left and on the right of a column act on the physical and input central spin, respectively. The source $b_1$ is perpendicular to the transverse kernel, since that subspace and its orthogonal complement are preserved by $c$. It reverses velocity. By the functional argument of (263) choose $b_2$ orthogonal to that kernel with
+\[
+M_*b_2=b_1,\qquad \|\nabla_v b_2\|+\|\langle v\rangle^{2/3}b_2\|<\infty .
+\]
+
+Use (268) with $j=5/3$. The field $b_2$ preserves velocity since $M_*$ reverses it. With $l_h=\theta(h^{3/4}|v|)b_2$ we have
+\[
+\|M_*l_h-\theta(h^{3/4}|v|)b_1\|=O(h^{5/4}).
+\]
+
+Indeed the cutoff derivative is $O(h^{3/4})$ and the tail bound on that annulus is $O(h^{1/2})$.
+
+\subsection*{The traceless term at order four}
+
+Start the correcting column in scaled variables by
+\[
+h^2 l_h-h^5 A^{-1}(1-P) M l_h .\tag{269}
+\]
+
+Its $B_0$ action is zero. Its frozen $D(s)$ action in these variables equals $h^3\theta(h^{3/4}|v|)b_1+h^4 E l_h$ up to $O(h^{4+1/4})$. The discarded Landau term cancels as in (262). The next $M$ term costs $O(h^{6-3/2})$, using the first derivative of $b_2$ and the two powers of the cutoff radius. The $E$ and moment terms on the discarded Landau correction cost at most $O(h^{7-3/4})$ by the first $Z$ moment. In (269) and below a fixed finite polynomial Gaussian degree is allowed to change by a bounded amount.
+
+It remains essential to cancel $h^4 E l_h$. Set $\nu=1/10$, $T=h^{-\nu}$ and
+\[
+j_h=\theta(|Z|/T) E l_h .
+\]
+
+Since $\|\langle Z\rangle^{5/4}\phi\|<\infty$ by (82), the omitted source has norm $O(T^{-1/4})$. Use the regularization from section 51,
+\[
+ R_T=(1+T^2B_0^2)^{-1},\quad n_h=T^2 B_0R_TPj_h,\quad
+ B_0 n_h=(1-R_T)Pj_h,\quad \|n_h\|\le C T .\tag{270}
+\]
+The residual $\|R_T Pj_h\|$ is $O(T^{-1/4})$. The multiplier and its logarithmic $T$ derivative cost $O(T)$ also after taking derivatives in $v$, which commute with $B_0$.
+
+Add to (269) the two columns
+\[
+-h^4\theta(|Z|/T^2)n_h
+                      -h^6 A^{-1}(1-P)j_h .\tag{271}
+\]
+
+The $B_0$ action on the first and the $h^{-2}A$ action on the second give $-h^4 j_h$, up to that residual times $h^4$ and the differentiated $Z$ cutoff of norm $O(h^4/T)$. To justify $B_0$ on the second term, its matrix factors on the fundamental oscillator commute or anticommute with $B_0$ according to their grading. A derivative of the linear $Z$ factor or of its cutoff times that factor is bounded, and $B_0\phi=0$. Thus the error here is $O(h^6)$. On the first column of (271) the $h M$ and $h^2 E$ errors are bounded respectively by
+\[
+C h^{5-3/4}T,\qquad C h^6 T^3 .
+\]
+
+On the second they are bounded by $C h^{7-3/4}$ and $C h^8 T$ using $\|j_h\|+\|\nabla_v j_h\|=O(1)$. Moment terms are smaller. All exponents exceed four, including the omission $h^4 T^{-1/4}=h^{4+1/40}$. Both terms of (271) preserve velocity because $j_h$ reverses it, $P$ preserves it and the two partial inverses reverse it.
+
+\subsection*{The transport estimate}
+
+Let $J(s)$ be $\mathcal U_s$ of the sum (269),(271). The estimates give
+\[
+\begin{aligned}
+ cJ&=Jc,\qquad \|J\|=O(h^2),\qquad \|sJ'\|=O(h^{2-3/4}),\\
+ \|D(s)J-\tfrac i2(cG-G c)\|&=O(h^{4+1/40}).
+ \end{aligned}\tag{272}
+\]
+
+In the derivative bound the largest cost is the $v$ dilation of $l_h$. The $h^5$ term costs $O(h^{5-3/2})$. The terms with $n_h$ and $j_h$ cost at most $O(h^{4-3/4}T)$ and $O(h^{6-3/4})$ by (270) and the $v$ support. The fundamental dilation is bounded on every finite polynomial Gaussian space involved. Also $\|V_0 J\|\le C h^6$. The columns with uncut $\phi$ and polynomial Gaussian factors are also in the required graph domains by the distributional justification of (261). Compact approximation, if desired, uses radial cutoffs with bounded derivative tending to zero.
+
+Use $G f_t+J f'_t$ as a comparison along the outgoing or incoming translate of the preceding proof. Subtracting its time derivative times $i$ from its $Q$ action gives the sum of the error in (261) on $f_t$ and
+\[
+\left(D(s)J-\tfrac i2(cG-G c)
+                    -\tfrac i2 cJ'+V_0J\right) f'_t .
+\]
+
+The term on $f''_t$ is zero by (272). Both displayed errors are bounded by $C(A+|t|/2)^{-1-\delta_0}\|f\|_{H^1}$ with $\delta_0=\min(\delta,1/160)$. Integration gives (267). The comparison tends in norm to $W f_t$ at the infinite end by (261),(272), so this is the very same wave operator. Smooth approximation extends the bound to $H^1$ packets supported as in (267) with any fixed smaller margin.
+
+\calculation{Physical propagation without inverting the traceless charge at zero}{transport_rotation}
+The long-time argument needs a sufficiently accurate solution for one particular source. A uniform inverse on every colour type is unnecessary. Here is the substitution in \hyperref[calc:waves_frozen]{(260)} and \hyperref[calc:waves_uniform]{(270)}. Write $B_0$ for the traceless charge before the fundamental and the two central twisted fields have been added, $Z=(\sigma',B,Y')$, $C_Z$ for its twisted rotations. Use a normalized internal spatial triplet $\phi$, in the compensating colour triplet, trivial under the handle, internal Higgs and $C_Z$ actions, with $B_0\phi=0$ and $\|\langle Z\rangle^b\phi\|<\infty$ for each $b<3/2$. Existence, symmetry and decay are real inputs, \hyperref[calc:mass_orbit]{(76)} and \hyperref[calc:trace_moment]{(82)}.
+
+\subsection*{Only two weights occur}
+
+For vectors of $C_Z$ circle weight $1$ or $-1$,
+\[
+\||Y'|\,|Z|^{-3/2}u\|^2\le C\|B_0u\|\,\|u\|.
+\]
+
+In \hyperref[calc:trace_split]{(86)} keep only the traceless variables, including the $1/8$ averaged ordinary multiplier. The calculation uses the Clifford anticommutators without a Gauss substitution. With $w=1/\max(a,|Z|)$ the radial derivative costs at most $w\sqrt{1-3|Y'|^2/(4|Z|^2)}$ outside $a$, and zero inside. Let $a$ decrease to zero using monotone convergence on the exterior bound. Squared norms add across the two weights since the common square is rotation invariant. This proof is valid before or after tensoring with spectator variables.
+
+If $j$ is a bounded linear combination of coordinates $Y'_\alpha\phi$ cut off at $|Z|\le 2T$, $T\ge1$, with spectator coefficients of bounded Hilbert norm independent of $Z$, then
+\[
+|\langle j,u\rangle|\le C_b T^{3/2-b}
+       \|B_0u\|^{1/2}\|u\|^{1/2}.
+\]
+
+Here the cutoff is radial. Project $u$ onto those two circle weights, contractive for both norms. Apply Cauchy–Schwarz with $|Z|^{3/2}$ on the cut triplet. A finite tensor sum suffices, so the estimate is independent of spectator multiplicity.
+
+\subsection*{The corrected frozen column}
+
+Use the notation of \hyperref[calc:trace_placement]{(98)–(99)}, $S\asymp |s|$, $h=S^{-1/4}$, $L=h^{-1}$. On a dyadic piece $|y|/L\asymp A$ including the inner ball, the local test $a$ satisfies $\|a\|\lesssim M_A$, $\|B_0a\|\lesssim h M_A$. Projection to the constrained Landau space does not increase either norm. The traceless scalar perturbation flips a fundamental spin out of that space. Its remaining linear perturbation is exactly the source above, with $T=L$, times $h^2$ from a fundamental coordinate and $O(A^{-p})$ from the transverse profile, $p=11/4$. Hence its contribution is
+\[
+O(h^2 A^{-p} L^{3/2-b} h^{1/2} M_A)
+          = O(h^{1+b} A^{-p}M_A).
+\]
+
+The same order covers the differentiated traceless cutoff. With $M_A\le h^{(3+\alpha)/2} A^{(1+\alpha)/2}$ by \hyperref[calc:trace_axis]{(94)} and $b=3/2-\alpha/4$ the sum is $O(h^{4+\alpha/4})$. The remaining orders $h^4 A^{2-p}$, $h^5(1+A) A^{-p}$ and $h^4 A^{-p}$ each multiply $M_A$. Their dyadic sums are smaller for $0<\alpha<1/4$.
+
+For clarity the needed local graph estimate follows by first controlling $|x|$ on the cutoff by the frozen square. With $\|a\|\lesssim M_A$ it gives $\||x|a\|\lesssim h^2 M_A$ and $\||x|^2 a\|\lesssim h M_A$ by the weighted version. Removing $Z x$ and the fundamental moment now costs $O(hM_A)$. The retained $B_0$ anticommutes with the entire central system. The cross term between that system's twisted derivative and fundamental charge costs $C\||x|a\|\|a\|$ in squared norm. This proves the asserted bound, including the large $y$ pieces. The remaining unprojected central coupling costs $O(h A M_A)$ against a Landau gap of order $h^{-2}$, as needed in (99).
+
+Use the capped differential of \hyperref[calc:waves_frozen]{the frozen proof} on each fixed dyadic slab. The two real resolvents associated to the differential and its adjoint are blocks of their graph projections. Their sum minus the identity is the resolvent of the full square at scaled parameter one. A change of $s$ multiplies both slots of each graph by the same bounded exponential, with opposite exponents for the two graphs. Its infinitesimal generator in logarithmic scale has norm $O(S^{2\beta})$. This proves the first two derivative bounds without differentiating an inverse at threshold. The annular iteration (259) loses $O(S^{-1-2\beta})$ at the cutoff in $x$. With $\eta=\alpha/20$ and $\beta<\eta/8$ the estimate above gives (260). Interpolation of the small norm with the second derivative bound costs $O(S^{-\eta/2+2\beta})$ for the first logarithmic derivative. The resulting $G_0$ in (257) preserves velocity exactly because the squared capped operator and the cutoffs commute with the central Clifford matrices.
+
+\subsection*{The second correction for arbitrary travel times}
+
+Use the common cutoff of sections 49 and 50. The second source $j_h$ in (270) is cut at $T=h^{-1/10}$. Its Landau projection $P j_h$ is of the preceding form since the scalar coupling has zero Landau compression. Put
+\[
+R_T=(1+T^2 B_0^2)^{-1},\qquad n_h=T^2B_0R_T P j_h.
+\]
+
+Then $B_0 n_h=(1-R_T)Pj_h$. Test the error against an arbitrary unit vector $f$. The norms of $R_Tf$ and $B_0R_T f$ are bounded by one and $1/(2T)$ respectively. The two-weight estimate gives
+\[
+\|R_T Pj_h\|\le C_b T^{1-b}.
+\]
+
+At $b=5/4$ this is $O(T^{-1/4})$, exactly the order already allowed for the tail discarded in $j_h$. The operator applied to $Pj_h$ has norm $O(T)$, as does its logarithmic derivative, by the scalar rational function. It commutes with differentiation in $v$ and with the fundamental Landau projection. Its oddness reverses velocity. The resulting $n_h$ thus preserves the input velocity and has all the bounds in (270) with the stated residual.
+
+In (271) the extra residual costs $O(h^4 T^{-1/4})=O(h^{4+1/40})$. The cutoff derivative costs $O(h^4/T)$. The next central and traceless linear couplings on this column cost $O(h^{5-3/4}T+h^6 T^3)$. All three powers exceed four. The common $G$ matters because the uncancelled velocity error of its first correction is of order $h^3$, which is not integrable along a translating packet. With the second column $J$ of (269),(271) the coefficient of the second derivative of the packet vanishes identically by $cJ=Jc$. The other defects are $O(|s|^{-1-\min(\beta,1/160)})$ using (257),(262)–(269),(272). This gives condition (D) from the stated internal inputs. In this calculation $J$ denotes the derivative correction only. It is a different operator from the normalized charge spin in §3.6 of the main text.
+
+\subsection*{Scope}
+
+All estimates hold for either ray. Identification of an entire preparation with these waves also uses the norm comparison of part VI.

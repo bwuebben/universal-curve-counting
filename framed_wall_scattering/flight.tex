@@ -1,0 +1,236 @@
+\section{Reading the spin in flight}\label{sec:flight}
+
+In the scaling limit an energy measurement at the wall gives
+the same distribution for the two triplets. A position measurement distinguishes them.
+Here position means the trace scalar of the gauge mechanics.
+After the switch let the system evolve for physical time $t>0$
+and record
+\[
+          \varepsilon=\sgn s,\qquad v=R|s|/t .
+\]
+Both are observables in the original Hilbert space. One can
+also measure the central spin along a fixed axis $a$.
+Denote by $P_d(a)$ the projector onto weight $d=\pm1$ along
+$a$ in the central Higgs doublet, extended by zero on $\hC$.
+In Pauli axes it is $(1+d\,a\cdot\boldsymbol\sigma)/2$ on $\hH$.
+
+\begin{theorem}\label{thm:flight}
+Prepare a unit vector of the weight-$m$ triplet at level
+$1/R$ in direction $n$ as in section~\ref{sec:phase}.
+Switch to zero. As $R\to\infty$ and $t/R^2\to+\infty$,
+the joint probability of ray $\varepsilon$, speed in a Borel
+set $B\subset\R_+$ and result $d$ is
+\begin{equation}\label{eq:analyser}
+ \one_{\varepsilon=-m}
+ \frac{1+dm\,n\cdot a}{2}
+           \int_B\frac{4\,dv}{\pi(1+v^2)^2}+o(1).
+\end{equation}
+The error is uniform in $B$, the axes and unit spatial
+polarization. At \emph{all} times the wrong ray and the
+complement of $P_m(n)$ each have probability $o(1)$ as
+$R\to\infty$, uniformly in time.
+
+If the central fermion $c_n$ acts once on the initial vector
+before evolution, the same ray is occupied. Its limiting speed
+density is $4v^2/[\pi(1+v^2)^2]$ and its spin lies in the
+twisted doublet.
+\end{theorem}
+
+\subsection{A comparison uniform in time}\label{sec:alltime}
+
+The time in this theorem can be arbitrarily large compared
+with the binding time $R^2$. Put $T=t/R^2$ and $h=d_1(0)^2$.
+For every fixed $f\in\cA$ we claim
+\begin{equation}\label{eq:alltime}
+ \sup_{T\in\R}
+ \|e^{-iTR^2H_0}W_R f-W_R e^{-iTh}f\|\longrightarrow0 .
+\end{equation}
+We use the same wave operators at bounded and unbounded times.
+
+Write $f=Ub$ and $b_T=\exp(-iT D_{\rm tr}^2)b$.
+First take smooth Fourier data supported in a compact
+interval of one open momentum half-line. We have
+\[
+   e^{-iTR^2H_0}\Omega_\pm L_R b=\Omega_\pm L_R b_T .
+\]
+Either sign works at time zero by \eqref{eq:omegaR}. On a
+compact interval of $T$, that comparison is uniform on the
+compact set of $b_T$, since the operators are contractions.
+For large $|T|$ choose the sign of $kT$. Up to an error
+tending to zero in $H^1$ as $|T|\to\infty$, $b_T$ is
+supported on that side at distance at least $c|T|$.
+Use the smooth velocity cutoff of section~\ref{sec:waves}.
+After dilation the distance is at least $cR|T|$ and the
+$H^1$ norm is still bounded. Thus \eqref{eq:uniform} bounds
+the error for $|T|>T_0$ by
+\[
+       C_b(cRT_0)^{-\delta}+o_{T_0\to\infty}(1)
+\]
+uniformly for $R\ge1$. Enlarge the compact interval and
+then let $R$ increase. Adding the two signs of momentum and
+using density proves \eqref{eq:alltime}. The convergence is
+uniform on compact sets of inputs. The distinction from an
+operator norm estimate matters for preparations depending on $R$.
+
+\subsection{Two speed distributions}
+
+Let $e_m(n)$ denote the rotation of $e_m$ by the chosen lift
+of $n$. By \eqref{eq:recovery}, equivariance and unitarity,
+we may use \eqref{eq:alltime} with initial channel vector
+\[
+         2\one_{m\tau<0}e^{-2|\tau|}\,b\otimes\chi ,
+ \qquad \chi=e_m(n)\quad\hbox{or}\quad c_n e_m(n).
+\]
+The second choice uses exact Clifford intertwining. Only the
+scalar factor evolves. By \eqref{eq:robin} its boundary
+condition is Neumann in the first case and Dirichlet in
+the second. Write $F_T(r)$ for the corresponding unit
+half-line solution. The spin of the physical state can be
+tested without measuring any other transverse variable.
+Indeed $W(s)$ intertwines the full central matrix algebra.
+Selecting $s/R$ in any set $D$ and tracing out everything but
+central spin gives, in trace norm,
+\begin{equation}\label{eq:spinout}
+  \left(\int_{\{r>0:\,-mr\in D\}} |F_T(r)|^2\,dr\right)
+                          |\chi\rangle\langle\chi|+o(1) .
+\end{equation}
+This follows by contraction of the trace norm and the bound
+$2\|u-w\|$ for the difference of two unit vector projectors.
+It proves both uniform assertions at arbitrary times.
+
+The normalized cosine and sine transforms of the initial
+scalar wave are
+\[
+ f_N(k)=\frac{4\sqrt{2/\pi}}{4+k^2},\qquad f_D(k)=\frac{k}{2}f_N(k).
+\]
+Extend to the line by even or odd reflection, respectively.
+For positive $k$ the Fourier transforms of the extensions
+are $f_N$ and $-i f_D$. For either extension $F$ the free
+evolution satisfies
+\[
+  \sqrt T\,e^{-iTv^2+i\pi/4}F_T(Tv)
+     =\sqrt2\,\mathcal F\big(e^{ir^2/T}F(r)\big)(2v),
+                   \qquad v,T>0 .
+\]
+This is the free kernel with the unitary Fourier convention
+of section~\ref{sec:waves}, first on smooth data and then in
+$L^2$. The right side converges in $L^2(dv)$, so the densities
+converge in $L^1$ to $2|f_N(2v)|^2$ and $2|f_D(2v)|^2$.
+Taking the trace with $P_d(a)$ in \eqref{eq:spinout} gives
+\eqref{eq:analyser} and completes the proof.
+The two probabilities below unit speed are
+\begin{equation}
+             \frac12+\frac1\pi,\qquad \frac12-\frac1\pi .
+\end{equation}
+Their difference is measurable without resolving the spin.
+The factor $v^2$ between the densities is the energy weighting
+of \eqref{eq:weightedpartner} seen in flight. Any unit real
+central gaugino gives this same ray and speed law. The right
+$\SU(2)_C$ action is transitive on unit labels, fixes the
+prepared vector and commutes with $H_0$ and $s$.
+
+\subsection{What can be recovered from one ray?}\label{sec:one-ray}
+
+Fix the preparation axis and take any unit superposition
+$u=u_{-1}+u_{+1}$ of the two triplets at level $a=1/R$.
+The two spatial polarizations may differ. Put
+$p=\|u_{-1}\|^2$. Then
+\[
+ \boxed{\quad p=\tfrac12+2a\langle s\rangle_u,\qquad
+ \sup_{t\ge0}\left|\Pr_{e^{-itH_0}u}\{s>0\}-p\right|
+       \longrightarrow0 \quad(a\downarrow0).\quad}
+\]
+Only the second assertion involves a limit. In particular the
+first does not identify $p$ with the probability of $s>0$ at
+the initial level.
+
+Indeed $s$ and the time-evolved half-space projector commute
+with the Higgs circle about the chosen axis. Their cross terms
+vanish exactly, even for a coherent superposition. On each
+unit weight vector, \eqref{eq:exp} and
+Proposition~\ref{prop:ward} give $4a\langle s\rangle=-m$.
+For the second assertion the error is at most the larger
+of the two wrong-ray probabilities in Theorem~\ref{thm:flight}.
+This proves uniformity even for level-dependent preparations.
+By linearity the same statement holds for a density matrix
+on the six states, with $p$ the population of weight $-1$.
+
+One can select the same experiment in momentum space by
+applying $Y_{\rm out}^*$ and restricting to one ray and
+$Rk_{\rm phys}/2\in B$. Equations \eqref{eq:amplitude}
+and \eqref{eq:graph} give the same limiting law for the
+original preparation. The wave limit intertwines the spin
+and spatial actions. The spatial triplet is carried into the
+outgoing triplet with the same polarization. Measuring the
+three central Higgs axes on repeated preparations in any
+bin of positive limiting mass recovers the Bloch vector $mn$.
+
+It is useful to distinguish the spin in \eqref{eq:spinout}
+from the spin label in a scattering channel. The latter
+is fixed exactly by symmetry. Indeed the strong limits
+\eqref{eq:physical} intertwine the spatial and Higgs groups.
+For $Y=Y_{\rm in}$ or $Y_{\rm out}$ the amplitude
+$(Y^*\Psi_{1/R,m}(n)b)_\varepsilon(k)$ is a scalar function
+times $b\otimes e_m(n)$ at every $R$, almost everywhere
+in momentum. This follows from the unique central weight
+line in $M$ and spatial equivariance. It says nothing about
+the norm detected, or the spin of the physical vector
+before projection.
+
+There is also a check on the gaugino experiment. The two
+frequency signs in \eqref{eq:table} give on $\cD(Q)$
+\[
+ (Y_{\rm out}^* Q)_\varepsilon
+       =\varepsilon\frac{k}{2}c_1(Y_{\rm out}^*)_\varepsilon,
+ \qquad (Y_{\rm in}^* Q)_\varepsilon
+       =-\varepsilon\frac{k}{2}c_1(Y_{\rm in}^*)_\varepsilon .
+\]
+Since $c_n u=-RQ u$, the partner momentum measure on
+\emph{each} ray is exactly $(Rk/2)^2$ times the original
+one. By \eqref{eq:graph} the partner is recovered in norm
+in either direction. Its limiting scaled energy has infinite
+mean, so the same graph assertion is not made for the partner.
+
+The rotation phase concerns the entire selected vector. Select ray and speed alone, keeping the state
+coherent. In either description this selection intertwines
+the Higgs action. Thus at any finite $R$ at which the bin
+is occupied, the line of projected states over the sphere
+of preparations has the transition character of
+section~\ref{sec:phase}. Its first Chern number is $-m$.
+The phase of the short triangle is \eqref{eq:triangle}.
+One compares three directions on a \emph{single} outgoing
+ray. No interference of the two rays is required. If one
+instead prepares a superposition of opposite weights and
+discards the position, the off-diagonal term between these
+weights tends to zero by the wrong-ray bound. Its relative
+phase is lost in that measurement.
+
+Even the transverse phase convention drops out. Suppose
+$W_1,W_2$ satisfy the frame requirements, admit both
+supercharge translation limits in \eqref{eq:omega} and give
+recovery for the same two preparations.
+On a fibre $W_1^*W_2=\alpha(s)1$ by Clifford and spatial
+equivariance. Translate a compact unit packet in one unfolded
+line to large positive supercharge time $u$. The overlap of
+the two placed packets has a limit by \eqref{eq:omega}.
+The derivative bound in \eqref{eq:frame} makes this overlap
+$\alpha(\varepsilon u/2)+o(1)$. Hence $\alpha$ has a limit
+on each end. By recovery the overlap of the two placements
+of $I_m b$ has modulus tending to one. Dominated convergence
+therefore gives modulus one for the corresponding limit
+of $\alpha$. The isometries agree asymptotically up to a
+constant phase on each end, which cancels in the measurements.
+
+The geometric calculation gives two triplets with opposite
+weights. Here the sign becomes an observable of propagation
+and the rotation line can be read from one outgoing channel.
+Equivariance explains the line once the channel is occupied.
+The choice of ray, its occupation and the approach to a pure
+central spin require the dynamics. To obtain a canonical filtration of the
+BPS cohomology of a wrapped curve one would still need an
+equivariant map from its classes to families of normalizable
+preparations. One would have to control their norms through
+the degeneration and show that the resulting subspaces are
+independent of the choices made in that map. Here it is the
+loss of a normalizable vector that gives us a way to read its
+weight from the direction of a wave.

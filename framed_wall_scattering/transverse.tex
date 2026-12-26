@@ -1,0 +1,190 @@
+\section{From a probability law to a vector}\label{sec:transverse}
+
+A phase $e^{in s/R}$ leaves the trace distribution unchanged.
+So does a replacement of the transverse state by an orthogonal
+unit vector at each $s$. To exclude both possibilities we now
+use the equation, first with $s$ frozen and then along the ray.
+
+Pass to measure $ds$ by multiplying Cartesian wavefunctions
+by $2^{1/4}$, since the unit scalar coordinate is $\sqrt2s$.
+Let $\mathcal K$ be the constrained transverse Hilbert space,
+including the central spin $\cS=\hH\oplus\hC$. Take this
+Clifford factor first, so $c_l$ acts on it alone. The two
+spin groups act by the left and inverse right actions on the
+central labels. Write $H',C'$ for their actions with this
+factor omitted. Write
+\[
+ Z=(\sigma',B,Y'),\qquad y=Y_0,\qquad
+ r_0^2=|Z|^2+|y|^2,\qquad \rho^2=r_0^2+|x|^2
+\]
+with $Y'$ traceless and $y$ in unit central coordinates.
+Set $Q=Q_1(0)$ and $D=D_1(s)$.
+
+\subsection{An estimate in a tube}
+
+Fix $0<c<C$ and work with $cR<|s|<CR$, $\rho<dR$ for
+$d>0$ sufficiently small. We have
+\begin{equation}\label{eq:tube}
+ \|Du\|+\|\partial_s u\|+\||x|^2u\|
+       \le C_1\big(\|Qu\|+R^{-1}\|u\|\big)
+\end{equation}
+for vectors supported there. Indeed the frozen square gives
+\[
+ R\||x|w\|\le C_2(\|Dw\|+\sqrt R\|w\|).
+\]
+To see this, the fundamental potential contains
+$|K_\sigma x|^2/2\ge c_0 R^2|x|^2$. Other scalar potentials
+are nonnegative, with the central moment square omitted.
+The orbital cross term is the gauge generator contracted
+with $\sigma$, up to spin. Its scalar orbital part vanishes
+since $[\sigma,\sigma]=0$. Thus on invariants it costs
+$O(R)$ in form, as do the remaining spin terms on the tube.
+Apply this estimate to $w=|x|\chi(\sqrt R|x|/A)u$ where $\chi$
+vanishes below one and is one above two. For $A$ large the
+$\sqrt R$ term absorbs. The multiplier has bounded gradient
+and on the omitted ball $|x|^2\le4A^2/R$. Consequently
+\begin{equation}
+           \||x|^2u\|\le C_3 d\|Du\|+C_4 R^{-1}\|u\|.
+\end{equation}
+
+In the full square the remaining mixed terms are linear
+combinations of $i\lambda_0(b)\psi_x(b' x I)$ from the $s$
+derivative and the central moment. Bounding them by $|x|$
+would lose powers of $R$. Instead use
+\[
+ [D_l,(\mu_0)_j]=i\psi_x(\bar l I_j x I)/\sqrt2,\qquad
+ \{D_l,\lambda_0(b)\}=0 .
+\]
+For fixed $j$ varying $l$ gives all four labels. Integration
+by parts and equality of the frozen squared norms bound the
+mixed form by $C_5\|Du\|\||x|^2u\|$. Absorb with small $d$
+in $\|Du\|^2+\|\partial_su\|^2/4$ to prove \eqref{eq:tube}.
+Approximation on a slightly larger tube gives the domain
+version. No isolated transverse eigenvalue was used.
+
+\input{spin}
+
+\subsection{Two local problems on the ends}
+
+We separate the estimates for the shape of a state from those
+for its propagation.
+The first ones concern arbitrary frozen spinors, with no
+longitudinal equation. The last ones concern columns of a
+map from a finite-dimensional spin space. We state both here and prove that they hold for
+\eqref{eq:q} in section~\ref{sec:ends} and the analytical appendix.
+
+Write $L=R^{1/4}$ and $M=\V\otimes\cS$. The scale $L$ is
+suggested by balancing the derivative at width $L$ against
+the product of a twisted variable with a fundamental variable
+of size $R^{-1/2}$. Choose a measurable family of isometries
+$W(s):M\to\mathcal K$ intertwining the spatial, handle and
+two spin actions and the central Clifford matrices. The
+handle action on $M$ is trivial. Require on each end
+\begin{equation}\label{eq:frame}
+ |s|\|W'(s)\|\le C_6,\qquad
+ \lim_{A\to\infty}\limsup_{R\to\infty}
+ \sup_{cR<|s|<CR}\|\one_{r_0>AL} W(s)\|=0 .
+\end{equation}
+We require a locally absolutely continuous representative on
+each end, with the derivative bound almost everywhere in
+physical coordinates. For instance a
+fixed transverse frame dilated in $x$ by $|s|^{-1/2}$ and
+in $y$ by $|s|^{1/4}$ has these properties if its columns
+are in the domains of the two dilation generators. Such a
+frame still has to pass the following tests.
+
+\paragraph{(C) Frozen tests.}
+For fixed $c,C$ and sufficiently small fixed $d$ take any
+sequence of fibres in this slab as $R\to\infty$. Work in
+the spatial triplet, handle singlet sector, with support in
+$\rho<dR$. Use the projection $\Pi$ in \eqref{eq:spinfull}.
+\begin{enumerate}
+\item For $\Pi u=u$ of bounded norm with $L\|Du\|\to0$,
+require, for every fixed $A$,
+\begin{equation}\label{eq:local}
+        \|\one_{r_0<AL}(1-W(s)W(s)^*)u\|\longrightarrow0 .
+\end{equation}
+This tests only bounded multiples of $L$. Norm at arbitrarily
+large multiples is unrestricted.
+\item Let $L/T\to0$, $T/R\to0$ and
+$A_j=\{2^j T\le r_0<2^{j+1}T\}$. For every finite $C_7$ there is no
+sequence $\Pi u=u$ with
+\begin{equation}\label{eq:shell}
+ \|u\|_{A_0}=1,\qquad
+ \|u\|_{A_j}\le C_7 2^{|j|/32}\quad(j\in\mathbb Z),\qquad
+ T\|Du\|_{A_j}\longrightarrow0\quad(j\text{ fixed}).
+\end{equation}
+Here $C_7$ is independent of $j,R$. No bound on the total
+norm of this last sequence is required.
+\end{enumerate}
+The second test is a condition on approximate zeros on extended
+annuli. Checking it only with an angular variable separated
+from its singular values would leave a gap. In particular
+one twisted eigenvalue can have size $T$ while another has a
+width strictly between $L$ and $T$.
+
+\paragraph{(D) Local transport.}
+Put $c_*=c_1$ for the velocity matrix and
+$B(s)=D(s)-\lambda_0(\mu_0)$. For a column $G:M\to\mathcal K$
+set
+\[
+               \mathcal E G=B(s)G-\tfrac i2 c_* G'.
+\]
+On each end we seek locally continuously differentiable
+columns $G,G_{\rm d}:M\to\mathcal K$ in the joint domain of $D(s)$ and $|\mu_0|$ with
+locally bounded images under $B(s)$ and some $\delta>0$ such
+that
+\begin{align}
+ \|G-W\|+\|G_{\rm d}\|&=O(|s|^{-\delta}),\qquad c_*G_{\rm d}=G_{\rm d}c_*,
+                 \label{eq:gj}\\
+ \|\mathcal E G\|+
+ \|\mathcal E G_{\rm d}-\tfrac i2(c_*G-Gc_*)\|
+                 &=O(|s|^{-1-\delta}).\label{eq:error}
+\end{align}
+The same $c_*$ acts on input and output through the central
+spin. These estimates can be tested by substitution in a
+frozen problem. They require more than small norm distance
+to $W$. Both columns enter the physical scattering
+comparison in section~\ref{sec:waves}. For bounded scaled
+times the graph argument in section~\ref{sec:boundary}
+avoids both corrections.
+
+\subsection{Why the annular test suffices}
+
+\begin{lemma}\label{lem:shell}
+Under (C) and \eqref{eq:frame}, every sequence as in
+\eqref{eq:spinfull} supported in the tube and in the stated
+spatial and handle sector satisfies $\|(1-WW^*)u\|\to0$ on the whole fibre.
+\end{lemma}
+\begin{proof}
+By \eqref{eq:spinfull} project by $\Pi$. This preserves support in the radial
+variables and does not increase $\|Du\|$. Suppose a positive
+amount of squared norm escapes all bounded multiples of $L$.
+Along a subsequence choose $a_R\to\infty$, $b_R\to0$ slowly
+so that the region $2a_R L<r_0<b_R R/2$ retains a positive
+amount and the adjacent transition annuli carry vanishing
+norm. For the lower cut take a weak limit on the compactified
+$r_0/L$ axis and choose continuity annuli tending to infinity.
+For the upper one use concentration at $\rho/R=0$. A diagonal
+choice gives both conclusions. Smoothly cut to this region
+including its margins and normalize, obtaining $v$ with
+$\|r_0 Dv\|\to0$. Indeed the original term costs $O(b_R)$
+and the two commutators multiplied by $r_0$ are bounded on
+the transitions.
+
+On the dyadic shells $2^n\le r_0<2^{n+1}$ denote the norms
+of $v,r_0Dv$ by $a_n,b_n$. Choose $n$ with probability
+$a_n^2$. The expected values of
+\[
+ \sum_j2^{-|j|/16}\frac{a_{n+j}^2}{a_n^2},
+ \qquad
+ \sum_j2^{-|j|/16}\frac{b_{n+j}^2}{a_n^2}
+\]
+are bounded and tend to zero, respectively, by summing first
+over $n$. Thus there are choices with the first uniformly
+bounded and the second tending to zero. Taking $T=2^n$ and
+$u=v/a_n$ contradicts \eqref{eq:shell}. This argument also
+covers mass spread over a diverging number of shells, each
+with vanishing probability. Now use \eqref{eq:local} inside
+$AL$ and \eqref{eq:frame} outside.
+\end{proof}

@@ -1,0 +1,199 @@
+\section{The chamber states select the domain}\label{sec:boundary}
+
+On the two open rays put
+\begin{equation}
+ \cA=L^2(\R\setminus\{0\},d\tau;M),\qquad
+ (W_R a)(s)=R^{-1/2}W(s)a(s/R),\qquad
+ d_l(\xi)=\tfrac12 c_l p_\tau+\xi c_{Il}.
+\end{equation}
+Write $e_m$ for a unit weight-$m$ state in $\hH$. Define
+\begin{equation}\label{eq:I}
+       (I_m b)(\tau)=2\one_{m\tau<0}e^{-2|\tau|}\,b\otimes e_m.
+\end{equation}
+These are isometries since $\int_0^\infty4e^{-4r}\,dr=1$.
+
+\begin{theorem}\label{thm:domain}
+For the two triplets there exist isometries
+$\mathcal V_R:\cA\to\cH_{\rm phys}$ constructed from the
+prepared states by \eqref{eq:intrinsic}, with
+$\|\Psi_{1/R,m}-\mathcal V_R I_m\|\to0$.
+For the limiting charges take the common domain
+\begin{equation}\label{eq:domain}
+ \cD=\{a\in H^1(\R_-;M)\oplus H^1(\R_+;M):
+                 a(0^\pm)\in\V\otimes\hH\}.
+\end{equation}
+The two traces are independent. For every $a\in\cA$,
+$\xi_R\to\xi$ real, unit $l$ and bounded continuous function
+$g$ on $\R$,
+\begin{equation}\label{eq:calc}
+   \|g(RQ_l(\xi_R/R))\mathcal V_R a
+        -\mathcal V_R g(d_l(\xi))a\|\longrightarrow0 .
+\end{equation}
+The norm is in the entire physical Hilbert space.
+
+For the frame of Theorem~\ref{thm:ends} one can
+choose a phase for each triplet at each
+$R$ so that
+\begin{equation}\label{eq:recovery}
+ \|\Psi_{1/R,m}-W_R I_m\|\longrightarrow0
+                    \quad\text{in operator norm on }\V ,
+\end{equation}
+and \eqref{eq:calc} holds also with $W_R$ in place of
+$\mathcal V_R$.
+\end{theorem}
+
+\input{intrinsic}
+
+\subsection{Which traces are allowed?}
+
+The two open-ray equations admit many self-adjoint boundary
+conditions if considered in isolation. The new information is
+a sequence of graph pairs with nonzero endpoint values.
+Indeed, with the phases defining the intrinsic isometries,
+\begin{align}
+ \Psi_{1/R,m}b&=\mathcal V_R  I_m b+o(1),\nonumber\\
+ RQ_l(0)\Psi_{1/R,m}b&=-c_{Il}\Psi_{1/R,m}b
+                         =\mathcal V_R  d_l(0)I_m b+o(1).
+ \label{eq:pairs}
+\end{align}
+Differentiate the limiting exponential on its open ray only.
+The unscaled vectors on the left belong to the genuine common
+domain by the bounded level shift. No across-origin derivative
+of a jump has been taken.
+
+Rotate the four pairs together by the Higgs group at zero
+level. For a rotated state use the unrotated equation at the
+inverse rotated label. Thus on each ray arbitrary values in
+$\V\otimes\hH$ occur as traces, independently. After subtracting
+exponentials carrying these values the remainder has zero
+trace, and is approximable in $H^1$ by compact interior tests.
+This gives graph pairs on a core for \eqref{eq:domain}.
+
+The maximal weak domain off zero is the sum of the two $H^1$
+spaces. The boundary pairing on either ray is a nonzero
+multiple of the pairing by $c_l$, with opposite orientation
+signs. Each $c_l$ interchanges the doublets isometrically.
+Thus the annihilator of $\V\otimes\hH$ for the boundary pairing
+is that same space. This proves self-adjointness and excludes
+any further matching condition. Adding $\xi_R c_{Il}$ preserves
+the graph comparisons by exact intertwining with $\mathcal V_R $.
+
+For nonreal $z$ apply the uniformly bounded resolvents first
+to $\mathcal V_R (d_l(\xi)-z)a$ for core elements $a$. The graph pairs
+give the desired comparison on this dense set of inputs before
+placement. Products follow by telescoping and uniform approximation
+gives \eqref{eq:calc} for $C_0(\R)$. To extend to bounded
+continuous functions, first use a compact spectral cutoff equal
+to one on a growing interval. By the result for the cutoff,
+the norm of the discarded vector tends to the corresponding
+limiting tail, which can be made arbitrarily small. This
+proves the first assertion of Theorem~\ref{thm:domain}.
+
+\subsection{Recovering the phase}
+
+For this step we use (C) and two properties of the explicit
+frame of section~\ref{sec:ends}. The propagation estimates
+(D) will first be needed in section~\ref{sec:waves}. On each end
+\[
+ W^*W'=0,\qquad W^*(\mu_0)_j W=0,\qquad
+                   \||x|^2W\|\le C/|s| .
+\]
+The first follows from the real structure on the dilated
+harmonic line and the homogeneous Gaussian basis
+(S, section 36). Normalization alone would allow an
+imaginary diagonal term. The second follows from the $H'$
+singlet and the last from the Gaussian moments.
+
+Take $\Psi=\Psi_{1/R,m}b$ for a fixed unit vector $b$. On any
+compact trace interval off zero, cut it off on a slightly larger
+interval and in the tube of \eqref{eq:tube}, with derivatives
+$O(1/R)$. The loss on the first interval is $o(1)$ in norm
+by Proposition~\ref{prop:law}. Write the result as $u$. As
+$RQ_l(0)\Psi=-c_{Il}\Psi$, equation \eqref{eq:tube} gives
+\[
+            R\|D u\|+R\|\partial_s u\|\le C .
+\]
+Lemma~\ref{lem:shell} applies also in integrated norm.
+Otherwise choose fibres with probability proportional to
+$\|u(s)\|^2ds$, normalizing the nonzero fibre vectors. A
+positive proportion would have distance bounded below from
+$\ran W(s)$. On this set one can require $R\|D u(s)\|/\|u(s)\|$
+bounded by Markov's inequality and the expectation of
+$\min(1,\rho/R)$ in the normalized fibre tending to zero,
+since the integrated expectation tends to zero. This gives a
+sequence contradicting the lemma. The cutoffs were radial in
+the transverse variables, so the required types are preserved.
+
+The coefficients $W_R^*\Psi$ are relatively compact in $\cA$.
+Indeed on each interior interval $W_R^*u$ has bounded first
+derivative by the preceding estimate and \eqref{eq:frame}.
+The omitted term tends to zero in norm there. Rellich
+compactness and the trace tails at zero and infinity give the
+claim. Exhaustion by the same intervals shows that every
+limiting coefficient $a$ has norm one. The coefficient has the form
+$a(\tau)=\alpha(\tau)b\otimes e_m$ by spatial equivariance
+and spin concentration. By the probability law,
+$|\alpha|=2e^{-2|\tau|}$ on $m\tau<0$ and is zero on the
+other ray. We must still determine its phase.
+
+Let $P=\one_{\{m\}}(J_0)$ and take a smooth scalar $h$
+supported in the interior interval. On the support of $h(s/R)$
+the longitudinal cutoff is constant, so
+\[
+        c_1(RQ+c_I)u=o(1)
+\]
+there in norm, with error only from the transverse cutoff
+transition. Test this equation against $h(s/R)Pu$.
+Since $D$ preserves the central weights and anticommutes
+with $c_1$, the term with $R c_1 D$ pairs only with
+$(1-P)u$. Move $D$ onto the test to bound the result by
+$O(\|(1-P)u\|)$. In the central moment pairing replace
+both slots in succession by $W_R a$. The other slot has
+bounded $R|x|^2$ norm by \eqref{eq:tube} or the frame bound.
+The compression is zero.
+
+In the derivative term replace the undifferentiated slot by
+$W_R a$ and integrate by parts. This costs $o(1)$ since
+$\alpha$ is locally $H^1$, both scaled derivatives are
+bounded there in $L^2$, and $u-W_R a\to0$ locally in norm.
+Using $W^*W'=0$ and $ic_1c_I=-m$ on $e_m$ gives
+\[
+     \overline{\alpha}(-i\alpha'/2+im\alpha)=0 .
+\]
+Thus $\alpha'=2m\alpha$ on the occupied ray. Every limit
+belongs to $\ran I_m$, which proves convergence in distance
+to that range.
+
+Since $\V$ is finite dimensional this convergence is uniform
+on its unit sphere. The overlap $I_m^*W_R^*\Psi_{1/R,m}$ is
+$\alpha_R\one_{\V}$ by spatial equivariance. Thus
+$|\alpha_R|\to1$, giving \eqref{eq:recovery} upon choosing
+a phase. Equivalently the two rank-three range projections
+differ in trace norm by $6\sqrt{1-|\alpha_R|^2}$. This follows
+by diagonalizing their difference in each principal plane.
+
+
+For bounded smooth scalar multiples of $I_m b$ the same norm
+comparison holds by multiplication in $s/R$ and
+\eqref{eq:intrinsic}. Both placements intertwine the central
+Clifford algebra, which generates every spin state from $e_m$.
+By density $(W_R-\mathcal V_R)a\to0$ for every fixed $a$
+with these phases. This gives the last assertion by boundedness
+of the functional calculus and completes the proof.
+
+\subsection{Reflection at zero level}
+
+In $r=|\tau|$ on the ray $\varepsilon=\sgn\tau$ the square is
+\begin{equation}\label{eq:robin}
+ d_l(\xi)^2=-\tfrac14\partial_r^2+\xi^2,\qquad
+       a_C(0)=0,\qquad a'_{H,m}(0)=2\varepsilon m\xi a_{H,m}(0)
+\end{equation}
+on the corresponding $H^2$ domain. Indeed the trace of
+$d_l(\xi)a$ must again have vanishing $C$ component. Use
+$ic_l c_{Il}=-m$ on the weight-$m$ line in $\hH$, by right
+rotation of $l=1$. At $\xi=0$ this gives Neumann on $\hH$
+and Dirichlet on $\hC$. A transmitting line would exclude
+the graph pairs \eqref{eq:pairs}. Write
+$\Gamma=\one_H\oplus(-\one_C)$ for the resulting reflection
+matrix. To interpret it in physical scattering, it remains to
+compare arbitrarily long times at fixed scale.

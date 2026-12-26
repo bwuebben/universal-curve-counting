@@ -1,0 +1,45 @@
+\documentclass[11pt,letterpaper]{article}
+\pdfoutput=1
+\usepackage{jheppub}
+\usepackage{graphicx,mathtools,amssymb,amsthm,bm,mathrsfs}
+\input{macros}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\hypersetup{pdfauthor={Bernd Johannes Wuebben},pdftitle={From bound states to scattering channels at a Fayet-Iliopoulos wall},pdfsubject={Ground states and energy measurements in supersymmetric gauge quantum mechanics},pdfkeywords={Supersymmetric gauge theory, scattering, wall crossing},hypertexnames=false}
+\renewcommand{\afterProceedingsSpace}{\vskip33.635pt}
+\renewcommand{\afterTitleSpace}{\vskip24.895pt}
+\renewcommand{\afterRuleSpace}{\vskip24.895pt}
+\title{From Bound States to Scattering Channels\\at a Fayet--Iliopoulos Wall}
+\author{Bernd Johannes Wuebben}
+\date{December 25, 2026}
+\preprint{{\small\begin{tabular}[t]{@{}r@{}}
+December 25, 2026\\
+This version: December 26, 2026
+\end{tabular}}}
+\setcounter{tocdepth}{1}
+\renewcommand{\afterTocRuleSpace}{\clearpage}
+\abstract{\input{abstract}}
+\keywords{Supersymmetric Gauge Theory, Quantum Mechanics, Scattering Theory}
+\begin{document}
+\hypersetup{pageanchor=false}
+\maketitle
+\hypersetup{pageanchor=true}
+\input{introduction}
+\input{charges}
+\input{positive}
+\input{current}
+\input{transverse}
+\input{ends}
+\input{domain}
+\input{waves}
+\input{energy}
+\input{flight}
+\appendix
+\input{estimates}
+\input{count}
+\input{separation}
+\clearpage
+\bibliographystyle{JHEP}
+\bibliography{references}
+\end{document}

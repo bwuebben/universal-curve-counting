@@ -1,0 +1,363 @@
+\section{The ordinary separation and the wall spectrum}\label{app:pair}
+
+Here $0<\zeta\le1$, $R=1/\zeta$, $P=Q_1(\zeta)$ and $r$
+is again the full radius in the original variables. We prove
+that every unit zero $u$ satisfies
+\begin{equation}\label{eq:moments}
+ \|(1+r/R)^\beta u\|\le C_\beta\quad(0\le\beta<1),
+ \qquad (|B|+|x|)/R\longrightarrow0
+                           \quad\text{in probability}.
+\end{equation}
+There is no assumption here about the low spectrum of the
+one-colour system. We first state the reason one can avoid
+such an assumption.
+
+\subsection{A four-dimensional inequality}
+
+Let $D=c_b(p_b)+S$ on a four-plane with values in an auxiliary
+Hilbert space, where $S$ is self-adjoint, independent of $b$
+and anticommutes with the four Clifford matrices. For compact
+tests off the origin,
+\begin{equation}\label{eq:spectator}
+                     \|v\|\le\sqrt2\,\||b|Dv\| .
+\end{equation}
+Indeed write $\gamma=\sqrt2 c_b$, $r_b=|b|$, $y=\log r_b$,
+and conjugate to $dy\,d\omega$ by $v\mapsto r_b^2v$.
+Multiplying $r_b D$ on the left by $i\sqrt2\,\gamma_r$ now gives
+\[
+ \partial_y+K-\tfrac12+i\sqrt2 r_b\gamma_r S,\qquad
+ K=\gamma_r\gamma\cdot\nabla_{S^3}-\tfrac32 .
+\]
+Here $\gamma_r=\gamma(b/r_b)$. The self-adjoint angular
+operator $K$ anticommutes with $\gamma_r$ and commutes with
+$S$. For $L_0=K+3/2$ the Clifford relations give
+$L_0^2-2L_0=-\Delta_{S^3}$ by squaring the flat Dirac operator.
+On constants $L_0=0$ and the first nonconstant Laplace
+eigenvalue is three. Thus $|K|\ge3/2$. Pair with
+$\sgn(K) r_b^2v$ and take real parts. The derivative drops out,
+as does the self-adjoint last term which anticommutes with
+$\sgn K$. The remaining lower bound is one. Spectral cutoffs
+of $S^2$ justify this argument for unbounded $S$.
+In particular a logarithmic weight with absolute slope less
+than one in its logarithm can be inserted and its derivative
+absorbed.
+
+\subsection{Reduction on a separated patch}
+
+We supply details at order $1/L$, since an error at precisely
+that order could change \eqref{eq:spectator}. Work where the
+distinguished component $\tau=b_j$ has $|\tau|\ge cL$,
+$r\le C L$, $L\to\infty$, using the ordered cover in
+appendix~\ref{app:est}. Use $d=(d_1,d_2)$ and write
+$w=F_{\rm rt}$ for the 24 real root coordinates, consisting
+of two rows with component $j$ omitted. Write $z$ for the
+13 traceless Cartan coordinates, $z'$ for these with $j$
+omitted. In each root row $a=1,2$ the constraint replaces
+the omitted momentum by
+\[
+ p_{aj}=(-z'\cdot p_{w_a}+w_a\cdot p_{z'}+\Xi_a)/\tau .
+\]
+Here $\Xi_a$ is minus the spin and framing orbital generator
+of the tilt sending colour 3 to $a$, in unit rotation angles.
+This follows by differentiating equivariance along that orbit.
+Absorb $|\tau|$ into the section. Expanding \eqref{eq:q} gives
+\begin{align}
+ P &= A+F_0+D+F_1+U_3+L_1,\qquad
+ D=c_b(p_b)+P^{(1)}+P^{(2)},\nonumber\\
+ L_1&=\frac{i c_{3j}}{\tau}
+      +\sum_{a=1,2}\frac{c_{aj}}{\tau}
+                   (w_a\cdot p_{z'}+\Xi_a). \label{eq:slice}
+\end{align}
+The $c_{aj}$ are momentum labels. The linear root charge $A$
+uses $p_w$, the first term of the omitted momenta and all
+adjoint multiplications with one Cartan and one root input.
+$F_0=-\lambda_{\rm rt}(\mu_{\rm rt}(x))$ is bilinear in the
+two framing rows. $F_1$ uses their momentum and Fermi labels
+with one off-diagonal scalar or twisted input, and has size
+$O(|x||F_D|)$. $U_3$ is quadratic with one input from each
+root row and a Cartan label. Finally $P^{(i)}$ is
+\eqref{eq:q} for one colour with framing $x_i$, variables
+$d_i$ and no ordinary adjoint. The sum is graded and the
+remaining Cartan $\eta_B$ labels are spectators.
+
+We record the elementary oscillator facts behind this expansion.
+On a row filled out with zero in slot $j$, changing the omitted
+slot to the scalar amounts to subtracting $z w_\sigma/s'$
+where $s'$ is the scalar component of $z$, for $s'\ne0$.
+The determinant in absolute value is $|\tau/s'|$.
+The bracket terms are alternating and the kinetic covectors
+in both descriptions are the lifts annihilating $z$. In the
+scalar slice let $v=(b,Y')$ be the other Cartan entries and
+write $(a,h)$ for an ordinary quaternion and two twisted
+quaternions in a root row. In units with root bracket one
+the linear map in the mass terms is
+\[
+ L_v(a,h)=(a\bar b+\textstyle\sum_i Y'_i\bar h_i,\
+                      (\bar a Y'_i-\bar b h_i)_i).
+\]
+Restoring the bracket multiplies $s'$ and $v$ in the
+multiplications by the same positive factor $\sqrt2$.
+Let $\mathcal J$ rotate the two real root rows. In the
+scalar slice the charge is the sum of the matter Clifford
+on $p+s'\mathcal J w$ and the remaining Clifford on
+$\mathcal J L_v w-e_0\,v\cdot(p+s'\mathcal J w)/s'$,
+where $e_0$ is the real scalar label. These expressions follow
+from the imaginary parts of the first quaternion and
+the two terms in the Fermi bracket. Direct multiplication gives
+\[
+ L_v^* e_0=v,\quad L_vv=|v|^2 e_0,\quad
+ L_v^*L_v=|b|^2+\operatorname{diag}(|Y'|^2\one_4,H^*H),
+ \qquad Hh=\sum_i h_i\bar Y'_i .
+\]
+Since $HH^*=|Y'|^2$, the singular values are $|v|$ eight
+times and $|b|$ four times. For the special pair
+$v/|v|,e_0$ the two terms read
+$\alpha(p+s'\mathcal J w)-(|v|/s')\delta(p)$.
+Rotate the two labels so the first is proportional to
+$\alpha-(|v|/s')\delta$ and dilate the corresponding position
+by $\sqrt{1+|v|^2/s'^2}$. This gives the same expression as
+for every other singular pair of value $\ell$,
+\[
+            \alpha(p+s'\mathcal J w)+\delta(\ell\mathcal J w).
+\]
+Squaring gives a circular oscillator of frequency
+$\sqrt{s'^2+\ell^2}$ with rotation $s'$, and its two fermionic
+partners. Equivalently an orthogonal rotation of the two
+labels expresses it in $p\pm\sqrt{s'^2+\ell^2}\mathcal J w$,
+with squared coefficients $(1\pm s'/\sqrt{s'^2+\ell^2})/2$.
+Thus the two excitation costs are
+$\sqrt{s'^2+\ell^2}\pm s'$. Both are bounded below by
+$c'L$ on our patches, before any torus constraint.
+
+The fast vacuum $W$ is simple, neutral and even or odd of
+fixed fast parity. The spin signs in the two circular factors
+are opposite. In particular only distinct root rows have
+nonzero skew spin covariance, and the boson Gaussian is real
+with independent rows. These properties survive the frame
+changes, which use the same real transformations on both rows.
+The spin line has zero connection in these local frames since
+the frame derivatives pair labels within a row. The real
+Gaussian has zero connection by normalization. At $s'=0$
+the assertions continue smoothly in the ordinary slice.
+Indeed after the unit dilation of $\sqrt L w$ the symbol is
+a uniformly invertible real linear map on phase space there.
+Indeed its unscaled absolute determinant in bracket-one units
+is $|v|^{16}|b|^8$. Each circular pair contributes $\ell^2$,
+and the slice change and special dilation have reciprocal
+position and momentum determinants. The formula extends by
+continuity to $s'=0$. The oscillator graph norm is therefore
+locally equivalent to that of $(p_w,w)$ and the resolvent is
+compact. A small contour about the simple ground eigenvalue
+continues its projection with bounded scaled derivatives.
+The Gaussian covariance and spin projection are smooth also
+by taking the positive square root of the oscillator form
+and the gapped finite spin projection. This proves the
+claims including flatness across $s'=0$.
+
+\subsection{The displaced vacuum}
+
+The framing moment $F_0$ cannot just be dropped. The symbol
+of $A$ takes 48 real phase coordinates to 48 fast labels
+and is invertible. A null direction would give a nontrivial
+Weyl translation preserving its unique square-integrable
+vacuum line, which is impossible. Solve for the centre $(q,p)$
+where this symbol plus $F_0$ vanishes. Then
+\begin{equation}\label{eq:weyl}
+ G(w)=e^{i p\cdot(w-q/2)}W(w-q),\qquad (A+F_0)G=0 .
+\end{equation}
+Both $Lq$ and $p$ are bilinear in $x_1,x_2$, with coefficients
+smooth and bounded with derivatives on compact scaled patches
+in $(b,d)/L$. The solve is equivariant. At $d=0$ the translation
+is purely in the ordinary position variables. Indeed the
+three components perpendicular to the omitted direction in
+each ordinary root row map isomorphically to the three imaginary
+moment labels, by the area calculation, and then produce no
+other multiplication. In particular $p=q_D=0$ there, where
+$q_D$ is the displacement in scalar and twisted positions.
+
+Let $u$ now denote a locally bounded solution in $L^2$ on a
+slightly enlarged scaled patch and $v=\chi u$ its localization
+by smooth scaled cutoffs. We assume the local norm bounded by
+one, and leave fixed margins for the cutoffs. For each integer
+$m\ge0$ use the norm $\|v\|_m=\|\langle x\rangle^m v\|$,
+$\langle x\rangle^2=1+|x|^2$. We have
+\begin{align}
+ \|v\|_m+L\|Pv\|_m&\le C_m,\nonumber\\
+ \|\nabla v\|_m+L\|wv\|_m+
+             \sum_i\||d_i|\,|x_i|v\|_m&\le C_m\sqrt L .
+ \label{eq:pairbounds}
+\end{align}
+For clarity, the homogeneous equations first allow cutoffs
+$|x|,|w|<\epsilon L$ with a fixed margin and vanishing norm
+loss. Indeed the ordinary components commute in scaled
+probability and the scalar and twisted roots are controlled by
+the distinguished component. For unit tests of charge norm
+at most one, \eqref{eq:diag} bounds $\||x|v\|$ uniformly.
+This gives a gap of at least one for tests supported on
+$|x|>N$ with $N$ large. Apply it there to an exterior cutoff
+times the solution, with a further scaled cutoff inside the
+enlarged patch. Weight by the exponential of a small constant
+times the minimum of $(|x|-2N)_+$ and the distance to the
+outer transition. The weight is one on both cutoff derivatives
+and its logarithmic derivative is absorbed. In the interior
+the distance is at least $cL$ and $|x|\le CL$. This proves
+all the polynomial bounds, also on the support of $d\chi$
+by taking the first patch slightly larger. Apply
+\eqref{eq:rough} and \eqref{eq:root} to the weighted tests,
+using $|x|^2$ as a controlled term in the area estimate.
+The scalar and twisted fundamental potentials now give the
+last terms of \eqref{eq:pairbounds} by moving the off-diagonal
+entries to the right. In particular
+\begin{equation}\label{eq:bothrows}
+ \|(|d|/L)|x_1||x_2|v\|_m\le C_m L^{-1/2}.
+\end{equation}
+
+Write $a=G^*v$, $h=v-Ga$, taking the adjoint in the fast
+variables. On the complement of $G$ one has
+\begin{equation}\label{eq:perp}
+ \sqrt L\|h\|_m+\|\nabla h\|_m+L\|wh\|_m
+       \le C_m(\|Ph\|_m+\|h\|_{m+2}).
+\end{equation}
+Here and in the proof one may work up to rapidly decreasing
+Gaussian errors outside the root cutoff. Choose the initial
+$x$ cutoff small enough that $|q|$ is inside half the retained
+root tube. The polynomial bounds on the coefficients of $Ga$
+and their first derivatives follow from \eqref{eq:pairbounds}
+and \eqref{eq:weyl}. To see \eqref{eq:perp}, first take
+$m=0$. The gradient and root terms by \eqref{eq:rough} and
+the area estimate cost
+$C(\|Ph\|+\sqrt L\|h\|+\|h\|_2)$, where the last subscript
+denotes the polynomial weight. Square $A+F_0+D$. The first
+two terms together have squared gap $cL$ off $G$, and
+$D^2\ge0$. The mixed form costs at most
+\[
+ C\|h\|(\|wh\|+L^{-1}\|\partial_w h\|+\||x|h\|)
+\]
+by differentiation of the coefficients. The remaining terms
+of \eqref{eq:slice} cost in norm at most
+$C\|h\|_2+C\epsilon(L\|wh\|+\|\nabla h\|)$ on the tube.
+Insert the first bound and absorb for sufficiently small
+$\epsilon$ and large $L$. Polynomial weights commute with
+the projection and have bounded logarithmic derivatives.
+This proves \eqref{eq:perp}.
+
+In fact $\|Ph\|_m\le C_m L^{-1/2}$. Commute $P$ through
+$GG^*$. The fast charge including $F_0$ commutes exactly.
+Derivatives of $G$ in $x$ cost $O(L^{-1/2})$ with polynomial
+loss, and those in $b,d$ cost $O(L^{-1})$. The slow Clifford
+labels preserve the projection. The multipliers $F_1,U_3$
+acting on either Gaussian slot cost $O(L^{-1/2})$ or less.
+For $L_1$ use the gradient bound in \eqref{eq:pairbounds}
+with an extra polynomial weight and $\|wG\|=O(L^{-1/2})$
+with polynomial loss. This gives the claimed commutator
+bound, since $Pv$ already costs $O(L^{-1})$. Apply
+\eqref{eq:perp} first with two extra weights, using the
+bounded higher norms, then at weight $m$. We obtain
+\[
+       \|h\|_m=O(L^{-1}),\qquad
+                    \|\nabla h\|_m=O(L^{-1/2}).
+\]
+
+We claim the projected equation is
+\begin{equation}\label{eq:pair}
+                 D a=G^*Pv+O_{L^2}(L^{-3/2}).
+\end{equation}
+For the diagonal derivative of the vacuum the only new
+connection is $i(q\cdot dp-p\cdot dq)/2$. Its $b,d$ components
+are $O(L^{-2})$ up to polynomial weights. Its $x$ components
+and the expectation $F_1(q_D)$ are bounded by
+$CL^{-1}(|d|/L)|x_1||x_2|$ times a polynomial in $|x|$,
+by the pure translation at $d=0$ and smoothness.
+Equation \eqref{eq:bothrows} supplies the extra half power.
+The mean of $U_3$ is $O(|q|^2)$ by independence of the
+centred rows. In the spin part of $\Xi_a$ the matching term
+$-i c_{aj}c_{3j}$ contributes $-i c_{3j}/2$ after contraction
+with $c_{aj}$. All other same-row skew contractions vanish.
+The two contributions cancel the density derivative.
+The framing spin and the derivative terms in $L_1$ contain
+one fast Clifford and vanish by parity, also on differentiated
+vacua. In the off-diagonal terms put the Gaussian on the
+left. The frame derivative or $F_1$ costs $O(L^{-1/2})$
+against $h$, while $L_1$ costs at most
+$CL^{-1}(\|h\|_2+\|\nabla h\|_2)$ with polynomial weights.
+This proves \eqref{eq:pair}. The two separate diagonal
+constraints hold on $a$ by neutrality and equivariance.
+
+On overlapping patches the linear row change subtracts a
+multiple of $z$ to set the new omitted component to zero.
+The two-row determinant is exactly compensated by the two
+slice densities. The vacuum phases can be chosen consistently
+since the undisplaced vacuum line is flat on the simply connected ordered space
+$b\ne0$ with arbitrary $d$. The exact tilt is $O(|w|/L)$,
+changing the slow adjoint variables by $O(|w|^2/L)$ and the
+framing by $O(|x||w|/L)$. On $|\sqrt L w|+|x|\le N$ these
+changes are negligible in norm by interpolation of the
+coordinate maps with bounded Jacobians and the $O(\sqrt L)$
+gradient bound. The nonlinear change beyond the linear map
+in $\sqrt L w$ and the spin rotation are $o_N(1)$.
+The displacement of the normalized vacuum is itself $o_N(1)$
+in norm. Exhaust $N$ by \eqref{eq:pairbounds}. Thus the
+amplitudes agree to $o(1)$ in norm. We can add the local
+amplitudes with a partition of unity in the direction of $b$.
+In $L D$ the differentiated partition multiplies just these
+$o(1)$ differences, since the derivatives sum to zero.
+For slow scaled cutoffs the projected commutator is the slow
+symbol on their derivatives up to $o(1)$ in scaled norm,
+by \eqref{eq:slice} and \eqref{eq:pairbounds}. Derivatives
+of the $x,w$ cutoffs are negligible by the same bounds.
+We use both signs on the ordered cover, with half the measure.
+
+\subsection{Exhausting the annuli}
+
+Suppose the first bound of \eqref{eq:moments} fails. Clip
+$\max(1,r/R)^\beta$ at finite heights with the weighted norms
+still tending to infinity. Take the normalized squared
+weighted norms on shells $2^j R<r<2^{j+1}R$ as probabilities
+$p_j$. The mean of
+$\sum_l 2^{-2\epsilon |l|}p_{j+l}/p_j$ is bounded by the
+sum of those geometric weights. The probability below every
+fixed index tends to zero. Thus one can select $j\to\infty$
+with the sum bounded. Put $L=2^j R$ and divide the solution
+by its unweighted norm on this shell. Its norms on the shifted
+shells are at most
+\[
+       C2^{\epsilon l}\ (l\ge0),\qquad
+                   C2^{-(\beta+\epsilon)l}\ (l<0),
+          \qquad \beta+\epsilon<1 .
+\]
+Here monotonicity of the clipping gives the first bound
+and the maximal power growth gives the second.
+
+On every fixed scaled annulus the exterior estimate in $T$
+forces $T/L\to0$ in probability, by a cutoff of cost $O(1/L)$
+and $L\zeta\to\infty$. The ordinary equations then leave
+only commuting $B$. In \eqref{eq:pair} dilate $b$ by $L$,
+keeping the full spectator $L(P^{(1)}+P^{(2)})$. For each
+fixed range of log radii cut $d$ to a fixed larger multiple
+of $L$. The transition has negligible mass by the estimate
+in $T$. Thus the assembled equation has error $o(1)$ on
+this range in scaled units. The shifted shell bounds transfer
+to $|b|/L$ up to neighbouring shells and the central norm
+survives on a slightly enlarged interval $I$ in $\log(|b|/L)$.
+
+Multiply by $\exp(-\alpha\,{\rm dist}(y,I))$ in the scaled
+logarithmic variable, with $\beta+\epsilon<\alpha<1$,
+and cut off at both ends of the fixed range. In
+\eqref{eq:spectator} the weight derivative costs at most
+$\alpha$ times the left side. Let $L\to\infty$ first and
+then exhaust the range. The two endpoint costs go to zero
+by the shell bounds, contradicting the central norm. This
+proves the first assertion of \eqref{eq:moments}.
+
+Now work at $L=R$ with the original unit norm. A fixed
+annulus of $|b|/R$ can also contain large $d$. Cut it off at
+$|d|\sim M R$. For fixed $M$ the preceding local comparison
+applies, and in scaled units the extra derivative costs
+$O(1/M)$ before multiplication by the scaled radius. Send
+$R\to\infty$, then $M\to\infty$ on each fixed log interval,
+using \eqref{eq:exp} for the omitted norm. The same angular
+estimate with any $0<\alpha<1$ excludes mass there by
+exhaustion, now using just the global unit norm. Tightness
+from the first assertion and the homogeneous ordinary
+equations give the second assertion of \eqref{eq:moments}.
+

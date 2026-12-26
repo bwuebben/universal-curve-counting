@@ -1,0 +1,261 @@
+\section{The energy law from a rotation identity}\label{sec:current}
+
+\input{quench}
+
+\subsection{A signed moment of the framing field}
+
+For each $m=\pm1$ let $\Psi_{\zeta,m}$ be a spatially
+equivariant isometry from the triplet $\V$ onto the copy
+given by Theorem~\ref{thm:positive}. Write
+$u_\zeta=\Psi_{\zeta,m}b$ for a fixed unit polarization.
+Theorems~\ref{thm:positive} and \ref{thm:wall} and
+\eqref{eq:moments} give exponential control of $\zeta|f|$
+and tightness of $\zeta\rho$. With $F=-mf$ and $X_\zeta=2\zeta F$,
+we first isolate the estimate for the joint limit proved in
+Theorem~\ref{thm:ends}
+\begin{description}
+\item[(B)] The signed framing moment satisfies
+\begin{equation}\label{eq:weakmoment}
+ \lim_{\zeta\downarrow0}
+ \left\langle b_0(X_\zeta)g(\zeta\rho)\,\mu_e/\zeta\right\rangle=0
+\end{equation}
+for every smooth compact test $b_0$ off zero and smooth compact
+radial test $g$. Brackets denote expectation in $u_\zeta$.
+\end{description}
+Scalar tests are independent of the unit spatial vector by
+irreducibility. The signed test \eqref{eq:weakmoment} is important.
+A set of probability $o(1)$ can carry a nonzero current when
+the multiplier grows. For example, a cutoff whose derivative
+costs $1/\eta$ needs a probability $o(\eta)$ if estimated
+by the supremum of that derivative.
+
+\begin{proposition}\label{prop:law}
+Under (B),
+\begin{equation}
+ X_\zeta\ \Longrightarrow\ \one_{X>0}e^{-X}\,dX,\qquad
+ \zeta\rho\longrightarrow0\ \text{in probability},\qquad
+ \|(1-mJ_0)u_\zeta\|\longrightarrow0 ,
+\end{equation}
+where $J_0$ is the Higgs generator on the central Clifford
+factor. All moments of $X_\zeta$ converge.
+\end{proposition}
+
+\subsection{A saturated inequality}
+
+For a scalar multiplier $w$ take the anticommutator of
+$Q_l$ with $w\sum_a(e,T_a)\lambda_a(Il)$ and average over
+$l\in\cB$. Its expectation gives
+\begin{equation}\label{eq:current}
+ 0=\avg{w(2\zeta-\mu_e)+(\partial_f w)J_0+
+                                     \mathcal B_\perp(d_\perp w)} .
+\end{equation}
+Here $\partial_f$ holds $z_\perp$ fixed. If $c_l^{\rm kin}$
+denotes the momentum symbol in \eqref{eq:q}, the last matrix
+on a transverse covector $\omega$ is
+$-\tfrac i4\sum_l c_l^{\rm kin}(\omega)\sqrt2\lambda_0(Il)$.
+It has norm $O(|\omega|)$ and zero diagonal on each extreme
+central weight. Indeed it contains a single central Clifford
+matrix. On $df$ the symbol is $\sqrt2\lambda_0(l)$, giving
+exactly $J_0$. Its eigenvalues on the four central spin states
+are $1,-1,0,0$.
+
+Test by $w=b_0(X_\zeta)g(\zeta\rho)$ and divide by $2\zeta$.
+Extract joint weak limits of the probabilities and of the
+bounded spin densities. First let $g$ tend to one with derivative
+tending uniformly to zero. For the trace law $\nu$ and the
+signed measure $j$ obtained by inserting $mJ_0$, this gives
+\begin{equation}
+          \int b_0\,d\nu=\int b_0'\,dj,\qquad |j|\le\nu
+                  \quad\text{off zero}.
+\end{equation}
+The mean of $\nu$ is one by Proposition~\ref{prop:ward} and
+exponential integrability. Test by $X$ cut off near zero and
+infinity. The inner transition derivative is bounded on
+$0<|X|<2\epsilon$ and is zero at zero, so an atom there causes
+no error. The outer transition is controlled by the first
+moment. Hence
+\begin{equation}\label{eq:saturated}
+             1=j(\R\setminus0)\le\nu(\R\setminus0)\le1.
+\end{equation}
+There is no atom, $j=\nu$, and the gap of $1-mJ_0$ off its
+kernel gives the spin assertion.
+
+Return to \eqref{eq:current} with $g$ retained. The last term
+now tends to zero after division by $2\zeta$, by the vanishing
+diagonal and spin assertion. The measure tested against $g$
+satisfies $\partial_X\nu_g=-\nu_g$ on each open ray. Finiteness
+excludes the negative ray. Thus every joint limit has the form
+\begin{equation}\label{eq:product}
+              \one_{X>0}e^{-X}\,dX\,d\vartheta(y),
+                   \qquad y=\lim\zeta\rho
+\end{equation}
+where $y$ denotes the second coordinate in the limiting law.
+The exponential bound gives moment convergence. Nothing so
+far excludes a second probability distribution $\vartheta$ of
+macroscopic transverse sizes.
+
+\subsection{A finite change of level}
+
+Use the phase convention of \eqref{eq:parallel} for the
+isometries. For each sufficiently small fixed $s_0$,
+\eqref{eq:product} and the uniform exponential bound imply
+$\langle e^{-s_0 X_\zeta}\rangle\to(1+s_0)^{-1}$.
+Equation \eqref{eq:excess} says that the norm lost in ground
+projection of the tilted state tends to zero. Thus for
+$a_1=1+s_0$ we have $u_{a_1\zeta}=
+\sqrt{a_1}e^{-(a_1-1)X_\zeta/2}u_\zeta+o(1)$ in norm.
+Subdivide any fixed ratio $a_1\ge1$ into a finite product
+of such ratios. On each fixed window the intervening
+multipliers are bounded, so
+\begin{equation}\label{eq:tilt}
+ \|\one_{|X_\zeta|\le M}
+ (u_{a_1\zeta}-\sqrt{a_1}e^{-(a_1-1)X_\zeta/2}u_\zeta)\|
+                  \longrightarrow0 .
+\end{equation}
+Take any subsequence giving \eqref{eq:product}. The law of
+$\zeta\rho$ in the new state still tends to $\vartheta$,
+since $\int_0^\infty a_1e^{-a_1 X}\,dX=1$. Here we first
+pass to the limit on the window and then exhaust it using
+$X_\zeta=X_{a_1\zeta}/a_1$ for the new state. But the laws
+of $a_1\zeta\rho$ there are uniformly tight. Taking $a_1$
+arbitrarily large forces $\vartheta$ to be the mass at zero.
+This proves Proposition~\ref{prop:law}.
+
+\subsection{Survival in the exact ground space}
+
+By Proposition~\ref{prop:law}, both terms in \eqref{eq:delta}
+tend to zero under (B). In this case we can also show
+that the atom in \eqref{eq:detuned} measures the probability of
+remaining in the exact ground space,
+\begin{equation}\label{eq:survive}
+ \lim_{\zeta\downarrow0}
+       \|\one_{\{0\}}(H_{\xi\zeta})u_\zeta\|^2=p_\xi .
+\end{equation}
+For $\xi\le0$ this follows from the closed-set inequality
+for weak convergence. At the wall it holds at each level by
+Proposition~\ref{prop:ward}. For $\xi\ge1$ take the inner
+product in \eqref{eq:tilt} with $u_\zeta$ on the fixed window.
+The discarded overlap is bounded by the norm of the initial
+tail. Passing to the limit and then exhausting the window gives
+\[
+ \lim_{\zeta\downarrow0}|\langle u_\zeta,u_{\xi\zeta}\rangle|
+   =\sqrt\xi\int_0^\infty e^{-(1+\xi)X/2}\,dX
+   =\frac{2\sqrt\xi}{1+\xi}.
+\]
+Exchanging levels treats $0<\xi<1$. The Hamiltonian preserves
+the labels of Theorem~\ref{thm:positive}. Multiplicity one and spatial
+equivariance identify the squared overlap for any fixed unit
+polarization with the full projection probability. In particular
+a sudden reduction of the level by half leaves probability
+$8/9$ in the ground space in the limit.
+
+\subsection{Can a spin measurement detect transverse escape?}
+\label{sec:spincriterion}
+
+Suppose we measure just the sum $p=\langle1-mJ_0\rangle$
+of the two intensities in \eqref{eq:spintest}. This measurement
+has no position resolution. Nevertheless in this theory it
+detects any persistent transverse escape on the scale $R$.
+
+\begin{proposition}\label{prop:spincriterion}
+For either family of Theorem~\ref{thm:positive}, along any sequence $\zeta\downarrow0$,
+$p\to0$ implies $\delta_R\to0$. This implication
+uses estimate (167) for separated scalars in the
+\emph{Analytical Appendix} (S)
+and the exclusion of the neutral sector preceding it. It
+requires neither the boundary equation at a light colour
+nor the propagation estimates.
+\end{proposition}
+
+\begin{proof}
+Repeat the proof of \eqref{eq:scalar} without $\chi$.
+Cut off at full radius $MR$ with transition up to $2MR$.
+The derivative error is bounded by a constant times the tail
+probability. The term with $[Q_l,z]S'_l$ is at most
+$C_\phi M\sqrt p$ by its vanishing diagonal. Let $R$ increase
+before $M$. This proves the exponential law of $X_\zeta$.
+The small finite tilt \eqref{eq:tilt} follows from
+\eqref{eq:excess} using just this marginal.
+
+Write $y=\rho/R$. Among the cluster points of
+$(p,\langle y\rangle)$ as $\zeta\downarrow0$ with first
+coordinate zero, choose one maximizing the second coordinate.
+This set is compact by the moment bounds. Pass to a sequence
+realizing the maximum. Take joint weak limits of all
+scaled coordinates on this sequence and write $X$ for the
+limiting trace variable and $y$ also for the limiting radius.
+The first moments of $y$ and $Xy$ converge by \eqref{eq:exp}
+and the uniform full-radius bound of order strictly between
+one and two in appendix~\ref{app:pair}. In the state at level
+$a\zeta$, for fixed $a>1$ close to one, the radius in its
+own units is $ay$. This new sequence still has $p\to0$.
+Indeed on any fixed trace window the spin projection commutes
+with the bounded tilt and the tails in the new state are
+uniformly small. By maximality the new limiting mean satisfies
+\[
+       a^2\mathbb E\big[y e^{-(a-1)X}\big]\le\mathbb E y .
+\]
+Here $\mathbb E$ is expectation in the extracted law.
+Use the tilt on bounded windows first and uniform
+integrability in the new state to exhaust them. One factor
+of $a$ comes from probability and one from length scale.
+Differentiating on the right at one gives
+\begin{equation}\label{eq:maximum}
+                  \mathbb E[(X-1)y]\ge\mathbb E y .
+\end{equation}
+
+Now test the full Higgs rotation with $y$. Average
+$S_l$ over the handle group first. This replaces
+$\operatorname{Re}Y$ by $Y/4$, since the average of the
+real projection is scalar on the quaternionic two-vector
+and has real trace two. The charge, $y$ and the identity
+are unchanged. The derivative of $y$ paired with
+the central gaugino has zero diagonal on weight $m$. Its
+expectation tends to zero by the spin hypothesis and the
+bounded second trace moment. For the remaining terms
+$\|[Q_l,y]\|\le1/(\sqrt2 R)$, while the averaged $S'_l$
+has pointwise norm $1/\sqrt8$ times the length of
+$(\sigma',B/2,x/2,Y/4)$. Summing over the four labels in
+\eqref{eq:ward} gives
+\[
+  \mathbb E[(X-1)y]\le
+  \lim\left\langle\frac{\sqrt{|\sigma'|^2+
+               (|B|^2+|x|^2)/4+|Y|^2/16}}R\right\rangle
+     \le\mathbb E y .
+\]
+One can smooth $y$ at zero and cut off at full radius $MR$.
+The extra derivative costs at most a constant times the
+first moment of scaled radius on the transition.
+
+Equality leaves only $\sigma'$ as a possible macroscopic
+transverse variable. Here a local result on two coupled
+colours is needed. On every compact patch of nonzero scaled
+scalar separation $\sqrt2|\sigma'|/R$, the limiting probability
+has no mass at zero scaled difference of the diagonal twisted
+rows (S, section 28, through (167)). The estimate permits either
+orientation and a vanishing light scalar. In particular all
+of $Y/R$ cannot vanish there. Exhausting these patches gives
+$\mathbb E y=0$. Maximality gives the result for the
+original sequence.
+\end{proof}
+
+There is a useful one-sided version of the current test.
+On any subsequence giving a limiting trace law $\nu$ and spin
+measure $j$, take smooth compact tests $b$ on the positive
+ray exhausting $X_+=\max(X,0)$, with uniformly bounded
+derivatives converging to $\one_{X>0}$. In \eqref{eq:current}
+take the state limit first, then exhaust the transverse cutoff
+$g$ with $\|g'\|_\infty\to0$, and finally exhaust $b$. The
+iterated limit satisfies
+\[
+ \tfrac12\lim\langle R\mu_e b(X_\zeta)g(y)\rangle
+ =\int X_+\,d\nu-j((0,\infty))\ge 1-j((0,\infty))\ge0 .
+\]
+A nonpositive upper limit suffices for spin saturation and
+hence for concentration by Proposition~\ref{prop:spincriterion}.
+No test on the opposite ray is necessary for this implication.
+
+The local exclusion matters. The probability law $y=cX$ with
+$X$ exponential obeys the tilt rule in the new units and
+saturates \eqref{eq:maximum} for any $c\ge0$. For the actual states, Proposition~\ref{prop:spin} below gives
+the converse implication from transverse concentration to spin.

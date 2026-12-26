@@ -1,0 +1,235 @@
+\subsection{The local estimates in the framed theory}\label{sec:ends}
+
+\begin{theorem}\label{thm:ends}
+For the two triplets of Theorem~\ref{thm:positive},
+the signed moment in \eqref{eq:weakmoment} vanishes in the limit.
+In the same Cartesian theory
+there is an equivariant isometric frame $W$ satisfying
+\eqref{eq:frame}, both frozen transverse tests in (C) and
+the local transport estimates in (D).
+\end{theorem}
+
+We give the argument here, with the local operator calculations
+in the separate \emph{Analytical Appendix} (S) \cite{Suppl}. Its opening
+guide locates the calculations for each part of the theorem.
+The three parts of the proof have different uses. The first
+already settles the energy law and the limiting domain. The
+last two will identify the waves at fixed physical scale.
+
+\subsubsection*{Can one colour take the state away?}
+
+Scale all positions by $1/R$ and take a subsequential
+probability limit. Work on a compact set off zero trace.
+Appendices~\ref{app:est} and~\ref{app:pair} remove ordinary
+separation. The potential in the square forces the twisted
+matrices to commute with the scalar and their moment to
+vanish in the limit. Away from a common null line of the
+twisted matrices the fundamental oscillator has a simple
+orbital Gaussian, invariant under Higgs rotations. Its
+moment vanishes. Here one can replace the state in the
+moment by its Gaussian projection because the scaled
+fourth moment $R^2\langle |x|^4\rangle$ is locally bounded
+(S, section 27).
+
+If both scalar eigenvalues stay away from zero in scaled
+units the same fourth moment bound still holds. It need
+not hold when one becomes light. At a fixed scaled scalar
+gap, write $t_i=s_i/R$ for the ordered scalar eigenvalues
+and $v_i=Y_i/R$ for the diagonal twisted entries. Choose
+first the orientation $t_1>t_2$, $t_1>0$ with the first
+colour heavy. The exact oscillator reduction of S,
+sections 24--29, gives two possible contributions to the
+limiting norm. The first has a density in $t_1,t_2,v_1,v_2$.
+The second is supported on
+\[
+              0<t_2<t_1,\qquad v_2=0 .
+\]
+It has a density in $t_1,t_2,v_1$. This is a physical
+alternative. Two fundamental excitations can occupy the
+second colour while the first twisted row moves.
+
+It is important to test this second wave on \emph{both}
+edges of the wedge. Its interior charge is
+\begin{equation}\label{eq:wedge}
+ \lambda_1(1)p_{t_1}+\lambda_2(1)p_{t_2}
+                 +\lambda_1(I)+\lambda_2(I)+D_E(v_1),
+\end{equation}
+where the subscripts denote the two unit diagonal matrices.
+Here $E_v$ is the orthogonal complement of the quaternionic
+line through $v$ in $\HH^2$, and $D_E$ is the Dirac operator
+with its projected connection. At $t_2=0$ the residual
+one-colour Gauss constraint has a source of one unit.
+Its normalizable positive-level state and rotations supply
+the Higgs doublet as boundary tests (S, sections 1 and 26).
+At $t_1=t_2$ even the choice of doublet for the relative
+scalar is immaterial, provided a whole doublet is available.
+
+How does the second edge arise? The thirteen relative
+variables are one scalar, four ordinary coordinates and
+eight twisted coordinates. The inner equation supplies a
+zero solution with constant limiting longitudinal amplitude
+and a normalized transverse mode (S, sections 9--11).
+Although this solution has infinite norm, one can insert
+it out to a small fraction $\delta$ of the large radius
+with factor $R^{-1/2}$. Its norm there is $O(\sqrt\delta)$.
+The danger is the coupling which transfers an excitation
+between the two rows. An estimate by the total norm loses
+a logarithm. The relative circle weight selects only the
+neutral coefficient in that coupling. On shells of radius
+$T$ on the scalar and ordinary end, its free derivative
+and the four-dimensional Hardy inequality give a bound by
+\[
+           C\big(T^{1/4}/L+T^{-3/4}+T^{-1/2}\big)
+\]
+for the pairing. Summing dyadically from $T_0$ to $2\delta R$
+costs $O(\delta^{1/4}+T_0^{-1/2})$. On the other end,
+one must retain the coupling to the off-diagonal twisted
+variable at width $L$. Call an excitation in the lowest
+Landau space, including a fermionic excitation, a letter.
+The extra coordinate supplies a third quaternion to the
+two-letter equation, which then has no normalizable zero.
+S, sections 30--33, prove these bounds and the weak boundary
+test using the exact inner solution. No trace of the unknown
+limiting wave is assumed.
+
+Reflect the tests across the two edges. For a unit scalar
+normal $n$, the product of the four unit Clifford matrices
+$\sqrt2\lambda_n(l)$, $l\in\cB$, negates the normal matrices
+by conjugation and fixes the others. Choose its sign to
+make the allowed doublet the positive eigenspace. The fourth
+power of the product of the two reflections is one. Indeed
+for each label the normals meet at angle $3\pi/4$, and the
+four fourth powers $-1$ multiply to one. Thus either choice
+at the second edge extends the weak solution to the plane,
+with masses $\sgn(t_i)\lambda_i(I)$. A logarithmic cutoff
+removes the vertex. The scalar part anticommutes with $D_E$.
+The latter has a unique self-adjoint closure and no kernel
+by the angular estimate of S, section 5. The extended
+solution therefore vanishes. Reversing scalar orientation
+and oscillator polarization proves the other case.
+
+For the first wave the connection depends only on
+$v=(v_1-v_2)/\sqrt2$. The eight translations in
+$y=(v_1+v_2)/\sqrt2$ are free. The graded square controls
+$\nabla_y$ locally, including across the removable set
+$v_2=0$. At fixed $t_1,t_2,v$, Hardy's inequality centred
+at $y=v$ gives, for a localized amplitude $F$,
+\[
+ \int_{|v_2|<2\eta}|F|^2\,dy
+ \le \frac{8\eta^2}{9}\int|\nabla_y F|^2\,dy .
+\]
+Thus the remaining light ball has limiting mass $O(\eta^2)$.
+In \eqref{eq:current} this pays for the derivative of the
+cutoff, leaving $O(\eta)$ after $R\to\infty$ at fixed $\eta$.
+Off it, the scalar and
+twisted potentials together bound the fourth moment, and
+the Gaussian calculation applies almost everywhere.
+
+Finally shrink the scaled gap. Near coincidence both scalar
+magnitudes are bounded below in scaled units, so the signed
+limits are absolutely continuous with respect to the limiting
+probability by the fourth moment bound. On coincidence the
+common null line leaves either a single nonzero twisted row
+or the pure trace. In the former case S, section 30, reduces
+the moment to that of the invariant two-letter line. In the
+latter use section~\ref{sec:spinaxis} and \eqref{eq:subtracted}
+on the trace tube. Both moments vanish. This proves (B).
+
+\subsubsection*{What fixes the transverse state?}
+
+There are three different widths in the same wavefunction.
+The framing oscillator has width $|s|^{-1/2}$. The internal
+traceless state has fixed width in probability. The coupling
+of $y$ to the framing oscillator competes with $p_y$ at
+width $|s|^{1/4}$. In the unitary coordinates
+\[
+              \sqrt{|s|}\,\overline{xI},\qquad
+              v=y/(2^{3/4}|s|^{1/4}),\qquad Z
+\]
+the frame is independent of $s$ on each ray. Use the
+conjugate oscillator polarization on the other ray.
+
+Gauss' law allows exactly two letters.
+Their colour triplet coupled to $v$ has a single harmonic
+line per colour component (S, sections 3--4). In the
+traceless problem before imposing the colour constraint,
+one colour triplet occurs with spatial spin one, invariant
+under the other rotations (S, part IV). Here multiplicity
+is a consequence of an index with a confining deformation.
+The two normal contributions at the nonzero orbit have
+stabilizer weights $-2$ and $-4$. The spatial triplet
+accepts just the first. The central rotation signs give a
+common parity on that spatial type after removal of the
+deformation. Contract the two colour triplets by the unit
+invariant tensor. The spatial and central Clifford factors
+are free. This defines $W$ and gives \eqref{eq:frame}
+by the dilation estimates of S, section 36.
+
+For \eqref{eq:local} compress to the lowest Landau space
+on a slightly enlarged ball. At positive scaled traceless
+radius the remaining equations have either a free direction
+or a coupled Dirac equation on a cone. In the second case
+the overlap with a dilation weighted by the fermion and
+boson degrees is constant by the complex charge equation.
+The weighted bounds make this overlap vanish at large
+dilation. In the two-row limit a pair of letters on
+the same row would require a charged normalizable state of
+the relative problem. S, section 39, excludes that state by
+the internal deformation. Thus in that limit the dilation
+estimate only has to treat one letter on each row
+(S, sections 37--38).
+At zero scaled traceless radius the weighted estimate of
+S, part IV, forces the ordinary internal kernel. The
+remaining central equation selects the harmonic line above.
+
+On a shell as in \eqref{eq:shell} the coupling is large.
+Projecting it out at full rank leaves a Dirac equation
+on the bundle of unused fermion directions. An angular
+identity excludes the permitted growth. But one diagonal
+entry can be much smaller than the other. A second selection
+of shells, now in the normal variables and allowing the
+larger row to translate, reduces this loss to an equation
+at a width $U$ between $L$ and $T$. One must again test
+through the relative boundary. S, sections 39--47, give
+the estimates including this second selection. They use
+only local bounds on enlarged annuli. They prove the
+exclusion in \eqref{eq:shell}.
+
+\subsubsection*{Why two corrections suffice}
+
+The remaining problem is to gain a strictly positive power
+over $1/|s|$. In the handle singlet take test vectors odd
+under the centre of $C'$, the twisted action with the central
+gaugino omitted. This restriction matters because the spectator
+gaugino can itself carry odd parity under the full $C$.
+For these vectors of bounded norm with $\|Du\|\le C/S$,
+$S=|s|$, the rotation inequality improves to
+\[
+    \|\one_{\rho<a}u\|^2\le C\frac aS
+                 \left(\frac a{\sqrt S}\right)^\alpha ,
+    \qquad S^{1/4}\le a\le S^{1/2},\quad \alpha>0 .
+\]
+S, sections 34--35, exclude saturation in the pure scalar
+direction on repeated annuli. The gain compensates for
+having only moments of orders strictly below $3/2$ in
+the $L^2$ norm of the internal vector. In S, section 48,
+one first corrects $W$ using a regularized frozen square.
+To differentiate this correction vary the closed graphs of
+the complex charge and its adjoint. This avoids differentiating
+a spectral projection at the bottom of a continuum.
+
+The longitudinal derivative and the central moment now
+supply sources of order $1/S$. Their ground components
+vanish, by the real structure of the harmonic line under dilation
+and by Higgs rotation respectively.
+The weighted inverses in S, sections 49--51, cancel these
+sources and then the coefficient of the derivative of a
+moving envelope. At the second step the traceless inverse
+is regularized as $T^2B_0(1+T^2B_0^2)^{-1}$,
+$T=S^{1/40}$, where $B_0$ is the internal charge.
+Only the two twisted weights $\pm1$ occur in the projected
+source. Their rotation inequality makes the remaining error
+$O(T^{-1/4})$ relative to $1/S$. The odd inverse reverses
+velocity a second time, so $c_*G_{\rm d}=G_{\rm d}c_*$ exactly.
+This gives \eqref{eq:gj}--\eqref{eq:error} and finishes the
+proof of Theorem~\ref{thm:ends}.

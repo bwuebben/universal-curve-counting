@@ -1,0 +1,423 @@
+\section{Introduction}
+
+Can one tell which of two supersymmetric bound states has
+disappeared by observing what comes out? We give an example
+in which the two preparations have exactly the same energy
+distribution after binding is lost. In the threshold limit
+they escape in opposite directions in field space. The sign
+of the trace of one gauge scalar distinguishes them with
+probability tending to one.
+
+In fact the sign is already selected in the bound state.
+Why should the wave stay on that side once the binding is
+removed? The answer will tell us what happens even to a
+wave sent in from infinity in the same channel.
+
+\subsection{The preparation and the measurement}
+
+Consider the massless four-supercharge $\U(2)$ gauge quantum
+mechanics specified below. We vary the Fayet--Iliopoulos
+(FI) parameter $\zeta$ along a fixed axis.
+For every $\zeta>0$ we exhibit two triplets of normalizable
+ground states. Each triplet has spin one under the spatial
+$\SU(2)_x$. The generator of a second rotation, the Higgs
+circle, has eigenvalue $m=+1$ on one triplet and $m=-1$ on
+the other. At $\zeta=0$ the full Higgs rotation group
+$\SU(2)_H$ is restored, and a supersymmetry identity forces
+every normalizable ground state to be a singlet of this
+group. Neither charged triplet survives. We call this value
+of the parameter the wall.
+
+Prepare a unit vector $u$ in either triplet. At time zero
+set $\zeta$ suddenly to zero. The wave function immediately
+after the change is still $u$. It now evolves as
+$e^{-itH_0}u$, where $H_0$ is the Hamiltonian at the wall.
+In this way we can follow a particular state without
+assuming that it can be transported adiabatically to the wall.
+
+On identically prepared copies measure either the energy
+or, at time $t$, the coordinate $s=\Tr\sigma/2$. Here $\sigma$
+is the Hermitian scalar in the $\U(2)$ vector multiplet.
+Its two eigenvalues can move together or separate. Their
+mean $s$ measures the common motion and is gauge invariant.
+We call $s>0$ and $s<0$ the two rays.
+
+The initial extent in $s$ is of order $1/\zeta$. A speed
+of order $\zeta$ takes a time of order $1/\zeta^2$ to cover
+this distance. We therefore measure $s$ at times much longer
+than this and infer a speed from $|s|/t$. In the joint limit
+$\zeta\downarrow0$, $t\zeta^2\to\infty$, we find
+\begin{equation}\label{eq:introflight}
+     \Pr\{\sgn s=-m\}\longrightarrow1,\qquad
+     \frac{|s|}{\zeta t}\ \Longrightarrow\
+                 \frac{4\,dv}{\pi(1+v^2)^2},\qquad v>0 .
+\end{equation}
+Thus the scaled speed $v$ has the same law for the two
+triplets. The sign tells us which one we prepared. The
+probability of the wrong sign tends to zero uniformly in
+time, including $t=0$. The speed law requires long flight.
+
+The mean energy after the switch is exactly $\zeta^2$.
+In fact the entire distribution of $H_0$ agrees for the
+two preparations at every $\zeta>0$. An antiunitary symmetry
+exchanges the two weights and preserves the energy projections
+(section~\ref{sec:anti}). It also reverses time, relating an
+outgoing wave of one preparation to an \emph{incoming} wave
+of the other. Predicting the two outgoing waves requires
+the dynamics.
+
+\subsection{Two preparations with the same position distribution}
+
+There is a way to change the speed distribution without
+changing any initial position probability. The fermionic
+partner of the trace scalar is the central gaugino. Choose
+one of its real components $c$, normalized so that $c^2=1$,
+and repeat the experiment starting with $cu$. This Hermitian
+matrix acts only on the fermions. In particular $cu$ and $u$
+have exactly the same probability distribution of $s$.
+
+Why choose this operation? For a corresponding real supercharge
+$Q$ the entire change in the charge is $\zeta c$. Thus
+\[
+ Q(\zeta)=Q(0)+\zeta c,\qquad Q(\zeta)u=0,\qquad
+                 cu=-\zeta^{-1}Q(0)u .
+\]
+Since $Q(0)^2=H_0$, taking norms proves the assertion about
+the mean energy. Projecting first to an energy interval shows
+that $cu$ weights the original energy distribution by
+$H_0/\zeta^2$. The same preparation therefore tests how an
+exact supersymmetry relation between energies is realized
+in the motion.
+
+The partner emerges on the same ray. Its limiting speed
+density is the one in \eqref{eq:introflight} multiplied
+by $v^2$. A detector need only distinguish speeds below
+and above one in the scaled units. The fractions below one are
+\[
+       \frac12+\frac1\pi\quad\hbox{for }u,\qquad
+       \frac12-\frac1\pi\quad\hbox{for }cu .
+\]
+Theorem~\ref{thm:flight} gives the joint law of direction,
+speed and spin. The relation between the two energy measures
+alone would leave open which channels carry them.
+
+\subsection{What selects reflection at the wall?}
+
+Write $R=1/\zeta$, $\tau=s/R$ and $r=|\tau|$. Once the
+other degrees of freedom have been accounted for, the
+limiting Hamiltonian in units of $\zeta^2$ acts on each
+open ray as $-\partial_r^2/4$. This leaves a physical choice.
+A wave arriving at the origin might pass through to the other
+side or return along the same ray. Even perfect knowledge of
+the differential equation far from the origin would leave
+this question unanswered.
+
+The information comes from the states that disappear.
+In the limit the longitudinal amplitude of either prepared
+state, up to phase, is
+\[
+             2e^{-2r}\quad\hbox{on }m\tau<0,\qquad
+             0\quad\hbox{on }m\tau>0 .
+\]
+Each supplies a nonzero boundary value on one side with
+zero on the other. Convergence in Hilbert norm alone would
+say nothing about the value at an endpoint. The ground-state
+equation gives us a second vector, the image of the first
+under the rescaled wall supercharge. In \eqref{eq:pairs}
+we take the limit of the two vectors together.
+
+The four spin states of the central gaugino form two doublets,
+one under $\SU(2)_H$ and one under the twisted rotation group
+$\SU(2)_C$. Rotate the two preparations and their charge
+equations at the wall. Their boundary values span the entire
+Higgs doublet independently on each ray for each spatial
+polarization. The boundary form of a supercharge pairs this
+doublet with the twisted doublet. The available values are
+therefore already maximal for a self-adjoint charge. Relating
+the two ends by a transmission condition would exclude a
+preparation we can make. Squaring the charge gives Neumann
+conditions on the Higgs doublet and Dirichlet conditions on
+the twisted doublet (Theorem~\ref{thm:domain} and
+\eqref{eq:robin}).
+
+This explains the two speed measurements. Acting by $c$
+takes the same scalar envelope from the first doublet to
+the second. For momentum $k>0$ conjugate to $r$, its
+normalized cosine and sine transforms are respectively
+\[
+ f_N(k)=\frac{4\sqrt{2/\pi}}{4+k^2},\qquad
+ f_D(k)=\frac{k}{2}f_N(k).
+\]
+The speed for the dispersion $k^2/4$ is $v=k/2$. Squaring
+gives just the factor $v^2$ above. The exponential itself
+has neither zero value nor zero derivative at the origin.
+The boundary conditions specify the domains of the two
+Hamiltonians. Their unitary evolutions act on every
+square-integrable profile.
+
+There is a stronger test of reflection. Send in any fixed
+momentum profile on these channels, dilated towards zero
+momentum. The limiting reflection amplitudes are $+1$ and
+$-1$ on the two doublets respectively. Both the error and
+the loss into other channels vanish in mean square
+\eqref{eq:reflection}--\eqref{eq:meansquare}. This leaves open
+pointwise convergence at individual energies.
+
+\subsection{Why this gauge theory?}
+
+A geometric count gives a reason to look for these particular
+states. On the centred Hilbert scheme of two points in $\C^2$
+the square-integrable kernel of a Dirac operator with two
+exterior algebra factors consists of two spatial triplets
+and four spatial singlets \cite[theorem 1.1 and the example
+following it]{W3}. The triplets have opposite circle weights.
+What becomes of such a label when the resolution degenerates?
+Comparing individual wave functions on the changing spaces
+would itself require a prescription.
+
+The gauge theory keeps the Hilbert space fixed. We take the
+massless four-supercharge $\U(2)$ theory with one fundamental
+framing, a traceless ordinary adjoint and two twisted adjoints.
+We impose Gauss' law with zero determinant charge. The geometry
+above occurs in the large positive FI limit. The ordinary
+variables give the centred Hilbert square on taking the
+quotient, and the two twisted copies supply the two extra
+spinor factors of the Dirac problem. Appendix~\ref{app:count}.2
+identifies their exterior degrees and circle weights in the
+gauge theory. Keeping the trace scalar in the full theory
+gives us a coordinate in which to follow the escaping state.
+
+The spatial group mixes the two complex matrices of the
+ordinary adjoint. The Higgs circle rotates the ordinary
+hypermultiplet. We consider states invariant under the
+$\Sp(2)$ mixing the two twisted copies. In this sector
+Theorem~\ref{thm:positive} proves that exactly one spatial
+triplet of each weight $m=\pm1$ occurs at every positive
+level. This statement concerns the gauge theory. Identifying
+a geometric class of a wrapped curve with a particular
+normalizable preparation in a microscopic membrane theory
+remains open.
+
+There are several ways to ask what is lost at a wall.
+Hori, Kim and Yi \cite[section 3]{HKY} study the change of
+a supersymmetric index from motion on the Coulomb branch.
+In four dimensions Pioline \cite{Pioline} shows how a
+continuum spectral asymmetry can compensate a jump of the
+bound-state contribution. The wave functions themselves have
+been studied numerically by Anous \cite{Anous} in a different,
+abelian quiver model. Here we weight the final states by the
+squared overlaps with one specified initial vector. Even on
+a free half-line the signed heat trace can be constant while
+the survival amplitude in imaginary time tends to zero
+(section~\ref{sec:energy}).
+
+\subsection{From a ground state to a scattering wave}
+
+Three steps are needed to justify the picture on the two
+rays. We must construct the two preparations, find where
+their norm goes and follow the resulting waves for
+arbitrarily long times.
+
+\paragraph{Constructing the states.}
+Insert a resolved harmonic spinor in the ground state of the
+oscillators normal to the quotient. Even if the error tends
+to zero, the resulting state might be entirely orthogonal
+to the kernel. The eigenvalues of the ordinary adjoint can
+separate arbitrarily far. The useful estimate concerns the
+states to which a supercharge can take the trial vector.
+The central element of the unbroken $\SU(2)_C$ changes
+the sign of each charge. An even trial vector therefore
+couples only to odd vectors, on which the rotation has no
+zero weight. Its Ward identity bounds the inverse charge at
+the cost of one power of radius, just the power gained on
+differentiating a large cutoff. This gives actual ground
+states. A magnetic field for the spatial rotation bounds
+their multiplicities from above. Section~\ref{sec:charges}
+and appendices~\ref{app:est}--\ref{app:pair} give the argument
+and the transport between positive levels.
+
+Even the exact mean $\zeta^2$ could be accounted for by a
+vanishing fraction of the probability at high energies.
+Theorem~\ref{thm:wall} gives, in the initial state,
+\begin{equation}\label{eq:boundsintro}
+ \Pr\{\epsilon\zeta^2<H_0\le M\zeta^2\}
+                    \ge 1-C\sqrt\epsilon-1/M
+\end{equation}
+for $0<\zeta\le1$ and $0<\epsilon<M$. A low-energy wall
+state of nonzero weight has little probability at short
+distances by a rotation identity. The preparation has
+uniformly bounded moments of the full radius in units of
+$R$ at all orders below two. Comparing the two gives the
+lower edge estimate. It leaves the spectral type open.
+
+\paragraph{Isolating the direction of escape.}
+Following Sethi and Stern \cite{SS}, who studied invariance
+of normalizable ground states in theories with eight
+supercharges, we use a rotation written as a sum of
+supercharge anticommutators. In our theory with four
+supercharges the FI parameter breaks the Higgs rotation.
+The extra term in its identity gives an exact relation
+before the switch,
+\[
+                       4\zeta\langle s\rangle_u=-m .
+\]
+This explains the choice of $s$ as a detector. Its mean
+alone could come from a distribution with support on
+both sides. The stronger result is that $X=-4m\zeta s$
+converges in law to the unit exponential on $X>0$.
+In particular the occupied ray is already selected at
+preparation.
+
+The main obstacle is a competing escape in which the two
+scalar eigenvalues separate. One colour can carry a large
+twisted field while the other remains light. Even a region
+of vanishing probability could then carry a finite contribution
+to the rotation identity. The framing enters through a
+moment $\mu_e$, half the difference of the squared norms
+of its complex column and row. At scaled scalar eigenvalue
+$b>0$ the frozen light oscillator admits states with
+$\langle R\mu_e\rangle=\pm1/(2b)$ (analytical appendix,
+section 27). Probability of order $b$ could suffice. The
+issue is whether the coupled equation allows this contribution.
+
+Theorem~\ref{thm:ends} rules it out. If the twisted fields
+vanish on the second colour, the candidate wave lives on a
+wedge in the scalar eigenvalue plane. A normalizable state of a
+one-colour system supplies tests at one edge. A
+nonnormalizable threshold solution of the relative problem
+supplies them at the other. The difficulty is to keep this
+resonance coupled to the light colour. Bounding the transfer
+term by its norm loses a logarithm. The relative charge of
+the two rows selects the neutral component. Its derivative in four
+ordinary coordinates is controlled, so Hardy's inequality
+makes the sum over length scales converge. The two edge tests
+allow reflection to the whole plane. The Dirac operator in the
+remaining twisted coordinate has no normalizable zero, excluding
+the proposed wave. For the other contribution a region of
+width $\eta$ near the light row has limiting probability
+$O(\eta^2)$, enough to pay for a cutoff derivative of order
+$1/\eta$. Section~\ref{sec:ends} gives the reduction to the
+local estimates proved in the analytical appendix.
+
+Once this signed moment has been removed, the mean of $X$
+forces equality in a spin bound \eqref{eq:saturated}. The
+central gaugino carries the Higgs weight and the trace
+distribution obeys the first-order equation for the exponential.
+Increasing the initial level by a fixed factor leaves the
+limiting transverse distribution unchanged in the old units.
+Tightness in the new units forces it to concentrate at zero.
+
+\paragraph{Following the wave.}
+The trace law leaves the phase and the transverse state at
+each $s$ undetermined. Matching the actual and limiting trace
+probabilities lets us use the preparations themselves as a
+transverse frame. The known charge images supply the
+independent boundary values.
+To test the charge on the other doublet in the interior,
+the rotation identity controls the residual in a dual norm.
+That norm equals the distance of the proposed pair of vectors
+from the graph of the charge. This gives the missing graph
+approximations (section~\ref{sec:intrinsic}). To identify the
+physical wave we then recover the transverse state on its
+narrower scales, including the scale $R^{1/4}$, and fix the
+longitudinal phase up to one constant on each occupied ray
+(section~\ref{sec:boundary}).
+
+A comparison for bounded $t/R^2$ could miss later transmission.
+We take the physical scattering limits \emph{before} dilating
+towards threshold. In section~\ref{sec:waves} we unfold each
+half-line for a first-order charge. Correcting the transverse
+frame and the coefficient of the envelope derivative cancels
+the second derivative in \eqref{eq:cancel}. The time integral
+of the error is bounded independently of packet length.
+As $\zeta\downarrow0$, Theorem~\ref{thm:packet}
+recovers the state and its rescaled charge images in norm
+from the incoming or the outgoing wave separately.
+Section~\ref{sec:alltime} proves the uniform comparison.
+Full asymptotic completeness remains open.
+
+\subsection{Stopping short of the wall or crossing it}
+
+How often does the measured energy fall below its mean?
+For a switch to the wall,
+\begin{equation}\label{eq:prob}
+ \lim_{\zeta\downarrow0}\Pr_u\{H_0<\zeta^2\}
+                   =\frac12+\frac1\pi .
+\end{equation}
+In units of the mean $\zeta^2$ the limiting energy has
+the law of $v^2$ in \eqref{eq:introflight}, with density
+\begin{equation}
+                \frac{2}{\pi\sqrt E(1+E)^2},\qquad E>0 .
+\end{equation}
+Equation~\eqref{eq:density} gives convergence even against
+discontinuous functions of at most linear growth.
+
+Now change the level from $1/R$ to $\xi/R$ with $\xi$ fixed.
+The new energy in the same units has mean $(1-\xi)^2$.
+For $\xi=1$ the state stays at zero energy. Otherwise the
+continuous part of the limiting distribution begins at
+$E=\xi^2$. Halving the level leaves a mass $8/9$ at zero.
+Reversing its sign as well moves all the weight into
+the continuum, with the same threshold $1/4$.
+Theorem~\ref{thm:quench} gives the law for all $\xi$.
+Identifying the atom with the limiting probability of an
+\emph{exact} zero takes the further argument in
+\eqref{eq:survive}. Projecting back onto the initial state
+gives a different measurement. After halving, the late
+return probability is $64/81$. At the wall it falls as
+inverse time and beyond the wall as inverse time cubed
+(figure~\ref{fig:return}). Here the small-level limit
+precedes the large scaled time limit.
+
+One can derive the energy law without constructing the
+scattering waves. At finite level the error in the energy
+resolvent is bounded by two measurements on the initial
+state, the probability of wrong central spin and the truncated
+second moment of the transverse radius in units of $R$.
+Section~\ref{sec:current} applies the new supercharge twice
+to a scalar multiple of the old ground state. On the first
+application the ground-state equation takes care of the
+unknown derivatives. The second produces $R$ times a moment
+map. The rotation identity controls that moment map multiplied
+by the trace. To divide by the trace we choose its coefficient
+to vanish at the origin. This cancellation gives the Robin
+condition for the scalar resolvent. Section~\ref{sec:twostates}
+checks the result using two bound states of the original theory.
+
+\subsection{What can be learned from a single ray?}
+
+Suppose the preparation is an unknown superposition of the
+six states with a common FI axis. Measure the mean of $s$
+before the switch on identically prepared copies. Then
+\[
+                  \tfrac12+2\zeta\langle s\rangle
+\]
+is exactly the population of the $m=-1$ triplet. It predicts
+the probability of finding $s>0$ after the switch up to an
+error tending to zero uniformly in time
+(section~\ref{sec:one-ray}). Only the prediction of the sign
+requires the threshold limit.
+
+There is more information in the spin. Two circular
+polarizations of the central gaugino measure the failure
+of alignment. Vanishing total intensity forces the transverse
+radius to be small compared with $R$ in probability
+(Proposition~\ref{prop:spincriterion}). Conversely, in a thin
+tube about the trace axis an opposite spin would require two
+oscillator excitations in the framing, incompatible with the
+uncertainty principle for a twisted coordinate
+(Proposition~\ref{prop:spin}).
+
+Return to a definite weight $m$ and rotate the FI parameter
+to direction $n$ before switching it off. In each speed
+interval of positive limiting probability on the selected
+ray the central Higgs spin approaches a pure
+spin one-half state with Bloch vector $mn$. The weights of
+a doublet are normalized to $+1$ and $-1$. Compare three
+nearby directions, keeping the projections coherent. The
+phase of the cyclic overlap is $\exp(-im\Omega/2)$, where
+$\Omega$ is the solid angle of the triangle. This phase
+follows from rotation symmetry whenever the projections are
+occupied (section~\ref{sec:phase}). The dynamics tells us
+which ray to observe, how much of the state reaches it and
+which degrees of freedom carry the spin.

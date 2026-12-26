@@ -1,0 +1,87 @@
+\subsection{Using the prepared state as a frame}\label{sec:intrinsic}
+
+We first construct $\mathcal V_R$ using only concentration.
+The point of using the actual vector is that its image under a
+charge is known. The difficulty is that multiplying the vector
+by a Clifford matrix can produce a large error in that image.
+
+For sufficiently large $R$ take on the ray $\varepsilon=-m$
+the part of
+$\Psi_{1/R,m}$ supported on $m s<0$, in the joint singlets
+of \eqref{eq:spinfull} and on the central line $e_m$.
+By Proposition~\ref{prop:spin}, \eqref{eq:scalar} and
+\eqref{eq:spinfull} the omitted norm tends to zero.
+Normalize and write the result as $a_R(s)b\otimes e_m$
+for $b\in\V$. Pointwise in $s$, $a_R(s)^*a_R(s)$ is a
+scalar by spatial equivariance. In the physical variable
+$r=|s|/R$ denote the cumulative probability for a unit
+polarization by $F_R(r)$. This is continuous and converges
+uniformly to $1-e^{-4r}$ by weak convergence to a continuous
+law. Thus $p_R(r)=-\log(1-F_R(r))/4$ carries that probability
+exactly to $4e^{-4r}dr$, with irrelevant values on null sets
+where $F_R=1$.
+
+For $h\in L^2(\R_+,4e^{-4r}dr)$ and $\omega\in\cS$, set
+on this ray
+\begin{equation}\label{eq:intrinsic}
+ \mathcal V_R(2e^{-2r}h(r)b\otimes\omega)
+        =h(p_R(|s|/R))\,a_R(s)b\otimes\omega .
+\end{equation}
+Here and in the channel space we use the ordinary tensor flip
+to display the central factor last, transporting the Clifford
+action from the central-first convention. Use the two rays
+separately and sum. We call this isometric embedding of
+channel vectors into the physical Hilbert space a placement.
+The resulting maps are isometries
+intertwining the central Clifford action and both rotation
+groups. For bounded continuous $h$, the factor on the right
+can be replaced in norm by $h(|s|/R)$ up to $o(1)$, first
+on compact intervals and then by tightness. In particular
+$\|\mathcal V_R I_m-\Psi_{1/R,m}\|\to0$ in operator norm.
+The two phases can be chosen independently. The placement
+follows the measured coordinate on the scale of the experiment,
+without any regularity assertion on the transverse shape.
+
+Here is the graph argument for the other spin states. Write
+$u=\Psi_{1/R,m}b$, $A=RQ_1(0)$ and $r=-ms/R$ for the
+signed coordinate in this calculation. For a smooth $h$ of
+compact support inside the positive ray,
+\begin{align}
+ A(h u)&=(h'/2-h)c_Iu+o(1), \label{eq:hpair}\\
+ A(\chi h c_Iu)&=(h-h'/2)u+o(1)
+                       \quad\text{in the dual graph norm}.
+ \label{eq:cpair}
+\end{align}
+The first follows from $Au=-c_Iu$ and $im c_1u=c_Iu+o(1)$.
+The second is \eqref{eq:secondaction}--\eqref{eq:dual}
+with $\xi=0$, using the same transverse cutoff $\chi$.
+Indeed any such $h$ occurs there by taking
+$g(r)=-2e^{2r}\int_r^\infty e^{-2t}h(t)\,dt$, and the graph
+norm with fixed $q>1$ is equivalent to the ordinary one.
+Both right sides have the signs of $d_1(0)$ on
+$2e^{-2r}h$ in the indicated spin states.
+
+A dual estimate here gives genuine approximating pairs.
+For a self-adjoint $A$ the distance of $(v,w)$ from its
+closed graph in the product Hilbert space is
+\[
+  \sup_{\|Az\|^2+\|z\|^2\le1}
+               |\langle Az,v\rangle-\langle z,w\rangle| .
+\]
+Indeed the perpendicular space consists of $(Az,-z)$.
+Apply this to \eqref{eq:cpair}. We obtain a vector differing
+from $\chi h c_Iu$ by $o(1)$ in norm whose charge image
+differs from $(h-h'/2)u$ by $o(1)$ in norm. No large
+derivative of the spin error has been estimated.
+
+The same calculation works for every unit $l$ by the $C$
+rotation fixing $u$, replacing $c_I$ by $c_{Il}$. Rotate
+the pairs by $H$ at zero level, starting with the inversely
+rotated charge label so the output charge is still the chosen
+one. The central $H$ orbit of $e_m$ spans $\hH$. For a fixed
+output label $l$ the resulting partner inputs span $\hC$,
+since they are proportional to $c_l$ applied to these rotated
+vectors. The intertwining in \eqref{eq:intrinsic} is essential
+here. Thus for every compact interior test $a$ and each fixed
+$l$ there are physical graph pairs approaching
+$(\mathcal V_R a,\mathcal V_R d_l(0)a)$.

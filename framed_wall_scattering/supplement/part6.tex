@@ -1,0 +1,1049 @@
+\parttitle{The transverse frame}
+A limiting profile on bounded sets can have less than unit norm.
+Here the missing norm could be spread so thinly that no single
+dyadic annulus carries a fixed fraction. We first find the local
+profile and then change the normalization in
+\hyperref[calc:profile_shells]{section 40} to test precisely that loss.
+
+\calculation{Freezing the central scalar at inverse-radius accuracy}{trace_split}
+Throughout this calculation use zero FI level, zero mass, two handles and impose $\mathrm U(2)$ Gauss without a source. Put
+\[
+\sigma=s1_2+\sigma',\quad X=(B,x),\quad Y=(Y',y),\qquad
+ r^2=|\sigma'|^2+|X|^2+|Y|^2 .
+\]
+
+In particular $y$ is in \textbf{unit} central coordinates and the full radius squared is $2s^2+r^2$. Let $\lambda_0$ be the central Clifford quaternion, $Jx=xI$, $\mu_0$ the central moment in the unit trace direction and $l$ a unit quaternion. Split the Cartesian supercharges exactly as
+\[
+Q_l=D_l(s)+\lambda_0(l)p_s/\sqrt2-\lambda_0(\mu_0(x)l).
+\]
+
+Thus $D_l$ omits the whole central gaugino and contains the central twisted derivative. It still contains $sJx$ in the fundamental momentum. Work on the usual complex spin space, with the central gaugino as a graded spectator for $D_l$. Write $D=D_1$, $Q=Q_1$. For the frozen problem use the closure of compact smooth tests in the remaining Euclidean variables. Equalities and estimates on a slab allow arbitrary dependence on $s$.
+
+\subsection*{The square and its mixed term}
+
+The four $D_l(s)$ have equal squares and equal graph norms for all unit $l$. Take the partial spin trace over $\lambda_0$ in the full square. Terms with one such matrix have zero trace (also with the grading operator from the other factor). The remaining contribution besides $D_l^2$ is $p_s^2/4+|\mu_0|^2/2$, independent of $l$. Equality on the core extends by the deficiency cutoff argument. The compact actions $H',C'$ of Higgs and twisted rotations with the central $\lambda_0$ omitted rotate $l$ by left and inverse right multiplication respectively. They commute with $D^2$. The gauge and handle projections are unchanged.
+
+\textbf{Slab estimate.} Fix $c,C>0$ and take $cS<|s|<CS$, $r<dS$ for sufficiently small fixed $d$ and $S$ large. Then
+\[
+\|D u\|+\|p_su\|+\||x|^2u\|
+       \le C_1(\|Q u\|+S^{-1}\|u\|).\tag{84}
+\]
+
+In particular the right side is of order $1/S$ after cutting a family with bounded scaled graph norm to this tube.
+
+To prove this, first in the frozen problem
+\[
+S\||x|w\| \le C_2(\|D w\|+\sqrt S\|w\|).
+\]
+
+Indeed take the Cartesian square before slicing. The orbital terms $(K_\sigma X,p_X)+(D_\sigma Y,p_Y)$ are bounded in form by $C_3 S$ by Gauss and the bounded spin generators, since the contraction of the scalar orbital generator with $\sigma$ vanishes. The spin terms cost $C_4 S$ on this support. All remaining scalar potentials are nonnegative. One may use the square at $l=1$ before expanding the square of the combined moment. Removing the central gaugino deletes just the independent central moment square and its linear spin terms. The fundamental covariant square supplies $|(sJ+K_{\sigma'})x|^2/2\ge c_1 S^2|x|^2$. The constants are uniform for $d$ below a fixed small value.
+
+Apply this estimate to $w=|x|\chi(\sqrt S |x|/A)u$ with $\chi$ zero below one and one above two, $A$ a large fixed number. The $\sqrt S$ term absorbs on this support. The differentiated multiplier is bounded, and on the omitted ball $|x|^2\le4A^2/S$. Thus
+\[
+\||x|^2u\|\le C_5 d\|D u\|+C_6 S^{-1}\|u\| .\tag{85}
+\]
+
+This step only needs the bound $|x|\le d S$ on the input.
+
+In $Q^2$ the mixed terms are a fixed linear combination of $i\lambda_0(a)\psi_F(bJx)$ with $a,b$ basis quaternions, by differentiating the fundamental momentum in $s$ and $\mu_0$ in $x$. Estimating these by $C|x|$ would generally lose the desired power. Instead use
+\[
+[D_l,(\mu_0)_j]=\frac{i}{\sqrt2}\psi_F(\bar l I_j Jx),\qquad
+ \{D_l,\lambda_0(a)\}=0 .
+\]
+
+Here $\nabla(\mu_0)_j=-I_j Jx/\sqrt2$. For fixed $j$, the four choices of $l$ span all four required labels. Thus every mixed term has absolute quadratic form bounded by $C_7\|D u\|\||x|^2 u\|$, by integration by parts and equality of the frozen graph norms. Combine (85) with the nonnegative diagonal squares, choose $d$ small and absorb to prove (84). All computations may start with smooth compact tests and pass by graph closure using a slightly enlarged tube. The same argument works on either ray.
+
+\subsection*{Which component is estimated by the twisted rotations?}
+
+Let $T$ denote the product of the centres of $C'$ and the handle group $\mathrm{Sp}(2)$. It fixes every coordinate and negates every Clifford label of $D_l$. Thus $T D_l=-D_l T$. It commutes with the central Clifford action. Work in the handle singlet throughout the rest of this calculation. In particular $T=-1$ means that every $C'$ circle weight is odd. The product of the localized traceless triplet with the central two-letter line has $T=+1$. Both factors are singlets of the connected groups $H',C'$ on their respective spaces. For the line this follows from covariance of the compressed square and uniqueness. Indeed the Landau projection is invariant under the two groups. The compressed four charges are obtained by projecting the central kinetic and Fermi terms, giving the common-square Koszul system of \hyperref[calc:threshold]{the transverse calculation} (or use the equivariant compression below). A direct symmetry check is given in \hyperref[calc:trace_placement]{the placement proof}.
+
+The following bound is for a different parity from the candidate. For $u$ in $T=-1$ set $E=\|D u\|$, $M=\|u\|$, and
+\[
+\delta^2=\frac{|X|^2+|Y|^2}{r^2}.
+\]
+
+For each positive decreasing scalar radial weight $w$ used below, with $w$ bounded at zero and $rw$ bounded, one has
+\[
+\int \left(w- |rw'|\sqrt{1-3\delta^2/4}\right)|u|^2
+                \le C_8 E\|rw u\|.\tag{86}
+\]
+
+Use the twisted rotation identity
+\[
+\sum_{l=1,I,J,K}\{D_l,T_l\}=J^{C'}_I,\qquad
+ T_l=-\tfrac12\sigma'\cdot\lambda'(l I)
+            +\tfrac18\psi(I\bar l X)+\tfrac14\gamma(l I Y).
+\]
+
+Indeed averaging in the $\psi$ multiplier leaves just its spin, including on the fundamental. The covariant momentum addition with $sJx$ vanishes by the same average. The scalar contraction cancels the twisted moment, whose central component is zero, as in \hyperref[calc:corner]{the inner calculation}. All four $T_l$ have norm $\sqrt{|\sigma'|^2+|X|^2/16+|Y|^2/4}/\sqrt8$. Each radial symbol has norm $1/\sqrt2$. Commuting $w$ through the identity on a single weight and taking absolute values gives (86) there, since the weight has modulus at least one. Sum by Cauchy–Schwarz, using that $D^2$ commutes with the circle. The estimates extend by smooth approximation and outer cutoff. One may integrate in $s$ throughout.
+
+In particular $w=1/\max(r,a)$ gives
+\[
+\frac1a\int_{r<a}|u|^2+\frac38\int_{r>a}\delta^2 |u|^2/r
+                    \le C_8 E M.\tag{87}
+\]
+
+The first term alone gives an amplitude suppression of order $(a/S)^{1/2}$ at energy $O(1/S)$. At $a=S^{1/4}$ it is just insufficient if only moments strictly below $3/2$ are available in \hyperref[calc:trace_moment]{(82)}. The next step is to rule out concentration on the pure traceless scalar axis on many intervening shells. This gives a strict power gain in (87).
+
+\calculation{Two different sizes of scalar and the overlap of the letter complexes}{trace_axis}
+Put $L=S^{1/4}$, $U=S^{1/2}$, and fix $L\le R\le U$ with $cS\le |s|\le CS$. All statements below also work on fixed constant multiples of this range. The claim is \textbf{uniform in $R$}. Write $A_R=\{R<r<2R\}$, $A_R^+=\{R/2<r<4R\}$. Given any $\epsilon>0$, for some $C_\epsilon$ and $S$ large,
+\[
+\|u\|_{A_R}^2\le \epsilon\|u\|_{A_R^+}^2
+     +C_\epsilon\left(\|\delta u\|_{A_R^+}^2+
+                             R^2\|D u\|_{A_R^+}^2\right).\tag{88}
+\]
+
+Here $\delta^2=(|X|^2+|Y|^2)/r^2$. The bound holds for the frozen problem with no rotation restriction. It can be integrated in $s$. In particular it applies to $T=-1$ in (86).
+
+The point of (88) is the impossibility of saturation of the pure scalar direction on repeated shells. The actual low equation involves a charged root, two fundamental letters and a \textbf{shared} twisted coordinate. Replacing the two fundamental letters by independent particles in the charged sector would give the wrong transverse complex.
+
+\subsection*{Preparing a concentrating sequence}
+
+Failure gives a sequence of tests with unit norm on the enlarged annulus, positive lower mass on $A_R$, and with $\|\delta u\|+R\|D u\|\to0$ on the larger one. Localize radially, keeping the smaller annulus and a margin, with derivative bounded by $C/R$. On this support concentrate further to
+\[
+aR< t=|\sigma'|<b_0 R,\qquad
+            |X|+|Y|<d R
+\]
+for fixed $a,b_0>0$ and any sufficiently small fixed $d$. The extra differentiated cutoff costs $o_d(1/R)$ since the transition has vanishing mass. The resulting vector still has a positive lower norm, $\|D u\|=O(1/R)$, and all ratios of matter coordinates to $R$ tend to zero in probability. In this proof constants can depend on the fixed cutoff. Smooth compact approximation is valid for the local first-order equations. It suffices to consider single $s$ fibres.
+
+\subsection*{First reduction, at the larger scalar}
+
+Let $P=P(s)$ be the fundamental Landau projection with the central constraint as in \hyperref[calc:threshold]{the transverse calculation}. In the exact splitting of $D$ keep $B_0$, $\gamma_0(p_y)$ and $A_0(s)$ and move the rest to the other side. The three retained squares add. By (85) and the preceding oscillator estimate,
+\[
+\|B_0 u\|+\|p_y u\|+\|A_0u\|\le C(R^{-1}+R/\sqrt S),\qquad
+ \|(1-P)u\|\le C\left(\frac1{R\sqrt S}+\frac R S\right).
+\]
+
+Indeed the linear couplings are bounded by $C R |x|$ and the remaining multiplier by $C|x|^2$. The gap of $A_0$ is of order $\sqrt S$. Identifying the Landau frame, $v=P u$ satisfies
+\[
+\|(B_0+\gamma_0(p_y)+M_F(y,Y'))v\|\le C/R .\tag{89}
+\]
+
+Here $M_F$ is the projected fundamental Fermi term, linear in $(y,Y')$ with coefficients of norm $O(S^{-1/2})$. The $\sigma'$ term has zero compression because it flips the $\psi_F$ spin. In either linear term the discarded input costs at most $C R S^{-1/2}\|(1-P)u\|$ by the adjoint bound on $xP$. This is $O(1/R)$ precisely because $R^3\le S^{3/2}$. The moment term costs $O(1/S)$ after projection. The new support condition concerns the remaining coordinates only. The norm still has a positive lower limit.
+
+\subsection*{Second reduction, at the smaller scalar}
+
+Use the traceless colour slice along $\sigma'$, with Cartan ordinary quaternion $b$, Cartan twisted $V\in\mathbb H^2$ and root coordinates $f$. Absorb the density into $dt$ as in \hyperref[calc:axis]{(3)}. Fixed constants from the root length can be retained by the constant dilation to bracket one in that calculation. Below $V$ denotes the \textbf{physical} unit Cartan coordinate so the diagonal twisted entries are $(y\pm V)/\sqrt2$. All root length constants in inequalities are harmless. Denote the auxiliary Cartan weights in units of the root by $-1,0,1$.
+
+By (89), $\|B_0 v\|\le C(R^{-1}+R/\sqrt S)\le C$. The same estimates (7)–(8) apply with the larger central variables as spectators. In particular $\|fv\|\le C/\sqrt R$, so the \textbf{off-diagonal} part of $M_F$ costs $C/\sqrt{RS}\le C/R$. The diagonal part preserves both colour occupations of the two fundamental letters. It commutes with the root low projection, including the auxiliary weight selection, and acts by the graded convention in the moving frame. The frame uses even rotations of the root Clifford matrices. It is independent of $y$. Applying (6)–(9) to $B_0$ (with its error estimate (8) before estimating the principal term) gives a discarded norm $O(R^{-1/2})$ and the following equation on the remaining amplitude $a$,
+\[
+\|\widetilde D a\|\le C/R,\quad
+ \widetilde D=c_t p_t+c_b(p_b)+c_V(p_V)+c_y(p_y)+
+                 \mathcal M_t(b,V)+M_F^{\rm diag}(y,V).\tag{90}
+\]
+
+The norm squared splits into two sectors. The vacuum has $\mathcal M_t=0$. The other sector has one root excitation and the exact matrix (5) up to the constant change of units. The estimates apply also to the auxiliary singlet, for which only the vacuum occurs, since the charge constraint is the same with auxiliary weight zero. There is no derivative of the colour orientation left out of (90). Its spin and auxiliary terms are included in the error (8). The amplitude is still concentrated at $|b|+|V|+|y|=o(R)$.
+
+To specify $M_F^{\rm diag}$, diagonalize the colour action on the two fundamental components in the slice. Their covariant actions are right multiplication by $I$ with the respective diagonal entries, so the Fermi coupling is the sum of the two central couplings with $y$ replaced by $y+V,y-V$. In the polarized Landau space let $n_+,n_-$ count all bosonic letters and Fermi flips in the respective components. By the central constraint $n_++n_-=2$ and the modulus of the auxiliary weight is $|n_+-n_-|/2$. The extreme spin vacua have zero traceless weight. Each term in the compressed Fermi operator trades one boson and one flip within a colour. Consequently
+
+\textbullet\ the vacuum has one fundamental letter in each colour, with coefficient spaces the graded tensor product of the two one-letter spaces,
+
+\textbullet\ the charged sector has two in one colour, in its graded symmetric square, and none in the other.
+
+These are orthogonal subspaces. There is no restriction to a symmetric or antisymmetric combination of the two occupied colours on the vacuum. Such a restriction would lose part of the neutral sector. Conjugating the polarization changes the sign assignment, with the same two complexes.
+
+\subsection*{Separating kinetic energy in the charged problem}
+
+We give details for the nontrivial sector. Write $W=y\pm V$ for its occupied coordinate. In the matrix coordinates (10) use the linear approximation $k(t)(\mathcal M_b+\mathcal M_V)$ with $k(t)=c_0 t^{-1/2}$, $c_0>0$ fixed. Write $D^0$ for (90) with this replacement. In these coordinates it is
+\[
+D^0=c_t p_t +D_b + D_{V,y},
+ \quad D_{V,y}=c_V(p_V)+c_y(p_y)+k(t)\mathcal M_V+M_F(W).
+\]
+
+The two transverse summands anticommute at fixed $t$. The $b$ summand is the Bott oscillator of (11). The other summand at fixed $t$ is, up to common constants, $q+q^*$ on flat forms in $V,y$, with
+\[
+q=\bar\partial_{V,y}+k_1(t)\mathcal N(V)+k_2(s)\mathcal N^{(2)}(W).\tag{91}
+\]
+
+Here $\mathcal N$ is the linear one-letter differential of \hyperref[calc:axis_transverse]{the two-handle calculation}, $\mathcal N^{(2)}$ its action by derivations on the graded symmetric square. The nonzero coefficients are fixed multiples of $t^{-1/2}, |s|^{-1/2}$. Use the same complex structure on the two copies. In fact in quaternion coordinates $z$ the one-letter Hermitian map from two outside bosons to the middle column has columns $z,\mathbb J\bar z$ up to phases. Replacing $z$ by $\bar z$ is achieved by a constant unitary on the column and interchanging the two outside lines with one sign. This also works in the graded square. The kinetic Clifford representation can then be chosen in the common complex coordinates. The real linear combinations $y\pm V$ are holomorphic in this convention. The external grading signs in (10) are accounted for by graded interchange of factors. The mixed anticommutators of the two letter differentials vanish, each squares to zero, and their coefficients are holomorphic. This proves (91) including nilpotence. No holomorphic structure for the original interacting Cartesian charge was required.
+
+One has on the stated support
+\[
+\|D_b a\|+\|D_{V,y}a\|+\|p_t a\|
+                   \le C(\|D^0a\|+R^{-1}\|a\|).\tag{92}
+\]
+
+The derivative of $k$ in the square is the only cross term. For $b$ use the Bott ground and complement estimate (11). For $V$ use the bounded grading $N$ of the \textbf{one} root column complex with eigenvalues $-1,0,1$. It commutes with the fundamental term and satisfies $[N,q]=k_1\mathcal N(V)$, $[N,q^*]=-k_1\mathcal N(V)^*$ with real coefficients after phases. Thus $i c_t k\mathcal M_V$ is, up to fixed normalization, the anticommutator of $c_t N$ with $i(q-q^*)$. Here $c_t$ anticommutes with each differential. The latter real charge has the same squared norm as $q+q^*$, so the mixed form costs $C R^{-1}\|a\|\|D_{V,y}a\|$. This avoids bounding the column potential by the energy of an uncoupled letter.
+
+\subsection*{Accuracy of linearization}
+
+In the root sector the exact matrix is the linear one multiplied by $F(c_1\mathcal M^2/t^2)$ with $F(v)=(2/(1+\sqrt{1+v}))^{1/2}$, $c_1>0$ a constant, and $\mathcal M^2=|b|^2+\mathcal M_V^2$ with $\mathcal M_V^2=|V|^2 Q_V$. Here $Q_V$ projects off the complementary column of (1) and includes both outside bosons. The norm of the error on $a$ is bounded by a constant times
+\[
+\|k|b|^3a/R^2\|+\|k|V|^3 Q_Va/R^2\|.
+\]
+
+This follows by splitting by $Q_V$ and using the sum of cubes bound on the active part. The first term costs $C d^2\|D_b a\|+C R^{-7/4}\|a\|$, by the Bott estimate with the Gaussian third moment as after (11). For the second put $w=|V|^2 Q_V/R^2$. This smooth matrix commutes with the two potentials and the kinetic Clifford matrices. It has norm $O(d^2)$ and derivative $O(d/R)$ on the support. In the square, the multipliers anticommute with each other, and the differentiated terms have norm $O(k+|s|^{-1/2})=O(k)$. Thus
+\[
+\|k|V| w a\|^2 \le C\|D_{V,y} w a\|^2+C k\|w a\|^2
+\]
+on each fibre (with $k$ inside the appropriate integral when varying $t$). Above $|V|=A R^{1/4}$ absorb the last integrand for large $A$. Below it, $\sqrt k\,|w|\le C_A R^{-7/4}$. Commuting $w$ to the left now bounds the second term by $C d^2\|D_{V,y}a\|+C R^{-1}\|a\|$. Using (92), absorb at small fixed $d$ to obtain
+\[
+\|D_{V,y}a\|\le C/R .\tag{93}
+\]
+
+In the vacuum (90) already has only the fundamental potentials. The free $t,b$ squares split exactly and the orthogonal coordinates $(y+V)/\sqrt2,(y-V)/\sqrt2$ give independent one-letter operators, so (93) holds there also.
+
+\subsection*{A concentration test invariant under a bounded change of complex metric}
+
+The following elementary observation is useful beyond this example. Let $q$ be a closed Hilbert differential with $q^2=0$, with its reference and new Hilbert products related by $\langle a,G b\rangle$, where $G$ is uniformly positive and bounded, as is its inverse. Set $A=q+q^*$ in the reference product. Suppose $a$ is bounded and
+\[
+\|qa\|+\|q^*G a\|\le C/R.
+\]
+
+If the spectral projection $P_K={\bf1}_{|A|\le K/R}$ has $\|P_K G a\|\to0$ for each fixed $K>0$, then $\|a\|\to0$. Indeed the complementary projector splits as $q^*q A^{-2}+q q^* A^{-2}$ there. Pairing $a$ with $G a$, one part costs $(R/K)\|qa\|\|G a\|$ and the other $(R/K)\|a\|\|q^*G a\|$. The low part tends to zero, and $K$ is arbitrary. This argument follows also by the polar decomposition on the exact and coexact summands. It does \textbf{not} compare the two Dirac energies on the same vector.
+
+Apply the observation after the linear shear from $(V,y)$ to $(V,W)$ in (91), transforming forms by pullback. Take product Euclidean metrics on the new base and forms as reference and the actual transported metric as the new product. The metric ratio is a constant positive matrix on forms with uniformly bounded inverse. It does not move support. The closed differential is the same in both norms. To see the domain statement, on the full space the weak domains of $q$ equal the compact graph closures by radial cutoff followed by smoothing on compacts, and similarly for the adjoints. Nilpotence persists distributionally. The real Dirac graph norm squared on the core contains the sum of the squared norms of $q,q^*$ by nilpotence, and the real operator is essentially self-adjoint by bounded speed. The same observations apply to the metric adjoint. These facts justify the hypotheses of the observation from (93). The variable $t$ and the other omitted variables are spectators here.
+
+With the reference product the square is the sum of the independent one-letter square on $V$ and two-letter square on $W$. On the entire low spectral subspace the gradient in $V$ is bounded by $C K/R$ times the norm, by \hyperref[calc:axis_transverse]{(1)} after dilation. Euclidean Hardy in eight dimensions therefore gives
+\[
+\|{\bf1}_{|V|<\eta R}P_K\|\le C\eta K .
+\]
+
+This implies $\|P_K G a\|\to0$ by adjunction and the assumed concentration, sending $\eta$ to zero after the sequence limit. In the vacuum use the same gradient argument in either orthogonal coordinate, with the identity metric. It remains valid even when $R$ is comparable to $L$. Thus the amplitudes of both sectors tend to zero, contradicting their positive lower norm. This proves (88).
+
+The shear with its reference product is only a tool on the differential. Transporting a Gaussian representative through this shear without accounting for the adjoint would be invalid. Also the argument would fail for a root letter with a normalizable zero, as occurs for one handle.
+
+\subsection*{The gain on the nested balls}
+
+Suppose now $T=-1$ in the handle singlet, $\|u\|\le C$, $\|D u\|\le C/S$, with the same slab in $s$. There is a constant $\alpha>0$ independent of $S$ such that
+\[
+\|u\|_{r<a}^2\le C'\frac a S
+                           \left(\frac a U\right)^\alpha
+             \qquad(L\le a\le U).\tag{94}
+\]
+
+We may decrease $\alpha$ and assume $0<\alpha<1/2$. Choose the positive weight in (86)
+\[
+w(r)=
+ \begin{cases}
+ L^{-1-\alpha}&r<L,\\
+ r^{-1-\alpha}&L<r<U,\\
+ U^{-\alpha}r^{-1}&r>U .
+ \end{cases}
+\]
+
+Equation (87) gives $\|rw u\|\le C U^{-\alpha}$ by summing dyadically below $U$ (the sum has ratio $2^{-(1-2\alpha)}$). Put $B=\int_{r<L} w|u|^2$, $N=\int_{L<r<U}w |u|^2$, $J_0=\int_{r>L}w\delta^2 |u|^2$. Then
+\[
+B+\tfrac38 J_0\le \alpha N+C S^{-1}U^{-\alpha}.
+\]
+
+Sum (88) with weights $R^{-1-\alpha}$ on dyadic shells from $L$ to $U$, allowing a last overlap. The last two shells cost $O(S^{-1}U^{-\alpha})$ by (87). The \textbf{first must be included}. Use shells starting at $L$ with $4R\le U$. Their enlarged annuli below $L$ cost $B$ both in the norm term and the angular term. This gives
+\[
+N\le C_\epsilon'(B+J_0)+C\epsilon N+
+                          C_\epsilon' S^{-1}U^{-\alpha}.
+\]
+
+The derivative cost in (88) is at most $C U^{1-\alpha}/S^2$ by bounded overlap and monotonicity. The constants in these estimates can be taken uniform for $\alpha\le1/4$. Choose $\epsilon$ first and then $\alpha>0$ sufficiently small. Absorption bounds $B+N$ by $C S^{-1}U^{-\alpha}$, proving (94). No quantitative rate of compactness on a single shell was used.
+
+Finally for an arbitrary handle-singlet dual test of norm at most one and $\|Q u\|\le 1/S$, insert a smooth cutoff in the slab and the tube $r<d S$ equal to one on a slightly smaller one. Apply \hyperref[calc:trace_split]{(84)} and then project to $T=-1$, using that $D$ reverses $T$. This proves (94) for that component in the interior. Smooth $s$ cutoffs are in $s/S$. The statement applies at the graph level and to both signs of $s$.
+
+\calculation{The leading isometry and the dual estimate}{trace_placement}
+Use the \hyperref[calc:trace_split]{singly framed Cartesian problem} at zero level, imposing gauge invariance. Write $\tau=s/S$, $h=S^{-1/4}$, $L=1/h$ and use the trace Clifford module $\mathcal S_0=\mathbf2_H\oplus\mathbf2_C$ first in the graded tensor convention. Define the space on the \textbf{open} rays and its four differential expressions by
+\[
+\mathcal A=L^2(\mathbb R\setminus\{0\},d\tau;\mathbf3_x\otimes\mathcal S_0),
+ \qquad d_l=\lambda_0(l)p_\tau/\sqrt2 .
+\]
+
+We use the isometric placement
+\[
+            (W_S f)(s)=S^{-1/2}W(s)f(s/S).\tag{95}
+\]
+Here $W(s)$ is the uncut frame below. Its derivative enters the propagation calculation in part VII.
+
+\subsection*{Leading frame and normalization}
+
+In (76) take the colour triplet $\phi$ of unit internal vectors with spatial multiplicity $\mathbf3_x$. The finite constrained Landau frame from \hyperref[calc:threshold]{the transverse problem} in the fundamental variables carries a second colour triplet in its two-letter sector. On the latter take the actual unit harmonic line $\kappa$ of $D_*$ in scaled twisted coordinates $v=y/(2^{3/4}|s|^{1/4})$, with the physical letter norm. Contract the two colour indices by the unit invariant tensor, and include the central gaugino and the amplitude $S^{-1/2} f(s/S)$ in the $ds$ identification. The Cartesian trace metric has unit coordinate $\sqrt2 s$ and volume $\sqrt2\,ds$. Multiply the raw spinor by $2^{1/4}$ when passing to $ds$, or use the raw factor $2^{-1/4}S^{-1/2}$. Use the conjugate polarization on the other ray. All fibre dilations are unitary, so this defines $W_S$ with $W_S^*W_S=1$. In the estimates use $W_S^c=\zeta(Z/L)W_S$ for an invariant radial cutoff equal to one up to radius one and zero past two in its argument. It differs by $o(1)$ in norm on bounded inputs. No differentiated error from this cutoff is discarded.
+
+Both internal factors are invariant for the separate $H',C'$ in (86) and for the handle group. For the transverse factor the rotated compressed real operators are the sum of $\gamma_0(l p_y)$ and the letter multiplier at $l y$. Each one-letter Hermitian square counts the active letters times the squared length, with active space the quaternionic span of the coordinate. It is unchanged by left multiplication on that coordinate, as is the corresponding two-letter square. The mixed spin term contracts the same orthonormal basis $l e_j$ in both slots. The four squares therefore agree. The projection onto the pure Landau kernel is invariant for the rotations: its square depends only on the fundamental right action. Thus the rotated projected family is covariant, with a common invariant kernel. Its colour multiplicity is a single line, trivial for the three connected semisimple groups. The same holds on the conjugate ray. In particular the frame is in $T=+1$ for the involution of (86). The central Clifford again carries the actual two doublets.
+
+Here are two regularity facts about the frame. From (T), using the extension to slopes below four proved just after (97) and a fixed interior cutoff, one gets
+\[
+\|(1+|v|)^p\kappa\|<\infty\quad(p<3),\qquad
+                   \||v|\nabla_v \kappa\|<\infty.\tag{97}
+\]
+
+For the first assertion one needs slopes $1+p$ when $p>0$. More explicitly the flat weighted derivative on the moving line in real dimension eight has angular gap $7/2$ in absorbed measure, so the range of slopes $j$ containing zero with $|j-1/2|<7/2$ includes every $0\le j<4$. Indeed the radial derivative in logarithmic radius after taking out the norm of $\rho^{j-1}f$ is $\partial_{\log\rho}+\beta+1/2-j$ with $|\beta|\ge7/2$. This extends the interval $[0,3]$ quoted for (T). The complement argument there only uses a bounded slope and the same absorption by $\rho^{-2}$. Use $j=1+p$ and a clipped power with slope zero outside a larger ball, so its norms initially make sense; for a variable slope in $[0,j]$ integrate the real part of the derivative against each angular coefficient with the sign of its zeroth-order term. An outer radius cutoff can then be removed at fixed clipping height. The flat gradient of the coefficient follows by applying the ordinary flat square to the weighted field on the punctured end, bounding the derivative of the weight by the first estimate. The derivative of the moving line costs $O(1/|v|)$. This gives (97), and in particular puts the frame in the domain of its dilation generator.
+
+The derivative of the normalized frame in $s$ has zero ground component. In fixed scaled variables the two extra derivatives in $\partial_s$ are
+\[
+(u\cdot\partial_u+4)/(2s)-(v\cdot\partial_v+4)/(4s),
+              \qquad u=\sqrt{|s|}\,\overline{xI}.
+\]
+
+Here $u$ in this formula is the dilated fundamental coordinate. In the Gaussian Landau basis the first generator has zero compression: it preserves the angular degrees and acts by the real normalized radial derivative on each homogeneous polynomial times the Gaussian. For the second, after the constant phases of the letter calculation, complex conjugation of the coefficients together with conjugation of the arguments in the complex coordinates commutes with the Dolbeault Koszul expression. The exterior matrices and symplectic matrix are real in this basis. This antiunitary preserves the harmonic line and commutes with real dilation. The dilation expectation is real by that symmetry and purely imaginary by skew-adjointness, hence zero. Finally $\mu_0$ is a Higgs vector, so its three matrix elements on the transverse singlet vanish. These are direct compressions only.
+
+\subsection*{Estimates against a dual test}
+
+Fix $S=|s|$ and $h=S^{-1/4}$, $L=h^{-1}$. On the frozen fibre consider a spatial triplet, handle singlet test of bounded norm with $\|Du\|\le C/S$, localized to $r<d S$ as in (84). We pair $D$ applied to the cut frame with this input in section 48. Since the cutoffs are invariant, only the $T=-1$ component $u_-$ contributes by (86). Then
+
+\[
+\|D u_-\|\le C h^4,\qquad
+   \|u_-\|_{r<c_0 A L}\le C M_A,\qquad
+   M_A=\min\{1,h^{(3+\alpha)/2} A^{(1+\alpha)/2}\},\quad A\ge1.\tag{98}
+\]
+
+This is (94) to $A L\asymp\sqrt S$, and (87) above that scale. Indeed for $A\ge h^{-1}$, $(A h^3)^{1/2}\le h^{(3+\alpha)/2} A^{(1+\alpha)/2}$. Any fixed $c_0$ is allowed. In (98) and what follows constants are uniform on the fixed trace intervals.
+
+Use a smooth dyadic partition in $|y|/L$ with first ball $A=1$ and the other pieces $|y|\asymp A L$. On each such piece further cut $u_-$ off to $|Z|\le 4L$ and $|x|\le 2L$, retaining the supports of $W_S^c$ in $Z$ and the ball $|x|<L$. Use slightly enlarged cutoffs equal to one on the tested piece. Write $a$ for this local dual input. Then
+\[
+\begin{gathered}
+ \|a\|\le C M_A,\qquad \|Da\|\le C h M_A,\\
+ \|B_0a\|+\|\gamma_0(p_y)a\|+\|A(s,y)a\|\le C h M_A,\\
+ \|(1-P)a\|\le C h^3(1+A) M_A.
+\end{gathered}\tag{99}
+\]
+
+Use $1\le A\le h^{-2}$. The first-order cutoff costs $O(h)$, and $h^4\le h M_A$. The \hyperref[calc:channels]{square estimate in Lemma 2.2 of section 2} applies to $D$ on $|Z|\le 4L$. In detail, keep $A(s,y)$ with its central Fermi term, so its bound for $|x|$ uses $|s|\asymp S$ and $|y|=O(h^{-3})=o(S)$. The omitted linear terms cost $C L|x|$ and the remaining moment cross terms cost $C L^2 |x|^2$ and $C|x|$ in the square. There is no $p_s$ term in this calculation. Absorbing as in that estimate gives the third bound and $\||x|a\|\le C h^2 M_A$. Finally remove the central Fermi term at cost $C h A M_A$ to use the $A_0$ gap. All $x$ tails of the \textbf{tested} frame beyond $L$ are exponentially small even after polynomial multiplications on this support.
+
+For the application of (99) we need only weights $1,-1$ of the internal twisted rotation in the term with one traceless twisted field. The estimate on these weights is proved in section 51.
+
+\calculation{Dilation of the two-letter differential}{profile_dilation}
+This is the test at the scale $L=R^{1/4}$ when the traceless twisted fields have become large as well. The term linear in the twisted variables is of the \textbf{same} order as the tangential Dirac operator. In contrast to (171) the kinetic operator now has a nonconstant connection. There is a short alternative to constructing five primitives. Dilation preserves a cohomology pairing. In the absence of a locus of sufficiently small codimension supporting both bosonic letters, the pairing decays to zero.
+
+\subsection*{The two systems}
+
+Use the regular twisted quotient $N$ of \hyperref[calc:corner_cone]{(39)} completed in its local orbifold charts away from its vertex. Write $Y'$ for its traceless row data, $r=|Y'|$. Adjoin a unit central $y\in\mathbb H^2$. Denote the resulting full twisted tuple by $Y$. We use the radial-parallel spin identification. Consider the following two spaces.
+
+\textbullet\ On $N\times\mathbb H^2_y$, keep the spin and the extra $\eta$ module of (39). Replace the auxiliary colour there by the finite Landau module of two letters from \hyperref[calc:microscopic]{the fundamental complex of section 3}, with the horizontal colour connection. It descends since the central constraint makes the full module trivial on the order-two centre. Keep the central $\gamma$ as the spin of the last factor.
+
+\textbullet\ On $(\mathbb H^2_V\setminus0)\times\mathbb H^2_y$, use \hyperref[calc:rank_annuli]{(56)} with $K_q$ and the indicated spectators for the appropriate circle weight. Adjoin the same central $\gamma$. Work on the oriented cover, with $r=|V|$ and two diagonal rows $Y_{1,2}=(y\pm V)/\sqrt2$. There are $n$ letters in the first row and $2-n$ in the second, $0\le n\le2$. The two letters together cancel the dynamical circle charge. The residual charge is $n-1$ up to orientation. By (203) in section 39 only $n=1$ contributes. The proof of (203) uses the internal deformation in part IV independently of this section.
+
+The kinetic term $D_0$ on either product is the twisted Dirac operator of its first factor plus the flat central operator with the graded convention. The Hermitian multiplier $M$ is the compression of the fundamental Fermi term to the two-letter module, evaluated at $Y$, times any fixed positive constant. The constant includes the common choice of units. In the second case it is the sum of two row multipliers. The claim for both systems is
+\[
+(D_0+M)u=0,\quad u\in L^2,\quad H'u=C'u=0
+                         \quad\Longrightarrow\quad u=0.\tag{192}
+\]
+
+Here the two rotation conditions mean invariance. Use the distributional equation off the vertex of the first factor. It suffices on the regular part of $N$ since the deleted rank-one set there has real codimension four in a smooth chart. A derivative cutoff costs $O(\epsilon)$ in test norm across that set. In particular no choice of boundary data there enters (192).
+
+\subsection*{The grading and the connection}
+
+Put $4m=\dim_\mathbb R$ of the product. Choose the parallel complex structure for which the complex pairs conjugate to those of the microscopic calculation are holomorphic. Unit exterior creators represent the free kinetic combination $Q_1+iQ_I$ after scaling, and a fixed phase changes its coefficient to one. In local spin notation the differential and the corresponding real operator, up to common normalizations, are
+\[
+q=\bar\partial_\nabla+\mathcal M,\qquad q+q^*,\qquad
+        a=N_c-N_b,\qquad -2\le a\le2.\tag{193}
+\]
+
+The degree $p$ of a form ranges from zero to $2m$. Use $q$ raising $p+a$ by one. The conjugate polarization gives the same convention by reversing the two boson labels and rotating the Fermi labels. The half-canonical spin factor is parallel locally. All arguments below commute with the constant changes of local spin identifications.
+
+Here are details of this identification for nondiagonal $Y$. First take the positive ray. Let $T_\alpha$ be its Hermitian colour matrices in the representation on the polarized $u_x$ column in the eight real coordinate directions $e_\alpha$ of the handle space, and $z_\alpha$ the conjugate complex pairs of $e_\alpha$. The coefficient of the uncompressed Fermi term in the polarized column $u_x=\overline{xI}$ is $\sum_\alpha T_\alpha u_x e_\alpha$. This follows first for a diagonal matrix and then by unitary change of colour. The two bosonic coordinates in each column are $b,c$. In the Hermitian multiplier the two maps from these to the odd labels are proportional, up to fixed phases, to
+\[
+A=\sum_\alpha\bar T_\alpha\otimes z_\alpha,\qquad
+      B=\sum_\alpha\bar T_\alpha\otimes\mathbb J\bar z_\alpha ,
+\]
+where $\mathbb J$ is the block alternating matrix in (171), with odd labels identified using the creator convention. Equivalently the raising maps are $b\mapsto A$ and $\theta\mapsto B^*\theta$ in the $c$ position, and are extended by graded derivation. To see the conjugations, the creator coefficient from the first column uses $\overline{T_\alpha u_{x,1}}z_\alpha$ and the annihilator from the second uses $T_\alpha u_{x,2}\mathbb J z_\alpha$. Compression of a conjugate oscillator coordinate is differentiation. Multiplication by an ordinary coordinate is creation.
+
+For the negative ray in the \textbf{same} matrix convention one must conjugate the colour module as well. The raising maps before the odd change of basis now use $T_\alpha\otimes\mathbb J z_\alpha$ and $\bar T_\alpha\otimes z_\alpha$, since the polarized boson labels are $\bar u_{x,2},\bar u_{x,1}$ and the odd polarizations exchange. Rotating the odd space by the alternating matrix and signing the second boson gives the displayed $A,B$ with $T_\alpha$ in place of $\bar T_\alpha$. The following Gram formula is then conjugated on its right side.
+
+The one-letter column $(A,B)$ is the complex conjugate of the two complex columns of the real Fermi map, up to the choices of phases. At zero twisted moment the squared norm of that map is $\sum_\alpha |K_{T_\alpha}x|^2$ by the Fermi identity. Thus
+\[
+A^*B=0,\qquad A^*A=B^*B=\overline{\sum_\alpha T_\alpha^2}.
+\]
+
+In particular $\mathcal M^2=0$. Both raising maps are covariantly holomorphic. In horizontal differentiation one simply substitutes the horizontal variation of $Y$. It is preserved as a tangent direction by the chosen complex structure, and both formulas are complex linear in that variation. This verifies the claim in the quotient frames and in the diagonal case. The verification for the three connections at the end of \hyperref[calc:weight_cone]{the angular estimate} gives type $(1,1)$ for all the other connection factors. Thus $q^2=0$. The square of $M$ is the sum of the two one-letter squares, since the odd cross terms cancel. On a bosonic letter it dominates a positive constant times $\ell^2$, where $\ell$ is the least singular value of the real Fermi map. In diagonal frames one may use $|Y_i|^2$ for a boson in row $i$.
+
+Write $X$ for the Euler vector of the product and $I_c$ for its chosen complex structure. In these conventions invariance implies
+\[
+p+a=m,\qquad \nabla_{I_c X}u=0 .\tag{194}
+\]
+
+Indeed on tangent spinors the Higgs weight of the empty exterior vacuum is $-m$, and a creation raises it by one. The two fundamental bosons have weights $-1,+1$, the $\eta_F$ letters have weight zero, and the polarized $\psi_F$ vacuum is a singlet under $C'$ by its invariant simple line. Its Higgs weight is zero. The action of $C'$ on the orbital twisted variables gives the second condition up to the harmless sign of $I_c$. On the first factor these assertions use precisely the identifications of \hyperref[calc:trace_moment]{the invariant angular calculation}, including the trivial rotations on $K_q$. There is no new colour derivative along $I_c X$ since the moment vanishes, and the complementary frame in (56) may be held fixed there.
+
+\subsection*{The overlap}
+
+The punctured kinetic product is essentially self-adjoint by (58) and the graded product, as in the \hyperref[calc:wedge_flux]{punctured operator argument} in section 33. In detail the signed link eigenvalues give the radial systems in absorbed measure with entries $\partial_r+\beta/r$ and $-\partial_r+\beta/r$. Each endpoint at zero has just the regular branch for the nonreal deficiency equation when $|\beta|\ge3/2$. At infinity the cutoff argument applies. The product follows by spectral truncation of the factors. Locally up to the vertex $M$ is bounded, so a compactly localized distributional zero as above is in the kinetic graph domain. In particular it is approximable by compact tests off the vertex there. Global outer radial cutoffs now give $q u=q^*u=0$ by the squared norm identity on the core. They also give $D_0u,Mu\in L^2$, since $\{D_0,M\}$ is bounded. In fact it differentiates a linear multiplier in horizontal unit directions. The local graph membership and estimates apply to products with bounded smooth weights with bounded first derivative. Their equations include the commutators with the weights.
+
+Use parallel unitary dilation $U_t u(x)=e^{2mt}u(e^t x)$ and set $A_t=e^{-2ta}U_t$. Then
+\[
+q A_t=e^t A_t q,\qquad
+  2\{q,\iota_{\bar X}\}=\nabla_X+i\nabla_{I_c X}+2p,\qquad
+                      \bar X=(X+i I_c X)/2 .\tag{195}
+\]
+
+The first identity uses the linear multiplier and the raising of $a$ by one. For the second take the usual contraction of forms. Covariant differentiation of $\bar X$ in an antiholomorphic direction gives that direction. The internal odd maps anticommute with the contraction. Thus by (194) the right side on $A_t u$ is $\partial_t A_t u$. The conclusion is
+\[
+\langle u,A_t u\rangle=\|u\|^2.\tag{196}
+\]
+
+For precision test first on a compact $t$ interval in the sense of distributions, with a radial outer cutoff. Near the deleted vertex one may either approximate on the kinetic core or cut at $r=\epsilon$. On the latter transition the derivative term is bounded at fixed outer radius by $C\|u/r\|_{\rm shell}\|A_tu\|_{\rm shell}$, tending to zero. The local $\|u/r\|$ bound follows from the angular gap by expanding the radial square and Hardy's inequality. The outer error is bounded by $C\|u\|_{\rm shell}\|A_tu\|_{\rm shell}$ because the contraction grows at most linearly. These estimates are integrable in $t$ on the fixed interval, independently of the cutoffs. Integration by parts uses $qA_tu=0$ and $q^*u=0$. Strong continuity proves (196) everywhere without assuming that $u$ is in the domain of the dilation generator.
+
+In logarithmic total radius $U_t$ is translation after absorbing volume, hence tends weakly to zero as $t\to+\infty$. All grades $a\ge0$ have vanishing pairing in (196). For $a<0$ it suffices to produce a homogeneous positive almost everywhere function $g_a$ of degree $2|a|$ with
+\[
+g_a u_a,\quad g_a^{-1}u_a\in L^2 .\tag{197}
+\]
+
+Indeed the summand in (196) becomes $\langle g_a^{-1}u_a,U_t(g_a u_a)\rangle$. Orthogonal summands at one grade may use different functions.
+
+\subsection*{Both weights for the quotient}
+
+On $N$ take $g_a=\ell^{2|a|}$. The positive weights follow by the test of (172) with $\ell$ in place of the Euclidean radius. More explicitly $\ell$ is Lipschitz with bounded metric derivative, by the matrix norm bound for the change in a singular value along a horizontal segment. The real square is $D_0^2+M^2+K$, where $K$ is bounded and changes $a$ by one. On a nonzero grade $M^2\ge c\ell^2$. Test its equation against a clipped $\langle\ell\rangle^2 u_a$, using the squared multiplier identity for $D_0^2$. This gives $\langle\ell\rangle^2u_a\in L^2$ from the unweighted source. On grade $-2$ the source therefore has two such moments. The test with the square of clipped $\langle\ell\rangle^3$ gives four moments. In each case the differential error is the squared norm of the derivative of the clipped weight times $u_a$, bounded by the preceding moment. The square preserves the grades except for $K$. The bounded-weight tests are legitimate in the product graph by the preceding domain argument.
+
+For the negative weights first observe that for every central multi-index $\alpha$
+\[
+\partial_y^\alpha u,\qquad \nabla\partial_y^\alpha u,\qquad
+                      r^{-1}\partial_y^\alpha u\in L^2 .\tag{198}
+\]
+
+In fact $D_0$ controls the two kinetic terms separately. The first controls $1/r$ by (58) and the radial square, then the full covariant gradient by the connection Laplacian formula, whose curvature term is bounded by $C/r^2$ on a smooth compact orbifold link. This proves (198) at order zero. Commute the equation through central derivatives. Only the first derivatives of $M$ occur and are bounded constant matrices in the $y$ direction. The differentiated equation has $L^2$ source at the next order since the differentiated input is already in $L^2$ by the preceding gradient bound. Apply the same compact localization, kinetic-domain argument and bounded mixed term to this inhomogeneous equation. This proves the induction.
+
+Order the two nonzero orthogonal rows as $V,w$ with $|V|\ge|w|$, the last row zero, as in (39). In a rotated colour basis
+\[
+2\ell^2=|y|^2+|V|^2+|w|^2-
+                     2\sqrt{(y,V)^2+(y,w)^2}.
+\]
+
+Here $(\ ,\ )$ is the real scalar product, so $|w|\le\sqrt2\ell$. By comparing the least singular value with that for the diagonal matrices after removing $w$ one gets
+\[
+\min_\pm |y\pm V|\le \sqrt2\ell+|w| .
+\]
+
+Thus the allowed $y$ at $\ell<\epsilon$ has volume $O(\epsilon^8)$, uniformly in $Y'$. On the quotient there is in addition a four-dimensional transverse variable $w$. For a section $v$ compactly supported off the vertex,
+\[
+\|v/|w|\|\le C(\|\nabla v\|+\|v/r\|).
+\]
+
+Away from small $|w|/r$ this is immediate. Near it apply the flat four-dimensional Hardy inequality in each smooth twofold chart, using the scalar norm and the metric comparison on rescaled annuli. The partition derivatives cost $C/r$ with bounded overlap. Equivalently one can use the angular inequality on the compact link. This estimate extends by closure to the fields in (198). Central Sobolev at fixed $Y'$ with five derivatives, followed by integration on $N$, now gives
+\[
+\|{\bf1}_{\ell<\epsilon} u\|^2
+  \le C\epsilon^8\!\int_{|w|\le\sqrt2\epsilon}\sup_y |u|^2
+  \le C'\epsilon^{10}\sum_{|\alpha|\le5}
+                        \||w|^{-1}\partial_y^\alpha u\|^2 .\tag{199}
+\]
+
+All fixed spectator factors are finite-dimensional. Summation on small dyadic values of $\ell$ proves (197) even for degree four. This proves (192) on the quotient. The gain from the four normal coordinates is essential to this proof.
+
+\subsection*{Two rows on the second space}
+
+First take one letter on each row. On a summand with $a=-1$ take $g=|Y_i|^2$ for the row with $a_i=-1$, and on $(-1,-1)$ take $g=|Y_1|^2|Y_2|^2$. For the positive estimates use the same square equation. The kinetic square preserves both row grades and the bounded mixed terms change one by one. The first weighted test gives $\langle Y_i\rangle^2u_{a_1,a_2}\in L^2$ whenever $a_i\ne0$. Put $b_i=\langle Y_i\rangle$, $b^2=b_1^2+b_2^2$ and $w=b_1^2 b_2^2/b^2$. On $(-1,-1)$ the source multiplied by $w$ is now square-integrable, since $w\le b_i^2$ for each row. The potential plus one controls $b^2$. Test with the square of clipped $wb$, whose derivative is bounded by $Cb^2$, and use $(wb)/b=w$ on the source. This gives $\|w b^2 u_{-1,-1}\|<\infty$, as required.
+
+For negative weights (198) holds with $r=|V|$. The single inverse square follows from central Sobolev and integrability of $|y\pm V|^{-4}$ on a translated unit ball in dimension eight. For the product it remains to integrate where both distances are bounded. For $0<|V|\le2$ the integral over this region of $|y-V|^{-4}|y+V|^{-4}$ is bounded by $C(1+|\log |V||)$. Indeed in $|y|\le 3|V|$ rescale to unit separation, and outside use the integral of $C|y|^{-8}$. This logarithm is controlled after central Sobolev by the $r^{-1}$ bounds of (198). This proves (197) and (192) with one letter in each row.
+
+As a control, if the entire first factor is already a fixed normalizable state, the remaining coordinate space can be just $\mathbb H^2_y$ with both letters. There is then no extra $w$ in (199), and the negative fourth moment test is critical. The colour-triplet line in \hyperref[calc:microscopic]{the two-letter calculation} is compatible with (196). The vanishing theorem does not discard it.
+
+\calculation{Recovering the norm at bounded multiples of the fourth-root scale}{profile_local}
+Fix one scalar fibre $cR\le |s|\le CR$, $L=R^{1/4}$. All limits here are uniform for fixed $c,C>0$ by the sequential formulation. Use the frozen charge $D=D_1(s)$ of (84) with the original gauge constraint. Denote by $W(s)$ the isometric transverse factor in (95), including a unit choice of the invariant colour contraction, leaving the spatial vector and central Clifford free. Use the handle and $H',C'$ singlets and spatial triplet. Write $r_0^2=|Z|^2+|y|^2$, omitting only the fundamental $x$. Suppose
+\[
+\|u\|\le 1,\qquad L\|D u\|\to0,\qquad
+               r=(r_0^2+|x|^2)^{1/2}<d R
+\]
+with the small constant of (84). Then, for each fixed $A$,
+\[
+\|{\bf1}_{r_0<A L}(1-W(s)W(s)^*)u\|\to0 .\tag{200}
+\]
+
+This estimate is local on the scale where the fundamental letters interact. It neither excludes nor prescribes a tail at $r_0/L\to\infty$.
+
+\subsection*{Compression with a bounded scaled multiplier}
+
+Take a subsequence with $s/R\to\tau\ne0$. Cut off first on a fixed enlarged ball $r_0\le a L$ with a margin. This costs $O_a(1/L)$ in graph norm and does not act on $x$. On this support $\|x u\|\le C_a/\sqrt R$ by the frozen square of (84). For the second moment one can either use (85) or first truncate smoothly to $|x|\le 2$ with lost norm and commutator $O_a(R^{-1/2})$. After truncation the second moment is $O_a(R^{-1})$ by the weighted proof of (85).
+
+Remove the terms bounded by $C r_0 |x|+C|x|^2$. The squares of $A_0(s)$, $B_0$ and $c_y(p_y)$ then add. Thus on each enlarged ball
+\[
+\|(1-P)u\|\le C_a L^{-3},\qquad
+            L(\|B_0P u\|+\|\nabla_y P u\|)\le C_a ,
+\]
+where $P$ is the constrained central Landau projection and the cutoff is understood. Identify its range with the fixed two-letter space. Testing in the interior gives, in local norm,
+\[
+\left(L B_0+c_y(p_{y/L})+M_\tau(Y/L)\right)P u=o(1).\tag{201}
+\]
+
+Indeed $L$ times the compressed Fermi operator is the linear multiplier of (193) with the scalar factor from $|s/R|^{-1/2}$. The $\psi_F$ perturbation has zero compression. The terms through $1-P$ cost $O_a(L^{-3})$ by putting $x$ on the finite Landau frame. The moment costs $O(L/R)$. Only the $y$ coordinate has so far been dilated unitarily, and $Y$ denotes both central and traceless twisted fields. On each fixed patch the multiplier is bounded. The weak limit arguments below are local in scaled coordinates, with a common subsequence by exhaustion. Each limiting field has finite global norm by the original uniform bound and the isometries on every compact subset. In particular no estimate uniform in $a$ is needed on the right of the kinetic bounds.
+
+\subsection*{What happens when $|Z|$ has order $L$}
+
+Apply the local compactness arguments in the proof of \hyperref[calc:weight_full]{(65)} on patches with $|Z|\asymp L$. The extra derivative in $y/L$ passes through all those projections, supplying the additional compactness on bounded sets. For clarity the resulting equations and exclusions are as follows.
+
+1. On an ordinary patch with a nonzero Cartan ordinary coordinate $b$ after scaling, the vacuum limit of (35) has one fundamental letter on each diagonal row. Indeed it has zero total auxiliary Cartan charge. The row occupations and spin frame are constant in the oriented Cartan coordinates. Compression of $M_\tau$ simply evaluates it on the diagonal $Y_{1,2}$. The root rows tend to zero on scaled ground placements. It follows that the operator is the free ordinary and scalar Dirac sum and the sum of the two one-letter real operators on $Y_1,Y_2$. The equation extends across $b=0$ by the codimension-four test cutoff in (35). All factors have the usual graded product core. There is no $L^2$ zero because of the free factor. On scalar patches away from zero scalar the vacuum is compact also through $b=0$ by (9), so it has no residual norm there.
+
+2. On those scalar patches the charged projection has two letters on the same diagonal row, by (90). Write $t=|\sigma'|/L$, $V$ for the unit Cartan twisted variable divided by $L$ and $y_0=y/L$. Away from $V=0$ the kinetic limit is (17) plus $c_y(p_{y_0})$. The extra multiplier is the two-letter multiplier in $(y_0\pm V)/\sqrt2$, with the sign fixed by the occupation in this oriented slice. It commutes with the reflection plane of (33) in the ordinary, ungraded sense, since that involution is even and acts only on the relative gaugino. The reflected equation follows by the same graph tests as (40). On the inner test its additional term has norm $O(\sqrt\delta)$ by boundedness on the scaled support. On the outer tests the corrections vanish in norm, and the multiplier on a leading placement agrees in norm with the diagonal one up to $o(1)$ by the fast moments. The $y_0$ derivative on a test passes unchanged through the placements with graded signs. This proves the equation on the extended whole line in $t$ for the selected occupation, off $V=0$. There is only one charged occupation in the oriented slice for each fixed sign of the central scalar. The sign in the row argument records this choice. The tangential operator is self-adjoint on closure of the punctured core. Locally a compactly cut deficiency solution belongs to the free product graph by (58) and boundedness of the multiplier there. Outer cutoffs then give zero deficiency by the imaginary part. The extended equation has no $L^2$ solution by the free $t$ square and Fourier transformation. The compactness statement after (33) removes the charged norm on the open patches. The possible residual at $V=0$ is excluded by (A) with the bounded local $L B_0$ estimate. Only colour one can be charged.
+
+3. The positive-potential directions are excluded by the bound in (36) using $L\|B_0P u\|=O_a(1)$. On the regular twisted quotient projection gives the first space of (192). For the multiplier this follows directly by insertion of the linear coefficient on the normalized placements of (39). It acts only on the auxiliary module and the substitution of the base point has error $o(1)$ by the normal Gaussian estimate. The leading frames transfer both rotations as in \hyperref[calc:trace_moment]{the invariant angular calculation} and the auxiliary calculation at (194). The limiting field is invariant under both, hence vanishes. Compactness in (39) leaves possible norm only at the rank-one locus.
+
+4. On a large twisted row use (54)–(55) with scale $L$. In (55) the transition norms tend to zero since all other directions have just been excluded. Thus only the inner kernels $K_q$ remain, with strong local compactness in the scaled large row and in $y_0$. On the compact inner tests of (57) the new multiplier tends to the diagonal row expression, acting on the letters and preserving the inner weights. The bounded weak error from the inner charge is orthogonal to its kernel just as there. The induced equation is the second one in (192). Again (194) holds, so this last component vanishes.
+
+These arguments use the bounded graph estimates before taking weak equations on smaller patches. For example in (54) a cutoff at a fixed small angle is chosen first. A second cutoff to an arbitrarily small angle is used only in (55), with the weighted inner error and transition norm. No inverse-angle loss was used as a uniform constant. The finite direct sum of the colour-zero and colour-one estimates is legitimate before inserting the multiplier. On the scalar slice the colour-zero vacuum has no charged companion. At the relative boundary (33) the occupied row is the selected extremal weight in colour one, tensored with its letter multiplicity. Thus mixing the two colour representations in a bounded zeroth-order term does not change any of the graph tests. We have proved
+\[
+\|{\bf1}_{\eta L<|Z|<aL,\ |y|<aL}u\|\to0
+                         \qquad(0<\eta<a<\infty).\tag{202}
+\]
+
+\subsection*{The atom at $Z/L=0$}
+
+Apply (63) on the enlarged ball with the inner cutoff of section 1, of radius $\eta L$. The norm off the traceless kernel on $|Z|\le\eta L$ is at most $C_a(\eta+1/L)$ plus the transition norm by (201) and the cutoff commutator. By (202) and then $\eta\downarrow0$ this removes every part off the kernel there. The coefficient on the ordinary traceless kernel has bounded derivative in $y_0$ and is locally precompact. Cutoffs of the kernel vectors to any growing $Z$ radius can be removed from this coefficient by their $L^2$ tails and Cauchy–Schwarz, uniformly for bounded inputs. Thus the coefficients agree on smaller balls. In the equation test (201) against a kernel vector times a function compact in $y_0$, using a smooth cutoff to $|Z|\le L$. The scaled commutator with $B_0$ costs only the tail norm of the tested kernel vector. Terms with $Y'/L$ on this test tend to zero by dominated convergence. This gives the central two-letter equation with the physical letter metric, on the entire $y_0$ space with finite norm.
+
+By (76), (63) and the \hyperref[calc:threshold]{two-letter calculation} its kernel, with all the imposed symmetries, is exactly the calibrated $W(s)$ fibre after changing the dilation from $s/R$ to $\tau$. This change is strongly continuous on the finite set of fibre vectors. The whole projection coefficient $W(s)^*u$ has the same limit by approximation of those vectors by compact tests in $Z,y_0$, uniformly for $s/R$ in the fixed intervals. Local strong convergence proves (200).
+
+\calculation{The charged inner kernels vanish}{profile_inner}
+An atom of scaled probability at a large twisted row could still contain an $L^2$ state of the thirteen-dimensional inner problem. In the case of two letters in a single light row the compensating inner charge is a unit charge. In those two sectors one has
+\[
+K_{-1}=K_1=0,\qquad
+                \|a\|\le C\|\langle z\rangle D a\|.\tag{203}
+\]
+
+Here $D$ is (18) on $z=(d,b,w)$ with the spectator factors omitted, $K_q$ its $L^2$ kernel in circle weight $q$. The bracket normalization is arbitrary and positive by dilation. In another step the \textbf{neutral} $K_0$ must still be retained.
+
+\subsection*{Proof}
+
+Use $q=-1$. The reflection of (42) will give $q=1$. Every zero is an $H,C$ singlet by (18) and its rotation identities. In particular $J=0$ for the diagonal circle of (68). Repeat the deformation (68) in this weight, at any fixed spatial irreducible. Its multiplier is spatially invariant since the ordinary quaternion and its Clifford labels have the same right action. The compact-resolvent and continuity argument up through (69) uses only the fact that both circle weights are fixed. At $J=0$ the oscillator lower bound is two, so the graded index is zero for every $u>0$ even on each spatial type.
+
+On the undeformed kernel the parity is constant at a fixed spatial type. Indeed the product of the central signs of $H$ and the spatial group fixes $b,w,d$ and negates each of $\lambda,\psi,\gamma,\eta$ in the table after (19). Thus this product is parity up to one common sign. The first central sign is trivial on the undeformed kernel. If it has a nonzero vector of parity $p$, take a unit such vector and truncate smoothly at radius $T=u^{-1/2}$, keeping the ball of half this radius. Then $T\|D_u a_T\|\to0$ by the $L^2$ tail for the differentiated cutoff and dominated convergence for $r/T$ on the support. The norm tends to one. Zero index and pairing of nonzero eigenspaces give unit vectors of the \textbf{opposite} parity in the same weights and spatial type with the same scaled error tending to zero.
+
+By (70) these vectors have bounded $T\|D a_T\|+T^{-1}\|r a_T\|$. The norm above $N T$ is at most $C/N$. At each fixed positive multiple of $T$ the compactness of (20)–(23) applies. The $w$ limit solves the shifted equation of (67) on the four-dimensional cover with $J_{\rm cone}=0$, so it vanishes. The unit-charge vector end consists only of the ray of (21). Its $J$ action is \textbf{only} $J_\lambda$ with weights $1,-1$ as in the proof of (66). Thus no coefficient at $J=0$ is possible even before imposing the reflection condition. Hence the opposite-parity vectors have vanishing norm on every fixed scaled annulus. Inside $\epsilon T$ apply (42) on a cutoff to $2\epsilon T$ in the same compact types and parity. Its kernel projection is zero by the parity assertion. The bound is $C(\epsilon+T^{-1})$ plus $C$ times the norm on the transition annulus. Taking the limits and then $N\to\infty,\epsilon\to0$ contradicts normalization. This proves (203). The proof does not address $q=0$, where the five-dimensional free vector end replaces the ray.
+
+\calculation{What suffices to exclude norm spread over unboundedly many scales}{profile_shells}
+Put $L=R^{1/4}$, with $R$ the inverse level. The first possible loss in (200) has radius $T$ with $L\ll T\ll R$. Here $\ll$ in a chain of scales means a ratio tending to zero. Near one large twisted row there can be a second radius $U$, $L\ll U\ll T$. It is important to allow the large row to vary on the shorter scale as well. We record the two selection rules and the growth tests they require. Fix $\epsilon=1/32$. All growth bounds below are \textbf{norm} bounds.
+
+\subsection*{First selection}
+
+Suppose on a fixed scalar fibre one has bounded norm, $r_0=o(R)$ in probability, $\|D u\|=O(1/R)$ and positive limiting norm escaping all bounded multiples of $L$. Use the radius $r_0$ of (200) and assume as there the fixed outer tube restriction. By a slow lower and upper cutoff one obtains a sequence supported where $L\ll r_0\ll R$ with norm bounded below and $\|r_0 D u\|\to0$. Indeed choose the lower transition tending to infinity in $r_0/L$ slowly enough to see zero limiting mass on that transition, by subsequential convergence on the compactified radius and continuity annuli. Choose the upper transition tending to zero in $r_0/R$ slowly enough that its outer tail tends to zero. The commutators multiplied by $r_0$ are bounded there. Normalize and use (65) with constant weight. There is a dyadic $T$ in this range and, on division by its shell norm, a sequence satisfying
+\[
+\begin{aligned}
+ &\|u\|_{T<r_0<2T}=1,\quad
+ \|u\|_{2^kT<r_0<2^{k+1}T}\le C 2^{\epsilon |k|},\\
+ &T\|D u\|_{2^kT<r_0<2^{k+1}T}\longrightarrow0
+                   \quad(k\text{ fixed}).
+ \end{aligned}\tag{205}
+\]
+
+Each fixed enlarged annulus therefore has bounded scaled graph norm after an interior localization. The equation on a smaller open patch has zero scaled error. The same rule works on a region of uniformly bounded total norm and scaled graph norm (outer radius times the charge norm bounded), by cutting to scales well inside the outer radius.
+
+\subsection*{Second selection and tangent variables}
+
+Near a rank-one twisted row of size $T$ use the coordinates of (173), with small variables $z=(d,b,w)$ and $Y_2$, the other diagonal twisted entry $Y_1$ of size $T$, and $f$ fast. Write
+\[
+\rho=(|z|^2+|Y_2|^2)^{1/2}.
+\]
+
+On the small chart $|z|+|Y_2|+|f|\le c_0 T$ all these coordinate functions have bounded Euclidean differential in local angular frames. In particular the metric constants for scalar cutoffs are uniform. Apply this rule to a chart localization $u$ of norm $O(1)$ and $\|D u\|=O(1/T)$, already including all fixed margins. Suppose there is positive norm at $\rho/T=0$, but none on $\rho\le A L$ for any fixed $A$. We use the \textbf{original} localized $u$ without a further inner cutoff. The claim is that after selecting $L\ll U\ll T$, a centre $Y_*$ and a normalization, $v$ satisfies
+\[
+\begin{aligned}
+  &\|v\|_{U<\rho<2U,\ |Y_1-Y_*|<C_0 U}\ge1,\\
+  &\|v\|_{2^kU<\rho<2^{k+1}U,\ |Y_1-Y_*|<N U}
+                \le C N^{4+\epsilon} 2^{\epsilon|k|},\\
+  &U\|D v\|_{|Y_1-Y_*|<N U}=o_N(1),\\
+  &\left((U/T)^\epsilon+U^{-\epsilon}\right)
+                    \|v\|_{|Y_1-Y_*|<N U}=o_N(1) .
+\end{aligned}\tag{206}
+\]
+
+The second line is uniform in $k$ and $N\ge1$. The last two lines hold for each fixed $N$ and include \textbf{all smaller normal radii}, where the first two lines alone could give too much growth.
+
+For proof, take all dyadic $U$ between $a L$ and $b T$, $a\to\infty$, $b\to0$ sufficiently slowly that their shells have total squared norm bounded below. For each scale tile the eight-dimensional $Y_1$ space by half-open cubes of side $U$. Assign probability proportional to the squared norm in the shell and cube. Take $Y_*$ its centre, divide by that cell norm and let $C_0$ contain the cube. On summing the expected \textbf{squares} in line two over $k$ and dyadic $N$ after division by the indicated factors squared, the expectation is bounded. Indeed for fixed $k,N$ the overlap in the base is $O(N^8)$ and the shifted shells remain disjoint over $U$. The analogous expectations of squares in line four tend to zero by the geometric sums
+\[
+\sum_U\big[(U/T)^{2\epsilon}+U^{-2\epsilon}\big]=o(1).
+\]
+
+For the third line the expected square at fixed $N$ is bounded by $C N^8\sum_U (U/T)^2$ using the original $T\|D u\|$ bound. This tends to zero. Markov's inequality and diagonal selection give the asserted properties. The use of $v$ on the entire inner ball will allow tests that hit the origin of a half-line.
+
+\subsection*{A growth test with additional free directions}
+
+Let $P$ be a normal Dirac operator with speed $1/\sqrt2$. We will use the following possibilities, on covers if necessary.
+
+\textbullet\ A flat Dirac operator of dimension at least five, or the whole real line with the through-zero condition below.
+
+\textbullet\ A product with a free factor of dimension at least five and one or two independent twisted cones of (58).
+
+\textbullet\ A single cone as in (58) with smooth compact link, allowing an orbifold link.
+
+A finite multiplicity, local deck equivariance or a restriction to a reflection subspace of a whole-line operator is harmless. On a product use the graded sum. With $x$ the normal coordinates and $\eta\in\mathbb R^8$ free coordinates, suppose
+\[
+(P+c_\eta(p_\eta))F=0,\qquad
+   \|F\|_{2^k<|x|<2^{k+1},\ |\eta|<N}
+                       \le C N^{4+\epsilon} 2^{\epsilon |k|}.\tag{208}
+\]
+
+The same result with no $\eta$ uses the factor one instead of $N^{4+\epsilon}$. Take the equation off cone vertices and the normal origin. In the whole-line case require the weak equation \textbf{through} zero after reflection, with local integrability there. Then $F=0$.
+
+Here is a proof spelling out the issue at the normal origin. First convolve in $\eta$ with an arbitrary compact smooth kernel. This does not change the growth condition except for the constant, and every tangential derivative has such a bound. On a compact $\eta$ set use the resulting equation $P F=G$ with $G$ having the same shell bound. For a single cone expand in link modes and absorb its radial volume. The radial equation has the form
+\[
+(\partial_r+\beta/r)f=g,\qquad |\beta|\ge3/2.
+\]
+
+For positive $\beta$ integrate from zero. There is no homogeneous term $r^{-\beta}$ by the growth at zero, and the source integral converges by the shell bound and Cauchy–Schwarz. For negative $\beta$ integrate from a radius in $[1,2]$ with bounded link norm, chosen once by Fubini. More explicitly the two source integrals are bounded in link and local base norm by integrating $(s/r)^{3/2}|g(s)|$ for $s<r$ or $(r/s)^{3/2}|g(s)|$ for $r<s<2$. The shell norm at $r\asymp h\downarrow0$ is therefore $O(h^{1-\epsilon})$, including the homogeneous part of the second integral. This is enough for local $L^2$ at the origin for the convolved field. The same conclusion on the line follows by integrating its equation since $G$ is locally integrable in $x$ by the shell estimate. In particular a jump is excluded by the through-zero hypothesis. A flat factor alone in dimensions at least five can use the following argument as well.
+
+On a product with a free normal factor of dimension $j\ge5$ the product core gives
+\[
+\frac{j-2}{2\sqrt2}\|f/|x|\|\le\|P f\| .
+\]
+
+This follows from Hardy in the flat coordinate. Off the normal origin a compact radial localization belongs to the product graph by essential self-adjointness on the punctured factors, using the distributional equation and the adjoint domain. Near the origin use the weight $\min(1,(|x|/a)^{1+2\epsilon})$ with outer cutoff at two. One may first cut at a smaller radius tending to zero at fixed $a$ by the shell bound. The commutator of the weight costs at most $(1+2\epsilon)/\sqrt2$ times the weighted inverse-radius norm and can be absorbed. For the source on the right, $G$ need not yet be locally square-integrable. Instead use the \textbf{full} product with the tangential derivative, integrating against a compact cutoff in $\eta$. The only extra source is a bounded multiple of the field on a larger base set. Initially this gives a bound of order $O(a^{-\epsilon})$ by the weighted shell sum. At $|x|\asymp a$ it gives norm $O(a^{1-\epsilon})$ on the smaller base set. This suffices, also after convolution. In products without $\eta$ there is no such source. One cannot drop the dimension restriction for punctured flat space. In two real dimensions the solution $c(x)v/|x|^2$ for a constant spinor $v\ne0$ has constant annular norm.
+
+We can now apply the ordinary kinetic graph estimate after compact cutoffs, also at the normal origin. For a single cone or a product this follows from essential self-adjointness on the punctured core by testing away from the vertex. In the flat case of dimension at least five use a test cutoff at the origin of derivative norm tending to zero. Consequently on joint balls of radius $N\to\infty$ the convolved solution has norm $O(N^{4+2\epsilon})$ and
+\[
+\|\nabla_\eta F\|_{\mathrm{ball}(N)}
+                    \le C N^{-1}\|F\|_{\mathrm{ball}(2N)} .
+\]
+
+For the growth assertion at $|x|<1$ one can use the preceding estimates with the base radius $N$, preserving its factor $N^{4+\epsilon}$ by using the larger base ball $2N$. The graph estimate follows from additivity of the squares on compact cutoffs. Higher tangential derivatives satisfy the same equation. Iteration five times shows the fifth derivatives vanish, hence the convolved field is a polynomial in $\eta$. On any fixed normal shell the growth excludes every positive degree. Thus $F$ is independent of $\eta$, passing to an approximate identity.
+
+For a single cone the radial solutions in absorbed measure are $r^{-\beta}$, incompatible with the two shell bounds. A constant on the line violates the upper bound. On the product with a free factor of dimension at least five, apply the same Hardy inequality to the solution multiplied by the continuous weight $r^{1+2\epsilon}$ below one and $r^{1-2\epsilon}$ above one with $r=|x|$. Both end cutoff errors vanish by (208), and the weight derivative is absorbed, so the solution is zero. This proves (208). One further case \textbf{without} additional tangent coordinates is the product of a whole line with a single twisted cone of (58). For it the separated angular proof following (65) applies verbatim with $l=-\epsilon,h=\epsilon$.
+
+\calculation{The moving bundles and their singular directions}{profile_cones}
+Use the kinetic systems of (192), now on the open set of \textbf{full column rank} of the Fermi map. Let $E(Y)$ be the complex orthogonal complement of the columns $(A,B)$ in the odd letter space in (193). The moving subspace is the exterior square $\Lambda^2 E(Y)$. On diagonal rows with occupations $n,2-n$ it is $\Lambda^n E(Y_1)\otimes\Lambda^{2-n}E(Y_2)$, with $E(Y_i)$ the inactive complex two-plane of one row. We always give such a subspace its projected metric connection, including the induced colour connection. The complementary volume $\Lambda^2 E(Y_i)$ is a trivial parallel line. Indeed the one-row image is a quaternionic line, whose quaternionic orthogonal complement has symplectic volume preserved by projection in the fixed quaternionic space. Constant phases or a conjugation of the whole description make no difference here.
+
+Assume the kinetic operator with these additional projected twists and no multiplier acts on an invariant section for both full groups $H',C'$. In particular (194), now with $a=0$, holds for each choice of quaternionic axis. On the first product the auxiliary colour is already included in the moving bundle. On the second keep the associated bundle from $K_q$. Let $F$ solve the zero equation on the regular full-rank set, with finite norm on each shell in total radius $r$ and
+\[
+\|F\|_{2^k<r<2^{k+1}}\le C2^{\epsilon|k|}
+                 \qquad (k\in\mathbb Z,\ \epsilon=1/32).
+\]
+
+Then
+\[
+F=0 .\tag{209}
+\]
+
+We also allow only a free central $\mathbb H^2_y$ with fixed invariant traceless kernel and the moving bundle there. This special case will be identified separately below. The point of the following proof is to justify integration on an incomplete link, on which a formal use of a smooth-link eigenvalue estimate would not suffice.
+
+\subsection*{Which singularities have to be examined?}
+
+For one row the projection to the complement of the column space is constant along quaternionic left multiplication of the row, since this just changes the input basis. The same is true for all rows together, by the real Fermi formula before (193). On the quotient these rotations are horizontal because $\nu=0$. Thus the moving connection gives the stated orbital $C'$ action with no extra matrix along $I_a X$. The physical $H'$ action on the surviving letters is trivial, since only odd labels survive. The kinetic Clifford module, the extra $\eta$ connection and the associated connection on $K_q$ have the actions used in (194).
+
+On a compact total annulus there are the following local cases.
+
+1. On the regular quotient completion the direction $Y'=0$, $y\ne0$, has normal cone $N$. The full column space is uniformly nonsingular there before removing the colour action. At $Y'=0$ the moving fibre is $\Lambda^2$ of colour times the central inactive plane, meaning $\Lambda^2(\mathbb C^2_{\rm colour}\otimes E(y))$. Its colour subrepresentations are integral. Give them the horizontal colour connection on $N$. With $y$ in a small patch this smooth family can be identified with one fixed fibre using bounded tangential derivatives. The remaining variation of its ambient projector is $O(|Y'|)$ with bounded first horizontal derivative, by the full-rank formula. Orthogonal polar identification with the comparison projector therefore changes the connection by bounded coefficients in orthonormal frames. This last assertion is covariant, since the comparison projectors commute with colour transport. The normal operator is (39) with these colour coefficients, satisfying (58). For the diagonal problem the case $V=0$, $y\ne0$ is the same with normal operator (56) and a smooth additional multiplicity.
+
+2. In the diagonal problem at $Y_i=0$ and $V\ne0$, the other row is nonzero. In orthogonal row coordinates the only singular normal operator is the Euclidean one on $\mathbb H^2$ with the indicated exterior power of the projected inactive plane. It satisfies (58) by the one-row verification there.
+
+3. On the regular quotient with $Y'\ne0$, first extend across rank one wherever $\ell>0$. The metric and original connections extend by the twofold chart after (39), and the moving projector is smooth there. At loss of full column rank the only remaining set, by (199), is $w=0$, $y=\pm V$ in that chart. We describe its normal operator next.
+
+Select the sign with $Y_1=(y+V)/\sqrt2\ne0$ and $Y_2=(y-V)/\sqrt2=0$. The quotient has coordinates $(Y_1,Y_2,w)$ with $w$ one quaternion in the complement of $\mathbb H V$. Its metric along the stratum is the orthogonal product in these coordinates in a smooth complementary frame. This follows directly from the chart of (39), since the connection correction to the metric vanishes at $w=0$ on the permitted variations. At fixed $Y_1$ the two complex columns from the first fundamental are independent. First remove their image by smooth orthogonal projection. The columns of the second fundamental after this projection have the following linear term in the normal variables, in the real notation of (193),
+\[
+u_2\longmapsto
+                     (u_2 w/\sqrt2,\ u_2 Y_2) .\tag{210}
+\]
+
+In fact the first output before projection comes from the off-diagonal Hermitian row $w/\sqrt2$, orthogonal over the quaternions to $V$. To first order at $y=V$ it already lies in the complementary quaternion of the first row. The second output is the ordinary diagonal coefficient. The first heavy plane varies smoothly, so in these frames the error in (210) is $O(\rho^2)$ with normal derivative $O(\rho)$ for $\rho^2=|w|^2+|Y_2|^2$. Corresponding tangential derivatives preserve the orders. The singular values in (210) are at least $\rho/\sqrt2$ in real normalization. After projection to the inactive plane and exterior square, the difference from the homogeneous normal projector is $O(\rho)$ with bounded first derivatives in the same sense. This follows alternatively by dividing the two column matrices by $\rho$ and differentiating the smooth full-rank projection formula. The difference of the associated connections after polar identification is bounded, since the leading projector derivative costs $O(1/\rho)$.
+
+The normal problem thus has a flat twelve-dimensional base with the twist $\Lambda^2$ of the inactive space for \textbf{one} letter on the weighted row $(w/\sqrt2,Y_2)$. It satisfies (58). Indeed its projector is the pullback of the ordinary one-row projector in three quaternionic dimensions by the displayed invertible quaternionic linear dilation. The curvature calculation after (61) works in any number of rows of the column vector. Pullback preserves the type for each complex structure and contraction with the Euler field, and so do associated exterior powers. A constant conjugation or a local deck restriction preserves the estimate. All the strata just considered are disjoint on the respective compact annuli after the smooth chart extensions.
+
+\subsection*{The domain needed for integration}
+
+Let $d$ denote distance to one of the singular loci just listed. On smaller compact subpatches, a distributional zero on the punctured set with finite local norm up to that locus satisfies
+\[
+F/d,\quad\nabla F\in L^2_{\rm loc}.\tag{211}
+\]
+
+Here is a local operator proof. The product of the normal operator in the list with flat tangential derivatives is essentially self-adjoint on the punctured product core, by (58) and the graded product. Its graph norm controls $1/d$ by the radial Hardy estimate with $|\beta|\ge3/2$. It controls covariant first derivatives by the curvature bound $C/d^2$ and the connection Laplacian formula. When the normal is itself $N$, work in its orbifold charts as in (39). These estimates have constants uniform after fixing a centre in a smooth tangential patch.
+
+Use orthonormal frames, polar identification of coefficient spaces and the square root of the volume ratio. In cases 1 and 2 the product base metric is exact. Only bounded zeroth-order errors are needed. In case 3 use a smooth local trivialization of the normal quaternion. The metric agrees with the product at zero normal coordinate, and differs by $O(d)$ with bounded derivatives. In smooth spin frames the coefficient changes of the derivatives are $O(d)$. Changing from ordinary to comparison covariant derivatives produces at worst bounded terms from $O(d)O(1/d)$. The connection estimates following (210) bound the other terms. In a sufficiently small tube the difference in graph norm on tests is therefore bounded by a constant times the ordinary norm plus a small multiple of the product charge norm. To justify the domain conclusion, extend the perturbation as $\chi E\chi$ using a real smooth local cutoff equal to one in a smaller patch, on the product Hilbert space. It is symmetric and has relative bound less than one. Self-adjointness on the product domain follows by the resolvent Neumann series at sufficiently large imaginary parameters of both signs. The two graph norms are equivalent, so the old punctured core is still a core. A compactly localized weak zero on the smaller patch now lies in that domain by the adjoint test on this core. This proves (211), with no prior regularity of the field at the locus.
+
+\subsection*{An integrated angular identity}
+
+The doubling and excision above suffice for integration by parts. Put $D_{\rm real}=\dim_{\mathbb R}$ of the total base, $X$ its Euler field and $e=X/r$. Use $P$ and the Hermitian involution $J=\gamma(e)\gamma(I_1 e)\gamma(I_2 e)\gamma(I_3 e)$ of (58) on the smooth part. On the solution $F$, the two rotation conditions are precisely $H_a F=\nabla_{I_a X} F=0$. The pointwise first-order computation preceding (61), which uses no link spectrum, gives
+\[
+\{P,J\}F=J[D_{\rm real}-4+6(1-J)]F.
+\]
+
+In particular the twisting factors have disappeared. Set $G=r^{D_{\rm real}/2}F$, so its radial measure is $d\log r$. Using the zero equation and integrating on the link gives
+\[
+\partial_{\log r}\langle G,J G\rangle_{\rm link}
+        =4\|\Pi_+ G\|^2_{\rm link}+8\|\Pi_- G\|^2_{\rm link}.\tag{212}
+\]
+
+Indeed the differentiated expression is the pairing with $D_{\rm real}J-\{P,J\}$. The coefficient on the negative eigenspace is positive eight. Interpret (212) in distributions on compact radial intervals. An angular cutoff at $d\asymp\delta$ costs $C\|F/d\|_{\rm transition}\|F\|_{\rm transition}$ on such intervals by (211), tending to zero. All identities can therefore be taken on the completed shell. Integrate using $e^{-|\log r|}$ and regular outer logarithmic cutoffs. Both tails vanish by the growth hypothesis, the absolute logarithmic derivative of the weight is at most one, and $|\langle G,JG\rangle|\le\|G\|^2$. Thus (212) forces $G=0$, proving (209). This argument would require additional terms if the coefficients transformed nontrivially under the two rotations.
+
+In the remaining special case $Z=0$ in scaled coordinates and $y\ne0$, the traceless kernel on the prescribed spatial type is the fixed colour triplet. In the two-letter moving space the triplet part is $\operatorname{Sym}^2\mathbb C^2\otimes\Lambda^2 E(y)$ by exterior decomposition. The second factor is the parallel volume line. After the invariant contraction there is just a flat eight-dimensional kinetic equation with fixed multiplicity, already excluded by (208).
+
+\calculation{An exact projection when the Fermi map has full rank}{profile_fast}
+It is useful to construct the moving vacuum in a \textbf{different central charge} and then fill two inactive odd positions to impose the physical constraint. The intermediate charge is used only for the fundamental oscillator. This avoids a perturbation expansion divided by a frequency tending to zero.
+
+Let $|s|\asymp R$, $L=R^{1/4}$, $L\ll W\le C T$, $T=o(R)$. Use the original frozen problem and a local input of bounded norm on $|Z|+|y|\le C T$ with $\|D u\|\le C/W$, supported in the small scalar tube. In the second estimate of (213) use the truncation to $|x|\le2$ specified immediately below. With $B=B_0+c_y(p_y)$, extended by the graded convention, it follows that
+\[
+\|x u\|\le C/\sqrt R,\qquad
+   \||x|^2u\|=o(1/W),\qquad
+        \|A_F u\|+\|B_0u\|+\|p_y u\|\le C/L .\tag{213}
+\]
+
+We may always insert the cutoff $|x|\le2$ in these statements \textbf{before} using the second bound. To justify a sharp cutoff replacement at this accuracy, the cost of a cutoff at $|x|=1$ is $O(R^{-1/2})$, which can exceed $1/W$. Instead apply (84)'s frozen first inequality to a second cutoff supported on $|x|\ge1/2$, one on $|x|\ge1$. Absorb the $\sqrt R$ term there. The outer norm on $|x|\ge1$ is $O(R^{-1}(1/W+R^{-1/2}))=o(1/W)$. The original cutoff to two now has $o(1/W)$ cost. On that support (85) with $2/R$ in the first term gives $O(1/R)$ for the second moment. We use (213) with this convention throughout. The last bound follows by the $O(|x|)$ mixed form of (174), removing the moment, then splitting the kinetic squares. In particular the fixed central projection $P$ has discarded norm $O(T/R+L^{-3})$ and $\|B_0 P u\|+\|p_y P u\|\le C/L$. When only this last estimate and convergence in ordinary norm are needed the fixed projection suffices.
+
+\subsection*{A gapped simple line}
+
+At fixed $\sigma,Y$ let $A_F$ be the fundamental oscillator $A_x$ of Proposition 4.1 in the main paper, \textbf{prior} to imposing its central constraint. Take $s>0$. In the sector of central charge $+2$, the reference operator at $\sigma'=Y=0$ has a unique Gaussian line and gap of order $\sqrt R$ in absolute charge-operator energy. Indeed with the first oscillator in its vacuum the charge is $2-N$, $N$ the number of letters. The charge $+3$ has no such line. The word charge in this count refers to the two simultaneous diagonal actions summed with their integer normalization.
+
+Scale $x$ by $\sqrt s$ and divide the operator by $\sqrt s$. On either of these fixed charges the orbital part of the circle generator is a bounded spin matrix plus a constant. Hence the graph norm of the reference charge controls one scaled position and derivative. The perturbation is linear in the ratios $\sigma'/s,Y/s$ with these graph bounds, and preserves the charge. A small fixed resolvent circle about zero therefore gives a smooth rank-one projection in charge $+2$ and the zero projection in charge $+3$. Its rank-one eigenvalue is exactly zero by parity. Choose the normalized column $\Omega$ by positive projection from the reference unit vector. It and its derivatives in the ratios have bounded scaled graph norm, with the difference from the reference $O(T/R)$ there. The construction is colour covariant, with the same determinant character as the original vacuum. For negative $s$ reverse the charges and polarizations.
+
+At full rank there are four complex unused $\eta_F$ directions, the complement $E(Y)$ of (209) in the flip convention. For $\nu\ne0$ use precisely the complement of the real Fermi image in the unused Clifford labels, with its complex structure from central rotations. This is the same column-space prescription, without requiring $A^*B=0$. The inactive Clifford generators anticommute with $A_F$. Their annihilators kill $\Omega$ because the charge $+3$ kernel is zero. Wedge products of two inactive creators on $\Omega$ thus give isometric columns in charge zero. In particular in the reference Landau coordinates the coefficient subbundle is exactly $\Lambda^2 E(Y)$.
+
+These columns exhaust the physical fundamental oscillator kernel. To check this and the gap, write $A_F=\sum_j c_j Z_j$ on the active labels, with the $Z_j$ the real linear coefficients in the position and momentum. At full rank they form an invertible linear system in sixteen phase variables, after choosing an orthonormal frame on the active image. Orthogonally block diagonalize their real constant commutator matrix divided by $i$ into oriented two-planes with positive frequencies. The associated pairs divided by the square roots of their frequencies are linear canonical pairs. In each the square is the oscillator number plus a spin occupation, times the frequency. Thus the active Clifford and oscillator ground is simple and the excited squared gap is at least the smallest frequency. Equivalently the frequencies are the positive moduli of the symplectic eigenvalues in the proof of Proposition 4.1 of the main paper, just after (4.4). On $\ell\ge c W$ that lower bound is $c'W^2/R$ by the quadratic form inverse estimate there. The full zero space is therefore obtained by filling precisely the unused positions over the active vacuum. The central constraint retains the six stated columns. This argument uses the full square before taking charge zero, with no assertion that other charges are absent from the unrestricted oscillator.
+
+\subsection*{A projected equation with an ordinary kinetic bound}
+
+Write $P_E$ for projection in the finite reference Landau space onto the two inactive letters. On $\ell\ge c W$ its first derivatives in the Cartesian variables are bounded by $C/W$ by the formula for the orthogonal image projector and the least singular value. Write $J$ for the partial isometry from this space to the exact columns, extended by zero on the complement, and $J_0$ for the reference insertion on the same subspace. They respect the remaining Clifford generators, with the same grading, and
+\[
+\|J-J_0\|\le C T/R,\qquad
+           \|\nabla(J-J_0)\|\le C/R+C(T/R)/W=o(1/W).\tag{214}
+\]
+
+Indeed the two exterior creators are the same in both columns. The bounds follow by differentiating the vacuum and the inactive projection, using the Clifford multiplication on exterior tensors rather than any discontinuous choice of eigenvectors. The same vacuum comparison holds on the reversed ray.
+
+For bounded inputs supported in this open patch put $a=J^*u$. By the gap and (213),
+\[
+\|u-J a\|\le C L/W=o(1),\qquad
+  \|B_0 a\|+\|p_y a\|\le C/W,\qquad
+  P_E B a=J^*D u+o(1/W).\tag{215}
+\]
+
+Indeed $J^*A_F=0$. In projecting $B$ the only commutator is derivative of the columns, of size $C/W$. On the discarded input it costs $o(1/W)$, by differentiating $J^*(1-JJ^*)=0$. On the retained input replace the connection by that of the reference columns by (214), using the exact identity of the principal coefficients. In reference coordinates compression is $P_E B a$. The remaining moment is $o(1/W)$ by (213). The off-subspace part of $B a$ costs $C/W$ by differentiation of $P_E$. Finally the two uncompressed kinetic squares add. These statements are in the unreduced Cartesian variables before taking any colour slice and therefore include the correct colour constraint even when a moving frame changes under gauge.
+
+A useful consequence for testing a zero equation on a smaller patch is
+\[
+\langle W B a,b\rangle\longrightarrow0
+    \quad\text{if}\quad \|b\|\le C,\quad \|(1-P_E)b\|\to0\tag{216}
+\]
+on the support of an interior test $b$, provided $W\|D u\|\to0$ there. The left side denotes the pairing after multiplication by the scale $W$. This permits ordinary adjoint graph tests even through a relative reflection, so long as their \textbf{leading} columns are in the moving bundle up to vanishing norm. When the test is within $\delta W$ of the prescribed values of the varying fields, a corresponding $O(\delta)$ error suffices if sent to zero last. Cutoffs and approximation by compact equivariant tests justify all the projections in the graph domain.
+
+\calculation{The scalar and ordinary patches above the fourth-root scale}{profile_vector}
+Use (205) with $L\ll T\ll R$, $|s|\asymp R$, where $L=R^{1/4}$. We describe the local norm limits when the traceless scalar or ordinary adjoint has size comparable to $T$. One of the limits needs a test at scalar coincidence. That test will also be needed at a smaller scale. We give the interior argument first. All appearances of $T$ times the equation are on smaller patches with zero limiting residual. Local estimates on larger patches use bounded $T$ times the residual. In this proof $B$ as a coordinate denotes the traceless ordinary quaternion.
+
+\subsection*{Combining the two exact oscillators}
+
+Use the scalar or ordinary colour slice of (3),(37). Write $d$ for the signed traceless Cartan scalar, $b,V$ for the ordinary and twisted Cartan entries, $f$ for the roots and $y$ for the central twisted coordinate. Keep the signs and units of (173), $Y_{1,2}=(y\pm V)/\sqrt2$, $s_{1,2}=s\pm d/\sqrt2$. In the scalar chart take $d>0$ first. Aligning any large ordinary component allows signed $d$ as in (37).
+
+In each fundamental put the \textbf{exact} frame with the first oscillator unexcited in (127) and (139) at the diagonal data $(s_i,Y_i)$. Their gauge sum leaves precisely two letters. The frames have scaled $x$ moments and derivatives of fixed order bounded, and derivatives in the external variables of size $C/R$. Their isometries on fixed coefficient labels are $O(T/R)$ from the central ones, also for the finite moments used below. In particular their joint projection has discarded norm $o(1)$ by (213). When applied after taking a slice, this norm statement uses the pointwise comparison to the same original central projection, which does not depend on the gauge orientation.
+
+The joint amplitude still has adjoint $B_0$ norm $O(1/L)$ in the finite reference coefficient representation. To see this, in the exact formula (3) or (37) project the separate bound (213) for $B_0$. All slow derivatives of the fundamental columns cost $C/R$, including the displayed factors $f/T$ on these bounded scaled patches. The two tilt generators acting on fundamental variables can be put on those columns at bounded cost before division by the large coordinate. This follows from the comparable fast widths and bounded $x_i p_{x_j}$ moments. Restoring the reference colour matrices in the tilt has the same $O(1/T)$ cost. The residual circle acts exactly with the specified label charges. In particular the rough derivative bound in (7) or (37) on this amplitude is $C\sqrt T$. The same projection gives $\|p_y\|\le C/L$ on it.
+
+Consequently only the root vacuum survives on an ordinary patch. On a scalar patch the root low projection has vanishing discarded norm, and the two allowed sectors are
+\[
+\begin{array}{c|c|c}
+     &\text{root excitation}&(N_1,N_2)\\ \hline
+ 0&0&(1,1)\\
+ 1&1&(0,2)
+ \end{array}\tag{217}
+\]
+in the positive chart. This is (158) with both diagonal scalar signs equal. Reverse the occupations as appropriate on reversing the orientation or scalar sign. For a fixed oriented scalar patch there is only one charged occupation. The root vacuum statement follows from the proof of (35). The scalar projection estimate is (8) on the small cone, or its bounded-ratio version in \hyperref[calc:axis_types]{the finite-cone proof}. Both use only a bound $o(\sqrt T)$ for the adjoint charge.
+
+Let $a_j$ be the coefficients after these projections. The five vector and sixteen twisted derivatives are the Cartesian ones with their original Clifford constants. With the graded convention one obtains
+\[
+\begin{aligned}
+ \|\mathcal D_j a_j\|&\le C/T,\\
+ \mathcal D_j&=c_d p_d+c_b(p_b)+c_{Y_1}(p_{Y_1})+c_{Y_2}(p_{Y_2})
+                  +M^{\rm root}_j+\sum_i M_i^{(N_i)},\\
+ M_i^{(N)}&=(2|s_i|)^{-1/2}\mathcal M^{(N)}(Y_i)
+                           F(|Y_i|^2/s_i^2).
+ \end{aligned}\tag{218}
+\]
+
+Use the scalar function $F$ and root block of (159), the vacuum having zero root block. The matrix $\mathcal M^{(N)}$ is the physical linear letter matrix. To check the error size on the original input, off-diagonal fundamental coefficients $f x$ and moments $|x|^2$ on the output frames cost $C/\sqrt{TR}$ and $C/R$. The extra tilt costs $C/T$ as above. The root terms in (8) or (37), including $f p_{\rm slow}/T$, cost $C/T$ in projection by the $C\sqrt T$ derivative bound on the amplitude after the first projection. All frame derivatives are bounded by $C/T$. The fundamental kinetic and letter terms preserve the diagonal slots exactly before the tilt. Thus there is no unprojected fast derivative estimate of size $\sqrt R$ in the $f p_{\rm slow}/T$ term. Order $1/T$ errors in (218) are used only for compactness.
+
+\subsection*{The vacuum and the point $V=0$}
+
+For the vacuum, linearize each fundamental multiplier keeping $k_i=(2|s_i|)^{-1/2}$ fixed at each $d$. At fixed $d$ the two row squares separate. By (1) the $i$th controls its gradient and $k_i\mathcal M^{(1)}(Y_i)$. The differentiated coefficients in the $d$ square therefore cost $C/R$ times the sum of the row norms times the input norm. The nonlinear errors are small multiples $O((T/R)^2)$ of those row norms. Absorption gives
+\[
+\|\nabla_{d,b,Y_1,Y_2}a_0\|
+                    +\sum_i\|k_i\mathcal M^{(1)}(Y_i)a_0\|
+                       \le C/T .\tag{219}
+\]
+
+This also holds for an ordinary patch because the two-letter action there is exactly the same. In particular no norm concentrates on $Y_i/T=0$, by Hardy or local strong compactness in all the indicated variables. Off those sets the two one-letter components lie in the inactive planes in the limit, since $T^2/\sqrt R=(T/L)^2\to\infty$.
+
+In the charged case $b/T\to0$ in norm in the sense of vanishing mass off every fixed neighbourhood. In fact in squaring (218) the root derivatives are bounded by $C/\sqrt T$ and the fundamental derivatives by $C/\sqrt R$ including the $d$ derivative on bounded scaled supports. The squared potential controls $c(|b|^2+|V|^2 Q_V)/T$, where $Q_V$ projects off the inactive root column in (10). Thus
+\[
+\||b|a_1\|+\||V|Q_V a_1\|\le C T^{1/4}.\tag{220}
+\]
+
+To exclude a concentration at $V/T=0$ localize to the small cone of (91) in $b,V$. We describe the minor extension of (92)–(93) needed when $T$ can exceed $\sqrt R$. Use the linearized root with $k\asymp T^{-1/2}$ and linearized occupied row with $k_2\asymp R^{-1/2}$. The proof of (92) works for both varying coefficients by the separate bounded letter gradings. Each grading commutes with the other multiplier, so each differentiated column term costs $C/T$ times the norm of the \textbf{combined} transverse charge times the input norm. The row Bott term is treated by (11). For the nonlinear root errors use exactly the two weighted tests following (92), since $k_2\le C k$. For the fundamental error use the scalar weight $w=|Y_2|^2/R^2$ in the combined column problem. The linear multiplier square there is nonnegative and dominates its fundamental summand. The bounded differentiated terms cost $Ck$. In the following test use the projection off the zero-potential subspace of the fundamental letters for $Y_2\ne0$, denoted by $Q_2$. Thus on the active part $|M_{\rm lin}|\ge c k_2|Y_2|$, where $M_{\rm lin}$ denotes the linear fundamental multiplier. The matrix $w Q_2$ commutes with both potentials and with kinetic Clifford matrices. Its derivative is $O(T/R^2)$, also across zero in the Lipschitz sense. With $D_{\rm col}$ the combined linear column charge,
+\[
+\|w M_{\rm lin}a_1\|^2\le
+       C\|D_{\rm col}w Q_2 a_1\|^2+C k\|w Q_2 a_1\|^2 .
+\]
+
+On $|Y_2|>A\sqrt k/k_2$ absorb the last integrand for fixed large $A$. Below that bound $\sqrt k\, w\le C_A T^{-3/4}/R\le C_A/T$. Commuting the weight out now gives an absorbable $O((T/R)^2)$ times the linear energy norm, plus $O(1/T)$. This proves the required $C/T$ bound for the combined linear column operator, for which the closed shear in (91) is valid. In particular it gives, after shear, the inequalities for $q a$ and $q^*G a$ in the equivalent metrics there.
+
+Here is a local version of the concentration test. If an atom at $V/T=0$ were present, cut to $|V|<2\eta T$ with a fixed small cutoff in $b/T$ and fixed margins in the remaining scaled coordinates. The scaled graph bound is at most $C(1+m_\eta/\eta)$ where $m_\eta$ is the original norm on $\eta T<|V|<2\eta T$ in the larger patch. Use the reference spectral cutoff at $K/T$ after shear. Its norm into $|V|<2\eta T$ is bounded by $C\eta K$ by (1) and Hardy, uniformly in $d$ and all spectator coordinates. Pairing as after (93) gives for this cut field $a$
+\[
+c\|a\|^2\le C\eta K\|a\|^2+
+                         C(1+m_\eta/\eta)\|a\|/K .
+\]
+
+Take $\eta K$ a fixed sufficiently small constant. Along continuity radii after passing to the limiting measure, $m_\eta\to0$ as $\eta\downarrow0$, which contradicts the atom. The capacity to take $K$ large at fixed $\eta$ comes from the projected estimates, with $T$ sent to infinity first.
+
+\subsection*{What is left when $|V|\asymp T$}
+
+On these charged patches (220) and the Bott projection of (164), with $T$ in place of the root scale there, give $a_1=G_\Delta a+o(1)$ in norm, and the projected version of (218) with no $b$ derivative and with root matrix $k\mathcal M_V F(2|V|^2/\Delta^2)$. For explicit error accounting, in the proof of (164) cut $b$ to $A T^{1/4}$, cost $C/(A T^{1/4})$. The difference between the true matrix and the sum of the linear row matrix and the stated column matrix costs $C_A/T$ by (220). The extra fundamental term has no $b$ dependence and anticommutes with the Bott operator. The squared estimate used for (164) therefore applies with the present right side $C/T$. Remove the cutoff in the final projection by Gaussian moments. Project further to the inactive root column, discarding norm $O(T^{-3/4})$ by (220). The price of its derivative is $C/T$. The remaining operator is the free $d,Y_1$ sum and the two-letter real operator in $Y_2$, up to $O(1/T)$ on these local frames.
+
+Linearize the fundamental term as above, now using only the fundamental square with derivative bound $C k_2$. The commutator with $p_d$ is controlled by its own bounded grading. Thus for the remaining amplitude $a'$,
+\[
+\|\partial_d a'\|+\|\nabla_{Y_1} a'\|
+           +\|(c_{Y_2}(p_{Y_2})+k_2\mathcal M^{(2)}(Y_2))a'\|
+                       \le C/T .\tag{221}
+\]
+
+By the scaled (U) of \hyperref[calc:threshold]{the transverse calculation} the orthogonal complement of the normalized line $\kappa_{s_2}$ has norm at most $C(\eta+L/T)$ on $|Y_2|<\eta T$, and its gradient in $Y_2$ is bounded by $C/T$. Here the derivative of the line in $d$ has norm $O(1/R)$ by (97). Its tail off any fixed scaled tube vanishes. Thus the coefficient on the line is locally precompact in $d/T,Y_1/T$. Off $Y_2/T=0$ the remaining part is locally precompact and has just the inactive volume of the second row. Indeed the complementary potential estimate on this part follows from its gradient and charge bounds, and the ratio of $1/T$ to the local potential is $O((L/T)^2)$. This proves that there is no intermediate loss in the light variable.
+
+\subsection*{Equations on the scale $T$}
+
+Use lower-case scaled arguments below, writing $t=d/T$, $v_i=Y_i/T$, $v=V/T$. All limiting densities are the corresponding Lebesgue densities with the constant cover multiplicity. The following are the three possible equations on the open patches.
+
+1. The vacuum gives the flat five vector directions and independent projected one-row operators $D_{E(v_i)}$ on the two twisted rows. The equations agree on the oriented ordinary cover by (37) and extend over $b=0$ off the total origin by the four-dimensional test cutoff. Use the product core removing $v_i=0$. The upper bounds on shells are those of (205). Thus the vacuum is zero by (208).
+
+2. The charged moving part gives $c_d p_t+D_{E(v)}+c_y(p_{y/T})$ on $t>0,\ v\ne0$ with the constant volume line. Both $v_1=0$ and $v_2=0$ are omitted in the full-rank test. On $v\ne0$ they are disjoint and each is removable by real codimension eight. The inactive volume degree of the empty row is zero.
+
+3. The charged part on $\kappa_{s_2}$ gives $c_d p_t+D_{E(v_1)}$ on $t>0,\ v_1\ne0$. The polarizations of the remaining gaugino belong to the same relative module as in (33).
+
+For the first two equations one can use (215)–(216) with $W=T$ on the open full-rank sets, first cutting the normal root tails inside the chart. The original root calculations (35),(17) give the kinetic terms. On their leading tests the finite coefficient is in the inactive space of the diagonal data. Its difference from the full moving space tends to zero by the root moments and the derivative bound there. Projection therefore gives exactly the indicated connections. The even involutions and graded tensor products preserve the unused spin conventions.
+
+For the third equation test the original operator against the normalized leading root column and $b$ ground of (17) with the \textbf{exact} diagonal fundamental frames and the light line of (139). Use a scaled cutoff to a small fixed $Y_2/T$ tube. The tail across its scaled transition tends to zero, including the cutoff derivative after scaling the charge. The light derivative and the exact diagonal frequency cancel up to $O(1/R)$ by \hyperref[calc:light_colour]{the direct line test following (140)} with (97), with $|s_2|\asymp R$. All the original adjoint terms at order $1/T$ have the same compression as in (17) and (169). Here the only rapidly varying new factor is the light line. The $V$ and central derivative combine to give exactly its diagonal $Y_2$ derivative with its own constant Clifford matrix. Differentiating the smooth column in $V$ gives the projected connection in $Y_1$ at $Y_2/T=0$. Any derivative of that column multiplying the second-row kinetic Clifford has zero expectation on the light line since that Clifford reverses its grading. Frame derivatives in $d$ from the light dilation and the diagonal fast oscillators cost $O(1/R)$. The $f p_{b,V}/d$ errors on differentiating the normalized test have norm $o(1/T)$ since the derivatives of the ordinary ground and light line cost $O(T^{-1/4})$ and $O(L^{-1})$, respectively. The $x_i p_{x_j}$ tilt and fundamental spin tilt divided by $d$ cost $O(1/T)$ but have zero charged-to-charged diagonal by the single root Clifford changing the weight. The $fx$ and fundamental moment terms cost $o(1/T)$. All statements here about bounded scaled outputs can use the leading frame since the inactive root mass vanishes there, the row kinetic term cancels the linear row matrix, and the nonlinear error on the inactive column ground is $O(T^{-7/4})$. Outputs with zero diagonal pair to zero by the local strong comparison (219)–(221), taking the tube small after differentiating. This proves the third equation. The opposite orientation or reversed scalar sign has the corresponding relabeling, with no duplication of the charged sector.
+
+Both charged limits still require the boundary at $t=0$. In particular a decaying solution on a half-space cannot be excluded by the interior equations alone.
+
+\calculation{When a single twisted eigenrow is large}{profile_small_row}
+Let $T$ be the radius in (205). Use the chart at a pure twisted rank-one direction with $|Y_1|\asymp T$ and second row small. Thus the conventions are (173), but the large row is now $o(R)$, with $L=R^{1/4}\ll T$. The central scalar $s$ is fixed on a fibre of size comparable with $R$. Denote the frozen charge by $D_{\rm fr}$ and (18) by $D_z$. Retain the original unit Cartan metric and bracket as in (173). This note proves the following exclusion on the fixed enlarged primary annulus:
+\[
+\|{\bf1}_{\rho\le A L}u\|\to0,\qquad
+             \rho^2=|z|^2+|Y_2|^2,\qquad A<\infty .\tag{222}
+\]
+
+The statement applies after cutting to a smaller chart. The next test will concern $L\ll\rho\ll T$.
+
+\subsection*{The adjoint bound in a diagonal frame}
+
+On the primary chart $|f|+|z|+|Y_2|<c_0 T$ one has the bounds (213). We also use the following local version, including localizations in $(Y_1,z,Y_2)$ with derivatives of size $O(1/L)$. Denote the norm bound by $m$ and the bound on $\|D_{\rm fr}u\|$ by $e\le C m/L$. Then
+\[
+\|A_F u\|+\|B_0 u\|+\|p_y u\|\le C m/L,\qquad
+                        \|f u\|\le C m/\sqrt T .\tag{223}
+\]
+
+As in (213) first truncate $x$ to a bounded set. The first three bounds are the same mixed estimate. For the fourth one can use the Cartesian adjoint square \textbf{without} a fixed auxiliary representation. The orbital cross term after the colour constraint contains the additional fundamental rotation contracted against $\sigma'$. In expectation it costs at most $C T(\|u\|^2+\|x u\|\,\|p_x u\|)$. The second factor is bounded by $C m^2$ by the fundamental square, since $\|p_x u\|\le C(\|A_F u\|+\sqrt R\,m+R\|x u\|)$. The homogeneous adjoint potential in the chart controls $cT^2|f|^2$. For detail, its terms linear before squaring in the sixteen $f$ variables at $z=f=0$ are the isometric mass terms in (19) times the large length. For small ratios the other terms in those same labels cost $C(|z|+|f|)|f|$, since the $f$-independent potentials belong to the disjoint active labels of (18). Absorb these perturbations. The spin terms cost $CTm^2$, giving (223), also $\|\nabla_Zu\|\le C\sqrt T\,m$ in Cartesian variables.
+
+Take the full two-letter diagonal frame $\mathcal F$ as before (217), independent of $f,w$ and with data $(s_i,Y_i)$. We also use the subframe $\mathcal F_*$ retaining only the inactive flips on the first row and all letters on the second. If $n$ is the number of first-row flips, the dynamical weight on the inner problem is $n-1$ for $s>0$, reversed for the opposite sign. Indeed the first fundamental weight is $1-n$ with the first sign. Use smooth first-row frames on a patch, with derivatives of size $C/T$. They are taken in fixed Cartesian twisted labels, so a rotation of the moving complementary quaternion of the \textbf{adjoint} need not rotate the first fundamental frame.
+
+Here are the norm comparisons needed below. On supports $|w|\le B$, the discarded norm from the full diagonal frame is bounded by $C m(L^{-1}/\sqrt R+(B+T^{-1/2})/R)$, and that from $\mathcal F_*$ by
+\[
+C m(L+B)/T .\tag{224}
+\]
+
+For the first assertion the exact diagonal fast square has gap $cR$ off the subspace with the first oscillator unexcited in total central weight zero. The difference from $A_F$ is bounded by $C(|w|+|f|)|x|$. For a direct bound without a mixed moment on the original $u$, use the gap by \textbf{duality}. On the complement let $v$ be the inverse of the diagonal fast operator applied to an arbitrary unit vector in that complement. Then $\|v\|\le C/\sqrt R$ and $\||x|v\|\le C/R$ by its oscillator square, since total fundamental orbital charge is bounded on this sector and the two scalar entries differ by $o(R)$. Explicitly the common magnetic cross term is bounded by $C R\|v\|^2$, and the other is a small multiple of $\|p_xv\|^2+R^2\|xv\|^2$. Pairing with the difference term puts $x$ on $v$ and uses (223). For the second assertion the gap on the omitted part of the full diagonal frame is at least $c T/\sqrt R$ in absolute supercharge, since $|Y_1|\asymp T$ and every active first-row occupation costs at least $c T^2/R$ in the square. Use the same inverse argument, now with the finite frame bound $\||x|v\|\le C\|v\|/\sqrt R$. This proves (224). In particular no estimate with the heavier gap $\sqrt R$ on every discarded state of $\mathcal F_*$ is made.
+
+For either frame apply (45) to the projected adjoint coefficient as before (218). In (30) a tilt acting on the fundamental has bounded norm against the columns and is divided by $|V|$. Derivatives of $\mathcal F_*$ cost at most $C/T$, and the coefficients of the derivatives of its arguments are bounded in the chart. Thus the projected adjoint graph norm is $O(m/L)$, allowing the bounded replacement of tilt by the reference auxiliary matrices. With $W_f$ the isometry of (46) and $a=W_f^*\mathcal F_*^*u$, one gets
+\[
+\|D_z a\|+\|\partial_{Y_1,Y_2} a\|+
+      \sqrt T\|(1-W_fW_f^*)\mathcal F_*^*u\|\le C m/L .\tag{225}
+\]
+
+Here and below the high norms of (45) are available with the same bound. In particular the derivative $\partial_V$ at fixed $y$ on the entire projected input, before $W_f^*$, has this bound by (47). No order-one transfer of a derivative through an uncontrolled colour projection is involved.
+
+\subsection*{The actual interaction on bounded normal balls}
+
+For (222) take $m=O(1)$ with fixed primary cutoffs and $e=O(1/T)$ before the small-scale cutoff. Cut to $\rho\le 2A L$ with transition cost at most $C/(A L)$, $A\ge1$. On this support (224) gives discarded norm $O_A(L/T)$ and (225) holds. Use a fast cutoff $|f|\le\delta T$ with a fixed small $\delta$, then let $\delta$ decrease. The tail is harmless by (223). The analogue of (176) reads
+\[
+L\left\|\left(D_z+c_1(p_{Y_1})+c_2(p_{Y_2})+
+         \frac{\mathcal M_{Y_2}+\mathcal M_w^{\rm off}}{\sqrt{2|s|}}
+                    \right)a\right\|
+       \le C/A+C_A\delta+o_{A,\delta}(1).\tag{226}
+\]
+
+These are the \textbf{same} two letters and the third quaternion of (171). The $c_i$ are the respective twisted kinetic Clifford matrices. The four diagonal real labels are grouped by colour, with one copy for each handle. In this formula on the full $w$ space $\mathcal M_w^{\rm off}$ is the linear projected transfer in (176), before passing to the circle slice of (22).
+
+To check (226), in (50),(52) the small ratios are now $O_A(L/T)+O(\delta)$ and the differentiated frame cost is $O(1/T)$. The bounds (225) give the claimed small error after multiplication by $L$. The projected fast $f x$ and moment terms cost $O(1/\sqrt{TR}+1/R)$ by putting $x$ on the Gaussian columns and using (223). The $w x$ term on discarded input costs $O_A(1/L)$ times that discarded norm. On retained input the first heavy frame differs from the polarized one in fixed oscillator variables by $O(T/R)$, and its complementary quaternion from the one for $V$ by $O_A(L/T)$. The light coefficient changes by $O_A(L/R)$ in its scaled frame. The row $s_2$ may be replaced by $s$ in the coefficient at the displayed accuracy. These estimates leave exactly the coefficient computed after (176), including the relative factor $1/\sqrt2$ on $w=(w_1,0)$. In a smooth complementary frame the leading formula can be taken \textbf{independent of $Y_1$}: use that frame for the two first-row inactive components, and a fixed frame for the second. The surviving transfer only trades a second-row boson and a first-row flip. The reversed polarization conjugates the colour module and gives the same estimates.
+
+First let $A$ tend to infinity sufficiently slowly, with the fast cutoff also chosen slowly, so the residual in (226) is $o(1)$ in the displayed units. The $Y_1$ derivative separates by the squared norm, since all other coefficients in the leading expression are independent of it. The large-row variable can be frozen for the test of a positive fraction on a bounded scaled set by the squared-norm selection after (176). In particular on $|w|\asymp L$, $|z|+|Y_2|\le C L$, there is no limiting norm. Indeed on this end (20)–(23),(225) give local compactness on the four-dimensional cover together with the $Y_2$ derivative, with the same normal insertion for all three charges. On the punctured cover the limiting transfer is (210) in the raising complex, with the full set of letters before any inactive projection. It is precisely (171) on $\mathbb H^3$ after the two-colour counting of (176)–(177). Across the missing four-dimensional normal the test cutoff costs $O(\epsilon)$ in norm. The resulting global $L^2$ zero vanishes by (171). This proof uses $L/T\to0$ throughout and only requires (224) at fixed $A$ before the diagonal choice.
+
+\subsection*{Finishing the small ball estimate}
+
+Use (226) again. On each fixed enlarged $\rho/L$ ball the $w$ transfer can now be dropped in the scaled norm, by the previous exclusion and boundedness of $|w|/L$ there. One may take a new diagonal sequence of cutoffs $A\to\infty$ so this error tends to zero as well. The remaining squares add. Hence
+\[
+L\|D_z a_n\| + L\|T_{2-n}(s)a_n\|\to0\tag{227}
+\]
+for each $n$, with the one-row charge of (179) and fixed $s$. For $n=1$ the one-letter bound (1) after dilation excludes norm in any bounded $Y_2/L$ ball. For $n=0,2$ use (203) on the two charged sectors. Choose $\chi$ equal to one up to $A L$, decreasing linearly in logarithmic radius to zero at $2^N A L$. By (203), also after summing spectator norms,
+\[
+ \|\chi a_n\|\le C(1+2^N A L)\|D_z a_n\|+C\|a_n\|/N .
+\]
+First let $L$ increase at fixed $A,N$, using (227), then let $N$ increase. This proves (222) on the entire inner ball.
+
+\calculation{Looking inside the rank drop on a smaller annulus}{profile_nested}
+Suppose there is an atom at $\rho/T=0$ in the large-row chart after the first shell selection. By (222) use (206). Keep
+\[
+L\ll U\ll T\ll R,\qquad
+       \eta=(Y_1-Y_*)/U,\qquad y_2=Y_2/U .
+\]
+
+The centre satisfies $|Y_*|\asymp T$ and we take a convergent subsequence of $Y_*/T$. All compact scaled tests here have bounded $\eta$ and stay in a fixed enlarged patch of the large row. Work with the original Cartesian densities, absorbed as in (45), and the unitary dilations for the \textbf{actual} slow variables of each limit. The normal radius is $\rho=(|z|^2+|Y_2|^2)^{1/2}$. The goal in this section is to list all possible fields preserving the mass on the selected cell. The normal growth in (208) will exclude them once the equations at $d/U=0$ are known.
+
+Cut to compact $\eta$ and positive compact normal annuli with fixed margins. Norms and $U$ times the graph norm are bounded there. We may also cut to $|f|\le c U$ for each fixed $c>0$ with a larger such margin. Indeed the transition has vanishing norm by (223), so this does not change the zero equation on interiors. Throughout, $D_z$ means (18), the signed scalar coordinate there is called $d$, and the reference sign is $s>0$ with a large first twisted entry. Reverse the circular conventions on the other ray.
+
+\subsection*{The part with a vector of size $U$}
+
+Work on $|(d,b)|\asymp U$. Use the diagonal fundamental frame $\mathcal F_*$ of (224), the heavy adjoint vacuum $\Pi$ of (29), and the charged or neutral circular low frame $W_{\rm vec}$ for the $w$ oscillator of (20)–(21),(42). The second frame is at the actual $d,b$ and is independent of $w$. The order of the normalized insertions is the reverse of the projections. The remaining inner charge is $q=n-1$, where $n$ is the number of inactive first-row flips. The frames have vanishing discarded norm:
+
+\textbullet\ In (224) use $B=O(U)=o(T)$. In (225) replace $W_f$ in ordinary norm by $\Pi$. In fact $W_f$ and $\Pi$ agree up to a smooth unitary on the slow factors at $w=0$, and both tend to the insertion at zero ratios, with a common phase at zero. Choose the canonical slow identification there. All scaled coefficients have bounded derivatives near zero. Thus the change costs $O(U/T)$ in norm.
+
+\textbullet\ To locate the mass before replacing $W_f$, apply (20) to the amplitude of (225), which has $\|D_z a\|\le C/L$. Its scaled position support has $|z|\le C U$ on the annulus. On the vector side the rough square gives $\|w a\|\le C/\sqrt U$. In the neutral sector the circular gap above the vacuum is at least $c U$ in the square. In the charged sector the minimum is a constant times $\sqrt{d^2+|b|^2}\mp d$ and the gap above the first excitation is at least $c U$. The terms beyond the oscillator square and slow Laplacian are nonnegative or bounded by $C|w|$ in the square. Thus only the specified columns remain, the charged part on $b/U=0$ with $d$ of the allowed sign. Vanishing of the discarded norm and concentration persist after the $O(U/T)$ change in ordinary norm. The quantitative $w$ moment need not transfer by that argument. Below, the small powers of $w$ are estimated on the projected output slots directly.
+
+Write $h_n=W_{\rm vec}^*\Pi^*\mathcal F_*^*v$ on the corresponding patches. For charged sectors take a small fixed $|b|/|d|$ cone. The following is the needed improvement over (225):
+\[
+\left\|\left(c_d p_d+c_b(p_b)+ c_1(p_{Y_1})+c_2(p_{Y_2})
+            +M_{{\rm vec},q}+M_2^{(2-n)}\right)h_n\right\|
+                    \le C/U .\tag{228}
+\]
+
+The neutral vector multiplier is zero. The other two are the signed versions of the exact row matrix following (20). $M_2$ is as in (218). In particular the light derivative is retained at its true size. We verify the compression carefully because an error $O(U/T)$ times a derivative of size $1/L$ would not be sufficient.
+
+In the diagonal projection of $B_0$ use (30), moving the tilt generators onto the fundamental columns as for (225). Their cost and the derivative of the diagonal columns are $O(1/T)$. Before the vector projection the bound on $\partial_V$ of $\mathcal F_*^*v$ is $C/L$ by (45),(47),(225), and the one on its $\nabla_z$ is $C\sqrt T$ by the adjoint square or (44)–(45). These statements do not use differentiability of a selected singular vector. The $p_y$ bound is the same as for $\partial_V$. On the $\Pi$ and $W_{\rm vec}$ output slots, $|f|,p_f$ cost $C/\sqrt T,C\sqrt T$ and $|w|,p_w$ cost $C/\sqrt U,C\sqrt U$ respectively. Derivatives in $d,b$ of the columns cost $O(1/U)$ and in the large row $O(1/T)$.
+
+1. In the heavy terms use the oscillator (29). The fast operator annihilates $\Pi$. The difference $A(v,z)-A(v,d,b,0)$ of (48) costs $C/\sqrt{UT}=o(1/U)$ here. Its coefficients against $p_f,Tf$ are $O(|w|/T)$ by smoothness, while $w$ costs $O(U^{-1/2})$ on the two columns. For factors with fast derivative this bound is by integration in $f$. The remainders with $|f|^2$, $f p_f/T$, and density and spin terms cost $C/T$. The change of the inverse tilt matrix from one in the $P^0$ term costs at most $C(T^{-1}+U^{-1})T^{-3/2}$ there. The $f p_z/T$ terms cost $C T^{-3/2}\sqrt T$. On the simultaneous right orbital rotations $\mathcal L_w/T$ move the derivative to the normalized vector frame. Its generator is bounded there by the Gaussian moments, and the differentiated tilt coefficients remain bounded before division by $T$.
+
+2. For the $p_V$ terms beyond the constant Cartan coefficient, the exact small factor in (30) is $C(|h|+|w|)/T$, with $h$ the fast twisted component of $f$. Here $p_V$ refers to the derivative of the base at fixed frame coordinates. The changes of frame in $p_V^\nabla$ were included in the preceding point. Thus projection bounds this error by $C(T^{-1/2}+U^{-1/2})/(T L)$. The constant Cartan Clifford matrices pass through the bare heavy vacuum. This is the reason for using $\Pi$ directly at this step. The central derivative has constant coefficients throughout.
+
+3. The diagonal fundamental fast action preserves the retained columns exactly. The extra terms $|x|^2,(|f|+|w|)|x|$ cost $C/R+C(T^{-1/2}+U^{-1/2})/\sqrt R=o(1/U)$ on projection. For $D_z$ the kinetic Clifford generators pass through $\Pi$, and the frozen vector operator preserves the indicated low slots. The quadratic moment costs $C/U$, including on discarded input. Commuting the remaining derivatives through the vector frame costs $C/U$. This proves (228) without a small derivative assumption on the incoming field in $Y_2$.
+
+In the charged cases the row oscillator $c_b(p_b)+k\mathcal M_b$ has $k\asymp U^{-1/2}$. Its nonlinear error on the complement of its ground is absorbed in a small fixed cone, and on that Gaussian costs $C U^{-7/4}$, by (11). The light multiplier is linearized by the weighted argument after (220) with only the light square, now in the range $|Y_2|\le C U$. These two operators use distinct variables. At fixed $d$ their squares and the $Y_1$ square add. In the $d$ square the derivative of $k$ is controlled by (11) and that of the light coefficient by its bounded grading, as in (221). The neutral case has independent free vector derivatives. Consequently the sum of norms of $\partial_d$, $\partial_{Y_1}$, the row operator (or the free $b$ derivative), and the light charge on $h_n$ is at most $C/U$. The charged row projects to its Bott line with discarded norm $O(U^{-3/4})$.
+
+In the second row use (1) for a single letter, (U) after projection off $\kappa_{s_2}$ for two, and the flat derivative for none. All gradients off the line are bounded by $C/U$. Hence only the two-letter row can concentrate at $y_2=0$, and then exactly on the normalized line, as after (221). Derivatives of that line in $d$ are $O(1/R)$. Off $y_2=0$ the row lies in the corresponding inactive exterior power, by the factor $(L/U)^2$ on inversion of the active potential. Local strong compactness follows in \textbf{all} the remaining scaled variables, including $\eta$.
+
+The kinetic limits, with the term $c_1(p_\eta)$ in every case, are
+\[
+\begin{array}{c|c|l}
+   n&\text{domain in the normal variables}&\text{normal expression}\\ \hline
+   1 &(d,b)/U\ne0,\ y_2\ne0&
+                    c_{\rm vec}(p_{(d,b)/U})+D_{E(y_2)}\\
+   0,\ 2 & t=d/U\ \text{on its allowed ray},\ y_2\ne0&
+                    c_d p_t+c_2(p_{y_2})\\
+   0 & t>0,\ \text{normalized second row}&c_d p_t .
+ \end{array}\tag{229}
+\]
+
+The first heavy row supplies fixed multiplicities in the chosen tangent chart. To identify these equations, test with the leading normalized columns on compact interior patches. The errors itemized above of order $o(1/U)$ vanish, also on tests, since the differentiated light profile costs $O(1/L)$ in $Y_2$. The heavy connection is $O(1/T)$. The only vector terms still of order $1/U$ are those in (18). For its neutral coefficient use the zero connection and zero moment mean following (42). On the charged coefficient one can use the corrected test (21), which intertwines the additional independent kinetic terms with their Clifford signs. Equivalently the uncorrected leading test has bounded scaled residual whose ground compression is just the ray derivative by (21) in weak pairing. The high correction in (21) is internal to the vector variables, commutes with the independent Clifford family by evenness with the graded insertion, and satisfies the same scaled bounds on Gaussian moments used here. One may instead move $D_z$ to the corrected test and keep all terms of (30) on the leading test after estimating their projections. The light diagonal derivative and letter cancellation on the line have unscaled residual $O(1/R)$ by \hyperref[calc:light_colour]{the direct line test following (140)} with (97). On the moving rows the derivative is exactly the projected connection, since the fast vacuum frame varies by $O(1/R)$ in these directions and the two-fold exterior power is parallel. No first-row frame derivative survives. This verifies (229).
+
+The first equation extends across the omitted five-plane normal origin $(d,b)=0$ away from the joint normal origin by the derivative cutoff in five dimensions. Apply (208) with its free five-dimensional factor and the one-row twist. The first limit vanishes. In line two the missing $y_2=0$ for fixed nonzero $t$ is removable by the eight-dimensional cutoff. For lines two and three the boundary at $t=0$ will be tested separately.
+
+\subsection*{The four-dimensional end and the inner kernels}
+
+On compact patches of the annulus with $|w|\asymp U$, (224),(225),(20) imply that the limiting directions have $(d,b)/U=0$ and the two quaternionic rows $w_i/U$ real parallel. On this locus $f/U=0$. In a local circle representative put $w=(w_1,0)$. The least singular value of the Fermi map is at least $c U$ on a fixed small scaled neighbourhood of each such compact set, by (210). The same bound holds if $|Y_2|\asymp U$ and $|z|+|f|<c' U$ with sufficiently small $c'$. Indeed first project off the heavy image, using $U/T\to0$, and use the lower bound for the displayed linear normal map. Small deviations in $f/U$ and in the parallel-row condition are allowed by the singular-value Lipschitz bound.
+
+We can thus apply (215) with $W=U$ on both sets. On the bounded finite Landau coefficients of that argument we have \textbf{uncompressed} $B_0,p_y$ norms $O(1/U)$. Apply (45) on the adjacent large-row patch, writing $a$ for its $W_f$ coefficient. In these coordinates
+\[
+\|D_z a\|+\|\partial_{Y_1,Y_2} a\|\le C/U,\qquad
+   U\, W_f^* B (W_f a+H_f)
+          = U(D_z+c_1(p_{Y_1})+c_2(p_{Y_2}))a+o(1).\tag{230}
+\]
+
+Here $B$ means the kinetic sum in (215), and $H_f$ the remainder in (45). The second formula is an identity to the displayed accuracy in norm, \textbf{prior} to the inactive projection. Indeed use (50),(52) with $|z|,|f|\le C U$ and the heavier scale $T$. Their derivative error after scaling is $O(U/T)$ and so is the bounded zeroth-order error. The central derivative commutes with the insertion. Gaussian tails can be cut off in $f$ near $cU$ with vanishing error. In (50)–(52) one can equivalently use a fixed sufficiently small angle and then let the angle decrease after taking the limit. The constants in (45) are independent of that choice below a fixed angle. In testing (230) the zero equation is available only against (216). The velocity bound for the full coefficient is what permits replacing those tests up to $o(1)$ in ordinary norm.
+
+For $|w|\asymp U$ use (22)–(23) on (230), now with $\eta,y_2$ as additional scaled variables. The fixed normal oscillator is common to all residual weights, so there is strong local compactness after projection in the full direct sum. The inactive projection on these placements tends to the exterior square of the complementary space to (210). Indeed the normal moments are $O(U^{-1/2})$ for the four-dimensional end, and $O(T^{-1/2})$ for the heavy oscillator. Changes divided by $U$ tend to zero. The heavy image at the centre of the tangent chart is fixed to accuracy $O(U/T)$. After the circle representative has been chosen, the charge components are exactly the exterior-power decomposition across the two rows. By (23) the removed circle derivative has zero compression and the orbit unitary density is independent of the charge. Thus testing (230) by (216) gives the free tangent term and the normal Dirac operator on
+\[
+(w_1/U,y_2)\in\mathbb H^3
+\]
+twisted by the projected exterior square just described. The $w_1=0$ set off the joint origin is removable on the cover by real codimension four. Its smooth-link angular estimate follows from (210) and (58). It has the growth in (208), hence vanishes.
+
+After excluding the vector limits as well, any remaining norm has $|Y_2|\asymp U$ and $|z|/U\to0$. On this locus apply the second full-rank case of (230) and then (55) at scale $U$ with (42). For each fixed small angular transition the norm tends to zero by the two preceding exclusions. Only the finite inner kernels remain. By (203) only $q=0$ is possible, with one inactive letter on each row. The amplitudes are locally precompact in $\eta,y_2$ by (230). To identify their equation, take compact tests in $z$ and project the bounded weak limit of $U D_z a$ off the kernel as in (57). In (216) on fixed compact tests the moving projector tends to the first-row constant plane and the second-row plane $E(y_2)$, independent of $z$. It preserves each inner charge, so projection to the inner kernel is legitimate by testing first on compact $z$ supports and exhausting them in $L^2$. The inner frame varies on the $T$ scale, so its connection contributes $O(U/T)$. The normal equation is just $D_{E(y_2)}$ with the free tangent term and fixed multiplicity. It vanishes by (208).
+
+Every limiting norm in this argument satisfies (208) by (206), with at most constant factors from the neighbouring shells and a slightly larger base ball. This follows on compact subsets by the normalized fast and row placements and then by exhaustion, including for the line and inner kernel by approximating their fixed $L^2$ factors. In particular the doubling to a cover costs only a fixed factor in norm. Once the two charged equations of (229) extend by reflection, (208) will therefore contradict the first line of (206).
+
+\calculation{Reflection tests on the two larger scales}{profile_reflection}
+We apply the trace space (66) of the \textbf{relative} thirteen-dimensional problem. In all the charged limits after (221) and in (229) the weak equation extends across the endpoint by the involution that is positive on the relative $C$ plane and negative on its $H$ plane. This is a statement about the relative gaugino. The central gaugino in the proposed final channel is a different factor.
+
+\subsection*{A moving second row}
+
+On the primary annulus, work first near $d=0$ at $V/T\ne0$ and both diagonal entries nonzero in scaled variables. Use (215) with $W=T$ and (216) on an inner test of (33) times the smooth normalized inactive fundamental coefficient. In the large-row coordinates the coefficient may be taken at the diagonal values of $Y$ for the specified occupation. It is independent of $z$ at fixed $V,y$. The angle patch can be chosen so that $\ell\gtrsim T$. Variations in the small row directions $w,f$ cost at most $C(|w|+|f|)/T$ in the moving projector. This costs $O(\delta)$ or less in (216) for the test supported on $|z|\le 2\delta T$ and the exact normal vacuum of (46). In applying (33) to $B$ the coefficient has the correct auxiliary weight throughout. Its smooth derivatives cost $O(1/T)$ times an inner test of norm $O(\sqrt\delta)$, just as the central derivative on its smooth scaled argument. The outer tests are those of (17) on each fixed interior, or of (40) after the matching. Thus the weak equation extends across $t=d/T=0$ by the reflection proof of (40). The omitted loci $v_i=0$ at $v\ne0$ are removable by the two codimension-eight cutoffs even after reflection. This gives the whole-line product with the $V$ column twist and the free central twisted factor.
+
+On the smaller scale in (229), work near $d/U=0$ with $Y_2/U\ne0$. On $|z|<2\delta U$ use (230), for which $\ell\gtrsim U$ on a small fixed patch with the fast cutoff. Test the equation on $D_z$ by the exact trace solution $\Phi_a$ with cutoff at $|z|/U\asymp\delta$, normalized by $U^{-1/2}$, and use the indicated fundamental inactive volume or empty factor at $w=0$. The charge is $-1$ or its reflected partner. Use smooth tangent and second-row tests. The discrepancy of the moving projector in (216) is $O(\delta)+o(1)$ by (210), because $y_2$ stays away from zero. To be explicit, insert $W_f$ on this test to return to (216). Near zero ratios its range and identifications converge to those of (19). Its fast moments cost $O(T^{-1/2})$, and it acts trivially on the fixed auxiliary labels. The term with the derivative of the cutoff in $z$ is tested only after passing to (230), with the error from (216) paired against the \textbf{undifferentiated} test. The cutoff derivative selects the normalized vector placement by (24) and (21). The other terms cost $O(\sqrt\delta)$ in norm. The normal shell bounds needed here are on a fixed annulus since $y_2\ne0$. This proves reflection of the second line of (229). Across the missing $y_2=0$ the through-zero equation on the product extends by the codimension-eight cutoff on compact sets off the joint normal origin. The flat product in nine normal dimensions now satisfies (208).
+
+\subsection*{When the second row is on its line}
+
+Use $P=T$ on the primary scale and $P=U$ on the smaller one. Here $P$ denotes a length. Work in a large-row patch at $Y_2=0$. The base for smooth amplitudes is $Y_1/T$ on the primary annulus and $\eta=(Y_1-Y_*)/U$ on the smaller one. Keep their supports compact in a fixed patch. In the notation of (173) the allowed ray has $d>0$ for the reference sign. The other sign follows by conjugation and reflection of the circle.
+
+The input $v$ denotes (205) with fixed outer chart cutoffs, or (206). On a slightly enlarged base support and $|z|+|Y_2|<c_0 P$, write $M$ for a bound at least one on its norm, including the $w$ and $Y_2$ cutoffs specified below. On the primary scale $M=O(1)$. On the smaller scale we may take
+\[
+\big((P/T)^\epsilon+P^{-\epsilon}\big)M\longrightarrow0,\qquad
+                       P\|D_{\rm fr}v\|=o(1)\tag{231}
+\]
+there, by (206). The equation in (231) concerns the region before adding the cutoffs. On the primary scale use the zero residual on a smaller patch in (205). On both scales the norm on $\rho\asymp h\le c_0 P$ is at most $C(P/h)^\epsilon$, by bounded norm or (206), for every dyadic $h$. It is the two different bounds, on individual shells and on the full inner ball, that will be needed below.
+
+Take a compact smooth section $a$ of the relative trace plane (66) in the chosen base patch, including the inactive root column and the free factors of the corresponding equation. Use the exact $D_z$ solution $\Phi_a$ of (24) in the bracket convention stated at (187), with the same ray normalization. Write $r=|z|$ in this proof. Place
+\[
+P^{-1/2}\chi(r/(\delta P))\,\omega(|w|/L)\Phi_a(z)\tag{232}
+\]
+by the exact normal isometry $W_f$ of (46), the first-row no-letter vacuum and the \textbf{exact} second-row frame with the first oscillator unexcited on the normalized $\kappa_{s_2}(Y_2)$. Use the unitary base density and cut in $Y_2$ at $\delta P$, with cutoff one below $\delta P$ and zero above $2\delta P$. The cutoffs $\chi,\omega$ have the same convention. Use a fixed fast cutoff in $f/T$ inside the chart. The columns have arbitrary polynomial decay in the fast variables. Smooth compact graph approximation is permitted for fixed parameters. We can take the coefficient frames in the $V$ direction to be their $Y_1$ values up to the smooth change in (187), with derivative cost $O(1/T)$ beyond the specified scaled test variation. The transverse letter line itself uses \textbf{fixed Cartesian labels}. We do not differentiate a truncation of a formal large-$d$ expansion at $d=0$.
+
+Here and in the following estimates the outputs are multiplied by $P$. Our claim is that the only contribution that remains in pairing, in the limit and then as $\delta\downarrow0$, is the outer derivative
+\[
+-i c_d\delta^{-1}\chi'(d/(\delta P))a\tag{233}
+\]
+in the leading normalized placement with longitudinal variable $d/P$. The result concerns the boundary pairing on a zero sequence. It does not assert that the scaled graph error on all these tests tends to zero in norm.
+
+\subsubsection*{Terms from the adjoint comparison and the two diagonal rows}
+
+Use (181) as well as (24). On each dyadic $r\asymp h\ge1$, uniformly for the smooth coefficients and their fixed derivatives,
+\[
+\|\Phi\|+\|\mathcal L_w\Phi\|\le C\sqrt h,\quad
+ \|w\Phi\|\le C,\quad
+ \||w|^2\Phi\|+\|\nabla_z\Phi\|\le C h .\tag{234}
+\]
+
+The gradient estimate is (20) with the differentiated shell cutoff. The angular bound uses the fixed finite right types, and the estimates are bounded on the unit ball. These estimates allow the exact solution through the full interval in (232). In (31) the $T^{-3/2}$ derivative error after multiplication by $\sqrt P$ cost $C\sqrt P(1+\delta P)T^{-3/2}$ in norm. The undifferentiated and angular $T^{-1}$ terms cost $C\sqrt P(1+\sqrt{\delta P})/T$. Derivatives of the radial cutoffs in the gradient bound do not increase these orders. These errors pair to $O(\sqrt\delta+\delta)+o(1)$ by (231). The same bound covers the $O(1/T)$ slow frame derivatives. For the variation of the \textbf{test amplitude} on the shorter base scale one instead uses a coefficient $1/P$. On $\rho\asymp h\le C\delta P$, the norm of its scaled output is $\le C\sqrt{h/P}$ for $h\ge1$ by (234) and the unit normalization in $Y_2$. Below one the whole norm is $O(P^{-1/2})$. Thus summation in the input pairing costs $C\delta^{1/2-\epsilon}+o(1)$ by the shell bounds and (231). The ratio $T/P$ is never charged to that derivative.
+
+The $Y_2$ derivative on the constant Clifford part and the diagonal letter multiplier cancel to error $O(1/R)$ by \hyperref[calc:light_colour]{the direct line test following (140)} with (97). The derivative of the $Y_2$ cutoff costs $o(1)$ in pairing for fixed $\delta$ by the line tail, since $L/P\to0$ and the input on that transition has bounded norm at fixed $\delta$. The constant $Y_2$ kinetic matrix here is the orthogonal combination of central and Cartan matrices. All $p_V$ errors on the light derivative from (30) and the possible failure of $W_f$ to intertwine its Clifford have, after scaling, norm bounded by
+\[
+\frac{C\sqrt P}{T L}
+           \left(1+\sqrt{\log(2+P)}+T^{-1/2}\sqrt P\right).
+\]
+
+This follows from the coefficient $C(|h_{\rm fast}|+|w|)/T$, the Cartan commutator bound $C|w|/T$ on each column and (234), exactly as in section 33. It gives $o(1)$ after multiplication by $M$. Derivatives of $\kappa_{s_2}$ in $d$ and derivatives of the diagonal frames in the scalar parameters cost $C/R$ by (97). Fundamental moments and $f x$ terms cost $C/R+C/\sqrt{TR}$. The extra fundamental tilt generators divided by the large length cost $C/T$ since their widths are comparable. Thus these pairings satisfy the same $O(\sqrt\delta)+o(1)$ bound.
+
+\subsubsection*{Cutting off $w$ and transferring a letter}
+
+The differentiated $\omega$ costs $C\sqrt P/L^2$ in scaled norm. Indeed the unnormalized norm of $\Phi$ on $L<|w|<2L$ is $O(1/L)$. This follows on the $w$ end from (181), and on the vector side from the bound on $w(\Phi-\chi_0 J a)$ there divided by $L$, summing over $h\gtrsim L$. For the leading ray use arbitrary Gaussian moments. It follows that the pairing is $O(M\sqrt{P/R})=o(1)$ on \textbf{both} scales.
+
+The off-diagonal $w x$ multiplier costs at most $C\sqrt{P/R}\sqrt{\log(2+P)}$ in scaled norm by (234). This by itself would be insufficient. Under the additional cutoff $|w|\le3L$, (223)–(225) give norm error
+\[
+C M\left(L/T+1/(L\sqrt T)\right)
+\]
+in the diagonal and heavy projections. The needed bounds hold on a fixed slightly larger base and normal ball, with cutoff errors $\le C M/L$, also when the base scale is $P$. By (231) that projection error times the preceding logarithmic bound is $o(1)$. Keep $W_f$ in both slots. It is isometric and acts on different labels from the letter transfer.
+
+After projection the diagonal charges imply that only $n=1$ can pair. The input coefficient is thus in the \textbf{neutral} inner sector. Its norm is $\le C M$ and its $D_z$ norm $\le C M/L$. Apply (186) and the shell calculation of section 33 with this multiplicative factor. The bounds are valid on the full inner space after the enlarged cutoffs. On the $w$ end the sum of the absolute pairings after removing $\sqrt{P/R}$ is bounded by
+\[
+C M\sum_{h\le C L}(h/L+h^{-\beta})
+                     \le C' M,\qquad 0<\beta<1 ,
+\]
+where $h\ge1$ runs dyadically. On the vector side the remainder has summable $w$ moment $C h^{-1/2}$ from (181). For $w J$ use the second bound of (186) with the Gaussian $b$ moments, giving
+\[
+C M\sum_{h\le C P}(h^{1/4}/L+h^{-3/4})
+                        \le C' M.
+\]
+
+On the fixed inner ball use the ordinary norm. The factor $\sqrt{P/R}$ now makes the entire transfer $o(1)$ by (231). This is why the proof can use a varying tangent base and does not require a rate for $T/R\to0$.
+
+\subsubsection*{The longitudinal derivative}
+
+For fixed $\delta$ the transition $r\asymp\delta P$ in (232) is on scaled shells of bounded input norm. The normalized $L^2$ remainder of (24) has norm $O(P^{-1/2})$ there. Use the leading ray placement by (21). The angular cutoffs in $w$ and large $Y_2$ are removable from this term in norm by the Gaussian moments and the line tail. The factor $r$ can be replaced by $d$, and $c(dr)$ by $c_d$, since $b/d,w/d\to0$ on the ray. At $P=T$ the identification of the leading frames is the overlap after (33) and (187). In particular the fundamental widths in the two diagonal entries are comparable. Rotating two such frames by the small angular tilt costs $o(1)$ by their bounded scaled generator. The diagonal entries change by $O_\delta(T^{-2})$ on bounded scaled fast variables, which is negligible also compared to the width $L$. At $P=U$ the frames are on the very same twisted slice as (228), and the exact projection and that at $w=0$ differ by $O(|w|/T)$ on the normalized columns. The slow identifications agree by the oriented charge convention. This verifies (233).
+
+Combining the estimates gives limiting error at most $C(\sqrt\delta+\delta^{1/2-\epsilon})$ for the boundary test. Add the interior test multiplied by $1-\chi(t/\delta)$. Its differentiated cutoff cancels (233) up to $O(\sqrt\delta)$ in norm for a smooth test with value $a$ at zero. In the smaller-scale pairing multiply this last estimate by at most $C\delta^{-\epsilon}$. The interior integrals over $0<t<2\delta$ are absolutely convergent with the same vanishing bound by dyadic summation. This proves the weak through-zero equation on the reflected line. The negative case uses the reversed charge and the same trace plane by (66).
+
+\subsection*{Consequences}
+
+In each case the involution commutes with the tangential charge and anticommutes with $c_d$, so restriction of the through-zero equation to symmetric tests is equivalent to the boundary test just established. Antisymmetric tests pair to zero. The primary line equation after (221) is now a whole line times the eight-dimensional twisted column problem of (58). It vanishes by the last growth test in (208). The primary moving equation vanishes by the free central factor there. At the smaller scale the third line of (229) has a reflected whole-line \textbf{normal} variable and eight free tangent variables. Its shell bounds imply local integrability at zero and (208) excludes it. Together with the other limits after (230) this contradicts (206). Consequently on every fixed primary chart as in (222)
+\[
+\lim_{\delta\downarrow0}\limsup
+                   \|{\bf1}_{\rho<\delta T}u\|=0.\tag{235}
+\]
+
+Here one first passes to subsequences of bounded annular measures if needed. Failure supplies precisely the atom to which the second selection and (222) apply.
+
+\calculation{Exclusion on an extended annulus}{profile_norm}
+\subsection*{Excluding an exterior shell}
+
+Suppose (205) holds in the invariant types of (200). We show it cannot have unit norm on its central shell. To see explicitly what is exhausted by the argument, pass to weak measures of the scaled coordinates on positive compact annuli, using an exhaustion. All estimates below concern norm on slightly smaller patches and allow fixed smooth margins. A zero limit of every such measure contradicts (205), since even the closure of its central shell lies inside a larger compact annulus. By (213) we may first work with the fixed central finite Landau projection for \textbf{locating} the support. Its adjoint graph norm is $O(1/L)$ on each patch. In the square the homogeneous adjoint potential of positive size in scaled coordinates costs order $T^4$, while the spin and colour terms cost $O(T)$ on these fixed representations. Hence the support is on the zero set of the homogeneous adjoint potential, together with the unconstrained central twisted coordinates. This still allows the commuting scalar and ordinary directions. Only after step 1 do we get (36). The fundamental itself tends to zero in the original units.
+
+1. By the \hyperref[calc:profile_vector]{scalar and ordinary analysis} and the \hyperref[calc:profile_reflection]{two reflection tests} all norm with $|\sigma'|+|B|$ comparable to $T$ vanishes. The vacuum, the moving charged column and the charged column with its occupied row on $\kappa$ have each been tested. Their shell growth is inherited from (205). In particular this is a norm exclusion even on scalar patches through $b/T=0$ and $V/T=0$.
+
+2. The remaining twisted directions have $\nu=0$. At a nonzero rank-two traceless tuple the Fermi map has full rank by the diagonal Gram formula preceding (199). On a compact scaled patch around such a point $\ell\ge c T$. Use (215) to get the ordinary kinetic estimate $C/T$ and the strong local compactness of (39) with $y/T$ included. On leading placements the inactive subspace differs by $o(1)$ from the one at the scaled base point by the normal moments, so (216) yields exactly the first kinetic problem of \hyperref[calc:profile_cones]{the moving-bundle calculation}. This uses the uncompressed kinetic bound to test the projected equation on the adjoint placements. No derivatives of a chosen singular basis at rank loss are taken in this step.
+
+3. At rank one with both diagonal twisted entries nonzero the same full-rank estimate applies. After the rank-two exclusion, transition norms on fixed small ratios in the chart of (45) vanish. Thus (54)–(55) with the extra central derivative give strong local convergence to inner kernel coefficients. In identifying the restricted equation use (57) with compact $z$ support and the inactive diagonal coefficient at the scaled base point. On those tests the projection error in (216) tends to zero. The bounded weak $T D_z$ error is orthogonal to the inner kernel, which is preserved by the limiting inactive projector since it acts on the letters and preserves the residual weights. In particular this is precisely the second kinetic problem of (209), including the association of the complementary quaternionic frame. The cases of a zero diagonal entry are excluded separately by (235) with the large row chosen first. The hypothesis of (235) here is automatic. At such an atom $z/T=Y_2/T=f/T=0$ in that chart. The estimates there already control the full neighbourhood with both remaining fields and every smaller normal radius.
+
+4. At $Z/T=0$ the central twisted field has size comparable to $T$. Again $\ell\ge c T$ on a sufficiently small patch. Estimate (63) applied with the section 1 cutoff of radius $\eta T$ after (215) forces norm close to the ordinary traceless kernel as in the proof of (200). More explicitly the norm off the kernel for $|Z|<\eta T$ is $O(\eta+1/T)$ up to the transition norm, and the transition on any fixed positive ratio has vanishing norm by the preceding steps. The $y/T$ derivatives give strong compactness of the kernel coefficients. Testing with the kernel cut off at a fixed small fraction of $T$ gives (216) on the central inactive space. The differentiated cutoff costs just the annular kernel tail after scaling. The difference of the inactive projector on this test tends to zero by dominated convergence on $Z$, and the compression at $Z/T=0$ keeps the colour triplet. This is the last, flat, case of (209).
+
+For steps 2 and 3 the limit is invariant for the \textbf{two full rotation groups} in (212). Indeed in ordinary norm the exact moving amplitudes, reinserted in the central frame, differ by $o(1)$ from the original finite Landau projection by (214)–(215). Use this fixed frame for transferring the compact actions. At a point on either limiting stratum it is equivariant, and the leading adjoint projections have precisely the two actions in \hyperref[calc:trace_moment]{the angular calculation}, with the trivial boson weight of the two unused odd labels. In particular no residual internal rotation is silently dropped. These assertions concern the uncut fields on interiors. One may compare a patch and each of its rotates, or use an exhaustion of invariant sets before taking local frames. Thus (209) proves vanishing successively in steps 2–4. At every step the shell bounds are those on the corresponding leading placements using a fixed number of adjacent shells of (205), first on compact angular sets and then by exhaustion. No uniform inverse-angle elliptic constant is needed. This gives the desired contradiction.
+
+It follows by \hyperref[calc:profile_shells]{the first selection} that on a fixed scalar fibre, uniformly along sequences with $|s|\asymp R$, bounded norm, $R\|D u\|\le C$, the invariant types of (200), the fixed outer tube and $r_0/R\to0$ in squared-norm measure,
+\[
+\lim_{A\to\infty}\limsup_{R\to\infty}
+                       \|{\bf1}_{r_0>A L}u\|=0 .
+\]
+
+Applying (200) inside and using the uniform $W(s)$ tails outside yields
+\[
+\|(1-W(s)W(s)^*)u\|\to0 .\tag{238}
+\]
+
+In particular this argument excludes loss to a family spread over an increasing number of scales, in addition to every fixed power scale.

@@ -1,0 +1,297 @@
+\subsection{Two triplets in the gauge theory}
+
+There is a difficulty with inferring a bound state from a trial
+wavefunction in this problem. The two eigenvalues of the ordinary
+adjoint can move far apart. A small energy need not imply a large
+projection onto the kernel. The useful estimate concerns the states
+to which a trial state can be taken by a supercharge.
+
+\begin{theorem}\label{thm:positive}
+At every $\zeta>0$, for each $m=\pm1$ there is precisely one
+handle-invariant spatial triplet of Higgs weight $m$ in the
+square-integrable ground space of \eqref{eq:q}. For some $c>0$,
+every unit zero $u$ at $0<\zeta\le1$ satisfies
+\begin{equation}\label{eq:exp}
+ \|e^{c\zeta T}u\|\le C,\qquad T^2=|\sigma|^2+|Y|^2 .
+\end{equation}
+The bound holds with possibly different constants on each compact
+positive interval.
+\end{theorem}
+
+We explain the construction here. The estimates at infinity and
+the count are proved in appendices~\ref{app:est} and \ref{app:count}.
+Let $r$ temporarily denote the full Euclidean radius. Dilate the
+coordinates by $z_{\rm old}=\sqrt\zeta\,z$ and multiply the charges
+by $\sqrt\zeta$. At unit level this multiplies all the position
+terms in \eqref{eq:q} by $k=\zeta^{3/2}$. Write $P_{k,l}$ for
+the resulting charge, $P_k=P_{k,1}$, and $\Pi_k$ for its kernel
+projection in these units. The twisted central element
+$\epsilon_C=-1\in\SU(2)_C$ acts by an involution anticommuting
+with each charge. All ground states are even by
+Proposition~\ref{prop:ward}. For $k\ge1$ we will show that
+\begin{equation}\label{eq:inv}
+ \|(1+r^2)^{-1/2}v\|\le C\|P_k v\|
+             \quad(\epsilon_C v=-v).
+\end{equation}
+Duality on the closure of the range of $P_k$ then gives
+\begin{equation}\label{eq:dist}
+ \|(1-\Pi_k)w\|\le C\|(1+r^2)^{1/2} P_k w\|
+             \quad(\epsilon_C w=w).
+\end{equation}
+Indeed pair $w$ with $P_kv$ and move $P_k$ onto $w$. These
+ranges need not be closed.
+
+At large $k$ the potential vanishes on the level
+$\mu=eI$, $\sigma=Y=0$. Modulo gauge this is the centred Hilbert
+square, with its Eguchi--Hanson metric. The normal ground state
+leaves a spin Dirac operator twisted by two more spin bundles.
+Take a normalized harmonic spinor in either of the two geometric
+triplets and cut it off between radii $N$ and $2N$. The weighted
+error in \eqref{eq:dist} coming from this cutoff is bounded by
+a constant times the norm of the omitted tail starting at $N$.
+For fixed $N$ the remaining error tends to zero as $k\to\infty$
+after one correction orthogonal to the normal ground state.
+Thus \eqref{eq:dist} puts a copy of each triplet in the actual
+kernel. To exclude additional copies we turn on a small magnetic
+field in the spatial rotation plane, count at spatial weight two
+and remove the field on the surface. The order of these operations
+is important on a noncompact quotient.
+
+It remains to compare two finite positive parameters. We do so
+in the original coordinates. This part of the argument gives an
+energy measurement in its own right.
+
+\subsection{What symmetry already tells us}\label{sec:anti}
+
+A useful distinction between energy and flight can be made
+even at finite level. The energy distributions of the two
+triplets agree \emph{exactly} for a switch to any common real
+level along the same axis. To see this, take the antiunitary
+$\mathsf J$ fixing every real Clifford generator. It exists
+because the 108 real generators give an irreducible complex
+Clifford module in even dimension. The conjugate matrices are
+unitarily equivalent to the original ones. In all Cartesian
+coordinates $z$ set
+\[
+                 (\Theta u)(z)=\mathsf J u(-z).
+\]
+Momentum is fixed, since both $i$ and differentiation change
+sign. All position coefficients in \eqref{eq:q} are constant
+or quadratic. Thus $\Theta$ commutes with every real charge
+on the core and on its closure. It commutes with the compact
+rotations and gauge action, whose spin lifts are generated
+by real Clifford bivectors. Here zero determinant source is
+important. Consequently $\Theta$ reverses Hermitian weights
+and exchanges the two ground triplets by
+Theorem~\ref{thm:positive}. The energy probabilities within a
+triplet are independent of the unit spatial vector by Schur's
+lemma. This proves the assertion. The initial trace
+distributions are mirror images. Since $\Theta$ reverses
+time, this observation alone cannot predict an outgoing
+ray.
+
+\subsection{Two preparations of a single state}\label{sec:two}
+
+Fix the symmetry labels of either triplet and write $\Pi_a$ for
+the ground projection at level $a$ in the original units. Put
+\[
+ F=-mf,\qquad q_a=(Q_1(a)-imQ_I(a))/\sqrt2,\qquad d=b-a .
+\]
+The following argument uses only \eqref{eq:exp} and the rotations.
+For the moment allow arbitrary multiplicity. For $a,b>0$ close
+enough, compare
+\begin{equation}
+ L_{ba}u=\Pi_b e^{-dF}u,\qquad R_{ba}u=\Pi_b e^{dF}u,
+                  \qquad u\in\ker H_a .
+\end{equation}
+Here and below we restrict the initial kernel to the stated labels.
+For $a\le1$ we may take $|d|<c_0a$ with $c_0>0$ independent of $a$.
+
+\begin{theorem}\label{thm:two}
+There are unitary identifications $U_{ba}$ of the two ground
+spaces, respecting spatial rotations, such that
+\begin{equation}\label{eq:parallel}
+ L_{ba}=\sqrt{a/b}\,U_{ba},\qquad R_{ba}=\sqrt{b/a}\,U_{ba}.
+\end{equation}
+For a unit initial vector let $u_c=\cosh(dF)u$ and
+$u_s=\sinh(dF)u$. Their unnormalized spectral measures for
+$H_b$ agree on every positive-energy Borel set. At zero their
+masses are respectively
+\begin{equation}\label{eq:twomass}
+             \frac{(a+b)^2}{4ab},\qquad \frac{(b-a)^2}{4ab}.
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+Since $q_b=q_a+d[q_a,F]$, the negative exponential gives a
+closed vector at $b$ and the positive exponential a coclosed
+one. The domain argument of Proposition~\ref{prop:ward} applies.
+This use of opposite deformations is related to the threshold
+argument of Porrati and Rozenberg \cite[section 2]{PR}. The two discarded
+components belong to the orthogonal closures of the ranges
+of $q_b$ and $q_b^*$. Both reduce $H_b$. Indeed on positive compact
+spectral intervals bounded away from zero the projections are
+$q_bq_b^*/(2H_b)$ and $q_b^*q_b/(2H_b)$ by the superalgebra,
+and the intervals exhaust the positive spectrum. Thus for
+any bounded Borel function $\varphi$ and initial zeros $v,u$,
+\begin{equation}\label{eq:cross}
+ \langle e^{dF}v,\varphi(H_b)e^{-dF}u\rangle
+                    =\varphi(0)\langle v,u\rangle .
+\end{equation}
+Taking $\varphi=1$ gives the pairing before projection.
+In particular $R_{ba}^*L_{ba}=1$. Both maps are injective.
+A finite chain on a compact positive interval now transports
+the multiplicity in either direction. This finishes the argument
+for Theorem~\ref{thm:positive} subject to the appendices.
+
+For three nearby levels $L_{cb}L_{ba}=L_{ca}$. In testing this
+identity against a zero at $c$, move the outer exponential to
+the test. It becomes coclosed at $b$, so the middle projection
+may be dropped. The multipliers now combine. This proof avoids
+applying an unbounded exponential to an arbitrary discarded
+component. The same argument works for $R$. In particular the
+reverse steps are inverses.
+
+By the rotation formula $\Pi_a F\Pi_a=\Pi_a/(2a)$ on these
+labels. Taking norms before projection and using \eqref{eq:exp}
+to control the second order terms gives
+\[
+ \|L_{a+h,a}\|\le1-h/(2a)+O(h^2),\qquad
+ \|R_{a+h,a}\|\le1+h/(2a)+O(h^2)
+\]
+uniformly on compact positive intervals. Subdivide the interval
+from $a$ to $b$ and let the mesh tend to zero. The upper bounds
+become $\sqrt{a/b}$ and $\sqrt{b/a}$. The pairing forces equality
+on every unit vector and equality in Cauchy--Schwarz. This proves
+\eqref{eq:parallel}. The unitaries extend by subdivision. The
+formula for a single exponential is asserted only in the
+integrability window. Taking the sum and difference of the two
+preparations in \eqref{eq:cross} proves the spectral assertion,
+and \eqref{eq:parallel} gives \eqref{eq:twomass}.
+\end{proof}
+
+There are two ways to use the prediction. Normalize each
+preparation separately and condition on finding positive energy.
+The distributions must coincide whenever defined. Alternatively,
+keep the relative normalization by cutting both filters to
+$|F|\le M$ and multiplying them by $e^{-|d|M}$. These are
+contractions. Include the probability of successful preparation
+and divide out the known common factor in the probabilities.
+By \eqref{eq:exp} the resulting error tends to zero exponentially
+in $M$, uniformly over energy bins, on shrinking the open window
+if necessary. The success probability itself can tend to zero.
+
+We can dispense with the filters for a small change. Put
+$s_0=d/a$ and $X_a=2aF$. Uniformly for $0<a\le1$,
+\begin{equation}\label{eq:response}
+ \Pr_u(H_b>0)=\tfrac14 s_0^2\Var_u(X_a)+O(|s_0|^3),
+                  \qquad \Var_u(X_a)\ge1 .
+\end{equation}
+Indeed the positive-energy part of $u_s$ has squared norm
+$s_0^2\langle X_a^2\rangle/4-s_0^2/(4(1+s_0))+O(s_0^4)$.
+That of $u_c$ has the same norm, hence is $O(|s_0|)$ in norm.
+Replacing $u_c$ by $u$ costs $O(s_0^2)$ in norm. The variance
+bound follows by expanding the exact identity
+\begin{equation}\label{eq:excess}
+ \langle e^{-s_0 X_a}\rangle-\frac1{1+s_0}
+       =\|(1-\Pi_b)e^{-s_0 X_a/2}u\|^2 .
+\end{equation}
+The difference between the measured Laplace transform and that
+of a unit exponential is itself a positive-energy intensity.
+
+\subsection{A phase after loss of binding}\label{sec:phase}
+
+At the wall the excited states retain more than the spatial
+multiplicity. Vary the direction $n$ of the FI triplet, replacing
+$I$ in its shift by a unit imaginary quaternion. Keep a single
+spatial polarization fixed. If $gIg^{-1}=n$, the prepared ray
+is represented by $U_H(g)u$. For any energy bin $D\subset(0,\infty)$
+of nonzero wall probability, put
+\[
+    v_D(n)=U_H(g)\one_D(H_0)u/\|\one_D(H_0)u\|.
+\]
+This is precisely the coherent projection after the quench,
+since the wall spectral projections commute with $U_H$. A change
+of lift $g\mapsto g\exp(I\theta)$ multiplies the representative
+by $e^{-im\theta}$. Thus the line of states over the direction
+sphere has the same transition functions before and after the
+measurement. With the conventional orientation for the
+positive spin eigenline of a Pauli matrix its first Chern number
+is $-m$. This statement holds for each occupied bin, even
+after evolution for a common time at the wall.
+
+One can read the sign from three overlaps. Take an oriented
+geodesic triangle of directions with sufficiently short edges.
+In cyclic order form the product
+$\langle v_1,v_3\rangle\langle v_3,v_2\rangle
+\langle v_2,v_1\rangle$, using the inner product linear in the
+second entry. Its phase is
+\begin{equation}\label{eq:triangle}
+                      \exp(-im\Omega/2),
+\end{equation}
+where $\Omega$ is the oriented solid angle. To see this,
+transport the lift along each edge by the shortest rotation.
+The overlap in these lifts is real, since rotation by $\pi$
+about the initial direction conjugates the edge rotation to its
+inverse and the vector has definite weight. It is positive for
+short edges by strong continuity. The resulting lift around the
+triangle differs from the initial lift by rotation through
+$\Omega$ about the starting direction, by parallel transport on
+the sphere. This proves \eqref{eq:triangle} without an assumption
+of differentiability or of a single total Higgs spin. The edge
+length allowed here may depend on the bin and the initial level.
+
+This is the familiar spin phase \cite[eq.~(27)]{Berry} measured by
+interference. In contrast to adiabatic transport in the ground
+space of a supersymmetric model \cite{ST}, all three states can
+be compared at the same final Hamiltonian, with no charged
+ground state left. A measurement which also resolves degeneracies
+in the bin and destroys their coherence need not implement this
+experiment. The opposite charges give opposite phases. Summing
+the Chern numbers would erase the distinction.
+
+\subsection{How much norm reaches low energies?}
+
+Loss of the exact zero does not rule out a peak narrowing
+to zero even in the rescaled energy. The same rotations,
+used with a radial weight, exclude such a peak.
+
+\begin{theorem}\label{thm:wall}
+Let $u$ be a unit zero of Higgs weight $m=\pm1$ at
+$\zeta=1/R$, $R\ge1$. There is a constant independent of
+$R$ and $u$ such that, for $x>0$,
+\begin{equation}\label{eq:wall}
+ \Pr_u(R^2 H_0\le x)\le C\sqrt{x},
+ \qquad \langle u,e^{-tR^2H_0}u\rangle\le C\sqrt\pi/(2\sqrt t)
+                  \quad(t>0).
+\end{equation}
+Moreover $(|B|+|x_{\rm fr}|)/R$ tends to zero in probability,
+where $x_{\rm fr}$ denotes the framing coordinate $x$.
+\end{theorem}
+
+\begin{proof}
+Appendix~\ref{app:pair} proves the last assertion and
+$\|(1+r/R)^\beta u\|\le C_\beta$ for the full radius $r$
+and $0\le\beta<1$. Choose $\beta>1/2$. For a unit vector
+$v$ in the wall form domain of the same weight, test the
+first rotation identity at zero with $w(r) S_l$, where
+$w$ is positive and decreasing. Since $|S_l|\le r/\sqrt8$,
+\[
+       \int(w+rw')|v|^2\le 2\sqrt2\,\|Q_1(0)v\|\|rwv\| .
+\]
+Take $rw=R\int_0^{r/R}(1+s)^{-2\beta}\,ds$ so that
+$w+rw'=(1+r/R)^{-2\beta}$ and $rw\le R/(2\beta-1)$.
+Approximation and an outer cutoff justify the test. Take
+$v$ to be the normalized projection of $u$ onto $R^2H_0\le x$
+if nonzero. By weighted Cauchy--Schwarz its overlap squared
+with $u$, precisely the probability in question, is at most
+$2\sqrt2\,C_\beta^2\sqrt{x}/(2\beta-1)$.
+Integration gives the heat bound.
+\end{proof}
+
+The exact rescaled mean is one by \eqref{eq:shift}.
+Thus, for instance, the probability in $[\epsilon,M]$
+is at least $1-C\sqrt\epsilon-1/M$. Every weak limit
+is a probability on positive energies. This proves neither
+absolute continuity nor a real-time decay estimate.
+

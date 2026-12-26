@@ -1,0 +1,201 @@
+\section{The Cartesian theory and a wall obstruction}\label{sec:charges}
+
+We keep the trace of the vector multiplet. It is just this
+coordinate that will become large. Take the Euclidean Lie
+algebra $\gr$ of $\U(2)$ with trace metric, in Hermitian
+coordinates, and write $e=\one_2$, of length $\sqrt2$.
+In an orthonormal basis $T_a$ denote the adjoint matrices by
+$D_a$ and the structure constants by $c_{abc}$. Choose the
+sign of the generators throughout so that $[K_a,K_b]=
+\sum_c c_{abc}K_c$ in the matter representation and the centre
+acts on the fundamental quaternion by right multiplication
+by $I$ infinitesimally at $e$.
+
+The bosons are
+\begin{equation}
+ \sigma=se+\sigma'\in\gr,\quad X=(B,x)\in V,\quad
+ Y=(Y_1,Y_2)\in(\gr\otimes\HH)^2 .
+\end{equation}
+The quaternionic representation $V$ is the sum of the traceless
+adjoint and one fundamental. In complex coordinates $B$ is a
+pair of traceless matrices, $x$ a column and a dual row.
+The orthogonal generators $K_a$ commute with left quaternion
+multiplication. Both twisted adjoints $Y_r$ include their
+central coordinates. All 56 coordinates have flat measure.
+Use the irreducible complex spin module of the independent
+real Clifford families $\lambda_a,\psi,\gamma_r,\eta_r$ on
+$\HH,V,\gr\otimes\HH,\bar V$, respectively, with
+$\{\psi(v),\psi(w)\}=(v,w)$ and the same normalization for
+each family. Here $\bar V$ has the conjugate action. Distinct
+families anticommute. The matrices on real arguments are
+Hermitian. Impose Gauss' law by taking gauge invariants with
+the induced spin action. There is no determinant source or
+real mass. The quaternionic actions lift through compact
+symplectic groups.
+
+\subsection{Supercharges}
+
+Let $\cB=(1,I,J,K)$ be an oriented quaternionic basis, with
+imaginary units $I_j$. The scalar $i$ in $p=-i\partial$ is
+complex. Define
+\begin{align}
+ \mu_a&=\tfrac12\sum_j (I_j X,K_a X) I_j,\qquad
+ \nu_a=\tfrac12\sum_{r,j}(I_jY_r,D_aY_r)I_j,\nonumber\\
+ M_a&=\mu_a-\zeta(e,T_a)I,\qquad
+ F_{l,r}=\sum_a\overline{K_a X}\,l\,Y_{ra} ,
+ \label{eq:mom}
+\end{align}
+where $Y_r=\sum_a T_a Y_{ra}$ and conjugation is componentwise.
+The real supercharge, linear in $l\in\HH$, is
+\begin{align}
+ Q_l(\zeta)={}&\sum_a\{\lambda_a(l)p_{\sigma_a}
+             -\lambda_a(M_a l)+\lambda_a(l\nu_a)\}
+             +\psi\big(\bar l(p_X+K_\sigma X)\big)\nonumber\\
+ &+\sum_{r=1}^2\{\gamma_r(l(p_{Y_r}+D_\sigma Y_r))
+                       +\eta_r(F_{l,r})\}.
+ \label{eq:q}
+\end{align}
+Here $K_\sigma=\sum_a\sigma_aK_a$ and similarly for $D_\sigma$.
+Momentum labels are contracted in a real orthonormal basis.
+Let $\lambda_0$ denote the central family for $e/\sqrt2$ and
+$c_l=\sqrt2\lambda_0(l)$. In particular
+\begin{equation}\label{eq:shift}
+ Q_l(\zeta)=Q_l(0)+\zeta c_{Il},\qquad
+ Q_l(0)=\tfrac12 c_l p_s+D_l(s)-\lambda_0(\mu_0 l).
+\end{equation}
+The second equation defines the frozen charge $D_l(s)$ by
+omitting the central gaugino, with $\mu_0$ in the unit
+central direction. The trace kinetic energy is $p_s^2/4$.
+
+For unit $l$ the squares in \eqref{eq:q} agree. We include
+the verification since the coefficient of the Fermi term
+affects the answer. Put $U_a=K_a X$. Then
+\begin{equation}
+ \sum_r |F_{l,r}|^2
+ =\sum_{r,a,b}(U_a,U_b)(Y_{ra},Y_{rb})
+       +2\sum_c(\mu_c l,l\nu_c).
+\end{equation}
+Indeed the $I_j$ coefficient of
+$\sum_d U_{a,d}\overline{U_{b,d}}$ is
+$(I_j U_b,U_a)=\tfrac12(I_j X,[K_a,K_b]X)$.
+For $Y_{rb}\overline{Y_{ra}}$ the corresponding coefficient
+is $(I_jY_{ra},Y_{rb})$. Contraction against $c_{abc}$ gives
+$-2(\nu_c)_j$. Taking the real part of a product of imaginary
+quaternions supplies the other minus. The Fermi square therefore
+cancels the mixed moment term since $\nu_0=0$.
+
+The curvature matrices of the two covariant momenta commute
+with left multiplication. The mixed spin terms from differentiating
+the coefficients, after removal of the common $-i$, have the form
+\begin{align}
+ &\lambda_a(l)\psi(\bar l U_a)
+       -\sum_j\lambda_a(I_jl)\psi(\bar l I_j U_a)
+          =\sum_{b\in\cB}\lambda_a(b)\psi(\bar b U_a),\nonumber\\
+ &\lambda_a(l)\gamma_r(lD_aY_r)
+       +\sum_j\lambda_a(lI_j)\gamma_r(lI_jD_aY_r)
+          =\sum_{b\in\cB}\lambda_a(b)\gamma_r(bD_aY_r).
+\end{align}
+These are changes of orthonormal basis. Differentiating $F_{l,r}$
+in the $X$ direction $lv$ or the $Y_r$ direction $\bar l w$
+also removes $l$. This proves the assertion on the smooth compact
+core. Each operator is essentially self-adjoint. A deficiency
+vector is smooth by ellipticity. Testing against a radial cutoff
+at radius $A$ and taking imaginary parts bounds the squared norm
+inside by $O(A^{-1})$ times its full squared norm, by the bounded
+principal symbol. The same proof works on a frozen fibre.
+Gauge averaging preserves the core. Equality of graph norms and
+then of the closed squared forms gives the common Hamiltonian
+$H_\zeta=Q_l(\zeta)^2$. Polarization gives the real superalgebra.
+Tracing the square over the central Clifford factor gives
+$D_l(s)^2+p_s^2/4+|\mu_0|^2/2$ at zero level, hence also a
+common frozen square. In a graded tensor description the mixed
+terms have zero central trace.
+
+\subsection{Two rotation identities}
+
+The Higgs group $\SU(2)_H$ rotates $X$ and the labels of
+$\lambda,\gamma$ on the left. The second group $\SU(2)_C$
+rotates $Y,\psi$ on the left and $\lambda$ by inverse right
+multiplication. On the wall these send the charge label to
+$ul$ and $l\bar v$, respectively. At positive level the
+first is reduced to its $I$ circle. The spatial $\SU(2)_x$
+mixes the two matrices in $B$ and acts on the corresponding
+fermions, commuting with the charges. The two twisted copies
+admit the quaternionic unitary action $\Sp(2)$ on the copy
+index by right matrices on $Y,\gamma,\eta$. We call it the
+handle group. It commutes with the displayed left actions.
+All these covariances follow from \eqref{eq:mom}--\eqref{eq:q}.
+
+For a skew generator $L$ on Clifford labels $\alpha$, use spin
+generator $\tfrac i2\sum_{a,b}L_{ab}\alpha(e_a)\alpha(e_b)$.
+Its commutator with $\alpha(v)$ is $i\alpha(Lv)$.
+Write $J_I^H,J_I^C$ for the corresponding full generators
+including orbital parts, in doublet weights $\pm1$.
+Set $f=\Tr\sigma=2s$. Following the rotation argument of
+Sethi and Stern \cite{SS}, consider
+\begin{align}
+ S_l&=\tfrac12\sum_a\sigma_a\lambda_a(Il)
+       +\tfrac14\psi(\bar l I X)
+       +\tfrac12\sum_r\gamma_r(Il\operatorname{Re}Y_r),\nonumber\\
+ T_l&=-\tfrac12\sum_a\sigma_a\lambda_a(lI)
+       +\tfrac14\sum_r\gamma_r(l I Y_r)
+       +\tfrac18\psi(I\bar l X).
+\end{align}
+On the compact core,
+\begin{equation}\label{eq:ward}
+ \sum_{l\in\cB}\{Q_l,S_l\}=J_I^H+2\zeta f,\qquad
+ \sum_{l\in\cB}\{Q_l,T_l\}=J_I^C .
+\end{equation}
+For the first, summing $\bar l I l$ gives zero. This removes
+the twisted moment, the ordinary spin term and the twisted
+orbital terms. The scalar derivative contributes the $\lambda$
+spin, and the real component derivative the $\gamma$ spin.
+The ordinary orbital term includes $(IX,K_\sigma X)$,
+cancelling $-2\sum_a\sigma_a(\mu_a,I)$. This leaves the
+stated level shift. For the second use $\sum_l lI\bar l=0$.
+The ordinary moment and the level drop out. The twisted moment
+cancels against the covariant part of the twisted orbital term.
+The $\lambda$ spin is now the right action. For each $l$ the
+ordinary derivative uses the orthonormal frame $\bar l e_j$
+paired with $I\bar l e_j$. Its four copies with coefficient
+$1/8$ give the left spin of $\psi$, including the fundamental
+fermions. The Fermi terms anticommute with both multipliers.
+
+\begin{proposition}\label{prop:ward}
+Every square-integrable zero is a $C$ singlet, and at the wall
+also an $H$ singlet. A unit zero of Higgs weight $m$ satisfies
+$2\zeta\avg f=-m$ if the first absolute moment exists.
+If $m\ne0$ and $\zeta>0$, then $e^{\zeta |f|}$ times this
+zero is never square integrable.
+\end{proposition}
+
+\begin{proof}
+Insert a radial cutoff at $A$ before each multiplier in
+\eqref{eq:ward}. The commutator of the charge with the cutoff
+is $O(1/A)$ against a multiplier of order $A$ on the annulus,
+so the error is bounded by a constant times its probability.
+Project the whole kernel to circle weights before testing.
+Every nontrivial compact group type contains a nonzero circle
+weight. This proves the singlet and mean assertions.
+
+Put $q_\zeta=(Q_1(\zeta)+iQ_I(\zeta))/\sqrt2$. It is a
+differential with $q_\zeta=q_0+\zeta[q_0,f]$ and the adjoint
+has the opposite commutator. The distributional and minimal
+domains agree for both, by radial cutoff, compact convolution
+for the constant derivative terms and gauge averaging. In
+particular the differential is closed and its image is in
+its kernel. The joint kernel with its adjoint is the ground
+space. If $e^{\zeta |f|}\Psi$ were square integrable then
+$e^{\zeta f}\Psi$ would be closed at zero and
+$e^{-\zeta f}\Psi$ coclosed there. Their pairing is one. But
+in the orthogonal decomposition into the joint kernel and
+the closures of the two ranges the pairing can only come
+from the joint kernel. Both vectors have weight $m$, absent
+from that kernel.
+\end{proof}
+
+Consequently unit zeros of fixed nonzero weight tend weakly
+to zero as $\zeta\downarrow0$. Test a weak limit by the compact
+core using \eqref{eq:shift}. Local elliptic compactness also
+makes the probability of every bounded region tend to zero.
+None of these conclusions assumes a positive-level count.

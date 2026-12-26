@@ -1,0 +1,21 @@
+
+\providecommand{\href}[2]{#2}\begingroup\raggedright\begin{thebibliography}{1}
+
+\bibitem{Article}
+B.J.~Wuebben, ``{From Bound States to Scattering Channels at a
+  Fayet--Iliopoulos Wall}.'' companion article, 2026.
+
+\bibitem{W3}
+B.J.~Wuebben, ``{Square-integrable Dirac kernels on centred Hilbert schemes and
+  positivity of hook polynomials}.''
+  \href{https://doi.org/10.5281/zenodo.25582954}{Zenodo
+  10.5281/zenodo.25582954}, 2026.
+
+\bibitem{SS}
+S.~Sethi and M.~Stern, \emph{{Invariance theorems for supersymmetric
+  Yang--Mills theories}},
+  \href{https://doi.org/10.4310/ATMP.2000.v4.n2.a8}{\emph{Adv. Theor. Math.
+  Phys.} {\bfseries 4} (2000) 487}
+  [\href{https://arxiv.org/abs/hep-th/0001189}{{\ttfamily hep-th/0001189}}].
+
+\end{thebibliography}\endgroup

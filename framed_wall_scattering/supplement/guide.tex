@@ -1,0 +1,115 @@
+\section*{How to use this appendix}
+\phantomsection\addcontentsline{toc}{section}{How to use this appendix}
+Suppose a state escapes along the trace of a gauge scalar.
+To infer a scattering wave one must know how much of the state
+escapes there, which transverse state travels with it and whether
+the error in following that state is integrable in time.
+These are the three questions in Theorem 4.3 of the
+companion article \cite{Article}. Part I proves that theorem,
+with links to the individual calculations.
+
+\begin{center}
+\begin{tabular}{@{}lll@{}}
+\toprule
+Test in the article & Start here & Use in the article\\\midrule
+(B) Signed moment & \hyperref[calc:wedge_flux]{33}, \hyperref[calc:scalar_current]{29}, \hyperref[calc:relative_face]{32}
+     & Trace law and domain, secs.\ 3, 5\\
+(C) Norm on a fibre & \hyperref[calc:profile_local]{38}, \hyperref[calc:profile_shells]{40}, \hyperref[calc:profile_norm]{47}
+     & Physical frame, secs.\ 4, 5\\
+(D) Transport & \hyperref[calc:waves_frozen]{48}--\hyperref[calc:transport_rotation]{51}
+     & Waves and flight, secs.\ 6--8\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Read section~\ref{calc:channel_proof} first for the order of limits.
+The source of the particles is Theorem 2.2 of the article. Its
+proof uses a resolved Dirac character \cite{W3}. We use the
+Cartesian problem and the rotation identities of section 2
+there, which adapt the method of Sethi and Stern \cite{SS}.
+The exterior and separation estimates are in its appendices
+A and C. The signed test is its (3.17). The frame satisfies (4.6), the two norm tests are (4.7)--(4.8) and the two transport bounds are (4.9)--(4.10). The spin test
+in a thin tube is its Proposition 4.1. Equation~\eqref{eq:exterior}
+below is the one-colour exterior bound.
+
+Section numbers here refer to calculations. The equation numbers
+have gaps where the argument appears in the article. In
+sections 3--6 low numbers are local to the calculation.
+For (2) on letters see \hyperref[calc:microscopic]{section 3}.
+For (1)--(4) on the twisted equation see
+\hyperref[calc:axis_transverse]{section 5}. For the root map,
+slice operator, frequencies and frame see (2)--(5) and the
+paragraphs after (5) in \hyperref[calc:axis]{section 6}.
+The letters in the one-letter and two-letter problems count
+excitations in the lowest Landau space, including the fermions.
+In section 6 the first oscillator costs $r+s$ and the second
+$r-s$ in the square. Retaining the first in its vacuum still
+permits excitations of the second subject to the charge constraint.
+For the weighted estimates (T) and (U) see section 4 and
+the extension after (97) in section 36.
+The same normal oscillator enters sections 11, 32--33 and 46.
+The resonance has constant outgoing amplitude. The estimates for
+its transfer are pairings with solutions. For arbitrary
+translated packets one needs the graph estimates of part VII.
+In particular, the two rotation bounds in section 51 are used
+in sections 48 and 50.
+
+\clearpage
+\section*{Where each conclusion is proved}
+\phantomsection\addcontentsline{toc}{section}{Where each conclusion is proved}
+
+\paragraph{Concentration.} Start with sections 27--28 at fixed
+scaled scalar separation. The one-colour estimates needed
+there are in sections 24--26 with the source convention of
+section 1. Equation (167) is sufficient for the converse
+spin test in the main paper. It does not yet exclude escape
+of the second colour. For that, section 29 tests the light
+boundary and sections 30--33 test scalar coincidence.
+Sections 9--11 construct the relative resonance used there.
+The estimates (46)--(49) used in section 11 follow directly
+from (29)--(30) and the full linear oscillator in section 16.
+The absolute choice of doublet in section 20 is unnecessary
+for this exclusion.
+
+\paragraph{Transverse shape.} The two factors in (95) come
+from sections 3--4 and 18--23. For the latter, the absolute
+doublet in (66) matters in the comparison with the confined
+index. Sections 5--17 supply the end estimates for that
+comparison. Section 39 also uses this deformation and can
+be read before section 37. Sections 37--38 identify the
+norm on bounded multiples of $|s|^{1/4}$. For larger widths
+read the two selections in section 40, then the local
+comparisons in sections 41--46. The two selections have
+different normalizations. The control on the smaller ball
+in (206) is used in (231), even though the selected shell
+itself has unit norm. Section 47 concludes the exclusion.
+
+\paragraph{Propagation.} Sections 34--36 and 51 give the
+bounds on odd test vectors used in section 48. Section 49
+corrects the variation of the transverse state along the ray.
+Section 50 corrects the velocity of that column. Both corrections
+are used in section 6 of the main paper before taking the
+low-momentum limit. In particular the weak resonance test
+(187) is never applied to an arbitrary moving packet.
+
+\subsection*{Conventions and checks}
+In the local calculations $S$ usually denotes the large value of
+$|s|$. The letters $R,T,U$ are also used for radii of successive
+localizations. In sections 28--33 $R$ is the inverse initial FI
+level. In sections 34--36 it can denote a smaller radius with $S$
+fixed. The real charge $B_0$ omits both the framing and the traces.
+The letter $J$ in the last part denotes the derivative correction
+$G_{\rm d}$ of the main text. The symbol $c$ there is $c_*$.
+The local notation $H,C$ for rotations corresponds to
+$\mathrm{SU}(2)_H,\mathrm{SU}(2)_C$, with primes when the central
+Clifford action has been factored out. Section 2 permits $g$
+twisted copies and a determinant source $n$ in the preliminary
+identities. We use $g=2$, $n=0$ for the application.
+
+The scripts in \texttt{checks/} use quaternion order $1,I,J,K$.
+For the normal matrix of section 22 see \texttt{check\_mass.py}
+and \texttt{check\_orbit.py}. For the polarized columns of
+section 28 and both reflections in section 33 see
+\texttt{check\_light.py} and \texttt{check\_wedge.py}.
+These finite tests concern signs and constants. Compactness
+requires the estimates on the ends.

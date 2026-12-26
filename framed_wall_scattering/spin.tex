@@ -1,0 +1,185 @@
+\subsection{Which spin can travel along the trace?}\label{sec:spinaxis}
+
+In this model the two tests in \eqref{eq:delta} are related.
+The wrong spin cannot travel in a tube whose width is sublinear in $R$.
+
+\begin{proposition}\label{prop:spin}
+For the charged triplets, on any sequence $R\to\infty$,
+\[
+ (|\sigma'|+|Y|)/R\longrightarrow0\ \text{in probability}
+             \quad\Longrightarrow\quad \delta_R\longrightarrow0 .
+\]
+More locally, for $0<c<C$, the probability of wrong central
+weight on $cR<|s|<CR$, $\rho<dR$ tends to zero in the
+order $\lim_{d\downarrow0}\limsup_{R\to\infty}$.
+\end{proposition}
+
+\begin{proof}
+For the first assertion the ordinary coordinates are already
+controlled by \eqref{eq:moments}. The probability at full
+radius below $\epsilon R$ is at most $2\sqrt2\,\epsilon$.
+Indeed use $w=\min(1,\epsilon R/r)$ in the proof of
+Theorem~\ref{thm:wall} with $v=u$, since $\|Q_1(0)u\|=1/R$.
+This removes the origin, and \eqref{eq:exp} removes large
+$|s|/R$. It suffices to prove the local assertion.
+
+If it fails, take cutoffs in a slightly larger trace interval
+and in $\rho<2dR$, equal to one on $\rho<dR$ in the original
+interval. Along a subsequence choose $d\downarrow0$ sufficiently
+slowly that $dR^{3/4}\to\infty$, with nonvanishing wrong weight inside and vanishing norm
+on $dR<\rho<2dR$. Indeed take weak limits of the scaled
+probability and the wrong-weight submeasure first. Failure
+gives an atom in transverse radius at zero, possibly at
+an endpoint of the trace interval. Use continuity radii and
+a larger interval. Work on one sign of $s$. For the cut
+vector $v$, \eqref{eq:tube} gives
+\[
+       dR\|Dv\|=o(1),\qquad \|Dv\|=o(R^{-1/4}),
+       \qquad \||x|v\|=O(R^{-1/2}).
+\]
+The last estimate follows from the frozen square. The bounds
+hold also after projection to a fixed central weight, since
+$D$ anticommutes with each central Clifford and hence commutes
+with the central spin.
+
+Omitting the central gaugino in both multipliers and charges
+of \eqref{eq:ward} gives, on the frozen fibre,
+\[
+ \sum_l\{D_l,T'_l\}=J_I^{C'},\qquad
+ \sum_l\{D_l,S'_l\}=J_I^{H'}+2s\mu_e .
+\]
+Both multipliers have size $O(\rho)$. The first identity on
+the two nonzero central $C$ weights makes their squared norms
+$o(1)$, since the total $C$ weight is zero. This excludes
+$J_0=0$. Now replace $v$ by its part of central weight $-m$.
+The second identity gives
+\begin{equation}\label{eq:extreme}
+           \langle v,2s\mu_e v\rangle=-2m\|v\|^2+o(1).
+\end{equation}
+
+Keep $A_x$ from appendix~\ref{app:est} in the frozen
+charge. As there, $\|A_xv\|^2\le\|Dv\|^2+C\||x|v\|$.
+At $Y=\sigma'=0$ this operator becomes
+$A_0=\psi_x(p_x+s xI)$. The difference on $v$ has norm
+$O(d\sqrt R)$. Hence $A_0v=o(\sqrt R)$ in norm.
+The gap in $A_0^2$ above the lowest Landau space is
+$2|s|$, by the four independent circular planes. In one
+plane with complex structure $J$ the square is
+$(|p|^2+s^2|x|^2)/2+s(Jx,p)+2s S_J^\psi$ with
+$S_J^\psi=\pm1/2$. If $P_0$
+projects onto that space, then
+\[
+ \|(1-P_0)v\|+\sqrt R\||x|(1-P_0)v\|=o(1).
+\]
+For the weighted estimate expand the magnetic square and
+use that the central orbital generator on Gauss invariants
+is minus bounded spin. The projection respects Gauss' law.
+
+Here the number of handles and the framing are essential.
+On the lowest Landau space the orbital gauge weight is
+$-n\sgn s$ for polynomial degree $n$, and the four momentum
+spin planes contribute $-2\sgn s$. The eight framing
+$\eta$ planes contribute $(4-j)\sgn s$ after $j$ spin flips
+from their opposite extreme. Thus $n+j=2$.
+In the complex planes for right $I$, left $I$ agrees on
+two and has opposite sign on two. On a Gaussian monomial
+of degree $p$ in one plane the compressed squared radius
+is $(p+1)/|s|$. Consequently the compression of $2s\mu_e$
+is, up to sign, the difference of the two sums of degrees,
+of absolute value at most $n$. Its constant terms cancel.
+By \eqref{eq:extreme} and the weighted estimate, up to
+$o(1)$ in norm all of $v$ must have $n=2,j=0$. In particular
+its orbital central charge is nonzero and the framing
+$\eta$ spin is on a single extreme line.
+
+Now split $\gamma_0(p_y)$ off from $D$, where $\gamma_0$
+uses the central twisted labels. Its only mixed term is
+a constant contraction of $\gamma_0\eta_x$ with $x$, from
+differentiating the framing Fermi coupling.
+Its diagonal on that extreme line vanishes. In the other
+pairings put $x$ on $v$ or on the Landau extreme, both of
+cost $O(R^{-1/2})$, and use the $o(1)$ norm error on the
+other side. Nonnegativity of the remaining square gives
+\begin{equation}\label{eq:uncert}
+                    \|p_y v\|=o(R^{-1/4}).
+\end{equation}
+
+This is too little momentum for a charged oscillator.
+At fixed $\sigma,Y$ the bosonic part of $A_x^2$ is
+\[
+ \tfrac12|p_x+K_\sigma x|^2+\tfrac12|L_Yx|^2,\qquad
+ (L_Yx)_r=\sum_a\overline{K_a x}\,Y_{ra}
+\]
+with the fundamental action understood. Let $\ell$ be the
+least singular value of $L_Y$. For $\ell>0$ the unique
+Gaussian ground has orbital charge zero, since the form
+is invariant under central rotations and the Gaussian is
+nonzero at the origin. Its gap is at least $c_1\ell^2/R$.
+Indeed in canonical variables $(\sqrt R x,p_x/\sqrt R)$
+the positive form matrix $G$ has smallest eigenvalue at
+least $c_1\ell^2/R$ by completing the square and using
+$\ell\le C R$. The oscillator frequencies are the absolute
+eigenvalues of $iG^{1/2}J_{\rm symp}G^{1/2}$, whose inverse
+norm is bounded by $\|G^{-1}\|$. The spin term is independent
+of $x$ and the full square is nonnegative even without Gauss'
+law. Thus the gap bounds the square from below in nonzero
+orbital charge.
+
+Put $L=R^{1/4}$. Since $\|A_x v\|=O(1/L)$, the probability
+with $\ell>A L$ is $O(A^{-2})+o(1)$. Also
+$\|\nu v\|\le C\sqrt R$ by the frozen square, so we can
+restrict to $|\nu|\le A\sqrt R$ at cost $O(A^{-2})$.
+On what remains, the Fermi norm identity of
+section~\ref{sec:charges} on a unit minimizing vector $x_*$
+gives $\sum_\alpha |K_{Y^\alpha} x_*|^2\le\ell^2+C|\nu|
+\le C_A L^2$. In particular the first real twisted Hermitian
+matrix has an eigenvalue of magnitude at most $C_A' L$.
+Holding all other variables fixed, its two eigenvalues equal
+$y_1/\sqrt2$ plus the two eigenvalues of its traceless part.
+Thus $y_1$ lies in two intervals of length $O_A(L)$.
+By the one-dimensional inequality
+$\sup|v|^2\le2\|v\|_2\|\partial_{y_1}v\|_2$ on each line
+and Cauchy--Schwarz in the other variables, their total mass
+is $o_A(1)$ by \eqref{eq:uncert}. Taking $A$ arbitrarily
+large contradicts the surviving wrong weight.
+\end{proof}
+
+Consequently for the full family (B) is equivalent to the
+single concentration condition in Proposition~\ref{prop:spin}.
+Indeed Proposition~\ref{prop:law} gives one direction. For the
+other use \eqref{eq:subtracted} on $u$ with multiplier
+$b_0(X_\zeta)g(\zeta\rho)/(\zeta f)$. Its support is away
+from zero trace in scaled coordinates. It is bounded with
+derivative $O(\zeta)$. The spin difference and the derivative
+against $S'_l$ both cost $O(\delta_R)$ by compact transverse
+support. This gives \eqref{eq:weakmoment}.
+
+We will need the following slightly stronger conclusion.
+Let $\Pi$ project onto the joint $H',C'$ singlets. For any
+bounded sequence on frozen fibres $cR<|s|<CR$ of full
+$C$ singlets and Higgs weight $m$, with $\|Dv\|=O(1/R)$
+and $\|\one_{\rho>\epsilon R}v\|\to0$ for each $\epsilon>0$,
+\begin{equation}\label{eq:spinfull}
+                 \|(1-\Pi)v\|\longrightarrow0 .
+\end{equation}
+Cut to the same slowly shrinking tube. The commutator in
+$D$ costs $o(1/(dR))$ since the transition norm vanishes.
+The previous proof applies without a longitudinal derivative,
+giving the central weight $m$. On that line the $C'$ spin
+is trivial and the $H'$ weight is zero. The argument from
+\eqref{eq:extreme} onwards excludes \emph{any} $H'$ weight
+of modulus two under these bounds, since it uses the central
+spin only to compute the weight on the right of
+\eqref{eq:extreme}. On each nontrivial $H'$ representation
+with weight zero, the normalized raising map takes that
+weight isometrically to weight two. The direct sum of these
+partial isometries commutes with $\rho$ and the spectral
+projections of $D^2$ by covariance. It preserves Gauss' law.
+Applying the exclusion to its image proves \eqref{eq:spinfull}.
+The argument also applies in integrated norm on a trace
+interval with the same bounds, since all estimates were
+uniform in $s$. In particular, under transverse concentration
+the chamber vectors approach the joint singlets in norm,
+by the tube estimate on compact trace intervals off zero
+and the trace law \eqref{eq:scalar} at the ends.
+

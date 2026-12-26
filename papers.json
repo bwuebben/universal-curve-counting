@@ -819,6 +819,31 @@
       "archive_url": "https://doi.org/10.5281/zenodo.25635791",
       "website_url": "https://bwuebben.github.io/papers/balanced-genus-two-triple/",
       "version": "1.0"
+    },
+    {
+      "slug": "framed-wall-scattering",
+      "title": "From Bound States to Scattering Channels at a Fayet–Iliopoulos Wall",
+      "author": "Bernd Johannes Wuebben",
+      "orcid": "0009-0002-4588-3284",
+      "date": "2026-12-25",
+      "revision_date": "2026-12-26",
+      "status": "Preprint",
+      "pdf": "framed_wall_scattering/main.pdf",
+      "pages": 61,
+      "sha256": "53d5fd3b3be7698b51a69d9dbcb320b9326876a8a2cafd51f0d499f0b80ae2d2",
+      "doi": "10.5281/zenodo.25664042",
+      "concept_doi": "10.5281/zenodo.25664042",
+      "version_doi": "10.5281/zenodo.25664043",
+      "archive_url": "https://doi.org/10.5281/zenodo.25664042",
+      "website_url": "https://bwuebben.github.io/papers/framed-wall-scattering/",
+      "version": "1.0",
+      "supplement": {
+        "title": "Scattering at a Fayet–Iliopoulos Wall. Analytical Appendix",
+        "pdf": "framed_wall_scattering/supplement/estimates.pdf",
+        "pages": 196,
+        "sha256": "8643967da09994390621a4948d21a49a0bef81348fbec0cbaec4c5486147ca77",
+        "size_bytes": 1055174
+      }
     }
   ]
 }

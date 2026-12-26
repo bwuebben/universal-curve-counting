@@ -9,6 +9,10 @@ with LaTeX sources and reproducible calculations.
 
 **What belongs to a curve? Multiple covers, circle exchange and elementary states**. An isolated genus-two curve can have two moving families of double covers. Reversing one rotation subtracts two copies of the genus-four class. The support map separates two triplets of cohomology classes that the numerical count combines. What would identify them with bound states of two membranes? Survey, revised 25 December 2026, 24 pages. [PDF](what_belongs_to_a_curve/main.pdf) · [Source and checks](what_belongs_to_a_curve/) · [Paper page](https://bwuebben.github.io/papers/what-belongs-to-a-curve/) · [Zenodo](https://doi.org/10.5281/zenodo.25583592).
 
+## Supersymmetric quantum mechanics
+
+**From Bound States to Scattering Channels at a Fayet–Iliopoulos Wall**. Two triplets of supersymmetric bound states have identical energy distributions after a sudden loss of binding. In framed U(2) quantum mechanics they escape in opposite directions in field space in the threshold limit. The disappearing states and their supercharge images determine the reflecting boundary conditions. Preprint, 26 December 2026 version. [Article](framed_wall_scattering/main.pdf) · [Analytical appendix](framed_wall_scattering/supplement/estimates.pdf) · [Source and checks](framed_wall_scattering/) · [Paper page](https://bwuebben.github.io/papers/framed-wall-scattering/) · [Zenodo](https://doi.org/10.5281/zenodo.25664042).
+
 ## Collisions, vanishing cycles and the determinant class
 
 **Higher direct images under Hilbert–Chow and positivity of hook polynomials**. When points collide, which products of coherent classes extend across the diagonal? Once extension holds for shorter lengths, the only possible defect is the kernel of forgetting punctual support. It contributes positively to the logarithm of the hook series. The rank-three Hitchin comparison settles the boundary case at three points. Preprint, 11 pages. [PDF](hilbert_chow_hooks/main.pdf) · [Source](hilbert_chow_hooks/) · [Paper page](https://bwuebben.github.io/papers/hilbert-chow-hooks/) · [Zenodo](https://doi.org/10.5281/zenodo.25635759).

@@ -1,0 +1,296 @@
+\section{Counting normalizable triplets}\label{app:count}
+
+We first work at $k\ge1$. Use the circle $J=J_I^H+J_I^C$
+which commutes with $P_{k,t}$. On its kernel the second term
+vanishes. The lower bound will use $t=0$ and the upper bound
+$t>0$ at spatial weight two.
+
+\subsection{The normal oscillator}
+
+Write $\mathcal N=\{\mu=eI\}$ in the ordinary variables.
+This is the centred ADHM level, with the real parameter
+rescaled by the factor two in the moment convention.
+The action is free and $M=\mathcal N/\U(2)$ is the centred
+Hilbert square \cite[section 2]{Car}. Thus \eqref{eq:pot}
+at $t=0$ vanishes exactly on $(0,\mathcal N,0)$.
+At a point of $\mathcal N$ let $L\xi=K_\xi X$.
+The four spaces $L\gr,I_j L\gr$ are mutually orthogonal,
+since the mixed inner products are moments on brackets.
+Their common orthogonal complement $\mathscr H$ is a
+quaternionic line representing $TM$.
+
+In the unitary normal dilation $v=\sqrt{k}\,n$ the leading
+term of the charge is $\sqrt{k}\,A_X$. Its kinetic part uses
+the normal momentum labels, and the linearized mass terms
+are as follows.
+\[
+\begin{array}{c|r|c|l}
+ n & \dim &\text{momentum}&\text{mass}\\ \hline
+ \sigma&4&\lambda(1)&\psi(L\sigma)\\
+ \delta X\in\bigoplus_j I_j L\gr&12&\psi&
+                      -\lambda(d\mu\,\delta X)\\
+ Y&32&\gamma&\eta_r(\sum_a\overline{K_aX}\,Y_{ra})
+\end{array}
+\]
+The derivative of the moment has components
+$-(I_j K_a X,\delta X)$. The last map has Gram matrix
+$L^*L$ in each quaternionic slot by the same orthogonality.
+The mass labels are perpendicular to the momentum labels.
+Diagonalizing gives 48 pairs, each of the form
+$c(p)+c'(\omega v)$, $\omega>0$, with a unique minimizing
+spin sign. There is a simple Gaussian ground line in the
+paired factors, uniformly gapped on compact sets. The
+remaining labels are
+\begin{equation}\label{eq:horizontal}
+       \psi(\mathscr H),\qquad \eta_1(\overline{\mathscr H}),
+                 \qquad\eta_2(\overline{\mathscr H}) .
+\end{equation}
+The skew spin covariance vanishes except between paired
+labels, as follows by commuting with each minimizing spin
+involution. In particular it vanishes within each original
+Clifford family on the paired factors.
+
+Let $G$ insert this normalized ground state, in local
+orthonormal frames with the full Jacobian, including the
+orbit volume, absorbed into the wavefunction. The compression
+of the order-one operator is
+\begin{equation}\label{eq:compress}
+       D_t^M=c_M(p^\nabla)+t c_M(V_{\rm hor}).
+\end{equation}
+Here the first spinor carries the Dirac operator at speed
+$1/\sqrt2$ and the other two carry the conjugate spin
+connections. We spell out the compression because an extra
+connection or a scalar shift would change the count.
+
+In an orthonormal normal frame the tubular map is
+$p+\sum n_\alpha e_\alpha(p)$. Its tangent differential has
+tangential block $1-S_n$, with $S_n$ the shape operator,
+and normal block $\omega n$ for the skew normal connection
+$\omega$. The normal derivative itself is unchanged. Thus
+the order-one tangent derivative uses the lift
+$\partial_p-(\omega v)\cdot\partial_v$, with a spin
+derivative along gauge orbits on invariant vectors.
+The Gaussian is real normalized and its derivative and skew
+rotation have zero expectation. Paired spin connections have
+zero expectation by the covariance just computed. On the
+unused labels the projected derivative is the horizontal
+projection of ambient differentiation, hence the quotient
+Levi-Civita connection and its two conjugates. There is no
+flat sign ambiguity since $M$ retracts to a sphere.
+
+A vertical momentum label has zero expectation. In its
+product with a frame derivative only a contraction with
+the same vertical label and one unused $\psi$ can contribute.
+Indeed the frame rotations preserve the original families,
+and odd products in the paired factors have zero expectation.
+This leaves $-i$ times Clifford multiplication by a real vector,
+as does the derivative of the positive density. Their sum
+vanishes by symmetry of the compressed operator in the
+unitary measure, since this possible difference is skew-adjoint.
+For the quadratic multiplication only $K_\sigma\delta X$
+and $\overline{K_a\delta X}Y_{ra}$ can have unused labels.
+Their Gaussian means vanish by block independence.
+The auxiliary field gives exactly the last term of
+\eqref{eq:compress}.
+
+Two consequences of this compact calculation will be used.
+First, a compact smooth spinor $a$ on $M$ has an asymptotically
+isometric insertion $G_k a$ with
+\begin{equation}\label{eq:placement}
+   \|(1+r^2)^{1/2}(P_{k,t}G_ka-G D_t^Ma)\|\longrightarrow0 .
+\end{equation}
+In this formula $G$ includes the dilation and a fixed tube
+cutoff. Indeed the residual at order one on $Ga$ is a Gaussian
+polynomial $R_0a$ perpendicular to the vacuum. Add
+$-k^{-1/2}A_{X,\perp}^{-1}R_0a$. This has uniformly bounded
+polynomial moments and smooth coefficients after removal of
+the prefactor, by inversion on finitely many oscillator modes
+on compact patches. Taylor expansion of the tubular differential
+above has error $O(k^{-1/2})$ on these tests. Patch and average
+over the compact symmetries. The leading insertion is already
+equivariant, and one can project onto the desired central parity.
+
+Second, a sequence of normalized zeros as $k\to\infty$ at fixed
+$t$ converges locally along a subsequence in this identification
+to a solution of \eqref{eq:compress}, with no local loss of norm.
+On compacts \eqref{eq:rough} excludes the complement of every
+fixed tube and bounds the normal second moment in $v$ and the
+rescaled gradient. On a tube $|n|<2\delta$ the squared form
+divided by $k$ bounds $\|A_X w\|^2$ from below up to
+$C\delta(\|\partial_v w\|^2+\||v|w\|^2+\|w\|^2)+o_\delta(1)$
+on the localized sequence $w$. Indeed keep the Euclidean
+normal derivatives, drop the nonnegative tangent kinetic form,
+expand the squared potential to order two and evaluate the
+spin matrix at the foot. The cubic remainder is $O(\delta|n|^2)$
+and the change of the divided spin matrix is $O(\delta)$.
+The gauge orbital term after Gauss' law vanishes at the foot.
+Cutoffs and the bounded field on the patch cost $o_\delta(1)$
+in the divided form. The normal gap and then $\delta\to0$
+remove the orthogonal component. Testing against $Ga$ gives
+the limiting equation. More explicitly, on smaller patches
+$D_t^M G^*w$ is a bounded $L^2$ term plus a term tending to
+zero in $H^{-1}$. The latter comes from the $O(k^{-1/2})$
+change in the derivative coefficient on the Gaussian. All
+undifferentiated residuals on the tests are bounded.
+Local compactness follows by applying the elliptic estimate
+$\|b\|_2\le C(\|D_t^Mb\|_{H^{-1}}+\|b\|_{H^{-1}})$ to
+differences after a cutoff and using compactness into $H^{-1}$.
+The estimate follows by freezing the symbol on small balls and
+absorbing the variation inside a divergence.
+
+\subsection{The circle weights and the lower bound}
+
+The paired vacuum contributes no continuous character. The
+action preserving $P_{k,1}$ at $t=0$ rotates the momentum and
+corresponding mass frames together, with zero spin expectation.
+The $C$ action preserves the normal square and the line, hence
+is trivial there. On \eqref{eq:horizontal} it acts only by the
+parallel left rotation of the ordinary spinor. The $C$-even
+part is its negative chirality.
+
+Write $h=e^{i\theta}$ on points of the plane, so functions
+have character $h^{-1}$ and a Hermitian weight $m$ contributes
+$h^{-m}$ in our rotation convention. Compensate the common
+rotation of the ordinary coordinates by the central gauge
+transformation $h^{-1}$. This fixes the column and multiplies
+the dual row by $h^2$, giving the lift in \cite{W3}. Put
+$V_M=T^{*1,0}M$. The ordinary spinor is
+$K_M^{1/2}\otimes\Lambda^{0,\bullet}$ with parallel half-form
+of weight $h^{-1}$. The $J$ lift on each conjugate factor
+differs from the tangent lift by the inverse parallel left
+rotation, since $\eta$ has no ambient left rotation. This
+cancels the two weights on positive chirality and acts
+trivially on negative chirality. Thus the factor has character
+$u_i+u_i^{-1}+hV_M$ with handle circle $u_i$.
+Equivalently it is $u_i^{-1}\Lambda^\bullet_{u_i h}V_M$,
+where the subscript weights exterior degree. This uses
+$\det V_M=h^{-2}$. In the notation of \cite[theorem 1.1
+and the example following it]{W3} the function character is
+$h^{-1}$, the number of points and number of factors are two,
+and the determinant exponent is zero. The prefactor from all
+three spinors is exactly $h^{-1}(u_1u_2)^{-1}$. Thus the
+ordinary kernel character is
+\[
+ (h+h^{-1})(q_x^2+1+q_x^{-2})+u_1+u_1^{-1}+u_2+u_2^{-1}
+\]
+in spatial variable $q_x$, all in antiholomorphic degree one.
+The two triplets are handle invariant, since each multiplicity
+has only weight zero on a maximal torus. This is the only
+kernel count imported from the resolved problem.
+
+At $t=0$ cut off these spinors by $\theta(|X|/N)$ supported
+up to $2N$ and one up to $N$. The quotient gradient of $|X|$
+is bounded by one. The norm of $(1+|X|^2)^{1/2}D_0^M(\theta a)$
+therefore tends to zero with the tail, uniformly on the unit
+sphere of this finite space. Choose $N$ large and then $k$
+large in \eqref{eq:placement}. By \eqref{eq:dist} the ground
+projection is injective on the resulting copies, with the same
+spatial, handle and $J$ labels. This proves the lower bound.
+
+\subsection{Why the magnetic field confines the separated pair}
+
+Fix small $t>0$. At spatial weight two there is an exterior
+lower bound in charge norm uniform for $k\ge1$. If it failed,
+a dyadic partition would give unit tests of charge norm tending
+to zero on $r\asymp L\to\infty$. By \eqref{eq:cone} and the
+homogeneous ordinary equations we may select a separated
+patch with $|b|\gtrsim L$, $|F_B|\le\epsilon L$.
+Here it suffices to exclude $T>d_0r$ for one fixed small $d_0$.
+
+Let $L_z$ be the infinitesimal gauge action on all variables.
+For a Lie algebra vector $\xi$ the two off-diagonal components
+satisfy $L|\xi_\perp|\le C|L_z\xi|$ by the distinguished
+component. The Cartan part of the variation of $B$ is at most
+$C|\xi_\perp||F_B|$. For the orthogonal projection $L_z a$
+of $V$ onto the orbit, $|L_z a|\le |V|$. Hence
+\[
+          |W|=|V-L_z a|\ge |R_x b|-C\epsilon L\ge cL .
+\]
+For bounded $k$ this contradicts \eqref{eq:rough}, since
+$kL_z\sigma+tV$ has length at least $t|W|$.
+
+If $k\to\infty$, \eqref{eq:diag} puts both $|x_i|$ near
+$\sqrt2$ in probability. Cut them to $[1/2,3]$. The charge
+cost tends to zero since the derivatives are bounded on a
+transition of vanishing probability. Now $L_z^*L_z$ is
+uniformly invertible by the tilt estimate and the action of
+the two diagonal generators on the framing rows. In particular
+$a=(L_z^*L_z)^{-1}L_z^*V$ and $|a|+|dW|\le CL$.
+For the derivative, differentiate the normal equation to get
+\[
+ (L_z^*L_z)da=L_z^*(dV-dL_z\,a)+(dL_z)^*W .
+\]
+Multiply by $L_z(L_z^*L_z)^{-1}$ and use the inverse bound.
+Test the anticommutator of the charge with the momentum
+Clifford of $W/L$. Writing $c_{\rm kin}$ for the kinetic Clifford, this gives
+\[
+ \{P_{k,t},c_{\rm kin}(W)/L\}
+  =L^{-1}\big((W,p)+ k(W,L_z\sigma)+t|W|^2\big)
+      +O(|dW|/L).
+\]
+The real scalar label is orthogonal to the imaginary moment
+labels. The term of order $k$ vanishes by $W\perp L_z\sigma$. The differentiated part is bounded.
+The orbital derivative is the spatial generator minus
+$a$ times the gauge generators, with coefficients on the left,
+all divided by $L$. Its expectation is bounded using Gauss'
+law and the angular cutoff commutators. The remaining term
+$t|W|^2/L\ge ctL$ is impossible. This proves the exterior bound.
+
+It follows by a radial cutoff that unit zeros have norm
+$O_t(N^{-1})$ outside $r>2N$, uniformly in $k$. On compact
+$k$ intervals ellipticity then gives finite multiplicity and
+upper semicontinuity by taking limits of orthonormal families.
+For lower semicontinuity cut off any finite family at $N$
+and apply \eqref{eq:dist} for nearby $k$. The weighted
+commutator costs only the tail and the change of coefficients
+tends to zero on the fixed compact set. The same argument
+from $t=0$ to small $t>0$ preserves at least any prescribed
+finite number of zeros. Thus for fixed small $t>0$ the
+multiplicity is constant in $k\ge1$. The uniform tail and
+the compact comparison give an orthonormal limiting family
+on $M$ as $k\to\infty$.
+
+\subsection{Removing the field on the surface}
+
+We must still preclude loss at distances of order $t^{-1/2}$
+or any intermediate scale. On the ordered Euclidean end of
+$M$ write $r_b=|b|$. Use the equivariant orthonormal frame
+from the positive square root of the metric. The metric
+differs from the flat one by $o(1)$ with derivative $o(1/r_b)$
+by the asymptotically locally Euclidean estimate
+\cite{Car}. Thus $D_t^M$ differs from the flat magnetic
+operator $D_t^{\rm fl}$ by at most
+\[
+ o(1)(\|\nabla v\|+\|v/r_b\|+t\|r_b v\|)
+\]
+in norm on increasingly distant supports, including the
+connection and volume change. The rotation on the ordered
+points is the linear spatial rotation.
+
+On the $C$-even part the ordinary spin weights are $\pm1$.
+Handle invariance puts each conjugate factor in its zero
+handle-weight spatial doublet. The sum of the three spatial
+spin weights is odd, so spatial weight two forces odd orbital
+weight. The angular Laplacian on $S^3$ is at least three on
+these functions. Together with radial Hardy this gives
+$\|\nabla v\|^2\ge4\|v/r_b\|^2$. In the flat square the linear
+coefficient is $2+S_x^\psi-S_x^{\eta_1}-S_x^{\eta_2}\ge-1$.
+Hence, with $A=\|\nabla v\|^2+t^2\|r_b v\|^2$,
+\[
+ \|D_t^{\rm fl}v\|^2\ge A/2-t\|v\|^2\ge A/4\ge\|v/r_b\|^2
+\]
+by the four-dimensional oscillator inequality $A\ge4t\|v\|^2$.
+Far out the surface estimate therefore holds in charge norm
+with a constant strictly between $1/\sqrt2$ and one in front
+of $\|v/r_b\|$. Apply it to $r_b\chi u$ for a magnetic zero,
+cutting on between $N$ and $2N$. The derivative of $r_b$
+costs $(1+o(1))/\sqrt2$ and is absorbed. An outer cutoff
+is removed using square integrability. Consequently
+\[
+       \|u\|_{r_b>2N}\le C\|u\|_{N<r_b<2N}
+\]
+uniformly as $t\downarrow0$. Local compactness followed by
+$N\to\infty$ gives strong convergence along a subsequence.
+At $t=0$ the surface character above gives multiplicity one at spatial weight two for
+each chosen $J$. This bounds the original multiplicity by
+one and completes the count.

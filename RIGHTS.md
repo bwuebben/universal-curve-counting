@@ -10,3 +10,5 @@ The two input files under `vendor/global-higgs-branch/checks/` retain their
 existing MIT License, reproduced in `vendor/global-higgs-branch/LICENSE`.
 
 The supplied JHEP class support and bibliography style in `circle_exchange/jheppub.sty` and `circle_exchange/JHEP.bst` retain the LaTeX Project Public License, version 1.3 or later, as stated in their headers.
+
+The copies of `jheppub.sty` and `JHEP.bst` in `framed_wall_scattering/` and its `supplement/` directory retain the same LaTeX Project Public License terms in their headers.

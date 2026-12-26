@@ -1,0 +1,192 @@
+\section{The scattering packet and its energy distribution}\label{sec:energy}
+
+\begin{theorem}\label{thm:packet}
+For either of the two triplets of Theorem~\ref{thm:positive},
+take the phases in \eqref{eq:recovery}.
+Define the following amplitude for a unit vector $b\in\V$,
+\begin{equation}\label{eq:amplitude}
+   (a_{m,b})_\varepsilon(k)
+    =\one_{\varepsilon=-m}\,\frac{4\sqrt{2/\pi}}{4+k^2}\,
+                                   b\otimes e_m .
+\end{equation}
+For $Y=Y_{\rm in}$ and separately for $Y=Y_{\rm out}$, let
+$w_R=\Psi_{1/R,m}b-Y\mathscr D_R a_{m,b}$. Then
+\begin{equation}\label{eq:graph}
+        \|w_R\|^2+R^2\|Q_l(0) w_R\|^2\longrightarrow0
+\end{equation}
+for all four charges, uniformly on the spatial unit sphere.
+The probability law $\nu_R$ of $R^2H_0$ in the prepared
+state satisfies
+\begin{equation}\label{eq:density}
+ \int_{[0,\infty)}(1+E)\,d|\nu_R-\nu|(E)\longrightarrow0,\qquad
+ d\nu(E)=\frac{2\one_{E>0}}{\pi\sqrt E(1+E)^2}\,dE .
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+Unfold $I_m b$ on its ray. Since $\Gamma e_m=e_m$, one obtains
+$2e^{-2|z|}P_+(b\otimes e_m)$ on the line. Fourier transformation
+gives $4\sqrt{2/\pi}/(4+k^2)$ times that same projection on
+both signs of momentum. These are precisely the coefficients
+in either row of \eqref{eq:table}. Equations \eqref{eq:omegaR}
+and \eqref{eq:recovery} therefore give $\|w_R\|\to0$. The two
+time directions describe the same prepared vector.
+
+There is a short way to recover the graph norm. The exact
+chamber equation gives $\|RQ_l(0)\Psi_{1/R,m} b\|^2=1$ since
+$c_{Il}^2=1$. The wave has the identical scaled expectation,
+\begin{equation}\label{eq:mean}
+ \int_0^\infty\frac{k^2}{4}\,\frac{32}{\pi(4+k^2)^2}\,dk=1 .
+\end{equation}
+The substitution $k=2\tan\theta$ also gives unit norm.
+Write $E_R=R^2H_0$. On $E_R\le A$ the norm of
+$\sqrt{E_R}w_R$ is at most $\sqrt A\|w_R\|$. Subtract the
+squared norms on that interval from the two equal total
+expectations. The wave tail is independent of $R$ and tends
+to zero as $A\to\infty$. The chamber tail therefore vanishes
+in the same iterated limit. This proves \eqref{eq:graph}
+for the common form. Uniformity follows by finite dimensionality.
+
+The change of variables $E=k^2/4$ in the squared amplitude
+gives \eqref{eq:density}. Test the two vectors after application
+of $(1+E_R)^{1/2}$ against any Borel multiplier of modulus
+at most one. The difference in their expectations is bounded
+by $2\sqrt2\|(1+E_R)^{1/2}w_R\|$. Taking the supremum gives
+the asserted weighted total variation, including the mass of
+any singular part.
+\end{proof}
+
+The distribution function is
+\[
+ \nu([0,A])=\frac2\pi\left(\arctan\sqrt A+
+                                   \frac{\sqrt A}{1+A}\right).
+\]
+The mean is one and the second moment is infinite. Physical
+energy converges in probability to zero, although there is
+no wall zero mode of this weight. For instance the probability
+below physical energy $1/R^2$ tends to $1/2+1/\pi$.
+
+\subsection{A different measurement on the limiting rays}
+
+One might try to extract this distribution from a supersymmetric
+heat trace. On a single limiting ray, for one spatial polarization,
+subtract the two Dirichlet heat kernels from the two Neumann
+kernels at $\xi=0$. The method of images for
+$-\partial_r^2/4$ gives
+\begin{equation}
+       \frac4{\sqrt{\pi t}}e^{-4r^2/t},\qquad
+       \int_0^\infty\frac4{\sqrt{\pi t}}e^{-4r^2/t}\,dr=1 .
+\end{equation}
+The integrated difference is constant for $t>0$. For the prepared state the expectation of $e^{-tR^2H_0}$
+tends to $\int e^{-tE}\,d\nu(E)$, strictly decreasing to
+zero as $t$ increases. At fixed physical heat time the expectation
+of $e^{-tH_0}$ instead tends to one as $R\to\infty$. The first
+measurement uses both polarizations of each doublet and a
+relative spatial integral. The second uses one specified
+normalizable vector. Passing a spatially integrated trace
+through \eqref{eq:calc} would require additional estimates.
+The exact multiplicity in Theorem~\ref{thm:positive} leaves
+this distinction intact.
+
+\subsection{A test in the framed theory}
+
+The simplest quantitative test of the reduction uses a single
+initial vector. Take $\xi=0$ and $q=2$ in
+Theorem~\ref{thm:quench}. With $P=\one_{\{m\}}(J_0)$, it gives
+\begin{equation}
+ \left|\int_0^\infty e^{-4t}
+       \langle u,e^{-tR^2 H_0}u\rangle\,dt-\frac29\right|
+ \le C\left(\|(1-P)u\|^2+
+             \left\langle\min(1,\rho^2/R^2)\right\rangle\right).
+\end{equation}
+The spectral theorem gives the integral, and the spin gaps
+give the stated right hand side. With the mean energy alone, convexity gives a lower bound
+of $1/5$. The value can approach $1/4$ by placing most of
+the mass near zero and a small fraction at high energy. In particular a sharp energy equal to the
+mean would give $1/5$.
+
+The two terms on the right are related. By
+Proposition~\ref{prop:spin} persistent leakage of the Higgs
+weight would itself require a second coordinate to escape
+on the scale of the trace. Agreement at this single value
+could not establish either concentration estimate.
+
+\subsection{A check using two bound states}\label{sec:twostates}
+
+One can test the number $2/9$ using a second bound state
+in the original quantum mechanics. Write $u_t=\Psi_{t/R,m}b$
+for $t>0$ in the phase convention \eqref{eq:parallel}, with
+the same unit vector $b$ throughout this subsection. Put
+$g=\langle u_1,u_2\rangle$ and $P_R=|g|^2$. By multiplicity
+one, $P_R$ is the exact ground-state probability for doubling
+the level or for the reverse experiment of halving it.
+At every $R$,
+\begin{equation}\label{eq:variational}
+ \langle u_1,(R^2H_0+4)^{-1}u_1\rangle
+                 \ \ge\ \frac{8-7P_R}{40-36P_R}.
+\end{equation}
+Indeed $RQ_1(0)u_t=-tc_Iu_t$. In the form inner product
+of $R^2H_0+4$ the Gram matrix of the trials and the source are
+\[
+       K=\begin{pmatrix}5&6g\\6\bar g&8\end{pmatrix},
+       \qquad y=\binom{1}{\bar g}.
+\]
+The right side of \eqref{eq:variational} is $y^*K^{-1}y$.
+The difference is the squared distance in form norm of
+the resolvent vector from the span of the two bound states.
+
+Why should these two vectors suffice as $R$ increases?
+We derive the limiting resolvent from concentration and
+\eqref{eq:tilt}, without the half-line equation or the frame.
+Allow a final level $\xi/R$, set $A=RQ_1(\xi/R)$, $c=c_I$
+and take $q>0$, $\kappa=\sqrt{q^2+\xi^2}\ne1$.
+In the dual form domain,
+\[
+ (A^2+q^2)u_t=(\kappa^2-t^2)u_t+(t-\xi)R\mu_e u_t
+\]
+by $Au_t=(\xi-t)cu_t$ and $\{A,c\}=2\xi-R\mu_e$.
+Choose $t=\kappa$ to remove the first term. Near
+$X=-2mf/R=0$ the relative normalization of this state
+is $\sqrt\kappa$ by \eqref{eq:tilt}. Thus take
+\[
+ v=\frac1{\kappa^2-1}
+     \left(u_1-\frac{1-\xi}{\sqrt\kappa(\kappa-\xi)}u_\kappa\right).
+\]
+The entire error in $(A^2+q^2)v=u_1$ is a constant times
+$R\mu_e z$ for $z=u_1-u_\kappa/\sqrt\kappa$.
+
+Denote the dual of the form norm $\|\cdot\|_q$ by
+$\|\cdot\|_{q,*}$. The anticommutator gives
+\[
+ \|R\mu_e w\|_{q,*}\le (1+2|\xi|/q)\|w\|+q^{-1}\|Aw\|.
+\]
+Take a cutoff $\alpha$ to $|X|<2\epsilon$ equal to one below
+$\epsilon$. On that support the difference of exponentials
+in \eqref{eq:tilt} costs $O_\kappa(\epsilon)$, while the
+limiting probability is $O_\kappa(\epsilon)$. For $\kappa<1$
+apply the tilt in reverse. Thus
+$\limsup_R\|\one_{|X|<2\epsilon}z\|=O_\kappa(\epsilon^{3/2})$.
+The first actions give an $O_{\kappa,\xi}(\sqrt\epsilon)$
+bound on the corresponding norm of $Az$. Since
+$\|[A,\alpha]\|=O(1/\epsilon)$, the dual error on $\alpha z$
+is $O(\sqrt\epsilon)$ in upper limit.
+
+On the complement insert the transverse cutoff $\chi$ of
+\eqref{eq:dual}. The omitted tail costs $o(1)$ at fixed
+$\epsilon$ by the same anticommutator and concentration at
+both levels. On the retained part repeat \eqref{eq:dual}
+at each preparation level with multiplier $R(1-\alpha)\chi/f$.
+It and $R$ times its derivatives are bounded for fixed
+$\epsilon$. The two spin and radius errors tend to zero.
+Sending $\epsilon$ to zero proves
+$\|v-(A^2+q^2)^{-1}u_1\|_q\to0$.
+
+Pairing with $u_1$ and using
+$\langle u_1,u_\kappa\rangle\to2\sqrt\kappa/(1+\kappa)$
+recovers the limiting transform in \eqref{eq:stieltjes}.
+Equicontinuity on compact positive $q$ intervals covers
+$\kappa=1$. In particular $P_R\to8/9$ and
+\eqref{eq:variational} becomes sharp, giving $2/9$.
+This derivation uses a second solution of the coupled
+chamber equation and shares the concentration estimate
+with the first derivation.
