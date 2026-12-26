@@ -1,0 +1,107 @@
+\section{The first difference of characters}\label{count}
+
+It remains to show that the period construction accounts for
+the entire kernel in \eqref{sequence}. We use the character
+theorem of \cite[Theorem~1.1]{D} with determinant exponent
+zero, all exterior variables set to one, and the factor $t^N$
+already included in \eqref{bundle}. We recall the formula to
+keep track of the sign of the correction. Set
+\[
+ P(X)=X^{-b}\frac{(1+X)^{2g}}{(1-Xt)(1-X/t)},\qquad
+ Z_l=\sum_{\lambda\vdash l}\prod_{\square\in\lambda}
+          P(q^{a+d+1}t^{a-d}),
+\]
+with arm $a$ and leg $d$. If $\Omega_l$ denotes the
+character of the harmonic space $\KK_l$, that theorem gives
+\begin{equation}\label{log}
+ P(q)\Omega_m=[Q^m]\sum_{v\ge1}\frac{\mu(v)}v
+        \log\left(1+\sum_{l\ge1}\psi_v(Z_l)Q^{vl}\right).
+\end{equation}
+Here $\mu$ is the M\"obius function and $\psi_v$ raises $-q$
+and $-t$ to their $v$th powers, by the convention of
+\cite[(5)]{D}. Equation \eqref{log} is ordinary M\"obius
+inversion of the exponential in that convention.
+
+\subsection{The single partition sum}
+Expand at $t=0$ over $\C(q)$. For $e\le e_*$ the coefficient
+of $t^e$ in $Z_m/P(q)$ is the character of $H^N(X_m,E_m)_e$.
+Here is a verification using the same cells as before.
+For a coordinate of weight $w$ the denominator factor is
+$(1-w)^{-1}$, expanded in $w$ along the cell. Transversally
+it is $-\sum_{a\ge1}w^{-a}$, where the sign comes from the
+cohomological degree. These local characters follow from
+the normal filtration used in Section~\ref{lines}. One can
+filter sections of its graded pieces by Taylor order at the
+fixed point, since a contracted affine cell has positively
+graded coordinate ring for the attracting subgroup. The
+finite jets are attained by affineness. Summing with signs
+over the cells computes the Euler character.
+
+For the pair $tX,t/X$ the normalized contribution is
+\[
+ t\,\frac{(1+X)^g(1+1/X)^g}{(1-tX)(1-t/X)}=-P(X).
+\]
+Divide out the pair for translations. This gives
+$(-1)^N Z_m/P(q)$ as the Euler character. The cell expansions
+used here have nonnegative scalar increments. Zero increments
+from denominator factors expand in the same spatial direction
+for the nearly equal attracting weights. Thus each coefficient
+can be read as a rational function of $q$. Apply
+Proposition~\ref{vanish} and the fibre dimension bound to
+remove the sign. For length two we use just the lowest weight,
+where the same argument applies.
+
+\subsection{The contribution of a singleton}
+A box contributes valuation $-b|a-d|$ when $a\ne d$, and
+one otherwise, by $P(X^{-1})=P(X)$. Hence
+$\operatorname{ord}_t Z_l\ge1-n_l$. For $l\ge2$ equality
+in the bound for an individual diagram requires a row or
+column, by counting pairs sharing a row or a column.
+After division by $P(q)$ their initial coefficient is
+\[
+ [t^{-n_l}]\,Z_l/P(q)=
+ \frac{q^{-R_l}}{1-q^2}+\frac{q^{R_l}}{1-q^{-2}}
+                  =\operatorname{ch}V_{R_l}.
+\]
+For $l=1$ one has
+$Z_1=P(q)=-t\,q^{-g}(1+q)^{2g}+O(t^2)$, with
+$q^{-g}(1+q)^{2g}=\operatorname{ch}W_g$.
+
+In \eqref{log}, a product of $h$ factors of sizes
+$l_1+\cdots+l_h=m/v$ after division by $P(q)$ has valuation
+at least
+\[
+                      vh-1-v\sum_i n_{l_i}.
+\]
+For $v=1$ and $h\ge2$ the minimum occurs only for two
+parts $m-1,1$, in either order. Indeed moving a unit from
+a smaller part of size at least two to a larger part strictly
+increases the sum of triangular numbers. The minimum is
+$e_*$. For $v\ge2$ and $m\ge3$,
+$v\binom{m/v}2<\binom{m-1}2$, so the valuation is larger.
+In length two the same bound for the products and Adams terms
+puts them strictly above $-n_2$.
+
+Thus at every length $l\ge2$ the lowest weight of the
+harmonic space is $-n_l$ with representation $V_{R_l}$.
+The ordinary class map there is an isomorphism by
+Propositions~\ref{vanish} and~\ref{onto} for $l\ge3$.
+For $l=2$ use Proposition~\ref{vanish} and the $2g-1$
+independent ordinary periods in Section~\ref{pair}. This supplies
+the internal factor in Section~\ref{period}. For $m\ge3$
+the first correction to the ordinary character is the
+initial term of
+\[
+              -Z_{m-1}Z_1/P(q)=-Z_{m-1},
+\]
+namely $t^{e_*}\operatorname{ch}(V_{R_{m-1}}\otimes W_g)$.
+Surjectivity below and at this weight and the injectivity
+proved by \eqref{flux} give Theorem~\ref{thm}.
+
+For $m=3,g=2$ the correction has dimension $3\cdot16$.
+The dimensions in negative weights follow from \eqref{neg}.
+The harmonic dimensions in positive weights follow by
+$t\mapsto t^{-1}$ in \eqref{log}, which transposes each
+partition. Together with the positive-weight calculation of
+Section~\ref{rotation} this proves the table of
+Theorem~\ref{three}.

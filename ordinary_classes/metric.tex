@@ -1,0 +1,140 @@
+\section{Disjoint union and the quotient metric}\label{metric}
+
+Our estimates use holomorphic disjoint union, since derivatives
+in the coordinates \eqref{coordinates} will be taken before
+estimating a form. We give the metric details. Constants may
+depend on $m,g,\zeta$ and the fixed cutoffs.
+
+\begin{lemma}\label{metriclemma}
+Suppose a configuration is partitioned into groups with
+bounded internal diameters and with sufficiently large
+separation compared with those diameters and one. In
+holomorphic disjoint-union coordinates the metric is uniformly
+equivalent to the product of the centred metrics and the
+Euclidean metric on the means weighted by group size.
+The comparison holds also on the marked locus of
+Section~\ref{period} with a singleton at distance at least a
+fixed large constant from the internal points, with no bound
+on the internal diameter of the remaining scheme.
+\end{lemma}
+
+\begin{proof}
+We extend the positive gauge argument of \cite[\S7.2]{H}. In the quotient
+description \cite[\S2]{Car}, \cite[(10), (11)]{D}, the
+trace-free matrices $M_1,M_2$ commute and have a cyclic column
+$I$ with
+\[
+           \sum_{\alpha=1}^2[M_\alpha,M_\alpha^*]+II^*=\zeta\,1.
+\]
+The radius $\rho$ is the norm of these data. It is proper,
+has gradient of norm at most one and satisfies
+$\rho^2=\sum_l |z_l|^2+O(1)$ for the spectral points $z_l$.
+For instance simultaneous unitary triangularization and taking
+traces on the initial subspaces bound all strictly upper
+entries, and $|I|^2=m\zeta$.
+
+Translate each block by its mean, form block sums and concatenate
+the columns. The data are cyclic since the supports are
+disjoint. Only the off-diagonal part of $II^*$ remains as
+error $R_0$ in the real equation. If $L$ is the least distance
+of the means, a Hermitian matrix $u$ satisfies
+\[
+ K(u)^2=\sum_\alpha\|[u,M_\alpha]\|^2+\|uI\|^2
+       \ \ge\ c\bigl(\|u\|^2+L^2\|u_{\rm off}\|^2\bigr).
+\]
+Indeed the differences of means dominate the internal matrix
+norms on each off-diagonal block. On a diagonal block the
+action on the internal data has a uniform lower bound.
+Diagonalize the Hermitian block and choose a gap among the
+absolute eigenvalues, including zero, of size at least the
+largest absolute eigenvalue divided by $m$. Trace the real
+equation on the subspace above the gap. The sum of the
+squared outgoing and incoming matrix entries across the gap
+and of the squared framing components above it is at least
+$\zeta$ times the dimension of that subspace. Multiplying by
+the squared gap proves the bound for the diagonal block.
+The error from off-diagonal terms in $uI$ is absorbed for
+large $L$.
+
+Consequently $|\tr(uR_0)|\le C K(u)/L$. Along the positive
+gauge $\exp(tu)$ the function
+\[
+ \tfrac12\sum_\alpha\|e^{tu}M_\alpha e^{-tu}\|^2
+       +\tfrac12\|e^{tu}I\|^2-t\zeta\tr u
+\]
+has derivative $\tr(uR_0)$ at zero and second derivative at least
+$cK(u)^2$ for $\|u\|\le1$, $0\le t\le1$, by diagonalizing $u$.
+The derivative at one is positive on the unit sphere. Hence
+the potential has a minimum inside this ball of logarithms.
+Polar decomposition and left unitary invariance give the
+moment equation there. The correcting gauge and its inverse
+are bounded uniformly. To estimate a tangent vector concatenate
+horizontal lifts on the blocks and the changes of means. Apply
+the fixed correcting gauge and project orthogonally off the
+complex orbit. A derivative of the gauge lies in that orbit.
+This gives the metric upper bound. The holomorphic symplectic
+form is the sum of the internal forms and the weighted form on
+means, first on distinct points and hence everywhere by
+holomorphic extension. Its volume gives the lower bound.
+
+For use at different scales fix a sufficiently large ratio
+$K_0$ and a finite geometric sequence of intervals
+$[d,K_0d)$ starting above one. Take more intervals than
+there are pairs. One interval contains no distances. Join
+points of distance less than $d$ and take the connected
+components. Each has diameter at most $(m-1)d$, and the gaps
+between components are at least $K_0d$. Only finitely many
+bounds on the internal diameters have been used.
+For the marked assertion choose the singleton cutoff larger
+than every one of these bounds. The singleton is a component
+by itself. Omitting it gives a partition with the same bounds
+for the internal scheme. Apply the comparison twice and split
+the weighted mean coordinates by an orthogonal linear change,
+with relative metric $(k/m)|dr|^2$. This proves the lemma.
+\end{proof}
+
+\subsection{A smooth distance cutoff}
+Choose a positive integer $p$ with $k^{1/(2p)}<3/2$.
+On the internal quotient set
+\[
+ A=\begin{pmatrix}r_1-M_1\\r_2-M_2\end{pmatrix},\qquad
+ H=\left(\tr\big((A^*A)^{-p}\big)\right)^{1/(2p)} .
+\]
+At a singular Gram matrix use $H=+\infty$.
+The least singular value differs from the nearest distance
+by at most a fixed constant by triangularization. The quantity
+$H$ lies between the
+reciprocal of the least singular value and $3/2$ times that
+reciprocal. A smooth cutoff of it realizes the thresholds
+$L,2L$ in \eqref{source} for $L$ sufficiently large.
+It is constant near singular matrices. On the transition
+the singular values are bounded below and their variations
+are bounded by the variation of $A$. Horizontal lifts give
+the asserted derivative bound, including where singular
+values coincide by smoothness of the trace.
+
+\subsection{Local estimates}
+The finite choice of gaps gives uniform charts of fixed
+positive size. Internal schemes in each block, after centring,
+range over compact sets by properness. Use finitely many
+relatively compact coordinate balls there and unit balls on
+the means, shrinking the balls once to retain separation.
+Their product metrics are uniformly comparable to Euclidean
+metrics. In particular, if $D_m f=0$ in such a neighbourhood,
+for the operator or its Serre dual, then
+\begin{equation}\label{sup}
+              |f(P)|^2\le C\int_{B(P,\delta)} |f|^2
+\end{equation}
+for a fixed small metric radius $\delta$.
+Indeed the curvature term in the Weitzenb\"ock formula is
+bounded \cite[Proposition~3.2]{D}, and the dual is conjugate
+by the metric Hodge map. The weak scalar inequality
+$\Delta |f|\ge-C|f|$ for the divergence-form Laplacian follows
+by regularizing the norm. Thus $e^{\sqrt C\,t}|f|$ is
+subharmonic on the product with an auxiliary interval in $t$.
+The local subsolution estimate
+\cite[Theorem~8.17]{GT} in a smaller coordinate ball gives
+\eqref{sup}. The upper metric bound puts that ball inside
+$B(P,\delta)$, and the lower bound keeps the latter in a
+slightly larger chart. No differentiated metric comparison
+will be needed.

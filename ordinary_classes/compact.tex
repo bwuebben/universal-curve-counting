@@ -1,0 +1,203 @@
+\section{The eleven compact lifts}\label{compact}
+
+We return to $m=3,g=2$. Put $X=X_3$, $E=E_3$, let $Y$ be the
+punctual fibre and $U=X-Y$. We prove
+\begin{equation}\label{compactmap}
+                 H^2_Y(X,E)_0\xrightarrow{\ \sim\ }H^2(X,E)_0 .
+\end{equation}
+The subscript zero retains every spatial weight. We work
+throughout this section in scalar weight zero, including
+when choosing compact representatives.
+The key assertion is $H^1(U,E)_0=0$. A putative first
+cohomology class on $U$ would have to look, at each of the
+three pair diagonals, like one of the constant products used
+in Section~\ref{period}. We shall see why these three
+prescriptions are incompatible.
+
+\subsection{Restriction to distinct points}
+On ordered centred configurations use coordinates
+\[
+ p=(z_1-z_2)/\sqrt2,\qquad r=(z_1+z_2-2z_3)/\sqrt6 .
+\]
+Here $r$ is a fixed rescaling of the earlier relative
+coordinate. On cyclically changing the pair we obtain
+\[
+ (p',r')=(cp+sr,-sp+cr),\qquad c=-1/2,\quad s=\pm\sqrt3/2 .
+\]
+Use constant frames with internal differentials first.
+Their scalar weight after normalization is two.
+
+Write $\pi$ for Hilbert--Chow over the complement of the
+origin in the centred symmetric product. The sheaf $\pi_*E$
+embeds in the invariant direct image of the constant frames
+on ordered four-space minus the origin, by restriction and
+Hartogs extension. The latter sheaf has zero first cohomology
+by depth four and finite invariants. The quotient along the
+double locus consists of the symmetric internal tensor with
+one internal differential in each slot, evaluated at $p=0$,
+times arbitrary relative frames. Indeed in the pair chart
+$A=p_x^2,B=p_y/p_x$ one has
+\[
+ dp_x=dA/(2p_x),\qquad dp_y=B\,dp_x+p_x\,dB .
+\]
+A single internal differential requires an odd coefficient.
+Two in the same exterior slot give a regular area form. With
+one in each slot the polar coefficient is the evaluation
+of the symmetric part on $(1,B)$ twice. Extra internal area
+factors are regular and a remaining single differential again
+has odd coefficient. Constant symmetric tensors realize the
+whole obstruction locally. Sections of the quotient have
+polynomial coefficients in $r$ by Hartogs and hence weight
+at least two. It follows that $H^1(\pi_*E)_0=0$.
+
+By Leray a first class on $U$ of weight zero is detected by
+its section of $R^1\pi_*E$. Along the punctured double locus,
+disjoint union with the uniquely marked singleton identifies
+the formal neighbourhood with the product of the transverse
+pair problem and the punctured relative plane. This follows by
+lifting the two disjoint factors of the finite algebra over
+nilpotent thickenings using their idempotents. Thus the
+transverse first direct image, including its nilpotent
+structure, is constant along that plane in the displayed
+coordinates. Its coefficients again extend across $r=0$.
+The internal minimum weight is $-1$ by the length-two
+calculation in Section~\ref{lines}. The relative frames
+contribute one. Only constant coefficients multiplying
+$H^1(P,K_P^2)$ can occur. The three classes on $P$ exhaust
+the minimum by restriction and the dimension calculation.
+On the ordered punctured pair the representatives
+$dB\otimes dB/B^i$, $i=1,2,3$, reduce to the numerators
+\[
+ dp_y^{\otimes2},\quad
+ -(dp_x\otimes dp_y+dp_y\otimes dp_x),\quad dp_x^{\otimes2}
+\]
+over $p_xp_y$, by retaining negative powers of both coordinates.
+In particular restriction detects all three.
+
+The first cohomology on the ordered distinct locus is the
+direct sum of the second local cohomologies on the three pair
+planes. Indeed their intersections are the origin and the
+degree two and three error terms in Mayer--Vietoris vanish by
+depth four. Each summand consists of negative powers in both
+internal coordinates with polynomial relative coefficients,
+so localization at the generic point of the plane detects
+every coefficient. There the preceding pair calculation
+applies and the other summands disappear. Consequently our
+class is determined by the sum of the three cyclic transforms of
+\[
+  \frac{C}{p_xp_y},\qquad
+  C\in\Sym^2\langle dp_x,dp_y\rangle\otimes
+          \bigotimes_{\nu=1}^2\Lambda^\bullet\langle dr_x,dr_y\rangle .
+\]
+Here $C$ denotes a tensor. The three terms have the same
+coefficient in their own coordinates by descent.
+
+\subsection{Pulling the other two poles across a pair}
+Transform $C$ by one cyclic rotation, keep one internal
+differential in each slot and symmetrize those two indices.
+Call the resulting operator $K$. It is independent of the
+sign of $s$. On a slot of relative degree zero or two the
+retained transformation is $c$ times the identity. In
+relative degree one it is
+$c^2\,1+s^2\,\mathrm{swap}$ on $dp_i\wedge dr_j$,
+where the swap interchanges $i,j$. These rules follow by
+expanding the wedges before the final symmetrization.
+
+Set $p=(u,0)$, so $A=u^2,B=0$ in the resolved pair.
+In coordinates $(u,r_x,r_y)$ use the union of the two open sets
+\[
+                D(r_x(r_x^2-u^2/3)),\qquad D(r_y).
+\]
+Here $D(f)$ means $f\ne0$. On this union the singleton is
+disjoint from the resolved pair even at $u=0$. Invert $u$
+temporarily. The pole for the chosen pair gives zero since
+$p_x$ is invertible. For each other pair the two opens map to
+its two coordinate patches, with denominator
+$(cu+sr_x)sr_y$ on the overlap. Keep the coefficient with
+$du$ once in each exterior slot. On a cochain regular on
+the resolution this coefficient is divisible by $u^2$ at
+generic $r$, since $dA=2u\,du$ and $dB=0$ on the slice.
+Taking the constant Laurent coefficient in $u$ therefore
+gives zero in cohomology for an extending class. This operation
+respects coboundaries even after inverting $u$. A function
+on the first open has Laurent coefficients with poles only
+in $r_x$, one on the second only in $r_y$.
+
+The two other poles give the $xx$ entry of
+$2KC/(s^2r_xr_y)$. The fraction $1/(r_xr_y)$ survives the
+two-open quotient. Varying the direction of the slice tests
+every symmetric entry, so $KC=0$.
+
+It remains to prove that $K$ is invertible. Its spectrum is
+\[
+\begin{array}{c|rrrrr}
+\text{eigenvalue}&1&-1/2&7/16&1/16&1/4\\
+\text{multiplicity}&5&19&1&8&15 .
+\end{array}
+\]
+Here is a calculation. With no relative degree-one slot the
+value is $1/4$ on twelve dimensions. With one, the swap
+compressed to a symmetric pair of internal indices and a
+third index has values $1,-1/2$ on the symmetric cube and
+its complement, by averaging the three possible positions.
+Apply $-(1+3\,\mathrm{swap})/8$ in each of four copies.
+With two, decompose the relative pair into symmetric and
+alternating parts. On the symmetric part the sum of the two
+compressed swaps is twice the average of the four cross
+transpositions. It has values $2,0,-1$ on total spins $2,1,0$,
+respectively, from $\mathrm{swap}=1/2+2\vec S_i\cdot\vec S_j$
+for spin one half. The double swap exchanges the pairs with
+signs $+,-,+$. On the alternating part the sum is one and
+the compressed double swap vanishes. Substitution in the
+product of the two slot transformations gives the table.
+Thus $C=0$ and $H^1(U,E)_0=0$.
+
+\subsection{Forgetting support}
+The support sequence gives injectivity in \eqref{compactmap}.
+For surjectivity take the thickenings $Y_j$ by powers of the
+vertex ideal on the base. Local cohomology is the direct limit
+of $\operatorname{Ext}^2_X(\OO_{Y_j},E)$. Its dual is the
+inverse limit of
+$H^2(Y_j,(E^\vee\otimes K_X)|_{Y_j})$ by Serre duality for
+proper support on a smooth fourfold. By formal functions
+\cite[Tag 02OC]{Stacks} this is the completion of the second
+direct image, which already has finite length. The exterior
+pairing gives $E^\vee\otimes K_X\simeq E$ equivariantly.
+Indeed each normalized exterior algebra pairs by wedge into
+$t^{-4}K_X$, trivialized by the symplectic volume, and the two
+outer shifts $t^2$ together restore the character of $K_X$.
+The source and target of \eqref{compactmap} therefore have
+equal dimension.
+
+An algebraic class with punctual support maps to analytic
+cohomology with that support and then to compact Dolbeault
+cohomology. Average a smooth compact representative over
+the scalar circle. Its harmonic projection retains its
+ordinary class by Section~\ref{period}. Moreover, for the
+bilinear Serre pairing, such a projection is orthogonal to
+every harmonic form of zero ordinary class. To compute the
+pairing one can restore the compact representative and integrate
+by parts against a smooth primitive. In fact the projection depends only
+on the ordinary class of the compact representative. For the difference of two
+such weight-zero representatives of the same class,
+pair first with the kernel and then with the eleven compact
+lifts. The first pairing vanishes by compactness of the
+difference, the second by compactness of the lifts. Together they span
+the weight-zero harmonic space by the dimension count. The
+Serre pairing is nondegenerate there by Hodge duality, since
+opposite scalar weights pair and zero is its own opposite.
+This gives a splitting for the bilinear pairing. Whether it
+agrees with the Hermitian minimum-norm lift is a separate question.
+
+The averaging is essential. Take a nonzero ordinary class in
+weight $-1$ and a compact closed dual form detecting it. By
+self-duality we can take the latter in $E$ and in weight one.
+It has zero ordinary class by Section~\ref{rotation}, yet its
+harmonic projection pairs nontrivially with a harmonic lift
+of the class we started with. Adding it to a representative
+would change the projection without changing the ordinary class.
+
+In weight zero the eleven compact classes
+are measured on the punctual fibre by duality. The remaining
+48 are measured by \eqref{flux} on a relative three-sphere.
+This completes the proof of Theorem~\ref{three}.

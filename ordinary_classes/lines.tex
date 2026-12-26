@@ -1,0 +1,192 @@
+\section{Ordinary classes on lines}\label{lines}
+
+Write $n=n_m$, $R=R_m$, $\gamma=bN$ and
+$\ell=e+n$. Thus the range $e\le e_*$ is $\ell\le\gamma+1$.
+We work algebraically until we take ordinary classes.
+Let $Z$ be the locus of schemes contained in $x=0$, and $L$
+the locus of those contained in some line through the origin.
+Both conditions concern the whole subscheme.
+
+\begin{proposition}\label{vanish}
+For $m\ge3$, $g\ge2$ and $\ell\le\gamma+1$ one has
+$H^i(X_m,E_m)_e=0$ for $i<N$. In degree $N$ the maps
+\[
+ H^N_Z(X_m,E_m)_e\longrightarrow H^N_L(X_m,E_m)_e
+                  \longrightarrow H^N(X_m,E_m)_e
+\]
+are respectively surjective and bijective. In weight $-n$
+the ordinary group is $V_R$. This last assertion holds also
+for $m=2$.
+\end{proposition}
+
+\subsection{Removing the schemes off lines}
+Choose an attracting one-parameter subgroup with weights on
+points proportional to $1,1+\epsilon$, where
+$0<\epsilon<1/m$ is rational. We use weights of coordinate
+functions for the formulas, so a coordinate with positive
+exponent tends to zero under this contraction. The scheme is
+smooth \cite{Fo} and projective over a contracting affine base.
+The fixed points are monomial ideals. The filtrable
+Bia{\l}ynicki--Birula decomposition has affine cells
+\cite[\S1.2, (1.2.2)]{HRV}. For a box of arm $a$ and leg $d$
+the coordinate characters in the two plane variables have
+exponents
+\[
+ (a+1,-d),\quad(-a,d+1)
+\]
+before removing the two translations
+\cite[Proposition~3.19]{Nak}. Here the axes are ordered so
+that the row is the $x$-cyclic ideal. The formula also shows
+that the chosen subgroup has no zero tangent weights at the
+torus fixed points. Every component of its fixed locus is
+projective over the origin and contains such a point.
+
+On the chart where $1,y,\ldots,y^{m-1}$ are a basis we use
+coordinates
+\begin{equation}\label{coordinates}
+ A_i=\tr(y^i)/i\quad(2\le i\le m),\qquad
+ x=\sum_{h=1}^{N} B_h(y^h-\tr(y^h)/m).
+\end{equation}
+Newton's identities supply the monic relation for $y$. The
+column cell is $Z$ with all $B_h=0$. In the opposite cyclic
+chart the row cell is $L-Z$ with $B'_h=0$ for $h\ge2$ and
+$B'_1$ free. Indeed a scheme of length at least two lies on
+at most one line, and each of the two charts of directions
+contains just the displayed graph of a linear function.
+The union $L$ is closed by properness of the space of directions.
+
+For each remaining diagram put
+\[
+ h_0=\#\{a=d\},\qquad \Theta=\sum |a-d|.
+\]
+We claim that every scalar weight in its local cohomology is
+at least
+\begin{equation}\label{boundcell}
+                         h_0-1-b\Theta .
+\end{equation}
+Indeed in the open where a cell is closed, cohomology with
+support in the cell is concentrated in its codimension. The
+regular embedding gives a filtration by normal pole orders with
+graded terms the restricted bundle times the determinant and
+symmetric powers of the normal bundle. These terms are acyclic
+on the affine cell. A nonzero weight section is detected by a
+Taylor coefficient at its fixed point. Tangential functions
+and additional inverse normal powers have nonnegative scalar
+degree. Distribute the shift $t^N$ as one per pair and subtract
+one for translations. A box with $a=d$ contributes one.
+For $d'=|a-d|>0$, the smaller scalar degree $1-d'$ can be
+used in every exterior factor, at cost $-gd'$. If the coordinate
+repels, its inverse in the normal determinant adds $d'-1$.
+When it attracts, necessarily $a-d=1$ and $d'-1=0$. In
+particular that attracting coordinate of scalar degree zero
+must still be included in minimizing the exterior weight.
+The contribution in either case is $1-gd'+d'-1=-bd'$.
+
+Every diagram off the row and column has $h_0\ge2$. There are
+at least two corners unless it is a rectangle, in which case
+the box diagonally inward from the bottom right corner also
+counts. The sum of $a+d$ counts pairs in a row or column.
+If the top row has length $w$, at least
+$(w-1)(m-w)\ge m-2$ pairs fail this test. At the northwest
+box replacing $a+d$ by $|a-d|$ saves at least two more. Hence
+\[
+             \Theta\le\binom m2-m=\binom{m-1}2-1 .
+\]
+By \eqref{boundcell} every weight is at least $e_*+b$.
+The filtration restricted to $X_m-L$ now gives zero cohomology
+there in the range of the proposition.
+
+\subsection{Two charts on the line locus}
+Write $M=H_Z^N(X_m,E_m)$ and
+$M'=H^{N-1}_{L-Z}(X_m-Z,E_m)$. The supporting sets are
+coordinate subspaces in the respective affine charts, so
+excision and localization give
+\begin{equation}\label{loc}
+ 0\to H^{N-1}_L(X_m,E_m)\to M'\to M
+                \to H^N_L(X_m,E_m)\to0
+\end{equation}
+and no other degrees. In the first chart start with the class
+\begin{equation}\label{vac}
+ v=\frac{(dB_1\wedge\cdots\wedge dB_N)^{\otimes g}}
+             {B_1\cdots B_N}.
+\end{equation}
+Its weights are $(R,-n)$. Every principal part is obtained
+exactly once up to nonzero factors and exterior signs by
+applying monomials in the operations of Table~\ref{ops}.
+Here $S_i=\partial_{B_{i-1}}$ and exterior multiplication
+and insertion are written $\varepsilon,\iota$. Use the graded
+tensor convention in distinct slots. The even operators are
+polynomial variables and the odd operators are exterior
+variables. Indeed each $B_h$ derivative raises the corresponding pole
+order by one. In each slot insertions remove a subset of the
+$dB_h$ and exterior multiplications supply a subset of the
+$dA_i$. This gives the entire coordinate basis. For later use
+$S_i$ is global, induced by the shears in \eqref{shear}.
+\begin{table}[ht]
+\centering
+\caption{Operations on \eqref{vac}, $2\le i\le m$.
+A monomial of total entries $r,\ell$ has weights
+$(R-r,-n+\ell)$.}\label{ops}
+\begin{tabular}{lcc}
+\toprule
+Operation & spatial loss $r$ & scalar increase $\ell$\\
+\midrule
+Multiplication by $A_i$ & $i$ & $i$\\
+Lie derivative $\Lie_{S_i}$ & $i$ & $i-2$\\
+$\varepsilon_\nu(dA_i)$ or $\iota_\nu(S_i)$ & $i$ & $i-1$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+In length three the map from principal parts to ordinary
+cohomology is the universal locally finite quotient for the
+spatial Lie algebra \cite[Theorem~2.1]{H}. Here we also need
+to control cohomology one degree lower.
+
+The two spatial root operators are $T=\Lie_{y\partial_x}$
+and $F=\Lie_{x\partial_y}$, with $[F,T]$ acting by the spatial
+weight. On $M$, $T=\Lie_{S_2}$. These differential operators
+act on local cohomology and commute with the maps in
+\eqref{loc}, as is seen by applying them to localizations.
+At fixed $\ell$ write $M=\C[T]\otimes U$, with $U$ spanned
+by monomials omitting $T$. Write $U_j$ for its spatial weight
+$j$. This space $U$ is finite dimensional. In $M'$ one omits
+the simple slope pole, interchanges $x,y$ and allows powers
+of the opposite slope. Thus a vector of weight $j$ in $U$
+contributes weights $-j-2,-j-4,\ldots$ in $M'$.
+
+The groups with support in $L$ are locally finite rational
+$\SL_2$-modules. Indeed they are direct limits of Ext groups
+from the equivariant infinitesimal neighbourhoods of $L$.
+The algebraic action on each Ext group is rational, by flat
+base change to the affine group and equivariance of the
+arguments. At fixed $\ell$ both charts have weights bounded
+above with finite multiplicities. Complete reducibility and
+symmetry of weights therefore give finite dimensionality for
+the two groups with support in $L$. For $j\ge0$ the difference
+of their multiplicities of $V_j$, degree $N$ minus degree $N-1$,
+is
+\begin{equation}\label{difference}
+                        \dim U_j-\dim U_{-j-2}.
+\end{equation}
+This follows by subtracting multiplicities at $j+2$ from
+those at $j$ in \eqref{loc}.
+
+In degree $N$ take weight $j$ modulo the image under $T$
+of weight $j+2$. Each copy of $V_j$ contributes one dimension
+and the other representations contribute none. The map from
+$U_j$ onto this space is surjective. All the columns of
+\begin{equation}\label{raise}
+       F^{j+1}\bmod T\colon U_{-j-2}\longrightarrow U_j
+\end{equation}
+map to zero there. Indeed a finite string containing weight
+$-j-2$ extends up to at least $j+2$. We apply $F$ to monomial
+representatives before discarding $T$ terms. Equivalently the
+map is well defined on the quotient since
+$F^{j+1}T u=T F^{j+1}u$ at weight $-j$.
+Thus injectivity of \eqref{raise} makes \eqref{difference}
+an upper bound in degree $N$ and forces vanishing in degree
+$N-1$. At $\ell=0$ only the empty monomial occurs in $U$,
+giving $V_R$. For $m=2$ all schemes lie on a line, and
+\eqref{loc} applies with $L=X_2$, proving the assertion at
+$\ell=0$ there too.

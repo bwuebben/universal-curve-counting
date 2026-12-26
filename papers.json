@@ -880,6 +880,24 @@
       "archive_url": "https://doi.org/10.5281/zenodo.25664885",
       "website_url": "https://bwuebben.github.io/papers/two-quaternionic-branches/",
       "version": "1.0"
+    },
+    {
+      "slug": "ordinary-classes-hilbert-schemes",
+      "title": "Square-integrable harmonic forms with zero ordinary class on Hilbert schemes of points",
+      "author": "Bernd Johannes Wuebben",
+      "orcid": "0009-0002-4588-3284",
+      "date": "2026-12-26",
+      "revision_date": "2026-12-26",
+      "status": "Preprint",
+      "pdf": "ordinary_classes/main.pdf",
+      "pages": 21,
+      "sha256": "559e1b79ac5e85219b2ee4088c91faac20acb0a85c4abc17cef6c6ef8c13d776",
+      "doi": "10.5281/zenodo.25665484",
+      "concept_doi": "10.5281/zenodo.25665484",
+      "version_doi": "10.5281/zenodo.25665485",
+      "archive_url": "https://doi.org/10.5281/zenodo.25665484",
+      "website_url": "https://bwuebben.github.io/papers/ordinary-classes-hilbert-schemes/",
+      "version": "1.0"
     }
   ]
 }

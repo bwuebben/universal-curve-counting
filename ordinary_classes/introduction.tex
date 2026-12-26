@@ -1,0 +1,265 @@
+\section{Introduction}
+
+Let $\chi$ be a smooth function on $\C^2$ which vanishes near
+the origin and equals one outside a ball. Its Dolbeault differential
+$\db\chi$ has compact support. The primitive $\chi$ has
+infinite norm. Subtracting its value at infinity gives
+\[
+                    \db\chi=\db(\chi-1).
+\]
+The right hand side has a compactly supported primitive.
+Consequently the orthogonal projection of $\db\chi$ onto
+the space of square-integrable harmonic forms is zero.
+
+Now let the plane describe the motion of one point relative
+to two others. Multiply the constant by a cohomology class
+of the pair. Can we still subtract it?
+
+Consider the centred Hilbert scheme of three points in
+$\C^2$ with its complete hyperk\"ahler quotient metric.
+Take the tensor square of the full exterior algebra of the
+holomorphic cotangent bundle as coefficients. In the middle
+weight for scalar dilations, normalized below, the Dirac
+character formula of \cite[Theorem~1.1]{D} gives 59
+square-integrable harmonic $(0,2)$-forms. We will see that
+their ordinary Dolbeault classes span a space of dimension
+eleven. Where are the other 48?
+
+\subsection{A calculation at infinity}
+The centred Hilbert scheme of the pair is $T^*\PP^1$.
+Let $P$ be its zero section. With one holomorphic covector in
+each tensor factor, the group on $P$ in degree one is
+\[
+ H^1(P,K_P^{\otimes 2})\simeq H^0(\PP^1,\OO(2))^* .
+\]
+Pull smooth representatives back from $P$. The projection
+to $P$ records the direction between the points. In the pullback
+each of the three covectors, including the antiholomorphic one,
+therefore contributes an inverse power of their distance at
+infinity. This suffices for square integrability. Harmonic
+projection now gives three independent forms on the pair
+(Section~\ref{pair}).
+
+Let $w$ be one of these forms and let $\sigma$ be a constant
+tensor on the plane of relative motion. Each exterior algebra on
+that plane has dimension four. We have $3\cdot4^2=48$ products
+$w\otimes\sigma$ to consider. They are defined where the third
+point misses the pair. Cut each product off near the two
+possible collisions and sum over the choices of the third
+point. Write $U$ for the resulting smooth form. For a fixed
+pair the derivative of the cutoff is supported in two balls of
+fixed radius, however far apart the pair may be. A uniform
+metric comparison then gives $\db U\in L^2$.
+
+Write $\Pi$ for harmonic projection. Compactly supported
+closed dual forms separate ordinary classes and pair equally
+with $\db U$ and $\Pi\db U$ (Section~2.1). Since $\db U$ is
+ordinarily exact, $\Pi\db U$ has zero ordinary class. We need
+a test extending to infinity in the relative plane. On the
+pair we may still use a compact test $A$ measuring the period
+of $w$ against a quadratic on $P$. For each linear functional
+$\lambda$ on the constant tensors we construct a closed
+square-integrable test $T_{A,\lambda}$ on the triple with
+\[
+       \langle\Pi\db U,T_{A,\lambda}\rangle
+            =\langle w,A\rangle\,\lambda(\sigma).
+\]
+In dual bases these pairings give the identity matrix of
+order 48.
+
+On the relative plane the Cauchy integral over a large
+three-sphere reads off a constant. Its kernel decays as the
+inverse cube of the radius, so it is square integrable near
+infinity. Cutting it off near the origin creates a compact
+error of integral one. On the plane no compact correction
+can remove that error, as we could already predict from
+$\db(\chi-1)$. On the Hilbert scheme the error, after multiplication
+by the internal test, is dual to ordinary cohomology one
+degree lower. In the weight in question this group vanishes.
+We can now correct the test inside a compact set. Its
+closedness allows us to remove $\Pi$ from the pairing before
+applying Stokes' formula. The sphere integral then recovers
+the original constant.
+
+\subsection{The class map}
+Let $X_m$ be the fibre of the sum map $\Hilb^m(\C^2)\to\C^2$
+over zero, put $N=m-1$ and fix $g\ge2$. Work over $\C$.
+We use the complete quotient metric at real parameter
+$\zeta>0$ and complex parameter zero, with the induced metrics
+on all tensors. Use coordinates $q,t$ on a maximal torus of
+$\SU(2)\times\mathrm U(1)$ with function weights $qt,t/q$
+on $x,y$. We call the exponents of $q,t$ the spatial and scalar
+weights. Set
+\begin{equation}\label{bundle}
+ E_m=t^N\bigotimes_{\nu=1}^g
+               \Lambda^\bullet(t^{-1}\Omega^1_{X_m}).
+\end{equation}
+The characters specify the lift of the action. Thus in exterior
+degrees $d_\nu$ one adds $N-\sum d_\nu$ to the scalar weight.
+All exterior summands have ordinary multiplicity. No determinant
+of the tautological bundle occurs. Let $\KK_m$ be the space of
+$L^2$ harmonic $(0,N)$-forms with coefficients in $E_m$.
+The Dirac operator $D_m$ is the closure of $\sqrt2(\db+\db^*)$ on compactly
+supported smooth forms. Taking the ordinary Dolbeault class of
+a harmonic form gives
+\[
+ \kappa_{m,e}\colon(\KK_m)_e\longrightarrow H^N(X_m,E_m)_e .
+\]
+The subscript selects scalar weight $e$. The target is ordinary
+analytic sheaf cohomology. In the calculation below we identify
+it with algebraic cohomology.
+
+Put $b=g-1$, $n_l=b\binom l2$, $R_l=n_l+b(l-1)$.
+Write $V_j$ for the irreducible spatial representation of
+highest weight $j$ and dimension $j+1$. The constant tensors
+on a relative plane form the spatial representation
+\[
+ W_g=\bigotimes_{\nu=1}^g\Lambda^\bullet(\C^2)^*,
+ \qquad \dim W_g=4^g.
+\]
+Their scalar weight, including the one new power of $t$
+in \eqref{bundle}, is one.
+
+\begin{theorem}\label{thm}
+Let $m\ge3$, $g\ge2$ and $e_*=1-n_{m-1}$. For every $\zeta>0$,
+$\kappa_{m,e}$ is an isomorphism for $e<e_*$. At $e_*$ there
+is an exact sequence of spatial representations
+\begin{equation}\label{sequence}
+ 0\longrightarrow (\KK_{m-1})_{-n_{m-1}}\otimes W_g
+ \xrightarrow{\ \mathcal B\ }(\KK_m)_{e_*}
+ \xrightarrow{\ \kappa_{m,e_*}\ }H^N(X_m,E_m)_{e_*}
+ \longrightarrow0 .
+\end{equation}
+The internal factor $(\KK_{m-1})_{-n_{m-1}}$ is isomorphic to
+$V_{R_{m-1}}$. The map $\mathcal B$ uses the relative coordinate
+of the singleton minus the mean of the other points. It is
+independent of the collision cutoff. Its inverse on the kernel
+is given by periods at infinity.
+\end{theorem}
+
+The lowest harmonic weight is $-n_m$ (Section~\ref{count}).
+The class map thus first fails to be injective
+$1+(g-1)(m-1)$ units above that weight. The two groups of points in
+the construction have different cardinalities. For $m=2$ the
+interchange of the two singletons changes the count.
+For four points and $g=2$ the first failure occurs at weight
+$-2$. The six lowest forms on the triple give $6\cdot16=96$
+independent classes in the kernel.
+
+\begin{theorem}\label{three}
+For $m=3$ and $g=2$ the class map is onto in every weight.
+Its dimensions are as follows, with all other weights zero.
+\[
+\begin{array}{c|rrrrrrr|r}
+ e&-3&-2&-1&0&1&2&3&\text{total}\\ \hline
+ \dim(\KK_3)_e&6&19&32&59&32&19&6&173\\
+ \dim H^2(X_3,E_3)_e&6&19&32&11&0&0&0&68\\
+ \dim\ker\kappa_{3,e}&0&0&0&48&32&19&6&105
+\end{array}
+\]
+At weight zero the eleven ordinary classes admit compactly
+supported closed representatives of weight zero. Harmonic
+projection of these representatives gives a well-defined
+section of $\kappa_{3,0}$, complementary to its
+48-dimensional kernel.
+\end{theorem}
+
+The distinction between the middle row of the table and the
+first row matters in comparing Hilbert schemes with moduli
+spaces on curves. For instance, the number 59 also occurs as
+the dimension of an image of compact cohomology in ordinary
+cohomology in a vanishing-cycle calculation on a genus-two
+curve \cite[Theorem~1.1]{B}. The agreement in dimension leaves open
+how to identify individual classes on the two spaces.
+
+\subsection{Comparison with earlier results}
+For ordinary de Rham forms on these Hilbert schemes, Kottke and
+Rochon \cite[Theorem~B]{KR} identify the reduced $L^2$
+cohomology with the image of compactly supported cohomology.
+In Dolbeault notation one exterior algebra suffices for that
+problem. A different comparison in length three
+\cite[Theorem~1.1]{H} uses the factor $(\det V)^{1-g}$ for the
+tautological algebra $V$ in the unmarked case. With that twist
+the map to ordinary cohomology is an isomorphism. Even the
+extension of tensors from distinct points changes when the twist
+is removed. In transverse coordinates $A=p_x^2$, $B=p_y/p_x$
+for a pair, the invariant tensor $dp_x\otimes dp_x$ has the pole
+$dA\otimes dA/(4A)$. See \cite[Proposition~3.1]{HC}.
+For \eqref{bundle} the same pair will supply the three periods
+of our opening example.
+
+\subsection{Proof of the comparison}
+Three questions remain even after the sphere calculation.
+Why does the obstruction vanish? Does every ordinary class in
+the indicated range have a harmonic representative? And how
+do we know that the periods detect the whole kernel?
+
+For the first question, the relevant schemes are those
+contained in a line through the origin. The other attracting
+cells contribute only in higher scalar weights. The two
+charts of the projective line of directions give a difference
+of multiplicities in degrees $N$ and $N-1$. For instance, the
+trivial spatial representation in the middle weight of the
+triple occurs with signed multiplicity $17-6$. There are
+seventeen possible invariant generators in degree two. Six
+independent relations would bound the multiplicity there by
+eleven. It would then equal eleven, with no invariants in
+degree one. The same argument for the two remaining types
+eliminates them in both degrees.
+
+Where do the six relations come from? Among principal parts
+along a fixed line, six have spatial weight $-2$ modulo the
+lowering operator. Raise them once. In a finite-dimensional
+$\mathfrak{sl}_2$-module every string containing weight $-2$
+also contains weight two. The raised vectors at weight zero
+must therefore be lowerings from weight two in ordinary
+cohomology. Before passing to ordinary cohomology they are
+independent modulo lowerings. This gives six relations among
+the seventeen candidates.
+
+Sections~\ref{lines} and~\ref{rotation} establish this
+independence in the required range. For three points the
+leading term of the calculation
+is multiplication by a power of a symplectic form. When this
+kills a primitive exterior tensor of degree at least two,
+the next term moves one of its indices to a second copy of
+the underlying vector space. A coefficient in which this
+index is missing from the first copy detects the tensor.
+
+For the second question, the difficulty is that a residue
+along a line has noncompact support. Suppose a compact closed
+dual form annihilates the harmonic image. The estimates
+\cite[(27), (29)]{D} give it a square-integrable primitive.
+We must show that its pairing with the residue is zero.
+Integration by parts reduces this to an estimate on an
+annulus of radius $s$. The pairing depends only on the
+ordinary class of the residue, so we can choose a different
+representative for each $s$.
+
+We average the line over polynomial graphs. Moving derivatives
+onto the averaging density controls higher poles. A further
+gain comes from the slope. Fix the higher coefficients.
+At radius $s$ the slopes of the graphs meeting a fixed ball
+lie in a disk of radius $O(s^{-1})$. This saves the last power of $s$ in
+the estimate. Sections~\ref{metric} and~\ref{lift} justify
+the argument even when several groups of points separate at
+different rates. We use the curvature bound of
+\cite[Proposition~3.2]{D} for the local estimate.
+
+Finally the vanishing in lower degrees identifies the ordinary
+character with a signed Euler characteristic in our range.
+The logarithm in the Dirac character formula
+\cite[Theorem~1.1]{D} adds correction terms indexed by
+decompositions of $m$. The first one comes from $m=(m-1)+1$. Its size is exactly the number of
+independent periods constructed in Section~\ref{period}.
+This proves exhaustion in Section~\ref{count}.
+
+For the eleven classes in Theorem~\ref{three} there is
+another way to obtain harmonic lifts. Away from the punctual
+fibre a class one degree lower would prescribe a pole along
+each of the three pair diagonals. Resolving one pair forces
+a coefficient of the other two poles to vanish. The resulting
+linear condition is invertible, so no such class survives.
+Duality then gives representatives supported near the punctual
+fibre, whose harmonic projections supply the desired lifts
+(Section~\ref{compact}).

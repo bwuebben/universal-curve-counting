@@ -1,0 +1,238 @@
+\section{Relations from the rotation of the plane}\label{rotation}
+
+We prove injectivity of \eqref{raise}. Put $C=\Lie_{S_3}$
+and let $p$ denote any of the $2g$ odd operations of index two.
+For a monomial without $T$ write
+\[
+                          D=3\ell-r.
+\]
+This nonnegative integer is additive. It is zero on $C$, one
+on $p$ and at least two on every other generator. For a source
+of \eqref{raise}, putting $s=j+1$, we obtain
+\begin{equation}\label{deficit}
+ 1\le s=3\ell-R-1-D\le (4-m)b(m-1)/2+2-D .
+\end{equation}
+For $m\ge5$ there is no such source.
+
+In the cyclic chart $F$ kills $v$. Indeed its vector field is
+linear in $B$ on the $A$ coordinates and quadratic on the $B$
+coordinates, by homogeneity in $x$. Every term in its action
+on \eqref{vac} therefore vanishes in local cohomology.
+Commuting $F$ past a product of the operations in
+Table~\ref{ops} gives single and pair terms only. Here is
+a direct verification. In coordinates the field has the form
+$B f(A)\partial_A+B^2 h(A)\partial_B$, with indices suppressed.
+Its Lie derivative on each form slot adds terms
+$\varepsilon(dV^\alpha)\iota(\partial_\alpha)$ for its
+components $V^\alpha$. Commuting with a normal derivative
+differentiates a coefficient in $B$, commuting with a function
+of $A$ consumes $\partial_A$, and the odd commutators replace
+a contraction in $A$ or a differential in $B$. A third graded
+commutator is zero. In particular one application can remove
+at most two factors $C$.
+
+For $m=4$ only $\ell=3b+1$, $D=0,1$ occur. The two possible
+inputs are $C^\ell$ and $C^{\ell-1}p$, with $s=2,1$
+respectively. On distinct points the field $S_i$ translates
+$x_l$ by $y_l^{i-1}-\tr(y^{i-1})/m$. Direct differentiation gives
+\[
+ [[x\partial_y,S_3],S_3]
+    =-4S_4+(4/m)\tr(y^2)S_2 .
+\]
+The equality extends to the cyclic chart. On forms the last
+summand also differentiates the multiplier, giving terms with
+odd operations of index two. In $F^s$ take the component
+replacing $2s$ copies of $C$ by $s$ copies of $\Lie_{S_4}$.
+Each step must use the displayed pair term, always with
+coefficient $-4$ per unordered pair. There are enough copies
+of $C$, and this component preserves the remaining monomial.
+It proves injectivity.
+
+\subsection{Three points in coordinates}
+Write $a=A_2,z=A_3,h=B_1,c=B_2$. In the algebra of the
+subscheme one has
+\[
+              y^3=ay+z,\qquad x=hy+c(y^2-2a/3).
+\]
+Differentiating both equations with $\dot y=x$, $\dot x=0$
+gives the rotation field
+\begin{equation}\label{field}
+ (2ah+3zc)\partial_a+(3zh+2a^2c/3)\partial_z
+ -(h^2+2ac^2/3)\partial_h-3hc\partial_c .
+\end{equation}
+Here $T=\Lie_{\partial_h}$ and $C=\Lie_{\partial_c}$.
+Use odd generators
+\[
+ p_i=\varepsilon_i(da),\quad p_{\bar i}=\iota_i(\partial_h),
+ \qquad r_i=\varepsilon_i(dz),\quad r_{\bar i}=\iota_i(\partial_c).
+\]
+The index $i$ runs from 1 to $g$. Let $\omega$ be the alternating
+form on the index space with $\omega_{i\bar j}=\delta_{ij}$,
+zero on two unbarred or two barred indices. Put
+$Z_p=\sum p_i p_{\bar i}$ and let $L_1$ be the even derivation
+taking $p_\alpha$ to $r_\alpha$ and killing $r_\alpha$.
+
+We give the full rule for applying $F$ to a monomial on $v$.
+For $T^d u$ with $u$ free of $T$ and of weight $j'$ use
+\[
+ F(T^d u)=T^d F(u)+d(j'-d+1)T^{d-1}u.
+\]
+On products without $T$ each single term vanishes. Sum over
+unordered pairs, bringing the two entries to the front in
+their original order with the exterior sign. Replace the pair
+by its entry in the table, with other entries unchanged.
+Unlisted brackets vanish, and interchange is graded symmetric.
+\begin{equation}\label{brackets}
+\begin{array}{c|c@{\qquad}c|c}
+ C,C&-\tfrac43(aT+Z_p)&C,a&-3z\\
+ C,p_\alpha&-3r_\alpha&C,z&-2a^2/3\\
+ C,r_\alpha&-\tfrac43 a p_\alpha&p_\alpha,p_\delta&2a\omega_{\alpha\delta}\\
+ p_\alpha,r_\delta&3z\omega_{\alpha\delta}
+ &r_\alpha,r_\delta&\tfrac23a^2\omega_{\alpha\delta}
+\end{array}
+\end{equation}
+Indeed these are the graded double commutators with $F$.
+For example the second $c$ derivative of \eqref{field} is
+$-4a\partial_h/3$. Its Lie derivative acts as
+$-4(aT+\sum_i\varepsilon_i(da)\iota_i(\partial_h))/3$.
+This explains the exterior term. For the other entries
+differentiate the coefficients of \eqref{field} once in $c$
+or pair the differentials of its first two components
+with $\partial_h,\partial_c$. On a single $C$ the first
+$c$ derivative has trace zero on the normal coordinates,
+so acts trivially on the conormal volume and on the simple
+pole. The single odd terms either wedge an occupied normal
+covector or contract by a tangent vector at $h=c=0$.
+
+\subsection{The eleven ordinary classes for three points and two factors}
+For $g=2$ and $\ell=3$ the maps in
+\eqref{raise} with nonzero source are as follows.
+\[
+\begin{array}{c|c|c|c}
+ j&U_{-j-2}&U_j&\dim U_j-\dim U_{-j-2}\\ \hline
+ 2&C^3&z&1-1\\
+ 1&C^2p&ap&4-4\\
+ 0&C\Lambda^2(p)&aC,\ p_\alpha r_\delta&17-6
+\end{array}
+\]
+Here $\Lambda^d(p)$ means exterior degree $d$ in the $p$'s.
+By \eqref{brackets} the first two images modulo $T$ are
+$216z$ and $4ap$. For example
+$F(C^3)=-4C(aT+Z_p)$, and
+$F^2(C^3)=12zT-4(4aC-3L_1 Z_p)$
+when $g=2$. The $pr$ part of the third map is $-3L_1$,
+injective on $\Lambda^2(p)$. Thus the ordinary group consists
+of eleven copies of the trivial spatial representation. In smaller scalar weights
+\eqref{difference} gives successively
+\begin{equation}\label{neg}
+ V_5,\qquad V_2\oplus4V_3,\qquad
+          V_3\oplus6V_1\oplus4V_2\oplus4V_0 .
+\end{equation}
+
+We can also dispose of positive weights for this example.
+In length three the complement of $L$ is affine, the chart
+with basis $1,x,y$. To see this, write $x^2,xy,y^2$ in that
+basis. The traces determine the linear coefficients of $xy$
+from those of the squares, and associativity determines the
+three constant terms, leaving the four linear coefficients of
+the squares free. Hence $H^2_L\to H^2$ is onto in all weights.
+Since $r\ge\ell$ on $U$ and $R=5$, only $\ell=4,5$ need be
+considered. At $\ell=4$ the possible highest weight generators are
+$a^2$ at $j=1$ and $a r_\alpha,zp_\alpha$ at $j=0$.
+The first is obtained by $F^2$ on $p_1p_{\bar1}p_2p_{\bar2}$.
+For the other two take $F$ on $p_i p_{\bar i}r_\alpha$
+and $p_\alpha p_i r_{\bar i}$ with $i$ in the other slot.
+At $\ell=5$ the sole possibility $az$ comes from $F$ on
+$a p_1r_{\bar1}$. Each is killed in the highest quotient
+by \eqref{raise}. Thus all positive ordinary weights vanish.
+
+\subsection{Three points with any number of exterior factors}
+Now $R=5b$. The pairs $(\ell,D)$ on $C,p_\alpha,r_\alpha,a,z$ are
+$(1,0),(1,1),(2,3),(2,4),(3,6)$.
+A monomial with $u$ copies of $C$ has $u\ge\ell-D$, with
+equality only when its other letters are $p$'s. In $F^s$
+the part lowering the $C$ power by $2s$, modulo $T$, is
+\begin{equation}\label{leading}
+                  (-2/3)^s Z_p^s\,\partial_C^{2s}.
+\end{equation}
+A step removing a $T$ would lose fewer than two copies of $C$.
+In a linear combination use the smallest input power first.
+If $\ell\le2b$, \eqref{deficit} gives
+$u-2s\ge 10b+2-5\ell+D\ge2+D$ and $D+s\le b-1$.
+Multiplication by $Z_p^s$ is injective up to exterior degree
+$g-s$ by symplectic linear algebra. The $p$-degree is at most
+$D$, so \eqref{leading} suffices.
+
+At $\ell=2g-1$ one has $s=g+1-D$ and $0\le D\le g$.
+For $D\ge3$, $u-2s\ge D-3$. The only possible kernel of
+\eqref{leading} at the smallest power is
+\[
+                   C^{2g-1-D}\Lambda^D_0(p),
+\]
+where the subscript denotes primitive exterior power. This
+irreducible symplectic representation occurs just once in the
+source. All other monomial types have fewer than $D$ odd letters,
+and hence cannot contain its highest weight. The rules
+\eqref{brackets} are invariant under simultaneous symplectic
+changes of the $p,r$ indices. We may therefore test this
+summand separately by complete reducibility. For $D=0,1,2$
+only the type $C^{2g-1-D}\Lambda^D(p)$ occurs. We include
+the trace in degree two.
+
+Modulo the invariant ideal $(a,z)$, on inputs free of $T$,
+the rule becomes
+\[
+                   F_0=-\tfrac23Z_p\partial_C^2-3L_1\partial_C .
+\]
+It produces no $T$. To follow the next powers of $C$ put
+$w=-3\tau\xi$ and
+$M(w)=Z_p+\tfrac w2 L_1Z_p+\tfrac{w^2}6 L_1^2Z_p$.
+For an exterior polynomial $P(p)$,
+\[
+ e^{\tau F_0}(e^{\xi C}P)
+  =e^{\xi C}\exp\bigl(-\tfrac23\xi^2\tau M(w)\bigr)e^{wL_1}P .
+\]
+Indeed $M(w)=\int_0^1 e^{twL_1}Z_p\,dt$, which verifies the
+identity by differentiation. In $F_0^s(C^uP)$ the coefficient
+at $C^{u-2s+k}$, when this power is nonnegative and
+$0\le k\le s$, is a nonzero constant times
+\begin{equation}\label{move}
+                  [w^k]M(w)^{s-k}e^{wL_1}P .
+\end{equation}
+
+For $D\ge2$ take $k=1$ and $P=p_1\cdots p_D$. The power of
+$C$ is $D-2$. The coefficient in \eqref{move} is
+\[
+ Z_p^{s-1}L_1P+\frac{s-1}{2}Z_p^{s-2}(L_1Z_p)P ,
+\]
+where the second term is absent for $s=1$. Look at
+\[
+ r_1p_2\cdots p_D\prod_{i=D+1}^g p_i p_{\bar i}.
+\]
+In the first term $L_1$ must replace $p_1$ by $r_1$ and the
+$s-1=g-D$ remaining pairs can be chosen in any order. Thus
+the coefficient is $(s-1)!$. Every nonzero monomial of the
+second term still contains $p_1$. For the trace summand $D=2$, take $P=Z_p$ instead.
+The two terms now add to
+$\frac{s+1}{2}Z_p^{s-1}L_1Z_p\ne0$.
+
+For $D=1$, $g\ge3$, take $k=2$ and $P=p_1$. Use the quadratic
+term on index two and $g-3$ ordinary pairs away from indices
+one and two. The two letters $r_2r_{\bar2}$ with no $p$
+at that index can only come from the quadratic term.
+For $D=0$, $g\ge4$, take $k=3$ and use one mixed pair on
+index one, a quadratic pair on index two and $g-4$ ordinary
+pairs away from them. The same argument excludes cancellation.
+
+The two exceptions for $g=2$ were computed in Section~4.2. For
+$g=3,D=0$ the coefficient of $a^2 C$ in $F^4(C^5)$ modulo
+$T$ is $-2880$. This last entry can be obtained by beginning
+with $F(C^5)=-40C^3(aT+Z_p)/3$ and applying
+\eqref{brackets} three times. For clarity, the terms of
+$F^3(C^5)$ that can reach $a^2C$ are, with
+$Z_r=\sum_i r_i r_{\bar i}$,
+\[
+ 960Ta^2C+2880zC^2+160aCZ_p-1440CZ_r .
+\]
+They contribute $2880-3840+960-2880$.
+This proves Proposition~\ref{vanish}.

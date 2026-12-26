@@ -1,0 +1,225 @@
+\section{Lifting ordinary classes}\label{lift}
+
+\begin{proposition}\label{onto}
+For $m\ge3$ the class map is onto for $\ell\le\gamma+1$.
+\end{proposition}
+
+\subsection{The equation for a dual test}
+A compact smooth closed dual test $w$ which annihilates the
+harmonic space is orthogonal to the dual harmonic space under
+the Hermitian inner product, by Hodge duality. We first show
+that
+\begin{equation}\label{primitive}
+      D^\vee f=w,\qquad w=\db u,\qquad
+      u=\sqrt2 f_{N-1},\qquad f\in L^2 .
+\end{equation}
+Here $D^\vee$ is the Dirac operator on forms with values in
+$E_m^\vee\otimes K_{X_m}$, and the subscript on $f$ indicates
+antiholomorphic degree. The Dirac
+estimates we use are \cite[(27), (29)]{D} at zero determinant
+power with the $g$ exterior factors of \eqref{bundle}. A
+constant character does not change the metric operator.
+For clarity, define the conjugate Hodge map $S_p$ by
+$\int v\wedge S_p u=(v,u)_{L^2}$ in degree $p$, with the
+inner product linear in $v$. Integration by parts gives
+$\db S_p=(-1)^pS_{p-1}\db^*$. Taking adjoints gives
+$\db^* S_p=(-1)^{p+1}S_{p+1}\db$. Thus
+$(-1)^{p(p+1)/2}S_p$ intertwines the Dirac operators and
+preserves all radial norms. On the dual the estimates read
+\begin{align*}
+ \|(1+\rho)^{-1}(v-Pv)\|_2&\le C\|D^\vee v\|_2,\\
+ \|\varphi\rho^{-1} v\|_2&\le C\|\varphi D^\vee v\|_2
+                   \quad(\text{compact support in }\rho>\rho_0),
+\end{align*}
+where $P$ projects onto the kernel in the weighted norm on
+the first left side, and $0\le \rho\varphi'/\varphi\le1$
+for the positive locally Lipschitz multiplier in the second.
+
+By self-adjointness choose $D^\vee f_i\to w$ in $L^2$.
+Subtract $Pf_i$ from each $f_i$. The first estimate gives a
+weighted limit $f$ solving the equation distributionally and
+hence smoothly. The exact and coexact parts of $D^\vee f_i$
+are mutually orthogonal, also for differences, by approximation
+in the graph norm. Both converge in $L^2$ to their distributional
+limits. Closedness of $w$ kills the coexact limit. This gives
+the middle equalities in \eqref{primitive}. For the last one
+apply the exterior inequality to $f$ with fixed inner cutoff
+beyond the support of $w$, outer cutoff at $M$ and multiplier
+$\min(\rho,A)$. For fixed $A$ the outer error is bounded by
+$CA\|\rho^{-1}f\|_{M<\rho<2M}$, tending to zero. The inner
+error is bounded independently of $A$. Let $A$ increase to
+infinity. This proves \eqref{primitive} without assuming
+closed range in the unweighted Hilbert complex.
+
+\subsection{The residue before differentiation}
+Realize \eqref{vac} by the product of the one-variable currents
+$\db(1/B_h)/(2\pi i)$ with the indicated conormal tensors and
+a fixed ordering. This is the local cohomology representative
+by the Cauchy formula, with the same common normalization for
+all columns. Its support $Z$ is closed in $X_m$.
+First apply all the operations of a monomial except Lie
+derivatives. Write $J_0$ for the resulting closed current,
+$\ell_0$ for the sum of the scalar increases used so far.
+On the centred roots $y_1,\ldots,y_m$ of the polynomial in
+\eqref{coordinates} put
+\[
+       s_y=(1+\textstyle\sum |y_i|^2)^{1/2},\qquad
+       W(y)=\prod_{i<j}(1+|y_i-y_j|).
+\]
+On a compact smooth test $\eta$ we have
+\begin{equation}\label{size}
+  |J_0(\eta)|\le C\int_Z s_y^{\ell_0}W(y)^{-b}|\eta|\,dV_Z .
+\end{equation}
+
+Here is the origin of the inverse powers. Group the roots by
+the fixed gaps of Lemma~\ref{metriclemma}. Each internal scheme
+on $Z$ is cyclic in its translated $y$ coordinate. Use the
+internal interpolation coefficients and independent $x$ means
+as normal coordinates $z$. Then $z=M(A)B$ and
+$|\det M|\asymp W(y)$. Indeed restriction of a polynomial to
+the separate groups has determinant the full Vandermonde
+divided by the internal Vandermondes, as evaluation at
+distinct roots shows. The ratio is the product of the cross
+differences and the identity extends over internal collisions.
+Translation within each block changes a polynomial basis by
+a triangular matrix with diagonal one. The constant coefficient
+splits off by taking the mean. Internal differences stay
+bounded. These facts prove the comparison also for nonreduced
+schemes.
+
+The simple normal residue acquires the factor $\det M$ in
+$z$ coordinates, by change of variables in the Cauchy integral.
+Each conormal volume acquires $(\det M)^{-1}$. Terms with a
+normal coordinate factor vanish on the simple residue.
+Together the factors give $|\det M|^{1-g}$. Finally $A_i$
+is $O(s_y^i)$, and $dA_i$ and $S_i$ are $O(s_y^{i-1})$.
+For the latter bounds expand the power at each block mean
+and reduce modulo the bounded internal monic polynomial.
+The metric comparison now gives \eqref{size}.
+
+\subsection{Moving the line before taking derivatives}
+Let $J=\prod_i\Lie_{S_i}^{h_i}J_0$ and
+$\ell=\ell_0+\sum(i-2)h_i$. Differentiating a test in the
+direction $S_i$ would cost $s_y^{i-1}$. We need to pay only
+$s_y^{i-2}$. For a large real number $s$ use the shears
+\begin{equation}\label{shear}
+ x\longmapsto x+\sum_{i=2}^m c_i s^{2-i}
+                  (y^{i-1}-\tr(y^{i-1})/m),\qquad y\longmapsto y .
+\end{equation}
+These are commuting algebraic automorphisms, obtained by
+recentering after a polynomial shear of the plane. Write $G_c$
+for their pullback, including the tensor slots. The ordinary
+class of $G_c J$ is holomorphic in $c$. For example on the
+finite-dimensional top cohomology the algebraic action gives
+this directly by flat base change to the parameter group.
+For a smooth product $\eta(c)$ of compactly supported radial
+probability densities on small disks, averaging fixes that
+class. Integrating the holomorphic parameter derivatives
+by parts gives the closed representative
+\begin{equation}\label{average}
+ J_s=(-1)^{\sum h_i}s^{\ell-\ell_0}
+       \int\left(\prod_i\partial_{c_i}^{h_i}\right)
+                     \eta(c)\,G_cJ_0\,dc .
+\end{equation}
+Indeed the Wirtinger derivative of pullback is the scaled
+holomorphic Lie derivative. For currents this follows by
+transposing on compact tests, or from the translates of the
+one-variable residue. Thus $J_s$ has order zero. It can be
+chosen separately for each annulus.
+
+On the translated sheets meeting $s\le\rho\le2s$ one has
+$s_y\asymp s$. The upper bound follows from the $y$ spectrum
+and then \eqref{shear} bounds the $x$ spectrum by $Cs_y$.
+The transformations and their inverses have uniformly bounded
+differentials there in product charts. Indeed in each translated
+polynomial the coefficient of the $d$th internal power for
+$d\ge1$ is $O(s^{1-d})$. The constant translates the mean,
+with bounded first derivative. Subtracting internal averages
+leaves bounded internal configurations, and between distinct
+groups the graph distances are comparable to the $y$ distances.
+At multiple roots, reduction of each internal power modulo
+the monic polynomial uses only polynomials in its bounded
+coefficients. This controls the first derivatives as well.
+For the inverse shear the signs of the coefficients change. We may thus use \eqref{size} with uniform
+constants on these sheets.
+
+\subsection{Two integrated estimates}
+With $dV$ denoting induced sheet volume, the first bound is
+\begin{equation}\label{tree}
+ \int_{\text{sheet},\ \rho\asymp s} W(y)^{-2b}\,dV
+                   \le C(1+\log s)s^{2-2\gamma}.
+\end{equation}
+It suffices to integrate in ordered centred roots with Lebesgue
+measure. Their map to the sheet has bounded volume Jacobian
+by the bounded internal moment coordinates and linear means.
+In a minimum spanning tree of the roots let $2^{j_i}$ be the
+dyadic sizes of one plus the edge lengths, in increasing
+order. Edge differences are linear coordinates. If an edge
+joins components of cardinalities $a_i,d_i$, it connects
+$a_i d_i$ new pairs, each with distance between the edge
+length and $m$ times it by minimality. The integral at these
+scales is at most
+\[
+                  C\prod_{i=1}^N 2^{-2(ba_i d_i-1)j_i}.
+\]
+There are finitely many trees and orders. The last scale is
+comparable to $s$ and $a_Nd_N\ge m-1$. A strict inequality
+absorbs any polynomial in $\log s$ from earlier choices.
+At equality the last edge joins a singleton. The
+penultimate pair count $a_{N-1}d_{N-1}$ is at least $m-2$,
+absorbing all earlier
+sums unless $m=3,b=1$, when there is one free sum.
+This proves \eqref{tree}.
+
+The second bound, on the fixed parameter polydisk $D$, is
+\begin{equation}\label{trace}
+  \int_D\int_{G_c Z,\ s\le\rho\le2s}|u|^2\,dV\,dc
+                  \le Cs^{-2}\|f\|_{2,\ \rho\asymp s}^2 .
+\end{equation}
+We use $G_c Z$ for the support of the pulled-back current.
+Apply \eqref{sup} and interchange integrations. A sufficiently
+small fixed ball cuts each graph in bounded volume. Indeed,
+choose the block chart at one meeting with that graph and
+take the radius in \eqref{sup} less than half the uniform
+chart radius. All other meetings in the ball are then
+described by the same internal coordinates and means. The
+graph has bounded derivative in these coordinates by the
+expansion following \eqref{average}.
+Hold $c_i$ fixed for $i\ge3$. The area of $c_2$ for which
+the graph meets this ball is $O(s^{-2})$. Indeed choose any
+meeting and the product chart around it. Some block has
+$y$ mean $Y$ with $|Y|\ge c s$, since internal diameters are
+bounded. For all meetings in the ball this mean and the
+corresponding $x$ mean can change by only a bounded amount.
+The higher polynomial terms in the formula for the $x$ mean
+also vary by bounded amounts, by the expansion after
+\eqref{average}. The remaining term is $\pm c_2Y$. Hence
+the admissible slopes lie in a disk of radius $O(1/s)$.
+This argument uses the mean of the block and never selects
+a branch of an individual root. It proves \eqref{trace}.
+
+\subsection{The endpoint}
+Let $\chi_s$ be a radial cutoff equal to one up to $s$ and
+zero past $2s$, with derivative bounded by $C/s$. Since
+$J_s$ is closed and agrees with $J$ on compact closed tests,
+\eqref{primitive} gives for large $s$
+\begin{align*}
+ |\langle J,w\rangle|
+ &=|\langle J_s,\db\chi_s\wedge u\rangle|\\
+ &\le C s^{\ell-1}(1+\log s)^{1/2}s^{1-\gamma}
+                              s^{-1}\|f\|_{2,\ \rho\asymp s}.
+\end{align*}
+Here the two last factors are the square roots in
+\eqref{tree} and \eqref{trace}. At $\ell=\gamma+1$ the powers
+of $s$ cancel. For $s=2^j$ the squared enlarged annular norms
+are summable by bounded overlap. Along a subsequence their
+product with $1+j$ tends to zero, since the harmonic series
+diverges. Thus the pairing vanishes throughout the stated range.
+
+By the compact tests of Section~\ref{period}, if an ordinary
+class were outside the harmonic image a linear functional on
+ordinary cohomology would annihilate that image but detect
+the class. Extend the functional by zero in the other scalar
+weights and represent it by a compact closed test $w$. The residues span by
+Proposition~\ref{vanish} and Table~\ref{ops}, contradicting
+the vanishing just proved. This proves Proposition~\ref{onto}.

@@ -1,0 +1,181 @@
+\section{A period of an ordinary primitive}\label{period}
+
+We use three facts, proved below. Write $k=m-1$.
+\begin{enumerate}
+\item[(i)] $H^{N-1}(X_m,E_m)_{e_*}=0$
+(Proposition~\ref{vanish}).
+\item[(ii)] In scalar weight $-n_k$ the ordinary class identifies
+$(\KK_k)_{-n_k}$ with a copy of $V_{R_k}$
+(Sections~\ref{pair}, \ref{lift} and~\ref{count}). Until the dimension
+count we can use any subspace on which the class map is
+injective.
+\item[(iii)] At a sufficiently large fixed distance from all
+the points of an internal scheme, disjoint union with a
+singleton gives a holomorphic chart with metric uniformly
+equivalent to the product metric (Lemma~\ref{metriclemma}).
+\end{enumerate}
+In (i) and below a cohomology weight means the entire
+isotypic subspace for the scalar circle.
+
+\subsection{Compact tests}
+For a holomorphic bundle $E$ on a complex $d$-fold we pair
+$E$-valued $(0,p)$-forms with $E^\vee$-valued $(d,d-p)$-forms
+by exterior product, evaluation and integration, in that order.
+We recall two useful consequences of ordinary duality.
+
+On $X_l$ the cohomology in degree $l-1$ of a locally free
+algebraic sheaf is finite dimensional and agrees with analytic
+cohomology. Indeed Hilbert--Chow is projective over the affine
+centred symmetric product. Over a cycle with $s$ distinct points
+the fibre has dimension $l-s$, by the punctual dimension
+theorem \cite{Br} and disjoint union. Hence the top direct
+image is supported at the origin and has finite length.
+Apply proper comparison and Cartan's theorem B. The same
+comparison in any lower degree identifies each scalar weight
+separately. The coherent direct image admits finitely many
+homogeneous generators over the affine base. Analytically a
+section lifts to a tuple of entire functions by theorem B.
+Averaging the lift with a prescribed character gives
+polynomials, since all affine coordinates have positive weights.
+The same argument for the relation module proves injectivity.
+
+The differential into the top cohomological degree has closed
+range in the smooth Fr\'echet complex. Indeed adjoin a finite
+complement of representatives to the preceding space to
+surject onto the closed forms. By the open mapping theorem the
+coefficients of this complement are continuous on the target.
+Their common kernel is the range. Thus compact smooth closed
+dual tests separate ordinary classes in this degree. To see this,
+extend a functional by Hahn--Banach to a compact current and
+represent its compact Dolbeault class by a smooth compact form.
+Here and below one may use that the inclusions of smooth forms
+into currents are maps of fine resolutions of holomorphic
+sections, also computing cohomology with compact supports.
+In particular a smooth compact closed form with a compact
+current primitive has a smooth compact primitive.
+
+If $J$ is a smooth closed $L^2$ form in this degree, its
+orthogonal harmonic projection has the same ordinary class.
+Indeed $J-\Pi J$ is in the closure of the exact forms by the
+Hilbert complex decomposition. Completeness gives approximation
+of primitives in the graph norm by compact smooth primitives,
+by distance cutoffs followed by local smoothing. Thus every
+closed $L^2$ dual test annihilates the difference. Apply this
+first to compact tests.
+
+\subsection{A form on the disjoint locus}
+Mark the singleton and use $r\in\C^2$ for its position relative
+to the mean of the other $k$ points. Disjoint union on the
+marked space is locally biholomorphic. Its inverse separates
+the finite subschemes in disjoint open neighbourhoods. Recentring
+the two groups gives the open set in $X_k\times\C^2$ where $r$
+misses the internal scheme. In each exterior slot put internal
+covectors before relative covectors. This gives the splitting
+of \eqref{bundle} with constant relative factor $tW_g$.
+
+Choose an invariant smooth function $\chi$ zero if the distance
+from $r$ to the nearest internal point is below $L$ and one
+above $2L$, for $L$ fixed sufficiently large, with uniformly
+bounded differential. We construct it in Section~\ref{metric}.
+For $w\in(\KK_k)_{-n_k}$ and $\sigma\in W_g$ set
+\begin{equation}\label{source}
+ U=\sum_{\rm markings}\chi\, w\otimes\sigma,\qquad
+ J=\db U,\qquad \mathcal B(w,\sigma)=\Pi J .
+\end{equation}
+Here $\Pi$ is orthogonal harmonic projection on $X_m$.
+The sum uses the local inverse maps and extension by zero.
+The projection of the support to $X_m$ is proper over compact
+sets by the separation and properness of Hilbert--Chow. There
+are at most $m$ markings. Only the derivative of $\chi$ enters
+$J$. For fixed internal scheme its relative support has volume
+bounded by that of $k$ balls of radius $2L$ in $\C^2$. By (iii)
+\[
+ \|J\|_2\le C_L\|w\|_2|\sigma|.
+\]
+The same argument puts a change of primitive from changing
+the cutoff in the $L^2$ domain of $\db$. This proves independence
+and equivariance. The scalar weight is $1-n_k$, and the preceding
+compact tests give $\kappa_{m,e_*}(\Pi J)=0$.
+
+\subsection{Closing the test}
+Fix a compact smooth closed dual test $A$ for an ordinary
+internal class and $\lambda\in W_g^\vee$. On the relative
+plane use
+\[
+ \beta=c\,\frac{\bar r_1\,d\bar r_2-\bar r_2\,d\bar r_1}{|r|^4}
+                 \wedge dr_1\wedge dr_2,\qquad
+                 \int_{|r|=R}\beta=1 .
+\]
+This is the Bochner--Martinelli form off the origin, with
+boundary orientation. It is closed by differentiation. Multiply
+$A\wedge\beta$ with the dual coefficient $\lambda$ by a radial
+cutoff which is one near infinity and turns on so far out that
+the internal group on the support of $A$ is uniquely determined.
+Extend by zero to obtain $T_0$ of bidegree $(2N,N)$.
+The integral of $|\beta|^2$ at infinity is bounded by a
+multiple of $\int^\infty r^{-3}\,dr$. Thus $T_0$ is square
+integrable and $\db T_0$ is compactly supported. Project $T_0$
+to dual scalar weight $-e_*$, obtaining $T$. This preserves
+its pairings with inputs of weight $e_*$.
+
+Can the error $G=\db T$ be removed inside a compact set? For
+a smooth closed form $f$ of degree $N-1$ we have
+$\int f\wedge G=0$. Indeed only its $e_*$ component matters,
+and (i) makes this component ordinarily exact. Thus
+$\db f\mapsto \int f\wedge G$ is well defined for arbitrary
+smooth $f$. It is continuous by the closed range just proved
+and the open mapping theorem. Extension gives a compact
+current primitive of $G$, with the sign fixed by transposition.
+Choose a smooth compact primitive $B$. Then $T-B$ is a
+closed $L^2$ dual test.
+
+Orient the product test by placing the internal period first,
+absorbing the exterior interchange sign in its definition.
+Stokes' formula gives
+\begin{align}
+ \langle\mathcal B(w,\sigma),T-B\rangle
+   &=\langle J,T-B\rangle \notag\\
+   &=\lim_{R\to\infty}
+     \int_{X_k\times\{|r|=R\}} U\wedge A\wedge\beta\,\lambda
+     =\langle w,A\rangle\,\lambda(\sigma).                 \label{flux}
+\end{align}
+For the boundary calculation take $L$ larger than the internal
+diameters on the support of $A$, using cutoff independence.
+At large radius only the designated marking contributes. Any
+other singleton has a neighbour in the bounded group since
+$k\ge2$. Apply Stokes with a compact cutoff whose transition
+on the support of the test at infinity is radial in $r$.
+The projection to scalar weight may be omitted in this integral
+by averaging, since $U$ already has the prescribed weight.
+The interior integrals converge by the two $L^2$ bounds.
+Changing $B$ adds a compact closed test, invisible on the
+kernel of the class map.
+
+This proves injectivity on any internal subspace separated by
+ordinary periods. In particular the formula recovers the
+tensor from its harmonic projection. Merely proving that $U$
+has infinite norm would leave open whether $J$ is a limit of
+exact forms with square-integrable primitives.
+
+\subsection{The pair}\label{pair}
+For $k=2$ we can supply the internal forms directly. Write
+$X_2=T^*\PP^1$ and $\pi:X_2\to P=\PP^1$. Pull a smooth
+Dolbeault representative of a class in
+\[
+ H^1(P,K_P^{\otimes g})\simeq H^0(P,\OO(2g-2))^*
+\]
+back by $\pi$, including one holomorphic covector in each
+factor. Restriction to the zero section is a left inverse
+on ordinary classes. On the double cover outside a compact
+set $\pi$ is projectivization of the pair difference $p$.
+Each of the $g+1$ covectors, including the antiholomorphic
+one, costs $O(|p|^{-1})$ by Lemma~\ref{metriclemma} for
+two singletons. Thus the squared norm on the end is bounded
+by a constant times
+\[
+                     \int_1^\infty r^{3-2(g+1)}\,dr ,
+\]
+finite for $g\ge2$. Harmonic projection preserves the
+$2g-1$ independent ordinary periods. Their scalar weight is
+$1-g=-n_2$ by \eqref{bundle}. Taking $g=2$ gives the three
+inputs of the introduction.

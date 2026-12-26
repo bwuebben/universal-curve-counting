@@ -27,6 +27,8 @@ with LaTeX sources and reproducible calculations.
 
 **Vanishing cycles of a balanced genus-two triple**. Which classes on one family of triple curves reach the other family through their common origin? For the balanced genus-two triple, the invariant vanishing cohomology has dimensions 57, 59 and 57 according to the order of total and perverse degree. The middle 59 form the image of compactly supported in ordinary cohomology. The bigraded character agrees with the third normalized hook coefficient. Preprint, 21 pages. [PDF](balanced_genus_two_triple/main.pdf) · [Source](balanced_genus_two_triple/) · [Paper page](https://bwuebben.github.io/papers/balanced-genus-two-triple/) · [Zenodo](https://doi.org/10.5281/zenodo.25635791).
 
+**Square-integrable harmonic forms with zero ordinary class on Hilbert schemes of points**. On the centred Hilbert scheme of three points with two exterior factors and no determinant twist, the 59 square-integrable harmonic forms in the middle weight span just eleven ordinary Dolbeault classes. Periods on large three-spheres detect the other 48 dimensions. The first weight at which injectivity fails is determined for every length at least three and every number of exterior factors at least two. Preprint, 26 December 2026, 21 pages. [PDF](ordinary_classes/main.pdf) · [Source and checks](ordinary_classes/) · [Paper page](https://bwuebben.github.io/papers/ordinary-classes-hilbert-schemes/) · [Zenodo](https://doi.org/10.5281/zenodo.25665484).
+
 ## Foundational papers
 
 1. **Universal curve counting under conifold transitions** — [PDF](paper/main.pdf),
