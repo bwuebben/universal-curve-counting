@@ -1,0 +1,986 @@
+\documentclass[11pt,letterpaper]{article}
+\pdfoutput=1
+\usepackage{jheppub}
+\usepackage{graphicx,mathtools,amssymb,amsthm,bm,mathrsfs}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\HH}{\mathcal H}
+\newcommand{\AAH}{\mathcal A}
+\newcommand{\BB}{\mathcal B}
+\newcommand{\CC}{\mathbb C}
+\newcommand{\QQ}{\mathbb Q}
+\newcommand{\spc}{\operatorname{Spec}}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\id}{\mathrm{Id}}
+\newcommand{\vv}{\mathbf v}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\ord}{\operatorname{ord}}
+\hypersetup{pdfauthor={Bernd Johannes Wuebben},pdftitle={A correspondence between ADHM and ABJM Bethe vacua},pdfsubject={Completeness of the change of spectrum for the twisted index},pdfkeywords={Bethe vacua, twisted index, Cauchy matrices, stable pairs},hypertexnames=false}
+\renewcommand{\afterProceedingsSpace}{\vskip33.635pt}
+\renewcommand{\afterTitleSpace}{\vskip24.895pt}
+\renewcommand{\afterRuleSpace}{\vskip24.895pt}
+\title{A Correspondence between ADHM\\and ABJM Bethe Vacua\vphantom{g}}
+\author{Bernd Johannes Wuebben}
+\date{December 27, 2026}
+\preprint{{\small\begin{tabular}[t]{@{}r@{}}
+December 27, 2026\\
+This version: December 27, 2026
+\end{tabular}}}
+\setcounter{tocdepth}{1}
+\renewcommand{\afterTocRuleSpace}{\clearpage}
+\abstract{\input{abstract}}
+\keywords{Chern-Simons Theories, Supersymmetric Gauge Theory}
+\begin{document}
+\hypersetup{pageanchor=false}
+\maketitle
+\hypersetup{pageanchor=true}
+\section{Introduction}
+
+Suppose we know the $N$ gauge holonomies of one Bethe vacuum of
+the one-flavour ADHM theory. Can we recover the two sets of $N$
+holonomies of the corresponding vacuum of level-one ABJM theory?
+Even for two membranes, the answer must give four numbers from
+two, with no preferred ordering in either of the two new pairs.
+
+The question arises in comparing two descriptions of coincident
+M2-branes. The Chern--Simons theory of Aharony, Bergman, Jafferis
+and Maldacena \cite{ABJM} has gauge group $U(N)_1\times U(N)_{-1}$
+and bifundamental matter. The other description has one $U(N)$
+gauge group, an adjoint hypermultiplet and a fundamental
+hypermultiplet. Its resolved Higgs branch is the Hilbert scheme
+of $N$ points in the plane by the ADHM construction \cite[\S2]{CDZ}.
+Kapustin, Willett and Yaakov \cite[\S5]{KWY} compared partition
+functions on the three-sphere. For the topologically twisted index
+on $\Sigma_g\times S^1$, the dictionary of background parameters
+appears in \cite[(2.30)--(2.34)]{BHR} and \cite[(2.30)]{PZZ}.
+
+The twisted index offers a more stringent test. A regular Bethe
+vacuum contributes a handle weight $\HH$ raised to the power $g-1$,
+times a product of flux operators. At genus two with no additional
+flux one sees only the sum of the weights. Already at genus three
+two weights contribute
+\[
+ \HH_1^2+\HH_2^2=(\HH_1+\HH_2)^2-2\HH_1\HH_2.
+\]
+The missing product is one reason to compare individual vacua.
+Closset, Kim and Willett \cite[(6.3)--(6.4)]{CKW} formulated this
+test of dualities in terms of a bijection preserving the operators
+on each vacuum. For ADHM and ABJM, Peng, Zhang and Zhang
+\cite[p.~100]{PZZ} and Faedo, Lee, Nian, Segati and Zheng
+\cite[p.~32]{FLNSZ} ask for the map of Bethe roots.
+
+We give the map in both directions. For each $N$, on a nonempty
+Zariski open set of the matter characters, each system has exactly
+$p(N)$ solutions up to permutations, where $p(N)$ counts partitions
+of $N$. Here and below we exclude the root and matter divisors,
+where eigenvalues coincide or individual matter factors vanish or
+have poles. Every remaining solution has invertible logarithmic
+Jacobian. The bijection is rational in the unordered spectra and
+preserves the handle and three independent flux operators in the
+normalization of \eqref{table}. Thus it identifies the regular
+summands in every genus. In ABJM notation the four integral fluxes
+sum to $2(g-1)$ and the first two have even sum. For example the
+genus-two sum above uses $(0,0,1,1)$. Theorem~\ref{th:main} gives
+the construction and \S\ref{sec:weights} translates the signs and
+fluxes to the conventions of \cite{PZZ,FLNSZ}.
+
+\subsection*{Recovering two spectra from one}
+
+The useful matrix is suggested by the two-node equations themselves.
+For diagonal $X,Y$ put
+\[
+ C(X,Y)_{ij}=\frac{1}{X_i-Y_j},\qquad
+ K_t(X,Y)=C(X,tY)C(X,Y)^{-1}.
+\]
+A diagonal entry of $K_t$ is a ratio of determinants differing
+in one row. Cauchy's determinant formula expresses it as a product
+over the second list. In the basis of columns of $C(X,Y)$ we get
+column replacements and hence products over the first list.
+The ratios of these products for two choices of $Y$ give the
+matter factors at the two gauge nodes. The row and column
+calculations preserve the same spectrum. For the two holonomy
+lists $X,D$ and parameters $m,n,t$ of \S\ref{sec:map}, put
+$L=K_t(X,mD)$ in the $X$ eigenbasis.
+
+Why does the spectrum of $L$ retain enough information to reverse
+the construction? The row equations allow us to write $L=XV$
+with $V$ conjugate to $K_t(X,nD)$. In \S\ref{sec:graph} we
+express the two-node equations as the equality of two maps on
+matrix pairs up to simultaneous conjugation. In the coordinates
+$(XV,V)$ one map fixes $L$. The other replaces it by $n^{-1}Lr(V)$,
+where $r(V)=(I-V)(I-tV)^{-1}$. The latter matrix must therefore
+have the spectrum of $L$.
+
+Now suppose we are given only this spectrum. Work in the $L$
+eigenbasis, so that $L$ is diagonal and $V$ is unknown. The
+return condition determines $V$ up to diagonal conjugation because
+$LV-tVL$ has rank one. Indeed, $(I-tV)^{-1}L(I-V)$ is conjugate
+to $Lr(V)$ and differs from $L$ by a matrix of rank one. Take its
+eigenvector matrix $G$ in the order $nL$. After rescaling the two
+eigenbases,
+\[
+ LG-G(nL)=\mathbf 1\mathbf 1^{\mathsf T},\qquad
+ L(VG)-t(VG)(nL)=\mathbf 1\mathbf 1^{\mathsf T},
+\]
+where $\mathbf 1$ is the column of ones. Each entry of each
+unknown matrix is now forced. We obtain
+\[
+ G=C(L,nL),\quad VG=C(L,tnL),\quad V=K_t(L,nL).
+\]
+The two answers are the separate spectra of $LV^{-1}$ and
+$m^{-1}LV^{-1}r(L)$. The condition that the second members of
+the matrix pairs also agree gives precisely the one-node equations.
+
+This argument uses the spectral coordinates and rank-one relation
+of the trigonometric Ruijsenaars--Schneider system
+\cite[(3.19)--(3.22)]{GK}. For the spectral identities of a
+bifundamental interface see \cite[(3.39)]{GK} and
+\cite[(3.14)--(3.16)]{BKK}. Here the return occurs within a
+single correspondence, which pairs the four matter characters
+differently from the physical dictionary. Three such correspondences
+in alternating directions restore the prescribed pairing
+\eqref{route}.
+
+For the weights we compare the derivatives of the two maps at
+their common value. The Cauchy determinant identities for the
+matter factors give a comparison of squares and lose the sign of
+the handle. To recover it we follow the determinant of a vector
+and its successive images under a matrix. Commuting another matrix
+past the $j$th power contributes a scalar $t^j$ and a combination
+of earlier columns. The latter disappear from the determinant.
+This yields the signed identity of Proposition~\ref{prop:key}.
+
+\subsection*{Why the map reaches every vacuum}
+
+The formulas require divisions by differences such as
+$\ell_i-tn\ell_j$ for eigenvalues of $L$. A whole component of a
+finite cover could lie on one of these divisors. Even proving
+that the two covers have equal degree would leave this possibility
+open.
+
+There is substantial evidence for the degree. Partitions label the
+fixed points of the Hilbert scheme and occur in the study of
+its Bethe equations and quantum multiplication
+\cite{KZOp,KZ,CZZ}. Peng, Zhang and Zhang \cite[\S\S2.2--2.3]{PZZ}
+study the one-node solutions numerically through rank 21.
+For ABJM, Faedo et al.\ \cite[\S3]{FLNSZ} give explicit rank-two
+solutions when three chemical potentials coincide, an exact
+sphere formula when the corresponding fluxes also coincide, and
+numerical results at higher ranks.
+
+We first bound the number of orbits without using the map. The
+one-node bound follows from the shuffle bimodule of Feigin, Jimbo,
+Miwa and Mukhin \cite{FJMM}. For the two-node bound let $t$ tend
+to one. The interaction tends to one except at ratios $m,n$,
+which join holonomies of opposite colours into strings. For example,
+on a string $x_0,d_0,x_1$ with limiting ratios $x_0/d_0=m$ and
+$x_1/d_0=n$, multiplying the two row equations and dividing by the
+column equation gives $x_0x_1/d_0=1$ in the limit. The three positions
+are therefore $(1/n,1/(mn),1/m)$. Adjoining a single $d$ at one
+gives the leading positions of one rank-two solution.
+
+Counting limiting positions would miss solutions that coalesce.
+Instead we specialize a space of functions evaluated on any finite
+collection of orbits, preserving its dimension. In \S\ref{sec:count}
+we span the specialization by taking residues along alternating
+strings. The product equation eliminates even strings and fixes
+the scale of each odd string. Alternation kills repetitions of
+an odd string. The remaining choices are the two strictly decreasing
+lists of arm and leg lengths in the Frobenius description of a
+partition.
+
+Each partition lifts to a simple solution. The auxiliary spectra
+can still coalesce. The square with four boxes illustrates the
+problem. Two eigenvalues tend to one as $t$ tends to one. Their
+first derivatives tend to $0$ and $1$ as $m$ tends to zero.
+This separates the eigenvalues but leaves exactly the difference
+of one that multiplication by $t$ could produce. In
+\S\ref{sec:branch} we evaluate a characteristic determinant at
+each limiting integer $j$. Every minor whose list of degrees contains
+$j$ acquires a zero factor. Omitting $j$ forces a column of height
+$r-j$ in the indexing partition for a cluster of size $r$. That
+column alone gives the leading Schur term. For the square the two corrections begin with $2m^4$
+and $m$, so they cannot cancel. Comparing these orders on every
+diagram proves that all required divisions are legitimate. The
+inverse and the two bounds then give completeness.
+
+\subsection*{The two weights in degree two}
+
+The product missing from the genus-two sum has a geometric use.
+ADHM sheaves on a curve describe stable pairs on its local
+threefold \cite{Dia}. Twisted indices and vortex partition functions
+have geometric descriptions in terms of quasimaps and vertices
+\cite{BFK,CDZ}. Schimpf \cite{Sch} expresses cohomological
+local-curve invariants through Bethe roots in all degrees.
+Here we use the numerical equivariant $K$-theoretic index of
+stable pairs on a fixed balanced local curve. In degree two its
+two diagram series are determined, up to order, by their sum and
+product \cite{Mon22,Mon,W}. In \S\S\ref{sec:two}--\ref{sec:pt}
+we compute these same two symmetric functions directly from the
+gauge equations and distinguish the two series by their leading
+terms. Each additional handle thus multiplies each diagram
+contribution by its own Bethe weight.
+
+The comparison concerns the regular Bethe sum. Exhaustion of a
+localization contour, completeness of a
+basis of Bethe vectors and normalizability of membrane states are
+separate questions.
+
+\section{The equations and the map}\label{sec:map}
+
+Let $a=h x$, $b=h/x$, $c=p/h$, $d=1/(ph)$. All characters are
+nonzero and $abcd=1$. Lists of eigenvalues and diagonal matrices
+will be identified. A pair of matrices in parentheses is taken up
+to simultaneous conjugation. We write $\sim$ for this equivalence.
+The symbols $\spc X$ and $\det X$ denote its eigenvalue multiset
+and determinant.
+
+The two-node system $\BB(a,b,c,d)$ is
+\begin{equation}\label{B}
+ x_i\prod_j F(x_i/d_j)=1,\qquad
+ d_j\prod_i F(x_i/d_j)=1,\qquad
+ F(v)=\frac{(v-c)(v-d)}{(v-1/a)(v-1/b)} .
+\end{equation}
+Here $X=(x_i)$ and $D=(d_j)$ are the unknowns. The character $x$
+has no subscript. We have inverted the second set of equations and
+removed a common scale. The one-node system $\AAH(a,b;c,d)$ for
+$z_1,\ldots,z_N$ is
+\begin{equation}\label{A}
+ (-1)^Np\,\frac{z_i-h}{1-hz_i}\prod_j R(z_i/z_j)=1,\qquad
+ R(v)=\prod_{e=a,b,cd}\frac{v-e}{1-ev}.
+\end{equation}
+The factor at $j=i$ is one. These are the multiplicative equations
+in the symmetric chiral convention of
+\cite[\S2]{CK}, \cite[(2.19)--(2.23)]{BHZ}, with the topological
+sign specified in \eqref{A}. At each unitary node we absorb the
+vector sign of \cite[(2.62) and footnote~12]{CK} into the
+topological fugacity. Indeed, for gauge fluxes $\mathfrak m_i$
+its exponent is
+\[
+ \sum_{i<j}(\mathfrak m_i-\mathfrak m_j)
+ \equiv (N-1)\sum_i\mathfrak m_i\pmod 2 .
+\]
+Inverting the second node's equations in \eqref{B} multiplies
+the logarithmic Jacobian determinant by $(-1)^N$.
+
+We require distinct entries within
+each list and exclude zeros and poles of the individual factors.
+Logarithmic Jacobians throughout are derivatives of logarithms of
+left sides with respect to logarithms of variables in the displayed
+order. A \emph{regular vacuum} is a permutation orbit of solutions
+off these divisors with invertible logarithmic Jacobian.
+We keep the square root $h$ fixed. Changing its sign together
+with $x,p,z_i$ preserves the equations.
+
+Write $(\alpha,\beta,\gamma,\delta)$ for an ordering of the four
+characters. In the \emph{crossed ordering} we compare the two systems
+$\BB(\alpha,\beta,\gamma,\delta)$ and $\AAH(\delta,\beta;\gamma,\alpha)$.
+Set
+\[
+ t=\alpha\gamma,\qquad m=1/\alpha,\qquad n=\delta,\qquad
+ \beta=1/(tn),\qquad r(U)=(I-U)(I-tU)^{-1}.
+\]
+Thus $F(v)=(v-tm)(v-n)/((v-m)(v-tn))$ in this ordering.
+Use the scaled variables $\ell_i=h'z_i$ with $(h')^2=1/t$ and
+$p'=h'\gamma$ on the one-node side. We fix the signs of the
+square roots in \S\ref{sec:weights}. The system becomes
+\begin{equation}\label{Ac}
+ \prod_j R_t(\ell_i/\ell_j)=(-1)^{N-1}r(\ell_i)/m,\qquad
+ R_t(v)=\prod_{e=n,1/(tn),t}\frac{v-e}{1-ev}.
+\end{equation}
+We shall use this system even if the first two labels are interchanged.
+For a fixed ordering define the following operations.
+\begin{align}
+ \BB\longrightarrow\AAH:\quad
+ &\{\ell_i\}=\spc K_t(X,mD),                                      \label{forth}\\
+ \AAH\longrightarrow\BB:\quad
+ &L=\diag(\ell_i),\quad V=K_t(L,nL),\quad
+ X=LV^{-1},\quad D=m^{-1}Xr(L).                                 \label{back}
+\end{align}
+In \eqref{back} take the two spectra separately. The displayed
+matrices themselves need not commute.
+
+\begin{definition}\label{def:open}
+For each operation require $t\ne1$ and $X,D,L$ invertible with
+simple spectra, each disjoint from its own $t$-multiple. For the
+three ordered pairs of spectra
+\begin{equation}\label{pairs}
+ (X,mD),\qquad (X,nD),\qquad (L,nL)
+\end{equation}
+require the first spectrum disjoint from both the second and its
+$t$-multiple. Require $I-L,I-tL,I-V,I-tV$ invertible, using
+$V=X^{-1}K_t(X,mD)$ in the diagonal $X$ basis of \eqref{forth}.
+These tests, imposed at each step below, define the open subsets
+of the respective regular loci.
+\end{definition}
+
+\begin{theorem}\label{th:main}
+For every $N\ge1$ and generic characters, each of \eqref{A} and
+\eqref{B} has exactly $p(N)$ regular vacua, where $p(N)$ counts
+partitions of $N$. All solutions off the root and matter divisors
+are regular. The operations \eqref{forth} and \eqref{back}
+give inverse bijections of the entire regular fibres in the crossed
+ordering. Every vacuum satisfies Definition~\ref{def:open}. To go from $\AAH(a,b;c,d)$ to
+$\BB(a,b,c,d)$ use the successive orderings
+\begin{equation}\label{route}
+ (d,b,c,a)\quad\longleftarrow,\qquad
+ (b,d,c,a)\quad\longrightarrow,\qquad
+ (b,a,c,d)\quad\longleftarrow ,
+\end{equation}
+where the left arrow denotes \eqref{back}. The resulting map
+preserves the normalized handle and the three background flux
+operators of \S\ref{sec:weights}. Here generic means on a nonempty
+Zariski open set of the character torus for the given rank.
+\end{theorem}
+
+The first two orderings give identical two-node equations, since
+their first two labels are interchanged. The last two give identical
+one-node equations with the two adjoints interchanged. The last
+two-node output has first labels $b,a$, which again changes nothing.
+All operations on unordered spectra are algebraic. For example the
+coefficients of the characteristic polynomial in \eqref{forth} are
+symmetric rational functions of each input list.
+
+In rank one \eqref{B} fixes $x_1=d_1=1/F(1)$ and \eqref{forth}
+gives $\ell=(1-m)/(1-tm)$. Then $r(\ell)=m$ as required.
+In rank two, multiplying each node's equations yields
+$\det X=\det D$, so the four ratios occur in inverse pairs.
+This tempting simplification does not follow from the determinant
+at rank three. The lists $(2,3,5)$ and $(1,4,15/2)$ have equal
+products but include the ratio $3/1$ without its reciprocal.
+We turn to the information in the individual equations.
+
+
+\section{Two ways to change a spectrum}\label{sec:graph}
+
+Call $(U,P)$ a matrix pair when both matrices are invertible and
+$UP-tPU$ has rank one. In this section the disjointness conditions of
+Definition~\ref{def:open} are understood for the spectra in use.
+In the eigenbasis of $U$, with $UP-tPU=u v$ for a column and a row,
+\[
+ P_{ij}=\frac{u_i v_j}{U_i-tU_j}.
+\]
+Invertibility makes every $u_i,v_j$ nonzero. Thus the diagonal
+entries of $P$ determine its class under diagonal conjugation.
+The eigenvalues of $U$ and these entries are local coordinates on
+the space of matrix pairs after ordering the spectrum.
+
+\begin{lemma}\label{lem:graph}
+The transformation $(U,P)\mapsto(Ur(P),P)$ is described in spectral
+coordinates by $P=K_t(U,Y)$, where $Y$ lists the eigenvalues of
+$Ur(P)$. Its incoming and outgoing diagonal entries are
+\begin{align}
+ P_{ii}&=\prod_j\frac{U_i-Y_j}{U_i-tY_j}
+        \prod_{k\ne i}\frac{U_i-tU_k}{U_i-U_k},                 \label{row}\\
+ \widetilde P_{jj}&=\prod_i\frac{U_i-Y_j}{U_i-tY_j}
+        \prod_{k\ne j}\frac{tY_j-Y_k}{Y_j-Y_k}.                \label{col}
+\end{align}
+\end{lemma}
+\begin{proof}
+Write $C=C(U,Y)$ and $C'=C(U,tY)$. The two displacements
+$UC-CY$ and $UC'-tC'Y$ equal the matrix of ones. Setting
+$P=C'C^{-1}$ gives
+\[
+ (I-tP)CYC^{-1}=U(I-P),\qquad UP-tPU=(I-tP)(UC-CY)C^{-1}.
+\]
+Conjugating by $I-tP$ gives the claimed output. The second matrix
+in the outgoing basis is $C^{-1}C'$. Cramer's rule replaces one
+row or one column in $\det C$ and gives \eqref{row}--\eqref{col}.
+
+Conversely let $Y_0=(I-tP)^{-1}U(I-P)$. Then
+$U-Y_0=(I-tP)^{-1}u v$. If $G$ diagonalizes $Y_0$, the displacement
+$UG-GY$ has rank one. Disjoint spectra and invertibility of $G$
+make both factors of this displacement entrywise nonzero. Rescaling
+the two eigenbases therefore makes $G=C$. The identity
+$U(PG)-t(PG)Y=UG-GY$ forces $PG=C'$, proving the converse.
+\end{proof}
+
+\subsection*{The same intersection in two sets of coordinates}
+Start with the first two pairs of spectra in \eqref{pairs}. In the
+$X$ eigenbasis let $L$ and $V$ denote the respective second matrices
+of Lemma~\ref{lem:graph}.
+The row products in \eqref{B} are $V_{ii}/L_{ii}$. Consequently
+we may choose representatives with $L=XV$. Multiplication on the
+left by $X$ preserves the rank condition and the diagonal determines
+the class. At $D$ the columns give exactly the same statement
+$L'=DV'$. The input and output diagonal conjugations are independent.
+The two-node equations therefore mean that the following maps have
+the same value on the class of $(X,V)$:
+\begin{align*}
+ (X,V)&\longmapsto (D,D^{-1}L),
+       & D&=m^{-1}Xr(L),\quad L=XV,\\
+ (X,V)&\longmapsto (n^{-1}Xr(V),V).
+\end{align*}
+In both source and target change coordinates by $(X,V)\mapsto(XV,V)$.
+This is invertible and preserves the rank condition since
+$(XV)V-tV(XV)=(XV-tVX)V$. The maps become
+\begin{equation}\label{graphs}
+ (L,V)\longmapsto (L,mr(L)^{-1}V),\qquad
+ (L,V)\longmapsto (n^{-1}Lr(V),V).
+\end{equation}
+For equal outputs the latter map must return the spectrum of $L$.
+Apply Lemma~\ref{lem:graph} with $U=L$, $Y=nL$. It determines
+$V=K_t(L,nL)$ up to diagonal conjugation. To return the second
+matrix as well we need $\widetilde V_{ii}/V_{ii}=m/r(\ell_i)$.
+Divide \eqref{col} by \eqref{row}. The factor with $j=i$ cancels.
+Each other $j$ contributes $-1/R_t(\ell_i/\ell_j)$, giving exactly
+\eqref{Ac}. Reversing these steps proves the inverse formulas of
+Theorem~\ref{th:main} on the open sets of Definition~\ref{def:open}.
+Equation~\eqref{jac} will transfer nonsingularity between the two
+systems. In \S\ref{sec:branch} we prove that for generic characters
+the open sets contain every vacuum.
+
+\section{The change of the three determinants}\label{sec:res}
+
+Recovering the roots used the diagonal of a matrix. For the weights
+we must compare determinants depending on both spectra. Squaring
+the Jacobian factors reproduces the chiral products, but loses
+the sign of the handle. For the signed comparison we need a
+relation among three Cauchy determinants. Set
+$k=N(N-1)/2$ and write
+\[
+ B(U,Y)=\prod_{i,j}(1-Y_j/U_i),\qquad
+ D_s(P)=\det(I-sP),\qquad W(U)=\prod_{i\ne j}(1-U_i/U_j).
+\]
+Use $B_1,B_2,B_3$ for $B$ on the pairs of spectra in \eqref{pairs},
+and $B_*=B(L,tL)$. The notation $B(U,Y)$ depends only on the
+spectra, including when the matrices do not commute.
+
+\begin{proposition}\label{prop:key}
+At the intersection of \eqref{graphs},
+\begin{equation}\label{key}
+ \frac{B_2}{B_1}=\frac{t^k D_t(L)}{m^k\det L}\,\frac{B_3}{B_*}.
+\end{equation}
+\end{proposition}
+
+The three products involve different spectra. To compare them we
+express each by a determinant using a single vector. Write
+$K(U,u)=[u,Uu,\ldots,U^{N-1}u]$ and let $K^*(U,v)$ have successive
+rows $vU^i$ for $0\le i<N$.
+
+\begin{lemma}\label{lem:kry}
+For $UP-tPU=u v$ and $Y=Ur(P)$,
+\[
+ B(U,Y)=
+ \frac{(-1)^k\det K(Y,u)\det K^*(U,v)}
+      {(\det U)^N D_t(P)}.
+\]
+\end{lemma}
+\begin{proof}
+With $Y_0$ as in Lemma~\ref{lem:graph} put $u_0=(I-tP)^{-1}u$.
+Then $Y_0=U-u_0v$. Successive powers of $Y_0$ on $u_0$ differ
+from those of $U$ by combinations of earlier columns with the same
+leading coefficient. Thus $\det K(Y,u)=D_t(P)\det K(U,u_0)$.
+In an eigenbasis of $U$, evaluation of
+$\det(zI-U+u_0v)$ at $U_i$ gives
+$(u_0)_i v_i\prod_{j\ne i}(U_i-U_j)$. Multiplying these identities
+and using the two Vandermonde determinants proves the formula.
+\end{proof}
+
+\begin{proof}[Proof of Proposition~\ref{prop:key}]
+Use the basis of \eqref{back} and factor $XL-tLX=u v$. Then
+\[
+ XV-tVX=X^{-1}u v,\qquad LV-tVL=X^{-1}u vV,\qquad
+ DL-tLD=u v r(L)/m .
+\]
+The intersection supplies an invertible $G$ with
+\[
+ GDG^{-1}=Xr(V)/n,\qquad G(D^{-1}L)G^{-1}=V,\qquad
+ GLG^{-1}=Lr(V)/n .
+\]
+We can normalize $GD^{-1}u=X^{-1}u$. Indeed the two factorizations
+of the rank-one commutator of the first two conjugated matrices have
+these column directions. Applying Lemma~\ref{lem:kry} to $B_2$ and
+$B_1$ cancels the row determinant and yields
+\begin{equation}\label{ratio12}
+ \frac{B_2}{B_1}=\frac{D_t(L)}{D_t(V)}
+        (n/m)^k\frac{\det G}{\det D}.
+\end{equation}
+Here we used $K(D,D^{-1}u)=D^{-1}K(D,u)$.
+
+For $B_3$ the column determinant is
+$n^k\det G\det K(L,D^{-1}u)$. Moving $D^{-1}$ to the left past
+$L$ gives
+\[
+ LD^{-1}=tD^{-1}L+D^{-1}u v r(L)D^{-1}/m .
+\]
+Consequently $L^jD^{-1}u$ has leading term $t^j D^{-1}L^j u$
+and lower columns $D^{-1}L^i u$ for $i<j$. This accounts for
+the factor $t^k$ in
+\[
+ \det K(L,D^{-1}u)=t^k\det K(L,u)/\det D .
+\]
+It remains to compute the row factor. Since
+$V^{-1}LV=tL+L^{-1}u vV$, evaluation of its characteristic
+polynomial at $t\ell_i$ in the diagonal $L$ basis gives
+\[
+ \ell_i^{-1}u_i(vV)_i
+ =-\frac{\prod_j(t\ell_i-\ell_j)}
+         {\prod_{j\ne i}(t\ell_i-t\ell_j)} .
+\]
+Multiplication gives
+\[
+ \det K(L,u)\det K^*(L,vV)=
+ (-1)^k t^{-2k}(\det L)^{N+1}B_* .
+\]
+Substitute in Lemma~\ref{lem:kry} to obtain
+\[
+ \frac{B_3}{B_*}=\frac{n^k}{t^k D_t(V)}
+             \frac{\det G}{\det D}\det L .
+\]
+Dividing \eqref{ratio12} by this identity proves \eqref{key}.
+\end{proof}
+
+
+\section{Handle weights and background fluxes}\label{sec:weights}
+
+For a chiral character $z$ put $f(z)=\sqrt z/(1-z)$. Choose
+roots of the characters with $\sqrt a\sqrt b=h$ and $\sqrt c\sqrt d=1/h$
+and extend these choices multiplicatively to monomials.
+At each change of ordering in \eqref{route} use
+\[
+ \sqrt m=1/\sqrt\alpha,\qquad
+ \sqrt t=\sqrt\alpha\sqrt\gamma,\qquad
+ h'=1/\sqrt t=\sqrt\delta\sqrt\beta .
+\]
+In products over the two nodes take the products of the chosen
+Cartan roots equal, as permitted by $\det X=\det D$. A change
+of their relative sign cancels in the ratios and paired products below.
+Use
+\[
+ [e]_{U,Y}=\prod_{i,j} f(eU_i/Y_j),\qquad
+ [e]_U=[e]_{U,U}.
+\]
+For the four labels of \eqref{B} let $C_a,C_b$ be $[a]_{X,D},[b]_{X,D}$
+and $C_c,C_d$ be $[c]_{D,X},[d]_{D,X}$. In \eqref{A} use
+$U_0=\prod_i f(hz_i)f(h/z_i)$. Write $J_{\BB},J_{\AAH}$ for the
+determinants of the logarithmic Jacobians. The statement about weights
+in Theorem~\ref{th:main} is equality of the four entries below.
+\begin{equation}\label{table}
+\begin{array}{c|cc}
+ &\BB(a,b,c,d)&\AAH(a,b;c,d)\\ \hline
+ \HH &\displaystyle\frac{J_{\BB}}{W(X)W(D)C_aC_b}
+ &\displaystyle\frac{(-1)^N J_{\AAH}[cd]_Z}{W(Z)[a]_Z[b]_Z U_0}\\[5pt]
+ \Pi_p & C_c/C_d &\prod_i(-z_i)\\
+ \Pi_x & C_a/C_b &[a]_Z/[b]_Z\\
+ \Pi_h & C_a C_b/(C_c C_d)&[a]_Z[b]_Z U_0/[cd]_Z^2
+\end{array}
+\end{equation}
+Here $Z=\diag(z_i)$. The powers in the handle use twist charges zero
+on $a,b$ and one on $c,d$. On the one-node side the third adjoint
+has charge two and the fundamental pair has charge zero. These are
+the handle and background insertions in the regular Bethe prescription
+\cite[(2.72)--(2.76)]{CK}, with the relative orientation specified by
+\eqref{table}. In particular the factor $(-1)^N$ multiplies the raw
+one-node Jacobian. In rank one
+\[
+ \left(z\partial_z\log\frac{z-h}{1-hz}\right)
+       \frac{f(h^{-2})}{f(hz)f(h/z)}=-1 .
+\]
+The sign gives the common one-sheet handle $h+h^{-1}-x-x^{-1}$.
+A unit of topological flux also includes a minus per colour in this lift.
+
+\subsection*{The flux lattice and the sign of a summand}
+
+In the normalization of \eqref{table} a vacuum $\lambda$ on a
+surface of genus $g$ contributes
+\[
+ \mathcal I_{g,\lambda}(u,v,w)
+   =\HH^{g-1}\Pi_h^u\Pi_x^v\Pi_p^w,\qquad (u,v,w)\in\mathbb Z^3 .
+\]
+The choice of lift matters even though it does not affect the
+equations. Change the sign of one square root in each pair
+$(a,b)$ and $(c,d)$, thus negating $h,x,p$ and $Z$. Each affected
+two-node product acquires $(-1)^{N^2}=(-1)^N$. On the one-node
+side $[a]_Z[b]_Z$, $[cd]_Z$ and $U_0$ each acquire $(-1)^N$,
+the last because the two fundamental roots multiply to $h$.
+Thus $\HH,\Pi_x,\Pi_p$ acquire $(-1)^N$ on both sides, while
+$\Pi_h$ is unchanged. The summand changes by $(-1)^{N(g-1+v+w)}$.
+
+We give the conversion to the variables of Peng, Zhang and Zhang
+\cite[(2.4)--(2.11), (2.29)--(2.30)]{PZZ}. For $t_I=e^{i\Delta_I}$,
+$\Delta_3=2\pi-\Delta_1-\Delta_2$ and $\zeta=e^{i\Delta_C}$, put
+\[
+ h=e^{i(\Delta_1+\Delta_2)/2},\quad x=e^{i(\Delta_1-\Delta_2)/2},
+ \quad p=-\zeta,\quad z_i=s_i^{-1}.
+\]
+Then $(a,b,c,d)$ are their four ABJM fugacities $e^{i\widehat\Delta_I}$
+in the given order, since $e^{i\Delta_3/2}=-1/h$.
+In the ADHM chiral factors we use the
+multiplicative lift $\sqrt{t_1}\sqrt{t_2}=h$, $\sqrt{t_3}=1/h$.
+The distinction between these two roots of $t_3$ matters. In
+\cite[(2.9)]{PZZ} the single-variable factor is
+$\zeta^{-1}(s_i-h)/(1-hs_i)$ and each $j\ne i$ contributes
+$-R(s_i/s_j)$. Thus \eqref{A} inverts both the equation and the
+holonomy, preserving the logarithmic Jacobian.
+
+In their flux notation take
+\[
+ u=(n_1+n_2)/2,\qquad v=(n_1-n_2)/2,\qquad w=-n_C .
+\]
+Integrality is equivalent to $n_1,n_2,n_C$ integral with $n_1+n_2$
+even. The four ABJM fluxes are
+\[
+ (\widehat n_1,\widehat n_2,\widehat n_3,\widehat n_4)
+   =(u+v,u-v,g-1-u+w,g-1-u-w).
+\]
+Thus at fixed total $2(g-1)$ we obtain precisely the assignments
+with $\widehat n_1+\widehat n_2$ even. The lattice of differences
+has index two in the full lattice of ABJM flux differences.
+With $n_3=2(g-1-u)$ the exponents of the three adjoints in
+$\mathcal I_{g,\lambda}$ are $n_I+1-g$, and that of the fundamental
+pair is $-n_3/2$. The ordered products are invariant under inverting
+all $s_i$. The two signs in \eqref{table} therefore give
+\[
+ \mathcal I_{g,\lambda}(u,v,w)
+   =(-1)^{N(g-1+n_C)} I_{g,\lambda}^{\rm PZZ},
+\]
+where $I_{g,\lambda}^{\rm PZZ}$ denotes the summand of
+\cite[(2.10)]{PZZ} evaluated with the multiplicative lift above.
+This phase is independent of the vacuum, of the form discussed in
+\cite[(2.80)]{CK}. The intermediate changes of labels below compare
+the individual factors algebraically. Only the endpoint theories
+require the common integral flux lattice.
+
+For the sphere formula of Faedo et al.\
+\cite[(2.6)--(2.11)]{FLNSZ}, take zero topological fluxes there
+and put $n_I^{\rm sph}=-\widehat n_I$ as in \cite[(A.22)]{PZZ}.
+At $g=0$ the powers of the four chiral products in
+$\mathcal I_{g,\lambda}$ are $1-n_I^{\rm sph}$. Writing
+$(y_1,y_2,y_3,y_4)=(a,b,c,d)$, their square roots contribute
+$\prod_I(\sqrt{y_I})^{-N^2 n_I^{\rm sph}}$ since
+$\prod_I\sqrt{y_I}=1$ in our lift. If the prefactor in the sphere
+formula is instead evaluated with $\sqrt{y_I}=e^{i\widehat\Delta_I/2}$
+and $\sum_I\widehat\Delta_I=2\pi$, the product of roots is $-1$.
+Keeping the first two roots fixed then changes the prefactor by
+$(-1)^{N n_3^{\rm sph}}=(-1)^{N n_4^{\rm sph}}$ on the common lattice.
+
+\subsection{The Jacobian of an intersection}
+Let $J(U,Y)$ be the determinant of
+\[
+ \left(\frac{(t-1)U_iY_j}{(U_i-Y_j)(U_i-tY_j)}\right)_{ij}.
+\]
+This matrix differentiates the logarithms of \eqref{row} with
+respect to $\log Y$. It equals $U(C'-C)$ and is invertible in our
+charts. Write $J_i$ for the determinants in \eqref{pairs}.
+
+\begin{lemma}\label{lem:jac}
+In the comparison \eqref{forth},
+\begin{equation}\label{jac}
+ J_{\BB}=(-1)^N J_{\AAH}\,J_1J_2/J_3 .
+\end{equation}
+\end{lemma}
+\begin{proof}
+Use logarithmic spectral coordinates and logarithms of the diagonal
+entries of the second matrix. Call these positions and momenta.
+Each of the two maps in Lemma~\ref{lem:graph} with a constant
+rescaling of the output position has Jacobian determinant one.
+Indeed, writing the momenta as $p(s,y),q(s,y)$ in input and output
+positions, \eqref{row}--\eqref{col} give $q_s=-p_y^{\mathsf T}$.
+The quotient of the two coordinate determinants is therefore one.
+The shifts of momentum by a function of position also have
+determinant one.
+
+For two maps $S,T$ with equal value at a point, the quantity
+$\det(dT-dS)/\det(dS)$ is unaffected by a common change of
+source or target coordinates. In the original two-node coordinates
+take $S$ to be the first map of \S\ref{sec:graph} and $T$ the
+second. Use $s=\log X$, $y=\log D$ and write $p_i,q_i$ for the
+momenta of the first two pairs of spectra in \eqref{pairs}. Then the input
+and output momenta for $S$ are $p_1-s,q_1-y$ and for $T$ they
+are $p_2,q_2$. The log equations are
+$E=s+p_2-p_1$, $G=y+q_2-q_1$.
+Parametrize the source by $(s,p_1-s)$ using $(s,y)$. This change
+has determinant $J_1$. At equal input momentum the difference of
+the output positions has differential $-(p_{2,y})^{-1}\dd E$.
+The momentum difference has differential $\dd G$ plus $q_{2,y}$
+times that position difference. Thus the invariant determinant is
+$(-1)^N J_{\BB}/(J_1J_2)$.
+
+In \eqref{graphs} the first map is a shift $p\mapsto p+f_0(s)$
+with $f_0=\log m-\log r(L)$. Parametrize the second by its two
+positions $(s,y)$, with momenta $p_3,q_3$. The output differences
+are $y-s,q_3-p_3-f_0$. Along $y=s$ the negative of the second
+difference is precisely the log equation \eqref{Ac} with its right
+side moved to the left multiplicatively. Switching the two column
+blocks and taking this minus sign cancel. Division by $J_3$ gives
+$J_{\AAH}/J_3$, proving \eqref{jac}.
+\end{proof}
+
+\subsection{One change of labels}
+For this subsection use the Greek ordering of \eqref{forth}.
+Put $U_L=\prod_i f(\ell_i)f(1/(t\ell_i))$, and define $U_V$ by the
+eigenvalues of $V$ or equivalently by the determinant formula
+\[
+ U_P=(-1)^N t^{N/2}\frac{\det P}{D_1(P)D_t(P)} .
+\]
+In particular $U_L=U_0$ for the crossed one-node theory.
+Define
+\[
+ M(U,Y)=\prod_{i,j}\frac{-\sqrt{t}\,U_iY_j}{(U_i-Y_j)(U_i-tY_j)} .
+\]
+On the three pairs of spectra in \eqref{pairs},
+$M_1=C_\alpha C_\gamma$, $M_2=C_\beta C_\delta$ and
+$M_3=[\beta]_L[\delta]_L$.
+
+Two consequences of the Cauchy determinant are
+\begin{align}
+ W(U)W(Y)M(U,Y)&=J(U,Y)^2 U_P,\qquad P=K_t(U,Y),            \label{sq}\\
+ J_2/J_1&=J_3 U_L/(W(L)[t]_L).                            \label{unsq}
+\end{align}
+For \eqref{sq} use
+$J(U,Y)=(-1)^N\det U\,D_1(P)\det C(U,Y)$,
+$\det Y/\det U=D_1(P)/D_t(P)$ and
+$\det C(U,tY)=\det P\det C(U,Y)$.
+Indeed the left side is
+\[
+ (-1)^Nt^{N/2}\det U\det Y\det C(U,Y)\det C(U,tY).
+\]
+For \eqref{unsq} the signed ratio of the Cauchy determinants gives
+\[
+ \frac{J_2}{J_1}=(n/m)^k\frac{B_1D_1(V)}{B_2D_1(L)}
+ =\frac{n^k}{t^k}\frac{\det L\,B_* D_1(V)}
+                         {B_3D_1(L)D_t(L)} .
+\]
+The second equality is Proposition~\ref{prop:key}. Now
+$J_3=(-1)^N n^k W(L)D_1(V)/B_3$ and $[t]_L=t^{N^2/2}/B_*$.
+This derivation retains the sign that squaring alone would lose.
+
+Use the handle with charge zero on $\beta,\delta$. Equations
+\eqref{jac}--\eqref{unsq} give
+\[
+ \frac{J_{\BB}}{W(X)W(D)M_2}
+ =\frac{(-1)^N J_{\AAH}[t]_L}{W(L)M_3 U_L},\qquad
+ \frac{M_2}{M_1}=\frac{M_3 U_L}{[t]_L^2}.
+\]
+The other two fluxes follow from
+$\det K_t(U,Y)=t^k B(U,Y)/B(U,tY)$ and $\det X=\det D$:
+\[
+ \frac{C_\gamma}{C_\alpha}=(-1)^N t^{N/2}\det L,\qquad
+ \frac{C_\delta}{C_\beta}=\frac{[\delta]_L}{[\beta]_L}.
+\]
+For the latter both sides equal
+$(-1)^N t^{-N/2}/\det V$. These are precisely the entries
+of \eqref{table} for the crossed labels.
+
+\subsection{Returning to the given labels}
+We must also compare the two-node systems on either side of the
+middle one-node system in \eqref{route}. Keep $\alpha,\gamma,L$
+fixed and interchange $\beta,\delta$. Each pair of factors
+$C_\beta,C_\delta$ is proportional to $[\beta]_L,[\delta]_L$
+by a common scalar. The remaining ratio is
+\begin{equation}\label{extra}
+ \frac{C_\alpha[\delta]_L}{C_\delta}
+ =(-1)^N m^{N/2}\frac{t^kD_t(L)}{\det L\,B_*}.
+\end{equation}
+In fact $C_\alpha=(-1)^N m^{N^2/2}/B_1$,
+$C_\delta=n^{N^2/2}/B_2$ and $[\delta]_L=n^{N^2/2}/B_3$,
+so \eqref{extra} follows from \eqref{key}. Its right side is
+independent of the order of the two adjoints. Together with
+$C_\gamma/C_\alpha$ this shows that all four labelled factors
+change by the same scalar. Every flux ratio in \eqref{table}
+is therefore unchanged. The handle with charge zero on
+$\beta,\delta$ is unchanged by the comparison just proved.
+Moving its zero charges to any other two labels multiplies it by
+a ratio of two such products. This proves all the weight assertions
+of Theorem~\ref{th:main} in the original ordering.
+
+
+\input{count}
+\input{separation}
+
+\section{The two handle weights in rank two}\label{sec:two}
+
+To apply the result to local curves we need the two elementary
+symmetric functions of the weights. Put
+\[
+ H=h+h^{-1},\qquad X_0=x+x^{-1},\qquad P=p+p^{-1},
+ \quad \Delta=(H^2-PX_0)^2-4(P-X_0)^2 .
+\]
+Use $X_0$ to distinguish a character from the position matrix $X$.
+
+\begin{theorem}\label{th:two}
+For generic characters in rank two the common handle weights of
+\eqref{A} and \eqref{B} have sum $\mathcal Z$ and product
+$\mathcal Z\mathcal W$, where
+\begin{equation}\label{ZW}
+ \mathcal Z=\frac{H(H-X_0)\Delta}{H^2-P^2},\qquad
+ \mathcal W=\frac{(H-X_0)(H^2-X_0^2)}H .
+\end{equation}
+\end{theorem}
+\begin{proof}
+Write the four ratios in \eqref{B} as
+$r,s,1/r,1/s$ using the determinant equality. Taking
+$r=x_1/d_2$, $s=x_1/d_1$ gives
+\[
+ r=\phi(s),\qquad s=\phi(r),\qquad
+ \phi(v)=F(1/v)/F(v).
+\]
+The row and column products recover the eigenvalues once the
+ratios are known. Put $T=r+r^{-1}-2$, $U=s+s^{-1}-2$ and
+\[
+ A=4-H(X_0+P)/2,\quad B=(H-X_0)(H-P),\quad
+ k_0=(X_0-P)(h-h^{-1})/2 .
+\]
+Writing $w(v)=(v-1)/(v+1)$ gives
+$w(s)=k_0(r-r^{-1})/(T^2+AT+B)$ and its transpose.
+Neither ratio can be $\pm1$ since $\phi(\pm1)=1$ would give
+coincident eigenvalues. Since $(r-r^{-1})w(r)=T$, division
+gives $T+B/T=U+B/U$. Equality $T=U$ also forces coincidence,
+so $TU=B$. Multiplication now gives
+\begin{equation}\label{quad}
+ S=T+U,\qquad E=S+A,\qquad
+ E^2=k_0^2\left(1+\frac{4(S+4)}{B}\right).
+\end{equation}
+For each $E$, the ordering of $T,U$ and the lift of $T$ to $r$
+give at most four choices since $s=\phi(r)$. These choices are
+related by the two independent eigenvalue permutations. Since Theorem~\ref{th:main} gives two orbits, they realize the
+two different roots of \eqref{quad}.
+
+For clarity we compute the two symmetric functions directly using
+the two-node Jacobian. In logarithmic variables apply the same
+linear change on the equations and on the variables. Use the two
+ratios, the determinant difference and one common scale. The
+determinant difference equation has derivative one, and the
+scale column has just a unit entry. On the determinant slice
+the remaining determinant is
+$1-\partial_{\log r}\log\phi(r)\,\partial_{\log s}\log\phi(s)$.
+Differentiating the formula for $w$ gives this as
+$1-M(T)M(U)/(4E^2)$, with
+\[
+ M(T)=(T+2)E-(T+4)(2T+A).
+\]
+The root product is $(T-U)^2$ and
+$4E^2-M(T)M(U)=(T-U)^2(H^2+PX_0+2S+8)$ by $TU=B$.
+The reciprocal pairs in $1/(C_a C_b)$ give $D(T)D(U)$, where
+$D(T)=T^2+(4-HX_0)T+(H-X_0)^2$. Thus
+\[
+ \HH=\frac{(H^2+PX_0+2S+8)D(T)D(U)}{4E^2}.
+\]
+Here are details of the last quadratic reduction. Set $L_0=4-HX_0$,
+$K_0=(H-X_0)^2$. The second factor in the numerator is
+\[
+ B^2+L_0BS+K_0(S^2-2B)+L_0^2 B+L_0K_0 S+K_0^2 .
+\]
+Write \eqref{quad} as $E^2+b_0E+c_0=0$, with
+$b_0=-4k_0^2/B$, $c_0=-k_0^2(H+P)(H+X_0)/B$.
+Replacing $E^{-2},E^{-1},1,E$ in the expanded expression by
+$(b_0^2-2c_0)/c_0^2,-b_0/c_0,2,-b_0$ gives $\mathcal Z$.
+For the product, the norms of the two numerator factors are
+\[
+ \frac{(H+P)(H+X_0)\Delta}{B},\qquad
+ \frac{(H^2-4)^2(H^2-X_0^2)^2(P-X_0)^4}{(H-P)^2}.
+\]
+These follow on reducing each factor to $u+vE$ and taking
+$u^2-b_0uv+c_0v^2$. Division by $16c_0^2$ gives
+$\mathcal Z\mathcal W$.
+\end{proof}
+
+\section{Stable pairs of degree two on a balanced curve}\label{sec:pt}
+
+Let $C$ be a smooth projective complex curve of genus $g\ge2$.
+Take a general line bundle $L_+$ of degree $g-1$ and put
+$L_-=K_C L_+^{-1}$, $Y=\operatorname{Tot}_C(L_+\oplus L_-)$.
+Let $P_j(Y,2[C])$ parametrize stable pairs $\mathcal O_Y\to F$
+with $F$ pure of dimension one, of compact support, class $2[C]$
+and Euler characteristic $j$, with zero-dimensional cokernel.
+The class allows a branched double cover to move away from the
+zero section. Give the normal lines characters $p/h,1/(ph)$ and
+set $q=h x$, $\sigma=h^{-1}$, $\kappa=\sigma^2$.
+
+Write $P_j=P_j(Y,2[C])$. For the pushforward $\mathcal E$ of the
+universal sheaf to $C\times P_j$ and the projection
+$\rho:C\times P_j\to P_j$ use the ordered polarization
+\[
+ \mathcal P=R\rho_*\big[\mathcal E-
+                  (1-(p/h)L_+)\operatorname{End}\mathcal E\big].
+\]
+Its rank is $j+4(g-1)$. Write
+\[
+ \mathcal I_{g,2}=\sum_j(-q)^j\sigma^{j+\operatorname{rk}\mathcal P}
+ \chi_{T,\mathrm{loc}}\big(P_j(Y,2[C]),
+   \mathcal O^{\mathrm{vir}}\otimes(\det\mathcal P)^{-1}\big).
+\]
+We take the numerical equivariant pushforward on a fixed curve.
+The two Young diagrams of size two index the two contributions
+to this series. We call the series whose $(g-1)$st powers give
+these contributions in the displayed normalization the diagram
+factors. In genus two each factor is the contribution itself.
+
+\begin{corollary}\label{cor:pt}
+For either system the two generic regular handle weights satisfy
+\[
+ \mathcal I_{g,2}=\HH_1^{g-1}+\HH_2^{g-1}
+ \qquad\text{in }\QQ(h,p)((x)).
+\]
+The Laurent expansions of the two weights at $x=0$ agree individually
+with the two diagram factors.
+\end{corollary}
+\begin{proof}
+We recall the geometric input from \cite[(1), Corollary~2.3 and
+\S2.1]{W}. The series
+$F_2=\sigma^{2(g-1)}\mathcal I_{g,2}$ is the sum of the
+$(g-1)$st powers of two series, one per two-box Young diagram.
+The powers use Monavari's universality theorem
+\cite[Thm.~9.4]{Mon22}, in the form of \cite[Thm.~6.2]{Mon}, with
+both normal degrees equal to $g-1$. Their sum $A_2$ is the
+genus-two series in that normalization and their product is
+\[
+ A_2\frac{(1-q)(1-\kappa q)(1-q^2)(1-\kappa^2q^2)}
+                  {(1+\kappa)q^3}.
+\]
+The inverse sum in this calculation comes from the resolved
+conifold. For the normalization of the sum put $\tau=p/h$ and
+$B_0=q^{-3}(1-q)(1-\kappa q)$. The cited partial fractions give
+\begin{align*}
+ A_2={}&(1+\kappa^{-1})B_0(1-\kappa q^2)^2\\
+ &+\frac{1-\kappa^{-1}}2 B_0\sum_{\epsilon=\pm1}
+ [(1-\epsilon q)(1-\epsilon\kappa q)]^2
+ \left(\frac1{1-\epsilon\tau}
+              -\frac1{1-\epsilon\tau/\kappa}\right).
+\end{align*}
+Substitution gives $A_2=\kappa\mathcal Z$. The multiplier of $A_2$
+in the product is $\kappa\mathcal W$ since
+$(1-q)(1-\kappa q)=-x(H-X_0)$ and
+$(1-q^2)(1-\kappa^2q^2)=-x^2(H^2-X_0^2)$.
+Removing $\kappa$ per handle leaves the quadratic of
+Theorem~\ref{th:two}.
+
+To label its roots, the coefficient at $x^{-3}$ in genus two comes
+from the two minimal ribbons, one in each normal direction. The
+ribbon $u_i^2=u_j=0$ has normal bundle the restrictions of
+$L_i^2\oplus L_j$ with their characters. Pushing to the curve
+tensors by $\mathcal O_C\oplus L_i^{-1}$. For general lines
+$h^0(L_i^2)=1$, $h^0(L_i)=h^0(L_j)=h^0(L_jL_i^{-1})=0$.
+There is one tangent of weight $b_i=t_i^2$ with
+$t_i=p/h,1/(ph)$ respectively. The dual obstruction has weight
+$\kappa/b_i$. The symmetric factor is
+$f(b_i)/f(\kappa/b_i)=(h b_i-h^{-1})/(1-b_i)$.
+The remaining monomial $(-q)^{-3}\sigma^{-3}$ is $-x^{-3}$.
+Thus the two values of $x^3\HH$ at $x=0$ are
+$-(h b_i-h^{-1})/(1-b_i)$, distinct over $\QQ(h,p)$.
+They separate the roots in this completion and fix the diagram
+assignment in every power.
+\end{proof}
+
+At $h=1$ with $p$ generic, put $s=2-x-x^{-1}$. By continuation
+both weights become $s^2(4-s)$, giving $2s^2(4-s)$ in genus two.
+Direct substitution gives $\phi(v)=1$ off the matter divisors,
+forcing coincident eigenvalues.
+
+For generic characters the regular Bethe sums agree term by term
+in every rank. In degree two the product of the weights supplies
+the information missing from their genus-two sum. In higher degree
+one would need to identify the remaining symmetric functions of
+the weights, or compare the individual series directly.
+
+\clearpage
+\bibliographystyle{JHEP}
+\bibliography{references}
+\end{document}

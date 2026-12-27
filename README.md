@@ -9,6 +9,10 @@ with LaTeX sources and reproducible calculations.
 
 **What belongs to a curve? Multiple covers, circle exchange and elementary states**. An isolated genus-two curve can have two moving families of doubles. On the ten cohomology classes of the double, multiplication by the determinant class fails a test for spin raising. For three points, a period at infinity detects a singlet invisible in ordinary cohomology. Survey, revised 26 December 2026, 28 pages. [PDF](what_belongs_to_a_curve/main.pdf) · [Source and checks](what_belongs_to_a_curve/) · [Paper page](https://bwuebben.github.io/papers/what-belongs-to-a-curve/) · [Zenodo](https://doi.org/10.5281/zenodo.25583592).
 
+## Bethe vacua and stable pairs
+
+**A Correspondence between ADHM and ABJM Bethe Vacua**. The two gauge theories describe a vacuum by one list of holonomies and two lists, respectively. For every rank and generic matter characters, an explicit bijection matches each regular vacuum and its handle and flux factors on the common lattice. In rank two the two handle weights give the individual diagram factors of the degree-two modified stable-pair index on a general balanced local curve. Preprint, 27 December 2026. [Article](adhm_abjm/main.pdf) · [Source and checks](adhm_abjm/) · [Paper page](https://bwuebben.github.io/papers/adhm-abjm-bethe-vacua/) · [Zenodo](https://doi.org/10.5281/zenodo.25692891).
+
 ## Supersymmetric quantum mechanics
 
 **From Bound States to Scattering Channels at a Fayet–Iliopoulos Wall**. Two triplets of supersymmetric bound states have identical energy distributions after a sudden loss of binding. In framed U(2) quantum mechanics they escape in opposite directions in field space in the threshold limit. The disappearing states and their supercharge images determine the reflecting boundary conditions. Preprint, 26 December 2026 version. [Article](framed_wall_scattering/main.pdf) · [Analytical appendix](framed_wall_scattering/supplement/estimates.pdf) · [Source and checks](framed_wall_scattering/) · [Paper page](https://bwuebben.github.io/papers/framed-wall-scattering/) · [Zenodo](https://doi.org/10.5281/zenodo.25664042).

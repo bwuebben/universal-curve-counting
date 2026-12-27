@@ -1,0 +1,144 @@
+
+\providecommand{\href}[2]{#2}\begingroup\raggedright\begin{thebibliography}{10}
+
+\bibitem{ABJM}
+O.~Aharony, O.~Bergman, D.L.~Jafferis and J.~Maldacena, \emph{{$\mathcal N=6$
+  superconformal Chern--Simons-matter theories, M2-branes and their gravity
+  duals}}, \href{https://doi.org/10.1088/1126-6708/2008/10/091}{\emph{JHEP}
+  {\bfseries 10} (2008) 091} [\href{https://arxiv.org/abs/0806.1218}{{\ttfamily
+  0806.1218}}].
+
+\bibitem{CDZ}
+S.~Crew, N.~Dorey and D.~Zhang, \emph{{Blocks and vortices in the 3d ADHM
+  quiver gauge theory}},
+  \href{https://doi.org/10.1007/JHEP03(2021)234}{\emph{JHEP} {\bfseries 03}
+  (2021) 234} [\href{https://arxiv.org/abs/2010.09732}{{\ttfamily
+  2010.09732}}].
+
+\bibitem{KWY}
+A.~Kapustin, B.~Willett and I.~Yaakov, \emph{{Nonperturbative tests of
+  three-dimensional dualities}},
+  \href{https://doi.org/10.1007/JHEP10(2010)013}{\emph{JHEP} {\bfseries 10}
+  (2010) 013} [\href{https://arxiv.org/abs/1003.5694}{{\ttfamily 1003.5694}}].
+
+\bibitem{BHR}
+N.~Bobev, J.~Hong and V.~Reys, \emph{{Large $N$ partition functions of 3d
+  holographic SCFTs}},
+  \href{https://doi.org/10.1007/JHEP08(2023)119}{\emph{JHEP} {\bfseries 08}
+  (2023) 119} [\href{https://arxiv.org/abs/2304.01734}{{\ttfamily
+  2304.01734}}].
+
+\bibitem{PZZ}
+C.~Peng, X.~Zhang and Z.~Zhang, ``{Mapping $\mathrm{AdS}_4$ quantum gravity via
+  the Bethe Ansatz formula}.''
+  \href{https://arxiv.org/abs/2610.27097v2}{arXiv:2610.27097v2}, 2026.
+
+\bibitem{CKW}
+C.~Closset, H.~Kim and B.~Willett, \emph{{Supersymmetric partition functions
+  and the three-dimensional A-twist}},
+  \href{https://doi.org/10.1007/JHEP03(2017)074}{\emph{JHEP} {\bfseries 03}
+  (2017) 074} [\href{https://arxiv.org/abs/1701.03171}{{\ttfamily
+  1701.03171}}].
+
+\bibitem{FLNSZ}
+F.~Faedo, K.~Lee, J.~Nian, A.~Segati and W.~Zheng, ``{Topologically twisted
+  index for ABJM theory at finite $N$}.''
+  \href{https://arxiv.org/abs/2612.24878v1}{arXiv:2612.24878v1}, 2026.
+
+\bibitem{GK}
+D.~Gaiotto and P.~Koroteev, \emph{{On three dimensional quiver gauge theories
+  and integrability}},
+  \href{https://doi.org/10.1007/JHEP05(2013)126}{\emph{JHEP} {\bfseries 05}
+  (2013) 126} [\href{https://arxiv.org/abs/1304.0779}{{\ttfamily 1304.0779}}].
+
+\bibitem{BKK}
+M.~Bullimore, H.-C.~Kim and P.~Koroteev, \emph{{Defects and quantum
+  Seiberg--Witten geometry}},
+  \href{https://doi.org/10.1007/JHEP05(2015)095}{\emph{JHEP} {\bfseries 05}
+  (2015) 095} [\href{https://arxiv.org/abs/1412.6081}{{\ttfamily 1412.6081}}].
+
+\bibitem{KZOp}
+P.~Koroteev and A.M.~Zeitlin, \emph{{Toroidal $q$-opers}},
+  \href{https://doi.org/10.1017/S1474748021000220}{\emph{J. Inst. Math.
+  Jussieu} {\bfseries 22} (2023) 581}
+  [\href{https://arxiv.org/abs/2007.11786v2}{{\ttfamily 2007.11786v2}}].
+
+\bibitem{KZ}
+P.~Koroteev and A.M.~Zeitlin, \emph{{3D mirror symmetry for instanton moduli
+  spaces}}, \href{https://doi.org/10.1007/s00220-023-04831-5}{\emph{Commun.
+  Math. Phys.} {\bfseries 403} (2023) 1005}
+  [\href{https://arxiv.org/abs/2105.00588v3}{{\ttfamily 2105.00588v3}}].
+
+\bibitem{CZZ}
+S.~Crew, D.~Zhang and Z.~Zhang, \emph{{$\mathrm{AdS}_4$ holography and the
+  Hilbert scheme}}, \href{https://doi.org/10.1007/JHEP10(2024)237}{\emph{JHEP}
+  {\bfseries 10} (2024) 237}
+  [\href{https://arxiv.org/abs/2408.10313}{{\ttfamily 2408.10313}}].
+
+\bibitem{FJMM}
+B.~Feigin, M.~Jimbo, T.~Miwa and E.~Mukhin, \emph{{Quantum toroidal
+  $\mathfrak{gl}_1$ and Bethe ansatz}},
+  \href{https://doi.org/10.1088/1751-8113/48/24/244001}{\emph{J. Phys. A}
+  {\bfseries 48} (2015) 244001}
+  [\href{https://arxiv.org/abs/1502.07194}{{\ttfamily 1502.07194}}].
+
+\bibitem{Dia}
+D.-E.~Diaconescu, \emph{{Moduli of ADHM sheaves and the local Donaldson--Thomas
+  theory}}, \href{https://doi.org/10.1016/j.geomphys.2011.12.018}{\emph{J.
+  Geom. Phys.} {\bfseries 62} (2012) 763}
+  [\href{https://arxiv.org/abs/0801.0820v3}{{\ttfamily 0801.0820v3}}].
+
+\bibitem{BFK}
+M.~Bullimore, A.~Ferrari and H.~Kim, \emph{{Twisted indices of 3d $\mathcal
+  N=4$ gauge theories and enumerative geometry of quasi-maps}},
+  \href{https://doi.org/10.1007/JHEP07(2019)014}{\emph{JHEP} {\bfseries 07}
+  (2019) 014} [\href{https://arxiv.org/abs/1812.05567}{{\ttfamily
+  1812.05567}}].
+
+\bibitem{Sch}
+M.~Schimpf, ``{Stable pairs on local curves and Bethe roots}.''
+  \href{https://arxiv.org/abs/2409.09508}{arXiv:2409.09508}, 2024.
+
+\bibitem{Mon22}
+S.~Monavari, \emph{{Double nested Hilbert schemes and the local stable pairs
+  theory of curves}},
+  \href{https://doi.org/10.1112/S0010437X22007606}{\emph{Compos. Math.}
+  {\bfseries 158} (2022) 1799}
+  [\href{https://arxiv.org/abs/2108.10827}{{\ttfamily 2108.10827}}].
+
+\bibitem{Mon}
+S.~Monavari, \emph{{The refined local Donaldson--Thomas theory of curves}},
+  \href{https://doi.org/10.2140/gt.2026.30.3423}{\emph{Geom. Topol.} {\bfseries
+  30} (2026) 3423} [\href{https://arxiv.org/abs/2506.14359v3}{{\ttfamily
+  2506.14359v3}}].
+
+\bibitem{W}
+B.J.~Wuebben, ``{Spectral covers and poles of the stable-pair index on balanced
+  local curves}.'' first edition,
+  \href{https://doi.org/10.5281/zenodo.25108832}{Zenodo
+  10.5281/zenodo.25108832}, 2026.
+
+\bibitem{CK}
+C.~Closset and H.~Kim, \emph{{Comments on twisted indices in 3d supersymmetric
+  gauge theories}}, \href{https://doi.org/10.1007/JHEP08(2016)059}{\emph{JHEP}
+  {\bfseries 08} (2016) 059}
+  [\href{https://arxiv.org/abs/1605.06531}{{\ttfamily 1605.06531}}].
+
+\bibitem{BHZ}
+F.~Benini, K.~Hristov and A.~Zaffaroni, \emph{{Black hole microstates in
+  $\mathrm{AdS}_4$ from supersymmetric localization}},
+  \href{https://doi.org/10.1007/JHEP05(2016)054}{\emph{JHEP} {\bfseries 05}
+  (2016) 054} [\href{https://arxiv.org/abs/1511.04085}{{\ttfamily
+  1511.04085}}].
+
+\bibitem{Neg}
+A.~Negu{\c{t}}, \emph{{Reduced quiver quantum toroidal algebras}},
+  \href{https://doi.org/10.1017/S1474748024000306}{\emph{J. Inst. Math.
+  Jussieu} {\bfseries 24} (2025) 341}
+  [\href{https://arxiv.org/abs/2301.00703v5}{{\ttfamily 2301.00703v5}}].
+
+\bibitem{Mac}
+I.G.~Macdonald, \emph{Symmetric Functions and Hall Polynomials}, Clarendon
+  Press, Oxford, 2nd~ed. (1995).
+
+\end{thebibliography}\endgroup

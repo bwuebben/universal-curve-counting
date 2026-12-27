@@ -1,0 +1,315 @@
+\section{Realizing the diagrams and separating the spectra}\label{sec:branch}
+
+The preceding bound leaves two questions. Does every diagram occur?
+Can we make the change of spectrum on every one of them? We answer
+both at $t=1+\epsilon$. The order of expansion matters. We first
+work over $\CC(m,n)((\epsilon))$ with $m,n$ independent. Only after
+forming the matrices of first variations in $\epsilon$ do we expand
+their entries at $m=0$, in $\CC(n)((m))$.
+
+\subsection{One solution per diagram}
+
+Take $A,B$ as in \eqref{frob}. For each $k\in A$ use a string
+of $k+1$ entries of $X$ and $k$ entries of $D$ with leading values
+\begin{equation}\label{path}
+ x_i=m^{-i}n^{i-k}\quad(0\le i\le k),\qquad
+ d_i=x_i/m\quad(0\le i<k).
+\end{equation}
+For $l\in B$ use the same formula with $k=l$, inverting all
+entries and exchanging the two colours. In each string
+$\prod x/\prod d=1$. The sum of the exponents of $m,n$ in
+both $x$ and $md$ is $-k$ on the first type and $l+1$ on the
+second. Thus the entries within each list are distinct, and neither
+$x=md$ nor $x=nd$ can join different strings. An $x$ and a $d$
+may have the same limit. Within a string only consecutive vertices
+are joined.
+
+Keep one scale per string and write the ratio across each edge as
+$x/d=a(1+\epsilon y)$ with $a=m$ or $n$. These are local coordinates
+for $\epsilon\ne0$. At zero the corresponding values of $F$ are
+$(y-1)/y$ and $y/(y-1)$ respectively. In \eqref{path} the required
+edge values are
+\begin{equation}\label{edgevalues}
+ F(x_i/d_i)\longrightarrow n^{k-i},\qquad
+ F(x_{i+1}/d_i)\longrightarrow m^{i+1}.
+\end{equation}
+On an inverted string take their reciprocals. These values solve
+each vertex equation and avoid $0,1,\infty$. To justify the lift,
+replace one equation per string by the product of its $x$ equations
+divided by the product of its $d$ equations. At zero this fixes the
+scale with logarithmic derivative $1$ or $-1$, independently of the
+edge variables. The remaining equations determine the edge values
+successively from the leaves towards the deleted vertex, with nonzero
+derivatives. The implicit function theorem gives a unique lift
+and an invertible Jacobian for small nonzero $\epsilon$. Equivalently
+this is formal implicit inversion over $\CC(m,n)$.
+The two leading lists recover the strings from their labelled edges,
+so different diagrams give distinct orbits. The bound of
+\S\ref{sec:count} now gives all two-node orbits. The labelling by
+diagrams here uses the chosen degeneration.
+
+This already gives an example of the failure of reciprocal pairing
+in every rank $N>2$. Take $A=\{k\}$ with $k=N-1$ and $B=\{0\}$.
+One ratio tends to $n^{-k}$. The only ratio with exponent $k$
+of $n$ tends to $m^{1-k}n^k$. Hence the reciprocal is missing.
+In particular the simplification at rank two fails on actual vacua.
+
+\subsection{First variations along a string}\label{sec:blocks}
+
+Put $Y=mD$ and $c(z)=z/(1-z)$. Index a string by $u=m^{-k}$
+for $k\in A$, or $u=m^{l+1}$ for $l\in B$. Its leading coordinates
+at level $s$ are $(m/n)^s u$. The occupied levels are
+\[
+\begin{array}{c|cc}
+ &X&Y\\ \hline
+ m^{-k} &0,\ldots,k &1,\ldots,k\\
+ m^{l+1}&-l,\ldots,-1&-l,\ldots,0 .
+\end{array}
+\]
+An interval with no entries is empty. At level $s$ the row
+diagonal of $L=K_t(X,mD)$ tends to $n^{-s}$ by \eqref{row}
+and \eqref{edgevalues}. This is also the limit of the column
+diagonal in \eqref{col}. Here and below the Cauchy formulas for
+diagonals follow directly by replacement, before any assumptions
+on the output spectrum.
+
+In the diagonal $X$ basis we may arrange
+\begin{equation}\label{off}
+        L_{ij}=\frac{(1-t)x_i L_{ii}}{x_i-tx_j}.
+\end{equation}
+Indeed the displacement in Lemma~\ref{lem:graph} has rank at most
+one, and the diagonals are nonzero. The $x_i$ have distinct
+nonzero limits. Hence the first corrections to a cluster $n^{-s}$
+are the eigenvalues of a matrix $H_s$ on that level, in the sense
+that the eigenvalues of $L$ have the form
+$n^{-s}(1+\epsilon \eta+o(\epsilon))$ with $\eta\in\spc H_s$.
+This follows by taking the Schur complement of the other levels.
+The off-diagonal entry of $H_s$ at $u,u'$ is $-u/(u-u')$.
+We compute its diagonal next.
+
+For a matched row and column of a Cauchy transformation, meaning
+$X_i$ and the second coordinate $Y_j$ have equal limits, the
+first logarithmic variations of \eqref{row} and \eqref{col} are
+equal. The singular pair contributes the very same factor. The
+remaining row contribution, using limiting values, is
+\[
+ \sum_{b\ne j}c(Y_b/X_i)-\sum_{a\ne i}c(X_a/X_i).
+\]
+The column gives this same sum by $c(z)+c(1/z)=-1$.
+Write $h_s(u)$ for the relative first variation of the diagonal of
+$L$, using the row or the column wherever present. Put
+$U=\{m^{-k}:k\in A\}$ and $W=\{m^{l+1}:l\in B\}$.
+At the unmatched level the matched coordinates cancel and give
+\begin{align}
+ h_0(u)&=\sum_{v\in W}c(v/u)-\sum_{w\in U\setminus\{u\}}c(w/u)
+                    &&(u\in U),\nonumber\\
+ h_0(v)&=-1+\sum_{w\in W\setminus\{v\}}c(w/v)-\sum_{u\in U}c(u/v)
+                    &&(v\in W).                                  \label{central}
+\end{align}
+The extra $-1$ comes from having one more row than other columns.
+
+Apply the same matched-pair observation to $K_t(X,nD)$.
+Its row and column diagonals are those of $L$ divided by $x_i$
+and $d_j$ respectively, by \eqref{B}. Its matched edge connects
+the row at $s-1$ to the column at $s$. We get
+\begin{equation}\label{propagate}
+ h_s(u)-h_{s-1}(u)
+     =-\partial_\epsilon\log(x_{s-1}/d_s)\big|_0
+     =c(m^{1-s}/u).
+\end{equation}
+Here the indices denote levels. In fact the limiting value of $F$
+on that edge is $f=m^{1-s}/u$ by \eqref{edgevalues}, and
+$y/(y-1)=f$ gives $-y=c(f)$. For example the first step on
+a string with $k=1$ adds $m/(1-m)$.
+
+For $s\ge0$ introduce the two exponent sets
+\begin{equation}\label{cut}
+ K_s=\{k\in A:k\ge s\},\qquad
+ T_s=\{l+1:l\in B\}\ \cup\
+       \{-i:0\le i<s,\ i\notin A\}.
+\end{equation}
+Write $w_k=m^{k-s}$ for $k\in K_s$ and $v_b=m^{b+s}$ for
+$b\in T_s$. Adding \eqref{propagate} to \eqref{central} cancels
+a term whenever the level passed was an arm length. Consequently
+\begin{equation}\label{eulerdiag}
+ (H_s)_{kk}=
+ \sum_{k'\ne k}\frac{w_k}{w_k-w_{k'}}
+       +\sum_{b\in T_s}\frac{v_b w_k}{1-v_b w_k}.
+\end{equation}
+For $s>0$ the matrix $H_{-s}$ is the transpose of $H_s$ with
+$A,B$ interchanged, plus $sI$. Indeed $u\mapsto m/u$ exchanges
+the two lines of \eqref{central} with the sets exchanged.
+Running \eqref{propagate} backwards uses
+$-c(z)=1+c(1/z)$ at each step and inversion transposes the
+off-diagonal entries. At level zero either choice of sets gives
+the same spectrum. One can also see this last fact by applying
+\eqref{off} to the column matrix $C^{-1}C'$ in the $Y$ basis.
+It has rank-one displacement with $Y$, since
+$C^{-1}C'Y$ and $YC^{-1}C'$ satisfy the displacement obtained
+from $XC-CY=XC'-tC'Y$. More explicitly,
+\[
+ Y(C^{-1}C')-t(C^{-1}C')Y
+       = C^{-1}{\bf 1}{\bf 1}^{\mathsf T}(I-C^{-1}C').
+\]
+Thus the same first-order calculation applies to its unmatched
+columns and conjugation preserves the characteristic polynomial.
+
+\subsection{The first nonzero coefficient}\label{sec:minor}
+
+We have to distinguish eigenvalues even when their first variations
+tend to consecutive integers as $m\to0$. The following computation
+also distinguishes neighbouring levels.
+
+\begin{lemma}\label{lem:order}
+Let $s\ge0$, $r=|K_s|>0$, and list $K_s$ and $T_s$ in increasing
+order as $k_i$ and $b_i$ starting at $1$. The eigenvalues of $H_s$
+are $j+\delta_{s,j}$ for $0\le j<r$. For $q=r-j$ we have
+\begin{equation}\label{value}
+ \delta_{s,j}=q\,m^{E_q}+O(m^{E_q+1}),\qquad
+ E_q=\sum_{i=1}^q(k_i+b_i).
+\end{equation}
+In particular the orders of the displacements are positive and distinct.
+\end{lemma}
+\begin{proof}
+Put $g(w)=\prod_{b\in T_s}(1-v_bw)^{-1}$. Consider the map from
+the values of $gP$ at the $r$ nodes $w_k$ to the values there of
+$w(gP)'$, for $\deg P<r$. Lagrange interpolation gives its diagonal
+as \eqref{eulerdiag}. The off-diagonal entries are
+$w_k/(w_k-w_{k'})$ times the ratio of
+$g(w_k)\prod_{i\ne k}(w_k-w_i)$ at the two nodes.
+Hence it is diagonally conjugate to $H_s$, whose off-diagonal
+entries are $w_{k'}/(w_k-w_{k'})$.
+
+For an increasing list $I=(i_1,\ldots,i_r)$ of nonnegative
+integers write $W_I=\det(w_k^{i_a})_{k,a}$ and put
+$J=(0,\ldots,r-1)$. Expand $g(w)=\sum_{d\ge0}g_d w^d$ with
+$g_d=0$ for $d<0$. Expanding the determinant of the values of
+$(z-w\partial_w)g(w)w^j$ by minors gives
+\begin{equation}\label{CB}
+ \det(zI_r-H_s)=
+ \frac{\displaystyle\sum_I
+     \frac{W_I}{W_J}\det(g_{i_a-j})_{a,\,0\le j<r}
+                 \prod_{i\in I}(z-i)}
+      {\displaystyle\prod_k g(w_k)} .
+\end{equation}
+Here $I_r$ denotes the identity. One may first truncate the series
+for $g$. Since $\ord_m g_d\ge d$ and the nodes have nonnegative
+order, the value matrices converge coefficientwise. Division by
+the node Vandermonde $W_J$ costs a fixed finite valuation independent
+of the truncation, even when several nodes tend to zero.
+
+To compare the orders of the summands, read the increments of $I$
+over $J$ in reverse order.
+They form the partition $\lambda_a=i_{r+1-a}-(r-a)$, $1\le a\le r$.
+The two minors in \eqref{CB} give the same Schur polynomial in
+different variables. Indeed the alternant formula gives the first
+identity below. For the second, $g_d$ is the complete homogeneous
+symmetric polynomial of degree $d$ in $v$ for $d\ge0$. Reversing
+both rows and columns gives the Jacobi--Trudi determinant
+\cite[Ch.~I, (3.1), (3.4)]{Mac}.
+\[
+ \frac{W_I}{W_J}=s_\lambda(w),\qquad
+ \det(g_{i_a-j'})_{a,\,0\le j'<r}
+   =\det(g_{\lambda_a-a+b})_{1\le a,b\le r}=s_\lambda(v).
+\]
+
+The orders of the variables in the two lists are $k_a-s\ge0$
+and $b_a+s\ge1$, strictly increasing in each. There are $r+s$
+variables in the second list by \eqref{cut}. In the tableau
+expansion of a Schur polynomial \cite[Ch.~I, (5.12)]{Mac},
+entries increase weakly along rows and strictly down columns.
+Every entry of row $a$ is therefore at least $a$. Filling that
+row with $a$ throughout, for every $a$, gives the unique term of
+least order in each polynomial. Thus
+\[
+ s_\lambda(w)s_\lambda(v)
+   =m^{\sum_{a=1}^r\lambda_a(k_a+b_a)}(1+O(m)).
+\]
+Every extra box raises the order by at least one, even when
+$w_{k_1}=1$. This also proves formal convergence of \eqref{CB}.
+The denominator has constant term one. Only the empty partition
+contributes at order zero, giving $P_0(z)=\prod_{i=0}^{r-1}(z-i)$.
+
+Now set $z=j$. A surviving list must omit $j$, so it dominates
+$(0,\ldots,r)\setminus\{j\}$ entry by entry. In partition notation
+this forces a column of height $q=r-j$. The column alone gives the
+unique lowest order $E_q$. Its spectral factor is
+\[
+ \prod_{\substack{0\le i\le r\\ i\ne j}}(j-i)
+       =(j-r)P_0'(j)=-qP_0'(j).
+\]
+Hence $\det(jI_r-H_s)=-qP_0'(j)m^{E_q}+O(m^{E_q+1})$.
+The root $j$ of $P_0$ is simple. Lifting it in the power series
+ring gives \eqref{value}.
+\end{proof}
+
+\subsection{All the open conditions}
+
+Consider the square diagram with four boxes. Here $A=B=\{0,1\}$.
+Two eigenvalues of $L$ approach one, and one each approaches
+$n^{-1}$ and $n$. At level zero the two first variations are
+$0+\delta_{0,0}$ and $1+\delta_{0,1}$. Their difference tends
+to one, precisely the difference that could allow an eigenvalue
+and its $t$-multiple. Here $w=(1,m)$ and $v=(m,m^2)$ at level
+zero. The columns of heights two and one give
+\[
+ \delta_{0,0}=2m^4+O(m^5),\qquad \delta_{0,1}=m+O(m^2).
+\]
+The corrections cannot cancel. At level one the only correction is
+$\delta_{1,0}=m^2+O(m^3)$, of order different from either central
+order. These are the two comparisons we need in general.
+
+Within one level, \eqref{value} excludes equal eigenvalues and
+differences of one between first variations. At level zero it
+also excludes $0,-1$. Hence $L$ has simple spectrum disjoint from
+its $t$-multiple and avoids $1,t^{-1}$. For the matrix
+$V=X^{-1}L$, the row equation identifies it up to diagonal
+conjugation with $K_t(X,nD)$. In that matrix the unmatched $X$
+values are $n^{-k}$ and the unmatched $nD$ values are $n^{l+1}$.
+All matched diagonal limits differ from one by \eqref{edgevalues}.
+The level-zero calculation with $n$ replacing $m$ proves that
+$V$ also avoids $1,t^{-1}$.
+
+It remains to exclude $\ell_i=n\ell_j$ and $\ell_i=tn\ell_j$.
+Only neighbouring levels can give these equalities. On the
+nonnegative side the variations at levels $s,s+1$ would have
+to agree or the first would have to exceed the second by one.
+Thus an index $j$ at $s$ can only meet $j$ or $j-1$ at $s+1$.
+Write $q=r-j$. For either cut the new order minus the old
+order from \eqref{value} is
+\[
+ \begin{cases}
+ -s-b_q<0 & \text{for index }j,\\
+ k_{q+1}-s>0 & \text{for index }j-1,
+ \end{cases}
+\]
+whenever the indicated index exists. Indeed if $s\notin A$ one
+inserts $-s$ at the start of $T_s$ and the new number of summands
+is $q$ or $q+1$. If $s\in A$ one deletes $s$ from the start of
+$K_s$ and the new number of summands is $q-1$ or $q$.
+Thus equal corrections are impossible.
+On the negative side transpose and add $s$ and $s+1$, respectively.
+The two possible indices are again $j$ and $j-1$ with the sets
+exchanged. This proves both exclusions, including across level zero.
+
+All the other tests in Definition~\ref{def:open} follow from the
+distinct leading positions, \eqref{edgevalues} and invertibility
+of the Cauchy matrices. Thus all $p(N)$ two-node orbits are in
+the domain of \eqref{forth}. They give $p(N)$ distinct regular
+one-node orbits by the inverse and \eqref{jac}. The upper bound
+of \S\ref{sec:count} exhausts that side as well.
+
+To pass from the formal lifts to generic complex characters, first
+keep the lists ordered. Over the character field the solution schemes
+off the root and matter divisors are of finite type. By the two
+upper bounds they have finitely many geometric points, hence are
+zero-dimensional and finite. Extension to an algebraic closure of
+the Laurent series field preserves the geometric points and their
+lengths. The lifts and their images exhaust them, and the Jacobian
+tests show that every point has length one. After shrinking the
+character torus the two schemes are therefore finite \'etale.
+The failures of Definition~\ref{def:open} form closed subsets
+with empty generic fibre, whose images we may remove. Permutations
+act freely on the lists, so the unordered covers both have degree
+$p(N)$. Intersecting the three open sets for \eqref{route} finishes
+the proof of Theorem~\ref{th:main}.

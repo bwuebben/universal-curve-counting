@@ -898,6 +898,24 @@
       "archive_url": "https://doi.org/10.5281/zenodo.25665484",
       "website_url": "https://bwuebben.github.io/papers/ordinary-classes-hilbert-schemes/",
       "version": "1.0"
+    },
+    {
+      "slug": "adhm-abjm-bethe-vacua",
+      "title": "A Correspondence between ADHM and ABJM Bethe Vacua",
+      "author": "Bernd Johannes Wuebben",
+      "orcid": "0009-0002-4588-3284",
+      "date": "2026-12-27",
+      "revision_date": "2026-12-27",
+      "status": "Preprint",
+      "pdf": "adhm_abjm/main.pdf",
+      "pages": 29,
+      "sha256": "d62e52e42459fe773437e1a31908d52eee9cfa443e2d772075aa5ddc55ec5562",
+      "doi": "10.5281/zenodo.25692891",
+      "concept_doi": "10.5281/zenodo.25692891",
+      "version_doi": "10.5281/zenodo.25692892",
+      "archive_url": "https://doi.org/10.5281/zenodo.25692891",
+      "website_url": "https://bwuebben.github.io/papers/adhm-abjm-bethe-vacua/",
+      "version": "1.0"
     }
   ]
 }
