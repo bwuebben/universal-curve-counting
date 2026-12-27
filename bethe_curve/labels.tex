@@ -1,0 +1,154 @@
+\section{Which diagram is on the other side?}\label{sec:names}
+
+At this stage we have a bijection of regular vacua, and one
+solution for each diagram in each expansion. The initial
+multisets within either expansion are distinct, since a monomial
+determines both coordinates of a box. Generic completeness in
+\cite[Thm.~2.2]{Gauge} therefore proves uniqueness and exhaustion.
+But the expansions take place in different fields. To identify a
+given vacuum we recover the contents of its diagram from the
+matrix in \eqref{spec}.
+
+Put $\mathcal A=\QQ(\sigma)[[q,t]]$. In this section write a
+box as $v=(i,j)$ and let $s_v$ be the number of boxes weakly
+southeast of $v$, including $v$ itself. Take $s_v=0$ outside
+the diagram. Use $E,NW,SE$ as directions for the neighbours.
+Peng, Zhang and Zhang \cite[Appendix~B, after (B.14)]{PZZ}
+obtained this southeast count for the order of the perturbation
+of a root, assuming decreasing orders in the two coordinates.
+Below we deduce the orders from \eqref{implicit}, with leading
+coefficients that remain units in the other parameter. This
+last property will let us specialize the minors at $t=0$.
+
+\begin{lemma}\label{minororder}
+For the curve solution of shape $\lambda$ and $V=M^{-1}$,
+every principal minor $\det V_{I,I}$ is $q^{E(I)}$ times a
+unit of $\mathcal A$, with
+\begin{equation}\label{order}
+ E(I)=\sum_{v=(i,j)\in I}\left(
+ s_{E(v)}-\mathbf1_{j>0}s_v+
+ \mathbf1_{NW(v)\in\lambda\setminus I}s_v\right).
+\end{equation}
+\end{lemma}
+\begin{proof}
+Set $l=0$ in Section~\ref{sec:weights}. We have
+$Y_v=t^{j-i}k^{-j}\e^{X_v}$. The regularized gradient factors
+$\Psi_v/q$ are units in $\QQ(\sigma)[[X,t]]$. Indeed for a
+nonzero power of $t$ in the argument, $F$ has finite nonzero
+limit at zero or infinity. For power zero the only possible
+poles or zeros have been removed in \eqref{reg}. Thus the
+recursion gives $X_v\in q\mathcal A$. As in the proof of
+Lemma~\ref{schimpf}, the unique smallest upper set gives
+$X_v\in q^{s_v}\mathcal A^\times$, and the same order with unit
+coefficient holds for its difference with a parent or northwest
+predecessor.
+
+Replacing rows as in \eqref{exterior}, now in the opposite
+direction, gives for $p=|I|$
+\begin{equation}\label{inverseminor}
+ \det V_{I,I}=k^{-\binom p2}
+ \prod_{v\in I,w\in\lambda}\frac{Y_v-tY_w}{Y_v-(t/k)Y_w}
+ \prod_{v\in I,w\notin I}\frac{Y_v-Y_w/k}{Y_v-Y_w}.
+\end{equation}
+Remove the same lowest power of $t$ from both parts of each
+ratio. A coincidence of initial monomials in the first numerator
+requires $w=E(v)$, and in its denominator $w=(i,j-1)$.
+In the second numerator it requires $w=NW(v)$, and in the
+second denominator it is impossible. The three orders are
+respectively $s_{E(v)},s_v,s_v$. All other factors are units.
+\end{proof}
+
+\begin{lemma}\label{slope}
+For every nonintegral rational number $\xi$,
+\[
+ \ord_q\left.\det(I+q^{-\xi}V)\right|_{t=0}
+ =\sum_{(i,j)\in\lambda}\min(0,i-j-\xi).
+\]
+\end{lemma}
+\begin{proof}
+We minimize $E(I)-\xi|I|$ over subsets, adjoining a root of $q$
+if necessary. Let $h_i$ be column height and $w_j$ row length.
+Give a box the integer
+\[
+ c_v=\begin{cases}j-h_i&i<j,\\ w_j-1-i&i\ge j.\end{cases}
+\]
+The multiset of $c_v$ is the multiset of contents $i-j$, reversed
+in each column below the diagonal and in each row on and above it.
+
+Below the diagonal $s_{E(v)}-s_v=j-h_i$. Keep the northwest
+correction in \eqref{order}. On and above the diagonal, the
+negative contribution $-s_v$ remains only if $NW(v)$ is selected.
+Charge it to that predecessor. Since
+$s_{E(v)}-s_{SE(v)}=w_j-1-i$, we obtain
+\[
+ E(I)=\sum_{v\in I}c_v
+ +\sum_{\substack{v\in I,\ i<j\\NW(v)\in\lambda\setminus I}}s_v
+ +\sum_{\substack{v\in I,\ i\ge j\\SE(v)\notin I}}s_{SE(v)} .
+\]
+The last two sums are nonnegative. Select precisely the boxes
+with $c_v<\xi$. The first correction vanishes because below the
+diagonal the integers strictly increase to the southeast. The
+second vanishes because on and above it they strictly decrease
+in that direction. This is the unique minimizing subset, since
+it already uniquely minimizes $\sum_{v\in I}(c_v-\xi)$.
+Consequently the lowest term in the principal minor expansion
+cannot cancel, even after specialization by Lemma~\ref{minororder}.
+\end{proof}
+
+For example, on $(2,2)$ the contents in row order are
+$(0,1,-1,0)$, whereas the $c_v$ are $(1,0,-1,0)$. At slope
+$1/2$ the minimizing subset omits just the northwest box.
+
+\begin{proof}[Completion of the proof of Theorem~\ref{main}]
+The characteristic coefficients of $V$ belong to $\bK$, are
+regular at $t=0$ over $\QQ(\sigma)((q))$, and the determinant
+has nonzero specialization. In the first embedding of $\bK$,
+Proposition~\ref{paired} says that its inverse spectrum solves
+the plane equations. This assertion passes to the second
+embedding before setting $t=0$. Indeed after clearing the
+denominators, form the polynomial whose roots are the residuals
+of the equations at the unordered roots. Its coefficients are
+symmetric, and vanishing of all residuals says that the polynomial
+is a pure power of its variable. Nonvanishing of the products of
+denominators, discriminant and Jacobian likewise passes between
+the embeddings. We need no regularity of the Bethe equations at
+$t=0$.
+
+In the second embedding the solution has some plane shape $\mu$.
+Its initial inverse roots are $q^{i-j}k^{-j}$ for $(i,j)\in\mu$.
+Hence the right side of Lemma~\ref{slope} is unchanged on replacing
+$\lambda$ by $\mu$. The slope jumps determine each content
+multiplicity. The zero content counts diagonal boxes, and the
+multiplicities at positive and negative contents count the arms
+and legs of at least each length. These determine the Frobenius
+coordinates. Thus $\lambda=\mu$.
+
+The symmetric expressions $H,P$ on the curve belong to $\bK$
+and coincide with the plane values by Proposition~\ref{paired}.
+The derivation $D$ on $\bK$ commutes with both embeddings.
+This proves the diagram comparison, including the derivatives.
+Finally the regular solutions modulo permutations form a finite
+reduced scheme over $\bF$ at the generic point. All summands in
+\eqref{family} are obtained from rational functions there and
+their derivatives. Here we take the ordinary sum of the
+contributions over the geometric points. The factor $H^{g-1}$
+is already included, so no further Frobenius trace weight is
+needed. This sum is Galois invariant. Only finitely many products of the displayed Chow
+classes occur for fixed $S$, so descent applies to their rational
+span. This proves rationality.
+\end{proof}
+
+The two expansions thus agree before summation. The theta
+coefficient comes from varying a determinant on the plane and
+a product over pairs of roots on the curve. The same comparison
+identifies the handle derivative in \eqref{handleIntro}.
+Differentiating the numerical contribution in $t$ recovers the
+scalar there. The cycle it multiplies depends on the family.
+By Theorem~\ref{summed} the distinction persists in the full
+index. A line pulled back from the curve gives the same numerical
+counts in every degree and has vanishing normalized logarithm.
+For the family of Section~\ref{sec:surface} with $s=-1$, the
+divisor term already detects the variation in cohomology. The
+double pole in codimension two recovers a class invisible there,
+nonzero in every degree $N\ge2$ on a very general curve of genus
+at least four.

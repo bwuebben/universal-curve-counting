@@ -1,0 +1,219 @@
+\section{The two twists of the Bethe algebra}\label{sec:mirror}
+
+\subsection{Normalization}
+
+We now compare the two solutions constructed in the geometric
+calculation. We use the generic theorem of \cite[Thm.~2.2]{Gauge},
+applying the regularity conditions of Section~\ref{sec:index}
+at each node and taking permutations within each node. The twist
+changes between the two presentations. Omitting this change would
+alter the family formula.
+
+Let $h,x,p$ be the axial, flavour and topological fugacities,
+respectively. For the ordered characters $(hx,h/x\,;p/h,1/(ph))$
+the ADHM equations in that reference are
+\[
+ (-1)^N p\,\frac{z_i-h}{1-hz_i}
+ \prod_{j\ne i}\prod_{e=h x,h/x,h^{-2}}
+       \frac{z_i/z_j-e}{1-ez_i/z_j}=1 .
+\]
+The two substitutions are
+\begin{equation}\label{subs}
+\begin{array}{c|cccc|c}
+ & h & x &p & z_i &\text{characters}\\ \hline
+ \pl&1/\sigma &\sigma q&t/\sigma &\sigma Z_i &(a,d\,;t,u)\\
+ \cur&\sigma &t/\sigma &\sigma q &Y_i/\sigma &(t,u\,;a,d).
+\end{array}
+\end{equation}
+In each substitution the three pair factors at a given $j$ give
+the negative of the corresponding pair factor in \eqref{eqP}
+or \eqref{eqC}. The remaining sign is $-1$, giving the stated
+left sides including their Jacobians.
+
+For comparison with \cite[(2.29)--(2.32)]{PZZ}, put
+\[
+ h=\e^{\mathrm i(\Delta_1+\Delta_2)/2},\qquad
+ x=\e^{\mathrm i(\Delta_1-\Delta_2)/2},\qquad
+ p=-\e^{\mathrm i\Delta_C},\qquad z_i=s_i^{-1}.
+\]
+Since $\Delta_3=2\pi-\Delta_1-\Delta_2$, the change of chemical
+potentials in their (2.32) sends $(h,x,p)$ to
+$(-1/h,-p,-x)$. Reversing the signs of $h,x,p,z_i$ together
+preserves the equations and gives the lift in \eqref{subs}.
+With no extra background flux the reference twists exchange
+the two pairs of fluxes $(0,0,b,b)$ and $(b,b,0,0)$ in the
+original character order. For a unit insertion the order within
+each pair matters. We fix it directly by \cite[(5.1)]{Gauge}
+and use the comparison with (2.32) only for the chemical
+potentials and the reference twists.
+
+Use multiplicative square roots with $\sqrt a\sqrt d=1/\sigma$,
+$\sqrt t\sqrt u=\sigma$. Write
+\[
+ f(w)=\frac{\sqrt w}{1-w},\quad
+ [e]_{U,V}=\prod_{i,j} f(eU_i/V_j),\quad [e]=[e]_{z,z},\quad
+ W(U)=\prod_{i\ne j}(1-U_i/U_j).
+\]
+With $J$ the one-node Jacobian and $U_0=\prod_i f(hz_i)f(h/z_i)$,
+the handle and three fluxes of \cite[\S5]{Gauge} read
+\[
+ \HH=\frac{(-1)^N J[h^{-2}]}{W(z)[hx][h/x]U_0},\quad
+ \Pi_p=\prod_i(-z_i),\quad \Pi_x=\frac{[hx]}{[h/x]},\quad
+ \Pi_h=\frac{[hx][h/x]U_0}{[h^{-2}]^2}.
+\]
+It follows that
+\begin{equation}\label{twists}
+ (H_\pl,P_\pl)=(\sigma^N\HH,\Pi_p)_\pl,\qquad
+ (H_\cur,P_\cur)=(\sigma^N\HH\Pi_h,\Pi_x)_\cur .
+\end{equation}
+Indeed $G(w)=-\sqrt w f(w)$ and
+$\prod_{i\ne j}G(z_i/z_j)=1/W(z)$. On the plane use
+$[c]=(-1)^{N^2}[k]$, obtained by reversing ordered pairs.
+On the curve we obtain
+\[
+ \sigma^N\HH\Pi_h=\frac{\sigma^N(-1)^N J}{W(z)[c]} .
+\]
+The $N$ diagonal factors of
+$1/[c]$ each give $\sigma(1-c)$. For the flux, reverse the
+pairs in the denominator and use $f(w)/f(k/w)=-\sigma F(w)$.
+
+\subsection{Two crossings through the same two-node equations}
+
+For an ordering $(\alpha,\beta,\gamma,\delta)$, the level-one ABJM
+equations for $X=(x_i),R=(r_j)$ in the orientation of \cite{Gauge}
+are
+\[
+ x_i\prod_j A(x_i/r_j)=1,\qquad r_j\prod_i A(x_i/r_j)=1,\qquad
+ A(v)=\frac{(v-\gamma)(v-\delta)}
+ {(v-1/\alpha)(v-1/\beta)} .
+\]
+Let $J_2$ be their logarithmic Jacobian in that order. Write
+$C_e=[e]_{X,R}$ for the first two labels and $C_e=[e]_{R,X}$
+for the last two. The products of the Cartan square roots can be
+taken equal since $\det X=\det R$.
+
+We recall the single change of variables of
+\cite[\S3 and \S5.2]{Gauge}. Introduce
+\[
+ \tau=\alpha\gamma,\quad m_0=1/\alpha,\quad n_0=\delta,\quad
+ \cC(U,B)_{ij}=\frac1{U_i-B_j},\quad
+ K_\tau(U,B)=\cC(U,\tau B)\cC(U,B)^{-1}.
+\]
+The unordered spectrum of $K_\tau(X,m_0R)$ gives the scaled roots
+$hz_i$ of the one-node theory $(\delta,\beta\,;\gamma,\alpha)$,
+$h=\sqrt\delta\sqrt\beta$. Conversely, for $L_0=\diag(hz_i)$ set
+\[
+ V=K_\tau(L_0,n_0 L_0),\qquad
+ X=L_0 V^{-1},\qquad R=m_0^{-1}X(I-L_0)(I-\tau L_0)^{-1}.
+\]
+Take the spectra of the output matrices $X,R$ separately.
+Only the two lists of eigenvalues enter the ABJM equations,
+so simultaneous diagonalization is unnecessary. Conversely, when
+a list occurs as a matrix argument we use the diagonal matrix
+with those entries. For generic characters the maps
+are inverse on the full regular fibres. Each has size equal to
+the number of partitions of $N$. The open conditions of
+\cite[Def.~2.1]{Gauge} include disjoint spectra for $X$ and
+$\tau X$. The signed comparison in that ordering is
+\begin{equation}\label{crossweights}
+ \HH=\frac{J_2}{W(X)W(R)C_\beta C_\delta},\qquad
+ \Pi_h=\frac{C_\beta C_\delta}{C_\alpha C_\gamma},\qquad
+ \Pi_p=\frac{C_\gamma}{C_\alpha},\qquad
+ \Pi_x=\frac{C_\delta}{C_\beta}.
+\end{equation}
+
+\begin{proposition}\label{paired}
+There is a bijection of the two generic regular fibres under which
+the multiset of $Z_i$ is the spectrum of
+\begin{equation}\label{spec}
+ M=\cC(Y,tY)\cC(Y,(t/k)Y)^{-1}.
+\end{equation}
+The inverse exchanges $Y,Z$ and replaces $(t,k)$ by $(q,1/k)$.
+The bijection preserves $H$ and $P$.
+\end{proposition}
+\begin{proof}
+On the intersection of the two generic open sets we use the
+orderings below. Both substitutions in \eqref{subs} give
+isomorphisms from the $(\sigma,q,t)$ torus to the $(h,x,p)$
+torus. The map to the four characters of product one forgets
+a simultaneous sign and is dominant. Thus the intersection is dense.
+\[
+\begin{array}{c|c|ccc|c}
+ &(\alpha,\beta,\gamma,\delta)&\tau&m_0&n_0& hz\\ \hline
+ \cur &(d,u,a,t)&1/k &kq&t&Y\\
+ \pl &(u,d,t,a)&k &t/k&q&Z .
+\end{array}
+\]
+Both give the same $A(v)$. In the first ordering take $X$ diagonal
+and put $L_1=K_\tau(X,m_0R)$, $V_1=K_\tau(X,n_0 R)$.
+The second ordering gives $K_k(X,(t/k)R)=V_1^{-1}$ as its
+scaled root matrix, since it interchanges the arguments $tR$
+and $(t/k)R$ of the two Cauchy matrices.
+To see $V_1$ in the $L_1$ basis recall the row identity
+\[
+ K_\tau(X,B)_{ii}=
+ \prod_j\frac{x_i-B_j}{x_i-\tau B_j}
+ \prod_{h\ne i}\frac{x_i-\tau x_h}{x_i-x_h}.
+\]
+The first node says $(V_1)_{ii}=(L_1)_{ii}/x_i$.
+The displacement $XD-\tau DX$ has rank one for both
+$D=V_1$ and $D=X^{-1}L_1$. Indeed, for $D=K_\tau(X,B)$,
+\[
+ (XD-\tau DX)\cC(X,B)=(I-\tau D)\mathbf1\mathbf1^t .
+\]
+Left multiplication of $D$ by $X^{-1}$ preserves the rank of
+the displacement. Hence the two matrices are diagonally
+conjugate, since the
+entries have the form $u_i v_j/(x_i-\tau x_j)$ with nonzero
+$u_i,v_j$. By the inverse calculation in \cite[\S3]{Gauge},
+$X^{-1}L_1$ has the spectrum of $K_\tau(Y,tY)$. This proves
+\eqref{spec}, and reversing the orderings gives the inverse.
+
+The second ordering gives denominator $C_d C_a$ in the handle.
+The first gives $C_u C_t$. Multiplication by $\Pi_h$ changes the
+latter to $C_d C_a$. In both orderings the flux we need is
+$C_t/C_u$. Equations \eqref{twists} and \eqref{crossweights}
+now give the claim.
+\end{proof}
+
+\subsection{Operators}
+
+Over an algebraic closure of $\bF$ take functions on the regular
+vacua, with pointwise product and trace $\varphi\mapsto
+\sum_v\varphi(v)/H(v)$. This is the split Frobenius algebra in the
+normalization of \eqref{ic}--\eqref{ip}. The proposition gives a
+trace-preserving isomorphism. It takes the \emph{signed}
+plane determinant $\prod_i(-z_i)$ to the curve flavour flux
+$P_\cur$. In particular $\det z_\pl$ goes to $(-1)^N P_\cur$.
+Already in rank one the holonomy is $\sigma Z$ and the flux
+is $-\sigma Z$. The correspondence commutes with differentiation
+along the paired algebraic branches, since a derivation of $\bF$
+extends uniquely to an algebraic extension in characteristic zero.
+
+One can describe the entire map on exterior Wilson characters.
+If $e_r$ denotes the elementary symmetric function, then
+\begin{equation}\label{exterior}
+ e_r(z_\pl)\ \longmapsto\
+ \sigma^r k^{\binom r2}\sum_{|I|=r}
+ \prod_{i\in I,j\notin I}\frac{1-kY_j/Y_i}{1-Y_j/Y_i}
+ \prod_{i\in I,j}\frac{1-(t/k)Y_j/Y_i}{1-tY_j/Y_i}.
+\end{equation}
+Indeed replace the rows $I$ of the second Cauchy matrix in
+\eqref{spec} by those of the first and divide determinants. This
+gives the principal minor of $M$. A changed row is $1/k$ times
+the old row evaluated at $Y_i/k$. The row factors, internal and
+boundary Vandermondes, and denominators give exponents of $k$
+equal to $-r,-\binom r2,-r(N-r),rN$, respectively. Summing the
+minors proves \eqref{exterior}. These characters separate unordered
+spectra and hence generate the split algebra. This statement about
+insertions uses only their values at regular vacua.
+
+The full correspondence in \cite[Thm.~2.2]{Gauge} also identifies
+the plane operators with those of ABJM in the original ordering
+$(a,d,t,u)$. In that ordering the common pair is
+\[
+ H=\frac{\sigma^N J_2}{W(X)W(R)C_a C_d},\qquad P=C_t/C_u .
+\]
+The lists here are evaluated at the vacua of that ordering. The
+two crossings in the proof used a different division of the four
+characters between the nodes.

@@ -1,0 +1,197 @@
+\section{The family index}\label{sec:index}
+
+\subsection{Ordered normal directions}
+
+Let $C$ be a smooth connected projective complex curve of genus
+$g\ge1$, $b=g-1$, and $S$ a smooth connected projective complex
+variety. Let $L$ be a line bundle of relative degree $b$ on
+$C\times S$, and set
+\[
+ \pi:C\times S\to S,\quad K=c_1(K_C),\quad
+ l=c_1(L)-K/2,\quad L_2=K_C L^{-1}.
+\]
+We suppress pullbacks from $C$. Our independent variables are
+$\sigma,q,t$, and we put
+\[
+ k=\sigma^2,\qquad c=k^{-1},\qquad a=q,\quad d=c/q,\quad u=k/t .
+\]
+A weight before a bundle indicates the torus character on it.
+On the curve side take $\Tot(tL\oplus uL_2)$, and on the plane side
+$\Tot(a\OO\oplus d\OO)$, both relative to $S$ over $C\times S$.
+
+A stable pair is a section $\OO\to\mathcal F$ of a pure sheaf of
+dimension one with proper support and zero-dimensional cokernel.
+We fix degree $N>0$ over the curve. Projection of the support to the
+curve is finite, being affine and proper. The direct image $E$ of
+$\mathcal F$ is a vector bundle of rank $N$ by purity, also in
+families by flatness and the fibre criterion. Write $j=\chi(E)$,
+$m=j+Nb$, $\cD(E)=\det R\pi_* E$ and use $\pi$ also after base
+change. For a line $U$ and a line $V$ we use the pairing
+\[
+ \langle U,V\rangle=\cD(UV)\cD(\OO)\cD(U)^{-1}\cD(V)^{-1}.
+\]
+
+We use the convention of \cite[\S5]{Exchange}. For either pair
+of normal lines $B_1,B_2$, take the relative stable-pair
+obstruction theory of \cite[\S2]{PT} on the smooth projective
+family $\mathbb P(\OO\oplus B_1\oplus B_2)$ of lines over
+$C\times S$, viewed over $S$. Restrict to the open set of
+pairs supported away from the divisor at infinity.
+On the curve side the polarization $\mathcal P$ and tangent class are
+\begin{equation}\label{pol}
+ \mathcal P=R\pi_*\big[E-(1-tL)\End E\big],\qquad
+ T^{\rm vir}_{\cur}=\mathcal P-k\mathcal P^\vee .
+\end{equation}
+On the plane they give the tangent class
+\begin{equation}\label{planeT}
+ T^{\rm vir}_{\pl}=R\pi_*\big[E+cE^\vee-(1-a)(1-d)\End E\big].
+\end{equation}
+Indeed the Koszul resolution in the two fibre directions gives the
+endomorphism term with the two exterior factors. The section and
+its dual give the linear terms. In \eqref{pol} relative duality
+uses $LL_2=K_C$. In particular $\rk\mathcal P=j+N^2b$.
+
+On the moduli space with fixed $j$, multiply $\OO^{\rm vir}$ by
+the appropriate factor
+\begin{align}
+ \cur:\quad&\sigma^{Nb}(-q)^j\sigma^{j+\rk\mathcal P}
+                  (\det\mathcal P)^{-1},\label{ic}\\
+ \pl:\quad&\sigma^{Nb}(-t)^m c^{m+Nb/2}
+                  \cD(E)^{-1}\langle\det E,L K_C^{-1}\rangle .\label{ip}
+\end{align}
+Here $c^{1/2}=\sigma^{-1}$. The ordering in the modification
+matters. For example, adding one point to a line summand of $E$
+on the plane contributes the fibre of $L K_C^{-1}$ to the
+pairing. This is the only dependence on $L$ on that side.
+
+Use equivariant localization in the two fibre directions to push to
+$S$ and sum over $j$. Thus on a fixed scheme we divide by
+$\lambda_{-1}((T^{\rm vir}_{\rm mov})^\vee)$ and use the induced
+fixed theory. We take this as the definition of pushforward in
+the noncompact case. Qu \cite[Thm.~3.3]{Qu} states the localization
+formula for a one-dimensional torus. Here one uses torus
+concentration over the fraction field of the full character ring
+in the same argument. The projective fixed schemes admit global
+bundle resolutions of the moving complexes. Passing to the
+absolute theory adds the smooth base directions, all of weight one.
+
+At the generic point of $C$ the section
+generates a monomial quotient, whose standard monomials are a Young
+diagram $\lambda$ of size $N$. Write $F_\lambda^\cur,F_\lambda^\pl$
+for the two sums restricted to that diagram, including $\sigma^{Nb}$.
+We take $\ch$ on the base, leaving all characters multiplicative.
+The fixed schemes are proper and each coefficient uses only finitely
+many of them, as recalled in Section~\ref{sec:fixed}.
+
+For a point base, the sum on the curve side is related to
+Monavari's symmetrized series \cite[(6.3)--(6.4)]{Mon} by
+\begin{equation}\label{monconversion}
+ \sum_{|\lambda|=N} F_\lambda^\cur
+   =\sigma^{Nb}\widehat{\mathrm{PT}}_N(X_L,-\sigma q).
+\end{equation}
+Indeed \eqref{pol} gives the square root
+$\sigma^{\rk\mathcal P}(\det\mathcal P)^{-1}$ of the virtual
+canonical line. We take the rank-one branch with the prescribed
+half-character on each fixed component, also for a root in
+$K$-theory with $2$ inverted \cite[\S3.1.1]{Mon}. The Chern
+character of the quotient of two such roots squares to one and
+has constant term one. It equals one by nilpotence in positive
+codimension. Riemann--Roch gives the same numerical
+index for either choice, as in \cite[proof of Cor.~2.3]{Poles}.
+The remaining powers in \eqref{ic} give \eqref{monconversion}.
+The plane modification \eqref{ip} includes the separate pairing.
+
+\subsection{Two sets of equations}
+
+Write $i=(r_i,s_i)$ for a box, with coordinates increasing to the
+right and down from $(0,0)$. The label $i$ will also index the roots.
+Define
+\[
+ F(w)=\frac{1-w/k}{1-w},\qquad G(w)=\frac{w}{w-1}.
+\]
+On the curve use $Y_i$ and on the plane $Z_i$. In each of the
+following products use $v=Y_i/Y_j$ or $v=Z_i/Z_j$, respectively.
+Put
+\begin{align}
+ \Phi^\cur_i&= kq F(Y_i)\prod_{j\ne i}
+       \frac{F(1/v)F(tv)}{F(v)F(t/v)},\label{eqC}\\
+ \Phi^\pl_i&=-ct\,\frac{G(Z_i)}{Z_iG(c/Z_i)}
+       \prod_{j\ne i}\frac{G(av)G(dv)G(1/v)G(c/v)}
+                            {G(a/v)G(d/v)G(v)G(cv)}.\label{eqP}
+\end{align}
+The equations are $\Phi_i=1$. We identify solutions under
+permutations of their roots. A \emph{regular vacuum} is an orbit of solutions with nonzero
+distinct roots, away from zeros and poles of the individual
+matter factors, and with invertible logarithmic Jacobian. We select branches by
+\begin{equation}\label{leading}
+ Y_i=t^{-r_i}u^{-s_i}(1+O(q)),\qquad
+ Z_i=a^{-r_i}d^{-s_i}(1+O(t)).
+\end{equation}
+Use $J_{\cur},J_{\pl}$ for the determinants of the matrices
+$\partial_{\log Y_j}\log\Phi_i^\cur$ and
+$\partial_{\log Z_j}\log\Phi_i^\pl$. Define the handle and flux by
+\begin{align}
+ H_\cur&=k^{N(N+1)/2}(c-1)^N J_\cur\prod_{i\ne j}F(Y_i/Y_j),
+ &P_\cur&=\prod_{i,j}(-\sigma) F(tY_i/Y_j),\label{HC}\\
+ H_\pl&=\frac{(-1)^N J_\pl\prod_{i\ne j}G(Z_i/Z_j)
+                  \prod_{i,j}G(cZ_i/Z_j)}
+ {\prod_i G(Z_i)G(c/Z_i)\prod_{i,j}G(aZ_i/Z_j)G(dZ_i/Z_j)},
+ &P_\pl&=\prod_i(-\sigma Z_i).\label{HP}
+\end{align}
+In \eqref{HC} each of the $N^2$ factors in $P_\cur$ includes
+$-\sigma$. For $D=t\,\dd/\dd t$ at fixed $\sigma,q$, write
+$D\log f=(Df)/f$ and iterate this derivative. It acts on the
+values at the solutions, including the motion of those solutions.
+
+\subsection{The formula}
+
+Let $\bF=\QQ(\sigma,q,t)$ and $\bK=\operatorname{Frac}(\QQ(\sigma)[[q,t]])$.
+Expanding first in $q$ or first in $t$ gives embeddings
+\[
+ \bK\hookrightarrow\QQ(\sigma)((t))((q)),\qquad
+ \bK\hookrightarrow\QQ(\sigma)((q))((t)).
+\]
+For $H,P$ in a differential field over $\bF$, set
+\begin{equation}\label{family}
+ \mathcal B_S(H,P)=H^b
+ \exp\left\{\pi_*\sum_{j\ge1}\left(
+ \frac{l^{j+1}}{(j+1)!}D^j\log P+
+ \frac{Kl^j}{2j!}D^j\log H\right)\right\}.
+\end{equation}
+This is a finite expression in $\CH^*(S)_\QQ$ with coefficients
+in that field. The exponent has positive codimension.
+
+\begin{theorem}[The family formula]\label{main}
+Let $C,S,L$ be as above, with $C$ fixed and $L$ of relative
+degree $g-1$. For every $N\ge1$ and every diagram $\lambda$ of
+size $N$ there are regular solutions of \eqref{eqC} and \eqref{eqP} with the expansions
+\eqref{leading}. On the respective solutions,
+\[
+ \ch F_\lambda^\cur=\mathcal B_S(H_\cur,P_\cur),\qquad
+ \ch F_\lambda^\pl=\mathcal B_S(H_\pl,P_\pl).
+\]
+Using the generic Bethe correspondence of \cite[Thm.~2.2, \S\S3,5]{Gauge},
+these solutions are unique up to permutation for each prescribed
+initial multiset and exhaust both regular fibres. For a fixed
+$\lambda$ the two pairs $(H,P)$ are expansions of the same pair
+$(H_\lambda,P_\lambda)$ in $\bK$. In particular the diagram
+contributions agree after Chern character under the two expansion
+maps. Their sum belongs to $\CH^*(S)_\QQ\otimes_\QQ\bF$.
+\end{theorem}
+
+The first assertion, through the two individual Chern character
+formulas, is proved in Sections~\ref{sec:fixed}--\ref{sec:weights}.
+The generic gauge theorem enters in the uniqueness, comparison
+and trace assertions. In particular \eqref{monconversion} gives rationality of
+the symmetrized series for these balanced curves.
+
+For the rigidified Picard family, $l$ in cohomology has bidegree
+$(1,1)$ for $C$ and the base. In a symplectic basis on $C$, the
+mixed Poincar\'e class pairs the basis with the dual basis of the
+Jacobian. Commuting a base one-form past a curve one-form gives
+$\pi_*l^2/2=-\Theta$. The terms $Kl$ and $l^3$ vanish. This
+proves \eqref{picIntro} from \eqref{family}. For a point we get
+$H^b$, and for $g=1$ the handle disappears while the flux can
+still contribute. We next examine the two vanishings in Chow,
+first with the same rigidification and then for families that
+include line bundles pulled back from the base.

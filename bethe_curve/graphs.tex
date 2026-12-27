@@ -1,0 +1,161 @@
+\section{Integrating connected diagonals}\label{sec:graphs}
+
+A point of colour $U$ contributes to all divisors in $U$. The
+price of ordering the points is that two of them can describe the
+same point of $C$. We retain their diagonals until after taking
+the logarithm of the sum over all lengths. The two outputs of the
+calculation will be a stationary value and a determinant.
+
+\subsection{One direct image}\label{sec:oneimage}
+
+On $C\times C^m\times S$ let $\Gamma_p$ be the graph of the
+$p$-th point and project away the first factor by $\varpi$.
+Consider one signed summand $\epsilon R\varpi_* B$ with
+$\epsilon=\pm1$, where the line after removing its torus character
+has first Chern class
+\[
+ A K/2+\rho l+\sum_p s_p\Gamma_p,\qquad
+ s_p=\alpha^t b_{U_p}\in\{0,1,-1\}.
+\]
+Here $\alpha$ is the vector of coefficients of the $D_i$ in the
+line. Suppose a Chern root $y$ of the direct image has a
+multiplicative factor $h(y)$, a power series unit which includes
+the character. We use $f=\log h$ locally in this section.
+The logarithmic class is $\epsilon\sum_{j\ge0} f^{(j)}(0)
+\ch_j(R\varpi_*B)$. A constant $\log h(0)$ denotes a formal
+symbol recording a multiplicative factor. Equivalently, one can
+extract $h(0)$ to the power of the rank before expanding any
+logarithm.
+
+Use a variable $v$ to count codimension. Since
+$\Gamma_p^2=-K\Gamma_p$ and $K^2=0$, Grothendieck--Riemann--Roch gives
+\begin{equation}\label{grr}
+ \sum_{j\ge0} v^j\ch_j(R\varpi_*B)=
+ \varpi_*\left[
+ \frac{\e^{v\rho l}}{v}\left(1+(A-1)\frac{vK}{2}\right)
+ \prod_p\left(1+v s_p\Gamma_p(1-v s_p K/2)\right)\right].
+\end{equation}
+The factor $1/v$ accounts for the dimension of the curve.
+Choose a nonempty subset $J$ of $d$ graphs in \eqref{grr}.
+Their transverse product projects to the small diagonal of those
+points. Pull $K,l$ back from the common point over $S$. Replacing
+$v^j$ by $f^{(j)}(0)$ gives the class on the diagonal
+\begin{equation}\label{decor}
+ \epsilon\prod_{p\in J}s_p\left[
+ f^{(d-1)}(\rho l)+
+ \frac K2\left(A-1-\sum_{p\in J}s_p\right)f^{(d)}(\rho l)\right].
+\end{equation}
+Choosing no graph gives instead the pullback from $S$ of
+\begin{equation}\label{empty}
+ \epsilon\pi_*\left[\int_0^{\rho l} f(y)\,\dd y+
+             \frac K2(A-1) f(\rho l)\right].
+\end{equation}
+The integral denotes a formal primitive. In particular the term
+$-\sum s_p$ in \eqref{decor} occurs even for one point.
+
+\subsection{Connected products}
+
+Give a point of colour $U$ a weight $z_U$ of positive order in the
+counting variable. First exponentiate the sum of the classes
+\eqref{decor} on a given ordered product. Make a white vertex for
+each point and a black vertex for each factor in the expansion
+of the exponential. Join the latter to the members of its subset
+$J$. No incidence repeats, though two factors can have the same
+neighbours. We can label both kinds of vertices and divide by
+their two factorials, using Section~\ref{sec:fixed} for the white
+ones and the exponential for the black ones. Singleton scalar
+factors may be exponentiated at each white vertex first.
+
+Different components push forward multiplicatively over $S$ by
+flat base change and the projection formula. Distributing both
+sets of labels among components therefore gives the exponential
+of the sum over connected graphs. For a connected graph with
+first Betti number $\nu$, the product of its small diagonals is
+the full diagonal times $(-K)^\nu$. Indeed replace each black
+vertex of valence $d$ by a tree of $d-1$ equalities on its neighbours.
+A spanning tree imposes the full diagonal transversely. Each of
+the remaining $\nu$ edges restricts to $c_1(T_C)=-K$.
+All decorations now lie on one copy of $C\times S$.
+Only trees and graphs with one cycle survive. At each length the
+positive codimension terms truncate on a finite product.
+
+\subsection{Rooted and unrooted trees}
+
+Use a column $X$ indexed by the boxes. Define
+\begin{equation}\label{pot}
+ V(X,l)=\sum\epsilon\int_0^{\rho l+\alpha^t X} f(y)\,\dd y,\qquad
+ W(X,l)=\sum\epsilon(A-1) f(\rho l+\alpha^t X).
+\end{equation}
+The sums run over the signed direct images of Section~\ref{sec:oneimage}, one
+for each row in the tables below, with its own $f,\alpha,A,\rho$.
+For example, the summand $E_i$ in \eqref{ctab} has $\alpha=e_i$
+and contributes $\int_0^{\rho_i l+X_i}f(y)\,\dd y$ to $V$.
+We allow extra linear terms in $X$ for singleton insertions,
+specified below.
+Use column gradients and set
+\begin{align}
+ x_U&=z_U\exp(b_U^t V_X),\qquad X=\sum_U b_U x_U,\label{rooted}\\
+ M_0&=\sum_U x_U b_U b_U^t,\qquad B_0=V_{XX}.\label{two}
+\end{align}
+Iteration determines the unique solution of positive order.
+
+To prove \eqref{rooted}, omit all $K$ terms for the moment.
+Root a tree at a white vertex of colour $U$. At one adjacent
+black vertex of valence $d$ the other $d-1$ branches are unordered
+white-rooted trees. For a given row their contribution with the
+vertex is
+\[
+ \epsilon (\alpha^t b_U) f^{(d-1)}(\rho l)
+                \frac{(\alpha^t X)^{d-1}}{(d-1)!}.
+\]
+Summing gives $b_U^t V_X$. Taking an unordered set of such
+neighbours proves the recursion. The unrooted sum including
+the first term of \eqref{empty} is
+\begin{equation}\label{stationary}
+ T=\sum_U x_U+V-X^t V_X .
+\end{equation}
+The three terms count a marked white vertex, a marked black
+vertex and a marked edge. Indeed cutting the edge leaves a
+white-rooted tree and a black vertex with a distinguished slot.
+Vertices minus edges count a tree once. The valence-zero term
+of $V$ accounts for \eqref{empty}. Differentiating and using
+\eqref{rooted} gives
+\begin{equation}\label{envelope}
+ \dd T=\sum_U x_U\,\dd\log z_U+(\dd V)_{X\ \mathrm{fixed}} .
+\end{equation}
+
+\subsection{Where the first trace comes from}\label{sec:trace}
+
+In a tree the $A-1$ term in \eqref{decor} marks one black
+vertex. This gives $KW/2$, including the other term in
+\eqref{empty}. The last term in \eqref{decor} marks an incidence,
+repeating the factor $s_p$ at that incidence. For a marked
+neighbour of colour $U$ its branch contributes $x_U$, and
+the remaining $d-1$ branches carry the denominator $(d-1)!$.
+The extra derivative in \eqref{decor} thus gives
+\[
+ -\frac K2\sum_U x_U b_U^t B_0 b_U
+ =-\frac K2\tr(M_0 B_0).
+\]
+In a graph with one cycle take only the leading decorations.
+Each white vertex on the cycle has two distinguished slots,
+giving $M_0$ after attaching all trees. Similarly each black
+vertex gives $B_0$. With $r$ vertices of each colour on the
+cycle, contraction gives
+\[
+ -\frac K{2r}\tr((M_0 B_0)^r),\qquad r\ge2.
+\]
+We have divided by the choices of a starting white vertex and
+an orientation. At $r=2$ the denominator is also $2!2!$, for two
+points and two factors incident to both. A cycle with $r=1$
+would repeat an incidence. Its trace has already been supplied
+by the self-intersection in \eqref{grr}.
+
+Combining the contributions, the logarithm of the integral summed
+over all lists, apart from external scalar factors, is
+\begin{equation}\label{connected}
+ \pi_*\left(T+\frac K2\mathcal W\right),\qquad
+ \mathcal W=W+\log\det(I-M_0 B_0).
+\end{equation}
+The determinant is a unit with constant coefficient one. This
+derivation retains the classes on $S$ throughout.

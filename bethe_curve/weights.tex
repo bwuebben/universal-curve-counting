@@ -1,0 +1,223 @@
+\section{From trees to the two Bethe sums}\label{sec:weights}
+
+The determinant in \eqref{connected} has one row per box.
+To recognize it we need the change of variables from connected
+upper sets to boxes. This part is the same for both curves.
+
+\subsection{The rational inverse}
+
+Take $z_U=z^{|U|}$ and define
+$\Psi_i=z\exp(\partial_{X_i}V)$. The tree equation becomes
+\begin{equation}\label{implicit}
+ X_i=\sum_{U\ni i}\prod_{j\in U}\Psi_j .
+\end{equation}
+The signed vectors $(\alpha,\eta_\alpha)$ we need are
+\[
+ e_{00}\quad(+),\qquad e_j-e_i\ (i\to j)\quad(+),\qquad
+ e_j-e_i\ (i\searrow j)\quad(-).
+\]
+Set $u_\alpha=\alpha^t X$ and
+$v_i^*=\prod_\alpha u_\alpha^{\eta_\alpha\alpha_i}$.
+
+\begin{lemma}\label{schimpf}
+On the tree solution $\Psi_i=v_i^*$. Put
+$\Phi_i=\Psi_i/v_i^*$ as a function of the independent variables
+$X_i$ and $J=\det(\partial_{X_j}\log\Phi_i)$. Then
+\begin{equation}\label{convert}
+ \det(I-M_0 B_0)=(-1)^N J\prod_\alpha u_\alpha^{\eta_\alpha}.
+\end{equation}
+\end{lemma}
+\begin{proof}
+For independent $v_i$, the map $v\mapsto X$ of \eqref{implicit}
+with $v$ in place of $\Psi$ has rational inverse $v^*(X)$ by
+Schimpf \cite[Lemma~6.1]{Sch}. In his coordinates substitute
+$-r_i t_1-s_i t_2+X_i$ for the additive root. Each step or
+square factor then becomes $X_j-X_i$. The matrix of derivatives
+of $X$ with respect to $\log v$ is
+$\sum_U b_U b_U^t\prod_{j\in U}v_j$. At $v=\Psi$ this is $M_0$.
+The ordinary Jacobian determinant of $v^*$, by
+\cite[Lemma~6.2]{Sch}, is the product of the square differences
+divided by the step differences. Passing to logarithms divides it
+by $\prod_i v_i^*=X_{00}$. Thus
+\[
+ M_0^{-1}=\partial_X\log v^*,\qquad
+ \det M_0=\prod_\alpha u_\alpha^{\eta_\alpha}.
+\]
+These rational identities admit the indicated substitution.
+Indeed $\Psi_i/z$ is a unit for the regularized factors below.
+The unique smallest upper set containing a given box consists
+of that box and all its successors. For an incoming step or
+diagonal this set omits the predecessor. Hence $X_j$ and each
+difference $X_j-X_i$ for such an arrow have one lowest monomial
+with unit coefficient. The same holds at the origin. We may
+invert these series after inverting $z$, also for nilpotent $l$.
+Finally $\partial_X\log\Phi=B_0-M_0^{-1}$, giving
+\eqref{convert}.
+\end{proof}
+
+In particular $J$ is nonzero, as the determinant on the left has
+constant term one. We now keep $l$ as a formal parameter and
+write $t_*=t\e^l$. In expressions evaluated at $t_*$, the roots
+also move.
+
+\subsection{The curve polarization}
+
+Use
+\[
+ z=kq,\quad d_i=1+r_i+s_i,\quad \rho_i=s_i-r_i,\quad
+ w_i=t^{-r_i}u^{-s_i},\quad Y_i=w_i\e^{\rho_i l+X_i}.
+\]
+Here is the list for \eqref{pot} obtained from \eqref{pol}
+and \eqref{boxes}. The column $w$ is the character before
+inserting the divisors.
+\begin{equation}\label{ctab}
+\begin{array}{c|ccccc}
+ &\epsilon&\alpha&w&A&\rho\\ \hline
+ E_i&+&e_i&w_i&1-d_i&\rho_i\\
+ E_i/E_j&-&e_i-e_j&w_i/w_j&d_j-d_i&\rho_i-\rho_j\\
+ tL E_i/E_j&+&e_i-e_j&t w_i/w_j&1+d_j-d_i&1+\rho_i-\rho_j
+\end{array}
+\end{equation}
+For a root with character $w$ and additive part $y$ the moving
+contribution of the polarization and its negative dual, including
+the inverse determinant, is
+\[
+ \frac{1-w\e^y/k}{(1-(w\e^y)^{-1})w\e^y}=-F(w\e^y).
+\]
+At $w=1$ replace the fixed denominator contribution by the Todd
+factor $y/(1-\e^{-y})$. At $w=k$ the negative dual contributes
+the inverse Todd factor $(1-\e^y)/(-y)$. Extracting a common
+minus sign leaves the unit
+\begin{equation}\label{reg}
+ h_w(y)=
+ \begin{cases}
+ yF(\e^y)&w=1,\\
+ F(k\e^y)/(-y)&w=k,\\
+ F(w\e^y)&\text{otherwise}.
+ \end{cases}
+\end{equation}
+The sign extracted is $(-1)^{\rk\mathcal P}$. With
+$j=\sum_i n_i-b\sum_i d_i$, \eqref{ic} now gives the length
+weight $z^{\sum_i n_i}$ and a scalar $E_0^b$, where
+\[
+ E_0=(-1)^N k^{N(N+1)/2} z^{-\sum_i d_i}.
+\]
+
+In the gradient exponential $\Psi_i$ a row contributes
+$h_w(\rho l+\alpha^t X)^{\epsilon\alpha_i}$. The additional
+linear factors in \eqref{reg} give exactly $v_i^*$.
+Indeed the origin and forward horizontal steps supply $u_\alpha$.
+For a vertical step $i\to j$ put $\alpha=e_j-e_i$. The
+reversed term $tL E_i/E_j$ has weight $k$, argument $-u_\alpha$
+and vector $-\alpha$. Its factor $1/u_\alpha$ in \eqref{reg}
+thus enters $\Psi_i$ with exponent $1$ and $\Psi_j$ with
+exponent $-1$. This gives exactly the forward step in $v^*$. The reversed
+endomorphism on a diagonal works the same way with sign minus.
+The self-endomorphisms have zero vector. These are all the
+exceptional rows, and their $\rho$ vanish. What remains after
+division is precisely \eqref{eqC} at $t_*$. Thus \eqref{implicit}
+produces the prescribed curve roots. The nonvanishing differences
+in Lemma~\ref{schimpf} remove every possible initial matter
+coincidence. Distinct boxes have distinct initial roots, so the
+solution is regular.
+
+We still need $W$ of \eqref{pot}, before adding the cycle
+determinant, and the derivative of the stationary value.
+The remaining two columns of \eqref{ctab} give
+\begin{align}
+ \exp W&=(c-1)^N
+ \frac{\prod_{i\ne j}F(Y_i/Y_j)}
+      {\prod_{\rm squares}u_\alpha}
+ \prod_i(\Psi_i/z)^{-d_i},\label{cw}\\
+ \exp(\partial_l T)&=\prod_i(\Psi_i/z)^{\rho_i}
+          \prod_{i,j} F_{\rm reg}(t_*Y_i/Y_j).\label{cp}
+\end{align}
+Here $F_{\rm reg}$ means \eqref{reg} for that row. To see
+\eqref{cw}, subtract $-\alpha^t(d_i)_i$ from $A-1$. The
+remainder is $-1$ only on the negative endomorphism row.
+Its self terms give $h_1(0)=c-1$ and its reversed diagonals give
+the denominator. For \eqref{cp} use \eqref{envelope} and subtract
+$\alpha^t(\rho_i)_i$ from $\rho$. The remainder is one on the
+last row alone.
+
+Substitute $\Psi_i=v_i^*$ in these two identities. The pairing
+of the vectors in Lemma~\ref{schimpf} with $(d_i)_i$ is one at
+the origin and steps, two on diagonals. Hence the powers of
+$u_\alpha$ in \eqref{cw} cancel exactly against the product in
+\eqref{convert}. Their pairings with $(\rho_i)_i$ are $-1,+1$
+on horizontal and vertical steps and zero elsewhere. This cancels
+the regularizations in \eqref{cp}. We have proved
+\begin{equation}\label{curveanswer}
+ E_0\exp\mathcal W=H_\cur(t_*),\qquad
+ \exp(\partial_l T)=z^{-\sum_i\rho_i}(-\sigma)^{-N^2}P_\cur(t_*).
+\end{equation}
+
+\subsection{The plane polarization}
+
+Now take $z=-ct$, $w_i=a^{-r_i}d^{-s_i}$ and $Z_i=w_i\e^{X_i}$.
+All $A,\rho$ in \eqref{planeT} vanish. Including the inverse
+determinant $\cD(E)^{-1}$, we obtain the factors
+\begin{equation}\label{ptab}
+\begin{array}{c|ccc}
+ &\epsilon&\alpha& h(\alpha^t X)\\ \hline
+ E_i&+&e_i&G(Z_i)/Z_i\\
+ cE_i^\vee&+&-e_i&G(c/Z_i)\\
+ e E_i/E_j,\quad e=1,a,d,c&-,+,+,-&e_i-e_j&G(e Z_i/Z_j)
+\end{array}
+\end{equation}
+At bare weight one replace $G(\e^y)$ by $yG(\e^y)$, with value
+one at zero. Indeed $G$ is the inverse moving Euler factor and
+this replacement is the fixed Todd factor.
+
+At the empty divisor the pairing in \eqref{ip} gives
+$\prod_i w_i^{-b}$ by the degree of $L K_C^{-1}$.
+Adding one graph to a box multiplies the pairing by the
+restriction of $L K_C^{-1}$ to that graph. This follows by
+dividing the two determinant sequences for adding the graph
+with and without the twist. The previous divisor and the graph
+normal line cancel, also on their intersections. Thus a point of
+colour $U$ adds $|U|(l-K/2)$. In \eqref{pot} add
+$l\sum_i X_i$ to $V$ and $-\sum_i X_i$ to $W$.
+Since $j+Nb=\sum_i n_i$ and $\sigma^{Nb} c^{Nb/2}=1$,
+the external scalar per handle is $E_0=\prod_i w_i^{-1}$.
+
+The linear term in $V$ replaces $z$ by $-ct_*$ in $\Psi$.
+This time the exceptional factors are the origin, forward steps,
+forward diagonals and self terms. Division by $v^*$ gives
+\eqref{eqP} at $t_*$. As on the curve this proves existence,
+the initial terms and regularity. Every row has $A-1=-1$, so
+the regularizations in $\exp W$ together give
+$\prod_\alpha u_\alpha^{-\eta_\alpha}$, cancelling
+\eqref{convert}. The remaining extra factor is
+$\exp(-\sum_i X_i)\prod_i Z_i=E_0^{-1}$.
+Finally \eqref{envelope} gives $\partial_l T=\sum_i X_i$.
+Thus
+\begin{equation}\label{planeanswer}
+ E_0\exp\mathcal W=H_\pl(t_*),\qquad
+ \exp(\partial_l T)=P_\pl(t_*)/\prod_i(-\sigma w_i).
+\end{equation}
+
+\subsection{Pushing to the base}\label{sec:push}
+
+In both \eqref{curveanswer} and \eqref{planeanswer} the factor
+multiplying $P$ is independent of $l$. Taking ratios to the
+values at $l=0$ gives
+\[
+ \mathcal W(l)-\mathcal W(0)=\log\frac{H(t\e^l)}{H(t)},\qquad
+ T'(l)-T'(0)=\log\frac{P(t\e^l)}{P(t)} .
+\]
+These logarithms have constant term zero in $l$. The first
+derivative of $T$ used stationarity, but every further derivative
+must differentiate the solution too. In \eqref{connected},
+$\pi_*1=\pi_*l=0$ and $\pi_*(K/2)=b$. Integrating the second
+identity once in $l$, expanding the first, and restoring $E_0^b$
+proves the two formulas \eqref{family} independently.
+
+In particular, the linear term $lT'(0)$ integrates to zero.
+The formula is invariant under
+$P_\lambda\mapsto c_\lambda(\sigma,q)P_\lambda$ for every
+nonzero $c_\lambda$ independent of $t$. We can therefore determine
+the response from the balanced family even though the absolute
+normalization of the flux requires a convention. We now check
+that the two gauge presentations give the same normalized
+operators, including the sign.

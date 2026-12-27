@@ -1,0 +1,181 @@
+
+\providecommand{\href}[2]{#2}\begingroup\raggedright\begin{thebibliography}{10}
+
+\bibitem{Exchange}
+B.J.~Wuebben, ``{Circle exchange for stable pairs on balanced local curves}.''
+  \href{https://arxiv.org/abs/2612.13019}{arXiv:2612.13019}, 2026.
+
+\bibitem{PT}
+R.~Pandharipande and R.P.~Thomas, \emph{{Curve counting via stable pairs in the
+  derived category}},
+  \href{https://doi.org/10.1007/s00222-009-0203-9}{\emph{Invent. Math.}
+  {\bfseries 178} (2009) 407}
+  [\href{https://arxiv.org/abs/0707.2348}{{\ttfamily 0707.2348}}].
+
+\bibitem{NO}
+N.~Nekrasov and A.~Okounkov, \emph{{Membranes and sheaves}},
+  \href{https://doi.org/10.14231/AG-2016-015}{\emph{Algebr. Geom.} {\bfseries
+  3} (2016) 320} [\href{https://arxiv.org/abs/1404.2323}{{\ttfamily
+  1404.2323}}].
+
+\bibitem{CK}
+C.~Closset and H.~Kim, \emph{{Comments on twisted indices in 3d supersymmetric
+  gauge theories}}, \href{https://doi.org/10.1007/JHEP08(2016)059}{\emph{JHEP}
+  {\bfseries 08} (2016) 059}
+  [\href{https://arxiv.org/abs/1605.06531}{{\ttfamily 1605.06531}}].
+
+\bibitem{CKW}
+C.~Closset, H.~Kim and B.~Willett, \emph{{Supersymmetric partition functions
+  and the three-dimensional A-twist}},
+  \href{https://doi.org/10.1007/JHEP03(2017)074}{\emph{JHEP} {\bfseries 03}
+  (2017) 074} [\href{https://arxiv.org/abs/1701.03171}{{\ttfamily
+  1701.03171}}].
+
+\bibitem{GG}
+M.~Green and P.~Griffiths, \emph{{An interesting $0$-cycle}},
+  \href{https://doi.org/10.1215/S0012-7094-03-11923-7}{\emph{Duke Math. J.}
+  {\bfseries 119} (2003) 261}.
+
+\bibitem{Yin}
+Q.~Yin, \emph{{The generic nontriviality of the Faber--Pandharipande cycle}},
+  \href{https://doi.org/10.1093/imrn/rnt252}{\emph{Int. Math. Res. Not.}
+  {\bfseries 2015} (2015) 1263}
+  [\href{https://arxiv.org/abs/1302.6378}{{\ttfamily 1302.6378}}].
+
+\bibitem{Poles}
+B.J.~Wuebben, ``{Spectral covers and poles of the stable-pair index on balanced
+  local curves}.'' first edition,
+  \href{https://doi.org/10.5281/zenodo.25108832}{Zenodo
+  10.5281/zenodo.25108832}, 2026.
+
+\bibitem{Mon22}
+S.~Monavari, \emph{{Double nested Hilbert schemes and the local stable pairs
+  theory of curves}},
+  \href{https://doi.org/10.1112/S0010437X22007606}{\emph{Compos. Math.}
+  {\bfseries 158} (2022) 1799}
+  [\href{https://arxiv.org/abs/2108.10827}{{\ttfamily 2108.10827}}].
+
+\bibitem{Mon}
+S.~Monavari, \emph{{The refined local Donaldson--Thomas theory of curves}},
+  \href{https://doi.org/10.2140/gt.2026.30.3423}{\emph{Geom. Topol.} {\bfseries
+  30} (2026) 3423} [\href{https://arxiv.org/abs/2506.14359v3}{{\ttfamily
+  2506.14359v3}}].
+
+\bibitem{Sch}
+M.~Schimpf, ``{Stable pairs on local curves and Bethe roots}.''
+  \href{https://arxiv.org/abs/2409.09508v2}{arXiv:2409.09508v2}, 2024.
+
+\bibitem{FLNSZ}
+F.~Faedo, K.~Lee, J.~Nian, A.~Segati and W.~Zheng, ``{Topologically twisted
+  index for ABJM theory at finite $N$}.''
+  \href{https://arxiv.org/abs/2612.24878v1}{arXiv:2612.24878v1}, 2026.
+
+\bibitem{Dia}
+D.-E.~Diaconescu, \emph{{Moduli of ADHM sheaves and the local Donaldson--Thomas
+  theory}}, \href{https://doi.org/10.1016/j.geomphys.2011.12.018}{\emph{J.
+  Geom. Phys.} {\bfseries 62} (2012) 763}
+  [\href{https://arxiv.org/abs/0801.0820v3}{{\ttfamily 0801.0820v3}}].
+
+\bibitem{CDP}
+W.-Y.~Chuang, D.-E.~Diaconescu and G.~Pan, \emph{{Chamber structure and
+  wallcrossing in the ADHM theory of curves II}},
+  \href{https://doi.org/10.1016/j.geomphys.2011.10.014}{\emph{J. Geom. Phys.}
+  {\bfseries 62} (2012) 548}
+  [\href{https://arxiv.org/abs/0908.1119v4}{{\ttfamily 0908.1119v4}}].
+
+\bibitem{Takagi}
+A.~Okounkov, \emph{{Takagi lectures on Donaldson--Thomas theory}},
+  \href{https://doi.org/10.1007/s11537-018-1744-8}{\emph{Japan. J. Math.}
+  {\bfseries 14} (2019) 67}
+  [\href{https://arxiv.org/abs/1802.00779v2}{{\ttfamily 1802.00779v2}}].
+
+\bibitem{AO}
+M.~Aganagic and A.~Okounkov, \emph{{Quasimap counts and Bethe eigenfunctions}},
+  \href{https://doi.org/10.17323/1609-4514-2017-17-4-565-600}{\emph{Mosc. Math.
+  J.} {\bfseries 17} (2017) 565}
+  [\href{https://arxiv.org/abs/1704.08746}{{\ttfamily 1704.08746}}].
+
+\bibitem{Sm}
+A.~Smirnov, ``{Rationality of capped descendent vertex in $K$-theory}.''
+  \href{https://arxiv.org/abs/1612.01048}{arXiv:1612.01048}, 2016.
+
+\bibitem{HS}
+D.~Holmes and Y.~Schuler, ``{Experiments with membranes, maps and sheaves}.''
+  \href{https://arxiv.org/abs/2609.03152}{arXiv:2609.03152}, 2026.
+
+\bibitem{BFK}
+M.~Bullimore, A.~Ferrari and H.~Kim, \emph{{Twisted indices of 3d $\mathcal
+  N=4$ gauge theories and enumerative geometry of quasi-maps}},
+  \href{https://doi.org/10.1007/JHEP07(2019)014}{\emph{JHEP} {\bfseries 07}
+  (2019) 014} [\href{https://arxiv.org/abs/1812.05567}{{\ttfamily
+  1812.05567}}].
+
+\bibitem{CDZ}
+S.~Crew, N.~Dorey and D.~Zhang, \emph{{Blocks and vortices in the 3d ADHM
+  quiver gauge theory}},
+  \href{https://doi.org/10.1007/JHEP03(2021)234}{\emph{JHEP} {\bfseries 03}
+  (2021) 234} [\href{https://arxiv.org/abs/2010.09732}{{\ttfamily
+  2010.09732}}].
+
+\bibitem{CZZ}
+S.~Crew, D.~Zhang and Z.~Zhang, \emph{{$\mathrm{AdS}_4$ holography and the
+  Hilbert scheme}}, \href{https://doi.org/10.1007/JHEP10(2024)237}{\emph{JHEP}
+  {\bfseries 10} (2024) 237}
+  [\href{https://arxiv.org/abs/2408.10313}{{\ttfamily 2408.10313}}].
+
+\bibitem{KZ}
+P.~Koroteev and A.M.~Zeitlin, \emph{{3D mirror symmetry for instanton moduli
+  spaces}}, \href{https://doi.org/10.1007/s00220-023-04831-5}{\emph{Commun.
+  Math. Phys.} {\bfseries 403} (2023) 1005}
+  [\href{https://arxiv.org/abs/2105.00588v3}{{\ttfamily 2105.00588v3}}].
+
+\bibitem{GK}
+D.~Gaiotto and P.~Koroteev, \emph{{On three dimensional quiver gauge theories
+  and integrability}},
+  \href{https://doi.org/10.1007/JHEP05(2013)126}{\emph{JHEP} {\bfseries 05}
+  (2013) 126} [\href{https://arxiv.org/abs/1304.0779}{{\ttfamily 1304.0779}}].
+
+\bibitem{KZOp}
+P.~Koroteev and A.M.~Zeitlin, \emph{{Toroidal $q$-opers}},
+  \href{https://doi.org/10.1017/S1474748021000220}{\emph{J. Inst. Math.
+  Jussieu} {\bfseries 22} (2023) 581}
+  [\href{https://arxiv.org/abs/2007.11786v2}{{\ttfamily 2007.11786v2}}].
+
+\bibitem{PZZ}
+C.~Peng, X.~Zhang and Z.~Zhang, ``{Mapping $\mathrm{AdS}_4$ quantum gravity via
+  the Bethe Ansatz formula}.''
+  \href{https://arxiv.org/abs/2610.27097v2}{arXiv:2610.27097v2}, 2026.
+
+\bibitem{Gauge}
+B.J.~Wuebben, ``{A correspondence between ADHM and ABJM Bethe vacua}.'' first
+  edition, \href{https://doi.org/10.5281/zenodo.25692891}{Zenodo
+  10.5281/zenodo.25692891}, 2026.
+
+\bibitem{ABJM}
+O.~Aharony, O.~Bergman, D.L.~Jafferis and J.~Maldacena, \emph{{$\mathcal N=6$
+  superconformal Chern--Simons-matter theories, M2-branes and their gravity
+  duals}}, \href{https://doi.org/10.1088/1126-6708/2008/10/091}{\emph{JHEP}
+  {\bfseries 10} (2008) 091} [\href{https://arxiv.org/abs/0806.1218}{{\ttfamily
+  0806.1218}}].
+
+\bibitem{Qu}
+F.~Qu, \emph{{Virtual pullbacks in $K$-theory}},
+  \href{https://doi.org/10.5802/aif.3194}{\emph{Ann. Inst. Fourier} {\bfseries
+  68} (2018) 1609} [\href{https://arxiv.org/abs/1608.02524}{{\ttfamily
+  1608.02524}}].
+
+\bibitem{GLMRS}
+M.~Graffeo, P.~Lella, S.~Monavari, A.T.~Ricolfi and A.~Sammartano, \emph{{The
+  geometry of double nested Hilbert schemes of points on curves}},
+  \href{https://doi.org/10.1090/tran/9247}{\emph{Trans. Amer. Math. Soc.}
+  {\bfseries 378} (2025) 6013}
+  [\href{https://arxiv.org/abs/2310.09230v3}{{\ttfamily 2310.09230v3}}].
+
+\bibitem{FG}
+B.~Fantechi and L.~G{\"o}ttsche, \emph{{Riemann--Roch theorems and elliptic
+  genus for virtually smooth schemes}},
+  \href{https://doi.org/10.2140/gt.2010.14.83}{\emph{Geom. Topol.} {\bfseries
+  14} (2010) 83} [\href{https://arxiv.org/abs/0706.0988}{{\ttfamily
+  0706.0988}}].
+
+\end{thebibliography}\endgroup

@@ -1,0 +1,199 @@
+\section{The Faber--Pandharipande cycle after summation}\label{sec:example}
+
+\subsection{The inverse Jacobian on the Picard variety}
+
+Write $B_{ij}=\partial_{\log Z_j}\log\Phi_i^\pl$ and let
+$\mathbf1$ be the column of ones. Total differentiation of
+\eqref{eqP} gives
+\[
+ B\,D\log Z=-\mathbf1,\qquad
+ -D\log P_\pl=\mathbf1^t B^{-1}\mathbf1.
+\]
+This proves \eqref{responseIntro}, since the plane flux is
+$\prod_i(-\sigma Z_i)$. On the curve the same response is obtained
+by taking the negative logarithmic derivative of a product over
+all ordered pairs of roots.
+
+At $N=1$ the two solutions are
+\[
+ Y=\frac{1-kq}{1-q},\qquad Z=\frac{1-t/k}{1-t}.
+\]
+The curve Jacobian is $(1-k)Y/((Y-k)(1-Y))$. Multiplying by
+$k(c-1)$ gives $H=-(1-q)(1-kq)/q$. The flux is $-\sigma Z$,
+so its negative logarithmic derivative gives \eqref{firsttheta}.
+On an elliptic curve the numerical contribution is one, while the
+first Chern character of the family is generically nonzero.
+
+\subsection{What survives rigidification}
+
+The two cohomological vanishings used after Theorem~\ref{main}
+can both fail in Chow even for the rigidified Poincar\'e bundle.
+We test them on a surface. Let $C_0,C_1,C_2$ be copies of $C$,
+$S=C_1\times C_2$, and $\pi:C_0\times S\to S$. Write
+$r=2g-2$, $K_i=c_1(K_{C_i})$ and $\Delta_{ij}$ for the pairwise
+diagonals.
+
+Take $g\ge2$. Choose $p\in C$ such that $K_C(-rp)$ is
+nontorsion. Such points exist since the map
+$p\mapsto K_C(-rp)$ is nonconstant and the torsion subgroup
+of the Jacobian is countable. Write $p_i$ for the point class
+on the $i$-th copy and put
+\[
+ B_i=\Delta_{0i}-p_0-p_i,\qquad l=B_1+B_2 .
+\]
+Tensor the line of this divisor with a theta characteristic on
+$C_0$. Restriction at $p$ in the first factor cancels the two
+base point divisors, leaving a constant line. After choosing its
+trivialization this family is pulled back from the rigidified
+Picard family. We have
+\[
+ \pi_*(K_0l)=(K_1-rp_1)+(K_2-rp_2),\qquad
+ (\operatorname{pr}_1)_*\pi_* l^3=-3(K_1-rp_1),
+\]
+where $\operatorname{pr}_1:S\to C_1$. Indeed
+$B_i^2=-K_0\Delta_{0i}-2p_0p_i$, $p_0 B_i=0$ and $B_i^3=0$.
+Integrating first over $C_2$ kills $B_1^2B_2$ and sends
+$B_1B_2^2$ to $-B_1(K_0+2p_0)$. This proves the second identity.
+The first follows by intersecting with the two diagonals.
+Restriction to a slice of $S$ detects the nonzero first class,
+and the second is nonzero by the same choice of $p$.
+
+\subsection{Isolating the handle derivative}\label{sec:surface}
+
+We now change the family so that one term in the codimension-two
+formula cancels and the other can be read separately. Consider
+\[
+ Z_C=K_1K_2-r\Delta_* K_C\ \in\CH^2(S)_\QQ .
+\]
+This Faber--Pandharipande cycle has degree zero and is nonzero
+for a very general complex curve of genus at least four by
+Green and Griffiths \cite[Thm.~2]{GG}. See also
+\cite[arXiv version, Cor.~1.3(i), Thm.~2.6 and Cor.~2.13]{Yin}.
+In genus three it vanishes \cite[arXiv version, Cor.~1.3(ii)]{Yin}.
+Tensor a theta characteristic on $C_0$ with the line of divisor
+class
+\[
+ l=A_1+s A_2,\qquad A_i=r\Delta_{0i}-K_0-K_i,\qquad s=\pm1.
+\]
+Both families have the required relative degree. Their base
+twists are essential. Restricting $A_i$ at $p$ gives $rp_i-K_i$,
+so here we no longer impose the previous rigidification.
+
+In the logarithm of $\ch F_\lambda/H_\lambda^b$, the codimension-two
+class is
+\begin{equation}\label{zero}
+ \begin{cases}
+ (r/2)D^2\log H_\lambda\ Z_C,&s=-1,\\
+ \big(r(r+4)D^2\log P_\lambda-(r/2)D^2\log H_\lambda\big) Z_C,&s=1 .
+ \end{cases}
+\end{equation}
+Indeed $\pi_*(K_0 A_i)=0$ and
+$A_i^2=-r(r+4)K_0\Delta_{0i}+2K_0K_i$.
+Consequently
+\[
+ \pi_*(K_0 A_1 A_2)=-rZ_C,\qquad
+ \pi_*(A_1^2 A_2)=\pi_*(A_1 A_2^2)=r(r+4)Z_C.
+\]
+The terms $A_i^3,K_0 A_i^2$ vanish by dimension. Apply
+\eqref{family} to $l^3/6$ and $K_0 l^2/4$ to obtain \eqref{zero}.
+
+For $s=-1$ the cubic terms cancel, giving \eqref{handleIntro}.
+Adding the two lines of \eqref{zero} isolates the flux derivative.
+Already for one box $D^2\log P_\lambda=(1-1/k)t+O(t^2)$.
+
+\subsection{The horizontal double}
+
+We check \eqref{handleIntro} directly on the moduli space.
+Take $s=-1$ and the horizontal two-box diagram.
+At the smallest Euler characteristic the two monomials give
+$E=\OO\oplus(tL)^{-1}$ with no added divisors. Substituting in
+\eqref{pol} leaves $R\pi_*(tL+t^2 L^2)$. Put $\omega=\pi_*l^2/2$.
+For every positive integer $j$, Riemann--Roch gives
+\begin{equation}\label{directpowers}
+ \ch_1(R\pi_* L^j)=j^2\omega,\qquad
+ \ch_2(R\pi_* L^j)=\frac{j^2(j-1)r}{2} Z_C .
+\end{equation}
+Indeed $\pi_*(K_0l)=\pi_*l^3=0$, while
+$\pi_*(K_0l^2)=2rZ_C$. The coefficient of $K_0l^2$ in
+$\exp(j(l+K_0/2))(1-K_0/2)$ is $j^2(j-1)/4$.
+Only $j=2$ contributes to the second Chern character of the
+polarization. The logarithm of
+the moving factor per Chern root $y$ is $\log F(w\e^y)$ up to
+a constant, by \eqref{pol} and \eqref{ic}. Its coefficient on
+$\ch_2$ is
+\[
+ \left.(w\partial_w)^2\log F(w)\right|_{w=t^2}
+ =\frac{t^2}{(1-t^2)^2}-\frac{k t^2}{(k-t^2)^2}.
+\]
+At generic weights this scalar is nonzero. The class is therefore
+nonzero for very general $C$ of genus at least four. The direct
+images have ranks $0$ and $g-1$, so at this grading the numerical
+contribution depends on $t$ only through $F(t^2)^{g-1}$.
+Differentiating twice in $\log t$ contributes a factor of four,
+and $4(g-1)=2r$ is exactly the multiplier of $Z_C$ in
+$\ch_2(R\pi_*L^2)$. This checks the handle response at the first
+grading where it occurs.
+
+\subsection{Can the other diagrams cancel the cycle?}
+
+Keep the family $l=A_1-A_2$. Write $[\,\cdot\,]_i$ for codimension
+$i$ on $S=C\times C$ and set
+\[
+ T_N=\sum_{|\lambda|=N}\ch F_\lambda^\cur,\qquad R_N=[T_N]_0 .
+\]
+We work in $(\CH^*(S)_\QQ\otimes_\QQ\QQ(\sigma,t))((q))$.
+We divide by the rank \emph{after} summing. The logarithm then
+terminates in codimension two.
+
+There is a difficulty even for two diagrams. By \eqref{family}
+and \eqref{zero} the logarithm of each contribution divided by
+its rank is $a_\lambda\omega+c_\lambda Z_C$, where
+$a_\lambda=D\log P_\lambda$ and $c_\lambda=bD^2\log H_\lambda$.
+Let $p$ be the fraction of the total rank contributed by the
+horizontal double and use subscripts $\mathrm h,\mathrm v$ for
+the two diagrams. Expanding the exponential and then taking the
+logarithm gives
+\begin{equation}\label{mixture}
+ [\log(T_2/R_2)]_2=
+ \big(p c_{\mathrm h}+(1-p)c_{\mathrm v}\big) Z_C
+ +\tfrac12 p(1-p)(a_{\mathrm h}-a_{\mathrm v})^2\omega^2 .
+\end{equation}
+The square enters because we subtract the square of the mean
+in place of the mean of the squares. Also, the two coefficients
+of $Z_C$ could cancel. We can separate the diagrams by looking at
+$t=-1$. At this character only the horizontal double can have a
+pole. In degree $N$ a primitive $N$th root of unity singles out
+the row of length $N$.
+
+\begin{theorem}[The Faber--Pandharipande cycle in the total index]
+\label{summed}
+Let $C$ be a smooth projective complex curve of genus $g\ge4$.
+Take $S=C\times C$ and $L$ as in Section~\ref{sec:surface} with
+$s=-1$. For $N\ge2$, let $\zeta$ be any primitive $N$th root
+of unity and put $\delta=1-t^{-N}$. Then $R_N\ne0$ and
+\begin{align}
+ \lim_{t\to\zeta}\delta^2[\log(T_N/R_N)]_2
+     &= (g-1)N^2(N-1) Z_C,\label{summedlog}\\
+ \lim_{t\to\zeta}\delta^2[T_N/R_N]_2
+     &= (g-1)N^2(N-1) Z_C+\tfrac12 N^4\omega^2 .\label{summedraw}
+\end{align}
+The limits are taken coefficientwise in $q$ with $\sigma$
+indeterminate, in rational Chow with coefficients extended to
+$\QQ(\sigma,\zeta)((q))$. For very general $C$ the class
+in \eqref{summedlog} is nonzero and homologically trivial.
+\end{theorem}
+
+The two classes on the right of \eqref{summedraw} can also be
+separated by degree. Indeed
+\[
+ \omega=-\tfrac{r^2}{2}(K_1+K_2+2\Delta),\qquad
+ \omega^2=\tfrac{r^4}{2}(K_1K_2+2\Delta_*K_C).
+\]
+For the first equality use
+$\pi_*(A_1 A_2)=r^2\Delta-r(K_1+K_2)$ and the squares in
+Section~\ref{sec:surface}. For the second use
+$\Delta^2=-\Delta_*K_C$. Thus $\deg\omega^2=r^5(r+2)/2$,
+whereas $\deg Z_C=0$. From the limit $x$ in \eqref{summedraw}
+one recovers the first summand by subtracting
+$(\deg x/\deg\omega^2)\omega^2$. The proof below works
+directly with the total index, independently of Theorem~\ref{main}.

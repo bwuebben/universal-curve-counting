@@ -916,6 +916,24 @@
       "archive_url": "https://doi.org/10.5281/zenodo.25692891",
       "website_url": "https://bwuebben.github.io/papers/adhm-abjm-bethe-vacua/",
       "version": "1.0"
+    },
+    {
+      "slug": "stable-pair-bethe-families",
+      "title": "A Bethe Formula for the Stable-Pair Index in Families of Balanced Local Curves",
+      "author": "Bernd Johannes Wuebben",
+      "orcid": "0009-0002-4588-3284",
+      "date": "2026-12-27",
+      "revision_date": "2026-12-27",
+      "status": "Preprint",
+      "pdf": "bethe_curve/main.pdf",
+      "pages": 30,
+      "sha256": "84070e210e583c059c9bc6925bd1556c16496b19219d68bf720f889ac7ebb66d",
+      "doi": "10.5281/zenodo.25698846",
+      "concept_doi": "10.5281/zenodo.25698846",
+      "version_doi": "10.5281/zenodo.25698847",
+      "archive_url": "https://doi.org/10.5281/zenodo.25698846",
+      "website_url": "https://bwuebben.github.io/papers/stable-pair-bethe-families/",
+      "version": "1.0"
     }
   ]
 }

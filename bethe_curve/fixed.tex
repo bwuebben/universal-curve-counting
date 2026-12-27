@@ -1,0 +1,232 @@
+\section{Fixed pairs and poles at roots of unity}\label{sec:fixed}
+
+Both theorems start from the same fixed schemes. For
+Theorem~\ref{summed} we need only the range of the torus weights
+and the term of largest weight in one direction. For the family
+formula we need the full tangent class, including its restriction
+to the singular locus.
+
+\subsection{Divisors in a diagram}
+
+For each box $i$ take an effective divisor $D_i$ of length $n_i$,
+with $D_i\subset D_j$ on every step $i\to j$ to the right or
+down. Denote this double nested Hilbert scheme by $C^{[\mathbf n]}$.
+For normal directions $B_1,B_2$ including their characters, the
+fixed scheme with these lengths and its bundle are
+\begin{equation}\label{boxes}
+ S\times C^{[\mathbf n]},\qquad E=\bigoplus_i E_i,\qquad
+ E_i=B_1^{-r_i} B_2^{-s_i}\OO(D_i).
+\end{equation}
+We explain why the fixed-locus description of
+\cite[Prop.~3.1]{Mon22}, \cite{Sch} persists as $L$ varies.
+Split the finite direct image by the full torus. The section generates off
+finitely many points in each curve fibre. At the generic point
+the monomial basis gives rank one at each box. Ranks of the
+summands are locally constant, also on infinitesimal test schemes.
+Removing the two monomial twists, the corresponding monomial in
+the section is a section of a line, generically nonzero on each
+fibre. Its zeros form a finite flat relative Cartier divisor.
+Multiplication by either generator must take each section to the
+next. This forces the inclusions, determines the arrows uniquely
+and implies commutativity. Conversely these inclusions construct
+the pair in families. In particular varying $L$ leaves the fixed
+scheme unchanged. For fixed $j$ the sum of the $n_i$ is fixed,
+by \eqref{boxes}.
+
+Use $R(D)=R\pi_*\OO(D)$ on this product. In both polarizations
+the fixed part of the virtual tangent is
+\begin{equation}\label{tzero}
+ T_0=R(D_{00})-N R(0)
+ +\sum_{i\to j}R(D_j-D_i)-\sum_{i\searrow j}R(D_j-D_i).
+\end{equation}
+The last sum uses the two opposite corners of each complete
+unit square. Indeed in the endomorphism term the four twists
+are $-1,B_1,B_2,-B_1 B_2$, and the second linear term cannot
+have weight one. Thus the rank is
+\[
+ n_{00}+\sum_{i\to j}(n_j-n_i)-\sum_{i\searrow j}(n_j-n_i).
+\]
+The constant terms cancel by the Euler formula for the diagram.
+
+The scheme $C^{[\mathbf n]}$ is reduced and a local complete
+intersection of this dimension
+\cite[Thms.~3.10 and 4.2]{GLMRS}, \cite[Prop.~2.4]{Sch}.
+One uses the origin and one increment for each step as coordinates
+in a product of symmetric powers. The two paths around each
+square must give the same divisor. The dimension is precisely
+the dimension of this product less the sum of the codimensions
+of those diagonals.
+
+In particular the induced fixed obstruction theory relative to $S$
+is quasi-isomorphic to the relative cotangent complex. Indeed both
+have amplitude $[-1,0]$ and equal rank. The cone of the obstruction
+theory map is locally a complex of bundles in degrees $[-2,0]$,
+exact in degrees $-1,0$. Splitting the final two surjections leaves
+a bundle of rank zero. Thus the fixed virtual structure sheaf is
+the structure sheaf. By Riemann--Roch \cite[Thm.~3.3]{FG} we
+integrate the Chern character of the remaining factors against
+$\td(T_0)$ on the fundamental cycle. The smooth base Todd class
+cancels by the projection formula.
+
+\subsection{The pole at a primitive root of unity}\label{sec:rotation}
+
+\begin{proof}[Proof of Theorem~\ref{summed}]
+Keep the fixed schemes for the full torus and expand their
+contributions at $t=\zeta$. We first find the moving weights that
+become one. We then remove a single Euler factor from the entire
+sum and show that the remaining rank is a unit after a shift in
+$q$.
+
+\smallskip
+\noindent\emph{Which weight becomes one?}
+Write $u=k/t$ as before. If a diagram has width $\ell$, the weights
+$t^\alpha u^\beta$ of the three terms $E,-\End E,tL\End E$ in
+\eqref{pol} satisfy $1-\ell\le\alpha\le\ell$ by \eqref{boxes}.
+Passing to the $k$-dual replaces $(\alpha,\beta)$ by
+$(1-\alpha,1-\beta)$ and preserves this bound.
+Since $k$ is indeterminate, a moving weight can become one
+only if $\beta=0$ and $\alpha$ is a nonzero multiple of $N$.
+All diagrams except the single row are therefore regular at
+$\zeta$. Indeed their moving Euler factors have invertible
+constant terms there, and the determinant in \eqref{ic} adds
+only a line and a monomial. Integration over the proper fixed
+scheme preserves regularity.
+
+On the row all the weights before dualizing have $\beta=0$, so none
+of the dual weights becomes one. Write $D_0\subset\cdots\subset
+D_{N-1}$ for the divisors from left to right. The only term of
+weight $t^N$ comes from $tL\operatorname{Hom}(E_{N-1},E_0)$.
+It contributes positively to the virtual tangent, as
+\[
+ t^N R\pi_*\big(L^N(D_0-D_{N-1})\big)=t^N(V-Q),\qquad
+ V=R\pi_*L^N.
+\]
+We also use $\pi$ for the projection after base change to the
+fixed scheme. Here $V$ is pulled back from $S$ and $Q$ is the direct image
+of $L^N$ restricted to $D_{N-1}-D_0$. The difference is an
+effective relative Cartier divisor, finite flat over the fixed
+scheme, so $Q$ is a vector bundle. This sign is important.
+With $w=t^{-N}$ the contribution to the inverse Euler class is
+\[
+ \frac{\ch\lambda_{-w}(Q^\vee)}{e},\qquad
+ e=\ch\lambda_{-w}(V^\vee).
+\]
+The numerator is polynomial in $w$. Thus the same denominator
+works for every choice of the divisors. By the projection formula
+we have
+\begin{equation}\label{rowpole}
+ T_N=e^{-1}U+B,
+\end{equation}
+where $U$ is the row contribution multiplied by $e$, and $B$
+is the sum over the other diagrams. Both are regular at $\zeta$
+coefficientwise in $q$.
+
+\smallskip
+\noindent\emph{Can we multiply the other diagrams by $e$?}
+The direct image $V$ is a perfect complex of rank
+$\rho=(N-1)b$. For $N=2$ its cohomology can jump when $L^2$
+restricts to $K_C$ on a fibre. We must therefore check regularity
+of $e$ itself. Expanding
+$\log((1-w\e^{-x})/(1-w))$ for a Chern root $x$ and taking
+differences for a virtual bundle gives, on the surface $S$,
+\begin{equation}\label{eulerpole}
+ [e]_0=\delta^\rho,\qquad
+ \log(e/\delta^\rho)=
+ \frac{w}{\delta}\ch_1 V-\frac{w}{\delta^2}\ch_2 V .
+\end{equation}
+Here $\lambda_z(E)=\sum_j z^j\bigwedge^j E$ for a bundle,
+extended by quotients to virtual bundles. Exponentiating shows
+that $[e]_i$ has order at least $\rho-i$ in $\delta$ for $0\le i\le2$.
+Since $\rho\ge3$, the product $eB$ is regular and vanishes
+at $\zeta$ in every codimension.
+
+\smallskip
+\noindent\emph{Can the rank vanish after clearing the pole?}
+Put $m_N=bN(N+1)/2$. A fixed pair in \eqref{boxes} has
+\[
+ j=\sum_i n_i-b\sum_i(1+r_i+s_i)\ \ge -m_N .
+\]
+Indeed, in order of increasing $r_i+s_i$ a box has at least
+$r_i+s_i$ predecessors in its row and column together. The row
+with all divisors empty attains the bound. There
+$E=\sum_{i=0}^{N-1}(tL)^{-i}$ in $K$-theory, and \eqref{pol}
+telescopes to $\mathcal P=R\pi_*\sum_{i=1}^N(tL)^i$.
+Each root of $\mathcal P$ of weight $x$ contributes
+$(1-x/k)/(x-1)=-F(x)$ to the rank including the inverse
+determinant. The rank of $\mathcal P$ is $bN(N-1)/2$, so
+the powers of $\sigma$ in \eqref{ic} cancel and the total
+sign is $(-1)^{Nb}$. Consequently the constant coefficient
+in $q$ of $q^{m_N}[U]_0$ is
+\[
+ (-1)^{Nb}\delta^\rho
+       \prod_{i=1}^N F(t^i)^{(i-1)b}.
+\]
+It is nonzero at $\zeta$ after cancellation, since
+$\delta F(t^N)\to1/k-1$ and $t^i\ne1$ there for $1\le i<N$.
+
+It follows that $G=q^{m_N}(U+eB)$ is regular in both variables
+and $[G]_0$ is a unit in $\QQ(\sigma,\zeta)[[\delta,q]]$.
+In particular $R_N\ne0$. We can now divide \eqref{rowpole}
+by its rank to obtain
+\[
+ \frac{T_N}{R_N}=\frac{\delta^\rho}{e}\frac{G}{[G]_0}.
+\]
+The logarithm of the second factor is regular. By
+\eqref{eulerpole} the codimension-two logarithm of the first is
+$w\ch_2 V/\delta^2$. Its codimension-one logarithm is
+$-w\ch_1 V/\delta$. Hence $\delta[T_N/R_N]_1\to -N^2\omega$ by
+\eqref{directpowers}. On exponentiating, the quadratic term adds
+$\tfrac12(\ch_1 V)^2$ to the limit in codimension two.
+Substituting \eqref{directpowers} with $j=N$ gives
+\eqref{summedlog} and \eqref{summedraw}. The nonvanishing
+follows from the result of Green and Griffiths recalled in
+Section~\ref{sec:surface}.
+\end{proof}
+
+We return to Theorem~\ref{main}. The pole calculation needed
+only the two extreme boxes of the row. To evaluate a whole
+diagram we must allow a point to move in several of its
+divisors at once.
+
+
+\subsection{Ordering the points}
+
+Call a nonempty set $U$ of boxes an upper set if it contains all
+successors of each of its boxes. Use only upper sets connected
+by edges. Let $b_U$ be the incidence column of $U$. For every
+decomposition $\mathbf n=\sum_U m_U b_U$ the product
+$\prod_U C^{(m_U)}$ maps to $C^{[\mathbf n]}$ by adding the
+divisor indexed by $U$ to every box of $U$. The sum of the
+pushforwards of the fundamental cycles is the fundamental cycle
+of the fixed scheme \cite[Prop.~2.4]{Sch}. Hence we can integrate
+on ordered copies of $C$ with a factor $1/\prod_U m_U!$.
+Equivalently, sum over all lists of $m$ colours $U_1,\ldots,U_m$
+and divide by $m!$. Here $m$ counts points in the list, independently
+of the shift used in \eqref{ip}. We pull back the integrand,
+including $\td(T_0)$, before pushing to $S$.
+
+\subsection{A square}
+
+For $\lambda=(2,2)$ and lengths $(0,1,1,2)$ in row order, the
+fixed scheme over a point is
+\[
+ Y\times_{C^{(2)}}Y,\qquad Y=C\times C,\qquad f:Y\to C^{(2)} .
+\]
+The two components are the graphs of the identity and the
+transposition. They meet along the diagonal $D$ with local
+equation $(v-w)(v+w)=0$ in difference coordinates. The structure
+sheaf sequence gives Euler characteristic $2b^2+b$. In genus
+two the sum of the two component Euler characteristics is only
+two.
+
+On either component $T_0$ restricts to $2T_Y-f^*T_{C^{(2)}}$.
+In a coordinate normal to $D$ the covering is $v\mapsto v^2$.
+Its differential has cokernel $\OO_D(2D)$, with class
+$\OO(2D)-\OO(D)$. It follows that
+\[
+ \frac{\td(T_0|_Y)}{\td(T_Y)}
+ =\frac{\td(\OO(D))}{\td(\OO(2D))}=\frac{1+\e^{-D}}2 .
+\]
+By the divisor sequence each component supplies half the required
+subtraction along $D$, also with an insertion pulled back from
+the fixed scheme.

@@ -1,0 +1,341 @@
+\documentclass[11pt,letterpaper]{article}
+\pdfoutput=1
+\usepackage{jheppub}
+\usepackage{graphicx,mathtools,amssymb,amsthm,bm,mathrsfs}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\HH}{\mathcal H}
+\newcommand{\CC}{\mathbb C}
+\newcommand{\QQ}{\mathbb Q}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\CH}{\operatorname{CH}}
+\newcommand{\ch}{\operatorname{ch}}
+\newcommand{\td}{\operatorname{td}}
+\newcommand{\rk}{\operatorname{rk}}
+\newcommand{\Pic}{\operatorname{Pic}}
+\newcommand{\Tot}{\operatorname{Tot}}
+\newcommand{\End}{\operatorname{End}}
+\newcommand{\Spec}{\operatorname{Spec}}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\cur}{\mathrm{cur}}
+\newcommand{\pl}{\mathrm{pl}}
+\newcommand{\bF}{\mathbb F}
+\newcommand{\bK}{\mathbb K}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\cC}{\mathcal C}
+\newcommand{\bZ}{\mathbb Z}
+\newcommand{\RR}{\mathcal R}
+\newcommand{\cD}{\mathcal D}
+\newcommand{\e}{\mathrm e}
+\hypersetup{pdfauthor={Bernd Johannes Wuebben},pdftitle={A Bethe Formula for the Stable-Pair Index in Families of Balanced Local Curves},pdfsubject={Variation of the normal bundle and the equivariant stable-pair index},pdfkeywords={Families of local curves, stable pairs, Bethe vacua, Faber--Pandharipande cycle, Chow groups, circle exchange},hypertexnames=false}
+\renewcommand{\afterProceedingsSpace}{\vskip33.635pt}
+\renewcommand{\afterTitleSpace}{\vskip24.895pt}
+\renewcommand{\afterRuleSpace}{\vskip24.895pt}
+\title{A Bethe Formula for the Stable-Pair Index\\in Families of Balanced Local Curves}
+\author{Bernd Johannes Wuebben}
+\date{December 27, 2026}
+\preprint{{\small\begin{tabular}[t]{@{}r@{}}
+December 27, 2026\\
+This version: December 27, 2026
+\end{tabular}}}
+\setcounter{tocdepth}{1}
+\renewcommand{\afterTocRuleSpace}{\clearpage}
+\abstract{\input{abstract}}
+\keywords{Supersymmetric Gauge Theory, Topological Field Theories}
+\begin{document}
+\hypersetup{pageanchor=false}
+\maketitle
+\hypersetup{pageanchor=true}
+\section{Introduction}
+
+Fix a smooth projective complex curve $C$ of genus $g\ge1$ and
+move a line bundle $L$ of degree $g-1$ on it. The normal bundle
+of the zero section in
+\[
+ X_L=\Tot_C(L\oplus K_C L^{-1})
+\]
+moves with $L$. The equivariant stable-pair counts on individual
+fibres stay the same. How much of the motion of $L$ can we detect
+by taking the index over the whole family?
+
+Consider degree one over $C$. Give the two normal lines characters
+$t,k/t$ and write $q$ for the Euler characteristic variable. In
+our normalization the answer at a point is
+\begin{equation}\label{first}
+ \left[-\frac{(1-q)(1-kq)}{q}\right]^{g-1}.
+\end{equation}
+It has lost even the variable $t$. Now take the universal line
+bundle on $C\times\Pic^{g-1}(C)$. Rigidify it by trivializing
+its restriction to $\{p\}\times\Pic^{g-1}(C)$ for a fixed $p\in C$.
+After division by \eqref{first}, the exterior-power formula
+\cite[(2)]{Exchange} gives the degree-two component of the
+Chern character in cohomology
+\begin{equation}\label{firsttheta}
+ \frac{(1/k-1)t}{(1-t)(1-t/k)}\,\Theta ,
+\end{equation}
+where $\Theta$ is the principal polarization. No differentiation
+of \eqref{first} with respect to $t$ can recover this class.
+
+There is another quantity one can differentiate. In the gauge
+description associated with $C\times\CC^2$, which we call the
+plane presentation, $t$ plays the role of a scaled topological
+fugacity. The Bethe equation for a single scaled holonomy $Z$ is
+\[
+ -t\,\frac{Z-1/k}{1-Z}=1,\qquad Z=\frac{1-t/k}{1-t}.
+\]
+One unit of topological flux inserts $-\sqrt{k}\,Z$. The
+coefficient in \eqref{firsttheta} is precisely
+\[
+ -t\,\frac{\dd}{\dd t}\log(-\sqrt{k}\,Z)
+ =\frac{(1/k-1)t}{(1-t)(1-t/k)}.
+\]
+The entire derivative comes from the motion of the root.
+
+\subsection*{The family formula}
+
+We prove this rule in every positive degree $N$. We count stable
+pairs in the sense of Pandharipande and Thomas \cite{PT} and use
+the ordered modification of the virtual structure sheaf coming
+from the membrane index of Nekrasov and Okounkov \cite{NO}.
+The two normal lines have equal degree, hence the term
+\emph{balanced}. Their characters are independent.
+
+At the generic point of $C$ a torus-fixed pair is a monomial
+quotient in the two normal directions. Its standard monomials
+form a Young diagram $\lambda$ with $N$ boxes. Sum all the
+contributions of this shape, allowing the Euler characteristic
+to vary. The Chern character of the resulting index over the
+rigidified Picard variety is
+\begin{equation}\label{picIntro}
+ H_\lambda^{g-1}\exp\left(-\Theta\,
+          \frac{\dd\log P_\lambda}{\dd\log t}\right)
+ \quad\text{in ordinary cohomology}.
+\end{equation}
+Both factors come from one regular Bethe vacuum of the one-flavour
+ADHM theory, a three-dimensional $U(N)$ gauge theory with an
+adjoint and a fundamental hypermultiplet. In the twisted index on
+$C\times S^1$, adding a handle multiplies the summand by a
+handle-gluing operator. Turning on one unit of background flux
+multiplies it by a flux operator \cite{CK,CKW}. We write $H_\lambda$
+for the handle in the normalization of the geometric index and
+$P_\lambda$ for the flux in the lift of Section~\ref{sec:mirror}.
+
+The derivative in \eqref{picIntro} follows the vacuum at fixed
+$k,q$. In the plane presentation write the equations as
+$\Phi_i=1$ and let $B$ be the matrix of logarithmic derivatives
+of the $\Phi_i$ with respect to the $N$ roots. The coefficient of $\Theta$ in the logarithm
+is the sum of the entries of $B^{-1}$,
+\begin{equation}\label{responseIntro}
+ -\frac{\dd\log P_\lambda}{\dd\log t}
+       =\mathbf1^t B^{-1}\mathbf1,\qquad \mathbf1=(1,\ldots,1)^t.
+\end{equation}
+In particular the balanced family measures a response. Multiplying
+$P_\lambda$ by any nonzero factor independent of $t$ leaves that
+response unchanged. The gauge convention fixes this factor,
+including its sign.
+
+Theorem~\ref{main} computes the class in rational Chow groups
+when $L$ varies over any smooth projective base and $C$ stays
+fixed. Here derivatives of the handle itself enter. For example,
+fix a theta characteristic $\kappa$ and vary the line
+$\kappa((2g-2)(x-y))$ with $(x,y)\in C\times C$. The difference of the two universal diagonals, multiplied by
+$2g-2$, specifies a family with these fibres after tensoring
+by $\kappa$. We also tensor by the base line of class $K_2-K_1$,
+where $K_i$ is the canonical class from the $i$-th factor of the
+base. For one diagram, divide by the numerical contribution and
+take the logarithm. Its codimension-two part is
+\begin{equation}\label{handleIntro}
+ (g-1)\frac{\dd^2\log H_\lambda}{\dd(\log t)^2}
+ \big[ K_1K_2-(2g-2)\Delta_*c_1(K_C)\big],
+\end{equation}
+where $\Delta$ is the diagonal. Write $Z_C$ for the bracket, the Faber--Pandharipande
+zero-cycle. It has degree zero but is nonzero in rational Chow
+for a very general curve of genus at least four \cite{GG,Yin}.
+Already for the horizontal two-box diagram its coefficient is
+nonzero. Passing to ordinary cohomology erases the entire term.
+
+\subsection*{Does the cycle survive summation?}
+
+In degree two there is still the vertical diagram to add. The
+two coefficients of $Z_C$ might cancel. Moreover, taking the
+logarithm after addition introduces the square of a divisor.
+There is a way to recover $Z_C$ directly from the full index.
+Let $T_N$ be its Chern character in degree $N$ on the local
+curve side, $R_N$ its rank and $[\,\cdot\,]_2$ the part of
+codimension two. For $g\ge4$ we find
+\begin{equation}\label{doubleIntro}
+ \lim_{t\to-1}(1+t)^2[\log(T_2/R_2)]_2=(g-1)Z_C .
+\end{equation}
+Already the divisor term distinguishes this family from a
+constant one in cohomology. Equation~\eqref{doubleIntro} recovers
+something further. For very general $C$ its right hand side is
+a nonzero Chow class whose cohomology class vanishes.
+
+Theorem~\ref{summed} gives the result in every degree $N\ge2$.
+At each primitive $N$th root of unity the coefficient of
+$(1-t^{-N})^{-2}$ in $[\log(T_N/R_N)]_2$ is
+$(g-1)N^2(N-1)Z_C$. We keep $k$ indeterminate and expand
+coefficientwise in $q$. The answer is independent of $q$.
+In degree two, $1-t^{-2}\sim-2(1+t)$, giving \eqref{doubleIntro}.
+
+The numerical pole calculation of \cite[Thm.~3.1]{Poles} concerns
+a fixed curve and a general normal line. Here one must allow
+the cohomology of $L^2$ to jump. Only the row of length $N$
+can have a pole, and the same inverse Euler class of $R\pi_*L^N$
+accounts for it at every Euler grading. Clearing this factor
+leaves a series whose rank is a unit after a power of $q$ is
+removed. This lets us take the logarithm of the whole sum
+without specializing the Bethe equations at singular parameters.
+
+\subsection*{How the two derivatives arise}
+
+A fixed pair of shape $\lambda$ has one effective divisor on
+$C$ for each box. A single point may occur in several of these
+divisors at once. Label the point by the set of boxes it modifies
+and temporarily order all the points. Riemann--Roch expresses
+the logarithm of the sum for a fixed diagram in terms of
+connected products of diagonals. Each time two already identified points are equated
+again, the product acquires a factor $-c_1(K_C)$. A second such
+factor vanishes. We are left with trees and graphs with one cycle.
+
+Rooting a tree at a moving point gives the equations for its
+weight. Removing the root gives a stationary value. Differentiate
+that value with respect to the normal line. The variation of the
+roots cancels by stationarity, leaving the logarithm of a flux
+up to a constant. In the \emph{second} derivative the roots
+must move. This gives \eqref{responseIntro}. The one-cycle terms
+give the logarithm of a determinant, with an apparent exception.
+The determinant has a linear trace term, whereas a cycle needs at
+least two points. The missing term comes from the self-intersection
+of the graph of a \emph{single} point. Together these terms give
+the handle, whose variation is visible in \eqref{handleIntro}.
+
+The fixed loci and the universal series for each diagram are
+due to Monavari \cite[Prop.~3.1 and Thm.~9.4]{Mon22},
+\cite[Thms.~6.1, 6.2 and 6.6]{Mon}. Schimpf
+\cite[Thms.~1.4 and 1.8]{Sch} gave a Bethe formula for the
+cohomological descendent theory. His rational change of variables
+turns our tree equations into the multiplicative Bethe equations
+and the determinant into their Jacobian. Monavari
+\cite[\S\S1.10.1--1.10.2]{Mon} discusses rationality beyond
+degree one, the refined limit and the antidiagonal specialization,
+and proposes adapting Schimpf's method in the study of insertions.
+
+For the unmarked balanced theory we obtain rationality at general
+torus weights. The roots on each branch are algebraic.
+Summing the contributions amounts to taking a trace over the
+complete generic fibre. This use of a rational trace on the gauge side
+also appears in Faedo et al.\ \cite[(3.5)--(3.6)]{FLNSZ}.
+For the geometric conclusion one must first identify the stable-pair
+contributions with its summands. We give the conversion to
+Monavari's numerical normalization in Section~\ref{sec:index}.
+
+There are several related geometric comparisons. Diaconescu
+\cite[Thm.~1.9 and Cor.~1.10]{Dia} identified the local pair
+problem with ADHM sheaves. Chuang, Diaconescu and Pan
+\cite[Cor.~1.2]{CDP} established Laurent polynomiality for the
+residual antidiagonal theory in positive genus. For the quasimap
+description of pairs on plane fibrations and the gluing operators
+see \cite[\S\S7.1--7.2]{Takagi}, \cite[\S1.2.4]{AO}.
+Smirnov \cite[Thm.~2]{Sm} proved rationality of the capped
+descendent vertex. The closed curve here has no relative markings.
+We must keep track of the determinant modification as the normal
+bundle varies.
+
+\subsection*{The two circle actions}
+
+Why does a theory associated with a fixed plane compute the
+variation of $X_L$? Consider the fivefold over $C$ with four
+normal directions
+\[
+ tL,\qquad (k/t)K_C L^{-1},\qquad q\OO_C,\qquad (kq)^{-1}\OO_C .
+\]
+Rotating the first pair with opposite weights fixes $C\times\CC^2$.
+Rotating the second pair fixes $X_L$. On the product, $t$ counts
+a shifted Euler characteristic and $q$ is a torus character.
+The line $L$ enters through a determinant pairing.
+
+The interpretation of counting parameters as rotations goes
+back to \cite{NO}. Okounkov \cite[\S5.5]{Takagi} related this
+exchange to three-dimensional mirror symmetry for quasimaps to
+the Hilbert scheme of points. See also Holmes and Schuler
+\cite[Conj.~1.7 and Rem.~1.9]{HS}. The equality of the two
+indices over the Picard variety is known in integral $K$-theory,
+including a localized comparison for each diagram
+\cite[Thm.~1.1]{Exchange}. That proof uses a toroidal operator
+on a formal disk. Here we identify the operators computing the
+common Chern character by following a single vacuum.
+
+Twisted indices and quasimaps were related in \cite{BFK}.
+Crew, Dorey and Zhang \cite[\S3]{CDZ} identified an ADHM vortex
+sum with a one-legged stable-pair vertex. For the Hilbert scheme,
+Crew, Zhang and Zhang \cite[\S2]{CZZ} describe the twisted index
+and Wilson lines in quantum $K$-theory. Koroteev and Zeitlin
+\cite[Thm.~7.6]{KZ} established mirror self-duality of the
+quantum $K$-ring. The Cauchy matrices below belong to the
+integrable-systems approach of \cite{GK,KZOp}.
+
+In the two ADHM presentations the flavour and topological
+parameters exchange roles and the axial parameter is inverted.
+Peng, Zhang and Zhang \cite[\S2.3, (2.30)--(2.32)]{PZZ} found
+numerically that individual vacuum contributions match under
+this exchange up to a common sign. Their Appendix~B also predicts
+the orders of the perturbed roots under a monotonicity assumption.
+Here we need to know which diagram labels the transported vacuum
+in two different formal expansions.
+
+For a fixed curve of genus at least two and a general normal
+line, \cite[Cor.~9.1]{Gauge} already identifies the two numerical
+diagram factors in degree two with the individual handles.
+In the normalization of \eqref{ic} the index there is multiplied
+by $k^{g-1}$. The proof uses the sum of the factors and the sum
+of their reciprocals to determine the unordered pair. These two sums
+no longer suffice in higher degree. Here we construct the
+contribution of each diagram directly over the base.
+
+We use the generic correspondence of \cite{Gauge} twice, passing
+through the level-one theory of Aharony, Bergman, Jafferis and
+Maldacena \cite{ABJM} with gauge group $U(N)_1\times U(N)_{-1}$.
+A change of twist inserts an axial flux, bringing the two handles
+into agreement. The signed determinant of the plane holonomy
+becomes a product of pair interactions on the curve. The Wilson characters of the plane holonomy in the exterior
+representations are sums of principal minors of a scaled Cauchy
+matrix ratio. To read off the diagram, we study the
+inverse matrix. At each nonintegral slope a unique minor gives
+the lowest order in a weighted characteristic polynomial. As the
+slope varies, these orders recover the number of boxes on every
+diagonal.
+
+Sections~\ref{sec:index} and \ref{sec:example} state the family
+formula and the theorem on the total index. Section~\ref{sec:rotation}
+proves the latter directly by localization. For the family formula,
+Sections~\ref{sec:fixed}--\ref{sec:weights} treat the two geometries
+independently.
+Section~\ref{sec:trace} accounts for the first trace, and
+Section~\ref{sec:push} explains which derivatives survive
+integration over $C$.
+Sections~\ref{sec:mirror} and \ref{sec:names} compare the operators
+and identify the diagrams. The gauge-theoretic assertion concerns
+the generic regular Bethe sum. The choice of a physical contour
+at singular parameters and the normalizability of wrapped membrane
+states are separate questions.
+
+\input{indices}
+\input{examples}
+\input{fixed}
+\input{graphs}
+\input{weights}
+\input{mirror}
+\input{labels}
+\clearpage
+\bibliographystyle{JHEP}
+\bibliography{references}
+\end{document}
