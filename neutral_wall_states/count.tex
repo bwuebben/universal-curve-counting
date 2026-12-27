@@ -1,0 +1,311 @@
+\section{Counting all ten states at positive level}\label{app:count}
+
+An index can miss a pair of opposite signs. There is a second
+problem here. A pair at very small positive energy in an auxiliary
+problem can account for two trial states, neither of which survives
+as a zero. We use one index and exclude the relevant small pairs
+on just one side of the comparison.
+
+\subsection{The two ends of the comparison}
+
+Dilate all coordinates by writing $z_{\rm old}=\sqrt a\,z$ and
+multiply $Q_a$ by $\sqrt a$. In the rescaled charge $\mathscr Q_k$
+the index $k=a^{3/2}$ denotes the multiplier of the potential
+terms. The moment level is one and the kinetic term is unchanged. Work at fixed diagonal circle
+$J=J_I^H+J_I^C=j$ and grade by $z_C$. With
+$m_r=(1+r^2)^{1/2}$ and $V=(0,IX,IY)$ put
+\[
+ \mathscr Q_{k,w}=\mathscr Q_k+\epsilon w\,c_{\rm kin}(V)/m_r ,
+ \qquad \epsilon=\begin{cases}-1&j<0,\\1&j\ge0.\end{cases}
+\]
+Here $c_{\rm kin}$ is the momentum symbol in \eqref{eq:charges}.
+This bounded rotation field preserves $J$ and is odd for $z_C$.
+It is auxiliary and will be removed. There is no need for the
+four perturbed squares to agree.
+
+Let $M$ be the ordinary level $\mu=eI$ divided by $\U(2)$, the
+centred Hilbert square \cite[section 2]{Car}. Denote the surface
+Dirac operator of I (B.2) with our field by
+\[
+ D_w=c_M(p^\nabla)+\epsilon w\, c_M((IX)_{\rm hor})/m_r|_M .
+\]
+Write $\mathcal K_j=\ker \mathscr Q_1$, $E_j=\ker D_0$ at this weight. We prove
+an equivariant injection $E_j\hookrightarrow \mathcal K_j$ and, for any
+finite-dimensional subspace $F\subset \mathcal K_j$, the inequalities
+\begin{equation}
+ \dim F\le\operatorname{ind}_{C}\mathscr Q_{1,w}
+     =\operatorname{ind}_{C}\mathscr Q_{k,w}
+     \le\dim(\ker D_w)_{\rm even}\le\dim E_j .
+ \label{eq:countchain}
+\end{equation}
+The index is even minus odd. Choose $w>0$ small with $F$ fixed.
+The middle inequality uses $k\to\infty$ at this fixed $w$.
+This order avoids a uniform comparison in the two parameters.
+
+We recall the local ingredients of I (B.1)--(B.3). On the free
+level the orbit plane and its three imaginary translates are
+orthogonal by centrality of the moment. Their complement is a
+quaternionic line. In tubes with normal coordinate $n$ dilated
+by $\sqrt k$, the leading oscillator pairs $4,12,32$ coordinates
+from $\sigma$, the three moment directions and $Y$ respectively
+with vertical $\psi$, imaginary $\lambda$ and the corresponding
+conjugate spans in $\eta$. Its simple ground line leaves the
+ordinary spinor on $M$ twisted by two conjugate spinors. The real
+normalized Gaussian has zero diagonal derivative. The spin
+covariances pair different Clifford families, and compression
+in the absorbed orbit density gives the metric derivative.
+The additional smooth bounded field compresses at the foot of the
+tube. These compact comparisons impose no spatial weight.
+
+At $w=0$ cut a surface zero off between radii $N$ and $2N$.
+The normal placement with the order $k^{-1/2}$ correction of I
+(B.3) has $m_r$-weighted supercharge norm bounded by a constant times
+the discarded tail plus $o_N(1)$ as $k\to\infty$ at fixed $N$.
+The correction inverts the normal oscillator on the orthogonal
+order-one Gaussian polynomial. The surface zeros are $C$ even,
+as checked below. Project the placements to $j$ and $C$ even,
+which preserve the estimate by commutation and anticommutation.
+On the even space I (2.10),(2.11) give
+\[
+ \|(1-\one_{\{0\}}(\mathscr Q_k))u\|\le C\|m_r \mathscr Q_k u\|,\qquad k\ge1 .
+\]
+This proves injectivity after projection for large $N$, then large
+$k$. Use invariant cutoffs and compact equivariance throughout.
+It suffices to project to the \emph{diagonal} circle since actual
+zeros are $C$ singlets. Formula~\eqref{eq:tilt} transports these
+representations to $k=1$.
+
+\subsection{The field at infinity}
+
+We need an exterior lower bound $c_jw$ on $r>A_j/w$ at $k=1$ for
+small $w$, and a positive exterior bound uniform in $k\ge1$ at
+each fixed sufficiently small $w$. Suppose either fails. By squared
+dyadic partition we have unit tests on $r\asymp S$, $S w\to\infty$,
+with $\|\mathscr Q_{k,w}u\|=o(w)$. In the first case take $w\to0$ or pass
+to a positive limit. The cone $T_0>d_0r$ has unperturbed bound
+$c_{d_0}k$ by I (A.2)--(A.4), surviving the small field. Taking
+$d_0$ small and using the homogeneous ordinary equations gives a
+separated ordinary patch of positive mass as in I, appendix A.
+Fixed angular cutoffs cost $O(1/S)$ and add a bounded term to
+$Ju$. Keep the original sign $\epsilon$. After localization and
+normalization I (A.6),(A.7) give
+$\|(|F_{\rm rt}|+|x|)u\|\le C$ for the root coordinates $F_{\rm rt}$.
+
+The field must be tested horizontally, since its contraction
+with the covariant momentum shift can be large. For the full orbit
+map $L_z$ put
+\[
+ A=L_z^*L_z+e_0,\qquad q=A^{-1}L_z^*V,\qquad W=V-L_zq
+\]
+with $e_0>0$ or zero on a uniformly free patch. In the distinguished
+ordinary slice $S|\xi_\perp|\le C|L_z\xi|$ on the two tilt components
+of a generator. Diagonal adjoint variation is due only to tilts
+acting on roots. Hence
+\[
+ |(V,L_z\xi)|\le C(|F_{\rm rt}|+|x|)|L_z\xi|,\qquad
+ |L_z q|+\sqrt{e_0}|q|\le C(|F_{\rm rt}|+|x|).
+\]
+The expectation of $\{\mathscr Q_k,c_{\rm kin}(W)/m_r\}$ is bounded in
+absolute value by a constant times the integral against $|u|^2$ of
+\begin{equation}
+ \frac{1+|q|+\|A^{-1/2}\|\,|L_zq|}{S}
+       +k e_0\frac{|\sigma|}{S}|q| .
+ \label{eq:orbit}
+\end{equation}
+Indeed the orbital derivatives are $J$ and gauge generators minus
+bounded spin matrices, with coefficients on the left. If $J$
+hits a noninvariant cutoff there is an additional $O(1/S)$
+in the expectation by Cauchy--Schwarz on the enlarged patch,
+since the localized norm is bounded below. Only
+$k(W,L_z\sigma)/m_r$ survives from multiplication, and $L_z^*W=e_0q$.
+For derivatives use
+$A\,dq=L_z^*(dV-dL_z\,q)+(dL_z)^*W$.
+The last term after applying $L_z A^{-1}$ is bounded using
+$|T_\xi W|\le C(|L_z\xi|+|\xi|\,|L_zq|)$ for the linear gauge
+action $T_\xi$, since the rotation commutes with that action.
+
+In the perturbed anticommutator the additional term divided by
+$\epsilon w$ has expectation bounded below away from zero since
+$|V|\gtrsim S$ and $\||W-V|u\|\le C$. For $k=1$, $w\to0$, set
+$e_0=1$. The full $T_0$ exterior bound of I, appendix A persists
+by bounded perturbation. Apply it to $T_0u$ cut off below a fixed
+large value. This gives $\|T_0u\|\le C(1+S\,o(w))$, making
+\eqref{eq:orbit} $o(w)$. At fixed positive $w$ and bounded $k$
+take the shell limit first, then $e_0\to0$, since the last term
+is $O(k\sqrt{e_0})$. If $k\to\infty$, I (A.7) forces
+$|x_i|\to\sqrt2$ in probability. Cut both lengths to $[1/2,3]$
+with bounded derivative supported on a transition of vanishing
+mass. Now the tilt bound and the two diagonal actions on $x_i$
+give $L_z^*L_z\ge c_0$, and $e_0=0$ works. All three cases give
+a contradiction.
+
+The exterior estimate and local ellipticity imply Fredholmness
+by the compact remainder bound. In the original variables, divide
+back by $\sqrt a$. The FI change is bounded, and the auxiliary term
+is $\epsilon w\,c_{\rm kin}(V_{\rm old})/
+(\sqrt a\sqrt{a+r_{\rm old}^2})$, norm continuous on compact
+positive parameter intervals. This proves index constancy.
+
+\subsection{Keeping a possible partner}
+
+At $k=1$ multiply the field by $\chi(\sqrt w r)$, zero up to one
+and one beyond two. Call the new operator $A_w$. This is a relatively
+compact change at each fixed $w$ and leaves the exterior bound
+unchanged. We claim
+\begin{equation}
+             \|A_w v_-\|\ge c_j w\|v_-\|\qquad(z_C=-1).
+ \label{eq:oddpair}
+\end{equation}
+Otherwise the exterior estimate gives discrete spectrum below the
+squared exterior threshold by local compactness. Take a normalized
+odd eigenvector there with eigenvalue $\lambda^2=o(w^2)$, and
+keep the exact pair
+\[
+ A_wv_-=\lambda v_+,\qquad A_wv_+=\lambda v_-,\qquad
+ v_+=0\ \text{if }\lambda=0 .
+\]
+Here $\|v_+\|\le1$. I (2.10) bounds the norm of $v_-$ inside
+$\delta/w$ by $C(\delta+w)$. Outside $N/w$ it is $O(1/N)+o(1)$
+by exterior cutoff for $N$ sufficiently large. Odd norm survives
+in an annulus of scale $S=1/w$.
+
+The cone estimate leaves $T_0/S\to0$ there. Apply the comparison
+of section~\ref{sec:ordinary} with unit level to the doubled
+vector. Its unperturbed right side is a matrix of size $O(1/S)$
+times the same vector, commuting with scalar weights. In particular
+it is absorbed in the exterior fundamental estimate of I (A.7)
+used for the weighted cutoff in I (C.5). Thus the bounds on every
+fixed polynomial weight in $x$ apply to the pair and to $S \mathscr Q_1$
+of the pair. The rough square gives I (C.6) and the derivative bounds
+with these weights. The complementary estimate I (C.7) and the
+displaced connection cancellation in I (C.8) then give
+$D A=G^*\mathscr Q_1(v_-,v_+)+O(S^{-3/2})$ with $G$ the fast vacuum
+placement. An arbitrary small residual in unweighted norm would
+not justify this step.
+
+The two one-colour squares and the four-plane square add. Since
+$\|D A\|=O(1/S)$, the two separate Gauss laws and the one-colour
+gap of \appS~section 24 at level one leave only the two simple
+lines up to $O(1/S)$. That comparison uses one free orbit and
+twelve oscillator pairs. Its ground line has $J=0$. The remaining
+scaled four-plane derivative is bounded. The field after scaling
+tends on these sections to $\epsilon c_b(Ib/|b|)$ and $S\lambda\to0$.
+The ordered cover with half measure and the overlap estimates of
+I (C.8) preserve the norm. At pure ordinary separation the flat
+root vacuum admits the full simultaneous quaternionic rotation,
+so its parallel lift has trivial character. The residual $\eta$
+labels have no left rotation. Pass finite rotations across these
+overlaps before taking generators. In this way the weight equation
+survives without differentiating an error in the frame. By local Rellich and exhaustion the
+odd limit, in rescaled $b$, is a nonzero $L^2$ solution of
+\[
+ (c_b(p_b)+\epsilon c_b(Ib/|b|))F=0,\qquad
+ ((Ib,p_b)+S_\psi)F=jF .
+\]
+Removing the origin in this equation costs $O(\delta)$ on fixed
+tests by dimension four. The free estimate now gives $F\in H^1$.
+In the frame $n=b/|b|,In,e',Ie'$ the spin $S_\psi$ is $-i$
+times the sum of the Clifford products on the two planes. The cross
+term in the square is
+\[
+  |b|^{-1}\left(|j|+\epsilon(S_\psi+i c_b(n)c_b(In))\right).
+\]
+The first spin plane cancels and the other has norm $1/2$.
+By four-dimensional Hardy the square is bounded below in form by
+$(\|\nabla F\|^2+\|F\|^2-\|\nabla F\|\|F\|)/2$, a contradiction.
+
+By polar decomposition \eqref{eq:oddpair} also bounds the even
+complement of the kernel. On $F\subset \mathcal K_j$ in \eqref{eq:countchain}
+the moved field costs $o(w)$ uniformly by finite dimensionality.
+Projection to $\ker A_w$ is injective there. The odd kernel vanishes,
+which proves the first inequality of \eqref{eq:countchain}.
+\subsection{Removing the field on the surface}
+
+Return to the full field at fixed $w$. By exterior cutoff a unit
+Cartesian zero has norm $O_w(1/N)$ beyond $2N$, uniformly in $k$.
+Thus the compact comparison of I, appendix B.1 after (B.3) preserves
+simultaneous orthonormal families as $k\to\infty$. In that comparison
+reduce the orbital term by Gauss before dropping the tangential
+kinetic square. In the form divided by $k$ the error on a tube of
+radius $2\delta$ is bounded by $C\delta$ times the bounded normal
+second moment in $\sqrt k\,n$, plus a term tending to zero.
+The bounded field makes a vanishing error in this divided form.
+Take $k\to\infty$ and then $\delta\downarrow0$ to remove the
+complement by the normal gap. Against the ground columns the
+bounded field contributes exactly its foot compression in the limit.
+The derivative error tends to zero in $H^{-1}$ and the remaining
+sources are locally bounded in $L^2$, giving strong local compactness
+by the first-order elliptic estimate into $H^{-1}$.
+The even kernel dimension bounds the index from above. This proves
+the middle inequality in \eqref{eq:countchain}.
+
+Only even surface vectors are needed as $w\to0$. On the ordered
+flat end put $r_b=|b|$, $D=c_b(p_b)$,
+$Z_w=D+\epsilon w c_b(Ib)/r_b$. Here $C$ acts by parallel left
+spin on the first spinor, so $S_\psi=0$ on the even part.
+On the conjugate spinors the two circle actions cancel in the
+flat frame, as in I, appendix B.2.
+The cross term in the \emph{weighted} norm is now
+\[
+ \epsilon w\{D,r_b c_b(Ib)\}
+      =w r_b(|j|-\epsilon i c_b(n)c_b(In)).
+\]
+The derivative falls on $r_b$ instead of its inverse. This explains
+the change of radial sign. Using I (C.2) gives
+\begin{align}
+ \|r_b Z_w v\|^2
+ &\ge\|r_b Dv\|^2+\tfrac12 w^2\|r_b v\|^2
+                         -\tfrac12 w\|v\|\|r_bv\|\nonumber\\
+ &\ge\tfrac14(\|v\|^2+w^2\|r_bv\|^2).
+\end{align}
+Commuting $r_b$ through $D$ controls $\|r_b\nabla v\|$ as well.
+Use the equivariant end chart of ref.~\cite[proposition 3.2]{W3}
+for two singleton groups. There $m_r/r_b\to1$, the rotation is
+linear, and the derivative and connection errors of order
+$O(r_b^{-2})$ are absorbed far out uniformly in small $w$.
+Cut on at $N$ and remove the outer cutoff by square integrability
+at each $w$. The exterior norm beyond $2N$ is controlled by the
+norm between $N$ and $2N$. Local compactness as $w\to0$, then
+$N\to\infty$, preserves any fixed finite orthonormal family.
+This proves the last inequality.
+
+\subsection{The character}
+
+For the resolved kernel use ref.~\cite[theorem 1.1, (7) and
+section 8.4]{W3} with two points, two exterior factors and zero
+determinant exponent. Its antiholomorphic degree is one, hence $C$ even.
+To fix conventions let $h$ rotate points, with function character
+$t=h^{-1}$, and use $x$ here for the spatial torus. The ordinary
+half-form contributes $t$. Each conjugate spinor contributes
+$u_i^{-1}\Lambda^\bullet_{u_i/t}T^{*1,0}M$ in the handle torus
+variables $u_i$, since the inverse parallel left rotation cancels
+the geometric one on the two parallel lines. Thus the prefactor
+is $t/(u_1u_2)$ as in that theorem. The real level in complex
+ADHM units is twice the quaternionic level. Dividing complex
+coordinates by $\sqrt2$ gives the unit convention of
+ref.~\cite{II}, with real metric twice the real part of its
+Hermitian metric and the corresponding unitary density identification.
+
+For example, the three ordinary spin indices for the trivial,
+doublet and symmetric-square holonomy twists can be checked by
+putting $d=h/v+h/w'$ and
+\[
+ B(v,w')=\frac{h^{-1}(1,d,d^2-1)}
+                   {(1-v^{-1})(1-(w')^{-1})}.
+\]
+The two fixed points minus the free ordered end give
+\begin{align*}
+ &B(x^2,h^2/x^2)+B(x^{-2},h^2 x^2)
+       -\tfrac12\{B(hx,h/x)+B(-hx,-h/x)\}\\
+ &\hspace{25mm}=(0,-1,-(h+h^{-1})(x^2+1+x^{-2})).
+\end{align*}
+The simultaneous minus acts also on the doublet. Each exterior
+factor is the doublet plus two trivial representations with
+characters $u_i^{\pm1}$. Reversing the ordinary chirality sign,
+the unsigned character in the integral representation ring is
+\[
+ (h+h^{-1})(x^2+1+x^{-2})+u_1+u_1^{-1}+u_2+u_2^{-1}.
+\]
+Here a Hermitian weight $m$ gives $h^{-m}$. Together with
+\eqref{eq:countchain} and equivariance of the injection this proves
+\eqref{eq:ten} at every positive level.

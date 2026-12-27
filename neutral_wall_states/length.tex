@@ -1,0 +1,287 @@
+\section{Finite length without an energy gap}\label{sec:length}
+
+For a sequence of unit zeros the equation $Q_0 u_a=-a c u_a$ puts
+any weak limit in $\ran P_0$. Even the norm of this limit is unknown.
+It is instructive to take the two directions of convergence separately.
+
+\subsection{A zero confined to the wall?}
+
+Write $T_0^2=|\sigma|^2+|Y|^2$. We use two estimates from I, appendix A.
+In physical variables the exterior bound at the end of that appendix
+is $\|Q_a v\|\ge c_*a\|v\|$ on $T_0>A/a$, uniformly for $0<a\le1$.
+It holds on supported graph tests. The weaker cone bound used just
+below follows already from the moment test of I (A.3). On $r\asymp S$,
+$T_0>d_0r$, select a large component of $\sigma,Y$. Use the identity
+if both eigenvalues have large modulus, otherwise the separated
+large eigenprojector. On unit tests with supercharge norm $E$ the selected
+moment costs $O_{d_0}(E^2/S^2+1/S)$ by I (A.2). The projector derivative
+costs $O_{d_0}(1/S)$ but the FI contribution is at least $a$.
+This gives the bound beyond a sufficiently large multiple of $1/a$.
+The full exterior bound deals also with ordinary separations much
+larger than $T_0$, by using the two diagonal Gauss constraints separately.
+
+On odd vectors the estimate we need is
+\begin{equation}
+ \|(a^{-1}+r)^{-1}v\|\le C\|Q_a v\|,\qquad 0<a\le1 .
+ \label{eq:oddinv}
+\end{equation}
+Indeed put $M=B_*/a$ and $w=\min(1,M^2/r^2)$. The weighted twisted
+rotation argument of I (A.5), unchanged since the new term drops out
+of this identity, gives
+\[
+ \int(w-|rw'|\beta)|v|^2\le C\|Q_av\|\|rwv\|,\qquad
+ \beta^2 r^2=|\sigma|^2+|X|^2/16+|Y|^2/4 .
+\]
+Every odd circle weight has modulus at least one. Sum over the
+weights using the common squared form. Choose $d_0$ small so that
+$2\beta<3/4$ for $T_0<2d_0 r$. On the remaining bad set
+$r>M$, $T_0\ge 2d_0 r$ the integral of $w|v|^2$ is at most
+$C_{d_0}a^{-2}(\|Q_av\|^2+M^{-2}\|\sqrt w v\|^2)$
+by the cone bound on $\sqrt w v$ with slightly enlarged support.
+Take $B_*$ large and absorb, using $rw\le M\sqrt w$.
+By duality against the odd domain, on even vectors
+\begin{equation}
+ \|(1-P_a)v\|\le C\|(a^{-1}+r)Q_a v\| .
+ \label{eq:dual}
+\end{equation}
+Only the closure of the range of $Q_a$ is used.
+
+Now let $\phi\in\ran P_0$. Since $c\phi$ is odd it is orthogonal
+to that kernel. Choose even graph vectors $\xi_j$ with
+$Q_0\xi_j\to-c\phi$. Let $j=j(a)$ increase so slowly that
+$a\|\xi_j\|\to0$. Then
+\[
+ u=\phi+a\xi_j\to\phi,\qquad Q_a u=o(a).
+\]
+Keep $u$ up to $1/a$ and cut it off by $2/a$. The derivative costs
+$O(a)\|\one_{r>1/a}u\|=o(a)$. On this support the weight in
+\eqref{eq:dual} costs at most $3/a$. Thus $P_a\phi\to\phi$.
+On the orthogonal complement use $P_aQ_0\xi=-aP_a c\xi$ and density.
+This proves strong convergence of the full projection.
+
+A wall zero has Higgs weight zero, so $N_a\phi\to\phi$. Five orthonormal
+wall zeros would give five independent vectors in the positive four
+for small $a$. The upper bound is proved. It still allows an empty
+wall kernel.
+
+\subsection{Transporting a ground state}
+
+The complex supercharge $q_a=(Q_1(a)+iQ_I(a))/\sqrt2$ satisfies
+$q_a^2=0$ and $q_b=q_a+(b-a)[q_a,f]$. Its minimal and maximal
+domains agree by radial cutoff, local smoothing and averaging.
+At nearby positive levels put
+\begin{equation}
+ T_{ba}u=P_b e^{-(b-a)f}u,\qquad
+ \widetilde T_{ba}u=P_b e^{(b-a)f}u,\qquad u\in\ran P_a .
+ \label{eq:tilt}
+\end{equation}
+These operations are local in the parameter. I (2.9) supplies both
+exponentials uniformly near every positive level. Before projection
+the first vector is closed, the second coclosed. The discarded parts
+therefore belong respectively to the closures of the exact and coexact
+ranges. In particular $\widetilde T_{ba}^{\,*}T_{ba}=1$.
+The same argument gives composition. Move the last exponential onto
+a final test zero. It becomes coclosed at the intermediate level
+and pairs to zero with the discarded exact part. Subdivide along the
+positive axis. Returning to the initial level gives the two
+inverse identities, even before finiteness is known.
+
+For a single choice of $q$ on \emph{all} weights we obtain
+\begin{equation}
+ T_{ba}\big|_m=(b/a)^{m/2}U_{ba}\big|_m ,
+ \qquad U_{ba}\ \text{unitary}.
+ \label{eq:norm}
+\end{equation}
+Indeed the squared norm of the negative tilt before projection
+on a unit vector at $a$ is $1+(b-a)m/a+O((b-a)^2)$ by
+\eqref{eq:ward}. For the other tilt the sign reverses. Their pairing
+after projection bounds the first projected norm from below by the
+reciprocal of the second. Subdivision on compact intervals gives
+\eqref{eq:norm}. Weight is preserved since $f$ is invariant under
+the circle. This also proves the label transport used in
+appendix~\ref{app:count}.
+Let $E_a,F_a$ project onto the closures of the ranges of $q_a$
+and $q_a^*$ respectively. On a ground vector $u_a$ of any weight,
+the two first-order
+tests at $b=a+\epsilon$ read
+\begin{align}
+ E_b u_a&=-\epsilon E_b f u_a+O(\epsilon^2),&
+ F_b u_a&=\epsilon F_b f u_a+O(\epsilon^2).
+\end{align}
+In particular the vector is within $O(|\epsilon|)$ of the new
+kernel. On exact vectors at $a$, $E_b$ tends strongly to the identity
+by applying $q_b$ to fixed graph vectors and taking closures. The
+same reasoning works for $F_b$ on coexact vectors. Orthogonality
+and the two tests now give strong continuity on the whole space.
+Now restrict to weight zero. Then $P_b f u_a=O(|\epsilon|)$ by the two-sided distance estimate
+on the neutral spaces and $P_a f u_a=0$. Thus $T_{ba}u_a$ differs
+from $P_bu_a$ by $O(\epsilon^2)$. In this frame
+\begin{equation}
+ \partial_a u_a=(E_a-F_a)f u_a,\qquad
+ P_a\partial_a u_a=0,\qquad
+ \boxed{\ \|\partial_{\log a}u_a\|=\|af u_a\|\ } .
+ \label{eq:speed}
+\end{equation}
+Local continuity of $f u_a$ follows by exponential truncation.
+We have obtained parallel transport without a contour around the
+zero eigenvalue. The opposite critical exponentials needed to
+pass directly from $a$ to zero have never been used.
+
+\subsection{The estimate that makes the length finite}
+
+Set $R=1/a$ and fix $0<d<1$. For a transported neutral unit vector put
+\begin{equation}
+ M_d=\|(r/R)^d u_a\|,\qquad V_a=M_d^{-1}u_a .
+ \label{eq:divide}
+\end{equation}
+By I (C.1) the moment is finite. In particular $\|V_a\|$ may grow.
+On fixed compact annuli in the coordinates $z/R$ its norm stays
+bounded. We will prove the following statement.
+\begin{lemma}\label{lem:annuli}
+Every local weak limit off the origin of the measures $|V_a|^2\,dz$
+pushed forward by $z\mapsto z/R$ is supported on $s/R=0$.
+\end{lemma}
+
+We indicate which comparisons enter the lemma. They apply to
+$V_a$ locally, with bounded norm on enlarged annuli and a supercharge
+error $O(1/R)$ after localization. The global triplet conclusion
+of \appS~(238) would require a different representation.
+\begin{itemize}
+ \item For ordinary separation, use the local four-plane
+ comparison of I, appendix C. Section~\ref{sec:ordinary} retains
+ both one-colour operators and proves the relative moment bound.
+ \item When both scalar eigenvalues go out together, the frozen
+ supercharge estimates of \appS~(84)--(86) and section 38 leave
+ two fundamental excitations. Section~\ref{sec:rotation}
+ tests their allowed Higgs weights on both colour representations.
+ \item For distinct eigenvalues use \appS~(158)--(169) on
+ separated patches. In section~\ref{sec:escape} and
+ appendix~\ref{app:collision} we check the zero-weight comparison,
+ the trace of the inner solution and the weak boundary current.
+ The trace expansion and the estimate on its transfer are
+ \appS~(24),(181),(186). The fixed-weight test in C.1 and
+ the unprojected test in C.3 justify using them here.
+ \item At equal eigenvalues the moving projection and its domain
+ require appendix~\ref{app:connection}. We extend the angular
+ calculation of \appS~(58)--(61) to the actual moving
+ coefficients. Near loss of rank we use the shell and cell
+ selections of \appS~(205),(206). The first uses a vanishing
+ radius-weighted defect to find a shell. The second needs
+ only a bounded scaled defect before subdivision. The latter therefore applies also
+ at a row size comparable with $R$. Appendix~\ref{app:widths}
+ rechecks \appS~(224)--(230) in this regime and proves
+ \eqref{eq:gain} with the enlarged norm after subdivision.
+\end{itemize}
+
+Here is why this particular exclusion suffices. The exterior
+$T_0$ estimate applied to $V_a$ with a cutoff rising on
+$A<aT_0<2A$ gives
+\[
+ \|\one_{aT_0>2A}e^{c_*'aT_0}V_a\|\le C_A .
+\]
+Use a clipped exponential with $c_*'$ small enough for absorption.
+The inner cutoff costs $O_A(a)$ because $ar>A$ there.
+On $ar<\eta$ the norm of $af V_a$ is at most
+$\sqrt2\eta^{1-d}$. Remove $aT_0>B$ by the exponential, and
+$ar>D$, $aT_0\le B$ at cost $\sqrt2 B D^{-d}$. On the intervening
+compact annulus lemma~\ref{lem:annuli} applies. Hence
+\begin{equation}
+ \|af u_a\|=o(M_d).
+ \label{eq:small}
+\end{equation}
+
+We also need the relative moment bound
+\begin{equation}
+ \|(ar)^p u_a\|\le C_{d,p}M_d,\qquad d<p<1 ,
+ \label{eq:relative}
+\end{equation}
+proved below. Differentiate a \emph{bounded} multiplier first.
+Let $w=\min((ar)^d,D^d)$ and $N=\|wu_a\|$. The omitted squared
+tail is at most $C_{d,p}^2D^{-2(p-d)}M_d^2$ by \eqref{eq:relative}.
+At fixed $D$, with $t=\log a$,
+\begin{equation}
+ \left|\frac{d\log N}{dt}
+   -d\frac{\|\one_{ar<D}wu_a\|^2}{N^2}\right|
+ \le D^d\frac{\|af u_a\|}{N}.
+ \label{eq:derivative}
+\end{equation}
+The exceptional sphere has measure zero and the difference quotients
+of the multiplier in $t$ are bounded. Given $0<b<d$, choose $D$ large,
+then $a$ small. The derivative exceeds $b$. Integrating towards
+\emph{decreasing} $a$ gives $M_d=O_b(a^b)$. Equations
+\eqref{eq:speed} and \eqref{eq:small} now give an integrable speed
+$o(a^b)$ in $t$. The endpoint is a unit vector with error $o(a^b)$,
+and closedness of $Q_0$ gives the wall equation. Apply this to an
+orthonormal frame. The upper bound proved above makes the four
+limits exhaustive, proving norm convergence of $N_a$. Taking $a=1/D$
+gives $\|\one_{r>D}u_0\|=O_b(D^{-b})$. Increase $b$ slightly
+before summing on dyadic shells for the claimed wall moments.
+\subsection{Ordinary separation}\label{sec:ordinary}
+
+We give the two uses of the ordinary end together. At scale $S\to\infty$
+with bounded norms on enlarged fixed annuli, I (A.2) on cutoffs
+implies the homogeneous potential equations on the support of
+limiting measures. In particular $x/S\to0$ and nonzero $B/S$ is
+commuting. For the ordinary moment equation one can see this in
+complex coordinates. The row kills the column and its two matrix
+translates by tracing the commutator equation against $1,B_1,B_2$.
+If the column generates the two-plane the row vanishes, and if
+it generates a line, the trace of the real equation on that line
+forces the column to vanish. The total trace then removes both.
+Commuting matrices at zero real moment are simultaneously normal.
+
+On an ordered separated patch let $b$ be the ordinary Cartan
+four-vector, $|b|\asymp S$, $r\le C S$. Use I (C.2)--(C.8) with
+$0<a\le1$. After absorbing the slice density, the local amplitude
+$A$ on the displaced root vacuum preserves norm up to $o(1)$.
+For $D=c_b(p_b)+P^{(1)}+P^{(2)}$, where $c_b$ is the ordinary
+symbol and $P^{(i)}$ the full one-colour supercharges, one has
+\begin{equation}
+ S D A=o(1),\qquad \|A\|\le\sqrt2\||b|D A\|
+ \quad\text{for compact tests in the second assertion}.
+ \label{eq:ordinary}
+\end{equation}
+The equation is interior. Cutoffs add their slow symbols. The comparison
+requires only bounded enlarged local norms of the solution. In
+particular the translated vacuum connection in (C.8) gains a half
+power from the two-row bound on the product of fundamental amplitudes,
+and the two spin contractions cancel the derivative of the density.
+Thus the local error before scaling is $O(S^{-3/2})$. Changes between
+ordered patches cost $o(1)$ in norm, enough on differentiating the
+partition. The inequality follows also by duality from four-dimensional
+Hardy since $D^2$ is a sum of squares. The range is dense by the
+free four-plane, with the whole self-adjoint spectator retained.
+Spectral truncation of its square justifies the product calculation.
+
+If \eqref{eq:relative} failed, distribute unit mass among dyadic
+shells of $r/R$ in proportion to their squared $p$-weighted norms.
+Every fixed initial segment has mass tending to zero by the lower
+moment. For probabilities $p_j$, the $p_j$-average of
+$\sum_l2^{-2\epsilon|l|}p_{j+l}/p_j$ is bounded by the geometric
+sum. Select $S=2^j R$ with $j\to\infty$ and this ratio sum bounded.
+Normalize now by the unweighted central shell norm. Shifted norms
+are bounded by $C2^{-pl+\epsilon|l|}$, with $p+\epsilon<1$.
+On each fixed enlarged annulus $T_0/S\to0$ in probability by the
+exterior estimate, since cutoff errors are $O(1/S)=o(a)$.
+Only ordinary patches remain.
+
+In $y_b=\log(|b|/S)$ multiply $A$ by
+$\exp(-\alpha\,{\rm dist}(y_b,I))$ with $p+\epsilon<\alpha<1$,
+where the fixed interval $I$ contains the surviving central mass.
+Cut at both ends of a larger interval. A cutoff on the diagonal
+spectators beyond a sufficiently large fixed multiple of $S$ costs
+$o(1)$ on that interval by the same exterior estimate. In
+\eqref{eq:ordinary} absorb the weight derivative at cost $\alpha$.
+First pass to the scale limit, then exhaust the interval. Both
+end errors vanish by the shifted bounds. This contradicts the
+central mass and proves \eqref{eq:relative}.
+
+At $S=R$ apply the same argument to $V_a$. On a fixed log interval
+cut off the diagonal spectators at $J R$. The omitted norm is
+$O(J^{-d})$ and the scaled extra derivative costs $O(J^{-1-d})$.
+Send $R$ to infinity, then $J$ to infinity. Norms on unit log
+intervals starting at $y_b$ are bounded by $C e^{-d y_b}$ by
+projection and $r\ge |b|$. The constant here is uniform even though
+the local comparison errors need only tend to zero on fixed intervals.
+Use $d<\alpha<1$ and exhaust the log intervals last. We have proved
+that the measures in lemma~\ref{lem:annuli} have $B/R=0$.

@@ -1,0 +1,197 @@
+\section{A sudden switch and a two-outcome measurement}\label{sec:experiment}
+
+Take theorem~\ref{thm:main} for the moment. Use the same initial
+unit vector $u\in\ran P_a$ throughout one experiment. Its neutral
+probability is $z_{\neu}=\|N_au\|^2$. For any vector $v$ write
+$\nu_v(B)=\|\one_B(H_0)v\|^2$.
+
+\subsection{Where the energy goes}
+
+Immediately after the switch $Q_0u=-ac u$. Since $Q_0$ commutes
+with the spectral projections of its square, the form identity
+\begin{equation}
+ E\,d\nu_u(E)=a^2d\nu_{cu}(E)
+ \label{eq:sizebias}
+\end{equation}
+holds on the entire energy axis, including zero. This extends the
+triplet experiment of I (3.15). In particular $\int E\,d\nu_u=a^2$.
+The operation $c$ keeps the position density fixed. It turns a
+measurement of the fraction of energy received by a band into an
+ordinary probability measurement.
+
+First take a neutral preparation $u_a$ converging in parallel phase to
+$u_0$. The probability $p(a)$ of staying in the ground space is the
+same for each unit vector in the four. In fact
+\begin{equation}
+ N_a P_0 N_a=p(a)N_a,\qquad P_0 P_a P_0=p(a)P_0 .
+ \label{eq:return}
+\end{equation}
+The two compressions are scalar by handle symmetry. Their traces
+agree since the charged spaces are perpendicular to the wall kernel.
+This also answers the reverse experiment. Switching on $a$ in any
+unit wall ground state gives exactly the same probability of remaining
+a ground state. Reciprocity of this one number requires no claim
+about all positive energies.
+
+Put $\mu_*=\nu_{cu_0}$. It is independent of the choice of unit
+wall state. It has no atom at zero since $cu_0$ is odd. Moreover
+\begin{equation}
+ \left\|a^{-2}E\,d\nu_{u_a}-d\mu_*\right\|_{\rm TV}
+ \le 2\|u_a-u_0\|=o(a^b)\qquad (0<b<1).
+ \label{eq:odd}
+\end{equation}
+Here the norm is the mass of the absolute variation. The inequality
+follows by testing bounded functions of $H_0$. Thus the share of the
+mean in \emph{every} window $[0,h(a)]$ shrinking to zero tends to
+zero, even though $p(a)\to1$. In a fixed band $0<l<h<\infty$,
+\begin{equation}
+ \nu_{u_a}([l,h])=a^2\left(\int_{[l,h]}\frac{d\mu_*(E)}{E}+o(1)\right).
+ \label{eq:fixed}
+\end{equation}
+The coefficient can be measured on a single fixed odd source.
+No continuity assumption at either endpoint is needed.
+
+Some such band has positive mass for $\mu_*$. Consequently
+$1-p(a)\ge c_0 a^2$ for small $a$, whereas
+$1-p(a)=\|(1-P_0)u_a\|^2=o(a^{2b})$ for every $b<1$. In the units
+of \eqref{eq:charges},
+\begin{equation}
+ \lim_{a\downarrow0}\frac{\log(1-p(a))}{\log a}=2 .
+ \label{eq:log}
+\end{equation}
+This leaves the prefactor open. As a check, taking $a=\sqrt x$
+in \eqref{eq:sizebias} gives $\nu_{cu_a}([0,x])\le1-p(a)$.
+Adding the error on the projected \emph{vectors} before squaring
+gives $\mu_*([0,x])=o(x^b)$ for every $0<b<1$.
+The positive spectral part in this calculation could contain several
+channels. We have used no scattering assumption for the neutral states.
+
+\subsection{Separating the two components}
+
+For a charged input the law of $x=E/a^2$ tends weakly and in first
+moment to
+\begin{equation}
+ \frac{2\,dx}{\pi\sqrt x(1+x)^2}\,,\qquad x>0 .
+ \label{eq:charged}
+\end{equation}
+This is I, theorem 3.1 at $\xi=0$, with its error tending to zero
+by proposition 3.2 and theorem 4.3 there. The hypotheses are the
+two multiplets in \eqref{eq:ten}, exactly at positive binding.
+Opposite weights have no cross term for $H_0$ and the laws agree
+on the two triplets. In particular the limiting fraction of the
+mean below the mean is
+\begin{equation}
+ \frac4\pi\int_0^1\frac{t^2\,dt}{(1+t^2)^2}
+                  =\frac12-\frac1\pi ,
+\end{equation}
+whereas it vanishes for a neutral input. Allowing a higher cutoff
+gives complete separation.
+
+\begin{proposition}\label{prop:binary}
+Choose $h(a)\to0$ with $h(a)/a^2\to\infty$, and write
+$G_a=\one_{[0,h(a)]}(H_0)$. In operator norm,
+\begin{equation}
+ \|(c G_a c)P_a-C_a\|\longrightarrow0,\qquad
+ \|(c(1-G_a)c)P_a-N_a\|\longrightarrow0 .
+ \label{eq:binary}
+\end{equation}
+In particular, uniformly on the chamber unit sphere,
+\begin{equation}
+ \nu_u(\{0\})=z_{\neu}p(a),\qquad
+ \frac1{a^2}\int_{(0,h(a)]}E\,d\nu_u(E)=1-z_{\neu}+o(1).
+ \label{eq:sum}
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+The neutral error $\|G_a c N_a\|$ tends to zero by \eqref{eq:odd}.
+Convergence of the first moments in \eqref{eq:charged} gives tightness
+of the energy-weighted laws in $x$, by truncating the first moment
+at any fixed large $x$ before increasing the cutoff. Hence
+$\|(1-G_a)c C_a\|\to0$ by \eqref{eq:sizebias}. The two errors have
+orthogonal inputs and orthogonal outputs. The norm of their difference
+is their maximum. Multiplication on the left by $c$ proves
+\eqref{eq:binary}, and \eqref{eq:return} gives the atom.
+\end{proof}
+
+For the probabilities, apply $c$ and ask whether the energy is at most
+$h(a)$. For the amplitudes, make the ideal projective measurement with
+these two outcomes and act by $c$ again. The two \emph{unnormalized}
+outputs approach the original charged and neutral parts. Resolving
+all the energies inside a bin and then forgetting the record could
+destroy this coherence. The measurement does not determine a phase between outcomes.
+
+There is a physical qualification to the word \emph{superposition}.
+The product of $z_C$ with $-1$ in the handle group fixes all
+bosons and negates all four Clifford families. On the irreducible
+spin module it is therefore fermion parity up to an overall sign.
+By \eqref{eq:ten} the six and the four have opposite parity,
+although both are $C$ even. The probabilities apply directly to
+mixtures. To prepare both amplitudes coherently in one total
+parity sector, use a spectator fermion and encode $u$ as
+\[
+ C_a u\otimes |0\rangle+N_a u\otimes |1\rangle .
+\]
+Here the two reference states have opposite parity and equal
+energy. If $d$ is a spectator Majorana with $d^2=1$ anticommuting
+with $c$, the even involution $icd$ conjugates each spectral
+projection of $H_0$ exactly as $c$ does. Thus \eqref{eq:binary}
+holds on the encoded inputs. The four cycle amplitudes of
+section~\ref{sec:classes} already have a common parity.
+
+The bounded test tolerates
+errors tending to zero in the norm of the input vector. The energy
+identity on the original state and the exponent~\eqref{eq:log} refer
+to exact preparations. A small fixed truncation error can exceed the
+entire signal in \eqref{eq:fixed}.
+\subsection{A detector that stays put}
+
+Let $\chi_D=\one_{\{r<D\}}$ with $0<D<\infty$. The radius is in
+configuration space. The following observation is uniform even over
+arbitrarily long times after release:
+\begin{equation}
+ \sup_{t\in\R}
+ \left|\|\chi_D e^{-itH_0}u\|^2-p_D z_{\neu}\right|=o(1),\qquad
+ p_D=\tfrac14\Tr(\chi_D P_0),\quad 0<p_D<1 .
+ \label{eq:local}
+\end{equation}
+Indeed $P_0\chi_D P_0=p_D P_0$ by handle symmetry. Each nonzero
+wall wavefunction has positive mass inside and outside the ball by
+analytic ellipticity in the original variables. One can see analyticity
+directly. Write the equation as a constant Dirac derivative equal to
+a quadratic matrix times the spinor. Between two concentric balls take
+$n$ equal steps in radius. The free gradient estimate with cutoff on
+each step costs $O(n)$, and Leibniz on a differentiated quadratic
+term costs at most $C(1+n+n^2)$ on the three successive derivative
+orders. Induction gives $(Cn)^n$ for derivatives of order $n$ on the
+smaller ball in $L^2$, starting with the larger ball norm. Interior
+Sobolev then gives the local factorial bound.
+
+The operator $K_D=\chi_D(1+H_0)^{-1/2}$ is compact by the same local
+first derivative estimate and Rellich compactness. The local positive
+part below $\delta$ is bounded in norm at every time by
+$\|K_D(1+H_0)^{1/2}\one_{(0,\delta]}(H_0)\|$, tending to zero by
+compactness and strong convergence of the self-adjoint right factor.
+Above $\delta$ it costs at most $a/\sqrt\delta$ by the mean. Send
+$a$ to zero first. This proves \eqref{eq:local}. In fact, on the
+neutral space the full displacement from the initial state is at
+most $2\sqrt{1-p(a)}$ for all times.
+
+One can test directly for a threshold eigenstate. As
+$\epsilon\downarrow0$ at fixed $D$,
+\begin{equation}
+ \chi_D\frac{\epsilon}{H_0+\epsilon}\chi_D
+  =K_D\frac{\epsilon(1+H_0)}{H_0+\epsilon}K_D^*
+ \ \longrightarrow\ \chi_D P_0\chi_D
+ \quad\text{in norm}.
+ \label{eq:res}
+\end{equation}
+The middle factor converges strongly and is uniformly bounded.
+The four largest eigenvalues tend to $p_D$, all the others to zero
+uniformly. A resonance alone would give zero in this test. The norm
+on the left is also the supremum of
+$\epsilon\|\chi_D v\|^2/(\|Q_0v\|^2+\epsilon\|v\|^2)$ over nonzero
+form vectors. Inserting $u_a$ and taking $a\to0$ first gives a lower
+bound for that supremum. This last check reuses localization and
+cannot independently establish it. Section~\ref{sec:classes} gives
+four fixed compact sources for the pole.

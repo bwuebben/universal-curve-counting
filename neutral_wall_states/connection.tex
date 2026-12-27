@@ -1,0 +1,254 @@
+\section{The moving oscillator and its angular domain}\label{app:connection}
+
+\subsection{A bound before taking the moving projection}
+
+Write $L_Y x$ for the fundamental Fermi map in
+\eqref{eq:charges} at $l=1$. Split off
+\[
+ A=\psi_F(p_x+K_\sigma x)+\eta_F(L_Y x),\qquad
+ \mathcal B=B_0+c_y(p_y)+c_1 p_s/2 ,
+\]
+omitting the last derivative when frozen. The remaining terms
+are the fundamental moment and the FI shift when present. There
+are two regimes. On a macroscopic patch of the zero set with
+full rank take $W\asymp R$, including at $s=0$. Near a nonzero
+common scalar require $\sigma_{\min}(L_Y)\ge c_0 W$,
+$L=R^{1/4}\ll W\lesssim R$, with all parameters bounded in units
+of $R$. Here we extend the comparison of \appS~(213)--(216) to
+retain the scalar phase and also to allow a large twisted row
+of order $R$. On $\nu=0$ this singular value is $\ell$
+of \eqref{eq:ell}. To extend a strict bound to a small tube
+use $|\sigma_{\min}(L_Y)-\sigma_{\min}(L_{Y'})|
+\le\|L_Y-L_{Y'}\|$ in units of $W$.
+
+In $(p_x/\sqrt R,\sqrt R x)$ the phase-space form of $A^2$ has
+eigenvalues between $c_0' W^2/R$ and $C R$, by inversion of the
+triangular momentum shift. Its symplectic frequencies have the
+same bounds by applying the inverse estimate to
+$iG_{\rm ph}^{1/2}J_{\rm symp}G_{\rm ph}^{1/2}$ with $G_{\rm ph}$
+the form matrix and $J_{\rm symp}$ the orthogonal symplectic
+matrix. The oscillator energy $\omega(n+1/2)$ on each plane is
+paired with spin energy $\pm\omega/2$. The active ground line is
+simple with gap at least $c_0'W^2/R$ in the square. The orthogonal
+complement $E(Y)$ of the column space in the Fermi labels has
+complex dimension four for the central circle. Varying $\sigma$
+to a large positive central value at fixed full rank gives the
+charge $+2$ vacuum with these positions empty, hence two fillings
+for charge zero. This gives six columns, with the vacuum character
+included in their gauge lift.
+
+The extreme vacuum $\Omega$ has physical derivatives $O(1/R)$
+on compact full-rank patches by the scaled gap. This remains true
+near rank loss with positive common scalar. At the limiting point
+$\nu=0$ diagonalize $L_Y^*L_Y$ on colour. Even a zero singular
+row has a unique state of maximum charge one by the Landau count
+$1-N$. On total charge two the central magnetic orbital term is a
+constant plus bounded spin. The scaled graph controls position and
+derivative, so has compact embedding. Small changes of scaled data
+have small relative graph bound. The isolated simple eigenprojection
+continues smoothly, and oddness keeps its eigenvalue zero.
+Use the conjugate extreme on the negative chart. Only the vacuum
+is continued this way. The derivative of the inactive projector
+can cost $C/\sigma_{\min}(L_Y)$, which is $C/\ell$ on
+the zero-moment locus.
+
+Let $\mathcal J$ insert $\Omega$ and two inactive creators,
+extended by zero from the moving space into fixed finite colour
+coordinates in the sense that $\mathcal J^*\mathcal J=P_E$,
+the projector onto $\Lambda^2 E(Y)$. Thus
+$\|\partial\mathcal J\|\le C/W$. We use either a cut exact
+solution on a macroscopic patch or a frozen graph input with the
+truncation below. For these localized inputs $v$ of bounded norm
+and supercharge norm $O(1/W)$ we have
+\begin{equation}
+ b_0=\mathcal J^*v,\qquad \|v-\mathcal Jb_0\|\le C L/W,\qquad
+                        \|\mathcal B b_0\|\le C/W .
+ \label{eq:unprojected}
+\end{equation}
+Indeed the Cartesian square controls $R|x|$ by full rank or scalar
+domination. For cut exact solutions use it again on $|x|v$ with
+slightly enlarged support to obtain $\||x|^2 v\|=O(1/R)$.
+For a frozen graph input the estimate before \appS~(85) on
+$|x|>1/2$ absorbs the $\sqrt R$ term there, giving
+$\|\one_{|x|>1}v\|\le C R^{-1}(W^{-1}+R^{-1/2})$. Truncate at
+two at cost $o(1/W)$, then use \appS~(85) with $2/R$ in place of its
+tube ratio. Here $v$ and $b_0$ in \eqref{eq:unprojected} use
+this truncated input. The original norm differs by $o(1/W)$.
+We never differentiate a small discarded norm.
+In either case $\|xv\|=O(R^{-1/2})$ and the mixed form
+of $A,\mathcal B$ costs $C\|xv\|\|v\|$ by differentiation.
+Thus $\|Av\|=O(1/L)$, proving the first error by the oscillator gap.
+
+Project the equation. A derivative through the discarded input
+costs $O(L/W^2)$ by differentiating orthogonality. Inside the
+coefficient space, differentiating the creators gives the projected
+connection on $\Lambda^2 E(Y)$, since one creator outside $E(Y)$
+has zero matrix element. The vacuum contributes its scalar connection.
+The component of $\mathcal B b_0$ perpendicular to $P_E$ costs
+$C/W$ by differentiation of $P_E$. This proves the last bound in
+\eqref{eq:unprojected}. The three squares in $\mathcal B$ add,
+giving \eqref{eq:all} at the macroscopic scale. On a smaller scale
+$W=o(R)$ the scalar connection, moment and FI term drop out after
+multiplication by $W$. The moving connection remains.
+
+\subsection{The scalar phase}
+
+On $\nu=0$, $[\sigma,Y]=0$ the orbital Gaussian is real and positive
+with frequency $(\sigma^2+G)^{1/2}$ in colour, $G=L_Y^*L_Y$.
+Its left quaternionic invariance makes every fundamental moment
+compression zero. By continuity this suffices in weak testing on
+fixed full-rank patches. To compute the spin phase use the complex
+central convention with empty spin charge six. The active block is
+\[
+ \begin{pmatrix}2iK_\sigma&-iL_Y^*\\ iL_Y&0\end{pmatrix}.
+\]
+The four negative positions project isomorphically onto the input,
+since the pure output has zero quadratic form. The polar normalized
+inverse projection and the fixed input volume trivialize this line
+even across scalar zero. At $\sigma=se$ its graph on a singular
+column of value $u$ is
+\[
+ z\mapsto (C z,-i L_Y G^{-1/2} B z),\qquad
+ C^2=(T+s)/(2T),\quad B^2=(T-s)/(2T),\quad T=\sqrt{s^2+u^2}
+\]
+with positive square roots. In tracing its derivative the real
+functions cancel by normalization. The imaginary part left is
+\[
+        \operatorname{Im}\operatorname{tr}
+              (B^2 G^{-1} L_Y^*\,dL_Y).
+\]
+The quaternion basis has complex trace pairing $2\delta_{ij}$.
+Tracing over this pair in $L_Y^*dL_Y$ gives $2\sum T_j\,dT_j$
+or its conjugate, with $T_j$ as in \eqref{eq:ell}. The other
+factor acts on colour only. Horizontality gives
+$\sum[T_j,dT_j]=0$, so the partial trace is Hermitian and the
+imaginary part vanishes. This argument allows noncommuting colours.
+For different scalar eigenvalues on a diagonal patch the calculation
+works row by row. A filled complementary plane has parallel
+symplectic volume. Vertical transport still gives the colour
+connection.
+
+On the regular stratum a normal Clifford has zero diagonal by the
+paired vacuum in \appS~(39). At a diagonal point stabilizer
+invariance kills off-diagonal components of the scalar one-form,
+and the row calculation covers arbitrary diagonal variations.
+At the central point invariance kills every traceless component.
+For the matrix projection itself use \eqref{eq:unprojected} before
+passing to the inner kernels. Its limiting projector is independent
+of the inner variables and respects the inner charges. This is why
+one can remove the weak inner derivative in \appS~(57) without
+differentiating any kernel tails against a varying coefficient.
+\subsection{The angular gap with the actual coefficients}
+
+We need \appS~(58) on each of the three \emph{total} twisted
+cones, with $\Lambda^2 E(Y)$ and the additional twists of \appS~(39)
+or \appS~(56). The singlet identity \appS~(212) alone would not suffice.
+
+For horizontal differentiation at $\nu=0$ one has
+\[
+ L_Y^*L_Y=G,\qquad
+ (\nabla_{I_j Z} L_Y)x=(\nabla_Z L_Y)(-I_j x).
+\]
+The second identity is quaternionic conjugation in the Fermi
+coefficient. The Gram matrix commutes with the three input
+structures. Thus in the second fundamental form of the image,
+$(1-P_{\rm im})(\nabla_Z L_Y)G^{-1/2}$, simultaneous rotation
+of two tangent arguments inserts the same orthogonal input
+transformation. It cancels in the curvature of the complementary
+connection. Radial variation of the image is zero. Ambient colour
+curvature has the same invariance and radial zero by the calculation
+following \appS~(61). These properties pass to the exterior powers
+and tensor products. On the central space the two colour possibilities
+give $\Lambda^2 E_y$ and $\operatorname{Sym}^2 E_y$, of which only
+the former is a parallel volume.
+
+We give the domain extension of the angular argument. First use
+the twofold chart of \appS~(39) where the three real colour
+rows of $Y'$ span a line but the fundamental map $L_Y$ still
+has full rank ($\ell>0$).
+The smooth metric and coefficients there admit excision of the
+codimension-four set with derivative norm $O(\delta)$ on fixed
+smooth tests. After this extension the singular sets on each
+compact positive annulus are disjoint. The normal models are
+those preceding \appS~(211).
+\begin{itemize}
+ \item At vanishing traceless factor with $y\ne0$, use \appS~(39) or
+ \appS~(56) with the central coefficients fixed. The comparison
+ projector commutes with colour transport.
+ \item At one zero diagonal row with $V\ne0$ use the flat eight
+ normal directions with the corresponding exterior power of the
+ complementary quaternionic line.
+ \item On the completed regular quotient, loss of rank of $L_Y$ with $Y'\ne0$
+ has $w=0$, $y=\pm V$ in the chart of \appS~(39). Here $w$ is the
+ off-diagonal quaternion perpendicular to $\HH V$. For $Y_1\ne0$,
+ remove the smooth heavy image. The remaining linear column is
+ \begin{equation}
+             u_2\mapsto(u_2 w/\sqrt2,u_2Y_2).
+ \label{eq:normalcolumn}
+ \end{equation}
+ The factor $1/\sqrt2$ comes from the orthonormal Hermitian
+ generator. At normal distance $d_0$ the error is $O(d_0^2)$ with
+ derivative $O(d_0)$ and the leading singular value is at least
+ $d_0/\sqrt2$. After division by $d_0$ the projector error is
+ $O(d_0)$ with bounded first derivatives. The unequal scaling in
+ \eqref{eq:normalcolumn} is an invertible quaternionic linear
+ pullback, preserving the curvature conditions.
+\end{itemize}
+Each normal link is smooth or a smooth orbifold, so \appS~(58) gives
+$|\beta|\ge3/2$. The radial equations in absorbed measure have
+entries $\partial_r+\beta/r$ and $-\partial_r+\beta/r$.
+Only the regular branch of a deficiency solution is square
+integrable at zero. Outer cutoff gives essential self-adjointness.
+By \eqref{eq:product} the graph controls inverse normal distance,
+and by the connection Laplacian formula with curvature $O(d_0^{-2})$
+also the covariant gradient. Add flat tangential derivatives by
+the graded square. With polar identification and volume correction
+the local difference is bounded zeroth order plus $O(d_0)$ times
+the comparison covariant derivative. Localize the symmetric
+difference on both sides with a small cutoff. It has relative
+bound below one, so the resolvent series at both large imaginary
+parameters gives self-adjointness on the comparison domain.
+A localized adjoint-domain section with $L^2$ right side belongs
+to this domain by testing on the core. This proves the inhomogeneous
+version of \appS~(211).
+
+Now multiply an adjoint-domain angular section by a fixed radial
+bump in $1<\rho<2$ in parallel frames. The preceding estimates
+control inverse distance and first derivatives by the angular
+graph norm. Cutting out each singularity in this norm costs only
+the vanishing inverse-distance tail. Smoothing and finite deck
+averaging give essential self-adjointness on the original angular
+core. A bounded graph ball has norm $O(\delta)$ at distance below
+$\delta$ and is precompact elsewhere. Thus the link has compact
+resolvent for each rotated angular operator.
+
+For precision we explain how the proof of the smooth gap now
+applies. Use the notation of \appS~(58)--(61) with dimension
+$2m$, angular operators $P_l$, and eigenvalue $p$ of $P_1$.
+The forms of $(P_l-m+1)^2$ agree by the curvature identities and
+closure. The spin rotations preserve this form. For
+$t=p-m+1$ with $|t|<1$, the first identity \appS~(59) on a long logarithmic
+cutoff of $r^{-m}$ bounds spin expectations on the common $t^2$
+space by $(1+|t|)/2$ on unit vectors. Integral weights force
+spin invariance and the homogeneous solution obeys all four
+equations. The link orbits of $I_j X_{\rm rad}$ are complete and
+preserve the deleted strata. Curvature with one such argument
+vanishes by the two curvature identities. The commutators just before \appS~(59)
+therefore integrate on the core along finite orbit arcs. The
+parallel lifts preserve the finite-dimensional common solution
+space and their derivatives there are the weak derivatives.
+
+Products of radial Clifford matrices have bounded covariant
+derivative on the link. Thus \appS~(60) and the Casimir pairing pass
+by the graph bounds above. For orbital type $j$ in doublet units
+they give $j(j+2)\le(1-t)j$, forcing $j=0$. One may differentiate
+the integrated rotations on the finite solution space and the
+smooth multipliers for this pairing. Finally \appS~(61) gives
+\[
+ (p-m+2)\|\Pi_+\phi\|^2+(m+4-p)\|\Pi_-\phi\|^2=0
+\]
+for the two radial quaternionic chiralities. This excludes
+$m-2<p<m$. Radial Clifford reflection preserves the graph domain
+and excludes $m-1<p<m+1$. Hence
+$|p-(2m-1)/2|\ge3/2$ on the total link. This proves the needed
+gap without restricting the incoming rotation type.

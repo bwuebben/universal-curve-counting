@@ -1,0 +1,430 @@
+\section{Probability spread over many scales}\label{app:widths}
+
+Recall the binding length $R=1/a$ and the transverse oscillator
+length $L=R^{1/4}$. On the pure trace ray a limit on fixed compact
+sets could miss probability at any width $L\ll T\ll R$.
+Near a common null line $T$ is the size of one twisted row.
+A second width $U$ normal to that row can satisfy
+$L\ll U\ll T$ even when $T\asymp R$. We give the argument using the
+local comparisons of \appS~sections 40--47. The conclusion \appS~(238)
+there has different symmetry hypotheses and cannot be applied
+to the neutral four.
+
+We use three parts of that analysis.
+\begin{itemize}
+ \item In D.1 and D.3 the selections \appS~(205),(206) need only
+ local norm and defect bounds. We give the probability estimates
+ because the norm of a selected cell can tend to zero.
+ \item In D.2 the hierarchy $L\ll T\ll R$ of \appS~(223)--(227)
+ is relaxed to allow $T\asymp R$ on the large-row chart.
+ We keep like signs and a lower bound of order $R$ for both
+ scalar magnitudes. We recalculate the cost of the discarded
+ modes and use the exact first-row vacuum in the compression.
+ \item In D.3 the normal width $U$ still satisfies $U/T\to0$.
+ For \appS~(228)--(230) we check the derivatives and the moving
+ projection at this width. The test \appS~(232) must survive division
+ by the cell norm. D.4 returns to the original shell and uses
+ a different bound on the whole inner ball.
+\end{itemize}
+
+\subsection{Selecting a width and freezing the trace}
+
+For the pure trace inputs of section~\ref{sec:rotation} we have
+$\|r_0 Dv\|\to0$ and $r_0\le W=o(R)$. Every fixed multiple of $L$
+has lost its mass. Cut below a slowly increasing multiple of $L$
+with vanishing transition norm. Choose a dyadic shell of $r_0$
+with probability proportional to squared norm as in
+section~\ref{sec:ordinary}. The expected squared ratio of the
+weighted defect on any shifted shell to the chosen shell norm is
+$o(1)$. Thus after division by that norm, for any fixed small
+$\epsilon>0$ we have \appS~(205),
+\begin{equation}
+ \|v\|_{T<r_0<2T}=1,\quad
+ \|v\|_{r_0\asymp 2^kT}\le C2^{\epsilon|k|},\quad
+ T\|Dv\|_{r_0\asymp 2^kT}\to0\quad(k\text{ fixed}).
+ \label{eq:shell}
+\end{equation}
+The sum of the squared ratios with weights $2^{-2\epsilon|k|}$
+has bounded expectation. This choice does not require a shell
+of positive limiting probability.
+
+We also need frozen inputs at $T\asymp R$ near a nonzero twisted
+tuple with common null line and $|s|\asymp R$. Use the large-row
+chart of \appS~(173) on fixed margins with both scalar eigenvalues
+large and of like sign. Section~\ref{sec:ordinary} has already
+removed the ordinary separation. In this chart
+\[
+ |Y_1|\asymp T,\quad
+ |f_{\rm fast}|+|z_{\rm in}|+|Y_2|\le c_0 T,\qquad
+ \rho^2=|z_{\rm in}|^2+|Y_2|^2 .
+\]
+Here $z_{\rm in}=(d,b,w)$ as in C.3. The fast normal variables
+$f_{\rm fast}$ consist of two real scalar root components, two ordinary
+root quaternions and the six remaining twisted root components
+in the frame of \appS~(173). Take $c_0$ small and keep the trace slab fixed. The Cartesian
+bound on $|x|$ and its repetition on $|x|v$ give
+$\||x|^2 v\|\le C/R$. In \eqref{eq:freeze} the mixed form still
+costs $C\|Dv\|\||x|^2v\|$ since only the fundamental momentum
+depends on $s$ in $D$. Thus
+\[
+ \|Dv\|^2+\tfrac14\|p_s v\|^2
+                \le C/R^2+C\|Dv\|/R .
+\]
+This avoids assuming small $|Y_1|/R$. If there is mass at
+$\rho/T=0$, select normalized scalar fibres by squared norm.
+The expected squared graph quotient is bounded after multiplication
+by $R^2$, and the expected fraction in a shrinking tube stays
+positive. Markov selection keeps both properties on one sequence
+of fibres. The shrinking tube has only been measured, never used
+for differentiating a cutoff.
+
+\subsection{One row much larger than the other}
+
+We now work with either $L\ll T\ll R$ or $T\asymp R$ and a
+localized frozen input of bounded norm and defect $O(1/T)$.
+We claim there is no atom at $\rho/T=0$. We detail the changes
+necessary in the second case. All estimates are on fixed larger
+patches before any further selection.
+
+For inputs of norm at most $m$ cut to defect at most $Cm/L$,
+use the truncation in appendix~\ref{app:connection}.
+The mixed form bound gives
+$\|A v\|+\|B_0 v\|+\|p_y v\|\le Cm/L$.
+The fundamental orbital part in the colour constraint costs
+$CT\|xv\|\|p_xv\|=O(Tm^2)$. The sixteen fast mass coefficients
+have errors $O((|z_{\rm in}|+|f_{\rm fast}|)|f_{\rm fast}|)$
+from their invertible leading map of size $T$. Absorb at small
+$c_0$ to obtain \appS~(223),
+$\|f_{\rm fast}v\|\le Cm/\sqrt T$ and
+$\|\nabla_Zv\|\le C\sqrt T\,m$.
+
+Keep the first-row vacuum with its inactive positions and all
+low letters of the second row, with total occupation two. Denote
+the diagonal placement by $\mathcal F_*$. For $T\asymp R$ the
+first active cost in the square is bounded below by a constant
+times $\sqrt{s_1^2+|Y_1|^2}-|s_1|\asymp R$. Fast oscillator excitations
+in either row cost at least a constant times $R$. The slow
+letters of the light row are retained. Total charge
+and the small relative scalar give
+$\||x|A_{\rm diag}^{-1}\|\le C/R$ on the omitted space by
+absorption of the relative orbital term. Pairing
+$(|w|+|f_{\rm fast}|)|x|$ against this inverse on $|w|\le B$
+bounds the discarded norm by
+\[
+ C m\big((L\sqrt R)^{-1}+(B+T^{-1/2})/R\big).
+\]
+This suffices for \appS~(224) at comparable $T,R$. For $T=o(R)$
+use \appS~(224) as stated, with the smaller heavy gap.
+The frame derivatives cost $C/T$ and tilt generators acting
+on its columns are bounded. Apply \appS~(45) to these coefficients
+with the finite tilt matrices and the combined residual constraint
+as in appendix~\ref{app:collision}. The map $\mathcal F_*^*$ takes
+the fundamental coefficients and $\mathcal W^*$ removes the
+fast adjoint frame of C.3. For $\alpha=\mathcal W^*\mathcal F_*^*v$
+with first-row components $\alpha_n$ as in C.4, we obtain \appS~(225),
+\[
+ \|D^{\rm in}\alpha\|+\|\partial_{Y_1,Y_2}\alpha\|
+  +\sqrt T\|(1-\mathcal W\mathcal W^*)\mathcal F_*^*v\|
+                      \le C m/L .
+\]
+The derivative in $V$ before $\mathcal W^*$ is controlled by
+\appS~(45),(47) as well.
+
+First take $\rho\le2A L$. Use a further fast cutoff at $\delta T$.
+In \appS~(226) the first row cannot be replaced by a central Landau
+column when $T\asymp R$. Instead use the compression \appS~(176).
+The term $w x_1$ has zero heavy orbital diagonal. The term
+$w x_2$ selects precisely the unused first-row quaternion, with
+its original normalization independent of the active mixing angle.
+Its frame differs from the $V$ complement by $O_A(L/T)$.
+The two light bosonic species are the same in both couplings.
+Thus the multiplier on the cover is the three-quaternion one of
+\appS~(171) with the factor $1/\sqrt2$ of \eqref{eq:normalcolumn}.
+The other errors in \appS~(226), after multiplying by $L$, cost
+$C/A+C_A\delta+o_{A,\delta}(1)$ by \appS~(50)--(52). Send the scale to
+infinity before removing these cutoffs. At $|w|\asymp L$ use
+\appS~(20),(22),(23) to pass to the four-dimensional cover with
+$Y_2$ adjoined. The derivative in $Y_1$ splits off in the square.
+The limiting $L^2$ equation \appS~(171) has zero kernel. In particular
+its graded Dolbeault inverse uses the five weights
+$4,2,0,-2,-4$ strictly inside the interval $(-5,6)$ for three
+quaternions. For two quaternions the interval is $(-3,4)$.
+The upper weight hits its endpoint and the lower weight lies
+outside it. The two-quaternion problem does admit a charged line.
+
+Here is how the bounded inner derivative in \appS~(225)
+becomes small. On $\rho\le 2AL$ the scaled transfer is bounded
+by $C|w|/L$ on the coefficient. Below $|w|=\eta L$ this costs
+$O(\eta)$ and above it the norm vanishes for fixed $\eta,A$ by
+the preceding exclusion. Drop this term from \appS~(226).
+At fixed $s$ the remaining squares add, separately at each
+occupation $n$. For the cut coefficients and the second-row
+charge $T_{2-n}(s)$ of \appS~(179) we get
+\[
+ L\big(\|D^{\rm in}\alpha_n\|+\|T_{2-n}(s)\alpha_n\|\big)
+ \le C/A+C_A\delta+C\eta+o_{A,\delta,\eta}(1).
+\]
+Take the scale limit, then shrink $\delta,\eta$ and exhaust
+$A$ by a slow diagonal choice. This gives \appS~(227) on the
+exhausting inputs. The one-letter bound of \appS~section 5
+excludes $n=1$. For $n=0,2$ the charge of the inner factor is a unit in
+absolute value. With $B$ fixed, take $\chi=1$ through radius
+$B L$ and cut it to zero linearly in log radius by $2^N B L$. Its weighted derivative
+costs $O(1/N)$. Apply \appS~(203) in $z_{\rm in}$ at fixed $Y_1,Y_2$.
+With $D^{\rm in}$ written $D_z$ in \appS~(227), this gives
+\[
+ \|\chi\alpha_n\|\le C(1+2^N B L)\|D^{\rm in}\alpha_n\|+C\|\alpha_n\|/N .
+\]
+The first term vanishes at fixed $B,N$ by \appS~(227). Now let $N$
+increase. This excludes both charges even when the other factor
+has a line. This proves \appS~(222), the absence of mass at every
+bounded multiple of $L$.
+
+\subsection{Intermediate widths and the second boundary test}
+
+Suppose an atom at $\rho/T=0$ still remains. With the large
+row of size $T$ we select a cell of width $U$ along that row
+and a normal shell of the same width. Recall $L=R^{1/4}$,
+$R=1/a$. We shall use the collision test of C.4 twice.
+Write $P$ for its length scale and $M$ for the norm available
+over its whole inner region.
+\[
+\begin{array}{c|c|c|c}
+ &\text{scales}&P&M\\ \hline
+ \text{selected cell (D.3)} & L\ll U\ll T\lesssim R & U &
+ M_N\ \text{potentially growing}\\
+ \text{original shell (D.4)} & L\ll T\ll R & T & O(1)
+\end{array}
+\]
+The transfer into the test selects one occupied position on
+the first row, $n=1$. On the retained space it costs $O(M\sqrt{P/R})$. Derivatives
+along the row instead require separate bounds on each normal
+shell after division by the cell norm.
+
+The selection in \appS~(206) gives $L\ll U\ll T$ and a centre
+$Y_*$ such that in $\xi=(Y_1-Y_*)/U$, after division,
+\begin{align}
+ \|v\|_{U<\rho<2U,\ |\xi|<C_0}&\ge1,\qquad
+ \|v\|_{\rho\asymp 2^kU,\ |\xi|<N}\le C N^{4+\epsilon}2^{\epsilon|k|},
+ \nonumber\\
+ U\|Dv\|_{|\xi|<N}&=o_N(1),\qquad
+ M_N\big((U/T)^\epsilon+U^{-\epsilon}\big)=o_N(1),\quad
+ M_N=\|v\|_{|\xi|<N}.
+ \label{eq:cell}
+\end{align}
+The bound with $2^{\epsilon|k|}$ is on individual shells.
+The two little-oh estimates hold at each fixed $N$ as the
+scale tends to infinity. They control the scaled defect and the
+growth of $M_N$. To see all three, tile the
+eight-dimensional base by cubes of side $U$ on each dyadic normal
+shell between $A L$ and $\delta T$, with $A$ increasing and $\delta$
+decreasing slowly. Select by squared mass. At fixed shift and $N$
+the overlap is $O(N^8)$. The expectation for the squared weighted
+shell norms sums over shifts and dyadic $N$ by the two $\epsilon$
+margins. For the defect and $M_N$ use
+$\sum_U((U/T)^{2\epsilon}+U^{-2\epsilon})=o(1)$ and
+$\sum_U(U/T)^2=o(1)$ with the original graph bound.
+Diagonal selection gives \eqref{eq:cell} without an inner cutoff.
+
+On positive compact normal annuli the alternatives are those of
+\appS~(228)--(230). We specify how they survive when $T\asymp R$.
+\begin{enumerate}
+ \item At $|(d,b)|\asymp U$ use \appS~(225),(20) to locate the vector
+ oscillator. For the improved derivative bound project directly
+ on the bare heavy vacuum of \appS~(29) at the actual $d,b$ and then
+ the vector frame. Passing an $O(U/T)$ norm comparison through
+ an $O(1/L)$ derivative would be insufficient. The bare vacuum
+ intertwines the Cartan symbols. In \appS~(228) the two Gaussian slots
+ bound the difference of heavy symbols by $C/\sqrt{UT}$.
+ The fast derivative remainders cost $C/T$ and the extra $p_V$
+ coefficient costs $C(T^{-1/2}+U^{-1/2})/(TL)$. The remaining
+ fundamental errors in scaled units are
+ $O(U/R+U/\sqrt{TR}+\sqrt{U/R})$. Thus \appS~(228) applies keeping
+ the exact first-row frame. The only small ratio needed in the
+ light frequency is $U/R$. By the square estimate after \appS~(228)
+ the derivatives and the row and light supercharges are $O(1/U)$.
+ The charged ordinary oscillator projects to its ground with
+ error $O(U^{-3/4})$. The light one-letter estimate and the
+ two-letter estimate off $\kappa$ give precisely \appS~(229), with free
+ $\xi$ derivative. For $n=1$ there is a free five-space and
+ $D_{E(Y_2)}$. For $n=0,2$ there is a signed scalar ray and
+ a free $Y_2$ derivative, with a separate ray alone for the
+ $n=0$ normalized line.
+ \item At $|w|\asymp U$ on the twisted end or $|Y_2|\asymp U$
+ with the other normal ratios small, the least singular value is
+ bounded below by $cU$ by \eqref{eq:normalcolumn}. In the first
+ case this uses the parallel pair on the limiting twisted locus,
+ after removal of the fast tail and passage to $\nu/U^2=0$
+ as in \appS~section 45. Apply
+ \eqref{eq:unprojected} with length $W=U$, then \appS~(45). The extreme vacuum
+ derivative costs $C/R$ while the inactive projector derivative
+ of order $1/U$ is retained. The symbol and heavy image errors
+ in \appS~(230) cost $O(U/T)$ on fixed cells. On the cover this gives
+ the twelve-dimensional cone of \eqref{eq:normalcolumn}. On the
+ kernel stratum only the neutral inner kernel remains by \appS~(203),
+ giving $D_{E(Y_2)}$. Both have the free tangent derivative.
+\end{enumerate}
+These local norm comparisons include Rellich compactness in
+$\xi$ by the projected derivative bound. Their inherited shell
+bounds are those of \eqref{eq:cell}. Here is the precise growth test we use from \appS~(208).
+Let $x'$ denote the scaled normal variables and let $P'$ be
+the free Dirac operator in dimension at least five, a kinetic
+cone with smooth compact link and gap $3/2$, a product of
+such cones with a free factor of dimension at least five, or
+the free operator on a whole line. Then
+\[
+ (P'+c_\xi(p_\xi))F=0,\qquad
+ \|F\|_{2^k<|x'|<2^{k+1},\,|\xi|<N}
+       \le C N^{4+\epsilon}2^{\epsilon |k|}
+ \quad\Longrightarrow\quad F=0
+\]
+for small $\epsilon>0$. One takes the equation off the normal
+origin and cone vertices, except on the line where it must hold
+weakly \emph{through} zero. In the absence of tangent variables
+drop the $\xi$ terms and the factor $N^{4+\epsilon}$.
+The upper bound follows directly from \eqref{eq:cell} on
+each fixed shell after isometric placement. The bound on $U\|Dv\|$
+removes the scaled defect. For the proof, smooth in the eight
+free tangent variables. One first needs local square
+integrability at the normal origin. In the proof following
+\appS~(208), integration in link modes on one cone improves
+the shell bound at radius $b\downarrow0$ to $O(b^{1-\epsilon})$
+on fixed tangent sets. In the product case the same gain follows
+by applying the free Hardy bound to the full equation with weight
+$\min(1,(|x'|/b)^{1+2\epsilon})$ and a tangent cutoff. This
+absorbs the weight derivative because $1+2\epsilon<3/2$.
+On the line one integrates the smoothed equation through zero.
+Iterating the interior derivative
+estimate five times costs $O(N^{-5}N^{4+2\epsilon})$ on
+expanding balls. Thus dependence on the tangent variables is
+polynomial and the growth bound permits only constants.
+The two normal ends exclude every radial power, including
+a constant on the line. For a product use the last Hardy test
+after \appS~(208), with radial powers $1+2\epsilon$ below one and
+$1-2\epsilon$ above. Both powers lie below the Hardy constant
+$3/2$ and the two shell errors are summable. The one remaining task is to justify
+the equation through zero on the reflected rays.
+In the moving case at nonzero
+$Y_2/U$ use \appS~(230) on the undifferentiated inner test of norm
+$O(\sqrt\delta)$, as in appendix~\ref{app:collision}. The projector
+error is $O(\delta)+o(1)$ on the transition. Excise $Y_2=0$ off
+the joint origin by codimension eight.
+
+For the normalized line set $P=U$, $M=M_N$ on a fixed enlarged
+tangent cell. Use the test \appS~(232) with $P^{-1/2}\chi(|z_{\rm in}|/
+(\delta P))\,\omega(|w|/L)\Phi$, the actual heavy vacuum and the
+light profile cut off at $|Y_2|\asymp\delta P$. We record the
+error bounds of \appS~(231)--(234) that matter for the order of limits.
+The heavy terms after multiplication by $P$ cost at most
+\[
+ C M\left[\frac{\sqrt P(1+\delta P)}{T^{3/2}}+
+          \frac{\sqrt P(1+\sqrt{\delta P})}{T}\right].
+\]
+Tangent differentiation now varies on $P$. On each joint normal
+shell $h\lesssim\delta P$ use $C\sqrt{h/P}$ against
+$C(P/h)^\epsilon$, summing to $O(\delta^{1/2-\epsilon})$,
+with $O(M/\sqrt P)$ below one. The improved Cartan errors of
+appendix~\ref{app:collision} cost at most
+\[
+ C M\frac{\sqrt P}{TL}
+       (1+\sqrt{\log(2+P)}+\sqrt{P/T}).
+\]
+The light cutoff costs its vanishing tail at fixed $\delta$.
+The derivative of $\omega$ costs $CM\sqrt{P/R}$ by \appS~(181).
+
+The absolute estimate on $wx$ would multiply the last bound by
+$\sqrt{\log(2+P)}$. Even $P=R/\log R$ could then defeat the
+argument. On the discarded part we gain $L/T+1/(L\sqrt T)$
+by \appS~(224),(225). On the retained part only the coefficient
+$\alpha_1$ of C.4 pairs. On the full inner region with a slightly
+enlarged $w$ cutoff, \appS~(225) gives
+$\|\alpha_1\|=O(M)$ and $\|D^{\rm in}\alpha_1\|=O(M/L)$. The two dyadic sums from \appS~(186) are bounded, apart
+from the common $CM\sqrt{P/R}$, by
+\[
+ \sum_{1\le h\le C L}(h/L+h^{-\beta})+
+ \sum_{1\le h\le C P}(h^{1/4}/L+h^{-3/4}+h^{-1/2})
+          \le C'(1+P^{1/4}/L).
+\]
+The charge selection and the sums are those of
+\appS~(186),(187) and section 46. What remains to check for
+the divided input, including $T\asymp R$, is the cost of $M$.
+Since $T\lesssim R$, the gain at $P=U$ is
+\begin{equation}
+ M\sqrt{P/R}\le C\, M(P/T)^\epsilon
+                       (P/T)^{1/2-\epsilon}=o(1)
+ \label{eq:gain}
+\end{equation}
+by \eqref{eq:cell}. This works even at the logarithmically
+separated scales of the introduction. The $\chi$ derivative remains and
+cancels the outer derivative as in \appS~(233), up to
+$O(\delta^{1/2-\epsilon})$ by the individual shell bound.
+Take the sequence limit before decreasing $\delta$. This proves
+the required weak reflection, hence \appS~(208) contradicts the unit
+cell mass. This excludes concentration at a common null line
+in the region under study, $|s|\asymp R$. It gives no
+restriction on mass at zero scaled trace.
+
+\subsection{Finishing the pure trace exclusion}
+
+It remains to exhaust \eqref{eq:shell} for $T=o(R)$. By
+\appS~(213) the fixed Landau projection locates the support
+on the homogeneous adjoint zero set. The potential away from
+it is of order $T^4$ in the square against spin and finite colour
+terms of order $T$. In \appS~(217)--(221) the diagonal frames, separate
+Gauss weights and two-letter count give the ordinary vacuum and
+the moving and normalized charged columns. We use compactness
+of their amplitudes and the reflection tests of \appS~section 46.
+These precede the imposition of both rotation invariances in
+\appS~section 47, in the discussion of steps 2 and 3 before
+\appS~(238). Here we have to exclude the limiting fields at
+the new weight. At $P=T$ the large row alone keeps the
+whole inner ball on a fixed enlarged shell. Thus \eqref{eq:shell}
+gives $M=O(1)$ uniformly in $\delta$, and $T\|Dv\|=o(1)$ in
+the interior before adding the test cutoffs. The first limit
+in \appS~(231) is specific to $P=U$.
+At $P=T$ the heavy errors above are
+$O(\sqrt\delta+\delta)+o(1)$ and the base derivative costs
+$O(\sqrt\delta)$. The transfer and second cutoff cost at most
+$CM\sqrt{T/R}(1+T^{1/4}/L)=o(1)$. Take the shell limit
+first and then let $\delta$ decrease to zero.
+The free and moving equations vanish by \appS~(208) without tangent
+variables. The common-null part has just been excluded using
+the second selection.
+
+The reflected normalized row gives one further product, the
+whole line times a single eight-dimensional twisted cone.
+Here there is only \emph{one} free dimension. We give the short
+argument from the end of \appS~section 40 after \appS~(208) and
+section 19 after \appS~(65). Absorb the cone volume into the spinor.
+In a link mode $\beta$, twice the square on the line $t$ and
+cone radius $r'$ is
+\[
+ -\partial_t^2-\partial_{r'}^2+\beta(\beta+1)/(r')^2.
+\]
+Set $(t,r')=h(\cos\theta,\sin\theta)$. The angular potential is
+$\beta(\beta+1)/\sin^2\theta$. Write
+$\kappa'=\max(\beta+1,-\beta)\ge3/2$. At each endpoint the
+power $1-\kappa'$ fails to be square integrable, so the angular
+operator has a unique self-adjoint closure. Factoring out its
+positive solution $\sin^{\kappa'}\theta$ bounds it below by
+$(\kappa')^2$. The form controls $H^1_0(0,\pi)$, hence has
+compact embedding. By \eqref{eq:shell} the field is locally
+square integrable up to the angular ends at positive $h$, so
+one may test on angular eigenfunctions by graph approximation.
+At eigenvalue $\lambda^2$ the radial powers $h^{\pm\lambda}$
+have shell norm exponents $1\pm\lambda$ in measure $h\,dh$.
+Since $\lambda\ge3/2$ and we may take $\epsilon<1/2$, neither
+survives \eqref{eq:shell} at both ends.
+
+On the remaining full-rank pieces use \eqref{eq:unprojected}
+at $W=T$ and the successive comparisons of
+section~\ref{sec:escape}, omitting the trace derivative and FI
+term. At zero traceless tuple use \eqref{eq:kernel} on both colours.
+Each resulting field solves the kinetic equation on the total
+twisted cone. Instead of \appS~(212) use appendix~\ref{app:connection}.
+In absorbed radial measure the modes are $\rho^{-\beta}$ with
+shell norm exponent $1/2-\beta\le-1$ or $\ge2$. Neither obeys
+\eqref{eq:shell} at both ends. All restrictions are on fixed
+interior sets before exhaustion, so no estimate uniform in a
+shrinking angle is needed. The central shell would have zero norm,
+the final contradiction.

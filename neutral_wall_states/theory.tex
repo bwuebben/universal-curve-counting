@@ -1,0 +1,140 @@
+\section{The system and the wall theorem}\label{sec:model}
+
+We give the Cartesian conventions since dropping a free coordinate
+in this problem can change the answer. We use the model of
+ref.~\cite{I}, denoted by I, with its analytical appendix~\cite{S},
+denoted by \appS. References such as \appS~(24) refer to the printed
+equation tags in that appendix. All local equations have a
+section or appendix prefix.
+
+\subsection{Fields and supercharges}
+
+Take $\gr$ to be the Hermitian matrices of $\U(2)$ with the trace
+metric. Put $e=\one_2$, and use an orthonormal basis $\mathsf t_j$ starting
+with $e/\sqrt2$. The scalar is $\sigma=se+\sigma'$ with traceless
+$\sigma'$. The ordinary quaternionic matter $X=(B,x)$ consists of
+a traceless adjoint and a fundamental, the latter a column and a dual
+row in complex coordinates. There are two twisted adjoints
+$Y_\alpha\in\gr\otimes\HH$, $\alpha=1,2$. Both include their traces.
+Write $Y_{\alpha j}$ for quaternionic components.
+Only the ordinary adjoint has had its centre removed.
+
+Use flat measure in the $4+20+32$ real coordinates $z=(\sigma,X,Y)$,
+$r=|z|$. The orthogonal generators $K_j$ on $X$ and $D_j$ on the
+adjoint have the same bracket, with $K_e x=x I$. Left quaternion
+multiplication commutes with gauge transformations. Put
+$l\in\mathcal B=(1,I,J,K)$, with imaginary basis $I_b$, and set
+\begin{align}
+ \mu_j&=\tfrac12\sum_b(I_bX,K_jX)I_b,\qquad
+ \nu_j=\tfrac12\sum_{\alpha,b}(I_bY_\alpha,D_jY_\alpha)I_b ,
+ \nonumber\\
+ M_j&=\mu_j-a(e,\mathsf t_j)I,\qquad
+ F_{l\alpha}=\sum_j\overline{K_j X}\,l\,Y_{\alpha j}.
+\end{align}
+Conjugation is quaternionic, component by component. Use the complex
+irreducible spin module of the real Clifford labels
+$\lambda_j,\psi,\gamma_\alpha,\eta_\alpha$ on $\HH$, the ordinary
+representation, each twisted adjoint and two copies of the conjugate
+ordinary representation, respectively. Labels on real vectors are
+Hermitian with anticommutator the inner product. Different families
+anticommute. In particular the symbol speed is $1/\sqrt2$.
+With $p=-i\partial$ the four real supercharges are
+\begin{align}
+ Q_l(a)={}&\sum_j\{\lambda_j(l)p_{\sigma_j}
+       -\lambda_j(M_j l)+\lambda_j(l\nu_j)\}
+       +\psi\big(\bar l(p_X+K_\sigma X)\big)\nonumber\\
+   &+\sum_\alpha\{\gamma_\alpha(l(p_{Y_\alpha}+D_\sigma Y_\alpha))
+                                  +\eta_\alpha(F_{l\alpha})\}.
+ \label{eq:charges}
+\end{align}
+We extend \eqref{eq:charges} by real linearity to all $l\in\HH$.
+Impose the full gauge action including the spin lift. There is no
+determinant source, mass or other deformation. We use the closure of
+the compactly supported smooth invariant core in this one Hilbert space
+$\cH$ for every $a$. Let
+\begin{equation}
+ Q_a=Q_1(a),\qquad c_l=\sqrt2\lambda_0(l),\qquad c=c_I,\qquad
+ H_a=Q_a^2,\qquad P_a=\one_{\{0\}}(H_a).
+\end{equation}
+The subscript in $Q_a$ without parentheses always denotes the FI
+parameter. With $f=\Tr\sigma=2s$ one has
+\begin{equation}
+ Q_a=Q_0+ac,\qquad c^2=1,\qquad [Q_l(a),f]=-ic_l .
+ \label{eq:shift}
+\end{equation}
+The trace derivative is $c_l p_s/2$. Its kinetic energy is $p_s^2/4$.
+
+We recall why domains and supersymmetry are compatible here
+(I, section 2). The Fermi square contains
+$2\sum_j(\mu_j l,l\nu_j)$ in the squared coefficient norm. It cancels
+the mixed moment since $\nu_0=0$. Differentiating the coefficients
+leaves the same spin terms for each unit $l$ by a quaternionic
+change of frame. The resulting equal graph norms on the core give
+equal squared forms. Essential self-adjointness follows by testing
+a deficiency vector against radial cutoffs with derivatives tending
+uniformly to zero, first in Cartesian coordinates, then averaging
+over the group. Equation~\eqref{eq:shift} is a bounded perturbation.
+All four supercharges annihilate every ground state.
+\subsection{What is counted}
+
+The Higgs rotation group $\SU(2)_H$ acts on $X,\lambda,\gamma$ on
+the left. Its $I$ circle remains at positive $a$. The twisted rotation
+group $\SU(2)_C$ acts on $Y,\psi$ on the left and on $\lambda$ by
+inverse right multiplication. The spatial group $\SU(2)_x$ acts on the
+two complex adjoint matrices in $B$ and their fermions. It is distinct
+from the handle group $\Sp(2)$ acting by right quaternionic matrices
+on the pair of copies in $Y,\gamma,\eta$. Write $m$ for the Higgs
+circle weight, in doublet units $\pm1$. Thus a \emph{neutral}
+state has $m=0$. All states, including the charged states, obey
+Gauss' law.
+
+Following the rotation argument of Sethi and Stern~\cite{SS}, I
+(2.7)--(2.8) writes the twisted generators and the shifted Higgs
+generator $J_I^H+2af$ as sums of anticommutators with the supercharges.
+The multipliers grow at most linearly. A cutoff at radius $A$ costs
+at most a constant times the probability on $A<r<2A$. Taking weights
+first, then removing the cutoff, gives
+\begin{equation}
+ \ran P_a\subset\cH^{\SU(2)_C},\qquad
+ \ran P_0\subset\cH^{\SU(2)_H},\qquad
+ P_a f P_a\big|_m=-\frac{m}{2a}\,\one\quad(a>0).
+ \label{eq:ward}
+\end{equation}
+In the last equality the identity acts on the ground space of
+weight $m$. The formula uses polarization and the exponential bound of
+I, theorem 2.2. The central element $z_C$ of order two anticommutes
+with each supercharge. We call its two sectors even and odd, independently
+of the fermion number convention.
+
+\begin{theorem}\label{thm:main}
+At every $a>0$ the entire complex $L^2$ ground space, in the order
+$\SU(2)_x\times\Sp(2)$ with subscripts giving $m$, is
+\begin{equation}
+  (\mathbf3,\mathbf1)_{-1}\ \oplus\
+  (\mathbf1,\mathbf4)_0\ \oplus\ (\mathbf3,\mathbf1)_{+1}.
+ \label{eq:ten}
+\end{equation}
+At $a=0$ the entire ground space is one $(\mathbf1,\mathbf4)$,
+singlet under both rotation groups $H,C$. Denote the neutral
+projection at positive $a$ by $N_a$ and set $C_a=P_a-N_a$.
+For every $0<b<1$,
+\begin{equation}
+ P_a\longrightarrow P_0\quad\text{strongly},\qquad
+ \|N_a-P_0\|=o(a^b).
+ \label{eq:converge}
+\end{equation}
+In a parallel orthonormal frame the neutral states converge in
+$\cH$ to an orthonormal wall basis with the same error. The wall
+states have finite $\|r^b u\|$ for each such $b$.
+\end{theorem}
+
+The positive count is proved in appendix~\ref{app:count}.
+I, theorem 2.2 counts the indicated triplets in the handle singlets.
+The new upper bound has to work also on spatial scalars and arbitrary
+handle types. Section~\ref{sec:length} proves the strong projection
+statement without the count and reduces the remaining assertions to
+a localization estimate. Sections~\ref{sec:rotation}
+and~\ref{sec:escape} prove it, using appendices~\ref{app:connection}--\ref{app:widths}.
+The distinction between the two topologies in \eqref{eq:converge}
+is physical. The six disappearing vectors make
+$\|P_a-P_0\|=1$ for every $a>0$.

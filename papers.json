@@ -934,6 +934,24 @@
       "archive_url": "https://doi.org/10.5281/zenodo.25698846",
       "website_url": "https://bwuebben.github.io/papers/stable-pair-bethe-families/",
       "version": "1.0"
+    },
+    {
+      "slug": "four-bound-states-fi-wall",
+      "title": "Four Bound States at a Fayet–Iliopoulos Wall in Supersymmetric U(2) Quantum Mechanics",
+      "author": "Bernd Johannes Wuebben",
+      "orcid": "0009-0002-4588-3284",
+      "date": "2026-12-26",
+      "revision_date": "2026-12-27",
+      "status": "Preprint",
+      "pdf": "neutral_wall_states/main.pdf",
+      "pages": 49,
+      "sha256": "c38c21cfcc341415a999a234dfd645a85fdba00b711017485d0056418dfd17d3",
+      "doi": "10.5281/zenodo.25700163",
+      "concept_doi": "10.5281/zenodo.25700163",
+      "version_doi": "10.5281/zenodo.25700164",
+      "archive_url": "https://doi.org/10.5281/zenodo.25700163",
+      "website_url": "https://bwuebben.github.io/papers/four-bound-states-fi-wall/",
+      "version": "1.0"
     }
   ]
 }

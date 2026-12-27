@@ -1,0 +1,243 @@
+\section{Introduction}
+
+Prepare a supersymmetric bound state and suddenly turn off the
+parameter that binds it. Repeat the preparation many times and
+measure the energy after the switch. In the system we study there
+are ten orthogonal ground states to choose from. The mean energy
+is exactly the same for all ten. Yet in the limit of weak binding
+a six-dimensional space of states escapes and a four-dimensional
+space stays bound.
+
+The distinction can be seen with a detector that never moves.
+Draw a ball of any fixed positive radius about the origin in the
+original field coordinates. Prepare one of the six. The chance of finding it
+inside the ball goes to zero. Prepare one of the four. That chance
+tends to a strictly positive number, the same for all four. Both
+statements hold uniformly in the time elapsed since the switch.
+Thus the six are already far away at the instant of release.
+Why can they never return with appreciable probability? Among
+unit vectors with energies strictly between zero and a cutoff
+tending to zero, even the largest possible probability in the
+ball goes to zero by local compactness (section~\ref{sec:experiment}).
+A genuine zero mode evades this estimate. The four become
+normalizable eigenstates at threshold and exhaust the zero-energy
+space there.
+
+We prove these assertions in massless quantum mechanics with four
+real supercharges, gauge group $\U(2)$, one fundamental, one
+centred ordinary adjoint and two twisted adjoints. The matter
+coordinates are quaternionic. We retain one real vector scalar
+and the Fermi couplings specified in section~\ref{sec:model}.
+The parameter
+switched from $a>0$ to zero is a real Fayet--Iliopoulos (FI)
+parameter. We keep the framing supplied by the fundamental and
+impose Gauss' law without a determinant source. A circle of Higgs
+rotations distinguishes the states. The six form two spatial
+spin-one multiplets of weights $+1$ and $-1$. The four are spatial
+scalars of weight zero and form the defining representation of
+the $\Sp(2)$ rotating the two twisted adjoints. We call them
+neutral with respect to this circle. The charge that distinguishes
+the two outcomes is a global symmetry weight. Every preparation
+is gauge invariant.
+
+\subsection{A way to tell the difference}
+
+Where does the energy go if the particle stays bound? Call the
+Hamiltonian after the switch $H_0$. For a normalized neutral
+preparation the probability of measuring a positive energy is
+$a^{2+o(1)}$. Those rare events account for the entire mean $a^2$.
+In fact the fraction of the mean carried by energies below
+\emph{any} cutoff tending to zero tends to zero. For either triplet an arbitrarily large fraction of the
+mean can be captured between two fixed positive multiples of
+$a^2$. The limiting fraction at or below $a^2$ itself is
+$1/2-1/\pi$ on a triplet and zero on the four.
+
+A simple change of preparation makes this distinction observable
+without waiting for a rare outcome. Let $c$ be the normalized
+real fermion in the central gauge multiplet selected by the FI
+direction. It is a Hermitian involution. Acting by $c$ leaves the
+position distribution unchanged. If $\nu_u$ is the energy law of
+an initial ground state $u$, then
+\begin{equation}
+          d\nu_{cu}(E)=\frac{E}{a^2}\,d\nu_u(E).
+ \label{eq:intro}
+\end{equation}
+Indeed the real supercharge changes by $ac$. The fermion turns
+the fraction of energy in a band into the probability of landing
+in it.
+
+Apply $c$ and ask just one question. Is the energy at most a
+chosen resolution $h$ with $a^2/h\to0$ and $h\to0$? The answer is yes
+with probability tending to one on a triplet and to zero on the
+four. There is an amplitude version. If the measurement preserves
+coherence within each of its two subspaces, applying $c$ again
+recovers, in the two outcomes, the charged and neutral components
+of the original superposition as unnormalized vectors. The two
+sectors have opposite fermion parity. We give the implementation
+with a parity reference in section~\ref{sec:experiment}. No resolution of a zero-energy
+eigenvalue from a narrow positive peak is required.
+
+\subsection{Why four can stay}
+
+The two triplets and their outgoing waves were studied in
+refs.~\cite{I,S} in the $\Sp(2)$ singlet sector. We call
+$\Sp(2)$ the handle group because each twisted adjoint corresponds
+to one handle in the curve construction below. We use the energy
+law derived there. The four belong to a different representation,
+and the earlier count left open even the full multiplicity at
+positive level. The count on the resolved surface was known
+\cite{W3}. To count all ten in the original system we compare an index with the
+actual kernels at the two ends of a deformation. The auxiliary field can introduce a pair of opposite grading
+invisible to the index. We follow a putative small pair at the original end. Keeping its exact partner controls
+the error after multiplication by growing coordinates. The pair
+reduces to a spinor on the flat four-plane of relative ordinary
+adjoint motion. The auxiliary rotation field persists there, but
+Hardy's inequality controls its spin term and excludes the pair
+(appendix A.3). At the resolved end we need only an upper bound
+on one grading (appendix A.4).
+
+At zero FI parameter the Higgs circle enlarges
+to $\SU(2)_H$. The rotation argument of Sethi and Stern~\cite{SS}
+forces a normalizable ground state to be a singlet in this
+model. This explains why a charged state cannot remain. It
+provides no reason why a neutral state should.
+
+For example, a wavefunction can occupy two distant regions of
+opposite scalar sign. Its mean displacement can vanish while
+its norm leaves every compact set. An index jump, of the kind
+studied for gauge quantum mechanics in ref.~\cite{HKY}, does
+not measure this loss of norm. Deformations of the supercharge
+have been particularly effective in constructing threshold states
+\cite{PR,EHS}. In a direct comparison by conjugation one needs
+control of exponential weights all the way to the critical value.
+Here we can make the comparison over a small fraction of the
+remaining distance to the wall. The question becomes whether
+the sum of the distances travelled by the \emph{state} is finite.
+
+We can calculate the speed of this motion exactly. Transport a neutral
+unit vector $u_a$ with derivative perpendicular to the ground space
+and write $f=\Tr\sigma$ for the trace of the real vector scalar.
+Then
+\[
+                 \|\partial_{\log a}u_a\|=\|a f u_a\|.
+\]
+The speed is the root mean square displacement of the trace
+in units of $1/a$. Its mean displacement vanishes by \eqref{eq:ward}.
+We derive \eqref{eq:speed} by multiplying the wavefunction by
+two opposite exponentials. Even a speed tending to zero could give infinite
+length in $\log a$. We compare it with a fractional moment of the
+full radius, $M_d=\|(ar)^d u_a\|$, $0<d<1$. Here $r$ is
+the distance from the origin in field space. Divide the
+wavefunction by $M_d$ \emph{before} looking for escaping packets.
+This magnifies even a packet of vanishing probability if it
+accounts for most of the moment. In these units there is no
+limiting mass at nonzero scaled trace $af$. Any mass at
+$af=0$ contributes nothing to the squared speed on a fixed
+annulus. Controlling the tails then gives $\|af u_a\|=o(M_d)$.
+To see how fast the moment decays, first cap the multiplier
+$(ar)^d$ at a large constant. In the logarithmic derivative of
+this truncated norm the explicit scale contributes nearly $d$,
+by a higher moment bound. The term from motion of the state
+tends to zero. This gives a power bound and integrable speed. The four unit vectors arrive at the wall with
+their mutual inner products intact. Could there be more states visible only at zero? Starting from
+a wall state, the first-order error on switching on $a$ is odd
+in the grading of section~\ref{sec:model}. We can approximate it
+arbitrarily well in the range of the wall supercharge. An estimate
+in the odd sector then brings the corrected state close to the
+chamber kernel, ruling out any extra states.
+
+The physical reason for the small displacement is clearest
+when the two eigenvalues of $\sigma$ travel out together.
+In this channel the central fermions must carry a Higgs doublet. The triplets
+can put their entire Higgs weight on this doublet, leaving the
+transverse wavefunction invariant under the Higgs and twisted
+rotations. The particle still has spatial spin one. A neutral
+particle requires the transverse degrees of freedom to carry the
+opposite Higgs weight, one unit in doublet conventions. We test whether a transverse wavefunction can pay this
+cost by computing its overlap with a dilated copy of itself.
+We apply the supersymmetric dilation identity of ref.~\cite{S}
+at this new weight. It fixes the overlap after a degree-dependent
+rescaling.
+For a dilation by $e^t$ the lowest component in the fundamental
+oscillator contributes its overlap times $e^{2t}$ for the neutral
+preparation and $e^{4t}$ for a triplet by \eqref{eq:dilation}.
+To see why this matters, let the traceless variables collapse to
+zero. The traces of the two twisted adjoints give eight real
+coordinates. The question is whether the component divided by
+the second or fourth power of their radius is square integrable.
+Two inverse powers are allowed. A translated Hardy estimate
+proves \eqref{eq:moments} even with noncommuting traceless
+matrices. Four powers give a logarithmic divergence for a smooth
+component nonzero at the origin. Its value there can account for
+the whole norm, as in the triplet profile \eqref{eq:contact}.
+
+For this explanation to work, the constituents must have no
+other way out. They can separate, one can remain small while
+the other moves far away, and the transverse width can grow
+through many scales. At a collision a nonnormalizable inner
+solution can transmit a finite current even when the probability
+of being in the collision region vanishes. Picture the wedge
+$0<t_2<t_1$ of ordered positive scalar eigenvalues. The inner
+supercharges select a spin doublet of the normal gaugino on
+each edge. The edge $t_2=0$ transmits the Higgs doublet and
+$t_1=t_2$ transmits the twisted doublet. This permits reflection
+to a whole-space problem. A mixed boundary condition could
+support a decaying mode (appendix C.5).
+
+What carries over from the earlier triplet calculation?
+The inner resonance, the two spin planes and a crucial
+cancellation in the current were obtained in ref.~\cite{S}.
+To see the cancellation, work in a diagonal gauge. Each colour
+has a row of fundamental variables and a pair of diagonal
+entries in the twisted adjoints. We call this pair a twisted
+row. When both scalar eigenvalues are large and positive,
+Gauss' law in the lowest magnetic level requires two excitations,
+bosonic or fermionic, shared between the two colours
+(section~\ref{sec:rotation}). The interaction can move one excitation
+between rows, with the opposite charge transfer in the root
+variables required by Gauss' law. Thus the term that moves an
+excitation couples a test with both on the second row only to
+a state with one on each. Taking absolute values before this
+selection would lose a square root of a logarithm, enough to
+miss a packet of width $1/(a|\log a|)$.
+
+For the neutral states we need the current estimate first after
+division by $M_d$ and again after isolating a thin region of
+possibly vanishing probability near a large twisted row.
+That row can now be as large as $1/a$. Appendix C.4 checks
+the first use. Appendix D.2 keeps the exact oscillator at this
+larger size. The shell estimate in \eqref{eq:cell} lets us bound
+the error from differentiating along the row on each shell
+separately. The collision test also
+needs a bound over all shells together. Equation~\eqref{eq:gain}
+shows why the gain survives the second normalization.
+
+\subsection{What is left of the geometry}
+
+The resolved description at large positive $a$ is a twisted
+Dirac problem on the centred Hilbert scheme of two points in a
+plane. Its ten states have a geometric counterpart for a curve of
+genus two taken with multiplicity two
+\cite{W3,Double,II}. Four middle classes are obtained by integrating
+a universal characteristic class along the four cycles of the
+curve. Comparisons between geometric decompositions of states
+and wall crossing also arise for quivers \cite{LWY}. Here we
+can ask a question about an individual state. If we use a
+particular cycle to prepare it, can we read the label afterwards?
+
+We exhibit bounded preparations for which the answer is yes.
+In a specified cohomological transport, the classes with bounded
+norm, modulo those whose norm tends to zero, become isometrically
+the physical wall kernel. Four fixed sources in a ball can read
+out a coherent linear combination of the cycle labels. The
+identification requires a marking and a calibration. The results
+concern the framed quantum mechanics. Deriving its preparations
+from the theory of a closed wrapped membrane would be a further
+step.
+
+Section~\ref{sec:model} fixes the system and states the theorem.
+Section~\ref{sec:experiment} derives the measurements from it.
+Sections~\ref{sec:length}--\ref{sec:escape} prove survival and
+exhaustion. Section~\ref{sec:classes} constructs the geometric
+test. The appendices give the positive-level count and the
+estimates at changes of rank, collisions and intermediate scales.

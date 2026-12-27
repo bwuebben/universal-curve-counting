@@ -1,0 +1,176 @@
+\section{Can the constituents leave separately?}\label{sec:escape}
+
+We prove lemma~\ref{lem:annuli}. The estimates in this section are
+on enlarged compact annuli in $z/R$ away from zero. There the norms
+of $V_a$ are bounded and the localized supercharge norms are $O(1/R)$.
+By section~\ref{sec:ordinary} and the homogeneous equations the
+remaining scaled support satisfies
+\[
+             X=0,\qquad [\sigma,Y]=0,\qquad \nu(Y)=0 .
+\]
+Two difficulties are worth distinguishing. A small probability of
+finding coincident eigenvalues does not eliminate the current through
+a collision. The transmitted boundary values allow reflection
+to a whole-space equation. A different plane could admit a
+decaying half-line mode (appendix C.5). The current must be
+tested even on a shell whose initial probability tends to zero.
+At coincidence a fundamental oscillator can lose
+rank, so that projecting onto its vacuum is no longer uniform.
+
+\subsection{One test for all the limiting products}
+
+Use isometric scaled coordinates on each surviving amplitude $F$.
+If $\rho$ is its joint radius then
+\begin{equation}
+                          \rho^d F\in L^2 .
+ \label{eq:weighted}
+\end{equation}
+Indeed restrict to compact interior sets, use \eqref{eq:divide} and
+exhaust. The finite ordered covers and reflected copies cost constant
+factors. In particular we have no unweighted integrability hypothesis
+at the joint origin.
+
+Suppose a limiting equation is $\mathcal D F=0$ on the punctured
+core of a graded product of two self-adjoint supercharges.
+Suppose one factor is conical and the eigenvalues $\beta$ of its
+angular Dirac operator satisfy $|\beta|\ge3/2$ (appendix B.3).
+In absorbed radial measure the
+conical square in units of twice energy has terms
+$-\partial_h^2+\beta(\beta+1)/h^2$. Half-line Hardy gives the
+coefficient $(\beta+1/2)^2\ge1$. Since $\rho\ge h$, the graded
+square and duality give
+\begin{equation}
+ \|w/\rho\|\le\sqrt2\|\mathcal D w\|,\qquad
+ \|w\|\le\sqrt2\|\rho\mathcal D w\| .
+ \label{eq:product}
+\end{equation}
+The range is dense by the first inequality. The product core
+is a core by truncation of the two squares. Apply the second
+inequality to $\rho^d F$ cut off at small and large $\rho$. It
+belongs to the domain by testing on that core away from the joint
+origin. The transition errors vanish by the tails in
+\eqref{eq:weighted}. The differentiated power costs at most $d$
+times the left side, proving $F=0$. This use of the strict inequality
+$d<1$ is one reason for leaving the endpoint in \eqref{eq:log}
+open.
+
+\subsection{Two different scalar eigenvalues}
+
+Order the eigenvalues $t_1>t_2$ of $\sigma/R$. Denote the diagonal
+twisted rows by $v_i=Y_i/R$ and set $v=(v_1-v_2)/\sqrt2$.
+Let $E_v$ be the orthogonal complement in the two quaternionic
+Fermi labels of the quaternionic column of $v$, in the single-row
+version of the map in \eqref{eq:charges}. Denote projection of the
+flat twisted derivative onto this bundle by $D_{E_v}$. In particular
+its connection differentiates the moving column.
+Appendix~\ref{app:collision} explains the norm comparison and
+the boundary tests. With
+$d_i=\lambda_i(1)p_{t_i}+\lambda_i(I)$ in unit diagonal coordinates,
+the possibilities from \appS~(169) are
+\begin{align}
+ &(d_1+d_2+P_{E_v}(\gamma_1(p_{v_1})+\gamma_2(p_{v_2})))F=0,
+       &&v_1,v_2,v\ne0,\quad t_1>t_2 ,
+ \label{eq:move}\\
+ &(d_1+d_2+D_{E_{v_1}})F_{\rm ray}=0,
+       &&v_1\ne0,\quad 0<t_2<t_1 ,
+ \label{eq:wedge}
+\end{align}
+and the reversed wedge on the negative side. In the latter two
+cases one colour is in its normalized internal state. There is no
+additional continuous twisted coordinate for that colour.
+
+There are two questions about an edge. Which boundary values
+can an inner solution carry? And does a test with these values
+satisfy the microscopic equation well enough to measure the
+current? In \eqref{eq:wedge} each edge transmits a whole doublet
+of the normal gaugino. At the collision the conserved spin current
+selects this doublet. To transmit it in the weak equation one
+must also control a term moving one fundamental excitation
+between the rows. On the retained space this term pairs only with the
+sector of one occupied position on each row, $n=1$ in C.4.
+This is the compensating gauge charge of C.1, independent of
+the Higgs weight of the state. The shell bound and cancellation
+are \appS~(186),(187). We verify their use on these local
+inputs in C.4 and after a second normalization in
+\eqref{eq:gain}. Reflection by the corresponding signed product
+of its four Clifford matrices gives a whole scalar plane. The two
+reflections obey the angle relation, including their signs.
+Only a bounded piecewise constant mass is added to the free scalar
+Dirac operator. That operator has self-adjoint closure and
+nonnegative square. Its graded partner $D_{E_{v_1}}$ has the gap
+of \appS~(58), so \eqref{eq:product} gives zero.
+
+In \eqref{eq:move} the two extremal row lines have opposite charges.
+One is empty and one has both complementary positions filled. Their
+phase is parallel in the frame of appendix~\ref{app:connection}.
+For nonzero twisted rows the descriptions using the larger of
+$|t_1|$ and $|t_2|$ therefore agree through $t_1=-t_2$ on the
+open chart $t_1>t_2$ and continue across either scalar zero.
+Reflect at $t_1=t_2$, keeping both $v_i$ fixed. The FI term is
+tangential and unchanged. Remove the sets $v_i=0$ away from $v=0$
+by codimension-eight derivative cutoffs in the parallel volume
+frame. The result is a graded product of the scalar plane with
+constant mass, the free central twisted row and $D_{E_v}$.
+Equation~\eqref{eq:product} again gives zero. This excludes the
+entire open scalar separation.
+
+\subsection{Equal scalar eigenvalues}
+
+First take twisted matrices with no common null vector. By
+\eqref{eq:ell} the fundamental map has full rank there. This rank
+depends on the trace. For example, at real rank one in
+section~\ref{sec:rotation}, the map is injective exactly when
+both $y+V$ and $y-V$ are nonzero. On fixed
+patches the estimate of appendix~\ref{app:connection} gives a
+finite colour coefficient $b_0$ with
+\begin{equation}
+ \|B_0 b_0\|+\|\partial_y b_0\|+\|\partial_s b_0\|\le C/R .
+ \label{eq:all}
+\end{equation}
+The bound holds before projecting the derivative onto the moving
+Fermi space. The projected equation on each of the three twisted
+bases of section~\ref{sec:rotation} is now purely kinetic, tensored
+with the trace supercharge $c_1p_\tau/2+c_I$, $\tau=s/R$. The coefficient
+bundle consists of two inactive Fermi positions. Here are the
+details of this restriction.
+
+On the regular quotient, \appS~(39) applied to \eqref{eq:all}
+gives normal localization and strong local compactness. The two
+extra derivatives give compactness also in the central variables.
+The leading test may use the inactive space at the base point
+in the pairing with the bounded uncompressed derivative. The
+scaled normal width tends to zero. The connection is the projected
+one with no scalar term. Apply the link estimate of
+appendix~\ref{app:connection} to the \emph{total} twisted cone,
+including the central row. Equation~\eqref{eq:product} eliminates
+this field on its whole regular locus, with the common-null set
+deleted.
+
+At a nonzero traceless diagonal row with both rows nonzero,
+\appS~(45),(54) give the graph bound in the large row and the
+inner variables on a fixed enlarged patch. Every fixed small
+positive transition in the ratio of inner radius to $R$ has now
+lost its mass. Hence \appS~(55) restricts the norm to the inner kernels.
+The limiting inactive projection at the diagonal respects the
+charge decomposition. As in \appS~(57), test first on compact inner
+sections, then project the bounded weak error onto the kernel
+where it vanishes. This gives \appS~(56) including its kernel connection,
+the inactive diagonal coefficients, the central row and the trace.
+The total twisted cone with these coefficients again gives zero.
+
+At zero traceless tuple with $y/R\ne0$ use \eqref{eq:kernel} at
+$S=R$ on both colours. The previous two exclusions remove the
+transition norm. Central compactness and kernel testing leave the
+colour contraction of $\Lambda^2(\C^2\otimes E_y)$, including the
+symmetric power of $E_y$. Both summands obey the angular bound.
+This finishes the full-rank case, including $\tau=0$. Keeping zero
+trace here was essential to use the whole trace line.
+
+Finally a nonzero Hermitian tuple with a common null line is a
+multiple, component by component, of a single rank-one projector.
+For $\tau\ne0$ appendix~\ref{app:widths} excludes that concentration.
+For $Y/R=0$, $\tau\ne0$ we are on the pure trace axis already
+treated in section~\ref{sec:rotation} and the same appendix.
+This proves lemma~\ref{lem:annuli}. We have deliberately left
+open the distribution on a common null line at $\tau=0$. It
+cannot contribute to the speed in \eqref{eq:speed}.

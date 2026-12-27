@@ -1,0 +1,389 @@
+\section{The spin required for escape}\label{sec:rotation}
+
+Consider the simplest way of travelling far. Both scalar eigenvalues
+move out together and all other coordinates stay small compared with
+$R$. This is the channel used by the two triplets in I. Why should
+a neutral wavefunction find it impassable?
+
+\subsection{The cost of a central spinor}
+
+Write $Y=(Y',y)$ in traceless and unit central components,
+$Z=(\sigma',B,Y')$, $r_0=|(Z,y)|$ and $r_\perp=|(Z,y,x)|$.
+In a slab $|s|\asymp R$ remove the entire central gaugino at zero
+FI parameter, writing
+\[
+ Q_l(0)=D_l(s)+c_l p_s/2-\lambda_0(\mu_0 l).
+\]
+In particular $D=D_1$ retains the momentum shift $s xI$ and the
+derivative in $y$. Its square is independent of the unit label and
+has the rotations $H',C'$ obtained by omitting the central spinor.
+These facts follow by partial spin trace in $Q_l(0)^2$.
+
+Suppose the measure in lemma~\ref{lem:annuli} has mass on this axis.
+Cut $V_a$ to the slab and to $r_\perp<2bR$, equal to one on a smaller
+slab and $r_\perp<bR$. By \appS~(84),(85), for the resulting $v$,
+\begin{equation}
+ bR\|D v\|\le C(b+\|\one_{bR<r_\perp<2bR}V_a\|_{\rm slab}).
+ \label{eq:freeze}
+\end{equation}
+Here $Q_0 V_a=-ac V_a$. The important uniformity in \appS~(84) comes
+from writing its mixed spin terms as commutators with the components
+of $\mu_0$. They cost $C\|Dv\|\||x|^2v\|$, and the second factor
+costs $Cb\|Dv\|+C R^{-1}\|v\|$. A direct bound by $|x|$ would be
+too large. Take the measure limit before decreasing $b$, using
+continuity radii. Along a diagonal sequence $W=2bR$ we have
+\[
+ R^{1/4}\ll W\ll R,\qquad W\|Dv\|\to0
+\]
+with positive norm remaining. Here and below $\ll$ between varying
+scales means that their ratio goes to zero.
+
+The central Clifford spinor is $\hH\oplus\hC$. In a total $C$
+singlet its $\hC$ component requires a $C'$ doublet. But the
+single-weight identity in the proof of \appS~(86) gives
+$\|w\|\le C W\|Dw\|$ on each nonzero $C'$ weight on this support.
+Indeed its anticommutator multipliers are bounded by $C r_\perp$.
+No handle condition enters the identity. Thus only the $\hH$
+component can remain. For a total Higgs weight zero it requires
+\begin{equation}
+       C'\text{ singlet},\qquad H'\text{ weight }+1\text{ or }-1 .
+ \label{eq:price}
+\end{equation}
+The projections preserve the bound since they commute with the square.
+An $H'$ half-turn reverses the weight. Selecting fibres by squared
+norm reduces the question to unit vectors at fixed $s/R\to\tau\ne0$,
+supported on $r_\perp<W$, of transverse weight $-1$ with
+$W\|Dv\|\to0$. For a charged input, in contrast, the entire Higgs
+weight can reside on the central spinor.
+
+\subsection{The scale at which the fundamental fermions matter}
+
+The field $s$ confines $x$ to a magnetic length of order $R^{-1/2}$.
+At transverse size $L$ the compressed Fermi coupling $xY$ has
+size $L/\sqrt R$. Equating it to a transverse derivative $1/L$ gives
+\begin{equation}
+                         L=R^{1/4}.
+\end{equation}
+First look inside every fixed multiple of $L$. At $\sigma'=Y=0$
+let $P$ be the projection onto the fundamental Landau ground space
+with central Gauss imposed. The unexcited polarized vacuum has
+charge two on the positive ray. Each bosonic creation or unused
+Fermi creation subtracts one unit. Thus the coefficient has precisely
+two factors, called letters in \appS. They are symmetrized with
+a minus sign on interchanging odd letters. Reverse the polarization
+on the negative ray. The coefficient contains both the singlet
+and the triplet of traceless colour.
+
+It helps to distinguish three uses of charge. The Higgs weight
+$m$ belongs to the \emph{whole} state. Colour refers to a gauge
+index. In an ordered diagonal frame each of the two colours has
+one row of fundamental variables and a diagonal entry of each
+twisted matrix. If the first row holds $n$ letters, its fundamental
+gauge weight is $1-n$ on the positive ray. The relative degrees
+of freedom must cancel this weight. Thus, when the two rows
+are resolved at a common large scalar, Gauss' law reads
+\[
+\begin{array}{c|ccc}
+ \text{letters on first row}&0&1&2\\
+ \text{letters on second row}&2&1&0\\
+ \text{required relative weight}&-1&0&1
+\end{array}
+\]
+Reverse the two nonzero weights on the negative ray. A relative
+weight of zero says nothing by itself about $m$. On a large
+twisted row only the fermions orthogonal to the image of the
+Fermi coupling can remain occupied at low energy. We call these
+positions inactive. The smaller row can still carry both bosonic
+and fermionic letters (appendix C.4). When the scalar eigenvalues
+separate instead, keep the entire second row until imposing its
+own Gauss equation (appendix C.1). On the positive chart a
+root excitation of occupation $j=0,1$ then induces a source
+$+j$ on the second colour. On the common modes $n=1-j$.
+
+Write $B_0$ for the Cartesian traceless supercharge on $Z$ with $x$
+absent, acting with the compensating colour constraint. On
+$r_0<A L$, \appS~section 38 through \appS~(201) gives in the interior
+\begin{align}
+ \|(1-P)v\|&=o(1),&
+ L(\|B_0Pv\|+\|\nabla_y Pv\|)&\le C_A,\nonumber\\
+ (L B_0+c_y(p_{y/L})+M_\tau(Y/L))Pv&=o(1).
+ \label{eq:central}
+\end{align}
+Here $c_y$ denotes the flat twisted symbol and $p_{y/L}=L p_y$
+is momentum conjugate to the scaled coordinate. The two-letter
+multiplier $M_\tau$ is $M$ in section 5.3 with argument $Y/L$,
+including the nonzero factor from the fundamental Gaussian at
+$s/R=\tau$. To check the errors, take
+a larger cutoff and truncate $|x|$ at two with cost $O_A(R^{-1/2})$
+by \appS~(85) and its first moment estimate. On this support the same
+weighted estimate gives $\||x|^2 v\|=O_A(R^{-1})$. Removing terms
+of size $r_0|x|+|x|^2$ leaves three anticommuting supercharges. The
+Landau gap of order $\sqrt R$ bounds the complementary norm after
+truncation by $O_A(L^{-3})$. Put $x$ on the output Gaussian to
+bound its contribution on projecting back. The ordinary momentum
+perturbation has zero compression and the moment costs $O_A(L/R)$.
+This proves \eqref{eq:central} with only $y$ dilated so far.
+
+Which limits of \eqref{eq:central} can retain norm?
+We use the local comparisons of \appS~section 38 up to the point
+where they impose rotation weights. They hold before fixing a Higgs
+weight or restricting to a single colour representation. If the two eigenvalues of $B$ differ
+at scale $L$, the Cartan vacuum of \appS~(35) has one letter on
+each row. The relative ordinary coordinate gives a free four-plane
+and the two diagonal twisted rows carry separate one-letter operators.
+If the two eigenvalues of $\sigma$ differ at scale $L$, there
+is also a charged root mode. By \appS~(90) both letters then
+occupy the same row. Its twisted coordinate carries the two-letter
+operator. Reflection at the relative endpoint in \appS~(33),(40)
+gives a free scalar line, as explained in appendix~\ref{app:collision}. The multiplier
+depends only on the twisted coordinates and commutes with this
+reflection. On an inner test of width $\delta$ it costs $O(\sqrt\delta)$
+in scaled units. Both whole-space systems have zero $L^2$ kernel
+by the free square. The tangential supercharges are self-adjoint on
+closure by the kinetic core below, local boundedness of the multiplier
+and outer cutoff. At zero Cartan twisted row on the relative ray the local bound
+on $L B_0Pv$ excludes a residual atom by \appS~section 38,
+step 2. We use only this compactness conclusion. In particular
+we must redo the identification of the central fibre after
+\appS~(202), which there uses the triplet symmetries.
+
+What can still move? In all three remaining limits the two
+central quaternions $y$ move freely in the kinetic term, with
+their flat spinors. The multiplier still couples them to the
+two excitations. The other coordinates depend on the real rank
+of $Y'$ viewed as three traceless colour components, each a
+vector in $\HH^2$. Diagonalize their real Gram matrix by a
+colour rotation. At zero twisted moment the nonzero rows are
+then quaternionically orthogonal, so at most two remain
+(\appS~after (36)). We suppress division by $L$ below.
+\begin{enumerate}
+ \item \emph{Rank two.} The traceless tuple moves on
+ $N=\{\nu(Y')=0\}_{\rm reg}/\mathrm{SU}(2)$.
+ The normal oscillators are in their common ground state.
+ By \appS~(39) the kinetic operator differentiates tangent
+ spinors with the Levi-Civita connection. The unused Fermi
+ directions are perpendicular to the image of $B$ in the
+ Fermi coupling and carry the projected connection. The
+ two-letter colour space is transported horizontally, by
+ lifting motion orthogonally to the gauge orbits.
+ \item \emph{Rank one.} A gauge rotation leaves one nonzero
+ traceless diagonal row $V\in\HH^2$. The two rows on the ordered
+ cover are $(y\pm V)/\sqrt2$. The motion in $V$ now carries
+ a zero mode of the thirteen-variable relative problem of
+ appendix C.2. Its gauge weight is $n-1$ up to orientation
+ for $n$ letters on the first row. Only $n=1$ can occur by
+ \appS~(203). In \appS~(54)--(57) the connection on these zero
+ modes comes from projecting the ordinary derivative onto
+ $(\HH V)^\perp$ and letting the resulting frame rotation act
+ on the inner variables and their spinors.
+ \item \emph{Rank zero.} Only $y$ moves. The remaining
+ coefficient belongs to the fixed finite kernel $K=\ker B_0$,
+ with its constant connection. We retain this kernel for
+ both the colour singlet and the colour triplet.
+\end{enumerate}
+Read this list in order. After showing that the first limiting
+equation has no solution, the norm on every compact interior of
+the regular quotient goes to zero. One then tests for concentration
+near a nonzero diagonal row. Only after its exclusion can all
+remaining norm be assigned to $|Z|/L\to0$, with $y/L$ still free.
+On the first two interiors
+the comparisons cited above give strong local compactness of the
+amplitudes, including in $y$ by \eqref{eq:central}. Test the inner
+equation on compact sections before projecting onto its kernel as
+in \appS~(57). The bounded weak error in the inner supercharge is perpendicular
+to that kernel. For the last restriction we use repeatedly the
+last inequality of \appS~(63). This is the estimate with constant
+radial weight $w=1$ in \appS~(62), after removing the kernel.
+The radial factor on the derivative remains. If
+$\|B_0 b_0\|\le C/S$ on an enlarged patch and $\|b_0\|\le C$,
+cut to $|Z|<2\eta S$ with $\chi=1$ below $\eta S$. Then
+\begin{equation}
+ \|(1-P_K)\chi b_0\|
+ \le C\|\br{Z}B_0(\chi b_0)\|
+ \le C'(\eta+1/S+\|b_0\|_{\rm transition}) ,
+ \quad \br{Z}=(1+|Z|^2)^{1/2}.
+ \label{eq:kernel}
+\end{equation}
+For trivial colour use the variant described in \appS~section 1
+under \emph{What is left on one scalar fibre} and applied in
+section 38 around \appS~(202). Trivial colour forces zero
+Cartan charge. This removes the relative scalar channel with
+both letters on one row from the argument for \appS~(65).
+The commuting vacuum gives the free
+thirteen-space, \appS~(35),(39) use the trivial auxiliary representation
+and \appS~(42),(56) use charge zero. Thus the same angular bound and
+compact remainder argument apply for $w=1$. In particular
+the finite kernel on that colour is retained here. Take $S=L$ after
+removing every fixed positive ratio $|Z|/L$. The transition term
+then vanishes. Central derivatives give compactness of the remaining
+finite coefficients. On a kernel test cut off at $\eta L$ the
+derivative costs at most $C/\eta$ times its vanishing tail and
+$Y'/L$ tends to zero by dominated convergence. All limiting fields
+are globally $L^2$ by exhaustion. We now show why each of them
+vanishes.
+\subsection{A dilation experiment on a wavefunction}
+
+We use the dilation of \appS~(194)--(196) at the transverse
+weight $-1$ fixed by \eqref{eq:price}. It is this change of
+weight that reduces the required inverse power from four to two.
+
+Let $4n$ be the real dimension of any one of the three bases. Use
+the kinetic operator $D_0$ there, with the extra Clifford and colour
+connections specified in \appS~(39),(56),(193). Write $M$ for the
+multiplier and $p$ for antiholomorphic form degree. In the complex
+structure $I_c$ of \appS~(193) the equation $(D_0+M)u=0$ has
+differential
+\[
+ q=\bd_\nabla+\mathcal M,\qquad
+ g=N_+-N_-,\qquad -2\le g\le2 .
+\]
+Here $\mathcal M$ raises the grade $g$ by one. The Hermitian
+multiplier $M$ includes its adjoint as well.
+The two bosons in a letter have Higgs weights $-1,+1$ and
+occupations $N_-,N_+$ summed over the two letters. The odd Fermi
+states have weight zero. On one letter $\mathcal M$ takes the
+negative boson to the odd space by a column $A$ and the odd space
+to the positive boson by a row $B^*$. These are the two polarized
+parts of the Fermi coefficient in \eqref{eq:charges}. On the positive ray use
+the polarization $\overline{x I}$ of \appS~section 37. For
+the eight Hermitian components $T_j=y_je/\sqrt2+Y'_j$ of
+the two twisted adjoints and the
+corresponding complex vectors $z_j$ of the quaternion basis, they
+come from $A=\sum\bar T_j\otimes z_j$,
+$B=\sum\bar T_j\otimes\mathbb J\bar z_j$ with $\mathbb J$ the
+unitary symplectic matrix, up to the common nonzero scale and phases.
+In this frame the Fermi norm identity at $\nu=0$ gives
+$B^*A=0$, $A^*A=B^*B=\overline{\sum T_j^2}$ in unit scale.
+On the other ray conjugate colour, including the Gram matrix,
+and interchange conjugate bosons. The eigenvalues are unchanged.
+The raising maps are holomorphic in horizontal derivatives.
+Consequently $q^2=0$ and the odd cross terms in $M^2$ cancel
+on the two-letter tensor, also after colour contraction. On each
+nonzero grade
+\begin{equation}
+ M^2\ge c_0\ell^2,\qquad
+ \ell^2=\lambda_{\min}\sum_{j=1}^8
+       (y_j e/\sqrt2+Y'_j)^2 ,
+ \label{eq:ell}
+\end{equation}
+since at least one boson is present.
+
+Let $X_{\rm rad}$ be the Euler field. For $C'$ invariant solutions
+of transverse Higgs weight $h$, \appS~(194) becomes
+\begin{equation}
+       p+g=n+h,\qquad \nabla_{I_c X_{\rm rad}}u=0 .
+ \label{eq:price2}
+\end{equation}
+Indeed the spin vacuum has weight $-n$ and each kinetic creator
+raises by one. The paired normal vacua are simple invariant lines.
+The internal $L^2$ kernels have trivial rotations by their own
+cutoff Ward identities. The orbit in the second equation is horizontal
+by $\nu=0$ and the complementary frame can be kept fixed on it.
+This is the point where the spin of the original particle enters
+an equation for its shape.
+
+The punctured kinetic core is essentially self-adjoint by
+\appS~(58) and the graded product with the central row. We recall
+the domain argument in appendix~\ref{app:connection}. Locally $M$
+is bounded, and outer cutoffs give $qu=q^*u=0$ by nilpotence.
+Also $D_0u,Mu\in L^2$ since $\{D_0,M\}$ differentiates the linear
+coefficient in unit directions and is bounded. This graph estimate
+holds with an $L^2$ source as well.
+
+Dilate by parallel translation along the rays,
+$U_t u(z)=e^{2nt}u(e^t z)$, and set $A_t=e^{-2tg}U_t$. Then
+$q A_t=e^t A_tq$ because $\mathcal M$ raises the grade.
+The identity $2\{q,\iota_{(X_{\rm rad}+i I_c X_{\rm rad})/2}\}
+=\nabla_{X_{\rm rad}}+i\nabla_{I_c X_{\rm rad}}+2p$
+follows by differentiation of the Euler field. Pairing it on
+$A_tu$ with $u$ and using \eqref{eq:price2} yields
+\begin{equation}
+  (\partial_t+2h)\br{u,A_tu}=0,\qquad
+  \|u\|^2=\sum_{g=-2}^2 e^{2t(h-g)}\br{u_g,U_tu_g} .
+ \label{eq:dilation}
+\end{equation}
+As in \appS~(195),(196), test on compact $t$ intervals. At a deleted
+first vertex the cutoff error is bounded at fixed outer radius by
+$C\|u/r_1\|_{\rm shell}\|A_tu\|_{\rm shell}$ with $r_1$ the first
+radius, integrable by the kinetic gap. At infinity the linear
+contraction cancels the derivative scale, leaving a product of shell
+norms. No domain for the dilation generator is assumed.
+
+For $h=-1$, all terms with $g\ge-1$ vanish as $t\to\infty$ since
+unitary dilation is weakly zero, being translation in log radius.
+There is just one term left. Put $v=u_{-2}$. We claim
+\begin{equation}
+             \boxed{\ \ell^2v,\quad\ell^{-2}v\ \in L^2\ } .
+ \label{eq:moments}
+\end{equation}
+For the positive power test the grade equation
+$(D_0^2+M^2)v=-(\{D_0,M\}u)_{-2}$ with $w^2v$,
+$w=\min(\ell,J)$. The singular value is Lipschitz with bounded
+horizontal gradient. The differentiated weight costs $C\|v\|^2$,
+and the source costs $C\|u\|\|\ell wv\|$. Absorb in
+\eqref{eq:ell} and increase $J$.
+
+For the inverse power, the free central square gives
+$\nabla_y u\in L^2$. Differentiate the first-order equation in
+$y$ with source $-(\partial_y M)u$ and apply the graph estimate
+again to get $\nabla_y^2u\in L^2$. At each fixed traceless tuple
+let $\mathcal P$ be the at most $2^8$ points obtained by choosing
+one eigenvalue of $-\sqrt2Y'_j$ in each coordinate. Then
+\[
+ \ell^2\ge\tfrac12\min_{z\in\mathcal P}|y-z|^2,\qquad
+ \||y-z|^{-2}u\|\le\tfrac12\||y-z|^{-1}\nabla_y u\|
+               \le\tfrac16\|\nabla_y^2 u\|.
+\]
+The first inequality follows by minimizing each squared matrix
+separately, the other two by divergence on the translated eight-space.
+Sum the squared bounds before integrating in the traceless tuple.
+No simultaneous diagonalization is involved.
+
+By homogeneity the remaining term in \eqref{eq:dilation} is
+$\br{\ell^{-2}v,U_t(\ell^2v)}$. It too tends to zero. This proves
+the exclusion on every bounded multiple of $L$.
+
+\subsection{What the triplet has instead}
+
+For $h=0$ the last term requires \emph{four} inverse powers. In
+the central eight dimensions this is exactly the borderline of
+square integrability. We can identify what prevents the same
+argument from killing the escaping particle.
+
+Take the actual central harmonic line $\kappa$ of \appS~sections 4
+and 36 in the colour triplet with the physical letter metric.
+Use Lebesgue measure in its normalized eight coordinates $z$ and
+a unit basis on the doubly occupied negative boson times the top form.
+Write $v(z)$ for this component, top by $p+g=2$. Then
+\begin{equation}
+         \|\kappa\|^2
+       =\left\langle v(0),\int_{\R^8}v(z)\,d^8z\right\rangle .
+ \label{eq:contact}
+\end{equation}
+In particular $v(0)\ne0$. This value is in the transverse problem
+on the escape ray.
+
+To prove the identity use \eqref{eq:dilation} at $h=0$. Grade
+$-1$ drops out by the two-moment argument, which works on every
+nonzero grade. Put $r_z=|z|$. On grade $-2$ the source comes
+only from $-1$. Testing as above with clipped $r_z^3$ for $w$
+gives $r_z^4v\in L^2$, since both source and weight derivative
+need only second moments. Smoothness at zero gives
+$r_z^{-4}(v-\one_{r_z\le1}v(0))\in L^2$. By weak dilation we may
+therefore replace the first slot of the last pairing by
+$\one_{r_z\le1}v(0)$ at cost $o(1)$ including the factor $e^{4t}$.
+Changing variables in the second slot gives the integral up to
+$e^t$. It converges absolutely. Indeed \appS~(97) supplies a first
+moment for every grade. Use $w$ of powers two on $-1$ and four
+on $-2$ to get three and five moments respectively. In each test
+$w/r_z$ costs at most the preceding power and the derivative costs
+the same power. Now $r_z^{-5}$ is square integrable at infinity.
+
+Thus the value of one component at the point where both boson
+masses vanish, paired with its integral, accounts for the entire
+norm of the triplet profile. For the neutral
+state, the extra unit of transverse Higgs weight makes even this possibility
+ineffective. There is still a question of scales. A wavefunction
+could be wider than $L$ or spread over arbitrarily many annuli.
+Appendix~\ref{app:widths} excludes these possibilities and so
+completes the pure trace argument.

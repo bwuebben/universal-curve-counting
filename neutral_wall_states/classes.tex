@@ -1,0 +1,177 @@
+\section{Which class can we still recognize?}\label{sec:classes}
+
+A counter in a ball cannot distinguish the four states from one
+another. A coherent test in that same ball can. To say which
+geometric label this recovers we have to specify how the state was
+prepared.
+
+\subsection{A quotient with a physical norm}
+
+Fix a reference $a_*>0$. Transport the cohomology of the single
+differential $q_a$ by \eqref{eq:tilt}, represented by harmonic
+vectors (reduced cohomology). Filter the reference space by the
+norms along the path. In the notation of \eqref{eq:ten} we obtain
+\begin{equation}
+ \mathcal F_{\rm van}=\mathbf3_{+1},\qquad
+ \mathcal F_{\rm bd}=\mathbf3_{+1}\oplus\mathbf4_0,\qquad
+ \mathcal F_{\rm van}\subset\mathcal F_{\rm bd}\subset\ran P_{a_*}.
+\end{equation}
+Indeed \eqref{eq:norm} gives exactly the powers $1/2,0,-1/2$
+of $a/a_*$. Orthogonality precludes cancellations. Theorem~\ref{thm:main}
+gives a unitary map
+\begin{equation}
+ \mathcal F_{\rm bd}/\mathcal F_{\rm van}
+     \ \longrightarrow\ \ker H_0,\qquad
+ [v]\longmapsto\lim_{a\downarrow0}T_{a a_*}v
+ \label{eq:quotient}
+\end{equation}
+in the original Hilbert space, with the quotient norm at $a_*$.
+The algebraic dimension alone would give no such map. Choosing
+the conjugate differential interchanges the two triplets, leaving
+the neutral transport unchanged. For the unitary transport $U$
+every norm stays constant. Its charged vectors go weakly to zero
+and have no strong limit of unit norm. The choice of transport
+therefore matters even when the physical wall space is fixed.
+
+\subsection{Preparing a marked cycle}
+
+Here is one calibration. We spell out its choices because it is
+tempting to identify two four-dimensional spaces on the strength of
+their dimensions. The geometric input is a copy of
+$H^1(C,\C)$ with its symplectic pairing. We first recall how
+it arises in the curve calculation. We then choose operators
+on a resolution and lift them to the framed system. Only this
+second step assigns a preparation to a class.
+
+In the ordered genus-two double of
+refs.~\cite{Double,II}, take degree-one determinant, degree-one
+normal lines $L_\pm$ with product $K_C$, no sections, $L_+\not\simeq
+L_-$ and $L_\pm^2\not\simeq\mathcal O_C(2p)$ for all $p\in C$.
+For stable pairs of commuting fields on rank-two bundles with
+this determinant, the two negative determinants give a support
+map $\pi$ to the union of the lines $B_\pm=H^0(C,L_\pm^2)$.
+Use the perversely shifted vanishing cycles $\Phi$ with the
+compatible trace orientation. Choose the minus axis for compact
+supports, with ordinary derived restriction. The resulting
+complex vector spaces
+\[
+ E^j=\mathbb H^j_c\big(B_-,(R\pi_*\Phi)^{\mathrm{Pic}^0(C)[2]}
+                           \big|_{B_-}\big)
+\]
+use invariants under twisting by two-torsion line bundles.
+Their dimensions in degrees $-3,-1,0,1,3$ are $1,2,4,2,1$
+\cite[(2) and theorem 1.1]{Double}. Choose $0\ne v\in E^{-3}$.
+The four middle classes in $E^0$ and their products are given by
+\begin{equation}
+ A_i v,\qquad A_i=\int_i -\tfrac14\ch_2(\operatorname{ad}\mathcal E),
+ \qquad A_i A_j v=-2\Omega_{ij}t_{\rm top}.
+\end{equation}
+Here $\mathcal E$ is the universal bundle, the integral pairs the
+curve factor with the cycle $i$, $\Omega$ is intersection and
+$t_{\rm top}$ is normalized by the cube of the surface class
+\cite[section 10]{II}. The nondegenerate pairing identifies the
+labels with $H_1(C,\C)$, or $H^1(C,\C)$ by duality. Choose a
+symplectic unitary frame $a_1,b_1,a_2,b_2$, which need not be integral.
+
+At large FI parameter the comparison of appendix~\ref{app:count}
+uses the centred two-point resolution $T^*\mathbb P^1$. The two
+exterior factors of its spinors correspond to the two handles, as
+suggested by the surface modes of ref.~\cite{RW}. In cotangent
+coordinates $(z,w)$ take $\eta_0=dw\wedge dz$, $f_e=-wz^2$.
+Use contraction by $\Pi(df_e,-)$ and wedging by $df_e$ on each
+handle, in that order, with $\Pi(dw,dz)=1$. These are the two ways
+to change the occupation of a handle by one. Their anticommutators
+for general $f_V=wV(z)$ give $f_{[V,W]}$ in the paired slots.
+The bracket fixes the product of the two scales. Rescaling
+contraction and exterior multiplication by reciprocal factors
+would preserve it. Our choice of the forms and frame above fixes
+the two operations individually. Use the period input
+$\alpha_{z^2}$ of ref.~\cite[section 3]{II}, the bottom state in
+the spatial triplet paired with $e=-z^2$. We can implement the
+test entirely with bounded operators.
+
+In the metric of that paper set $b_z=1+|z|^2$,
+$q_r=(1+4b_z^2|w|^2)^{1/2}$. Multiply the four operations by any
+nonnegative smooth compact radial function $\eta(q_r)$ positive
+on some subinterval of $[1,\infty)$. Their harmonic outputs, in the sign
+convention of ref.~\cite[section 10]{II}, are
+\begin{equation}
+  2J_\eta\nu_i,\qquad
+  J_\eta=-\int_1^\infty \eta(q_r)
+          \frac{(q_r+3)(3q_r-1)}{36q_r^4}\,dq_r<0,\qquad
+  \br{\nu_i,\nu_j}=\tfrac12\delta_{ij}.
+ \label{eq:compact}
+\end{equation}
+For clarity, in the moving pole frame of that calculation write
+$q_r=q$, $X_1=-(q-1)/(3q)$, $X_2=(q-1)^2/(24q^2)$ and
+$\dot X=2\partial_q X/q$. Pairing the two rows of its (3.4)
+after contraction with the neutral harmonic form gives coefficients
+\[
+ -\frac{\dot X_1}{2q}+\frac{1+2X_1}{q^3}=\frac{q+3}{3q^4},\qquad
+ \frac{\dot X_2}{q}-\frac{X_1+4X_2}{2q^3}
+                      =\frac{(q-1)(q+3)}{12q^5}.
+\]
+Average $-|z|^4/b_z^2$ and $-4|z|^2/b_z^2$ over the sphere with
+measure $d^2z/(\pi b_z^2)$. The two coefficients are multiplied
+by $-1/3$ and $-2/3$, respectively. The radial measure is $q\,dq/2$.
+Wedge gives the determinant partner with the same coefficient.
+Dividing by the neutral norm squared gives \eqref{eq:compact}.
+As a check, $\eta=1$ gives $J_1=-1/6$ by integration, reproducing
+the full period result. The compact test already has positive
+Gram matrix $2J_\eta^2\one$ on the input of norm $1/3$.
+
+Lift these four endomorphisms to a compact free tube over the
+resolved surface in the dilated variables of appendix~\ref{app:count}.
+Use parallel identification on the residual spinors, identity on
+the paired normal spinors and a smooth tube cutoff equal to one
+near the surface. This gives bounded gauge-invariant operations. Each changes
+fermion parity and can be paired with the same spectator flip
+as in section~\ref{sec:experiment}.
+They can be chosen covariantly by compact averaging with the four
+labels and their circle weight. No commutation of the cutoff with
+a supercharge is needed. On a fixed compact patch the normal
+Gaussian expectation tends to the prescribed matrix. To pass
+to exact ground vectors first approximate the input and the four
+test states by the projected placements in appendix~\ref{app:count}.
+For large fixed state cutoff their errors are bounded by the
+discarded tails plus $o(1)$ as the level increases. Thus their
+matrix is invertible at a sufficiently large \emph{finite} level.
+Project the four outputs there onto the neutral space and normalize
+by their Gram matrix. This construction makes a choice of source.
+It requires no extension of an unbounded surface operator to the
+wall.
+
+\subsection{Reading the label}
+
+Let $W_a:\C^4\to\ran N_a$ be the resulting isometries, transported
+on the positive axis, and let $W_0$ be their limit. For any $D>0$
+fix a sufficiently small but positive $b$ and keep the four sources
+$S_D=\chi_D W_b$ fixed. Handle symmetry gives
+\begin{equation}
+ S_D^* W_0=\gamma_D\one,\qquad
+ \gamma_D\longrightarrow p_D\quad(b\downarrow0),\qquad
+ S_D^*e^{-T H_0}S_D\longrightarrow|\gamma_D|^2\one\quad(T\to\infty).
+\end{equation}
+The last limit is at fixed $b$ with $\gamma_D\ne0$. More directly,
+if $u=W_a v+u_{\ch}$ is any unit preparation with $u_{\ch}\in\ran C_a$,
+\begin{equation}
+              S_D^* e^{-itH_0}u=\gamma_D\,v+o(1)
+              \qquad\text{uniformly for }t\in\R .
+ \label{eq:read}
+\end{equation}
+The charged contribution is exactly zero by the Higgs circle and
+the error is bounded by $\|W_a-W_0\|$. With coherent references one
+can recover relative complex amplitudes, for example by polarizing
+the four overlap measurements. Even an arbitrarily small fixed
+ball suffices in principle, with sensitivity set by the calibration.
+
+Thus the middle quotient of a filtration has become a space of
+detectable particles. The metric and marking enter the comparison
+with the curve. General symplectic monodromy need not preserve
+the metric, and parallel transport in $a$ says nothing by itself
+about the time evolution during a slow change of $a$. What has
+survived the sudden switch is more than the integer four. With the
+same apparatus one can distinguish which linear combination of the
+four cycles was prepared. Whether a closed wrapped membrane supplies
+this preparation, or selects this polarization of the filtration,
+remains open. The framing has been present throughout.

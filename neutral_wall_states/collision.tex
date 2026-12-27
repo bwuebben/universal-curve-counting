@@ -1,0 +1,399 @@
+\section{What a collision transmits}\label{app:collision}
+
+\subsection{Norm on the separated side}
+
+We describe the use of \appS~sections 28--33 in
+\eqref{eq:move},\eqref{eq:wedge}. The original incoming states
+there are triplets. Here the inputs are exact zeros of a single
+Higgs weight with bounded norms on enlarged compact annuli.
+For clarity, the implications needed here are local.
+\begin{itemize}
+ \item With a fixed positive scaled gap and one large
+ scalar, \appS~(160)--(162) give polynomial control of the fast
+ variables and two coupled equations. We check below that only
+ the enlarged patch norm and exact interior equation enter.
+ \item With the two Gauss constraints and these bounds,
+ \appS~(163)--(165) leave the lowest ordinary oscillator.
+ The one-colour estimate \appS~(166) controls its source.
+ It assumes an internal gauge weight of modulus one, with no restriction on
+ the total Higgs weight.
+ \item To deduce compactness and the two limiting equations of
+ \appS~(169), the change of metric in \appS~(167) must preserve
+ separate tests of a differential and its adjoint. We check
+ explicitly why total weight zero suffices. The tests do not
+ yet give any condition at a collision.
+\end{itemize}
+
+In the positive chart let $s_1-s_2=\Delta>c_0 R$, $s_1>c_0R$,
+absorb $\Delta$ into the section, and use the unit Cartan variables
+$b,V$ of \appS~(157). The fast pair consists of the root oscillator
+and the first fundamental row. The second row is left intact.
+With angular cutoffs chosen Higgs invariant, \appS~(160) is local.
+Indeed the scalar commutators control $R$ times the roots and
+$x_1$. The diagonal moment tests give a gap at large $|x|$.
+In the exponential cutoff argument of I (C.5) weight by the
+smaller distance to the exterior transition and to the interior
+$x$ ball, so both transition errors see weight one. The rough
+square iterated with the fast weights now gives \appS~(160) from the
+local enlarged norm.
+
+Both diagonal Gauss equations must be imposed. In the low
+oscillator space the root has gauge weights $(-j,j)$ and the first
+fundamental has charge $1-N_1$ with $N_1$ its occupation. As in
+\appS~(158), the two possibilities $(j,N_1)=(0,1),(1,0)$ will
+be called sectors zero and one. For comparison with the table in
+section~\ref{sec:rotation}, $j$ counts a root excitation. On the
+overlap in C.4 the first-row occupation is $n=N_1=1-j$ for
+the components retained in both descriptions.
+The second colour, including
+$x_2,s_2,Y_2$, remains dynamical with Gauss equation
+$G_2^{\rm dyn}+q_2=0$, $q_2=j$ on this chart and $-j$ on
+the reversed chart. This internal source compensates the root.
+It introduces no determinant source in the two-colour system.
+
+The three larger
+off-diagonal terms in \appS~(162) are the moment, the twisted root times
+$x_2$, and $x_2 p_{x_1}/\Delta$ in the tilt. Each changes the
+first fundamental charge by one and the root charge oppositely. Their fast factors cost $O(R^{-1/2})$ against
+the output frame. The other terms cost $O(R^{-1})$. The mixed
+form estimate \appS~(161) gives discarded norm $O(R^{-3/4})$, hence
+$o(R^{-1/2})$ even with a light polynomial weight of degree one
+by interpolation with \appS~(160). This suffices after multiplication
+by $R$ in the weak equation.
+
+Write $a_0,a_1$ for the sector coefficients in \appS~(162).
+The bound $\|\nabla_b a_0\|=O(R^{-1/2})$ alone loses a power of $R$
+in dual Hardy. Apply \eqref{eq:ordinary} to the equation cut to
+$|b|<2\delta R$. The transition vanishes by section~\ref{sec:ordinary}.
+The residual $r_0$ and coupling cost at most
+\[
+ 2\delta R\|r_0\|+C R^{-1/2}\||b|\,|x_2|a_1\|
+ \le C'\delta+C'R^{-1/2}L\log R+o(1).
+\]
+Indeed $\|r_0\|\le C/R$ and $\||b|a_1\|\le CL$ by \appS~(162),(163).
+Beyond $|x_2|=C_0\log R$ use $|b|\le 2\delta R$ on the cutoff
+and the exponential tail of \appS~(160) with $C_0$ large.
+Letting $\delta$ decrease after the scale limit removes sector zero. Sector one has a supersymmetric
+oscillator in $b$ of gap $c_0/L$. On $|b|\le2A L$ its linearization
+error is $O_A(R^{-1})$ by \appS~(163). The frequency derivative in
+the square is bounded by $C/R$ times the product of the section
+and oscillator supercharge norms, since the linear moment has zero
+diagonal on the Gaussian. The gap gives the ground projection
+of \appS~(164) with $O(1/A)$ loss after the scale limit. Importantly,
+projection of the sector-zero source in \appS~(165) uses
+$\||b|G_\Delta\|=O(L)$ on this Gaussian and Hardy on sector zero.
+The resulting coefficient is $O(LR^{-1/2})=O(1/L)$.
+Qualitative convergence of sector zero would be insufficient.
+
+There is a possible concentration at $V=0$. We recall why
+\appS~(166)--(168) rule it out also at weight zero. For the
+second colour fix the source $|q_2|=1$ in the Gauss equation.
+Write $p=P_2(0)$ for its wall supercharge and put
+$\rho_2^2=1+|x_2|^2+s_2^2+|Y_2|^2$. The weighted bound
+\[
+ \|\rho_2^{-3/8}w\|\le C R^{5/8}
+              (\|pw\|+R^{-1}\|w\|)
+\]
+in \appS~(166) applies to tests of norm at most $C_K R$ with
+$\|pw\|\le C_K$. As $|x_2|$ on these tests costs at most
+$C(\|pw\|+\|\rho_2^{-1/2}w\|)$, the coupling in \appS~(165) costs
+\[
+       C_K R^{-1/2}R^{-1/4}R^{5/8}=C_K R^{-1/8}.
+\]
+The absence of a wall kernel used in \appS~(166) concerns $p$
+on spinors of gauge weight $-q_2$ (\appS~sections 1, 26 and 28). Its chamber line has
+diagonal weight opposite to the source. At diagonal weight zero
+the odd bound and polar decomposition bound both signs by a gap
+of order $1/R$. The wall range correction of
+section~\ref{sec:length} would contradict this gap. Neither
+the count nor a wall estimate for two colours is used here.
+
+We want to vary the difference $V$ while holding the entire
+second colour fixed. The two sets of variables are independent
+but the physical metric is not a product in these coordinates.
+First separate the raising and lowering equations. Their output
+weights differ by two even when the input weight is zero. The
+oscillator ground state $G_\Delta$ in \appS~(164) intertwines
+Higgs rotations, and the Higgs circle on the light variables
+rotates $x_2$ as well.
+
+Pull the exterior forms of the two twisted rows back by
+\[
+ (V,Y_2)\longmapsto (Y_1,Y_2)=(\sqrt2 V+Y_2,Y_2).
+\]
+This constant complex-linear change preserves the Dolbeault
+differential, with equivalent $L^2$ norms after including the
+constant Jacobian. It changes the adjoint. Absorb the smooth
+frequency by the grading of the raising map as in \appS~(167).
+Write $a'$ for the new coefficient and $G$ for the resulting
+physical metric relative to the product metric. Both $G$ and
+$G^{-1}$ are uniformly bounded on this patch. With $*$ taken
+in the product metric the two expressions to test are $q a'$
+and $q^*G a'$, up to coefficient errors $O(1/R)$. The reference supercharge $q+q^*$
+is the graded sum for $s_1$, the root column in $V$ with
+coefficient $R^{-1/2}$ and the full light supercharge $p$. Above
+$K/R$ in absolute value, pair separately with the exact and
+coexact parts of its inverse as in \appS~(167). Those tests have
+norm $O(R/K)$ and bounded $p$ norm by the product square. Below
+$K/R$ the norm on $|V|<2\eta R$ costs $C\eta K$ by the one-letter
+estimate of \appS~section 5 and Hardy. The cutoff derivative costs
+$C/(\eta K)$ times the transition norm. Take $K=\delta/\eta$,
+pass to the sequence limit, then take dyadic $\eta\downarrow0$
+and finally $\delta\downarrow0$. The transitions omit the possible
+atom itself. This proves the required exclusion without conjugating
+the real square by the shear.
+
+Away from $V=0$, \appS~(168) gives error $C/K+o_K(1)$ above $K/R$,
+and the low component has squared norm $O_K(\eta^{3/4})$ below
+light radius $\eta R$. The projected heavy derivatives and
+light comparison \appS~(139),(140) give joint local norm compactness
+by Rellich, first at fixed $K$. The light moving line is extreme.
+At nonzero scalar the letter number is $1+q\,\sgn s_2$ for
+source $q$. Zero letters leave a free derivative in eight
+dimensions. Two give the normalized line $\kappa$ of
+\eqref{eq:contact}, hence the wedge for $q=1$.
+For the interior equations use the tests of \appS~(169). The exact
+light frame has uncompressed supercharge norm $O(1/R)$, using \appS~(97)
+with $2<p<3$ for the frequency error in \appS~(140). Root spin cancels
+the density derivative as in \appS~(17), the moving column retains
+both row derivatives, and the smooth tilt errors with a single
+active spin have zero diagonal. The error bounds above permit
+these tests on the divided family. On the other chart reverse the
+polarizations and the source. This proves the two interior equations
+and the stated exhaustion in norm.
+
+\subsection{The two boundary planes}
+
+At $t_2=0$ on the positive wedge, use the one-colour ground state
+and its rotations from \appS~(143) in the graph test \appS~(170). The
+allowed tests have trace in the $\hH$ of $\lambda_2$. The
+differentiated transverse cutoffs off its ray have vanishing
+scaled outputs. The $\gamma_2$ derivative of the smooth $E_V$
+frame has zero diagonal on the line and the other row gives
+$D_{E_{v_1}}$. The source bound from \appS~(166) applies to this full
+graph test. This construction determines a current even though
+the limiting measure gives the endpoint zero mass.
+
+The other face, $t_1=t_2$, requires a different equation. In the
+frame of a large relative twisted row the signed relative scalar
+$d$, ordinary quaternion $b$ and two complementary root quaternions
+$w=(w_1,w_2)$ have the thirteen-variable supercharge of \appS~(18),
+in bracket-one units,
+\begin{align}
+ D_l^{\rm in}={}&\lambda(l)p_d+\psi(\bar l p_b)
+  +\sum_i\gamma_i\big(l(p_w+dJw)_i\big)+\lambda(l\nu)
+  -\sum_i\eta_i(\bar b\,l(Jw)_i).
+\end{align}
+Here $\nu_j=-(I_j w_1,w_2)$ and $J$ rotates the root pair. At dynamical weight $-1$, a
+solution with $\Phi/(1+d^2+|b|^2+|w|^2)^{1/2}\in L^2$ in the active diagonal
+doublet has the expansion \appS~(24), a constant trace in a normalized
+frame on the positive ray plus an $L^2$ remainder. The trace
+space \appS~(25) is a whole doublet of $\lambda$ times the complementary
+doublet. We use both assertions. In particular the range estimate
+\appS~(26) and Green pairing give equality of the allowed subspace with
+its annihilator for the normal current form, and the two candidate
+summands are inequivalent. Isotropy alone would not give the
+assertion. Charged $L^2$ kernels in the other types are excluded
+separately by \appS~(203). We retain the neutral inner kernel.
+
+Here is a short determination of the sign in \appS~(66). For compact
+scalar tests $f(d)$,
+\begin{equation}
+ \sum_l\{D_l^{\rm in},f(d)\lambda(I l)\}
+    =-i f'(d)\sum_l\lambda(l)\lambda(I l)
+    =2 f'(d)H_{\lambda,I}.
+ \label{eq:spin}
+\end{equation}
+The moment cancels since $\sum\bar l I l=0$. The weighted
+solution solves all four equations by radial cutoff and equality
+of the four norms. Insert a transverse cutoff at radius $N$.
+By \appS~(24) the norm on every bounded $d$ slab is finite, so the
+extra derivative costs $O(1/N)$ times a finite squared norm.
+The integral of the Higgs spin density over the twelve transverse
+directions is therefore constant in $d$. It is integrable on the
+empty half-line, hence zero. Average over $T<d<2T$ and divide
+by $T$. The $L^2$ remainder drops out by Cauchy--Schwarz and
+the leading placement intertwines the even $\lambda$ generators.
+Every allowed trace has zero expectation of $H_{\lambda,I}$.
+An entire $\hH$ would contain a weight-one vector. Thus the
+relative test plane is $\hC$. Reversing the ray and charge preserves
+this choice. For the physical bracket $\sqrt2$ put $h^3=\sqrt2$
+and use $h^6\Phi(hd,hb,hw)$. Only the twelve transverse variables
+are normalized in the current.
+\subsection{Testing through zero}
+
+Write $z_{\rm in}=(d,b,w)$. Below, $D^{\rm in}$ denotes the
+$l=1$ inner charge of C.2 with the physical bracket restored.
+It acts on $z_{\rm in}$ alone, with the trace scalar and both
+twisted rows held fixed. Set
+$t_-=(t_1-t_2)/\sqrt2$, $\lambda_-=(\lambda_1-\lambda_2)/\sqrt2$.
+On the full-rank side of \eqref{eq:move} take compact tangential
+tests away from $v=0,v_i=0$, including at common scalar zero.
+In the finite reference space the extreme occupation has relative
+charge one in absolute value, hence colour spin one. Keep the
+diagonal inactive volume fixed at the base entries. Multiply the
+inner trace solution by $R^{-1/2}\chi(|z_{\rm in}|/(\delta R))$
+with $\chi$ one up to one and zero beyond two, and lift by the
+\emph{exact} normal isometry of \appS~(46),
+\[
+       \mathcal W=P W_0(W_0^*P W_0)^{-1/2}
+\]
+where $P$ projects onto the fast ground space and $W_0$ is the
+placement at zero inner variables. This map intertwines the active
+inner Clifford labels. The normal gap persists for small fixed
+ratios and the polar denominator is invertible. Use \appS~(31)--(33)
+with this placement.
+
+The test has norm $O(\sqrt\delta)+o(1)$. The inner shell norm
+at radius $T$ is $O(\sqrt T)$ by \appS~(24) and its gradient norm
+is $O(T)$ by \appS~(20). Before ray normalization the errors of \appS~(31)
+cost $C/R$ times the norm and the scaled base and right angular
+derivatives, and $C R^{-3/2}$ times the inner gradient. The
+angular action is a fixed finite type up to bounded spin.
+After multiplying by $\sqrt R$ and summing, the errors are
+$O(\sqrt\delta+\delta)+o(1)$. The base derivatives include both
+central coordinates. Crucially, we can pair the test directly
+with $R\mathcal B b_0$ by \eqref{eq:unprojected}, at cost
+$O(\sqrt\delta)+o(1)$. We integrate by parts in the fixed finite
+space. Differentiating a moving projection of this whole test
+would require an estimate on the derivative of a resonance.
+
+In the overlap with the ordered scalar chart the two root-row
+changes of variables in \appS~(33) have determinant $(|V|/d)^2$,
+converting the scalar density to the twisted density. The leading
+normalizations therefore agree. The $L^2$ remainder in \appS~(24)
+costs $O_\delta(R^{-1/2})$ on the transition. Smooth changes of
+frame over width $\delta$ cost $O(\delta)$ against a derivative
+test of norm $O(\delta^{-1/2})$. The leading term for trace $a_0$
+in normalized outer variables is
+\[
+       -i\lambda_-(1)\chi'(t_-/\delta)a_0/\delta .
+\]
+In the outer test $(1-\chi)g$ the sign reverses and
+$g(t_-)-a_0=O(\delta)$. Thus the sum costs $O(\sqrt\delta)$.
+The scale limit precedes the removal of the strip. This proves
+the weak equation for unrestricted smooth tests with the indicated
+boundary values.
+
+\subsection{One normalized light row}
+
+For \eqref{eq:wedge} at $t_1=t_2>0$ the preceding test includes
+the normalized light line. The second twisted row now has width
+$L$. The radial cutoff $\chi$ still joins the two tests.
+A second cutoff $\omega(|w|/L)$ keeps the root variables within
+the light scale. Its derivative has no exterior partner. We
+must estimate it and the transfer $w x$ between colours.
+
+Work in a fixed larger patch of \appS~(173) with $|Y_1|\asymp R$.
+Recall the occupation count in section~\ref{sec:rotation}.
+Here $n=0,1,2$ counts occupied inactive fermion positions on the
+first row. The inner gauge weight is $n-1$ and the second row has $2-n$
+letters. On the separated positive chart of C.1, $j$ counts
+root excitation instead. For a column retained in both charts,
+$n=N_1=1-j$. The pairing with the $n=0$ test below can therefore
+sample the $n=1$ sector by moving one letter. On $|w|<2A L$
+use the exact diagonal fundamental frame followed by $\mathcal W$.
+The omitted coupling costs $O_A(L/\sqrt R)$ and the gap gives
+discarded norm $O_A(1/(L\sqrt R))$. Write $\alpha$ for the coefficient in this frame and $\alpha_n$
+for its part with occupation $n$. It satisfies
+\appS~(175),
+\[
+ \|D^{\rm in}\alpha\|+\|p_{Y_1,Y_2}\alpha\|+\|p_s\alpha\|\le C/L .
+\]
+In \appS~(45) one uses the combined residual circle constraint on
+the high component to trade the inner orbital generator for the
+fast one plus bounded spin. In the tilt the fundamental derivative
+can be put on the exact frame. In \appS~(176) only $w x_2$ can connect
+to the first inactive quaternion. The heavy orbital has zero
+diagonal. This gives the three-quaternion system \appS~(171) on the
+four-dimensional cover of the inner twisted end times $Y_2$.
+Its exclusion and the separated light equation \appS~(179) give
+\appS~(177),(178), respectively,
+\begin{equation}
+ \|\one_{cL<|w|<C L,\ |Y_2|<C L}v\|\to0,\qquad
+ \|\one_{|z_{\rm in}|<B,\ |Y_2|<B L}\alpha_1\|\to0 .
+ \label{eq:two}
+\end{equation}
+Here $v$ is the local physical input and $B,C,c$ are fixed
+positive constants. The first comparison cuts the outer vector
+tail by \appS~(44), then uses local compactness on the cover. For the
+second remove $w/L$ by the first, exhausting cutoffs slowly.
+The single-letter estimate excludes $n=1$. These steps require
+no specific total spin of the initial vector.
+
+We recall the endpoint of \appS~(181). The resonance has shell
+norm $O(1/T)$ on the twisted end $|w|\asymp T$. To see the
+importance of the power, in the normal Gaussian splitting \appS~(183)
+the high component has norm $O(T^{-3/2})$ and first derivative
+$O(T^{-1})$. After the density and spin cancellation the projected
+four-dimensional Dirac source has norm $O(T^{-5/2})$ by \appS~(184).
+Its $L^1$ norm is $O(T^{-1/2})$ per dyadic shell. After inner
+cutoff convolve with the free kernel bounded by $C|y|^{-3}$.
+The inner source contributes $O(T^{-1})$ in shell norm, comparable
+shells $O(T)O(T^{-5/2})$ and the outer shells
+$O(\sum_{A>4T}T^2 A^{-7/2})$ with dyadic $A$. The convolution
+equals the amplitude by uniqueness for the whole-space $L^2$
+equation. Together with the vector remainder in \appS~(181) this gives
+the same $O(1/L)$ bound on $|w|\asymp L$ over all inner radii.
+
+The derivative of $\omega$ therefore costs $O(\sqrt R/L^2)=O(1)$.
+Its pairing vanishes by the first limit in \eqref{eq:two} for
+bounded $|Y_2|/L$, then exhaustion of the light tail. In the other
+terms use the exact line equation to cancel the rapid light
+derivative. The Cartan intertwining error of $\mathcal W$ is
+$O(|w|/R)$ since at $w=0$ it vanishes for all small relative
+scalar and ordinary ratios. The nonconstant coefficient of
+$p_V$ in \appS~(49) is $O((|w|+|f_{\rm fast}|)/R)$ with $f_{\rm fast}$
+the sixteen fast coordinates. The resulting rapid derivative
+errors are bounded by
+$C(\sqrt{\log R}+R^{-1/2}\sqrt{\delta R})/(\sqrt R L)$.
+The remaining slow errors have the earlier
+$O(\sqrt\delta+\delta)+o(1)$ bound.
+
+An absolute estimate on the scaled $w x$ term gives only
+$O(\sqrt{\log R})$. It suffices on the discarded input. On
+the retained input the transfer changes one unit of charge, so
+only $n=1$ pairs. Use \appS~(186) on this \emph{neutral inner}
+coefficient, distinct from the total neutral state. On a shell
+$T$ its norm is at most $C_\beta(T/L+T^{-\beta})$, $0<\beta<1$.
+On the vector ray with $|b|<M T^{1/4}$ it is bounded by
+$C(1+M)(T^{1/4}/L+T^{-3/4})$ for $M\ge1$. These estimates use
+the inner derivative bound in \appS~(175) and allow the neutral inner
+kernel. The vector Gaussian sums all powers of $M$. Including
+the weighted remainder of \appS~(181) gives the dyadic bound
+\[
+ C\sum_{T_0\le T\le2\delta R}
+   (T^{1/4}/L+T^{-3/4}+T^{-1/2})
+                 \le C'(\delta^{1/4}+T_0^{-1/2}).
+\]
+On twisted shells $|w|\asymp T$ the endpoint just proved cancels
+the factor $T$. Up to $\epsilon L$ the sum is
+$O(\epsilon+T_0^{-\beta})$. From $\epsilon L$ to $2L$ the
+finitely many shells use the first limit in \eqref{eq:two},
+and bounded $T$ uses its second limit. Take $R\to\infty$ at
+fixed cutoffs, exhaust the light tails, send $\epsilon\to0$ and
+$T_0\to\infty$, then $\delta\to0$. This is the weak cancellation
+in \appS~(187). The derivative of $\chi$ cancels its exterior partner
+as before. Reversing the chart reverses both the normal and its
+Clifford label.
+
+\subsection{Why reflection suffices}
+
+Choose the sign of $\prod_{l=1,I,J,K}\sqrt2\lambda_n(l)$
+so its positive space is the allowed test plane for the unit
+normal $n$. Conjugation reverses precisely the normal quaternion.
+Thus the weak tests just proved give the reflected equation by
+folding arbitrary smooth full-space tests. For the wedge the
+product of the two involutions has fourth power one. Regroup
+by quaternion label. The four pairs commute and each has fourth
+power $-1$ since the normals have inner product $-1/\sqrt2$.
+The scalar masses transform with the derivatives. At the common
+corner use a logarithmic cutoff in the two scalar variables,
+whose derivative norm tends to zero on compact tests at nonzero
+heavy twisted radius. This proves the reflection used in
+section~\ref{sec:escape}. Either uniform doublet would suffice
+for exclusion. A mixed plane could fail it. For instance the
+positive spectral subspace of $2i\lambda_n(1)D_E$ on a positive
+compact band admits exponentially decaying half-line solutions.
+The actual involution exchanges the two spectral signs. Its
+derivation from the inner equation rules out this alternative.
