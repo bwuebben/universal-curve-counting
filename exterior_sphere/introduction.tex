@@ -1,0 +1,123 @@
+\section{Introduction}
+
+A monopole can put one unit of magnetic flux into each of $k$
+different colours of a $U(n)$ gauge theory. What winding operator
+in the mirror theory remembers that the colours were different?
+At degree two there is a choice even before one computes a
+correlation function. If $W$ is the product of the fields around
+the circle of a necklace quiver, then
+\begin{equation}
+ \tr_{\wedge^2\C^n}W
+ =\frac12\big((\tr W)^2-\tr(W^2)\big).
+\end{equation}
+The subtraction removes the repeated colour. At degree $n$ the
+exterior character is a determinant, which factors over the links.
+At an intermediate degree the subset of colours can change at every
+node. The two-point function must sum over those changes and still
+recover the interaction of a charged colour with an uncharged one.
+
+Komatsu, Lee and Patel \cite[secs.~5.2--5.5]{KLP} proposed the
+exterior character for the minuscule monopole in the mirror pair
+formed by the ADHM theory with $L$ flavours and the $L$-node
+necklace. They gave numerical comparisons at intermediate degrees
+and an analytic derivation for the determinant. They also proposed
+neutral operators that can be inserted between monopoles.
+Their prescription for a column of a Young diagram enters the
+construction of more general preparations, for example in
+\cite[sec.~2.4]{Ying}. A comparison of norms alone, however,
+does not determine what happens if an insertion is moved past
+another one.
+
+We prove two finite-rank identities for the round sphere at
+vanishing masses and Fayet--Iliopoulos parameters. The first holds
+for every number of links. The second concerns all orders of
+insertion for one link.
+
+\paragraph{The two-point function.}
+Theorem~\ref{th:two} identifies the necklace integral for the
+$k$th exterior character and its opposite with the fixed-flux ADHM
+integral, after vacuum normalization, for every $0\le k\le n$.
+With the measures in section~\ref{sec:integrals} the unnormalized
+ratio is $2^{-n}$. The term which distinguishes intermediate
+degrees is the pair factor
+\begin{equation}
+ \frac{x^2}{x^2+1/4}\coth^2\pi x ,
+\end{equation}
+where $x$ is the difference of two real integration variables.
+It replaces $\tanh^2\pi x$ precisely when one colour is charged.
+
+To follow a subset through the cycle, we keep the link matrices
+while integrating the gauge transformations at all but one node. A single
+Gaussian integral admits two evaluations. In singular values,
+matching a minor to its conjugate squares each permutation sign
+and gives the permanent in the necklace integral. In the other
+order only the product of the link matrices and one conjugating
+matrix remain. Fourier transformation on $\GL_n(\C)$ turns the
+exterior character into a restriction on the integral labels of
+the principal series. Exactly $k$ labels must be one and the others
+zero. The number of links now appears as a power of a single
+Fourier eigenvalue.
+
+The fundamental hypermultiplet at one node still couples the colours.
+Its contribution involves two flags and a vector, which generically
+determine a basis. Reversing the order of one flag makes the exterior
+matrix coefficient a ratio of two volumes. Projecting away the
+unmarked columns reduces the volume of the marked columns by just
+the factor that translates their Mellin parameters by $-1/2$.
+The resulting spherical integral is a specialization of the
+Rankin--Selberg formulas of Li, Liu, Su and Sun \cite{LLSS} and
+Ishii and Miyazaki \cite{IM}. The half translation in that formula,
+combined with Plancherel measure, gives the mixed pair above.
+The projection calculation is in section~\ref{sec:orbit}.
+
+\paragraph{Ordered products.}
+At one link a matrix and a vector suffice for the Higgs description.
+The Coulomb description uses rational difference operators.
+Theorem~\ref{th:words} identifies the normalized linear functionals
+on the whole reduced algebra. The exterior characters of the two
+orientations generate it, and we identify them with the corresponding
+negative and positive monopoles. We retain the free trace coordinates. We take as input the localized prescriptions for
+protected operators on the sphere, in particular the North
+shift and vacuum gluing rules of \cite{DFPY}. The statements are
+equalities of the specified localized models. They require no
+assumption that mirror symmetry preserves their traces.
+
+The common algebra is known. The radial part theorem of Ginzburg,
+Gordon and Stafford \cite{GGS} and the Jordan quiver calculation
+of Kodera and Nakajima \cite{KN} lead to the spherical rational
+Cherednik algebra. We check the elementary operators in this
+identification at the required parameter $-1/2$. The trace comparison
+needs more information. In particular, an ordered product can
+shift one colour up and another down. It then has zero total charge
+and still misses the vacuum.
+
+We first determine the joint moments of the centre of the row
+action on the matrix. Its exact image, including the scalar
+corrections in the neutral prescription of \cite{KLP}, follows from
+triangularity and one quadratic radial operator. Separating the row
+and column variables in the oscillator trace then makes Fourier
+inversion compute all these moments. To pass to arbitrary
+products we use the commutator with a quadratic polynomial in the
+multiplication coordinates $w_i$ of the difference operators. Each nonzero shift has an eigenvalue with strictly
+negative real part on the physical contour. A polynomial in this
+commutator eliminates all such shifts, leaving a neutral insertion
+times a known multiplier. Positivity of the Higgs pairing on the
+cyclic locus allows division by that multiplier in $L^2$. This
+last argument avoids a uniqueness hypothesis for abstract twisted
+traces.
+
+\paragraph{Relation to sphere quantization.}
+The one-flavour ADHM partition function and its character expansion
+were studied in \cite[sec.~7]{GO}. Gaiotto and Abajian
+\cite[sec.~2]{GA} discussed the two presentations, twisted trace
+relations and localization at finite rank. For the Fermi gas
+description of Coulomb correlators see \cite{HO}.
+Our use of complex group averaging and principal series follows
+the perspective on sphere quantization of \cite{Gaiotto}.
+Related constructions of twisted traces include the abelian
+comparison of \cite{Ab} and the Coulomb branch construction of
+\cite{Zhang}. Here the question is equality of two particular
+functionals under an explicit nonabelian operator map. Products of
+minuscule shifts suffice for this question. Identifying a general
+bare monopole with a particular combination of such products
+is a separate problem.

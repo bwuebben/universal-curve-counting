@@ -1,0 +1,192 @@
+\section{The interaction of a marked and an unmarked colour}\label{sec:period}
+
+\subsection{Two flags and a vector}\label{sec:orbit}
+
+Conjugation in \eqref{eq:conj} acts by conjugation on the Fourier
+transform. Apart from $|\lambda|^{2L}$, the factor to be integrated
+against \eqref{eq:planch} is
+\begin{equation}\label{eq:frame}
+ \int_G w(h)\frac{\tr(P\pi(h)P\pi(h)^*)}{D^2}\,\dd h .
+\end{equation}
+The trace is $\|P\pi(h)P\|_{\rm HS}^2$, so Tonelli applies. Also
+$w(h)$ is the matrix coefficient of $\exp(-\|x\|^2)$ for the action
+$\psi(x)\mapsto|\det h|^{-1}\psi(h^{-1}x)$ on $\C^n$ with measure
+$\dd^{2n}x/\pi^n$. Thus \eqref{eq:frame} integrates the coefficient
+of the tensor product of this Gaussian with the kernel $P/D$ in
+$\pi\otimes\overline\pi$.
+
+A kernel lives on two flags. To evaluate it on opposite flags we
+reverse the inducing data on the \emph{second} copy by a unitary
+intertwiner. Let $w_0$ reverse the basis and $I'=w_0I$.
+In unitary frames $u,u'$ the new kernel is, up to a constant phase,
+\begin{equation}\label{eq:kernel}
+ \langle R(u')e_{I'},R(u)e_I\rangle ,
+\end{equation}
+with the second slot linear. Indeed the $D$ components of
+$\sqrt D\,R(u)e_I$ are an orthonormal basis of the compact type, and
+the same is true in the reversed model. The two embeddings are
+intertwined up to one phase by multiplicity one. Their normalization
+cancels $D^{-1}$ in the kernel.
+
+Set $v=(1,\ldots,1)^t$. Almost every pair of complete flags and vector
+has the form
+\begin{equation}\label{eq:orbit}
+ (gB,gw_0 B,gv),\qquad g\in G ,
+\end{equation}
+for a unique $g$. For opposite flags the intersections of their
+respective $j$- and $(n+1-j)$-planes give $n$ independent lines.
+The components of the vector on these lines specify the columns of
+$g$ whenever all components are nonzero.
+
+Let $d_j$ denote the residual length of column $j$ in Gram--Schmidt
+from the left and $e_j'$ its residual length from the right, keeping
+the original column labels. Under \eqref{eq:orbit} the two flag
+probability measures and the vector measure pull back to a constant
+times
+\begin{equation}\label{eq:jac}
+ |\det g|^2\prod_j (d_j/e_j')^{-2\rho_j}\,\dd g .
+\end{equation}
+Indeed at the base flag the tangent determinant of $b\in B$ on the
+strict lower triangle is $\prod_{i<j}|b_{jj}/b_{ii}|^2$ in real
+coordinates. Apply this to the triangular factors of $g$ and $gw_0$.
+The vector gives $|\det g|^2$. The differential of the orbit map at
+the identity is fixed, independently of the inducing data.
+Consequently evaluation of the equivariant functions on $g,gw_0$,
+multiplied by $|\det g|$ and a fixed constant, is isometric into
+$L^2(G)$ and intertwines with left translation. The real exponents
+in \eqref{eq:induce} supply precisely the flag part of the square
+root in \eqref{eq:jac}.
+
+The essential calculation is the overlap in \eqref{eq:kernel}.
+The wedge from $u$ is the normalized wedge of the first $k$ columns
+of $g$. The reversed construction on the other flag removes
+the span of the last $n-k$ columns. It then gives the normalized
+wedge of the projected first $k$ columns in reverse order. Taking
+the inner product therefore gives, up to the reversal sign,
+\begin{equation}\label{eq:overlap}
+ \frac{\vol(\text{projected first $k$ columns})}
+      {\vol(\text{first $k$ columns})}
+       =\prod_{j\le k} e_j'/d_j .
+\end{equation}
+For $n=2$, $k=1$ this is the sine of the angle between the two
+complex lines. At $k=n$ both volumes are $|\det g|$.
+
+Combining \eqref{eq:overlap} with the two inducing factors shows
+that the vector in the left regular representation is proportional to
+\begin{equation}\label{eq:vector}
+ B_z(g)=|\det g|\,e^{-\|gv\|^2}
+ \prod_j(d_j/e_j')^{-\rho_j+2z_j},\qquad
+ z_j=\ii p_j-\frac{m_j}2 .
+\end{equation}
+The modulus of the proportionality constant is independent of $m,p$.
+In particular the entire effect of the compact wedge on this period
+is a translation of the Mellin variables.
+
+\subsection{The spherical Rankin--Selberg integral}\label{sec:RS}
+
+We give the specialization of the open orbit formula that we need.
+It matters here that a change of orbit representative could introduce
+a factor depending on $z$.
+
+\begin{lemma}\label{lem:period}
+If $\Re(z_j-z_i)>-1/2$ for $i<j$, then $B_z$ is integrable and
+\begin{equation}\label{eq:J}
+ J(z)=\int_G B_z(g)\,\dd g
+ =C_n\prod_{i<j}
+ \left(\frac{\Gamma(1/2+z_j-z_i)}{\Gamma(1+z_j-z_i)}\right)^2
+\end{equation}
+with $C_n>0$ independent of $z$.
+\end{lemma}
+
+\begin{proof}
+Use Haar measure on $G$, $|a|_{\C}=|a|^2$ and
+$\Gamma_{\C}(s)=2(2\pi)^{-s}\Gamma(s)$.
+Transpose $g$ so that the two flags are row flags. The integrand is
+the product of two spherical sections with value one at the identity,
+evaluated on $g^t$ and $w_0 g^t$, times a Gaussian on $v^t g^t$ and
+$|\det g|_{\C}^{s}$. In the lower triangular convention of
+Li, Liu, Su and Sun \cite[definition~1.2(a)]{LLSS} the characters and
+exponent are
+\begin{equation}
+ \nu_i=|\cdot|_{\C}^{z_i},\qquad
+ \nu'_j=|\cdot|_{\C}^{-z_{n+1-j}},\qquad s=1/2 .
+\end{equation}
+Indeed the normalized induction factor on row $i$ is
+$|\cdot|_{\C}^{-\rho_i/2}$. The representative $(1,w_0,v^t)$ belongs
+to their open orbit by \eqref{eq:orbit}. Passing from their representative
+to ours involves a common right translation and two lower triangular
+changes of frames. This can change the integral only by a fixed positive
+constant times $\exp(\ell(z))$ for a linear form with real coefficients.
+Their Proposition~1.4 gives exactly the stated inequalities for
+absolute convergence.
+
+To see the gamma factors, use \cite[theorem~1.6(a) and remark~1.7]{LLSS}
+with the spherical evaluation of Ishii and Miyazaki
+\cite[secs.~2.7, 2.11, theorem~2.9(1)]{IM}. We take the Haar
+measure of \cite[sec.~1.1, published version]{LLSS}, with
+$|\det g|_{\C}^{-n}$ against additive measure. In the arXiv numbering
+of \cite{IM} we use (2.49) with $d=d'=0$ and $l=0$.
+The Whittaker functionals are the unnormalized Jacquet integrals
+with opposite characters, and the test function is the Gaussian
+$e^{-2\pi\|x\|^2}$. Scaling this Gaussian by a scalar change of $g$
+costs only a constant since the two central characters cancel. With
+$\zeta_i=z_i$ and $\zeta'_j=-z_{n+1-j}$ the zeta integral is proportional to the
+following quotient, with the second parameter taken from the second
+principal series as in \cite[sec.~5, propositions~5.8--5.9]{IM}.
+\begin{equation}
+ \frac{\prod_{i,j}\Gamma_{\C}(s+\zeta_i+\zeta'_j)}
+ {\prod_{i<j}\Gamma_{\C}(1+\zeta_j-\zeta_i)
+              \Gamma_{\C}(1+\zeta'_j-\zeta'_i)} .
+\end{equation}
+The open orbit formula replaces the numerator arguments with
+$1-s-\zeta_i-\zeta'_j$ when $i+j\le n$. The sign and epsilon factors
+are trivial for these characters and the standard additive character.
+Thus the numerator contains $n$ copies of $\Gamma_{\C}(1/2)$
+and two copies of $\Gamma_{\C}(1/2+z_j-z_i)$ per $i<j$.
+The two denominator products agree. Conversion to ordinary gamma
+functions leaves \eqref{eq:J} up to the possible exponential.
+These meromorphic identities suffice at generic parameters.
+Absolute convergence on the open tube gives holomorphy there by
+domination on the real vertices of small boxes.
+
+Finally set $D_j(g)=\prod_{i\le j}d_i/e_i'$. This is the ratio of
+the volume of the first $j$ columns to their volume after projection
+off the remaining columns. Hence $D_j\ge1$, $D_n=1$, and
+$D_j(1)=1$. On a ray $z=tu$ with real $u_1<\cdots<u_n$ and $t>0$,
+\begin{equation}
+ B_{tu}/B_0=\prod_{j<n}D_j^{-2t(u_{j+1}-u_j)}\le1 .
+\end{equation}
+For every $\epsilon>0$ the ratio is at least $e^{-\epsilon t}$
+in a fixed neighbourhood of the identity. Therefore
+$t^{-1}\log J(tu)\to0$. Stirling's formula gives the same limit for
+the logarithm of the gamma product divided by $t$. Thus $\ell(u)=0$
+on an open cone, as required.
+\end{proof}
+
+\subsection{Completion of the two-point comparison}
+
+For the labels in \eqref{eq:vector} the real parts of the $z_j$
+are nondecreasing. Since $B_z\in L^1(G)$, the integral of its
+autocorrelation is $|J(z)|^2$ by absolute Fubini. This evaluates
+\eqref{eq:frame} up to the common constant.
+For $i<j$ put $x=p_j-p_i$ and $a=(m_i-m_j)/2$. Combining
+\eqref{eq:planch} with \eqref{eq:J} gives
+\begin{equation}\label{eq:mixed}
+ (x^2+a^2)
+ \left|\frac{\Gamma(1/2+a+\ii x)}{\Gamma(1+a+\ii x)}\right|^4
+ =
+ \begin{cases}
+ \tanh^2\pi x,&a=0,\\[2pt]
+ \displaystyle\frac{x^2}{x^2+1/4}\coth^2\pi x,&a=1/2 .
+ \end{cases}
+\end{equation}
+Here we used the reflection and recurrence formulas. In particular
+the rational denominator of the mixed interaction comes from moving
+the argument of the denominator gamma function to $3/2+\ii x$.
+
+By \eqref{eq:lambda} the remaining one-body weight is proportional
+to $\prod_j h_{m_j}(p_j)^L$. All $\binom nk$ indicators give the same
+integral by permutation of the data, converting $1/n!$ into
+$1/(k!(n-k)!)$. Thus \eqref{eq:average} is also a constant times $A_k$.
+Equation \eqref{eq:vac} fixes the ratio of constants and proves
+Theorem~\ref{th:two}.

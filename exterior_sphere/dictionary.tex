@@ -1,0 +1,126 @@
+\section{The exterior generators in the spherical algebra}\label{sec:dictionary}
+
+We identify the two algebras by way of the spherical rational
+Cherednik algebra. The parameter and the images of the higher
+elementary polynomials are important for the trace comparison.
+
+\subsection{Radial parts}
+
+Write $s_{ij}$ for a transposition, $\sph$ for the average over
+$S_n$ and $\mathsf H_t$ for the rational Cherednik algebra in the
+conventions of \cite[sec.~4]{KN}. Its polynomial realization has
+coordinates $x_i$ and commuting operators
+\begin{equation}
+ y_i=-\partial_i+t\sum_{j\ne i}\frac{1-s_{ij}}{x_i-x_j}.
+\end{equation}
+Fractions multiplying reflection differences act on the left.
+The spherical algebra $\sph\mathsf H_t\sph$ acts faithfully on
+symmetric polynomials. We suppress the idempotents on invariant
+expressions.
+
+Let $s(X,v)=\det[v,Xv,\ldots,X^{n-1}v]$. On $s\ne0$ the indicated
+basis puts $X$ in companion form with $v$ the first basis vector.
+An invariant function is then a function of the characteristic
+coefficients. The radial part with direct derivative character
+$m\tr\xi$ is the restriction of $s^{-m}D s^m$ to these functions.
+This notation for conjugation uses logarithmic derivatives of $s$,
+so no choice of a global square root is involved.
+Here and through section~\ref{sec:centre}, $m$ denotes a scalar.
+
+Equation \eqref{eq:moment} requires $m=-1/2$. Ginzburg, Gordon and
+Stafford \cite[secs.~2.3, 2.7, theorem~2.8, (4.2.2) and appendix~8]{GGS}
+use the inverse action, so their $c=-m=1/2$ and their spherical
+parameter is $c-1=-1/2$. With the minus sign on the derivative in
+$y_i$ this gives the filtered radial isomorphism
+\begin{equation}
+ \Hcal\simeq \sph\mathsf H_{-1/2}\sph .
+\end{equation}
+For $n=1$ this follows directly by reducing the vector Euler operator,
+leaving the free matrix coordinate and derivative.
+
+The radial images of $e_k(X),e_k(Y)$ are $e_k(x),e_k(y)$.
+The first is restriction. For the second, the principal symbol on
+the regular diagonal is obtained by restricting the cotangent
+variable to the diagonal, since first derivatives of the characteristic
+coefficients in off-diagonal directions vanish there. This gives the
+symbol of $e_k(y)$. A correction of differential order $<k$ and
+dilation weight $-k$ is impossible by the Poincar\'e--Birkhoff--Witt
+basis, in which a monomial of bidegree $(a,b)$ in $x,y$ has weight
+$a-b$ and differential order $b$.
+
+\subsection{Averaging a block of shifts}\label{sec:block}
+
+We spell out the elementary images in the difference representation
+of Kodera and Nakajima \cite[eqs.~(1.4), (4.1)--(4.4) and sec.~4(iii)]{KN}.
+Keep $t$ for the calculation. Write $\sigma_i^w$ for ordinary
+permutation of $w_i,w_{i+1}$, and let
+\begin{align}
+ s_i&=\sigma_i^w+\frac{t}{w_i-w_{i+1}}(\sigma_i^w-1),&
+ (\Pi f)(w)&=f(w_2,\ldots,w_n,w_1+1).
+\end{align}
+With $r_0=s_{n-1}\cdots s_1$ one has
+\begin{equation}\label{eq:KN}
+ x_1=\Pi r_0,\qquad x_n=r_0\Pi,\qquad
+ y_i=x_i^{-1}\left(w_i-t\sum_{j<i}s_{ji}\right).
+\end{equation}
+Other $x_i$ are obtained by permutation. In particular
+$y_n=\Pi^{-1}w_1r_0^{-1}$, since moving $w_n$ across $r_0^{-1}$
+using $s_iw_{i+1}=w_i s_i+t$ cancels the transposition sum.
+Thus for $1\le k\le n$,
+\begin{equation}\label{eq:block}
+ x_1\cdots x_k\sph=\Pi^k\sph,\qquad
+ y_n\cdots y_{n-k+1}\sph=\Pi^{-k}w_1\cdots w_k\sph .
+\end{equation}
+Indeed $r_0$ lowers the indices $2,\ldots,k$ by one and fixes
+$\sph$ on the left. In the second induction $r_0^{-1}$ raises the
+preceding indices by one and $\Pi^{k-1}w_1\Pi^{1-k}=w_k$.
+
+In this realization the symmetrizer acts by
+\begin{equation}\label{eq:sym}
+ \sph f=\frac1{n!}\sum_{\sigma\in S_n}\sigma(C f),\qquad
+ C=\prod_{i<j}\left(1-\frac{t}{w_i-w_j}\right)
+\end{equation}
+with ordinary permutations on the right. In fact the image is
+symmetric since the common fixed space of the $s_i$ is the ordinary
+symmetric space. Thus in the expansion of $\sph$ as a rational
+combination of permutations all coefficients follow by permutation
+from any one of them. Only the full word for the longest permutation
+contributes to its coefficient. In a reduced expression the successive
+positive roots run through all pairs, giving $w_0(C)/n!$.
+
+Sandwich either block in \eqref{eq:block} between symmetrizers and
+multiply by $\binom nk$ to get the elementary polynomial. On a
+symmetric function the first block shifts the first $k$ variables
+up by one. The second shifts the last $k$ down by one and supplies
+$\prod_{i>n-k}(w_i-1)$. In \eqref{eq:sym} the factors within each
+block average to one, by the same formula applied to $1$ in that
+block. The cross factors have opposite orientations for the first
+and last blocks. At $t=-1/2$ the results are precisely
+\eqref{eq:E} and \eqref{eq:F}.
+
+For completeness, faithfulness here can be checked at the fixed
+parameter. Filter rational coefficients by degree at infinity in
+$w$, giving shifts degree zero. The leading action of $s_i$ is the
+ordinary permutation. In \eqref{eq:KN} the leading terms are $u_i$
+and $w_i u_i^{-1}$ for $x_i$ and $y_i$. On spherical symbols the
+substitution $(x_i,y_i)\mapsto(u_i,w_i/u_i)$ is injective, since
+it is invertible with the $u_i$ nonzero. Distinct shifts remain
+independent on symmetric polynomials by interpolation on the distinct
+permutation orbits of $w+b$ at generic $w$. This proves faithfulness.
+The operators preserve symmetric polynomials, since the divided
+differences preserve polynomials and the shifts preserve them as well.
+
+Finally the elementary families generate the spherical algebra.
+In the associated graded for total degree, the ring is
+$\C[x_i,y_i]^{S_n}$. Newton identities give pure power sums.
+In the full algebra $[\sum_i y_i^2,x_j]=-2y_j$ since the reflection
+terms cancel in pairs by \cite[eq.~(4.3b)]{KN}. Thus on symbols
+commutation with the invariant $\sum_i y_i^2$ acts by
+$-2\sum_j y_j\partial_{x_j}$. Repeated application to the pure $x$
+power sums gives all $\sum x_i^a y_i^b$.
+Products of these sums generate orbit sums by subtracting terms
+with repeated indices, inductively in the number of indices.
+Induction on total degree now proves
+generation. The symmetric polynomials in $w$ also lie in the image
+by \eqref{eq:KN}. This proves the algebra assertion of
+Theorem~\ref{th:words}.

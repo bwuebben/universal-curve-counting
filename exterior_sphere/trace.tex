@@ -1,0 +1,171 @@
+\section{From neutral moments to arbitrary words}\label{sec:trace}
+
+An ordered product generally has many nonzero shifts. We want to
+extract its coefficient at zero shift using only operations inside
+the algebra. A polynomial in a commutator will do this at the cost
+of a multiplier. Removing that multiplier requires a continuity
+estimate for the Higgs trace.
+
+\subsection{Positivity on the cyclic locus}\label{sec:positive}
+
+Let $\varrho$ be the antilinear algebra automorphism
+$\varrho(z)=-Y_z$, $\varrho(Y_z)=z$ on each canonical pair.
+Its square is parity. It preserves invariants and the moment ideal,
+since $\varrho(M_\xi)=M_{-\xi^*}$. In particular
+$\varrho(Z_{ab})=-Z_{ba}$ and
+\begin{equation}\label{eq:rho}
+ \varrho(C_p)=C_{\bar p(-\,\cdot)} .
+\end{equation}
+Here $\bar p$ conjugates the coefficients. Indeed passing to the
+dual representation reverses and negates the shifted weights, and
+$p$ is symmetric. By \eqref{eq:centre} this is ordinary complex
+conjugation on the contour.
+
+\begin{lemma}\label{lem:positive}
+The functional $\tau_H$ descends to $\Hcal$.
+The form $\tau_H(\varrho(a)b)$ is positive semidefinite, and
+$\tau_H(ab)=\tau_H(\varrho^2(b)a)$.
+\end{lemma}
+
+\begin{proof}
+We specialize the group averaging construction of
+\cite[sec.~4.1]{Gaiotto}, checking convergence and the moment
+relations in this example. Let $\mathcal R(g)$ be the action on
+$\mathcal M$. On the complex Euclidean space $\mathcal M$ use
+Lebesgue measure divided by $\pi^{\dim_\C\mathcal M}$ and set
+\begin{equation}
+ \Gau(z)=e^{-\|z\|^2},\qquad
+ U_g f(z)=|\det_\C\mathcal R(g)|^{-1}
+          f(\mathcal R(g)^{-1}z).
+\end{equation}
+Here $z$ denotes all the coordinates together. The operators $U_g$
+are unitary. With invariant lifts $a,b$ consider
+\begin{equation}\label{eq:avg}
+ I(a,b)=\int_G\langle a\Gau,U_g b\Gau\rangle\,\dd g .
+\end{equation}
+At $g=\exp(\pi\diag\sigma)$ a coordinate of weight $d$ has inverse
+argument $e^{-\pi d}z$. The vacuum coefficient for it is
+$e^{-\pi d}/(1+e^{-2\pi d})=h_0(d)$.
+The polar decomposition thus gives $0<I(1,1)<\infty$ by
+\eqref{eq:measure}. For polynomial differential operators the
+absolute integral over $z,g$ is bounded by a constant times the
+same vacuum integral with both Gaussian exponents halved.
+Indeed each polynomial times its Gaussian admits this bound
+before applying $U_g$, and simultaneous dilation of $z$ changes
+only the constant.
+
+On $\Gau$, the actions of $z$ and $-\partial_z$ agree respectively
+with $-\partial_{\bar z}$ and $\bar z$. These antiholomorphic
+operators commute with the holomorphic ones, so a word on the first
+Gaussian becomes a reversed antiholomorphic word. Taking its adjoint
+implements $\varrho$ in the original order. Also $b$ commutes with
+$U_g$. We obtain
+\begin{equation}\label{eq:pair}
+ I(a,b)=\int_G\langle\Gau,\varrho(a)b\,U_g\Gau\rangle\,\dd g
+       =I(1,1)\tau_H(\varrho(a)b).
+\end{equation}
+For the last equality use the polar decomposition. On one coordinate
+$z(-\partial_z)$ gives the normalized expectation
+$e^{-2\pi d}/(1+e^{-2\pi d})$, and reversing the order subtracts one.
+Higher moments follow by normal ordering and integrating
+$|z|^{2j}$ against the Gaussian, giving the Wick rule \eqref{eq:wick}.
+
+To check descent, let $W_\xi$ be the real infinitesimal generator of
+$U_{\exp(t\xi)}$. Direct differentiation gives
+$(W_\xi-\ii W_{\ii\xi})/2=-M_\xi$.
+For any polynomial differential operator $D$, integrate
+$\langle\Gau,D U_{\exp(t\xi)g}\Gau\rangle$ over $g$.
+The integral is constant by left invariance. Its derivative
+integrates to zero, since moving $D W_\xi$ to the first Gaussian
+gives an integrable coefficient by the same bound. More explicitly,
+the fundamental theorem of calculus and Fubini apply along the
+translation interval, as the $L^1$ norm of the translated derivative
+is constant. Repeating with $\ii\xi$ kills the integral with $D M_\xi$.
+This proves descent through the left ideal.
+
+On $s\ne0$ the cyclic basis identifies $\mathcal M$ up to a null
+set with $G\times\C^n$, the second factor parametrizing the companion
+slice. Absorb the square root of the density relative to Haar times
+Lebesgue measure into the functions. The unitary action becomes
+left translation on the first variable. If $f_a(h,c)$ denotes the
+resulting function for $a\Gau$, absolute Fubini now gives
+\begin{equation}
+ I(a,b)=\int_{\C^n}
+ \overline{\left(\int_G f_a(h,c)\,\dd h\right)}
+ \left(\int_G f_b(h,c)\,\dd h\right)\dd^{2n}c .
+\end{equation}
+This proves positivity. Hermiticity with the unit gives
+$\overline{\tau_H(a)}=\tau_H(\varrho(a))$. Applying this identity
+to the conjugate of $\tau_H(\varrho(b)a)$ gives the stated twisted
+cyclicity, since $\varrho$ is bijective.
+\end{proof}
+
+\subsection{Eliminating all nonzero shifts}\label{sec:eliminate}
+
+Transport $\tau_H$ and $\varrho$ to $\Acal$ and denote the transported
+functional by $\tau$. For $A$ as in \eqref{eq:vacuum} take the finite
+permutation-stable set $S$ of its nonzero shifts. Put
+\begin{equation}
+ q=\sum_i(w_i-1/2)^2,\qquad d_b(w)=q(w)-q(w+b),\qquad
+ R(T,w)=\prod_{b\in S}(T-d_b(w)),\qquad P(w)=R(0,w).
+\end{equation}
+Although the individual factors need not be symmetric, the coefficients
+of $R$ are. Expand in $T$, let each coefficient act by left
+multiplication and substitute $T=\ad q$. These operations commute.
+Since
+\begin{equation}
+ [q,a_b(w)u^b]=d_b(w)a_b(w)u^b,
+\end{equation}
+the result is
+\begin{equation}\label{eq:kill}
+ J=R(\ad q,w)A=P(w)a_0(w)\ \in\ \Acal .
+\end{equation}
+In particular $J$ is a symmetric polynomial, by applying this
+multiplication operator to $1$ in the polynomial representation.
+On the contour $w=1/2-\ii\sigma$,
+\begin{equation}\label{eq:gap}
+ d_b(w)=2\ii b\cdot\sigma-\|b\|^2 .
+\end{equation}
+Hence $a_0=J/P$ has no poles there and has at most polynomial growth.
+Individual paths contributing to $a_0$ can have poles.
+
+For every symmetric polynomial $f$ we have
+\begin{equation}\label{eq:weighted}
+ \tau(fPA)=\tau(fJ)=\int f P a_0\,\dd\mu ,
+\end{equation}
+where functions of $w$ in integrals are evaluated on the contour.
+Indeed $q$ is even by \eqref{eq:rho}. All terms in \eqref{eq:kill}
+containing a positive power of $\ad q$ therefore vanish after
+multiplication by $f$ and application of the trace, since the
+multipliers commute with $q$. The second equality is
+\eqref{eq:moments}.
+
+To remove $P$ we use Lemma~\ref{lem:positive} with first argument
+$\varrho^{-1}(g)$ for a symmetric polynomial $g$. By \eqref{eq:rho}
+and \eqref{eq:moments},
+\begin{equation}
+ |\tau(gA)|\le \|g\|_{L^2(\mu)}\,\tau(\varrho(A)A)^{1/2}.
+\end{equation}
+The functional $g\mapsto\int g a_0\,\dd\mu$ is also continuous for
+this norm. Symmetric polynomials are dense in the symmetric part of
+$L^2(|P|^2\mu)$. Indeed the measure has exponential tails.
+The Fourier transform of the measure times an orthogonal function
+is analytic in a strip about the real space by Cauchy--Schwarz.
+All its derivatives at zero vanish by polynomial orthogonality,
+using permutation averaging for a symmetric function. Fourier
+uniqueness then gives density.
+
+By \eqref{eq:gap}, $1/P$ belongs to this weighted space. Choose
+polynomials $f$ approximating $1/P$ there, so $fP\to1$ in
+$L^2(\mu)$. Passing to the limit in \eqref{eq:weighted} yields
+$\tau(A)=\int a_0\,\dd\mu$. This completes the proof of
+Theorem~\ref{th:words}.
+
+The two comparisons use different features of a winding. A two-point
+function carries just one exterior type around the entire circle,
+which is why the number of links enters \eqref{eq:A} through a
+power of the one-body weight. An ordered sequence can change the
+type between insertions. For one link the row centre and the cyclic
+slice control those changes. Extending the ordered comparison to
+several links would require identifying enough neutral operators
+in the necklace reduction and determining their joint sphere measure.

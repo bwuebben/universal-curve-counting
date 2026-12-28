@@ -1,0 +1,102 @@
+
+\providecommand{\href}[2]{#2}\begingroup\raggedright\begin{thebibliography}{10}
+
+\bibitem{KLP}
+S.~Komatsu, E.~Lee and C.~Patel, \emph{{Matrix Theory from Holography II:
+  Beyond Counting}},  \href{https://arxiv.org/abs/2611.06999}{{\ttfamily
+  2611.06999}}.
+
+\bibitem{Ying}
+R.-J.~Ying, \emph{{Gravitons and membranes from protected inner products in BMN
+  and ADHM theory}},  \href{https://arxiv.org/abs/2612.36632}{{\ttfamily
+  2612.36632}}.
+
+\bibitem{LLSS}
+J.-S.~Li, D.~Liu, F.~Su and B.~Sun, \emph{{Rankin--Selberg convolutions for
+  $\mathrm{GL}(n)\times\mathrm{GL}(n)$ and
+  $\mathrm{GL}(n)\times\mathrm{GL}(n-1)$ for principal series
+  representations}},
+  \href{https://doi.org/10.1007/s11425-022-2050-5}{\emph{Sci. China Math.}
+  {\bfseries 66} (2023) 2203}
+  [\href{https://arxiv.org/abs/2109.05272}{{\ttfamily 2109.05272}}].
+
+\bibitem{IM}
+T.~Ishii and T.~Miyazaki, \emph{{Calculus of archimedean Rankin--Selberg
+  integrals with recurrence relations}},
+  \href{https://doi.org/10.1090/ert/618}{\emph{Represent. Theory} {\bfseries
+  26} (2022) 714} [\href{https://arxiv.org/abs/2006.04095}{{\ttfamily
+  2006.04095}}].
+
+\bibitem{DFPY}
+M.~Dedushenko, Y.~Fan, S.S.~Pufu and R.~Yacoby, \emph{{Coulomb Branch
+  Quantization and Abelianized Monopole Bubbling}},
+  \href{https://doi.org/10.1007/JHEP10(2019)179}{\emph{JHEP} {\bfseries 10}
+  (2019) 179} [\href{https://arxiv.org/abs/1812.08788}{{\ttfamily
+  1812.08788}}].
+
+\bibitem{GGS}
+V.~Ginzburg, I.~Gordon and J.T.~Stafford, \emph{{Differential operators and
+  Cherednik algebras}},
+  \href{https://doi.org/10.1007/s00029-009-0515-z}{\emph{Selecta Math. (N.S.)}
+  {\bfseries 14} (2009) 629} [\href{https://arxiv.org/abs/0803.3349}{{\ttfamily
+  0803.3349}}].
+
+\bibitem{KN}
+R.~Kodera and H.~Nakajima, \emph{{Quantized Coulomb branches of Jordan quiver
+  gauge theories and cyclotomic rational Cherednik algebras}},
+  \href{https://doi.org/10.1090/pspum/098/01720}{\emph{Proc. Sympos. Pure
+  Math.} {\bfseries 98} (2018) 49}
+  [\href{https://arxiv.org/abs/1608.00875}{{\ttfamily 1608.00875}}].
+
+\bibitem{GO}
+D.~Gaiotto and T.~Okazaki, \emph{{Sphere correlation functions and Verma
+  modules}}, \href{https://doi.org/10.1007/JHEP02(2020)133}{\emph{JHEP}
+  {\bfseries 02} (2020) 133}
+  [\href{https://arxiv.org/abs/1911.11126}{{\ttfamily 1911.11126}}].
+
+\bibitem{GA}
+D.~Gaiotto and J.~Abajian, \emph{{Twisted M2 brane holography and sphere
+  correlation functions}},
+  \href{https://doi.org/10.1007/JHEP03(2025)195}{\emph{JHEP} {\bfseries 03}
+  (2025) 195} [\href{https://arxiv.org/abs/2004.13810}{{\ttfamily
+  2004.13810}}].
+
+\bibitem{HO}
+Y.~Hatsuda and T.~Okazaki, \emph{{Fermi-gas correlators of ADHM theory and
+  triality symmetry}},
+  \href{https://doi.org/10.21468/SciPostPhys.12.1.005}{\emph{SciPost Phys.}
+  {\bfseries 12} (2022) 005}
+  [\href{https://arxiv.org/abs/2107.01924}{{\ttfamily 2107.01924}}].
+
+\bibitem{Gaiotto}
+D.~Gaiotto, \emph{{Sphere quantization of Higgs and Coulomb branches and
+  Analytic Symplectic Duality}},
+  \href{https://doi.org/10.1007/JHEP01(2025)188}{\emph{JHEP} {\bfseries 01}
+  (2025) 188} [\href{https://arxiv.org/abs/2307.12396}{{\ttfamily
+  2307.12396}}].
+
+\bibitem{Ab}
+D.~Gaiotto, J.~Hilburn, J.~Redondo-Yuste, B.~Webster and Z.~Zhou,
+  \emph{{Twisted traces on abelian quantum Higgs and Coulomb branches}},
+  \href{https://doi.org/10.1007/s00220-025-05379-2}{\emph{Commun. Math. Phys.}
+  {\bfseries 406} (2025) 202}
+  [\href{https://arxiv.org/abs/2308.15198}{{\ttfamily 2308.15198}}].
+
+\bibitem{Zhang}
+K.~Zhang, \emph{{Analytical Traces on Coulomb Branches of Quiver Gauge
+  Theories}},  \href{https://arxiv.org/abs/2510.20045}{{\ttfamily 2510.20045}}.
+
+\bibitem{BP}
+R.~Beuzart-Plessis, \emph{{Plancherel formula for
+  $\mathrm{GL}_n(F)\backslash\mathrm{GL}_n(E)$ and applications to the
+  Ichino--Ikeda and formal degree conjectures for unitary groups}},
+  \href{https://doi.org/10.1007/s00222-021-01032-6}{\emph{Invent. Math.}
+  {\bfseries 225} (2021) 159}
+  [\href{https://arxiv.org/abs/1812.00047}{{\ttfamily 1812.00047}}].
+
+\bibitem{Duflo}
+M.~Duflo, \emph{{Op\'erateurs diff\'erentiels bi-invariants sur un groupe de
+  Lie}}, \href{https://doi.org/10.24033/asens.1327}{\emph{Ann. Sci. \'Ecole
+  Norm. Sup. (4)} {\bfseries 10} (1977) 265}.
+
+\end{thebibliography}\endgroup

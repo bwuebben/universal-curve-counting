@@ -1,0 +1,38 @@
+\documentclass[11pt,letterpaper]{article}
+\pdfoutput=1
+\usepackage{jheppub}
+\usepackage{mathtools,amssymb,amsthm,bm}
+\input{macros}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\hypersetup{pdfauthor={Bernd Johannes Wuebben},
+pdftitle={Exterior Powers and Ordered Sphere Correlators in Three-Dimensional Mirror Symmetry},
+pdfsubject={Minuscule monopoles and winding operators at finite rank},
+pdfkeywords={Mirror symmetry, supersymmetric gauge theory, sphere correlation functions, Cherednik algebras},hypertexnames=false}
+\title{Exterior Powers and Ordered Sphere Correlators\\in Three-Dimensional Mirror Symmetry}
+\author{Bernd Johannes Wuebben}
+\date{December 27, 2026}
+\preprint{\small December 27, 2026}
+\renewcommand{\afterProceedingsSpace}{\vskip33.635pt}
+\renewcommand{\afterTitleSpace}{\vskip24.895pt}
+\renewcommand{\afterRuleSpace}{\vskip24.895pt}
+\renewcommand{\afterTocRuleSpace}{\clearpage}
+\setcounter{tocdepth}{2}
+\abstract{\input{abstract}}
+\keywords{Supersymmetric Gauge Theory, Supersymmetry and Duality, Field Theories in Lower Dimensions}
+\begin{document}
+\hypersetup{pageanchor=false}
+\maketitle
+\hypersetup{pageanchor=true}
+\input{introduction}
+\input{integrals}
+\input{transform}
+\input{period}
+\input{ordered}
+\input{dictionary}
+\input{centre}
+\input{trace}
+\bibliographystyle{JHEP}
+\bibliography{references}
+\end{document}

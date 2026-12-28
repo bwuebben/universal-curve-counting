@@ -1,0 +1,97 @@
+\section{Exterior powers on the circle of gauge groups}\label{sec:integrals}
+
+Consider the necklace with $L$ nodes of rank $n$, a bifundamental
+hypermultiplet on each link and one fundamental at the first node.
+Write $Q_j$ for the matrix on the link from $j+1$ to $j$. The two
+orientations give products $W_-=Q_1\cdots Q_L$ and
+$W_+=\widetilde Q_L\cdots\widetilde Q_1$.
+For $L=1$ the link is an adjoint. In the mirror description the
+Atiyah--Drinfeld--Hitchin--Manin (ADHM) theory has gauge group $U(n)$,
+one adjoint and $L$ fundamental hypermultiplets. We work on the round
+three-sphere at zero masses and zero Fayet--Iliopoulos parameters.
+
+We use the dimensionless localization integrals of
+\cite[eqs.~(5.5), (5.7), (5.30)--(5.37)]{KLP}, leaving the vacuum division explicit.
+The polynomial $e_k(W)=\tr_{\wedge^k\C^n} W$ is the coefficient of $t^k$
+in $\det(1+tW)$. Its proposed partner carries one unit of flux in each
+of $k$ distinct colours, with the sign fixed by the orientation.
+The orbit of this charge under permutations is called minuscule for
+$0<k<n$. We include the central charges $k=0,n$ in the formulas.
+
+Let $m=(1^k,0^{n-k})$ and define
+\begin{align}
+ h_0(x)&=\frac1{2\cosh\pi x},&
+ h_1(x)&=\frac{x}{2\sinh\pi x},\\
+ F_0(x)&=\tanh^2\pi x,&
+ F_1(x)&=\frac{x^2}{x^2+1/4}\coth^2\pi x .
+ \label{eq:pairs}
+\end{align}
+Use continuous values at zero. The unnormalized ADHM integral is
+\begin{equation}\label{eq:A}
+ A_k=\frac1{k!(n-k)!}\int_{\R^n}
+ \prod_i h_{m_i}(p_i)^L
+ \prod_{i<j}F_{|m_i-m_j|}(p_i-p_j)\,\dd^np .
+\end{equation}
+On the necklace let $x_j\in\R^n$, read link indices cyclically, and put
+$G_j(a,b)=h_0(x_{j,a}-x_{j+1,b})$.
+For sets $S,T$ of size $k$ let $\per G_j[S,T]$ be the sum over
+bijections $S\to T$ of the products of the corresponding entries,
+with empty permanent one. Set
+\begin{equation}\label{eq:H}
+ H_k=\frac1{(n!)^L}\int_{\R^{nL}}
+ \prod_a h_0(x_{1,a})
+ \sum_{|S_1|=\cdots=|S_L|=k}
+ \prod_{j=1}^L\left(\det G_j\,\per G_j[S_j,S_{j+1}]\right)
+ \prod_j\dd^n x_j .
+\end{equation}
+In particular $S_{L+1}=S_1$. Field normalization factors such as
+$(4\pi)^{-Lk/2}$ in the operator map of \cite{KLP} are separate
+from these integrals.
+
+\begin{theorem}\label{th:two}
+For all integers $n,L\ge1$ and $0\le k\le n$ the integrals
+\eqref{eq:A} and \eqref{eq:H} converge absolutely and
+\begin{equation}
+ H_k=2^{-n} A_k,\qquad \frac{H_k}{H_0}=\frac{A_k}{A_0}.
+\end{equation}
+\end{theorem}
+
+For example, at $n=2$ and $k=1$ the sum over one marked colour
+at each node is the ordinary trace of $G_1\cdots G_L$. The theorem
+gives the following expression for $4H_1$.
+\begin{equation}
+ \int_{\R^2} h_1(p)^L h_0(q)^L
+ \frac{(p-q)^2\coth^2\!\big(\pi(p-q)\big)}{(p-q)^2+1/4}\,\dd p\,\dd q .
+\end{equation}
+The pair factor is $4/\pi^2$ at coincidence. In the determinant
+calculation both colours are marked and the pair factor vanishes there.
+
+\subsection{The vacuum fixes the scale}\label{sec:vac}
+Write $\Delta(x)=\prod_{a<b}2\sinh\pi(x_a-x_b)$. The hyperbolic
+Cauchy identity reads
+\begin{equation}\label{eq:cauchy}
+ \det[h_0(x_a-y_b)]=\Delta(x)\Delta(y)\prod_{a,b}h_0(x_a-y_b).
+\end{equation}
+It follows from the ordinary Cauchy determinant by exponentiation.
+In particular the product of determinants in \eqref{eq:H} is
+nonnegative. Integrating successive nodes by Andr\'eief's identity
+contracts the cycle to the determinant of the $L$-fold convolution of
+$h_0$ evaluated on the first node. Fourier transformation with kernel
+$e^{2\pi\ii xp}$ fixes $h_0$. Applying Andr\'eief first to the Fourier
+integral and then to the first node gives
+\begin{equation}\label{eq:vac}
+ H_0=\frac1{n!}\int_{\R^n}
+ \prod_i h_0(p_i)^L\det[h_0(p_i-p_j)]\,\dd^np=2^{-n}A_0 .
+\end{equation}
+The last equality uses \eqref{eq:cauchy}. These contractions are
+absolutely integrable. In each determinant expansion the link factors
+form paths between successive visits to the first node. There is an
+integrable weight at every such visit, and $h_0$ is bounded and
+integrable. In Fourier variables the exponential determinants are
+bounded. As the permanents are bounded too, this proves convergence
+of every $H_k$. The pair factors in \eqref{eq:A} are bounded and both
+one-body factors have exponential tails.
+
+It remains to show that $H_k/A_k$ is independent of $k$. In what
+follows all unspecified measure constants are positive and independent
+of $k$ and of the spectral labels.

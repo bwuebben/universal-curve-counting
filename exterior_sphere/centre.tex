@@ -1,0 +1,191 @@
+\section{Neutral operators and their sphere measure}\label{sec:centre}
+
+The multiplication algebra $\C[w]^{S_n}$ is especially useful in
+\eqref{eq:vacuum}. On the Higgs side we must find operators with
+these precise images, including their lower degree terms.
+Consider the row action on the matrix alone, with generators
+\begin{equation}
+ Z_{ab}=\sum_j X_{aj}\partial_{bj}+\frac n2\delta_{ab},
+ \qquad \partial_{bj}=\frac{\partial}{\partial X_{bj}} .
+\end{equation}
+This is the negative Weyl-ordered bilinear in $X,Y$.
+For a symmetric polynomial $p$ define $C_p$ by the Harish-Chandra
+isomorphism for $\mathfrak{gl}_n$, applied to $Z$. That is, the
+central character at highest weight $\lambda$ is $p(\lambda+\rho/2)$.
+Thus on the matrix polynomial summand of row type $\mu$ the
+eigenvalue is
+\begin{equation}\label{eq:HC}
+ p\big((\mu_i+n-i+1/2)_{i=1}^n\big).
+\end{equation}
+These operators are invariant under simultaneous change of basis.
+Centrality here refers to the row enveloping algebra.
+On invariant polynomials the Harish-Chandra convention is the Duflo
+prescription \cite{Duflo} proposed for these neutral insertions in
+\cite[eq.~(5.78)]{KLP}. The symmetric ordering of the row generators
+is unchanged by reversing the product.
+
+\begin{proposition}\label{prop:neutral}
+In the isomorphism \eqref{eq:map},
+\begin{equation}\label{eq:centre}
+ \mathcal D C_p=p(1/2-w_1,\ldots,1/2-w_n).
+\end{equation}
+\end{proposition}
+
+\subsection{Triangularity and the half shift}
+
+Write $\delta=(n-1,\ldots,0)$, $\theta_i=x_i\partial_i$ and
+$\kappa=m+1$. We first compare the diagonals in a basis of symmetric
+polynomials ordered by dominance. For partitions of equal size,
+$\nu\le\lambda$ means that every initial partial sum of $\nu$ is
+at most the corresponding sum of $\lambda$.
+
+Start with an integer $m\ge0$. The matrix part of $s^m$ belongs
+entirely to row type $m\delta$. To see this, write $V_\mu$ for the
+polynomial representation of highest weight $\mu$. For the row
+generators before the scalar shift, simultaneous substitution on
+polynomials is $f(X,v)\mapsto f(g^tXg^{-t},g^tv)$. In the matrix
+Cauchy decomposition the row type $\mu$ is paired with the dual
+column type. Since $s(gXg^{-1},gv)=\det(g)s(X,v)$, a nonzero
+component requires
+\begin{equation}
+ V_{\mu+(m^n)}\ \subset\ V_\mu\otimes\Sym^{nm}\C^n
+\end{equation}
+by moving the dual factor to the other side of the invariant
+pairing. Pieri's rule requires $\mu_i\ge\mu_{i+1}+m$.
+The matrix degree $m|\delta|$ forces equality and $\mu_n=0$.
+
+Multiply $s^m$ by the Schur character $\chi_\lambda(X)$.
+The row types are dominated by $\lambda+m\delta$ by the tensor
+product rule. On a diagonal matrix,
+\begin{equation}\label{eq:Vander}
+ s=\prod_i v_i\prod_{i<j}(x_j-x_i).
+\end{equation}
+The monomial of exponent $\lambda+m\delta$ occurs with nonzero
+coefficient and can only come from the top row type, by its weight.
+After applying $C_p$, division by $s^m$ gives an invariant polynomial
+on the companion slice, where $s=1$. Its restriction to the diagonal
+is symmetric. Multiplication by the Vandermonde power takes the
+leading exponent of each Schur character $\chi_\nu$ to $\nu+m\delta$,
+with all other sorted exponents dominated by this one. Taking maximal
+terms in dominance therefore shows that the radial operator on
+$\chi_\lambda$ is triangular with diagonal
+\begin{equation}\label{eq:diag}
+ p\big((\lambda_i+\kappa(n-i)+1/2)_i\big).
+\end{equation}
+The coefficients on each fixed degree are polynomial in $m$.
+Indeed conjugating a derivative adds $m$ times a logarithmic
+derivative of $s$, and on the companion slice all denominators
+are one. This proves the same assertion at $m=-1/2$.
+
+In the polynomial realization of \eqref{eq:KN} at $t=-\kappa$
+the operators $1/2-w_i$ are
+\begin{equation}\label{eq:trig}
+ L_i=\half+\theta_i+
+ \kappa\sum_{j\ne i}\frac{x_i}{x_i-x_j}(1-s_{ij})
+ +\kappa\sum_{j<i}s_{ij}.
+\end{equation}
+On a monomial of exponent $\alpha$ the diagonal entry is
+\begin{equation}
+ \alpha_i+\half+\kappa
+ \left(\#\{j:\alpha_j<\alpha_i\}
+       +\#\{j<i:\alpha_j=\alpha_i\}\right).
+\end{equation}
+Indeed expansion of a difference of powers gives intermediate
+exponents of strictly lower sorted partition. Of the exchanged
+exponents, those with $\alpha_i<\alpha_j$ and $j<i$ cancel against
+the final sum. All remaining exchanges strictly increase lexicographic
+order. The displayed entries, as a multiset, depend only on the
+sorted partition. Thus $p(L)$ on symmetric polynomials has the same
+triangular form and diagonal \eqref{eq:diag}, since Schur and monomial
+symmetric polynomials are related by a unitriangular change of basis.
+
+\subsection{One quadratic operator suffices}
+
+Equality of diagonals alone leaves lower terms undetermined. We
+show directly that the two operators for $p_2(z)=\sum z_i^2$ coincide.
+They are
+\begin{equation}
+ Q_\kappa=\sum_i\theta_i^2+(1+\kappa(n-1))\sum_i\theta_i
+ +\kappa\sum_{i<j}\frac{x_i+x_j}{x_i-x_j}(\theta_i-\theta_j)
+ +\sum_i\big(\kappa(n-i)+1/2\big)^2 .\label{eq:quad}
+\end{equation}
+For the row calculation $C_{p_2}=\tr Z^2+\sum_i(\rho_i/2)^2$
+by the quadratic Casimir eigenvalue. At $m=0$ the second and first
+derivative terms on a class function are
+\begin{equation}
+ \sum_i x_i^2\partial_i^2+
+ 2\sum_{i<j}x_i x_j\frac{\partial_i-\partial_j}{x_i-x_j}
+ +2n\sum_i\theta_i .
+\end{equation}
+Indeed perturbing entries $ij$ and $ji$ by $a,b$ displaces the two
+eigenvalues to first order in $ab$ by $\pm ab/(x_i-x_j)$.
+In conjugating by $s^m$ the off-diagonal first derivatives of the
+class function vanish at the diagonal. By \eqref{eq:Vander} the
+cross term is therefore
+$2m\sum_{i\ne j}x_i\theta_i/(x_i-x_j)$.
+Regrouping gives the derivative terms of \eqref{eq:quad}.
+The value on $1$ follows from \eqref{eq:diag}.
+
+For \eqref{eq:trig} let $a_i=1/2+\kappa(i-1)$. On symmetric $f$,
+$L_i f=(\theta_i+a_i)f$. In the second application the difference
+terms summed over $i$ give the pair term in \eqref{eq:quad}.
+The remaining expression is
+$\sum_i(\theta_i+1/2)(\theta_i+a_i)f+
+\kappa\sum_{j<i}(\theta_j+a_i)f$.
+Its coefficient of $\theta_i$ is $1+\kappa(n-1)$ and its constant
+is $\sum_i a_i^2$, as claimed.
+
+At $\kappa=1/2$ strictly comparable partitions have distinct
+quadratic eigenvalues. Indeed moving a box up in dominance increases
+the sum of squares and the pairing with $\delta$.
+Each of the two families commutes with this common quadratic.
+Their difference for a given $p$ strictly lowers dominance.
+If it were nonzero, choose a minimal input partition on which it
+is nonzero and a maximal output term. Commuting with $Q_{1/2}$
+would equate their quadratic eigenvalues. This proves
+Proposition~\ref{prop:neutral} by faithfulness. For instance the
+linear power sum acts radially as $\sum_i\theta_i+n(n+1)/4$.
+
+\subsection{The neutral moments}\label{sec:moments}
+
+We next prove
+\begin{equation}\label{eq:moments}
+ \tau_H(C_p)=\int p(\ii\sigma)\,\dd\mu(\sigma).
+\end{equation}
+Split the row variable $x$ from the column variable $\sigma$ in
+the matrix oscillators. Their vacuum is $\prod_{ij}h_0(x_i-\sigma_j)$.
+Insertion of $C_p$ acts on it by the differential operator
+\begin{equation}\label{eq:radialtrace}
+ \Delta(x)^{-1}p\big(-\partial_x/(2\pi)\big)\Delta(x).
+\end{equation}
+For $x_i>\sigma_j$ for all $i,j$ each oscillator is the convergent
+parity trace on polynomials with weight
+$(-1)^N e^{-2\pi d(N+1/2)}$, $N=z\partial_z$.
+Its normalized contractions are \eqref{eq:wick}.
+Decompose the matrix polynomials by row and column types.
+Multiplication by $\Delta(x)$ converts the row character by the
+Weyl formula into an alternant with exponents $\mu_i+\rho_i/2$,
+up to an overall sign. The vacuum half powers add $n/2$ to each
+row exponent, giving precisely \eqref{eq:HC}. This proves
+\eqref{eq:radialtrace} in that chamber. Both sides continue
+meromorphically by the finite Wick formula, which is regular on
+the real contour. In particular the row coincidences are removable.
+
+Only after differentiation set $x=\sigma$. By \eqref{eq:cauchy}
+the unnormalized insertion becomes
+\begin{equation}
+ \frac1{n!}\int\prod_i h_0(\sigma_i)
+ \left.p\big(-\partial_x/(2\pi)\big)
+ \det[h_0(x_i-\sigma_j)]\right|_{x=\sigma}\dd^n\sigma .
+\end{equation}
+Indeed one $\Delta(\sigma)$ cancels the outer denominator in
+\eqref{eq:radialtrace} and the other belongs to the column variables.
+Replacing the determinant by its Fourier integral gives
+\begin{equation}
+ \frac1{(n!)^2}\int_{\R^{2n}}p(-\ii a)
+ \left|\det[e^{2\pi\ii\sigma_i a_j}]\right|^2
+ \prod_i h_0(a_i)h_0(\sigma_i)\,\dd^n a\,\dd^n\sigma .
+\end{equation}
+All polynomial moments converge absolutely. Interchange the two
+sets of variables and reflect their signs, then integrate out $a$
+by Andr\'eief. Division by the vacuum proves \eqref{eq:moments}.

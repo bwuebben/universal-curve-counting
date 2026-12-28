@@ -952,6 +952,24 @@
       "archive_url": "https://doi.org/10.5281/zenodo.25700163",
       "website_url": "https://bwuebben.github.io/papers/four-bound-states-fi-wall/",
       "version": "1.0"
+    },
+    {
+      "slug": "exterior-sphere-correlators",
+      "title": "Exterior Powers and Ordered Sphere Correlators in Three-Dimensional Mirror Symmetry",
+      "author": "Bernd Johannes Wuebben",
+      "orcid": "0009-0002-4588-3284",
+      "date": "2026-12-27",
+      "revision_date": "2026-12-27",
+      "status": "Preprint",
+      "pdf": "exterior_sphere/main.pdf",
+      "pages": 19,
+      "sha256": "b36dd1ac3d1e69224de489d797d01c92ac383ebe5c2807b4b0fc178862f7bd82",
+      "doi": "10.5281/zenodo.25700959",
+      "concept_doi": "10.5281/zenodo.25700959",
+      "version_doi": "10.5281/zenodo.25700960",
+      "archive_url": "https://doi.org/10.5281/zenodo.25700959",
+      "website_url": "https://bwuebben.github.io/papers/exterior-sphere-correlators/",
+      "version": "1.0"
     }
   ]
 }

@@ -1,0 +1,142 @@
+\section{A matrix integral for the winding operator}\label{sec:matrix}
+
+\subsection{Two integrations}
+
+Let $G=\GL_n(\C)$, $K=U(n)$, $V=\bigwedge^k\C^n$,
+$D=\dim V$ and $R(g)=\bigwedge^k g$. Use probability Haar measure on
+$K$ and put
+\begin{equation}
+ \dd g=|\det g|^{-2n}\frac{\dd^{2n^2}g}{\pi^{n^2}},\qquad
+ f(g)=|\det g|^n e^{-\tr(g^*g)},\qquad
+ w(g)=\frac{|\det g|}{\det(1+g^*g)} .
+\end{equation}
+For link matrices $q_j\in G$ set
+$\Psi(q)=\tr R(q_1\cdots q_L)\prod_j f(q_j)$.
+Consider the integral
+\begin{equation}\label{eq:average}
+ \int_{G^{2L}} w(g_1)\overline{\Psi(q)}
+ \Psi\big((g_jq_jg_{j+1}^{-1})_j\big)
+ \prod_j\dd q_j\,\dd g_j .
+\end{equation}
+The two traces give an absolute square since the transformed product
+is conjugate to the original one. Thus we can choose the order of
+integration before proving finiteness.
+
+First write the singular values of each $g_j$ as $e^{\pi x_{j,a}}$.
+Unitary changes of basis at the nodes absorb both sets of unitary
+matrices in the singular value decompositions. The powers of the link
+determinants cancel their Haar densities, and the powers of the gauge
+determinants telescope. Each complex entry on a link is now Gaussian
+with variance
+\begin{equation}
+ (1+e^{2\pi d})^{-1}=e^{-\pi d}h_0(d),\qquad
+ d=x_{j,a}-x_{j+1,b}.
+\end{equation}
+This is also its integral with measure $\dd^2z/\pi$ before normalization.
+The exponentials cancel in the product of all these integrals.
+
+Expand the trace of the product of exterior powers into cyclic products
+of minors. A monomial uses each selected entry once. Its conjugate
+must select exactly the same entries on every link, so the two
+permutation signs multiply to one. The variances of these entries
+contribute a second set of exponentials, which telescope on the
+selected subsets. This leaves the permanents in \eqref{eq:H}.
+The polar density of $\dd g_j$ is proportional to
+$\Delta(x_j)^2\dd^nx_j/n!$, by the squared Vandermonde in the
+squared singular values. Equation \eqref{eq:cauchy} and
+$w(g_1)=\prod_a h_0(x_{1,a})$ now give a constant times $H_k$.
+
+For the other order keep $h=g_1$ and $u=q_1\cdots q_L$ fixed.
+Replace $g_2,\ldots,g_L$ successively by the first $L-1$ transformed
+links. Left and right invariance and inversion invariance of Haar
+measure give Jacobian one. Their product with the final transformed
+link must be $huh^{-1}$. The two remaining link integrals are
+convolutions, and \eqref{eq:average} becomes
+\begin{equation}\label{eq:conj}
+ \int_G w(h)\int_G \overline{\phi(u)}\phi(huh^{-1})\,\dd u\,\dd h,
+ \qquad \phi(u)=f^{*L}(u)\tr R(u).
+\end{equation}
+Here $*$ denotes group convolution. Since $R$ is a representation,
+$\phi$ is the trace of the $L$-fold convolution of the matrix function
+$fR$. This observation keeps track of the contracting indices when we
+pass to Fourier space.
+
+\subsection{The exterior type in the principal series}\label{sec:principal}
+
+We recall the Plancherel formula for the complex general linear group.
+Let $B$ be upper triangular, $\rho_j=n+1-2j$ and $\ph(a)=a/|a|$.
+Use the model $\pi(g)F(x)=F(g^{-1}x)$ with
+\begin{equation}\label{eq:induce}
+ F(xb)=F(x)\prod_j |b_{jj}|^{-\rho_j+2\ii p_j}\ph(b_{jj})^{m_j},
+ \qquad b\in B,\quad (m,p)\in\Z^n\times\R^n .
+\end{equation}
+The norm is on $K$. Generic series are unitarily equivalent under
+simultaneous permutations of the labels. For
+$\widehat\phi(\pi)=\int\phi(g)\pi(g)\,\dd g$, the squared norm is the
+integral of the squared Hilbert--Schmidt norm with measure proportional to
+\begin{equation}\label{eq:planch}
+ \frac1{n!}\sum_{m\in\Z^n}\prod_{i<j}
+ \left((p_i-p_j)^2+\frac{(m_i-m_j)^2}{4}\right)\dd^np .
+\end{equation}
+For these conventions see \cite[sec.~2.13, eqs.~(2.13.6)--(2.13.8)]{BP}
+and \cite[sec.~2.3]{IM}. Indeed for the diagonal Levi the inducing
+measure is ordinary Fourier measure on $(\C^\times)^n$. With
+$a=|m_i-m_j|/2$ and $x=p_j-p_i$, the absolute value of the factor
+for one oriented root is proportional to
+$|\Gamma(1+a-\ii x)/\Gamma(a+\ii x)|=(a^2+x^2)^{1/2}$.
+The two orientations give the pair in \eqref{eq:planch}.
+
+For the moment impose a bi-$K$-invariant compact cutoff on $f$.
+The operator
+\begin{equation}
+ T_\pi=\int_G f(g) R(g)\otimes\pi(g)\,\dd g
+\end{equation}
+has the projection onto the diagonal $K$-invariants on both sides.
+An invariant vector, realized as a $V$-valued function, must have
+the form $u\mapsto R(u)v$ on $K$. Equation \eqref{eq:induce} forces
+$v$ to have torus weight $m$. Thus the allowed $m$ are exactly the
+indicators of $k$-element sets $I$, each with a single invariant line.
+Write $e_I$ for the corresponding unit wedge and choose
+$I=\{1,\ldots,k\}$ by permutation.
+
+To obtain the scalar on this line, evaluate the result at $1$ using
+$g=bu$ with $u\in K$ and $b$ upper triangular with positive diagonal
+$r_j$. The factors $R(u)$ and $R(u^{-1})$ cancel, and
+$R(b)e_I=(\prod_j r_j^{m_j})e_I$. The contribution of
+\eqref{eq:induce} at $b^{-1}$ is $\prod_j r_j^{\rho_j-2\ii p_j}$.
+Orthogonalizing rows from the bottom gives
+\begin{equation}
+ \dd g=c_n\prod_j r_j^{-2(n-j)}\dd\log(r_j^2)
+ \prod_{i<j}\frac{\dd^2 b_{ij}}{\pi}\,\dd u,\qquad
+ c_n=\prod_{j=1}^n\Gamma(j)^{-1}.
+\end{equation}
+Indeed the residual complex dimension of row $j$ is $j$, giving
+$r_j^{2j}$ against logarithmic measure before the Haar determinant.
+Removing the cutoff gives the scalar
+\begin{equation}\label{eq:lambda}
+ \lambda=c_n\prod_j\Gamma\big((1+m_j)/2-\ii p_j\big),
+ \qquad |\lambda|^2=c_n^2(2\pi)^n\prod_j h_{m_j}(p_j).
+\end{equation}
+The power of $r_j$ in the integral is
+$n-2(n-j)+\rho_j+m_j-2\ii p_j=1+m_j-2\ii p_j$.
+
+Let $P$ project onto the copy of $V^*$ in the compact realization of
+$\pi$. The unit invariant vector $u\mapsto R(u)e_I$ has reduced
+operator $P/D$ by Schur orthogonality. Taking the partial trace of
+$T_\pi^L$ therefore gives
+\begin{equation}\label{eq:P}
+ \widehat\phi(\pi)=\lambda^L P/D .
+\end{equation}
+There is only one factor $D^{-1}$, since the intermediate indices
+belong to the same product of matrices.
+
+For clarity, this limit uses $L^2$ Plancherel. With one link
+$f\tr R$ is square integrable by cancellation of the Haar determinant
+against $|f|^2$. Take cutoffs increasing to one, bounded by one.
+The truncated scalars are bounded uniformly by the triangular integral
+at $p=0$. The estimate $|a^L-b^L|\le LM^{L-1}|a-b|$ for
+$|a|,|b|\le M$ transfers the one-link $L^2$ convergence to the powers.
+The nonnegative scalar convolutions increase pointwise before
+multiplication by $\tr R$, identifying their limit almost everywhere
+with \eqref{eq:conj}. This proves \eqref{eq:P} without an $L^1$
+assumption on $fR$.
