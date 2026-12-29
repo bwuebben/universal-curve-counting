@@ -1,14 +1,14 @@
 # What belongs to a curve? Multiple covers, circle exchange and elementary states
 
-Bernd Johannes Wuebben · Survey · 23 December 2026 · Revised 26 December 2026 · 28 pages
+Bernd Johannes Wuebben · Survey · 23 December 2026 · Revised 28 December 2026 · 29 pages
 
-[Manuscript](main.pdf) · [Abstract and citation](https://bwuebben.github.io/papers/what-belongs-to-a-curve/) · [Zenodo](https://doi.org/10.5281/zenodo.25583592) · [Third edition](https://doi.org/10.5281/zenodo.25667430) · [Second edition](https://doi.org/10.5281/zenodo.25635844) · [First edition](https://doi.org/10.5281/zenodo.25583593)
+[Manuscript](main.pdf) · [Abstract and citation](https://bwuebben.github.io/papers/what-belongs-to-a-curve/) · [Zenodo](https://doi.org/10.5281/zenodo.25583592) · [Fourth edition](https://doi.org/10.5281/zenodo.25735329) · [Third edition](https://doi.org/10.5281/zenodo.25667430) · [Second edition](https://doi.org/10.5281/zenodo.25635844) · [First edition](https://doi.org/10.5281/zenodo.25583593)
 
-An isolated genus-two curve can have two moving families of doubles. On the ten cohomology classes of the double, multiplication by the determinant class fails a test for spin raising. For three points, a period at infinity detects a singlet invisible in ordinary cohomology.
+The doubles of an isolated genus-two curve move in two families. Their signed contribution reappears in two spin-one triplets. Three multiplications test the proposed identification of classes with states. A framed quantum model lets us ask whether a measurement can recover a chosen one-cycle.
 
 The [introductory lecture](../curves_particles_and_symmetry/) places this example in the wider programme.
 
-The survey compares the two gradings on vanishing cohomology with normalizable solutions of a Dirac equation. Three experiments in supersymmetric quantum mechanics ask what can still be measured when a state reaches the continuum.
+The survey compares the two gradings on vanishing cohomology with normalizable solutions of a Dirac equation. Section 7 follows the escaping states and the four surviving singlets to threshold. Deriving the same preparations for closed wrapped membranes remains open.
 
 ## Reproduction
 

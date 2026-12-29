@@ -1,10 +1,10 @@
 # Curves, Particles and Symmetry
 
-Bernd Johannes Wuebben · Lecture · 23 December 2026 · Revised 26 December 2026 · 18 pages
+Bernd Johannes Wuebben · Lecture · 23 December 2026 · Revised 28 December 2026 · 18 pages
 
-[Manuscript](main.pdf) · [Abstract and citation](https://bwuebben.github.io/papers/curves-particles-and-symmetry/) · [Zenodo](https://doi.org/10.5281/zenodo.25583590) · [Third edition](https://doi.org/10.5281/zenodo.25667432) · [Second edition](https://doi.org/10.5281/zenodo.25635845) · [First edition](https://doi.org/10.5281/zenodo.25583591)
+[Manuscript](main.pdf) · [Abstract and citation](https://bwuebben.github.io/papers/curves-particles-and-symmetry/) · [Zenodo](https://doi.org/10.5281/zenodo.25583590) · [Fourth edition](https://doi.org/10.5281/zenodo.25735322) · [Third edition](https://doi.org/10.5281/zenodo.25667432) · [Second edition](https://doi.org/10.5281/zenodo.25635845) · [First edition](https://doi.org/10.5281/zenodo.25583591)
 
-We can follow each of the twenty-seven lines on a cubic surface as the surface varies. What can we follow when a particle ceases to be bound? In a framed supersymmetric model two triplets have identical energy distributions, yet their directions of escape at threshold distinguish them.
+How much of the identity of a geometric object survives its passage into physics? Follow one of the twenty-seven lines on a cubic surface, then try to identify a state of a curve counted twice. In a framed model the energy of an escaping wave cannot tell us which triplet was prepared. Its direction in field space can.
 
 The [mathematical survey](../what_belongs_to_a_curve/) works out the double-cover example.
 

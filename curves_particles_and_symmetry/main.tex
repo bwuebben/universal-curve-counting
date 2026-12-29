@@ -14,33 +14,31 @@ bookmarksopen=true,bookmarksopenlevel=1}
 \newcommand{\zen}[1]{\href{https://doi.org/10.5281/zenodo.#1}{doi:10.5281/zenodo.#1}}
 \title[Curves, particles and symmetry]{Curves, Particles and Symmetry}
 \author{Bernd Johannes Wuebben}
-\date{December 23, 2026\protect\endgraf\noindent\hspace*{1em}This version: December 26, 2026}
+\date{December 23, 2026\protect\endgraf\noindent\hspace*{1em}This version: December 28, 2026}
 \subjclass[2020]{14N35 (primary); 14C05, 53D45, 81T30 (secondary)}
 \keywords{Enumerative geometry, Calabi--Yau threefolds, symmetry, BPS states}
 \begin{document}
 \raggedbottom
 \begin{abstract}
-We can follow the twenty-seven lines on a smooth cubic surface
-individually as the surface varies. What can we follow when a
-curve may be covered many times and the count is a signed sum?
-Physics suggests that the elementary objects are particles.
-I explain how the contributions of a curve and its multiples
-are grouped in an integral product formula for smooth projective
-threefolds with trivial canonical bundle and
-$H^1(\mathcal O)=H^2(\mathcal O)=0$. For a curve of positive
-genus take two normal lines of equal degree whose tensor
-product is the canonical bundle. Circle exchange allows the
-Euler characteristic which labels a stable-pair counting
-problem to be read, after a shift, as the weight of a rotation.
-For a general genus-two curve of this kind taken twice, the
-predicted internal states form two spin-one triplets and four
-singlets. Applying the spin raising operator three times must
-give zero. On the ten cohomology classes obtained from stable
-sheaves, multiplication by the determinant class fails this test.
-It passes on the successive quotients of a filtration. In a framed
-supersymmetric gauge model we can follow two triplets with the
-predicted weights even after they cease to be bound. Their energy distributions agree
-exactly. Their directions of escape at threshold distinguish them.
+How much of the identity of a geometric object survives its passage
+into physics? Each of the twenty-seven lines on a smooth cubic
+surface can be followed individually. I ask what we can follow
+when a curve is counted twice and the answer is a signed sum.
+Gopakumar and Vafa interpreted such counts in terms of particles.
+Consider a genus-two curve with two general normal line bundles
+of degree one whose tensor product is the canonical bundle.
+After removing the Jacobian contribution, a calculation with
+stable sheaves gives two spin-one triplets and four singlets
+on the graded space of the perverse filtration.
+Spin raising on these representations has cube zero.
+Multiplication by the determinant class passes this test on
+the graded space and fails it on the original ten classes.
+In a framed supersymmetric model with the same weights the
+triplets cease to be bound. Their energy distributions agree,
+yet the direction of escape in field space identifies the triplet with
+probability tending to one near threshold. Calibrated probes
+distinguish the four surviving singlets. How a wrapped membrane
+would prepare a specified state remains open.
 \end{abstract}
 \maketitle
 \linespread{1.003}\selectfont
@@ -87,36 +85,52 @@ a group of symmetries on it. We are usually very reluctant to attach
 an absolute significance to the individual vectors of a particular
 basis.
 
-Much of the work I want to describe grew out of asking how far we
-could take this point of view in enumerative geometry. It has led
-to two investigations which at first sight have little to do with
-one another. In one we try to count curves on a three-dimensional
-complex manifold. In the other we start with a symmetry of a space
-and ask how to recognize its action on the objects of the associated
-quantum theory. In both investigations we are led to ask which
-distinctions between individual objects have an invariant meaning.
+Here is the question I should like to put to you.
+\emph{How much of the identity of a geometric object survives
+its passage into physics?}
 
-Two ideas will recur. When we have taken out of a count all
-that simpler objects have contributed, we can test what remains
-in two ways. Could we have obtained it by putting two objects
-together? Could we have obtained it by taking one object several
-times? These two tests will lead us to an integral product.
+Imagine that you and I have agreed on the geometry and on the
+space of states. You point to a line on the cubic and ask me to
+prepare the corresponding state. In our example I can do it by
+definition. In the problem of curves on a threefold, learning
+how to carry out your instruction would be a discovery.
 
-For the second idea imagine making the same calculation in two
-bases, each adapted to a different rotation. The calculation
-takes as many steps as we please, but there are only two kinds
-of step. If one change of basis works for both, we can compare
-the answers however long the calculation. We shall see an
-integer which used to tell us which problem we were solving
-turn into a weight of a rotation.
+Here is an experiment we shall be able to do. I prepare one
+of two states, switch off the binding and let you measure the
+energy of the escaping wave. You may repeat the experiment as
+often as you like. The probability distributions are identical.
+If instead you ask in which direction a field has gone off to
+infinity, you can get the right answer almost every time.
 
-Near the end we shall have ten states and what looks like a very
-good reason for believing that we have found the right ten.
-I shall invite you to try doing the same thing to one of them
-three times. There will be a second experiment. I shall ask
-you to choose a state without telling me which you have chosen.
-You may then switch off the binding. How much of your secret
-can I discover afterwards?
+We can prepare the states in a particular quantum mechanics.
+What led us to look for them there? A curve counted twice. To find what is new at degree two we have to allow for
+two copies of a degree-one object and for one copy taken twice.
+We divide the counting series by the whole series predicted
+from degree one and examine the coefficient of degree two in
+the quotient. We shall see how a change of basis turns a
+counting variable into a rotation variable.
+
+Let me show you the difficulty with six letters. Write down two rows of three letters
+each, $a,b,c$ and $d,e,f$. Regard the letters as six independent
+vectors. Move one place to the right whenever we can, and
+send $f$ to zero. There is one instruction still to
+give. Send $c$ to $f$. Call a row of three a triplet if our rule moves
+us to the right and sends the last letter to zero. The
+second row by itself is a perfectly good triplet. If we agree to disregard anything in the second
+row, the first is also a perfectly good triplet. Yet three
+moves take $a$ to $f$. No change of basis
+can make the third power of the operation zero. We could
+never identify the six vectors with a pair of triplets in such
+a way that the operation simply moved us along each row and
+sent its last letter to zero.
+
+Suppose I had given you the two rows separately. How would
+you discover the instruction about $c$? On a curve counted
+twice we shall find the answer by cutting a space with three
+hyperplanes. If you would like to try the two experiments
+first, go straight to Sections~7 and~8. Sections~2--6 explain
+where our prediction of ten states comes from and why there
+ought to be two triplets among them.
 
 \section{Why curves in three dimensions?}
 
@@ -291,13 +305,17 @@ now do a local counting problem, using the rotation to keep track
 of what happens in the noncompact directions.
 
 Do the problem once for the curve, once for its double, once for
-its triple, and so on. Bind all these answers into a single power
-series $A_g$. There is one such series for each genus, and we
-propose to use it on every threefold under consideration.
+its triple, and so on. In multiplicity $m$ take the universal
+class at the zero section counted $m$ times, with the
+antidiagonal action just described. This is the coefficient
+of $v^m$ in our series $A_g(v)$. Its constant term is one.
+We propose to use the same series on every threefold under
+consideration.
 
 The first main result of the programme is that this prescription
 works over the integers. The coefficients of these series freely
-generate the relevant integral algebra. For a compact projective
+generate the part of Pardon's integral algebra in which both
+the first Chern number and the virtual dimension are zero. For a compact projective
 Calabi--Yau threefold in the setting of the product theorem, with the first two positive
 cohomology groups of the structure sheaf zero, the universal answer has the form
 \[
@@ -319,12 +337,21 @@ series obey the same compatibility laws for these operations
 as the total count. The laws are preserved under multiplication
 and division of series with constant term one.
 
-Divide out the factors already found in smaller degree and look at the
-first term which is left. If we try to obtain it by adding two
-nonempty cycles, the answer is zero, since both would have had
-smaller degree. The test for being a proper multiple gives zero
-for the same reason. In degree two these are just the two tests
-which the particle argument suggested.
+For instance, the coefficient of $v^2$ in $A_g$ is a class
+on a space of cycles. Ask first for its value on a sum.
+That is, pull the class back to the space of pairs by the map
+$(Z_1,Z_2)\mapsto Z_1+Z_2$ with both cycles of degree one.
+We get the product of the two linear coefficients. Ask instead
+for its value on a double. Pulling the class back by
+$Z\mapsto 2Z$ gives just one copy of the linear coefficient. The first test asks
+what came from a pair, the second what came from a repetition.
+
+Divide out the factors already found in smaller degree and look
+at the first term which is left. Both tests now give zero.
+Indeed, every way of writing the degree as a sum of two
+positive degrees uses smaller degrees, and so does every
+proper division. The coefficients in all those degrees have
+already vanished.
 
 The crucial fact about the algebra is that the classes left by
 these tests are integral linear combinations of the classes of
@@ -413,7 +440,11 @@ the roles of the circles. This holds for every positive genus,
 every multiplicity of the curve and every pair of coefficients.
 The normalization includes a shift in the origin from which we
 count, and the index remembers the normal directions in the
-fivefold. Forgetting those directions on the product side would
+fivefold. In multiplicity $m$, Euler characteristic $j$ at
+weight $k$ on the local curve corresponds to Euler characteristic
+$k-m(g-1)$ at weight $j$ on the product. For the genus-two
+double, $j=-2$ and $k=1$ therefore give Euler characteristic
+$-1$ at weight $-2$ on the product. Forgetting those directions on the product side would
 leave the problem with no means of knowing which twisted threefold
 we had started with.
 
@@ -494,117 +525,6 @@ about the way two pieces are joined is lost in passing to the
 parameter space. An object which lives over the actual curves
 would have to remember the joining.
 
-\section{What a symmetry can distinguish}
-
-I want now to approach the question from what may appear to be
-a quite different direction.
-
-There are complex manifolds on which a product of circles acts
-with a particularly simple orbit structure. Their geometry can
-be described by a collection of cones called a fan. A symmetry
-of the fan gives a symmetry of the manifold. One might hope to
-see it equally easily in any mathematical description of the
-manifold.
-
-Take, for instance, the product of two projective lines. We can
-regard it as a quadric surface. Through each point there pass two
-straight lines on the surface, one from each of the two rulings.
-The symmetry which interchanges the two factors interchanges the
-rulings. It would be an odd description of the geometry of the
-quadric in which it became impossible to say what had become of
-these two families of lines.
-
-There is a modern way of studying a manifold by choosing a
-collection of sheaves from which the other sheaves can be built.
-The operations of building include taking extensions, so that one
-retains the manner in which simpler objects fit together. A
-particularly economical collection with a prescribed order of
-vanishings is called an exceptional collection. Already one sees
-a difficulty. A symmetry is quite entitled to disregard the order
-in which we chose to construct the manifold's sheaves.
-
-For smooth projective toric Fano varieties we have proved that
-one can make a full exceptional collection which the entire
-symmetry group of the fan permutes. Here the Fano condition is a
-positivity condition on the anticanonical bundle. This is a
-different class of manifolds from our Calabi--Yau threefolds.
-The theorem also gives actions of the stabilizer groups on the
-individual objects. An object being carried to an isomorphic
-one by each member of a group is a weaker assertion. The chosen
-isomorphisms must themselves obey the group law.
-
-What has this to do with quantum theory? In ordinary cohomology
-one multiplies classes by intersecting them. In quantum cohomology
-one corrects the multiplication by allowing rational curves to
-join the conditions imposed by the classes. In favourable cases
-one can diagonalize the resulting multiplication operators
-simultaneously. Their common one-dimensional summands give one
-way of singling out individual constituents of the theory.
-
-Mirror symmetry gives another picture. A function on the mirror
-space plays the role of a potential. Its critical points label
-the summands, and its critical values occur as eigenvalues of a
-distinguished multiplication operator. Different points may have
-the same value. Give the two rulings of the quadric the same
-quantum parameter, equal to one. On its mirror the potential
-$x+1/x+y+1/y$ has four critical points. At a critical point each
-coordinate is $1$ or $-1$. The two with opposite signs have
-value zero. They are the very two
-which the interchange of the rulings exchanges.
-
-If one were told only the eigenvalue, there would be little hope
-of recovering the distinction. One can, however, associate to each
-critical point a cycle on the mirror and integrate over it. The
-resulting functions have much more information in them than their
-leading exponential behaviour. By comparing the integrals with
-the solutions of the quantum differential equation, with an
-integral normalization involving the Gamma function, we can
-identify the individual classes of the exceptional objects.
-The identification works even at the coincident values. The
-corresponding objects there are orthogonal in both directions,
-so that one can exchange their order.
-
-The quadric turns up again in the study of two colliding points.
-An ordinary three-dimensional double point has two small
-resolutions, each replacing it by a projective line. A space dominating both resolutions has a quadric
-over the singular point. One map contracts the lines of the
-first ruling and the other contracts the lines of the second.
-Of the two middle objects just discussed, one survives projection
-along one ruling, the other along the other ruling. The geometry
-carries out a distinction which the common eigenvalue failed to
-make.
-
-One can go a step further. Blow up the projective plane at three
-points forming a triangle. There are now two ways of getting back
-to a plane. We can contract the three exceptional curves which we
-have just introduced. Or we can contract the three sides of the
-triangle, which have ceased to meet since we blew up their
-intersections.
-
-On the compact torus in the mirror the potential is real and
-has two minima. They have the same value.
-This time even the two integrals, taken with the same volume
-form and compatible orientations, agree as functions. The
-symmetry which exchanges the minima preserves the volume form.
-How then are we to attach a particular plane to a particular
-minimum?
-
-Take a line in each of the two planes and pull it back to the
-surface. The sum of the two classes is unchanged by the symmetry.
-Their difference changes sign. Repeat the integration, this
-time weighting the integrand by the function on the mirror
-corresponding to the difference. We get opposite answers. To decide which
-is which we have to fix a sign in the comparison of the integrals.
-We can do this, and it is instructive that the information we
-wanted all along was in the part of the answer which would
-disappear on taking an average.
-
-The theorem about the fan does not enter the proof of circle
-exchange. It tells us something about the kind of answer we
-might reasonably ask for when two contributions to a count
-become indistinguishable. The operation one intends to perform
-next may be precisely the one which tells them apart.
-
 \section{Why should the curve be balanced?}
 
 We have left an important question unanswered. In constructing
@@ -634,44 +554,19 @@ least $g-1$ sections. A curve of genus at least two which by
 itself is quite unable to move can thus have considerable freedom
 as soon as it is taken twice.
 
-This is where one would like an independent way of questioning
-the geometry. There is a very old one. Vary a surface a little
-and measure the change in its area.
+Gopakumar and Vafa drew attention to this possibility in 1998.
+A multiple of an isolated curve might deform into a curve of
+higher genus. We can see the extra handles in our example.
+Take two copies of a surface of genus two. Cut each along a
+short slit and join the edges crosswise. The result has genus
+four. For general normal lines of degree one with canonical
+product, we can do this in either normal direction. Each gives
+one family. The two families will meet again in our count.
 
-In the circumstances of our problem the first variation vanishes.
-The second variation measures the cost of a small displacement.
-One can make this experiment on the original curve and on its
-covers. A displacement made independently on the different
-sheets can be much less expensive than one which has to come
-from downstairs. How small can the cost be if one is free to
-pass to an arbitrary cover?
-
-An unexpected feature of the answer is that it detects whether
-the two normal directions can actually be separated holomorphically.
-A bundle can have one line sitting inside it, with another as
-quotient, and yet have no holomorphic way of lifting the quotient
-back into the bundle. Topologically there is no such difficulty.
-In a class of small deformations of the complex structure the
-best uniform lower bound on the normalized second variation can
-be quadratic in the deformation parameter for a split bundle.
-For a particular kind of nonsplit extension the best order is
-quartic. There is even a test using stable pairs on the double
-curve which detects splitting by an Euler characteristic. It is
-quite striking that an experiment with area and an experiment
-with the limiting algebraic structure on two sheets should both
-be sensitive to this distinction.
-
-We can also keep the curve fixed and vary its normal differential
-equation. Insist that the equation have no kernel, even on passing
-to a cover. On a fixed smooth normal bundle the space of such
-equations can have infinitely many connected components. If we
-try to move from one to another we must allow something to happen
-on a cover. This gives a reason to study the instant at which a
-new curve can appear. In a suitable deformation problem, requiring
-that the original curve remain the only nearby image, even just
-for single and double covers in a bounded range of genera, forces
-the two final degrees to be equal. It still allows the original
-bundle to be a nonsplit extension.
+Equal degrees alone would not have given us the two directions.
+A line can sit inside a bundle with the other line as quotient
+and yet there may be no holomorphic splitting. The second
+variation of area on covers can detect the difference.
 
 Let us go back to the arithmetic. If we insist on an integral
 product for the local series, how fast must we turn the two
@@ -685,20 +580,13 @@ series. To say the same about the geometric classes of
 Section~4 at unequal degrees would require a further comparison
 between those classes and their evaluations.
 
-There is a simple way of expressing the difference. Once one
-has an integral lattice it makes sense to ask which points of
-it are integral. There are usually many choices of a basis of
-the lattice. One of the most interesting uses of a symmetry is
-to distinguish some of these choices. In the counting problem this brings us to
-another use of rotations.
-
 Imagine keeping track of two angles, one for spatial spin and
 one for an internal symmetry of the proposed particle. These
 are the two gradings of the character, the trace with both angles
 inserted. The two circles in Section~5 acted on the fivefold
 and selected its fixed spaces. Here we are asking about actions
 \emph{on the proposed states}. In the model we shall meet in
-Section~9 the internal circle rotates both coordinates of an
+Section~7 the internal circle rotates both coordinates of an
 auxiliary plane in the same sense, while the spatial circle
 rotates them oppositely. The internal circle is often called the
 Higgs circle.
@@ -712,6 +600,380 @@ greater than one in genus at least two.
 We can now put the question to a physicist rather more precisely.
 What operation on the states would require this reversal to be
 a symmetry?
+
+\section{Finding the states}
+
+Let us return to the particle which was to explain the integers.
+We are by now in a position to ask it for rather more information.
+
+Given the full generating function, it is possible to undo,
+formally, the rule for assembling collections of particles.
+At each stage one removes what has already been accounted for
+by particles of smaller charge. Divide out also the common freedom
+of translation and the contribution associated with the Jacobian
+of the curve, which parametrizes line bundles of degree zero.
+What remains in our local problem is a candidate for the internal
+states of a single particle of the specified charge.
+
+Several questions which sound rather alike have now to be
+distinguished. Does the formal
+subtraction stop, so that only finitely many weights remain?
+Are their coefficients integers? Are they dimensions of vector
+spaces, before the signs used in a protected trace are inserted?
+Can one construct the spaces by a method which makes no reference
+to the subtraction? Finally, are they the states of a physical
+system?
+
+The algebraic calculation gives finite integral characters for
+all charges and all divisions of the normal degree. There is an
+unexpected way of reading the same formula. Replace the complex
+numbers by a finite field and count certain bundles on the curve
+equipped with a nilpotent Higgs field, a twisted endomorphism
+which becomes zero on repeated application.
+A single parameter, determined by the size of the finite field,
+now does duty for the two rotations at once. This is a gain in one direction and a loss in another.
+We have objects to count, but we can no longer tell how much of
+a given weight came from each rotation.
+
+Let us look at two ways of trying to recover the distinction.
+
+The first starts with the sheaves. A sheaf has a support. We can
+therefore allow the sheaf to vary while holding the underlying
+curve still, or we can let the curve move as well. For a product
+of two smooth spaces we would have two cohomological degrees,
+one from each factor. It is reasonable to ask whether there is
+some remnant of these two degrees for a map with very singular
+fibres. In the theory of the topology of algebraic maps there is
+just such a device, the perverse filtration.
+
+An important point is \emph{when} to make this distinction.
+If we first go to a special fibre, two classes may be sitting
+side by side there, with no indication that one has arrived
+from a moving family while the other has lived on the special
+fibre all its life. We must look at the map before restricting
+to the fibre or to the part of the base selected by a rotation.
+
+Return to our curve with two handles, taken twice. We have
+a choice to make even in saying what the character predicts.
+In the more detailed formula we can mark the two handles
+separately. Set the variables recording these marks equal to
+one, keeping the spatial and internal rotations. We keep
+every vector, adding the dimensions for different marks.
+This gives ten classes, arranged
+in two spatial triplets of opposite internal weights and four
+singlets of weight zero. There is another way to remove the
+marks, by tying them to the internal rotation as in the
+stable-pair count. It gives a different character. On taking
+the signed count the difference disappears.
+
+What on the curve could distinguish the two triplets?
+
+The moving doubles form two lines which cross at the original
+double. Follow one line and take account of the way the sheaves
+vary over it. What becomes of a contribution which extends along
+the \emph{other} line? We still meet it at the crossing. In the
+calculation a contribution spread over the line we follow and
+one seen only at the crossing have opposite degrees. In this
+way the two lines supply the two triplets. The difficulty lies in
+the middle member of each triplet. On a smooth fibre there are
+six candidates for it. How can we lose five of them?
+
+The gluing calculation, which I take from the paper on the
+two gradings, has a simple answer. There is a surface common
+to three pieces of the space of sheaves. On it we have seven
+independent classes to consider and two distinguished ones
+recording the normal directions. To describe a smooth fibre
+we disregard one of the two. This leaves six. To compare
+the two sides we have to disregard both. This leaves five.
+The map from the six to the five forgets just one direction.
+It is the kernel of this map, or its dual on the other side,
+that supplies the middle member we want.
+
+There is a choice of signs, called an orientation, in putting
+the local calculations together. With the orientation supplied
+by the critical function describing the moduli space we obtain
+all ten classes in their predicted places. There are fifteen
+other ways of twisting this orientation by sign systems coming
+from the determinant. Each leaves just two classes in the
+reduced answer. A choice which is quite invisible on a small
+patch can be decisive for the count.
+
+The second construction begins with points in a plane. Allow the
+points to collide and keep the infinitesimal information at a
+collision. For two points this amounts to remembering the line
+along which they came together. For any number of points the
+space obtained in this way is the Hilbert scheme of points of the
+plane. Remove their common translation. On the remaining space
+one can write down a Dirac operator. The genus and the division
+of the normal degree enter the bundle on which it acts.
+
+A spinor field on this space is to play the part of a wavefunction.
+Its squared norm must have finite integral if it is to describe
+a normalizable state. What difficulty could there be in counting the
+solutions of eigenvalue zero? Already for two points, a perfectly
+good calculation using the fixed points of a rotation gives a
+nonzero answer in a case where there is no square-integrable
+solution at all. It has counted the free relative motion of
+the two points, including the possibility of interchanging them.
+
+This suggests a way of doing the subtraction with which we began
+this section. Compare the same trace at two scales. At a small
+scale it sees the fixed points. At a large scale it sees groups
+of points moving apart, each group carrying its own internal
+states. The difficult possibility is that the members of one
+group are themselves drifting apart, so slowly that the group
+still looks like a point.
+
+Think of two points a hundred units apart and a
+third point ten thousand units away. Now replace a hundred by
+any large number and ten thousand by its square. At the scale
+of the larger distance the pair comes together. In the original
+units its members go infinitely far apart. Give a wave a mean
+energy of order the inverse square
+of the larger distance. The estimate says that the part of this
+wave orthogonal to the internal ground states of the pair has
+vanishingly little probability on the smaller scale. One can then do the subtraction for any
+number of points. A further argument puts all the normalizable
+solutions of eigenvalue zero in a single degree. Thus the subtraction gives
+actual dimensions in every charge on the resolved space.
+
+Suppose we have found our ten states by both methods.
+Can we identify the cohomology classes of the sheaves with
+the spinors in such a way that rotations correspond? Let us do the experiment
+with the six letters.
+
+Take a triplet. There is an operation, called raising, which
+takes us from the lowest member to the middle one and from there
+to the highest. Apply it once more and we get zero. Consequently,
+whatever state we start with among the ten, three applications
+give zero. A singlet, of course, gives zero at the first attempt.
+
+On the side of the sheaves we have a natural class, the
+normalized determinant class. It is a rational multiple of
+the first Chern class of a line bundle. Multiplication by it
+does the required raising on the successive quotients of
+the filtration.
+
+What happens on the double if we apply it
+three times \emph{before} taking the quotients? Starting at
+the bottom we get a nonzero answer.
+
+Here is the arithmetic at the end of the calculation. The hard work is to show that, for the
+purpose of getting from the bottom class to the top one, we
+can work on the space of stable bundles of rank two and fixed
+determinant of degree one on the curve. This
+space is the intersection of two quadrics in projective
+five-space. Our operation there is multiplication by half
+the class of a hyperplane. Cut by three general hyperplanes.
+The quadrics now meet in four points in a plane. We have
+halved the operation three times, so the answer is four
+divided by eight. For our purpose the important thing about
+one half is that it is not zero.
+
+Remember the six letters with which we began. Three moves
+took $a$ to $f$. We have just found the effect of the extra
+instruction that allowed us to go from one row to the other.
+
+A filtration gives us precisely the means of keeping the
+second row and of disregarding it when studying the first.
+We can put the two answers side by side afterwards. We have
+kept all six dimensions. We have lost an arrow.
+
+There is a way in which an arrow might disappear in quantum
+mechanics. Suppose that, as we vary a parameter, the vector
+$a$ gets very long and $f$ gets very short. Start with a
+vector of length one in the direction of $a$. After three
+moves its length tends to zero. In an auxiliary differential
+equation for our double curve it is possible to recognize the
+steps of the filtration by asking which fixed classes become
+arbitrarily short and which stay bounded. The equation involves a choice
+of geometry at infinity. Could the physics of a wrapped curve
+make that choice for us?
+
+\section{What might a particle know about a curve?}
+
+We can now try the second experiment. I shall leave the room.
+You are to choose one of the two triplets, prepare a member of
+it and switch off the binding. When I come back, can I tell
+which triplet you chose?
+
+There is a difficulty even in arranging the experiment. A
+weakly bound state may extend over a very large region. As
+we reduce the binding, the probability of finding it in any
+fixed region may tend to zero. We had a perfectly good state
+of length one at every stage. At the end there need be no
+bound state at all. It will hardly do to ask you to prepare
+one at the end.
+
+We can carry out the calculation in a particular supersymmetric
+quantum mechanics. It includes an extra field coupled to
+the two constituents. This addition is called a framing.
+One advantage of the model is that as we turn a
+parameter down to zero we can keep the same space of
+wavefunctions throughout. For large positive values the geometry
+of the two points in the plane enters the calculation. For
+\emph{every} positive value there is one triplet of normalizable ground states for each
+of the two internal weights, $+1$ and $-1$. Here I restrict
+attention to states invariant under the group which mixes
+the two copies of the fields associated with the two handles.
+This time I really am discarding vectors. When we added the
+dimensions for different marks we kept them all.
+
+At zero a larger group of Higgs rotations acts.
+Every normalizable ground state must be invariant under it.
+Neither triplet can remain.
+
+Choose a small positive value and turn the parameter off
+suddenly. At that instant the wavefunction has had no time
+to change. It is now subject to a different equation. We can
+therefore follow it for as long as we please.
+
+Suppose you are very generous and will repeat the preparation
+as often as I wish. I ask on each occasion for the energy after
+the switch. Eventually I might hope to distinguish even a very
+small difference between the two distributions. I shall be
+waiting a long time. The distributions agree exactly, however
+large or small the initial positive parameter was. There is
+a symmetry which interchanges the two weights and preserves
+energy. It also reverses time. If we want to know what comes
+out in the two experiments, this last feature is a nuisance.
+It compares what comes out in one with what goes in in the
+other.
+
+Let me ask instead for the sign of a single real number.
+One of the variables of the theory is a two-by-two Hermitian
+matrix. Its two eigenvalues are real. Take their average.
+Is it positive or negative? This gives us a direction in the space of fields.
+The two signs have nothing to do with right and left in ordinary space.
+
+If the average is negative I shall say that you chose the
+positive weight, and conversely. As the initial parameter
+tends to zero my probability of being right tends to one.
+You may even decide how long to keep me out of the room.
+
+Why should waiting make so little difference? In fact the sign
+is already there at the moment of release. The question is why
+the wave, now free to spread, does not pass through the origin
+and come out on the other side.
+
+Draw a line on the board and rub out the origin. A wave
+approaching the gap might go straight across or be reflected
+back along the half-line on which it arrived. The differential
+equation away from the gap is the same in both pictures.
+What could tell us how to complete it?
+
+It is the two disappearing states that tell us. Measure
+distances in units of the size of the initial state. In the
+limit each wave has an exponentially decreasing profile on its
+own half-line. It has a nonzero value at the near end and is
+zero on the other half-line. One has to be careful here. If
+all I tell you is that two wavefunctions are close in mean
+square, you can alter their values at a point as much as you
+please. Supersymmetry gives us a second wavefunction to follow
+in each case. It is obtained by applying a first-order
+differential operator, the supercharge, to the first one.
+Following the state and its image together tells us which
+end values must be allowed for the supercharge.
+
+Consider the components of the wavefunction which are
+interchanged by the restored rotations of the internal symmetry.
+By rotating our two preparations and taking linear combinations
+we can prescribe the values of these components independently
+at the two ends. Joining the two half-lines by
+requiring equal values would forbid something we can do. In this problem these
+values exhaust the freedom allowed by the supercharge. The
+wave is reflected. Comparing the resulting waves with the
+motion in the full system is what justifies my claim about
+how long you can keep me waiting.
+
+You may have been wondering what has become of the other
+four states. I excluded them when I asked for invariance under
+the group which mixes the two handles. They are singlets for
+spatial rotations, but the group acting on the handles mixes
+all four. Let us admit them to the experiment.
+
+For every positive value of our parameter there are now
+exactly ten ground states. As it tends to zero the four
+neutral states can be followed all the way to an orthonormal
+basis of the ground states at zero. The six others escape.
+We can therefore play quite a different game with the four.
+
+Draw two closed paths on each handle of our curve, crossing
+one another once. In this way we obtain a basis for the first
+homology of the surface. Integrating a characteristic class
+along the four paths gives the four middle classes. To use
+them in an experiment we must choose a metric, take suitable
+linear combinations of our paths and calibrate four sources.
+We can then prepare four orthonormal states.
+
+Choose two of the resulting orthogonal unit vectors. Prepare
+either their sum or their difference, dividing in each case
+by the square root of two. If I test for the first vector I
+shall find it half the time. The same goes for the second
+vector. How can I find out which sign you chose?
+
+I should test for the sum. The surprise is how little of the
+apparatus I need to keep. Fix a small ball in the space of
+fields. Take the four limiting states and keep only the
+part of each inside the ball. By symmetry these pieces are
+still mutually orthogonal and all have the same nonzero
+length. We can use the corresponding pieces at a small fixed positive
+parameter as probes. The symmetry still makes the four overlaps
+with the limiting states equal on the diagonal and zero off it.
+With a common phase reference we recover the four amplitudes,
+up to a common factor and an error tending to zero with the
+initial parameter. For the sum the
+first two amplitudes reinforce one another. For the difference
+they cancel. Making the ball smaller costs sensitivity. It
+need cost us none of the distinction between the two signs.
+
+You have told me enough to make both experiments possible.
+We agreed on the preparations in a theory with a framing. Turning off the binding left
+the framing in place. Suppose I had asked you instead to point to one of
+the two families of double curves and wrap a membrane. Would
+you have known which wavefunction to prepare?
+
+\section{What a symmetry can distinguish}
+
+The energy measurement failed for a very good reason.
+The symmetry which exchanged the two preparations preserved
+the energy. We succeeded by measuring something which changed
+sign. Can geometry itself suggest such a measurement?
+
+Blow up the projective plane at three
+points forming a triangle. There are now two ways of getting back
+to a plane. We can contract the three exceptional curves which we
+have just introduced. Or we can contract the three sides of the
+triangle, which have ceased to meet since we blew up their
+intersections.
+
+Mirror symmetry assigns to this surface a function of two
+nonzero complex variables. Think of it as a potential. On the
+torus where both variables have absolute value one, it is real
+and has two minima. They have the same value.
+We can attach to each minimum a cycle of integration and
+integrate an exponential of the potential over it. We can even
+vary the coefficient of the potential in the exponent. Taken
+with the same volume form and compatible orientations, the two
+integrals still agree as functions of that coefficient. The
+symmetry which exchanges the minima preserves the volume form.
+How then are we to attach a particular plane to a particular
+minimum?
+
+Take a line in each of the two planes and pull it back to the
+surface. The sum of the two classes is unchanged by the symmetry.
+Their difference changes sign. Repeat the integration, this
+time weighting the integrand by the function on the mirror
+corresponding to the difference. We get opposite answers. To decide which
+is which we have to fix a sign in the comparison of the integrals.
+We can do this, and it is instructive that the information we
+wanted all along was in the part of the answer which would
+disappear on taking an average.
+
+We could distinguish the two preparations in the gauge
+theory because we knew how to make them. Here the two
+planes supply the distinguishing measurement themselves.
+Can we do as much for a curve on a threefold?
 
 \section{When curves meet}
 
@@ -804,288 +1066,9 @@ of part of the geometry. We can look too close to the original
 curve and miss the other curves of its class. We can also look
 at the original curve itself with insufficient resolution.
 
-\section{Finding the states}
-
-Let us return to the particle which was to explain the integers.
-We are by now in a position to ask it for rather more information.
-
-Given the full generating function, it is possible to undo,
-formally, the rule for assembling collections of particles.
-At each stage one removes what has already been accounted for
-by particles of smaller charge. Divide out also the common freedom
-of translation and the contribution associated with the Jacobian
-of the curve, which parametrizes line bundles of degree zero.
-What remains in our local problem is a candidate for the internal
-states of a single particle of the specified charge.
-
-Several questions which sound rather alike have now to be
-distinguished. Does the formal
-subtraction stop, so that only finitely many weights remain?
-Are their coefficients integers? Are they dimensions of vector
-spaces, before the signs used in a protected trace are inserted?
-Can one construct the spaces by a method which makes no reference
-to the subtraction? Finally, are they the states of a physical
-system?
-
-The algebraic calculation gives finite integral characters for
-all charges and all divisions of the normal degree. There is an
-unexpected way of reading the same formula. Replace the complex
-numbers by a finite field and count certain bundles on the curve
-equipped with a field which becomes zero on repeated application.
-A single parameter, determined by the size of the finite field,
-now does duty for the two rotations at once. This is a gain in one direction and a loss in another.
-We have objects to count, but we can no longer tell how much of
-a given weight came from each rotation.
-
-Let us look at two ways of trying to recover the distinction.
-
-The first starts with the sheaves. A sheaf has a support. We can
-therefore allow the sheaf to vary while holding the underlying
-curve still, or we can let the curve move as well. For a product
-of two smooth spaces we would have two cohomological degrees,
-one from each factor. It is reasonable to ask whether there is
-some remnant of these two degrees for a map with very singular
-fibres. In the theory of the topology of algebraic maps there is
-just such a device, the perverse filtration.
-
-An important point is \emph{when} to make this distinction.
-If we first go to a special fibre, two classes may be sitting
-side by side there, with no indication that one has arrived
-from a moving family while the other has lived on the special
-fibre all its life. We must look at the map before restricting
-to the fibre or to the part of the base selected by a rotation.
-
-In the first case in which we could make a detailed comparison,
-a general balanced curve of genus two taken twice, the character
-calls for ten internal classes. There are four singlets and two
-triplets under spatial rotations. The two triplets have opposite
-weights for the internal circle. Where could the opposite weights come from?
-
-The moving doubles form two lines which cross at the original
-double. Follow one line and take account of the way the sheaves
-vary over it. What becomes of a contribution which extends along
-the \emph{other} line? We still meet it at the crossing. In the
-calculation a contribution spread over the line we follow and
-one seen only at the crossing have opposite degrees. In this
-way the two lines supply the two triplets. The difficulty lies in
-the middle member of each triplet. On a smooth fibre there are
-six candidates for it. Just one survives the gluing at the crossing.
-
-There is a choice of signs, called an orientation, in putting
-the local calculations together. With the orientation supplied
-by the critical function describing the moduli space we obtain
-all ten classes in their predicted places. There are fifteen
-other ways of twisting this orientation by sign systems coming
-from the determinant. Each leaves just two classes in the
-reduced answer. A choice which is quite invisible on a small
-patch can be decisive for the count.
-
-The second construction begins with points in a plane. Allow the
-points to collide and keep the infinitesimal information at a
-collision. For two points this amounts to remembering the line
-along which they came together. For any number of points the
-space obtained in this way is the Hilbert scheme of points of the
-plane. Remove their common translation. On the remaining space
-one can write down a Dirac operator. The genus and the division
-of the normal degree enter the bundle on which it acts.
-
-A spinor field on this space is to play the part of a wavefunction.
-Its squared norm must have finite integral if it is to describe
-a normalizable state. What difficulty could there be in counting the
-solutions of eigenvalue zero? Already for two points, a perfectly
-good calculation using the fixed points of a rotation gives a
-nonzero answer in a case where there is no square-integrable
-solution at all. It has counted the free relative motion of
-the two points, including the possibility of interchanging them.
-
-This suggests a way of doing the subtraction with which we began
-this section. Compare the same trace at two scales. At a small
-scale it sees the fixed points. At a large scale it sees groups
-of points moving apart, each group carrying its own internal
-states. The difficult possibility is that the members of one
-group are themselves drifting apart, so slowly that the group
-still looks like a point.
-
-Think of two points a hundred units apart and a
-third point ten thousand units away. Now replace a hundred by
-any large number and ten thousand by its square. At the scale
-of the larger distance the pair comes together. In the original
-units its members go infinitely far apart. Give a wave a mean
-energy of order the inverse square
-of the larger distance. The estimate says that the part of this
-wave orthogonal to the internal ground states of the pair has
-vanishingly little probability on the smaller scale. One can then do the subtraction for any
-number of points. A further argument puts all the normalizable
-solutions of eigenvalue zero in a single degree. Thus the subtraction gives
-actual dimensions in every charge on the resolved space.
-
-Suppose we have found our ten states by both methods.
-Can we identify the cohomology classes of the sheaves with
-the spinors in such a way that rotations correspond? I promised
-you an experiment to perform on one of them.
-
-Take a triplet. There is an operation, called raising, which
-takes us from the lowest member to the middle one and from there
-to the highest. Apply it once more and we get zero. Consequently,
-whatever state we start with among the ten, three applications
-give zero. A singlet, of course, gives zero at the first attempt.
-
-On the side of the sheaves we have a natural class, the
-normalized determinant class. It is a rational multiple of
-the first Chern class of a line bundle. Multiplication by it
-does the required raising on the successive quotients of
-the filtration.
-
-What happens on the double if we apply it
-three times \emph{before} taking the quotients? Starting at
-the bottom we get a nonzero answer.
-
-Here is the arithmetic at the end of the calculation. The hard work is to show that, for the
-purpose of getting from the bottom class to the top one, we
-can work on the space of stable bundles of rank two and fixed
-determinant of degree one on the curve. This
-space is the intersection of two quadrics in projective
-five-space. Our operation there is multiplication by half
-the class of a hyperplane. Cut by three general hyperplanes.
-The quadrics now meet in four points in a plane. We have
-halved the operation three times, so the answer is four
-divided by eight. For our purpose the important thing about
-one half is that it is not zero.
-
-How can this happen? Write down two rows of three letters
-each, $a,b,c$ and $d,e,f$. Regard the letters as six independent
-vectors. Move one place to the right whenever we can, and
-send $f$ to zero. There is one instruction still to
-give. Send $c$ to $f$. The second row by itself is a perfectly
-good triplet. If we agree to disregard anything in the second
-row, the first is also a perfectly good triplet. Yet three
-moves take $a$ to $f$. No change of basis
-can make the third power of the operation zero. We could
-never identify the six vectors with a pair of triplets in such
-a way that our operation became raising.
-
-A filtration gives us precisely the means of keeping the
-second row and of disregarding it when studying the first.
-We can put the two answers side by side afterwards. We have
-kept all six dimensions. We have lost an arrow.
-
-There is a way in which an arrow might disappear in quantum
-mechanics. Suppose that, as we vary a parameter, the vector
-$a$ gets very long and $f$ gets very short. Start with a
-vector of length one in the direction of $a$. After three
-moves its length tends to zero. In an auxiliary differential
-equation for our double curve it is possible to recognize the
-steps of the filtration by asking which fixed classes become
-arbitrarily short and which stay bounded. The equation involves a choice
-of geometry at infinity. Could the physics of a wrapped curve
-make that choice for us?
-
-\section{What might a particle know about a curve?}
-
-We can now try the second experiment. I shall leave the room.
-You are to choose one of the two triplets, prepare a member of
-it and switch off the binding. When I come back, can I tell
-which triplet you chose?
-
-There is a difficulty even in arranging the experiment. A
-weakly bound state may extend over a very large region. As
-we reduce the binding, the probability of finding it in any
-fixed region may tend to zero. We had a perfectly good state
-of length one at every stage. At the end there need be no
-bound state at all. It will hardly do to ask you to prepare
-one at the end.
-
-We can carry out the calculation in a particular supersymmetric
-quantum mechanics. It includes an extra field coupled to
-the two constituents. This addition is called a framing.
-One advantage of the model is that as we turn a
-parameter down to zero we can keep the same space of
-wavefunctions throughout. For large positive values the geometry
-of the two points in the plane enters the calculation. For
-\emph{every} positive value there is one triplet of normalizable ground states for each
-of the two internal weights, $+1$ and $-1$. Here I restrict
-attention to states invariant under the group which mixes
-the two copies of the fields associated with the two handles. At zero a larger group of rotations acts.
-Every normalizable ground state must be invariant under it.
-Neither triplet can remain.
-
-Choose a small positive value and turn the parameter off
-suddenly. At that instant the wavefunction has had no time
-to change. It is now subject to a different equation. We can
-therefore follow it for as long as we please.
-
-Suppose you are very generous and will repeat the preparation
-as often as I wish. I ask on each occasion for the energy after
-the switch. Eventually I might hope to distinguish even a very
-small difference between the two distributions. I shall be
-waiting a long time. The distributions agree exactly, however
-large or small the initial positive parameter was. There is
-a symmetry which interchanges the two weights and preserves
-energy. It also reverses time. If we want to know what comes
-out in the two experiments, this last feature is a nuisance.
-It compares what comes out in one with what goes in in the
-other.
-
-Let me ask instead for the sign of a single real number.
-One of the variables of the theory is a two-by-two Hermitian
-matrix. Its two eigenvalues are real. Take their average.
-Is it positive or negative? This gives us a direction in the space of fields.
-The two signs have nothing to do with right and left in ordinary space.
-
-If the average is negative I shall say that you chose the
-positive weight, and conversely. As the initial parameter
-tends to zero my probability of being right tends to one.
-You may even decide how long to keep me out of the room.
-
-We have met this trick before. On the mirror of the plane
-blown up at three points, we had two identical integrals.
-We distinguished the two minima by measuring something
-which changed sign when we interchanged them.
-
-Why should waiting make so little difference? In fact the sign
-is already there at the moment of release. The question is why
-the wave, now free to spread, does not pass through the origin
-and come out on the other side.
-
-Draw a line on the board and rub out the origin. A wave
-approaching the gap might go straight across or be reflected
-back along the half-line on which it arrived. The differential
-equation away from the gap is the same in both pictures.
-What could tell us how to complete it?
-
-It is the two disappearing states that tell us. Measure
-distances in units of the size of the initial state. In the
-limit each wave has an exponentially decreasing profile on its
-own half-line. It has a nonzero value at the near end and is
-zero on the other half-line. One has to be careful here. If
-all I tell you is that two wavefunctions are close in mean
-square, you can alter their values at a point as much as you
-please. Supersymmetry gives us a second wavefunction to follow
-in each case. It is obtained by applying a first-order
-differential operator, the supercharge, to the first one.
-Following the state and its image together tells us which
-end values must be allowed for the supercharge.
-
-Consider the components of the wavefunction which are
-interchanged by the restored rotations of the internal symmetry.
-By rotating our two preparations and taking linear combinations
-we can prescribe the values of these components independently
-at the two ends. Joining the two half-lines by
-requiring equal values would forbid something we can do. In this problem these
-values exhaust the freedom allowed by the supercharge. The
-wave is reflected. Comparing the resulting waves with the
-motion in the full system is what justifies my claim about
-how long you can keep me waiting.
-
-There is one thing you did for me. You chose a state
-in a theory with a framing. Turning off the binding left
-the framing in place. Suppose I had asked you instead to point to one of
-the two families of double curves and wrap a membrane. Would
-you have known which wavefunction to prepare?
-
 The charge of a wrapped membrane measures the homology class
-of the curve. All the curves in our four-dimensional linear
-system have the same charge. Why should a distant observer
+of the curve. All the curves in the four-dimensional linear
+system of our pencil example have the same charge. Why should a distant observer
 know whether the membrane came from a point on the conic?
 
 It may be that the physical theory supplies a protected space
@@ -1149,8 +1132,6 @@ The two circles of the theorem are geometric torus actions. Their
 interpretation in a microscopic theory is open. For a smooth
 projective complex curve of positive genus, the modified indices
 in multiplicity $m$ agree coefficientwise over $\operatorname{Pic}^{g-1}C$.
-Euler characteristic $j$ at weight $k$ on the local curve corresponds
-to Euler characteristic $k-m(g-1)$ at weight $j$ on the product.
 The determinant modifications, volume parameter and completions
 are given in \cite[Thms.~1.1--1.2 and \S5]{exchange}.
 For the formal and analytic vertex results see \cite{framed,mirror}.
@@ -1159,19 +1140,9 @@ genus and multiplicity two see \cite[Thms.~1.1 and 7.1]{before}.
 
 \smallskip\noindent
 \textit{Section 6.}
-See \cite[Thms.~1.1 and 6.1 and \S11]{fan} for the fan group, the
-choice of phase and the individual Gamma classes. At phase $\pi/4$
-the two middle objects on the quadric are $\mathcal O(-1,0)$ and
-$\mathcal O(0,-1)$. Their direct images under opposite projections
-vanish because $\mathcal O(-1)$ on a projective line has no
-cohomology. This describes a pair of maps in the common blowup.
-For the two contractions of the plane blown up in three points
-see \cite[Thms.~1.1--1.2]{hexagon}. The individual labels depend
-on the choice of phase. Physical transport through a collision
-remains open.
-
-\smallskip\noindent
-\textit{Section 7.}
+For the higher-genus deformations see \cite[\S4.2]{gv}.
+The slit joins the two simple branch points of a double
+cover. Riemann--Hurwitz gives $2g'-2=2(2\cdot2-2)+2=6$.
 For splitting and the test by stable pairs see \cite{splitting}.
 The estimate in \cite{area} concerns acyclic normal bundles with
 canonical determinant in genus at least two, under compatible
@@ -1192,20 +1163,20 @@ The passage to geometric classes at unequal degrees uses an
 evaluation hypothesis for analytic families.
 
 \smallskip\noindent
-\textit{Sections 8 and 9.}
-For the quintic experiments see \cite{quintics,weights}. The gluing
-formula is for stable pairs over a prescribed cycle on the zero
-section of the canonical bundle of a surface
-\cite[Thms.~1.1--1.4]{cycles}. The tree rule assumes positive
-geometric genera. The pencil uses the blowup of eight intersections
-of two cubics and one further point on each, with the ten points
-very general for the third coefficient.
-
+\textit{Section 7.}
+The rank-one formula of \cite[eqs.~(2.9)--(2.10)]{iqbal}
+contains the two-box calculation. With their rescaled degree variable
+take $g=2$, $p=-1$ and rotation variables $qt,q/t$.
+Their mass variables and our handle variables are related by
+$y_i=-tu_i$. Apply the signed logarithm and reduction of \cite[Prop.~2.1]{nilpotent}
+before specialization. Forgetting the handle action means
+$u_i=1$, hence $y_i=-t$. The massless choice $y_1=y_2=1$
+gives the other specialization. At $t=-1$ the answers agree.
 For the character and the nilpotent Higgs bundle count see
 \cite[Thms.~1.1--1.2 and Prop.~2.1]{nilpotent} and \cite{mellit,mon}.
 Over a finite field the comparison takes a normalized logarithm
 in sufficiently large degree. For the support map see \cite{mt,dk}.
-The calculation in \cite[Thms.~1.1--1.2]{double} uses rational
+The calculation in \cite[Thms.~1.1--1.2 and Lemma~5.1]{double} uses rational
 coefficients, general normal lines of degree one, odd Euler
 characteristic and the Calabi--Yau orientation. It gives the
 associated graded space after removing the Jacobian.
@@ -1223,10 +1194,10 @@ deformation on a cylindrical end recovers the filtration by
 growth of norms \cite[Thm.~1.2]{filtration}.
 
 \smallskip\noindent
-\textit{Section 10.}
+\textit{Section 8.}
 The experiment uses the massless four-supercharge $\mathrm U(2)$
 theory with one fundamental framing, a traceless ordinary adjoint,
-two twisted adjoints and zero determinant charge. We take singlets
+two twisted adjoints and zero determinant charge. For the triplet experiment we take singlets
 under the $\mathrm{Sp}(2)$ mixing the twisted copies. The parameter
 is the Fayet--Iliopoulos parameter $\zeta$, the measured coordinate
 is $s=\operatorname{Tr}\sigma/2$, and the sign selected by Higgs
@@ -1242,9 +1213,36 @@ square at threshold. The error probability for the sign tends
 to zero uniformly in time as $\zeta\downarrow0$
 \cite[Thms.~4.3, 5.1, 7.1, 8.1 and analytical appendix]{wall}.
 
+For the full ground space see \cite[Thm.~2.1]{neutral}.
+The four spatial singlets form the defining representation of
+$\mathrm{Sp}(2)$. The cycle experiment uses a symplectic marking,
+a metric and calibrated sources. The probes measure coherent
+overlaps with phase references. The error tends to zero uniformly
+in the elapsed time \cite[\S7]{neutral}. A closed wrapped membrane
+has yet to supply these preparations.
+
+\smallskip\noindent
+\textit{Section 9.}
+For the symmetry action and the collection of line bundles on
+the degree-six del Pezzo surface see \cite[Thm.~14.1]{fan}.
+For the two contractions of the plane blown up in three points
+see \cite[Thms.~1.1--1.2]{hexagon}. The individual labels depend
+on the choice of phase. Physical transport through a collision
+remains open.
+
+\smallskip\noindent
+\textit{Section 10.}
+For the quintic experiments see \cite{quintics,weights}. The gluing
+formula is for stable pairs over a prescribed cycle on the zero
+section of the canonical bundle of a surface
+\cite[Thms.~1.1--1.4]{cycles}. The tree rule assumes positive
+geometric genera. The pencil uses the blowup of eight intersections
+of two cubics and one further point on each, with the ten points
+very general for the third coefficient.
+
 \endgroup
 
-\begin{thebibliography}{Med22}
+\begin{thebibliography}{IKQSS15}
 \small
 \raggedright
 \setlength{\itemsep}{0pt}
@@ -1262,6 +1260,11 @@ Adv. Theor. Math. Phys. \textbf{20} (2016), 1--133. \arx{1411.7108}.
 \bibitem[GV98]{gv} R.~Gopakumar and C.~Vafa,
 \emph{M-theory and topological strings--II}, preprint, 1998.
 \arx{hep-th/9812127}.
+
+\bibitem[IKQSS15]{iqbal} A.~Iqbal, A.~Z.~Khan, B.~A.~Qureshi,
+K.~Shabbir and A.~Shehper,
+\emph{Topological field theory amplitudes for $A_{N-1}$ fibration},
+J. High Energy Phys. (2015), no.~12, 017. \arx{1507.02662}.
 
 \bibitem[IP18]{ip} E.-N.~Ionel and T.~H.~Parker,
 \emph{The Gopakumar--Vafa formula for symplectic manifolds},
@@ -1317,71 +1320,75 @@ preprint, 2026. \arx{2612.13018v2}.
 \emph{Formal vertex exchange in arbitrary framing rank},
 preprint, 2026. \zen{25426748}.
 
-\bibitem[W26g]{wall} B.~J.~Wuebben,
+\bibitem[W26g]{neutral} B.~J.~Wuebben,
+\emph{Four bound states at a Fayet--Iliopoulos wall in supersymmetric
+$\mathrm{U}(2)$ quantum mechanics}, preprint, 2026. \zen{25700163}.
+
+\bibitem[W26h]{wall} B.~J.~Wuebben,
 \emph{From bound states to scattering channels at a Fayet--Iliopoulos wall},
 with analytical appendix, version of December 26, 2026. \zen{25664042}.
 
-\bibitem[W26h]{product} B.~J.~Wuebben,
+\bibitem[W26i]{product} B.~J.~Wuebben,
 \emph{A geometric product formula for universal curve counting on Calabi--Yau threefolds},
 preprint, 2026. \zen{24455518}.
 
-\bibitem[W26i]{rigid} B.~J.~Wuebben,
+\bibitem[W26j]{rigid} B.~J.~Wuebben,
 \emph{The homology of the space of super-rigid Cauchy--Riemann operators},
 preprint, 2026. \zen{25322587}.
 
-\bibitem[W26j]{localweights} B.~J.~Wuebben,
+\bibitem[W26k]{localweights} B.~J.~Wuebben,
 \emph{Integral generators and the normal weights of local curves},
 preprint, 2026. \zen{25582941}.
 
-\bibitem[W26k]{integral} B.~J.~Wuebben,
+\bibitem[W26l]{integral} B.~J.~Wuebben,
 \emph{Integral generators for curve counting on threefolds},
 preprint, 2026. \zen{24510962}.
 
-\bibitem[W26l]{hexagon} B.~J.~Wuebben,
+\bibitem[W26m]{hexagon} B.~J.~Wuebben,
 \emph{Integral labels and vanishing periods on the degree-six del Pezzo mirror},
 preprint, 2026. \zen{25582952}.
 
-\bibitem[W26m]{isolate} B.~J.~Wuebben,
+\bibitem[W26n]{isolate} B.~J.~Wuebben,
 \emph{Isolated pseudoholomorphic curves and the degrees of their normal lines},
 preprint, 2026. \zen{25322709}.
 
-\bibitem[W26n]{area} B.~J.~Wuebben,
+\bibitem[W26o]{area} B.~J.~Wuebben,
 \emph{The least second variation of area on branched covers},
 preprint, 2026. \zen{25322598}.
 
-\bibitem[W26o]{mirror} B.~J.~Wuebben,
+\bibitem[W26p]{mirror} B.~J.~Wuebben,
 \emph{Mirror symmetry for vertex functions of the Hilbert scheme of points in the plane},
 preprint, 2026. \zen{25426756}.
 
-\bibitem[W26p]{nilpotent} B.~J.~Wuebben,
+\bibitem[W26q]{nilpotent} B.~J.~Wuebben,
 \emph{Refined stable pairs and nilpotent Higgs fields on local curves},
 preprint, 2026. \zen{25582943}.
 
-\bibitem[W26q]{diracker} B.~J.~Wuebben,
+\bibitem[W26r]{diracker} B.~J.~Wuebben,
 \emph{Square-integrable Dirac kernels on centred Hilbert schemes and positivity of hook polynomials},
 preprint, 2026. \zen{25582954}.
 
-\bibitem[W26r]{cycles} B.~J.~Wuebben,
+\bibitem[W26s]{cycles} B.~J.~Wuebben,
 \emph{Stable pairs over prescribed cycles on local surfaces},
 preprint, 2026. \zen{25582949}.
 
-\bibitem[W26s]{denom} B.~J.~Wuebben,
+\bibitem[W26t]{denom} B.~J.~Wuebben,
 \emph{Triple curves and unbounded denominators in threefold curve counting},
 preprint, 2026. \zen{24510966}.
 
-\bibitem[W26t]{double} B.~J.~Wuebben,
+\bibitem[W26u]{double} B.~J.~Wuebben,
 \emph{Two gradings on the vanishing cycles of a genus-two double},
 preprint, 2026. \zen{25582945}.
 
-\bibitem[W26u]{transition} B.~J.~Wuebben,
+\bibitem[W26v]{transition} B.~J.~Wuebben,
 \emph{Universal curve counting under conifold transitions},
 preprint, 2026. \zen{23750046}.
 
-\bibitem[W26v]{quintics} B.~J.~Wuebben,
+\bibitem[W26w]{quintics} B.~J.~Wuebben,
 \emph{Virtual classes of double covers of a genus-two curve on quintic threefolds},
 preprint, 2026. \zen{25418542}.
 
-\bibitem[W26w]{filtration} B.~J.~Wuebben,
+\bibitem[W26x]{filtration} B.~J.~Wuebben,
 \emph{Witten deformation and the determinant class on a genus-two double},
 preprint, 2026. \zen{25635771}.
 \end{thebibliography}

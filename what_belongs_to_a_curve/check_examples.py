@@ -147,3 +147,20 @@ x,y = symbols('x y')
 assert Matrix([0,x]).dot(Matrix([diff(x*y/2,z) for z in (x,y)])) == x*x/2
 assert Rational(1,36)-Rational(1,72)==Rational(1,72)
 print("Energy normalization, contraction and signed amplitude agree.")
+
+# Rank one in Iqbal et al., (2.9)-(2.10), rescaled degree, g=2, p=-1.
+# Expand the product of the two brackets before replacing y.
+def bracket_product(X, y):
+    return X + 1/X - t/y - y/t
+
+for arm,leg in [(0,0),(1,0),(0,1)]:
+    qi,ti = q*t,q/t
+    X = q**(arm+leg+1)*t**(arm-leg)
+    assert cancel(qi**(arm+1)*ti**leg-X*t) == 0
+    assert cancel(qi**arm*ti**(leg+1)-X/t) == 0
+    ratio = bracket_product(X,-t*u)*bracket_product(X,-t*v)/bracket_product(X,1)
+    assert cancel(ratio-handles(X,t,u,v)) == 0
+massless = full.subs({u:-1/t,v:-1/t})
+assert cancel(massless-pair) == 0
+assert cancel(balanced-massless-2*(t+1/t)-4) == 0
+print("The two specializations of the rank-one partition function agree at t=-1.")
