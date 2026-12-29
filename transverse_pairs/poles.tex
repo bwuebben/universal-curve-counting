@@ -1,0 +1,245 @@
+\section{Principal parts of the index}\label{sec:poles}
+
+Fix $m=d$ or $d-1$, $m\ge2$, and a primitive $m$th root
+$\zeta$. At $t=\zeta$ precisely one summand of $A$ has trivial
+character. Its punctured space is $B_m$ of \eqref{cyclic}.
+We first explain why retaining a class on this punctured space
+determines more than the leading Laurent coefficient.
+
+\subsection{The punctured coefficient space}
+Put $x=1-t^{-m}$ and $e_m=(m-1)b$. For $n\ge0$ write $I_n(B_m)$
+for the push to $B_m$ of the relative exterior class
+$\lambda_{-\kappa}(\LL_{H_n/A^\circ})[\OO_{H_n}]$ restricted
+to the cyclic family. For $n<0$ set it equal to zero.
+
+\begin{corollary}\label{puncture}
+For any $j$, with $n=j+D_d$, one has
+\begin{equation}\label{puncture-eq}
+ \lambda_{-1}(A^\vee) f_{d,j}
+       = c_d\,\lambda_{-\kappa}(A^\vee)I_n(B_m)
+ \quad\text{in }\big(\ZZ[t^{\pm1}]/(x^{e_m})\big)((\kappa)).
+\end{equation}
+The left side is interpreted by cancelling the $W$-factor
+in \eqref{index}. Dividing a lift of the right side by
+$\lambda_{-1}(A^\vee)$ gives the full principal part at $\zeta$
+up to regular terms. In particular $n<0$ gives no pole.
+\end{corollary}
+\begin{proof}
+Equivariant homotopy invariance and localization at the origin
+give
+\[
+ K^{T_t}_0(B_m)=\ZZ[t^{\pm1}]/(x^{e_m})
+\]
+by the Koszul complex of that origin
+\cite[Thms.~8, 11 and~13]{mer}. The numerator of \eqref{index}
+restricts to $B_m$ by this reduction. Alternatively, restrict
+first to $A^\circ\times W$, pull back at $W=0$ and integrate
+\eqref{supported-class} along $X_n\to A^\circ$. Proper pushforward
+commutes with this refined pullback. The common Euler factor
+of $W$ is a unit in the Laurent expansion since all its weights
+involve $\kappa$. For $n<0$ use the emptiness in
+Proposition~\ref{projection}. This proves \eqref{puncture-eq}.
+
+Now $2m>d$, so the other factors of $\lambda_{-1}(A^\vee)$
+are units at $\zeta$. Its vanishing factor is $x^{e_m}$.
+This proves the independence of the principal part from the
+lift, using $t=\zeta(1-x)^{-1/m}$ locally. With the cycle
+forgotten the coefficients of the jet are rational in $\kappa$
+by the left side of \eqref{puncture-eq}.
+\end{proof}
+
+For instance the twenty cubics in genus six occur at $n=9$,
+hence $j=9-30=-21$. At a primitive cube root we work modulo
+$x^{10}$. The restricted class of Theorem~\ref{supported} still
+has a cycle coordinate, equal to $3P$ at the singular point
+over each such cubic. Formula~\eqref{puncture-eq} integrates
+over all clusters. It does not assign one summand of the
+numerical index to each of the twenty equations.
+
+\subsection{A formula over the Jacobian}
+Let $B=\Pic^b C$. Use the Poincar\'e bundle $L$ on $C\times B$
+rigidified at a point of $C$ and put $M=K_C L^{-1}$. Denote
+projection off $C$ by $\rho$ and set
+\[
+ A_i=t^i\RR\rho_*L^i,\qquad A_{\rm vir}=\bigoplus_{i=1}^d A_i,
+ \qquad
+ \Phi_i=\frac{\lambda_{-\kappa}(A_i^\vee)}{\lambda_{-1}(A_i^\vee)} .
+\]
+The pair theory is relative to $B$, with the normalization
+\eqref{normal}. We again write $f_{d,j}$ for the localized push,
+now to $B$. Let $I_n^{(d)}$ denote the proper push to $B$ of
+\[
+       \lambda_{-\kappa}(\LL_{\mathcal D^{[n]}/B})
+                              [\OO_{\mathcal D^{[n]}}],
+       \qquad \mathcal D=(y^d=0)\subset\Tot_{C\times B}(tL),
+\]
+where the Hilbert scheme is relative over $B$. Set $I_n^{(d)}=0$
+for $n<0$. In particular $I_0^{(d)}=1$.
+
+\begin{theorem}\label{family}
+For $m,\zeta$ as above and all $j$, the negative powers of
+$x=1-t^{-m}$ satisfy
+\begin{equation}\label{family-eq}
+ \pp_{\zeta} f_{d,j}
+  =\pp_{\zeta}\left(c_d\prod_{i=1}^d\Phi_i\ I_{j+D_d}^{(d)}\right)
+\end{equation}
+with coefficients in $(K^0(B)\otimes_{\ZZ}\QQ(\zeta))((\kappa))$.
+In ordinary rational cohomology the pole order in degree $2l$
+is at most $e_m+l$, and equality holds at $j=-D_d$ for every
+$0\le l\le g$.
+\end{theorem}
+
+We give the geometric proof. The move from a reduced member to
+the multiple curve takes place only after pushing off the Hilbert
+scheme. Meanwhile the spaces of actual coefficients need not
+be vector bundles on $B$.
+
+\begin{lemma}\label{constant}
+On any family of monic equations over a $B$-scheme, the push
+of the relative Hilbert exterior class to the parameter scheme
+is $I_n^{(d)}$ pulled back as a perfect class and applied to the
+structure sheaf. The assertion is equivariant for equivariant
+families.
+\end{lemma}
+\begin{proof}
+Complete the surface to the projective bundle of lines in
+$\OO\oplus tL$ over $C\times B$. The homogenized monic equations
+are sections of the same line bundle, the tensor product of
+$\OO(d)$ with the pullback of $t^d L^d$. Their divisors miss
+infinity. Let $U^{[n]}$ be the relative Hilbert scheme of the
+completed surface over $B$, and $V_n$ the tautological rank-$n$
+bundle of this line. By Lemma~\ref{planar}, the induced section
+is regular after pulling back to the parameter scheme. Its Koszul
+resolution and the conormal sequence in the cotangent complex
+give the ambient class
+\begin{equation}\label{ambient}
+ \lambda_{-1}(V_n^\vee)
+ \frac{\lambda_{-\kappa}(\Omega_{U^{[n]}/B})}
+      {\lambda_{-\kappa}(V_n^\vee)} .
+\end{equation}
+This is independent of the section. Its coefficientwise perfect
+push along the smooth projective morphism commutes with arbitrary
+base change. Evaluate at the monic equation $y^d=0$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{family}]
+Choose effective divisors $T_i$ on $C$ with $ib+\deg T_i>2b$.
+Write $A_i=[U_i\to D_i']$ in degrees zero and one, where
+\[
+ U_i=t^i\rho_*L^i(T_i),\qquad
+ D_i'=t^i\rho_*\big(L^i(T_i)|_{T_i}\big).
+\]
+Put $U=\bigoplus U_i$, $D'=\bigoplus D_i'$ and let
+$V=\bigoplus(\kappa/t)^i\rho_*M^i(T_i)$. We use the same
+notation for bundles and their total spaces. The two separate
+characteristic polynomials define a proper map to $U\oplus V$
+by the construction of Section~\ref{sec:comparison}. Write $N_j$
+for the derived restriction of the pushed class at zero. By
+homotopy invariance it determines the entire pushed class, and
+\begin{equation}\label{denominator}
+ N_j=\lambda_{-1}(U^\vee)\lambda_{-1}(V^\vee)f_{d,j}.
+\end{equation}
+
+The first equation must lie in the zero scheme $\mathcal A$
+of the evaluation in $D'$ on $U$. We check regularity on the
+total space. For $i>2$ the dimension of sections is constant.
+For $i=2$ it increases by one exactly at the finitely many
+square roots of $K_C$. Away from these points the first
+coefficient alone has total space of dimension at most $g$.
+The zero section has this dimension and the nonzero sections
+are parametrized by their effective divisor of degree $b$ and
+a nonzero scalar. At a square root the sum of the two increases
+in fibre dimension is $1+h^0(L)\le 1+b=g$, since a line of
+degree one has at most one section and adding a point increases
+the dimension by at most one. Thus $\dim\mathcal A\le g+a(d)$.
+This is the expected dimension, proving regularity in the smooth
+ambient bundle. In particular the relative tangent class over
+$B$ is $A_{\rm vir}$, even over the jumping locus.
+
+In $U$ remove the closed subset of $\mathcal A$ of nonreduced
+equations, obtaining $U^\circ$, and put
+$\mathcal A^\circ=\mathcal A\cap U^\circ$. Over this locus the
+full relative Hilbert scheme is a local complete intersection
+over $B$ of virtual rank $n+a(d)$, by Lemma~\ref{planar} and
+composition. The projection argument of Proposition~\ref{projection}
+works unchanged, now including the trace coefficient. The
+fixed and moving calculation \eqref{fixedmoving} is relative over
+$B$. Both the zero-section resolution for the relative canonical
+bundle and duality for the surface projection commute with
+restriction to the open. The relative pair theory comes from the
+projective completion \cite[Thm.~2.15]{pt}. The same amplitude
+and rank argument identifies its fixed part with the relative
+cotangent complex over $B$. In particular it is this complex
+which must be used when $h^0(L)$ jumps.
+
+Apply \eqref{excess} over $B\times BG$ using the separate second
+coefficients $V$. For a global two-term presentation embed the
+fixed locus into the product over $B$ of $U^\circ$ and the
+relative Hilbert scheme of the smooth completed surface.
+The evaluation equations form a regular sequence and the
+tautological equations are regular on their zero locus. Thus
+the composite embedding is regular. Its conormal bundle and
+the relative differentials of the ambient space give the
+required equivariant presentation after dualizing and shifting. The cotangent triangle contributes
+$\lambda_{-\kappa}(A_{\rm vir}^\vee)$ in addition to the
+relative Hilbert class. By Lemma~\ref{constant} and the regular
+embedding $\mathcal A^\circ\hookrightarrow U^\circ$, the resulting
+identity on $U^\circ$ is
+\begin{equation}\label{open}
+ N_j=\lambda_{-1}(V^\vee)c_d\,\lambda_{-\kappa}(A_{\rm vir}^\vee)
+            \lambda_{-1}((D')^\vee) I_n^{(d)} .
+\end{equation}
+Here all classes from $B$ are pulled back. The last Euler factor
+comes from pushing the structure sheaf of the actual coefficient
+scheme into the bundle. For $n<0$ both sides vanish on this open.
+
+The punctured summand $U_m\setminus0$ lies in $U^\circ$.
+Indeed its points either fail an evaluation equation or give
+a reduced member of \eqref{cyclic}. Restriction there on classes
+from $B$ has kernel generated by $\lambda_{-1}(U_m^\vee)$,
+by localization as in Corollary~\ref{puncture}. Thus \eqref{open}
+holds modulo this Euler class. Divide by the two Euler classes
+in \eqref{denominator}. All factors other than that of $U_m$
+are units at $\zeta$ with $\kappa$ free. The discrepancy becomes
+regular, proving \eqref{family-eq} since $A_{\rm vir}=U-D'$.
+The Laurent expansions are legitimate. Factors involving positive
+powers of $\kappa$ expand at zero, negative weights can first be
+factored out by duality, and the rank-zero ideal of rational
+$K^0(B)$ is nilpotent by the Chern character and the dimension
+filtration. This gives a uniform finite bound on the negative
+powers of $x$ at each length.
+
+Finally write $\theta$ for the principal polarization and $z_i=t^{-i}$.
+In ordinary cohomology Grothendieck--Riemann--Roch gives
+\[
+ \ch((\RR\rho_*L^i)^\vee)=(i-1)b+i^2\theta .
+\]
+Indeed the square of the mixed Poincar\'e class integrates to
+$-2\theta$ by the symplectic basis description, and higher
+powers vanish. Expanding the logarithm of the exterior classes,
+or applying the splitting principle, gives
+\[
+ \ch(\Phi_i)=
+ \left(\frac{1-\kappa z_i}{1-z_i}\right)^{(i-1)b}
+ \exp\left(i^2\theta\left(\frac{z_i}{1-z_i}
+                 -\frac{\kappa z_i}{1-\kappa z_i}\right)\right).
+\]
+Only $i=m$ can give a pole. Each power of $\theta$ increases
+the bound by one and \eqref{ambient} introduces no negative
+powers of $x$. At $n=0$ the coefficient of $x^{-e_m-l}$ in
+degree $2l$ is
+\[
+ c_d(1-\kappa)^{e_m}
+ \prod_{i\ne m}\left(\frac{1-\kappa\zeta^{-i}}{1-\zeta^{-i}}\right)^{(i-1)b}
+                    \frac{(m^2\theta)^l}{l!}.
+\]
+This is nonzero for $0\le l\le g$ by ampleness.
+\end{proof}
+
+For example, take $n=0$ and a line on the theta divisor with
+$L^2\ne K_C$. The space of monic equations for this fixed line
+is smooth, yet even the unit pair on a reduced member has
+transverse fields from $H^0(M)$. The relative cotangent complex
+over $B$ retains the obstruction from $H^1(L)$. Replacing it by
+the ordinary cotangent bundle of the individual coefficient space
+would lose precisely these directions.

@@ -1,0 +1,181 @@
+\section{The virtual class over the space of cycles}\label{sec:comparison}
+
+The cluster in \eqref{unit} gives a morphism on the entire cone
+of fields, even when the threefold section generates the sheaf.
+We use this morphism before taking an Euler characteristic.
+There are two issues. The cone need not be proper over $H_n$,
+and the transverse directions can be present precisely where
+the ordinary cotangent sheaf of $H_n$ fails to be locally free.
+
+\subsection{A proper map}
+Keep \eqref{general} and let $G=T_t\times T_\kappa$ denote the two tori.
+Let $W$ be the sum of all terms involving the second line in
+\[
+ A\oplus W=\bigoplus_{i=1}^d H^0(C,\Sym^i(tL\oplus\kappa t^{-1}M)).
+\]
+The coefficients of $\det(1-u y-v z)$ define
+$c:\cP_j\to A\oplus W$, with $u,v$ formal variables.
+This is the characteristic morphism of \cite[Lemma~2.1]{poles}.
+For properness, take the completion by the projective bundle
+of lines in $\OO\oplus L\oplus M$. If the coefficients extend
+over a valuation ring, the two separate monic equations cut out
+a finite scheme over the base curve. Their homogenizations have
+no common point at infinity. Properness of projective stable-pair
+moduli extends the pair, and both equations still annihilate
+the sheaf by flatness. In particular it stays in $X$. The same
+argument works for the two separate characteristic polynomials.
+
+Let $n=j+D_d\ge0$. Restrict to $A^\circ$ and retain the
+Hilbert--Chow cycle to give the map
+\[
+ \widetilde c:\cP_j^\circ\longrightarrow X_n\times W,\qquad
+          (F,z)\longmapsto(\nu_n(F),c_W(F,z)).
+\]
+Here $\nu_n(F)$ uses the framing throughout.
+This is proper by the graph factorization since $X_n$ is
+separated over $A^\circ$. Its restriction to the zero section
+is $(\nu_n,0)$. Denote the inclusion at $W=0$ by
+$\iota:X_n\to X_n\times W$.
+
+\subsection{Normalization and statement}
+Write $\lambda_s(B)=\sum s^i[\bigwedge^i B]$, extended to
+perfect complexes by taking quotients in power series. The
+pushforward in coherent $K$-theory is denoted by a subscript $!$.
+For the normalized index of \cite[(1)]{poles} set
+\begin{align}
+ P_{\rm vir}&=\RR\rho_*[E-(1-tL)\End E],\qquad
+ \cV_j=(-1)^j\kappa^n(\det P_{\rm vir})^{-1}\OO_{\cP_j}^{\vir},
+ \label{normal}\\
+ f_{d,j}&=\chi_G(\cP_j,\cV_j)
+ =\frac{\mathbf L0^* c_!\cV_j}
+             {\lambda_{-1}(A^\vee)\lambda_{-1}(W^\vee)}.
+ \label{index}
+\end{align}
+The brackets in \eqref{normal} denote a difference of perfect
+classes, with its determinant in that order. The exponent is
+$n$ since $db+j+\rk P_{\rm vir}=2n$. The last equality in
+\eqref{index} is equivariant localization on the coefficient
+space. Equivalently it defines the localized push to a point
+via the proper map $c$. We keep $\kappa$ indeterminate.
+
+\begin{theorem}\label{supported}
+Put $c_d=(-1)^{d^2 b}\kappa^{-a(d)}$. In
+$G_0^{T_t}(X_n)((\kappa))$ one has
+\begin{equation}\label{supported-class}
+ \mathbf L\iota^*\widetilde c_!\cV_j
+  =\lambda_{-1}(W^\vee)c_d\lambda_{-\kappa}(A^\vee)
+    \nu_{n!}\big(\lambda_{-\kappa}(\LL_{H_n/A^\circ})[\OO_{H_n}]\big).
+\end{equation}
+The group on the right uses integral coefficients and no
+localization in $t$. The identity also holds after finite
+projection to $C^{(n)}\times A^\circ$.
+\end{theorem}
+
+Here and below we restrict $\cV_j$ to the indicated open.
+In particular one can restrict the pushed identity to a family
+of reduced equations over a smooth base by derived pullback,
+retaining the first action for equivariant maps. Indeed the
+base $A^\circ$ is smooth, both relative powers are flat over it
+(for the symmetric power take finite group invariants), and
+proper base change applies to the relative exterior classes.
+This gives the derived restriction of the left side, without
+having to define a new obstruction theory on that family.
+
+\subsection{An excess calculation with support}
+\begin{proof}
+Write $H=H_n$, $i:H\hookrightarrow\cP_j^\circ$.
+First tensor the virtual structure sheaf with the Koszul complex
+of the $W$-coefficients, keeping its support. The common zero
+scheme is $H$. In fact, away from the discriminant one may split
+the first operator \'etale locally into distinct eigenvalues $y_l$.
+The corresponding entries $z_l$ of the commuting field satisfy
+\[
+                  \sum_l z_l\prod_{j\ne l}(1-u y_j)=0
+\]
+by the terms linear in $v$. The matrix of coefficients in $u$
+has Vandermonde determinant up to sign. This argument works
+over nonreduced bases. The discriminant on the curve is a
+relative nonzerodivisor since it is nonzero on every fibre.
+The field is a map of vector bundles there, so vanishing off this
+divisor implies vanishing everywhere.
+
+By d\'evissage the Koszul construction gives a class
+$\beta\in G_0^G(H)$. Explicitly one applies the complex to a
+representative of the virtual class in coherent theory and
+takes alternating cohomology with support. We record both the class on the
+cone and its pushforward over the space of cycles.
+\begin{align}
+ i_*\beta
+   &=\lambda_{-1}(W^\vee)\OO_{\cP_j^\circ}^{\vir}
+                                  &&\text{on }\cP_j^\circ,\label{forget}\\
+ \nu_{n!}\big((\det P_{\rm vir}|_H)^{-1}\beta\big)
+   &=\mathbf L\iota^*\widetilde c_!
+       \big((\det P_{\rm vir})^{-1}\OO_{\cP_j^\circ}^{\vir}\big)
+                                  &&\text{on }X_n.\label{retain}
+\end{align}
+The first forgets support. The second is the Koszul description
+of refined pullback and its compatibility with proper pushforward.
+We compute $\beta$ itself from \eqref{forget}.
+
+Choose a two-term vector bundle presentation $[N^{-1}\to N^0]$
+of the moving obstruction theory $\kappa^{-1}\TT_H[1]$ of
+\eqref{fixedmoving}. Such a presentation comes from the
+tautological equations in Lemma~\ref{planar}. The virtual
+pullback for $i$ given by $N^0[1]$ has the two properties
+\begin{equation}\label{excess}
+ i^!i_*\gamma=\lambda_{-1}(N^0)\gamma,\qquad
+ i^!\OO_{\cP_j^\circ}^{\vir}=\lambda_{-1}(N^{-1})[\OO_H].
+\end{equation}
+We spell out why integral coefficients suffice. Qu's localized
+formula \cite[Thm.~3.3]{qu} is stated over a rational function
+field. We use the two identities preceding the inversion in its
+proof. Apply \cite[\S1.3, Props.~2.11 and~2.14]{qu} to the
+representable maps
+\[
+              [H/G]\longrightarrow[\cP_j^\circ/G]\longrightarrow BG.
+\]
+These are morphisms of Deligne--Mumford type, with coherent
+Grothendieck groups over $\ZZ$. In the compatible triangle the
+restricted theory maps to $\LL_H\oplus N^{-1}[1]$ by the fixed
+identification and projection to the degree $-1$ term of the
+moving complex. The cone is $N^0[1]$. The added summand maps to
+zero in $\LL_H$, since it moves. The induced relative map to
+$\LL_{H/\cP_j^\circ}$ surjects on the conormal in degree $-1$ since
+the moving differentials restrict onto the linear generators
+of the cone. Thus the relative map is an obstruction theory.
+Self-intersection gives the first identity. Functoriality gives
+the class of the modified fixed theory for the second. The
+unmodified fixed class is $[\OO_H]$ by Proposition~\ref{obcone}
+and the complete intersection description. The extra summand
+contributes its exterior Euler class by the zero-section
+Koszul resolution \cite[Lemma~3.6]{qu}.
+
+Apply $i^!$ to \eqref{forget}. We obtain in $G_0^G(H)$
+\[
+ \lambda_{-1}(N^0)\beta
+ =\lambda_{-1}(W^\vee)\lambda_{-1}(N^{-1})[\OO_H].
+\]
+The second torus acts trivially on $H$. In the Laurent expansion
+at $\kappa=0$ the lowest coefficient of $\lambda_{-1}(N^0)$
+is an invertible signed line, since $N^0$ has weight $-1$.
+Thus we can solve for $\beta$ before pushing it to $X_n$.
+The quotient of the two moving exterior polynomials is
+\[
+ \frac{\lambda_{-1}(N^{-1})}{\lambda_{-1}(N^0)}
+   =(-1)^h\kappa^{-h}\det(\TT_H)\,\lambda_{-\kappa}(\LL_H).
+\]
+By \eqref{commutator}, $\det(\TT_H)=\det P_{\rm vir}|_H$.
+This cancels the inverse determinant in \eqref{retain}. The
+remaining scalar is $(-1)^{j+h}\kappa^{n-h}=c_d$.
+Splitting the exterior class by the cotangent triangle over
+$A^\circ$ gives \eqref{supported-class}.
+\end{proof}
+
+Only the support of the Koszul homology as a closed set is needed
+for this proof. Thus one may take for $W$ just the coefficients
+of the characteristic polynomial of $z$. Their vanishing makes
+the field nilpotent. A nilpotent commuting with a generically
+simple operator is zero over the function field at every geometric
+point. D\'evissage along $H$ gives the same calculation, with
+the Euler factor of the smaller space. We use this version for
+a varying line bundle.

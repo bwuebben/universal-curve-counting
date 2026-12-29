@@ -1,0 +1,218 @@
+\section{Projection to the surface}\label{sec:cone}
+
+Let $C$ be a smooth connected complex projective curve of genus
+$g=b+1\ge2$. In this section we need only
+\begin{equation}\label{general}
+ \deg L=b,\quad M=K_C L^{-1},\quad
+ H^0(L)=H^0(M)=0,\quad L^2\not\simeq K_C .
+\end{equation}
+Write $t,\kappa$ for the characters of two copies of $\CC^*$.
+In equivariant notation the surface and threefold are
+\[
+ S=\Tot_C(tL),\qquad X=\Tot_C(tL\oplus\kappa t^{-1}M)
+                     =\Tot_S(\kappa K_S).
+\]
+Thus the linearization of $K_S$ includes $t^{-1}$. Write $y,z$
+for the fibre coordinates as sections of the pulled back lines.
+
+\subsection{The full family}
+For $d\ge2$ consider the coefficient space and its universal equation
+\[
+ A=\bigoplus_{i=2}^d t^i H^0(C,L^i),\qquad
+ y^d+a_2y^{d-2}+\cdots+a_d=0.
+\]
+There is no trace coefficient by \eqref{general}. Write
+$A^\circ$ for the open where the equation is separable over
+$\CC(C)$. The monic algebra is locally free over the base curve, so
+this is precisely the locus of reduced curves. Put
+\[
+ a(d)=\dim A=\binom d2 b,\qquad D_d=\binom{d+1}2 b .
+\]
+Indeed $h^0(L^i)=(i-1)b$ for $i\ge2$. Each spectral curve
+$Y$ has $\chi(\OO_Y)=-D_d$ since the direct image of its algebra is
+$\bigoplus_{i=0}^{d-1}L^{-i}$ after forgetting characters.
+
+Let $\mathcal Y\to A^\circ$ be the resulting family. For $n\ge0$ write
+\[
+ H_n=\Hilb^n(\mathcal Y/A^\circ),\qquad
+ X_n=\Sym^n_{A^\circ}\mathcal Y,\qquad \nu_n:H_n\longrightarrow X_n
+\]
+for the Hilbert scheme, relative symmetric power and Hilbert--Chow
+morphism. Both spaces are projective over the open, since $\mathcal Y$
+is finite over $C\times A^\circ$.
+
+\begin{lemma}\label{planar}
+The morphism $H_n\to A^\circ$ is flat and a local complete
+intersection of relative dimension $n$. The same holds over any
+base of monic equations, including equations with multiple components.
+\end{lemma}
+\begin{proof}
+In the product of the base with the smooth $2n$-dimensional
+$S^{[n]}$ \cite[Thm.~2.4]{fog}, restrict the equation to
+the universal cluster. This gives $n$ equations. For a cluster of
+length $l$ at a fixed point the punctual Hilbert scheme of the surface
+has dimension at most $l-1$. Indeed, after choosing a frame, a quotient
+is given by two commuting nilpotent matrices and a cyclic vector.
+For a fixed Jordan type of the first matrix with centralizer dimension
+$c$, its orbit has dimension $l^2-c$. The second matrix lies in the
+trace-zero hyperplane of the centralizer. The vector adds at most $l$
+parameters and forgetting the frame subtracts $l^2$. This count on
+the reduction suffices, since the $l$th power of the maximal ideal
+kills every punctual quotient. Each support point moves in at most
+one dimension on the curve. Summing over the support gives at most
+$n$. The equations are therefore regular on each fibre. The local
+criterion for flatness applied to the successive equations proves
+both assertions.
+\end{proof}
+
+\subsection{What projection forgets}
+A stable pair on $X$ is a pure one-dimensional sheaf with proper
+support and a section with finite cokernel. Denote its moduli space
+in class $d[C]$ and Euler characteristic $j$ by $\cP_j$. The support
+is finite over $C$, being proper and affine there. The direct image
+$E$ of the sheaf is a vector bundle of rank $d$ by purity. This
+also holds in families by the fibre criterion for flatness.
+The coordinates act as commuting twisted endomorphisms of $E$.
+
+Let $\cP_j^\circ$ be the open where the characteristic equation
+of $y$ belongs to $A^\circ$. Write $F$ for the pushforward to $S$.
+A \emph{transverse field} is an $\OO_S$-linear map
+\begin{equation}\label{field}
+ z:F\longrightarrow F\otimes\kappa K_S.
+\end{equation}
+Without the characters the twisting line on the spectral curve
+is the pullback of $M$.
+
+\begin{proposition}\label{projection}
+Put $n=j+D_d$. For $n<0$ the open $\cP_j^\circ$ is empty.
+For $n\ge0$ forgetting $z$ presents it as the cone of transverse
+fields on $H_n$. Its zero section is the scheme fixed by the second
+torus.
+\end{proposition}
+\begin{proof}
+Over a splitting field of the generic equation, $y$ has $d$ distinct
+eigenvalues. Its eigenspaces are lines preserved by $z$. The section
+must have nonzero projection on every line, since the two operators
+generate the sheaf from it generically. The first operator alone
+therefore suffices there. Cayley--Hamilton and torsion-freeness over
+$C$ give a rank-one torsion-free sheaf on $Y$ and an exact sequence
+\begin{equation}\label{unit}
+ 0\longrightarrow\OO_Y\longrightarrow F\longrightarrow Q
+                      \longrightarrow0,\qquad \ell(Q)=n .
+\end{equation}
+Fibrewise injectivity gives injectivity and flatness of $Q$ over
+any parameter scheme.
+
+By surface-pair duality \cite[Prop.~B.8]{ptb}, \eqref{unit} amounts
+to a point of $H_n$. The ideal of the cluster on $Y$ is
+$\mathcal Hom_Y(F,\OO_Y)$ and its structure sheaf is
+$\mathcal Ext^1_Y(Q,\OO_Y)$. The two finite sheaves have the same
+length at each point by Gorenstein duality. One may apply the
+projective statement on the ruled completion of $S$. Divisors
+disjoint from infinity are exactly the monic curves in this class,
+also in families, by the monic basis and Nakayama's lemma.
+
+Conversely, \eqref{field} makes $F$ a sheaf on $X$. It is pure
+since $E$ is locally free, has support finite over $C$ by the two
+monic equations, and its section is cyclic at the generic points.
+These constructions are inverse in families. For a cone
+presentation express $z$ as a section of $\End(E)\otimes M$ with
+the indicated character, subject to commuting with $y$. Twist both
+source and target of the commutator by a large fixed divisor
+on $C$. Their direct images are then vector bundles and
+commute with base change. Impose vanishing of the twisted section
+on the divisor and vanishing of the twisted commutator. These
+equations are linear and the second torus scales the unknown.
+\end{proof}
+
+The quotient in \eqref{unit} uses the \emph{surface} unit.
+The threefold unit generates the larger submodule $\OO_Y[z]\cdot 1$.
+Its cokernel is a quotient of $Q$. In particular $\lambda z$,
+$\lambda\in\mathbb A^1$, gives a flat family of pairs even when
+the length of this latter cokernel changes at $\lambda=0$.
+Flatness here is flatness of the sheaf, whose underlying bundle
+on $C$ has stayed fixed.
+
+\subsection{The scheme of singular points}
+Put $H=H_n$, $h=n+a(d)$ and $\TT_H=\LL_H^\vee$, where $\LL_H$
+is the cotangent complex. Write $\mathcal T^1_H=\cH^1(\TT_H)$.
+Give $\Sing H$ the scheme structure defined by
+$\Fitt_h(\Omega_H)$. In a regular presentation by $s$ equations
+these are the $s$-rowed minors of the Jacobian matrix. This is
+also $\Fitt_0(\mathcal T^1_H)$.
+
+\begin{proposition}\label{obcone}
+There is an equivariant isomorphism over $H$
+\[
+ \cP_j^\circ\simeq
+ \Spec_H\Sym_{\OO_H}(\kappa^{-1}\mathcal T^1_H).
+\]
+In particular the dimension of the field space at $u$ is
+$\dim T_u H-h$. Where this dimension is at most one, the
+projectivization of the field cone is $\Sing H$ as a scheme.
+\end{proposition}
+\begin{proof}
+Use the ordinary fixed-determinant obstruction theory of
+Pandharipande and Thomas \cite[\S2]{pt}. We explain the
+equivariance also for the relative use in Section~\ref{sec:poles}.
+Compactify by the projective bundle of lines in $\OO\oplus L\oplus M$
+and give it a torus-linearized polarization. The section and
+quotient construction of the projective pair space
+\cite[\S\S3--4]{lin} is then equivariant. The torus acts on
+the polarizing lines of the parameter spaces and commutes
+with change of basis. Thus a power descends to a linearized
+ample line, giving an equivariant embedding into a smooth
+space. The same construction works over the Picard base with
+a relatively ample polarization. The universal pair complex is
+equivariant, simple on fibres and of rank one with trivial
+determinant. The equivariance of its obstruction theory follows
+from \cite[Thms.~3.3 and~4.3]{ricolfi}.
+
+On the zero section
+its fixed and moving parts for the second torus are, respectively,
+\begin{equation}\label{fixedmoving}
+ K^\vee,\qquad \kappa^{-1}K[1],\qquad
+ K=\RR\pi_*\RR\mathcal Hom_S([\OO_S\to F],F),
+\end{equation}
+by Kool and Thomas \cite[Prop.~3.4, (36)--(37)]{kt}. Here the
+surface complex starts in degree zero and $\pi$ denotes projection
+to $H$. Take the canonical bundle of the ruled completion
+and restrict to supports in $S$. Away from the sheaf
+support the pair complex is a line, so its trace-free endomorphism
+complex vanishes there. The calculation uses the zero-section
+resolution and Serre duality and respects the first torus.
+
+The resolution of $F$ by the first coordinate gives, with $\rho$
+projection off $C$, a triangle
+\begin{equation}\label{commutator}
+ \RR\rho_*[\,\End E\xrightarrow{[y,-]}tL\End E\,]
+ \longrightarrow \RR\rho_* E\longrightarrow K\longrightarrow .
+\end{equation}
+Indeed the resolution on $S$ has differential the difference
+between the fibre coordinate and its action on $E$. The displayed
+bracket starts in degree zero. Riemann--Roch gives
+$\rk K=j+d^2 b=h$.
+
+The fixed obstruction theory $K^\vee\to\LL_H$ is an isomorphism.
+Both sides have amplitude $[-1,0]$ and the same rank by
+Lemma~\ref{planar}. The cone has cohomology in degrees at most
+$-2$ by the obstruction-theory axioms. Its derived fibres have
+amplitude $[-2,0]$ and rank zero, so vanish. This argument uses
+the dimension of the \emph{full} monic family.
+
+For a cone $\Spec_H\Sym G$ the moving part of its sheaf of
+differentials on the zero section is $G$, by the linear presentation.
+Taking degree-zero cohomology of the restricted obstruction theory
+computes these differentials, since pullback is right exact in
+degree zero on connective complexes. Thus \eqref{fixedmoving}
+identifies $G$ with $\kappa^{-1}\mathcal T^1_H$. Dualizing the
+Jacobian matrix gives the asserted dimension. Finally a locally
+cyclic module is locally $\OO_H/J$ with zeroth Fitting ideal $J$.
+The relative Proj of its symmetric algebra is precisely the
+subscheme cut out by $J$.
+\end{proof}
+
+This is the dual obstruction cone of \cite[(2.5)]{jt}. The linear
+description is essential here. Computing just the dimension of the
+field space at closed points would give no information about the
+scheme structure of its projectivization.

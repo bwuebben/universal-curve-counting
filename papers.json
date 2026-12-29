@@ -988,6 +988,24 @@
       "archive_url": "https://doi.org/10.5281/zenodo.25766668",
       "website_url": "https://bwuebben.github.io/papers/jacobian-stable-pair-zero/",
       "version": "1.0"
+    },
+    {
+      "slug": "transverse-spectral-pairs",
+      "title": "Transverse deformations of stable pairs on spectral curves",
+      "author": "Bernd Johannes Wuebben",
+      "orcid": "0009-0002-4588-3284",
+      "date": "2026-12-29",
+      "revision_date": "2026-12-29",
+      "status": "Preprint",
+      "pdf": "transverse_pairs/main.pdf",
+      "pages": 20,
+      "sha256": "1a6e146f70389042ab3d4cce791c612992226eadd4a79ae86d8bd99821d79b62",
+      "doi": "10.5281/zenodo.25768234",
+      "concept_doi": "10.5281/zenodo.25768234",
+      "version_doi": "10.5281/zenodo.25768235",
+      "archive_url": "https://doi.org/10.5281/zenodo.25768234",
+      "website_url": "https://bwuebben.github.io/papers/transverse-spectral-pairs/",
+      "version": "1.0"
     }
   ]
 }

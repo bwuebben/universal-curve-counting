@@ -1,0 +1,173 @@
+\section{The singular scheme at the first length}\label{sec:singular}
+
+Write $\widetilde T_L=T_L\times_{|L^3|} B_3$. A point of this
+space specifies a nonzero coefficient $a$ in its line.
+Taking singular points and restricting the coefficient space
+are two separate operations. We perform them in this order.
+
+\begin{theorem}\label{scheme}
+For $d=3,4$ there is an isomorphism over $B_3$
+\begin{equation}\label{sing-slice}
+ \widetilde T_L \xrightarrow{\ \sim\ }
+           (\Sing H_{n_0})\times_{A^\circ} B_3 .
+\end{equation}
+In particular the scheme on the right is smooth of dimension
+$k+1$. In genera six and seven it is a disjoint union of punctured
+lines, one over each of the projective coefficients counted above.
+\end{theorem}
+
+To construct the map, divide $y$ by the canonical section of
+$\OO(P)$ and $a$ by its cube. The resulting monic algebra for
+$L(-P)$ is finite locally free of rank $d$. Multiplication by
+the canonical section gives its $y$-action. Its unit gives
+\eqref{unit} in families, since the inclusions on the monic
+summands have quotients flat of respective lengths $0,p,\ldots,(d-1)p$.
+The divisor $Z-P$ specifies $f$ up to a unit locally on the
+parameter space, by the Picard condition. Thus $fy$ gives a
+line of fields. Proposition~\ref{obcone} identifies the target
+with the projectivized field cone near all points in question.
+This constructs \eqref{sing-slice}, which is bijective on
+geometric points by Proposition~\ref{finite}.
+
+A difficulty remains. A first-order field need not extend to
+the normalization of the special fibre. In fact the determinant
+trick gives no pole bound on a nilpotent rational function.
+We shall instead compute two traces in a basis supplied by the
+field itself.
+
+\subsection{A vanishing for the extra component}
+For $d=4$ a field could acquire an infinitesimal value on
+$y=0$. We will use the following consequence of generality of $L$.
+
+\begin{lemma}\label{extra}
+For every triple in $T_L$ one has $H^0(C,M(P-R))=0$.
+\end{lemma}
+\begin{proof}
+Write $B=\OO(P+Z)$. The Abel relations give
+\[
+ M(P-R)=K_C L^{-4}(4P)=B^2 K_C^{-1}.
+\]
+Its degree is two in even genus and four in odd genus.
+Consider the difference map on $C^{(p)}\times C^{(p)}$.
+As in Corollary~\ref{ruled}, it is smooth along its entire
+fibre for general difference $N$, also when $g=7$.
+As $P$ and $Z$ are disjoint, its differential there has the
+same image as the differential of the Abel map at $P+Z$.
+Indeed addition of disjoint divisors is \'etale locally, and
+changing the sign of one tangent summand does not change the
+image. Thus $H^0(K_C B^{-1})=0$ by the divisor sequence.
+
+Among such nonspecial $B$ the locus with $B^2 K_C^{-1}$
+effective has dimension at most two or four, since squaring
+is finite. Each $|B|$ has dimension $2p-g$, either zero or one.
+Splitting a fixed divisor as $P+Z$ gives only finitely many
+choices. These bad pairs have dimension at most two or five,
+respectively, strictly less than $g$. Their differences therefore
+miss a general $N=K_C L^{-2}$.
+\end{proof}
+
+\subsection{Traces at a moving pole}
+\begin{proof}[Proof of Theorem~\ref{scheme}]
+Take a point of the right side over the dual numbers
+$D_\eps=\CC[\eps]/(\eps^2)$ with special point given by
+$(P,Z,R,a)$. By the projective cone description choose a field
+$W$ generating the line, reducing to $fy$.
+The deformed cubic coefficient is $a_\eps$.
+We work with $y,W$ acting on the rank-$d$ bundle on
+$C\times\Spec D_\eps$. Both have trace zero by \eqref{general},
+and $\tr(y^2)=0$ by the equation. The trace $\tr(yW)$ reduces
+to zero, so
+\[
+                       \tr(yW)=\eps\,\omega,\qquad
+                 \omega\in H^0(C,K_C).
+\]
+We show first that $\omega=0$.
+
+Off $P$ the powers of $y$ applied to the unit still form a
+basis by Nakayama's lemma. Thus $W$ is multiplication by a
+polynomial $\sum_{j=0}^{d-1} A_j y^j$ in local frames.
+As $\tr(y^3)=-3a_\eps$ and $\tr(y^4)=0$, the mixed trace is
+$-3a_\eps A_2$. Here $A_2$ reduces to zero. Hence $\omega$
+vanishes along $R$ off $P$.
+
+At a point of $P$ put $u=f^{-1}$ in local frames and
+$s=-a/u^3$. The functions $u,s$ cut out $P,R$ locally.
+Use the powers of $W$ applied to the unit as basis. They form
+a basis on the special fibre by the length equality and hence
+also over $D_\eps$. The two coordinates commute, so in this
+basis
+\begin{equation}\label{change}
+ y=uW+\eps B(W),\qquad B(W)=\sum_{j=0}^{d-1} b_j W^j,
+\end{equation}
+with regular $b_j$ on the special fibre. There $W$ satisfies
+$W^{d-3}(W^3-s)=0$, so the trace of $WB(W)$ on that fibre
+is $3s b_2$. Taking the trace of the square of \eqref{change}
+and cancelling the nonzerodivisor $u$ gives
+\[
+       u\,\tr(W^2)=-6\eps s b_2,\qquad
+       \tr(yW)=-3\eps s b_2 .
+\]
+The first identity shows that $\omega$ is divisible by $u$,
+since $\tr(W^2)$ reduces to zero. The second shows divisibility
+by $s$. We need only vanishing on the reduced support of
+$P+R$, so this argument also works when the two divisors meet.
+Proposition~\ref{smooth} gives $\omega=0$. Consequently
+$b_2=0$ even at a common zero, since $s$ is a nonzerodivisor.
+Off $P$ it follows in the same way that $A_2=0$.
+
+In degree three the trace of $y$ now gives $b_0=0$, and that
+of $W$ gives $A_0=0$ off $P$. In degree four there are two
+more coefficients to consider. Evaluate $W$ on the extra
+component $y=0$ over the generic point. Its value is $\eps h$
+for a meromorphic section $h$ of $M$. Off $P$,
+\[
+                 \eps h=A_0,\qquad 4A_0=3a_\eps A_3
+\]
+by $\tr W=0$. Since $A_3$ reduces to zero, $h$ vanishes along
+$R$ there. At $P$, evaluation of \eqref{change} on that component
+and the trace of $y$ give
+\[
+                    h=-b_0/u,\qquad 4b_0+3s b_3=0 .
+\]
+Thus $h$ belongs to $H^0(M(P-R))$, including at common zeros.
+Lemma~\ref{extra} forces $h=0$. This kills both $b_0,b_3$
+at $P$ and $A_0,A_3$ off $P$.
+
+\medskip\noindent\emph{Recovering the three divisors.}
+We have proved $W=f_\eps y$ off $P$ and $y=u_\eps W$ near $P$,
+with $u_\eps=u+\eps b_1$. The ratios are reciprocal on the
+overlap by generic independence. They have the transition
+functions of $M L^{-1}$ and its inverse. Thus $u_\eps$ cuts out
+a deformation $P_\eps$ of the pole divisor, and $f_\eps$
+cuts out a deformation $Z_\eps$ of the zero divisor. Changing
+the chosen generator of the line of fields changes neither.
+
+Near $P$, substituting $y=u_\eps W$ in the equation and cancelling
+$u_\eps^{d-3}$ gives
+\[
+            u_\eps^3 W^d=-a_\eps W^{d-3}.
+\]
+Compare coefficients of $W^{d-3}$ in the free basis. It follows
+that $a_\eps$ is divisible by $u_\eps^3$. The quotient defines
+$R_\eps$ there and away from $P$ we use the divisor of $a_\eps$.
+Each local defining function reduces to a nonzerodivisor on $C$,
+so these are relative effective Cartier divisors flat over the
+dual numbers. They satisfy both Abel conditions. Conversely the
+two monic bases show that the recovered triple and coefficient
+give back the entire framed sheaf and the line of fields. This
+proves bijectivity on tangent spaces.
+
+The map \eqref{sing-slice} is proper since its source is proper
+over $B_3$ and the target separated. It is quasi-finite, hence
+finite. The source is smooth of pure dimension $k+1$. At each
+closed target point the local dimension is $k+1$ by finiteness
+and surjectivity, and the tangent dimension is the same by the
+calculation above. Thus the target is smooth. The finite map
+is now \'etale and bijective on geometric points, hence an
+isomorphism.
+\end{proof}
+
+In particular the projected cycle distinguishes the different
+minimal lattices even if only the coefficient and the cycle on
+$C$ are retained. The next question is whether one can keep a
+class over the space of cycles in computing the virtual index.

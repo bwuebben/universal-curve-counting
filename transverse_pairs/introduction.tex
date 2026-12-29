@@ -1,0 +1,196 @@
+\section{Introduction}
+
+Three branches of a curve meet at a point of a smooth surface.
+Separate them in a third direction and project back. What does
+the projection remember of the separation?
+
+Take a local parameter $x$ and the ordinary triple point $y^3=x^3$.
+On the normalization write $y=xw$, $w^3=1$. The two algebras
+have bases over $\CC[[x]]$
+\[
+ \begin{array}{ccccc}
+       1& &xw& &x^2w^2\\
+       1& & w& & w^2 .
+ \end{array}
+\]
+The inclusion of the first in the second has colength three.
+Take the second algebra with section $1$ and let a third coordinate
+act by $z=\lambda w$. For $\lambda\ne0$ the section generates
+the entire module over the threefold. For $\lambda=0$ its cokernel
+has length three. On projecting to the surface and using only
+$x,y$, the cokernel has length three for \emph{every} $\lambda$.
+
+Two questions arise on a projective curve. Can the local
+separations be made simultaneously by a single global coordinate?
+If so, can we still use the points on the surface to compute
+the stable-pair index of the threefold?
+
+\subsection{The first cubics}
+Let $C$ be a smooth connected complex projective curve of genus
+$g\ge2$. Fix a general line bundle $L$ of degree $g-1$ and put
+$M=K_C L^{-1}$. Thus the surface $S=\Tot_C L$ has canonical
+bundle pulled back from $M$, and the threefold
+$X=\Tot_C(L\oplus M)$ is its total space.
+Consider the spectral curves in $S$ defined by
+\[
+             Y_a:\quad y^3+a=0,\qquad 0\ne a\in H^0(C,L^3).
+\]
+A surface pair is an inclusion $\OO_{Y_a}\to F$ with finite
+cokernel, where $F$ is torsion free of rank one. Its
+\emph{length} is the length of this cokernel. We ask whether
+the same framed module can be given a nonzero action of the
+second coordinate. Such an action is a map
+$F\to F\otimes M$ linear over $\OO_{Y_a}$, called a transverse
+field. Scaling the map gives a one-parameter family of
+stable pairs on $X$ with the projected pair fixed.
+
+\begin{theorem}\label{main}
+If $g<6$ no such cubic admits a nonzero transverse field in any
+length. For $g\ge6$ put $p=\lceil g/2\rceil$. The first length
+is $3p$. The reduced locus of coefficients $[a]\in |L^3|$
+admitting a field at this length has pure dimension $g-3-p$
+and degree
+\[
+         \binom gp\quad(g\ {\rm even}),\qquad
+                  6(g-1)\binom gp\quad(g\ {\rm odd}).
+\]
+For $y(y^3+a)=0$ the first length doubles and the projective
+locus is unchanged.
+\end{theorem}
+
+In particular, on \emph{any} fixed curve of genus six there are
+twenty projective cubics at the first length, nine. In genus
+seven there are $1260$ at length twelve. These numbers count
+equations up to scalar. There is no quotient by automorphisms
+of $C$. In both genera each equation has a unique framed module
+at the minimum admitting a field, and the fields on it form a
+line. Its threefold section is surjective for every nonzero field.
+In genus eight the first equations form seventy lines
+(Corollary~\ref{ruled}).
+
+Here is why genus six occurs. On the normalization one can
+separate the three characters even for a sheaf without cyclic
+symmetry. The constant character vanishes since $H^0(M)=0$.
+For the quadratic character the two Abel conditions require
+$2g$ parameters, but at most $2g-2$ are available
+(Lemma~\ref{directions} and the case $i=m-1$ in the proof of
+Theorem~\ref{orders}). The field must therefore be $fy$, with
+$f$ a meromorphic section of $K_C L^{-2}$.
+Write $(f)=Z-P$. A pole consumes three zeros of $a$ and costs
+three units of length by the local calculation above. The two
+divisors $Z,P$ have the same degree, which is at least $p$ since
+their difference represents a general degree-zero class. At
+the minimum we therefore need
+\begin{equation}\label{intro-target}
+       \OO(Z-P)=K_C L^{-2},\quad \OO(3P+R)=L^3,\quad
+          \deg P=\deg Z=p,\quad\deg R=3(g-1-p).
+\end{equation}
+The number of parameters left after the two Abel conditions
+is $g-3-p$. It first reaches zero at $g=6$ and is again zero
+at $g=7$. A count for independent right sides could be misleading
+here. As $L$ varies the tangent to the prescribed target has
+the form $(-2\xi,3\xi)$. Projection along this tangent retains
+every canonical evaluation in the differential of the Abel map.
+This proves transversality even on the diagonals of the ordered
+product of curves. The determinant of the weights of a pole
+and a zero is $-3$. Its square accounts for the factor of nine
+in the count in genus seven.
+
+\subsection{Which Hilbert scheme is singular?}
+Let the equation now vary among \emph{all} reduced monic equations
+of degree $d$ in $L$, and let $H_n$ be the relative Hilbert scheme
+of $n$ points. Surface-pair duality identifies its points with
+the framed sheaves of length $n$. The dimension of the space of
+transverse fields is the excess of the tangent dimension over
+the dimension of $H_n$. Thus we can ask for the singular scheme
+of this total space over the cyclic equations. Forming the
+Hilbert scheme of the cyclic family first would give a different
+question.
+
+Theorem~\ref{orders} classifies the orders $m$ for which the
+singular locus occurs over $y^m+a=0$ or $y(y^m+a)=0$ in some
+length. Theorem~\ref{main} follows from that classification and
+Propositions~\ref{smooth}--\ref{degree}. The scheme statement
+is stronger. At the first cubic length the restriction of
+$\Sing H_n$ is the smooth incidence \eqref{intro-target} with
+a nonzero choice of $a$ (Theorem~\ref{scheme}). On projecting
+the cluster cycle to $C$ one obtains $3P$, or $6P$ with the
+extra sheet. In particular this cycle recovers the pole divisor.
+To see that the incidence accounts also for infinitesimal
+fields, one needs a replacement for normalization over the
+dual numbers. The mixed trace of the two coordinates supplies
+a canonical differential on $C$. Its vanishing is forced by
+the same evaluations that give transversality in the count.
+
+For comparison, Shende \cite[Thm.~B]{sh} proves smoothness
+through a prescribed length for a general slice in a locally
+versal family. Migliorini, Shende and Viviani
+\cite[Thm.~4.16]{msv} give a criterion for smoothness in all
+lengths in terms of the local Kodaira--Spencer image and the
+equigeneric tangent space. Here the family of deformations is
+prescribed by a line bundle. We determine the first failure
+of smoothness over the cubic equations, including its scheme
+structure and projective degree.
+
+The two coordinates also give commuting twisted Higgs fields.
+Gallego, Garc\'ia-Prada and Narasimhan \cite[Thm.~3.8]{ggn}
+give a spectral correspondence in rank two. For an integral
+first spectral curve Alfaya, Biswas and Kumar \cite[Thm.~4.1]{abk}
+describe a second field on a rank-one torsion-free sheaf.
+The framing here imposes a length on the permitted enlargement
+of the spectral algebra. For the local surface interpretation
+compare Toda's description of the stack of rank-one objects as
+a classical truncation of a shifted cotangent stack
+\cite[Thm.~4.1.3(ii)]{toda}. We use the fixed and moving
+obstruction theories of Kool and Thomas \cite[Prop.~3.4]{kt}
+to identify the classical cone on the reduced spectral open.
+
+\subsection{The cycle in the index}
+Scale the two lines by $t,\kappa/t$. A primitive $m$th root
+of unity in $t$, for $m=d$ or $d-1$ and $m\ge2$, singles out
+the coefficient of weight $m$ among the monic coefficients.
+The highest possible pole at order $d$ was computed by a
+deck-transformation trace in \cite[Thm.~3.1]{poles}. The
+calculation at order two for a spectral cubic in genus four
+in \cite[Thm.~8.1]{crossing} gives the principal part through
+length three. Its geometric argument excludes transverse fields.
+The Jacobian calculation of \cite{zero} also concerns the
+involution, where a zero of a difference of indices recovers
+tautological classes. At order three the geometric situation
+changes. One must now account for pairs that leave the surface.
+
+We keep the projected cycle as well as the characteristic
+coefficients. After derived restriction at zero in the coefficients
+involving the second coordinate, the normalized virtual class is
+given, up to explicit character and Euler factors, by
+\[
+             \nu_{n!}\big(\lambda_{-\kappa}(\LL_{H_n/A^\circ})
+                                                   [\OO_{H_n}]\big).
+\]
+Here $A^\circ$ is the open of reduced monic equations, $\nu_n$
+is Hilbert--Chow and $\LL$ denotes the cotangent complex.
+Theorem~\ref{supported} gives the equality on the relative
+symmetric power in integral equivariant coherent $K$-theory,
+expanded at $\kappa=0$ with no localization in $t$. Its proof
+uses the Koszul complex with support on the zero section of
+the field cone. Thus it applies even at the first singular
+points just described.
+
+Why does integration give the entire principal part? On the
+punctured space of coefficients of weight $m$ the equivariant
+class remembers the numerator modulo
+$(1-t^{-m})^{(m-1)(g-1)}$. The exponent is precisely the
+possible pole order. For a cubic in genus six at a primitive
+cube root this gives ten coefficients where the trace on a
+single smooth cover gives one. Corollary~\ref{puncture} makes
+this comparison in every length.
+
+Theorem~\ref{family} extends the calculation over $\Pic^{g-1} C$.
+Although $h^0(L)$ and $h^0(L^2)$ can jump, the equations cutting
+out the coefficient space in an auxiliary bundle remain regular
+on its total space. The resulting relative cotangent complex
+retains the corresponding obstructions. In the integrated formula
+we can replace the reduced family by the single multiple curve
+$y^d=0$. Until integration the cycle still records the three
+points that disappear from the threefold cokernel in our opening
+example.
