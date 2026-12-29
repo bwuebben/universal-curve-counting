@@ -3,11 +3,11 @@
 Preprints by [Bernd Johannes Wuebben](https://orcid.org/0009-0002-4588-3284),
 with LaTeX sources and reproducible calculations.
 
-## Lecture and mathematical survey
+## Lecture and mathematical physics survey
 
 **Curves, Particles and Symmetry**. How much of the identity of a geometric object survives its passage into physics? Follow one of the twenty-seven lines on a cubic surface, then try to identify a state of a curve counted twice. In a framed model the energy of an escaping wave cannot tell us which triplet was prepared. Its direction in field space can. Lecture, revised 28 December 2026, 18 pages. [PDF](curves_particles_and_symmetry/main.pdf) · [LaTeX source](curves_particles_and_symmetry/) · [Paper page](https://bwuebben.github.io/papers/curves-particles-and-symmetry/) · [Zenodo](https://doi.org/10.5281/zenodo.25583590).
 
-**What belongs to a curve? Multiple covers, circle exchange and elementary states**. The doubles of an isolated genus-two curve move in two families. Their signed contribution reappears in two spin-one triplets. Three multiplications test the proposed identification of classes with states. A framed quantum model lets us ask whether a measurement can recover a chosen one-cycle. Survey, revised 28 December 2026, 29 pages. [PDF](what_belongs_to_a_curve/main.pdf) · [Source and checks](what_belongs_to_a_curve/) · [Paper page](https://bwuebben.github.io/papers/what-belongs-to-a-curve/) · [Zenodo](https://doi.org/10.5281/zenodo.25583592).
+**What belongs to a curve? Curve Counting, Wrapped Membranes and the Fate of BPS States**. Can a bound particle and a continuum of scattering states give the same protected count? On two half-lines they give exactly the same answer at every positive time. For a genus-two curve, two spin-one triplets account for the entire genus-four term in one refinement. In a framed quantum model both triplets escape at threshold and four singlets stay bound. Survey, revised 28 December 2026, 37 pages. [PDF](what_belongs_to_a_curve/main.pdf) · [Source and checks](what_belongs_to_a_curve/) · [Paper page](https://bwuebben.github.io/papers/what-belongs-to-a-curve/) · [Zenodo](https://doi.org/10.5281/zenodo.25583592).
 
 ## Bethe vacua and stable pairs
 

@@ -5,8 +5,8 @@
 \usepackage{tikz}
 \usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
 \setlength{\emergencystretch}{2em}
-\hypersetup{pdftitle={What belongs to a curve? Multiple covers, circle exchange and elementary states},
-pdfauthor={Bernd Johannes Wuebben},pdfsubject={A programme in enumerative and equivariant geometry}}
+\hypersetup{pdftitle={What belongs to a curve? Curve Counting, Wrapped Membranes and the Fate of BPS States},
+pdfauthor={Bernd Johannes Wuebben},pdfsubject={Protected traces and the microscopic origin of BPS particles}}
 \newcommand{\Z}{\mathbb Z}
 \newcommand{\Q}{\mathbb Q}
 \newcommand{\C}{\mathbb C}
@@ -24,42 +24,69 @@ pdfauthor={Bernd Johannes Wuebben},pdfsubject={A programme in enumerative and eq
 \DeclareMathOperator{\Ext}{Ext}
 \newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
 \newcommand{\zen}[1]{\href{https://doi.org/10.5281/zenodo.#1}{doi:10.5281/zenodo.#1}}
-\title[What belongs to a curve?]{What belongs to a curve?\\ Multiple covers, circle exchange\\ and elementary states}
+\title[What belongs to a curve?]{What belongs to a curve?\\ Curve Counting, Wrapped Membranes\\ and the Fate of BPS States}
 \author{Bernd Johannes Wuebben}
-\date{December 23, 2026\protect\endgraf\noindent\hspace*{1em}This version: December 28, 2026}
+\date{December 23, 2026\protect\endgraf\noindent\hspace*{1em}This version: December 28, 2026\quad Fifth edition}
 \subjclass[2020]{14N35 (primary); 14C05, 14F43, 53D45, 81T30 (secondary)}
-\keywords{Universal curve counting, local curves, stable pairs, BPS states, circle exchange}
+\keywords{Universal curve counting, local curves, stable pairs, BPS states, wrapped membranes, threshold scattering}
 \begin{document}
 \begin{abstract}
-Which contributions of a multiply covered curve belong to the
-curve itself? We survey this question for a genus-two curve with
-two general normal lines of degree one whose tensor product
-is the canonical bundle.
-Its doubles move in two families. Changing equal to opposite
-circle weights subtracts twice the elementary genus-four class
-from the universal double-cover contribution.
-We recover this coefficient by subtracting the contributions
-of charge one. A separate circle exchange identifies
-the Euler characteristic indexing stable pairs with a rotation
-weight up to a shift. Do the weights
-identify individual states? Taking the perverse filtration of
-the direct image of vanishing cycles under the support map before
-restricting to one branch gives two spin-one triplets and four singlets
-in compactly supported graded cohomology, with fixed odd-degree
-determinant and two-torsion invariants. A square-integrable
-twisted Dirac kernel on the centred Hilbert scheme of two points
-in the plane gives the same weights. Cup product by the normalized
-determinant class has nonzero cube on the ungraded vanishing
-cohomology and cube zero on its associated graded, where it acts
-by spin raising.
-At threshold in a framed gauge theory both triplets escape.
-The four surviving states allow calibrated probes to recover
-a one-cycle's homology class in a chosen frame on the curve.
-Deriving this preparation for closed wrapped membranes remains open.
+Gopakumar and Vafa related curve counts to a protected spin
+trace of BPS particles arising from wrapped membranes. Can
+fundamentally different physical mechanisms give the same count?
+We survey this question for a rigid genus-two curve with two
+general normal lines of degree one whose product is the canonical
+bundle. Its doubles move in two families. When the circle weights on the normal lines change from
+equal to opposite, the genus-four coefficient decreases by two. After subtraction of the charge-one contributions,
+two spin-one triplets account for the entire genus-four term
+in a refined character. This character, which also contains four
+singlets, occurs both in the perverse graded pieces of compactly
+supported vanishing cohomology over one branch, with fixed
+odd-degree determinant and two-torsion invariants, and in a square-integrable twisted Dirac
+kernel on the centred Hilbert square of the plane. In a framed
+supersymmetric quantum mechanics with this character the triplets
+escape at threshold. The singlets stay bound. All ten states have
+the same mean energy immediately after the binding parameter is
+switched off. On two half-lines we show how a bound state and a
+continuum can give the same integrated difference of heat kernels
+at every positive time. We give a measurement distinguishing
+them. Deriving the corresponding trace and state preparation
+for closed wrapped membranes remains open.
 \end{abstract}
 \maketitle
 
-\section{A curve that cannot move}
+\section{What can a protected count tell us?}\label{sec:opening}
+
+Suppose a supersymmetric calculation gives the answer one.
+The answer is unchanged if we wait ten times as long before
+making the measurement. Can we conclude that we have found
+a particle?
+
+On two half-lines we shall make this calculation twice. In the
+first experiment there is one normalizable state of zero energy.
+In the second there are none. The signed heat integral is one
+in both experiments, at \emph{every} positive time. There is a
+way to tell the experiments apart. Ask how much of the answer
+comes from within a fixed distance of the end of the line.
+
+A similar question arises in counting curves. Gopakumar and Vafa
+\cite{gv} related the topological string on a Calabi--Yau
+threefold to a protected spin trace over five-dimensional
+particles. In M-theory a candidate is a membrane wrapped on a curve. Supersymmetry bounds its mass in terms of its charge.
+States attaining the bound are called BPS states. For two copies
+of the same charge the bound is additive. A charge-two BPS
+particle would weigh exactly as much as two charge-one BPS
+particles at rest arbitrarily far apart. After removing common
+translation, does the relative wavefunction have finite norm?
+
+\emph{Can different physical mechanisms account for the same
+protected count?} The half-lines will give a precise example
+of the ambiguity. For two closed wrapped membranes we shall
+get as far as a particular coefficient, two predicted spin
+multiplets and an experiment that could distinguish their fates.
+Deriving the experiment from the membrane theory is open.
+
+\subsection*{A curve that cannot move}
 
 Let $C$ be a smooth curve of genus two in a threefold and
 suppose it has no infinitesimal displacement. What curves of
@@ -79,120 +106,6 @@ each kind of elementary curve. How much of the count in class
 $2[C]$ belongs in the factor for $C$? If we put a moving
 genus-four curve there, we must take it out somewhere else.
 Even a perfect count of the total would leave this question open.
-
-Rotate the two normal lines with opposite weights or with equal
-weights. The two rules for assigning contributions agree in degree one.
-In degree two their difference, in Pardon's rational algebra of
-universal curve classes~\cite{pardon},
-is \cite[Prop.~8.1]{product}
-\begin{equation}\label{transfer}
-                a_{2,2}-x_{2,2}=-2x_{4,1}.
-\end{equation}
-The first subscript is the genus of the core curve, the second its
-multiplicity. The symbols $a$ and $x$ refer to opposite and equal
-weights on the normal lines. Each family accounts for one copy on the right.
-The minus sign comes from the oriented comparison below. The equality holds before taking a numerical curve
-count. What could make one of these rules preferable to the other?
-
-There are two reasons to take the question seriously. The first
-comes from arithmetic. On a single compact Calabi--Yau threefold,
-equal weights can require fractions with arbitrarily large
-denominators. Opposite weights give integers in every class. The second
-reason comes from the interpretation of the count as a protected
-trace on a space of particle states. It leads to the question
-which guides this survey.
-
-\emph{How much of the identity of a geometric object survives
-its passage into physics?}
-
-Most of the results surveyed here come from a series of
-preprints of the author. A single example will serve to
-compare them. Choose a one-cycle on $C$. Integrating a characteristic class
-along it will give us a cohomology class on a moduli space.
-Can we prepare a state with this label? Suppose the state is
-allowed to evolve and we are given the apparatus that prepared
-it. Could we recover the label? We shall see why even complete
-knowledge of the two rotation weights can leave these questions
-unanswered.
-
-Two uses of a circle help to separate these questions. Changing
-the weights of a circle on the normal bundle changes the local
-factor. To obtain an integral product one compares successive
-multiplicities. The embedded curve occurs with coefficient one,
-so at each step we can solve for the next factor without division
-(Section~\ref{sec:product}). In a fivefold containing the same local
-threefold, exchanging two circles preserves a family of indices.
-One operator interchanges the counting variable with a rotation
-variable, for both kinds of steps along the boundary of a Young
-diagram (Section~\ref{sec:circles}).
-
-How much of an individual state can be recovered from these
-counts? In Section~\ref{sec:assembly} we follow the $-2$ in
-\eqref{transfer}. In the refined count we keep the weights of a maximal torus
-of the symplectic group of $H^1(C,\C)$ through the subtraction
-of the degree-one contributions. We then set its variables to
-one, retaining all the weight spaces. In the resulting
-character two spin-one triplets account for this coefficient.
-The character has an analytic interpretation at every
-multiplicity $m$. On the centred Hilbert scheme of $m$ points
-in the plane, compare the same equivariant trace at two scales.
-At short distances one sees the partitions of $m$. At long
-distances the points can break up into groups. The logarithm
-which removes the contributions of several groups leaves the
-character of a single square-integrable Dirac kernel. The
-proof that its forms all have degree $m-1$ gives positivity of
-the coefficients before specialization
-(Section~\ref{sec:dirac}).
-
-For the double we can find the same weights by studying
-stable sheaves whose support varies over the two branches through
-the double. Fix a determinant of degree one,
-use the orientation from the global critical chart and take
-two-torsion invariants in compactly supported vanishing
-cohomology over one branch. We call this the reduced space.
-To identify its ten classes with individual states one might
-try to identify the operations which take one member of a
-triplet to the next.
-
-Here is a test requiring just the two extreme classes. On a
-triplet, raising three times gives zero. On the sheaf side
-three multiplications by the proposed raising class take the
-bottom class to \emph{half} the top class, in the normalization
-of Section~\ref{sec:ten}. The cube becomes zero on passing to
-the graded space of a filtration defined by the two axes of
-Figure~\ref{axes}. Thus even in this small example it matters
-when we ask to see the triplets.
-
-At multiplicity three we can ask a question about a single
-line. In the middle weight the vanishing cohomology of the
-curve problem and the Dirac kernel for three points give the same
-twelve copies of the trivial spatial representation. On the
-Hilbert scheme exactly one line in this twelve-dimensional
-space has zero ordinary cohomology class. A period at infinity
-detects it (Section~\ref{sec:dirac}). How could one recognize
-that line on the curve?
-
-The four middle classes of the double all have weight $(0,0)$.
-They are labelled by $H_1(C,\C)$. Section~\ref{sec:physics}
-returns to them in a framed gauge theory. As the binding parameter
-decreases to zero, two triplets with the prescribed weights
-escape. Their directions distinguish them. The four neutral
-states converge in norm. This gives a way to read the coefficients
-of a marked cycle with probes confined to a fixed ball. It also
-makes precise how much information we have to supply in order
-to do so.
-
-What if the apparatus is not given to us? The last part
-of the survey examines three choices that a physical theory
-would have to explain. Which normal degrees should we use?
-Reflection of the weights detects their equality where integrality
-alone cannot (Section~\ref{sec:balance}). What measurement can
-distinguish objects with the same label? Two mirror periods
-agree until we insert a divisor which changes sign under the
-symmetry exchanging them (Section~\ref{sec:fan}). And which
-curves have we included? In a genus-two pencil, doubling every
-member explores only a conic in a projective four-space
-(Section~\ref{sec:global}).
 
 \subsection*{Where the two families come from}
 Write $K=K_C$ and let $\iota$ be the hyperelliptic involution.
@@ -241,8 +154,23 @@ divisor is fixed along each axis, but the embedding varies.}
 
 Each nonzero point represents a connected double cover with two
 simple branch points. Riemann--Hurwitz gives $2h-2=2(2g-2)+2=6$,
-hence $h=4$. This explains the genus on the right of
-\eqref{transfer}. For the sign one needs the way the axes are
+hence $h=4$.
+
+\subsection*{Which factor gets the two families?}
+
+Rotate the two normal lines with opposite weights or with equal
+weights. The two rules for assigning contributions agree in degree one.
+In degree two their difference, in Pardon's rational algebra of
+universal curve classes~\cite{pardon},
+is \cite[Prop.~8.1]{product}
+\begin{equation}\label{transfer}
+                a_{2,2}-x_{2,2}=-2x_{4,1}.
+\end{equation}
+The first subscript is the genus of the core curve, the second its
+multiplicity. The symbols $a$ and $x$ refer to opposite and equal
+weights on the normal lines. Each family accounts for one copy on the right.
+The equality holds before taking a numerical curve count.
+For the sign one needs the way the axes are
 counted. The two independent fibre scalings act on the amplitudes
 with twice the respective weights. Restricting their equivariant
 classes along the diagonal or the antidiagonal changes the oriented
@@ -251,6 +179,324 @@ in \cite[\S8]{product} gives \eqref{transfer}. The stable-pair
 calculation in \cite[Thm.~4.1]{poles} separates the same two changes
 one coefficient at a time. Simply counting the axes would never
 have determined the sign.
+
+What could make one of these rules preferable to the other?
+
+There are two reasons to take the question seriously. The first
+comes from arithmetic. On a single compact Calabi--Yau threefold,
+equal weights can require fractions with arbitrarily large
+denominators. Opposite weights give integers in every class. The second
+reason is physical.
+
+Why should the distinction between a bound state and a
+contribution from infinity arise in this particular calculation?
+With one choice of refinement, the entire genus-four term of
+the double comes from two spin-one triplets. There is a
+supersymmetric quantum mechanics with ten ground states,
+six in the triplets and four in singlets. In that theory we
+can follow the states as a binding parameter goes to zero.
+Precisely the six responsible for the genus-four term escape.
+The other four stay bound. The model has an additional field
+called a framing, which is still present at zero parameter.
+The fate of the six makes it important to ask which theory
+and which trace a curve count specifies.
+
+\emph{How much of the identity of a geometric object survives
+its passage into physics?} Choose a one-cycle on $C$. Integrating
+a characteristic class along it gives a cohomology class on a
+moduli space. Can we prepare a state with this label? If we
+can, will an observer be able to recover the label after
+the binding has been switched off?
+
+\subsection*{Three conjectures}
+We survey a series of preprints of the author. Three conjectural
+explanations guide the comparisons. They make progressively
+more demands on a proposed physical theory.
+
+\emph{Why can a count become a rotation weight?} We conjecture
+that three-dimensional mirror symmetry accounts for the exchange
+of two circles in the stable-pair problem. The equality of indices
+is a theorem. In a family one can ask which operator on each
+gauge-theoretic vacuum remembers the motion of a normal line.
+
+\emph{Which theory prepares the states?} A proposed correspondence
+of the wrapped-membrane theory with a Rozansky--Witten model
+on a Hilbert scheme of points would have to select the twist,
+the operators associated to cycles of $C$ and a prescription
+for states at infinity. Choosing the twist to fit a computed
+dimension would forgo a test of the proposal.
+
+\emph{Where does spin act?} We conjecture that the physical
+theory singles out a filtration of the geometric BPS cohomology
+with the particle representations on its successive quotients.
+The first obstruction to putting the same action on the
+original classes can be seen with three hyperplane cuts.
+
+For the physical argument start with the
+half-lines in Section~\ref{sec:unit}, then turn to the degree-two subtraction
+in Section~\ref{sec:assembly}, the two triplets in
+Section~\ref{sec:ten} and their fate in Section~\ref{sec:physics}.
+We return to the conjectures in
+Section~\ref{sec:closed}.
+
+\subsection*{How to follow the two triplets}
+
+Changing the weights on the normal bundle changes a local
+factor. To obtain an integral product one compares successive
+multiplicities. The embedded curve occurs with coefficient one,
+so we can solve for the next factor without division
+(Section~\ref{sec:product}). Exchanging two circles in a
+fivefold preserves a family of indices (Section~\ref{sec:circles}).
+Section~\ref{sec:gauge} recovers the variation of the index
+by following individual gauge-theoretic vacua.
+
+How much of an individual state can be recovered from these
+counts? In Section~\ref{sec:assembly} we follow the $-2$ in
+\eqref{transfer}. In the refined count we keep the weights of a maximal torus
+of the symplectic group of $H^1(C,\C)$ through the subtraction
+of the degree-one contributions. We then set its variables to
+one, retaining all the weight spaces. In the resulting
+character two spin-one triplets account for this coefficient.
+The character has an analytic interpretation at every
+multiplicity $m$. On the centred Hilbert scheme of $m$ points
+in the plane, compare the same equivariant trace at two scales.
+At short distances one sees the partitions of $m$. At long
+distances the points can break up into groups. The logarithm
+which removes the contributions of several groups leaves the
+character of a single square-integrable Dirac kernel. The
+proof that its forms all have degree $m-1$ gives positivity of
+the coefficients before specialization
+(Section~\ref{sec:dirac}).
+
+For the double we can find the same weights by studying
+stable sheaves whose support varies over the two branches through
+the double. Fix a determinant of degree one,
+use the orientation from the global critical chart and take
+two-torsion invariants in compactly supported vanishing
+cohomology over one branch. We call this the reduced space.
+To identify its ten classes with individual states one might
+try to identify the operations which take one member of a
+triplet to the next.
+
+Here is a test requiring just the two extreme classes. On a
+triplet, raising three times gives zero. On the sheaf side
+three multiplications by the proposed raising class take the
+bottom class to \emph{half} the top class, in the normalization
+of Section~\ref{sec:ten}. The cube becomes zero on passing to
+the graded space of a filtration defined by the two axes of
+Figure~\ref{axes}. Thus even in this small example it matters
+when we ask to see the triplets.
+
+At multiplicity three we can ask a question about a single
+line. In the middle weight the vanishing cohomology of the
+curve problem and the Dirac kernel for three points give the same
+twelve copies of the trivial spatial representation. On the
+Hilbert scheme exactly one line in this twelve-dimensional
+space has zero ordinary cohomology class. A period at infinity
+detects it (Section~\ref{sec:dirac}). How could one recognize
+that line on the curve?
+
+For the double the four singlets have weight $(0,0)$.
+They are labelled by $H_1(C,\C)$. In the framed theory their
+convergence in norm lets us read the coefficients of a
+marked cycle with probes confined to a fixed ball. We shall
+need a calibrated apparatus (Section~\ref{sec:physics}).
+
+What if the apparatus is not given to us? The last part
+of the survey examines three choices that a physical theory
+would have to explain. Which normal degrees should we use?
+Reflection of the weights detects their equality where integrality
+alone cannot (Section~\ref{sec:balance}). What measurement can
+distinguish objects with the same label? Two mirror periods
+agree until we insert a divisor which changes sign under the
+symmetry exchanging them (Section~\ref{sec:fan}). And which
+curves have we included? In a genus-two pencil, doubling every
+member explores only a conic in a projective four-space
+(Section~\ref{sec:global}).
+
+\clearpage
+\section{One unit with and without a bound state}\label{sec:unit}
+
+Here is a way of recognizing a bound state that works even
+at the bottom of a continuous spectrum. Measure energy from
+the supersymmetry bound. If $H$ is the nonnegative self-adjoint
+Hamiltonian of the relative motion, prepare a fixed unit vector
+$f$ and wait a Euclidean time $\beta$. Then
+\begin{equation}\label{fixedsource}
+  \lim_{\beta\to\infty}\langle f,e^{-\beta H}f\rangle
+       =\|\Pi_0 f\|^2,\qquad \Pi_0=\mathbf1_{\{0\}}(H).
+\end{equation}
+Indeed $e^{-\beta E}$ is bounded by one and tends to zero at
+every $E>0$. The spectral measure of $f$ is finite. Even if
+the measure has mass in every interval $(0,\epsilon)$, only
+its atom at zero contributes to this limit.
+
+Why not apply the same argument to a signed sum over all
+preparations? In a finite box with discrete spectrum and
+trace-class heat operators, a supercharge pairs the even and
+odd states at every positive energy. Their contributions cancel.
+In infinite volume the two traces may each be infinite. It
+can still make sense to subtract the two \emph{densities}
+and integrate their difference. What has become of the pairing?
+
+\subsection*{Two channels}
+
+On $L^2(\mathbb R_+,dr)$ take the closed operator
+\[
+ A_m=\tfrac12(\partial_r+m),\qquad
+ \mathcal D(A_m)=H^1(\mathbb R_+),\qquad m\in\mathbb R .
+\]
+The odd component of the supercharge acts back by $A_m^*$.
+Integration by parts gives $A_m^*=\tfrac12(-\partial_r+m)$
+on $H^1_0(\mathbb R_+)$. Its vectors vanish at the origin.
+The square of the supercharge is
+\[
+ \begin{array}{c|c|c}
+  &\text{Hamiltonian}& \text{condition at }0\\ \hline
+  \text{even}& A_m^*A_m & f'(0)+mf(0)=0\\
+  \text{odd} & A_m A_m^* & f(0)=0 .
+ \end{array}
+\]
+Both expressions in the interior are $(-\partial_r^2+m^2)/4$.
+Their domains consist of the $H^2$ functions satisfying the
+indicated condition.
+
+An even zero must solve $A_m f=0$. For $m>0$ there is just one
+up to scale,
+\[
+                     f_m(r)=\sqrt{2m}\,e^{-mr}.
+\]
+For $m\leq0$ there is none. An odd zero would solve a first-order
+equation with zero initial value. Put two such systems side by
+side, one with parameter $m$, one with $-m$, and let $m$ decrease
+to zero from above. The bottom of the continuum, $m^2/4$,
+comes down to meet the even state. At the meeting the constant
+solution fails to be square-integrable.
+
+Write $K^{\rm ev}_m,K^{\rm odd}_m$ for the two heat kernels.
+Use the same prescription throughout,
+\[
+ I_m(\beta,R)=\int_0^R
+    \big(K^{\rm ev}_m(\beta,r,r)-K^{\rm odd}_m(\beta,r,r)\big)\,dr,
+ \qquad I_m(\beta)=\lim_{R\to\infty}I_m(\beta,R).
+\]
+There is no boundary at $R$. It is the range of the detector.
+The assertion is
+\begin{equation}\label{pairedrays}
+ \boxed{\quad I_m(\beta)+I_{-m}(\beta)=1\quad}
+ \qquad (\beta>0,\ m\geq0).
+\end{equation}
+Even knowing the entire function of $\beta$ fails to tell us
+whether the even state is there.
+
+\subsection*{Where the unit goes}
+
+At zero the even boundary condition is Neumann. The direct
+paths cancel in the difference of kernels. The two reflected
+terms have opposite signs and hence add. With
+$G_\beta(u)=(\pi\beta)^{-1/2}\exp(-u^2/\beta)$ the free heat
+kernel on the line, the difference on one ray is $2G_\beta(2r)$.
+Thus the sum on the two rays is
+\begin{equation}\label{finitewindow}
+  2I_0(\beta,R)=4\int_0^R G_\beta(2r)\,dr
+       =\operatorname{erf}(2R/\sqrt\beta).
+\end{equation}
+At fixed $R$ it tends to zero as $\beta\to\infty$. At fixed
+$\beta$ it tends to one as $R\to\infty$. The unit has spread
+over distances of order $\sqrt\beta$.
+
+For comparison at $m>0$, consider first the same experiment
+in a fixed interval at large time. The limiting mass is
+\[
+            \int_0^R |f_m|^2\,dr=1-e^{-2mR}.
+\]
+It tends to one with $R$. We can check both this prediction
+and the more surprising identity \eqref{pairedrays} by one
+integration at the endpoint.
+
+For either sign of $m$ put
+\[
+ F_m(u)=\int_0^\infty e^{mv}G_\beta(u+v)\,dv,\qquad
+ F_m'(u)=-G_\beta(u)-mF_m(u).
+\]
+The derivative follows by integration by parts. In the even
+kernel replace the Neumann image $G_\beta(r+r')$ by
+\[
+           G_\beta(r+r')+2mF_m(r+r')
+\]
+and multiply the whole kernel by $e^{-\beta m^2/4}$. This is
+the classical Robin heat-kernel construction, compare
+\cite[\S3]{robin} with heat time $\beta/4$ and Robin
+parameter $-m$. To verify the sign, the direct and image
+Gaussians have cancelling normal derivatives at zero. The
+extra term has derivative $-2mG_\beta(r')-2m^2F_m(r')$,
+exactly $-m$ times the new boundary value before multiplication.
+The integral satisfies the heat equation by differentiation.
+For initial data smooth and compactly supported in the open
+ray its contribution tends to zero in $L^2$ at time zero by
+Gaussian decay. Uniqueness of the heat evolution on these
+dense data verifies the formula also for the sign with a bound
+state.
+
+Subtract the Dirichlet kernel. On the diagonal the answer is
+a derivative,
+\[
+ 2e^{-\beta m^2/4}\big(G_\beta(2r)+m F_m(2r)\big)
+          =-e^{-\beta m^2/4}\frac{d}{dr}F_m(2r).
+\]
+Completing the square therefore gives
+\begin{align*}
+ I_m(\beta,R)&=e^{-\beta m^2/4}
+                       \big(F_m(0)-F_m(2R)\big),\\
+ e^{-\beta m^2/4} F_m(u)
+     &=e^{-mu}\int_{u-m\beta/2}^{\infty} G_\beta(v)\,dv .
+\end{align*}
+At fixed $\beta$ the term at $2R$ tends to zero for either
+sign. The two remaining integrals start at opposite points
+of an even probability density. Their sum is one. At fixed
+$R$ and $m>0$, letting time grow instead gives $1-e^{-2mR}$
+from the first ray and zero from the second.
+
+With $I=I_m+I_{-m}$, retaining both arguments, the whole
+experiment can be recorded in two rows.
+\[
+\begin{array}{c|cc}
+ &\displaystyle\lim_{\beta\to\infty}\lim_{R\to\infty} I(\beta,R)
+ &\displaystyle\lim_{R\to\infty}\lim_{\beta\to\infty} I(\beta,R)\\[2pt]
+ \hline
+ m>0 &1&1\\
+ m=0 &1&0
+\end{array}
+\]
+The first column gives the signed integral at large time. The second
+counts the normalizable zeros in this example. At the wall
+the infinite-volume supercharge is no longer Fredholm.
+Calling the first column a count of its zeros would miss the
+entire effect.
+
+\subsection*{What this calculation models}
+
+In a four-dimensional theory with eight supercharges, Pioline
+\cite[eqs.~(2.9)--(2.12) and \S3]{pioline} studied a different
+index near a wall of marginal stability. In the two-particle
+approximation the continuum of a pair of dyons contributes
+through a difference of spectral densities. Its jump compensates
+the change in the one-particle contribution. For the role of
+the noncompact Coulomb branch in supersymmetric quantum mechanics
+see Hori, Kim and Yi \cite[\S3]{hky}.
+
+The two rays above are an elementary comparison. The boundary
+conditions at $m=0$ will reappear in Section~\ref{sec:physics}
+in a scaling limit of an interacting gauge system. There
+one must derive even the choice between reflection and
+transmission. The interpolation by $m$ is ours to choose
+in this example. It gives no prescription for varying a
+membrane Hamiltonian.
+
+For curves we shall need two pieces of information that the
+first column of the table lacks. One is the support to which
+we assigned the count. The other is the preparation on which
+to try \eqref{fixedsource}. We begin with support.
 
 \section{An integral answer for compact threefolds}\label{sec:product}
 
@@ -489,14 +735,310 @@ lost. A common construction over the space of cycles in every
 degree is open. It would have to tell us how the two axes in
 Figure~\ref{axes} are attached.
 
+\section{What can we identify before taking the trace?}\label{sec:gauge}
+
+Suppose that two descriptions of a theory give the same
+number on a surface of genus two. Attach another handle.
+Will they still agree? If the two contributions at genus two
+are $H_1,H_2$, the rule for a semisimple two-dimensional
+topological theory gives at genus three
+\[
+          H_1^2+H_2^2=(H_1+H_2)^2-2H_1H_2.
+\]
+We have to know a product which the first experiment did
+not measure. We shall encounter this problem twice, first
+when comparing descriptions of a gauge theory, then when
+trying to recover a family of curves from its fibres.
+
+\subsection*{One holonomy list in place of two}
+
+Topologically twist a three-dimensional supersymmetric gauge
+theory along $C$ and compactify on a circle. In the Bethe
+description a vacuum is a solution of the exponentiated
+critical point equations for the effective twisted
+superpotential, modulo the Weyl group. Its coordinates include
+the eigenvalues of the complexified holonomy around the circle.
+In the regular case each solution contributes a number $H^{g-1}$
+to the twisted index in a reference background. Adding a handle
+multiplies it by $H$. Increasing an allowed background magnetic
+flux by one unit multiplies it by another number $P$. A match
+of vacua preserving these operators would work simultaneously
+in every genus and for all the allowed changes of flux.
+
+The gauge theory associated to the plane in
+Section~\ref{sec:circles} is the one-flavour ADHM theory.
+It has gauge group $\mathrm U(N)$, one adjoint and one
+fundamental hypermultiplet. Its resolved Higgs branch is
+$\Hilb^N(\C^2)$. Compare it with ABJM theory, with two
+$\mathrm U(N)$ gauge groups at Chern--Simons levels $1,-1$.
+How can one list of $N$ numbers encode two?
+
+On a nonempty Zariski open set of the characters, both systems
+have exactly as many regular vacua as there are partitions of
+$N$. Here we exclude the root and matter divisors and require
+an invertible logarithmic Jacobian. There is a rational
+bijection on unordered spectra preserving the handle and
+three independent flux operators \cite[Thm.~2.2]{gauge}.
+The lift of the fluxes matters. In the ABJM convention of
+that theorem the four integral fluxes sum to $2(g-1)$ and
+the sum of the first two is even.
+
+The surprising step is recovering the two lists. For diagonal
+matrices $X,Y$ write
+\[
+   C(X,Y)_{ij}=\frac1{X_i-Y_j},\qquad
+   K_\tau(X,Y)=C(X,\tau Y)C(X,Y)^{-1}.
+\]
+For holonomy lists $X,D$ the new list is the spectrum of
+$L=K_\tau(X,\mu D)$. We use $\mu,\nu,\tau$ for $m,n,t$
+of \cite[\S3]{gauge}. Replacing one row of the Cauchy
+determinant gives a product over the other list at one
+node. Passing to the column basis does the same for the other.
+
+In the eigenbasis of $L$ the essential constraint from the
+equations is the following. Write $L=XV$ and
+$r(V)=(1-V)(1-\tau V)^{-1}$. Then $LV-\tau VL$ has rank one
+and $Lr(V)$ has spectrum $\nu L$. To see how much this forces,
+choose an eigenvector matrix $G$ for
+$(1-\tau V)^{-1}L(1-V)$ in the order $\nu L$. Rearranging
+the eigenvector equation gives
+\[
+             LG-G(\nu L)=L(VG)-\tau(VG)(\nu L).
+\]
+The common matrix has rank one since
+$(1-\tau V)^{-1}L(1-V)-L$ has rank one. Rescaling the two
+eigenbases makes every entry one on the generic locus.
+We can now divide entry by entry. Thus
+\[
+ G=C(L,\nu L),\qquad VG=C(L,\tau\nu L),\qquad
+ V=K_\tau(L,\nu L).
+\]
+The recovered lists are the spectra of $LV^{-1}$ and
+$\mu^{-1}LV^{-1}r(L)$. In particular nothing in the second
+list can vary freely once the first construction has been
+reversed. Deriving the rank-one constraints, checking the
+remaining equations, excluding additional solutions and
+comparing the Jacobians are separate parts of the theorem.
+
+In rank two the two handle weights, expanded in the counting
+variable, are individually the two stable-pair diagram factors
+\cite[Cor.~9.1]{gauge}. After specializing the product of
+the two normal characters to one, both become
+\[
+          s^2(4-s),\qquad s=2-z-z^{-1},
+\]
+where $z$ is the variable $x$ of that corollary. This is a
+continuation from generic parameters. Substituting directly
+in the Bethe equations forces coincident eigenvalues. In the
+next section $z=-q$ and the equal answers will be the row
+and column of two boxes. The two Bethe vacua label summands
+in a trace. We still have to do a subtraction to ask about
+particles.
+
+\subsection*{A measurement invisible on every fibre}
+
+Return to $x,y,\kappa=\sigma^2$ of Section~\ref{sec:circles}.
+In the normalization of \cite{family} the degree-one answer
+over a point is
+\[
+               H^{g-1}=\left[-\frac{(1-x)(1-\kappa x)}x\right]^{g-1}.
+\]
+It is independent of $y$. Yet in the universal family, after
+dividing by this answer, the degree-two component of the Chern
+character in ordinary cohomology is
+\begin{equation}\label{thetaresponse}
+                  \frac{(1/\kappa-1)y}{(1-y)(1-y/\kappa)}\,\Theta ,
+\end{equation}
+where $\Theta$ is the principal polarization on $B$ and
+the Poincar\'e line is trivialized over a chosen point of $C$.
+This follows by taking the logarithm of the exterior-power
+quotient above and using $c_1(A)=-\Theta$. Which function of
+$y$ could one have differentiated to obtain it?
+
+On the plane side the Bethe equation in degree one and the
+insertion for one unit of topological flux are
+\[
+           -y\,\frac{Z-1/\kappa}{1-Z}=1,\qquad P=-\sigma Z .
+\]
+Solve before differentiating. With $D=y\partial_y$ at fixed
+$x,\sigma$ we find
+\[
+ Z=\frac{1-y/\kappa}{1-y},\qquad
+ -D\log P=\frac{y}{\kappa-y}-\frac{y}{1-y}.
+\]
+This is exactly the coefficient in \eqref{thetaresponse}.
+The whole answer comes from motion of the vacuum. Conversely
+the family cannot tell us the sign of $P$ or indeed any
+factor independent of $y$.
+
+The general result \cite[Thm.~2.1]{family} assigns to each
+Young diagram $\lambda$ of size $N$ a regular vacuum. On the
+rigidified Picard variety its contribution to the Chern
+character in cohomology is
+\begin{equation}\label{familycharacter}
+         H_\lambda^{g-1}e^{\Theta R_\lambda},\qquad
+         R_\lambda=-D\log P_\lambda .
+\end{equation}
+For example, in the plane presentation let $B_{ij}$ be the
+logarithmic derivative of the $i$th Bethe equation's left
+side with respect to the $j$th root, the right side being one.
+Each left side contains one factor of $y$. The derivatives of
+the log roots are therefore $-B^{-1}\mathbf1$. The flux is
+proportional to the product of the roots, with constant
+independent of $y$,
+so $R_\lambda=\mathbf1^{\mathsf T} B^{-1}\mathbf1$.
+This explains the response on the gauge side. On the geometric
+side the fixed pair gives a collection of effective divisors
+on $C$. Temporarily order their points. Taking the logarithm
+leaves connected products of diagonals on powers of $C$.
+Each redundant identification contributes the self-intersection
+factor $-c_1(K_C)$, so two such identifications give zero.
+The trees give a stationary value, the graphs with one cycle
+a determinant. One derivative of the stationary value gives
+the logarithm of the flux up to a constant. When taking the
+next derivative one has to differentiate the stationarity
+equations themselves. This is where the inverse enters
+\cite[\S\S5--6]{family}.
+
+More precisely let $S$ be smooth projective, keep $C$ fixed
+and write $\pi:C\times S\to S$, $K=c_1(K_C)$ and
+$\ell=c_1(L)-K/2$ for a line $L$ of relative degree $g-1$.
+In the rational Chow ring of $S$ the exponent replacing
+$\Theta R_\lambda$ is
+\[
+   \pi_*\sum_{j\ge1}\left(
+    \frac{\ell^{j+1}}{(j+1)!}D^j\log P_\lambda+
+    \frac{K\ell^j}{2j!} D^j\log H_\lambda\right).
+\]
+Only finitely many terms survive. In cohomology on the
+rigidified Picard family $\ell$ is mixed of bidegree $(1,1)$
+on curve and base. Thus $K\ell=\ell^3=0$ and
+$\pi_*\ell^2/2=-\Theta$, giving \eqref{familycharacter}.
+The two presentations use the two iterated expansions of
+elements of $\operatorname{Frac}(\Q(\sigma)[[x,y]])$.
+The sum has coefficients in $\Q(\sigma,x,y)$. This argument
+with Chern characters would by itself leave open the integral
+assertion in \eqref{eq:exchange}.
+
+Can one detect a difference between two responses without
+a label on either vacuum? In genus two divide the sum of
+two terms of \eqref{familycharacter} by $H_1+H_2\ne0$. Put
+$w_i=H_i/(H_1+H_2)$. Since $\int_B\Theta^2/2=1$, expansion
+through the quadratic term gives
+\begin{align*}
+ \int_B\log\big(w_1 e^{\Theta R_1}+w_2 e^{\Theta R_2}\big)
+   &= w_1 R_1^2+w_2 R_2^2-(w_1R_1+w_2R_2)^2\\
+   &=w_1w_2(R_1-R_2)^2 .
+\end{align*}
+This quantity is unchanged if the same term is added to both
+responses. The weights need not be positive. For nonzero
+weights the test detects unequal responses even if we cannot
+separate the two summands experimentally. To use it as a
+physical prediction one would have to derive the coupling to
+the varying line, the measure and the completeness of the
+vacuum sum independently.
+
+\subsection*{Does the order of the measurements survive?}
+
+There is a different test of mirror symmetry on the round
+three-sphere. Insert operators at successive points of a great
+circle. For one link of the mirror necklace write $X,Y$ for
+the two oppositely oriented matrices of fields in the
+normalization of \cite[\S5.2]{sphere}. At rank two the
+normalized expectations are
+\[
+ \tau_H((\Tr X)^2\det Y)=\tfrac12,\qquad
+ \tau_H((\Tr X)\det Y\,(\Tr X))=-\tfrac12 .
+\]
+Indeed a trace can contract only with a diagonal entry of
+$Y$. There are two assignments to $Y_{11}Y_{22}$, each
+giving $(1/2)^2$ in the first word. In the second, one
+contraction in each assignment is reversed. In the dual
+description the two unit magnetic shifts have to occur on
+different colours to cancel the determinant shift. Keeping
+only the total magnetic charge would allow spurious terms.
+
+At zero masses and Fayet--Iliopoulos parameters, for $L$
+flavours and rank $n$, the normalized two-point function
+of a monopole with one unit in each of $k$ distinct colours
+agrees with that of the $k$th exterior character of the
+winding matrix of the mirror necklace. This is the comparison
+proposed by Komatsu, Lee and Patel \cite{klp}. It holds for
+$n,L\ge1$, $0\le k\le n$. For one link the equality extends
+to all ordered words in the exterior characters of both
+orientations \cite[Thms.~2.1 and 5.1]{sphere}.
+The change from two insertions to a word matters. It tests
+composition, including the sign just computed. These
+localized sphere correlators concern a different observable
+from the twisted index on $C\times S^1$. Neither comparison
+has yet supplied a normalizable wavefunction for the double.
+
 \section{Removing the contribution of one particle}\label{sec:assembly}
 
-A term of charge two can arise from two particles of charge one,
-from the second winding of a particle of charge one, or from a new
-particle. This language comes from the Gopakumar--Vafa interpretation
-of the topological string \cite{gv,dw}. There is a precise algebraic
-operation that removes what charge one already predicts. It can
-be performed whether or not there are particles behind the answer.
+\subsection*{How can a cover have too small a genus?}
+
+In five dimensions the massive little group has double cover
+$\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R$. In the
+Gopakumar--Vafa formula one retains a left spin character
+and traces over the right spin. A right multiplet of spin
+$j_R$ contributes $(-1)^{2j_R}(2j_R+1)$. At the same left
+spin, one right doublet and two right singlets are invisible
+together. This loss of information takes place even among
+perfectly normalizable particles. Section~\ref{sec:unit}
+illustrates a second loss possible when defining a trace in
+infinite volume.
+
+Keep only positive multiples of the primitive class under
+discussion, recorded by $Q$. In the conventional genus basis
+the contribution of the particles to the connected free energy
+has the form \cite[eq.~(3.2)]{gv}, \cite{dw}
+\begin{equation}\label{winding}
+   \log Z=\sum_{d\ge1}\sum_{h\ge0} n_d^h
+           \sum_{k\ge1}\frac{Q^{kd}}k
+                    \big(2\sin(ku/2)\big)^{2h-2}.
+\end{equation}
+Here $u$ is the graviphoton parameter, $n_d^h$ are the signed
+coefficients of the spin trace and $Z$ is normalized to start
+with one. The universal centre-of-mass factor accounts for
+the inverse square. The integer $k$ counts windings of a
+worldline around the space-time circle. A particle of charge
+one going round twice and a particle of charge two going round
+once carry the same power of $Q$. Taking the logarithm removes
+the disconnected pair. It leaves both of these histories.
+
+Apply this prescription to one local genus-two factor with
+$n_1^2=1$ and all other $n_1^h=0$. Set
+$s=4\sin^2(u/2)$. The particle going round twice contributes
+\[
+                \tfrac12(2\sin u)^2=2s-\tfrac12s^2.
+\]
+The first term has order $u^2$. But a connected cover of
+degree two cannot have genus two. Even an unramified one has
+genus three. Contracted components cannot lower this bound.
+Where can the $2s$ go?
+
+This is the puzzle at the end of \cite[\S4.2]{gv}. Gopakumar
+and Vafa discuss multiply wrapped membranes, explain the
+difficulty with a calculation using flat connections alone
+and point to normal deformations. To cancel the forbidden
+term the charge-two trace must start with $-2s$. The first
+allowed term in the connected series provides a check.
+There are $2^4-1$ connected unramified double covers, one
+for each nonzero two-torsion point of the Jacobian. Each
+has two deck transformations. The coefficient $15/2$ of
+$s^2$ in the connected calculation below leaves
+$15/2+1/2=8$ in the charge-two trace. The coefficients $-2,8$
+already appear in Bryan and Pandharipande
+\cite[Thm.~1.9, Lemma~1.11 and Table~2]{bps}.
+
+There will be a \emph{second} minus two, in genus four.
+Only this one changes when we change the action on the
+normal directions. The two calculations separate the
+cancellation required by winding from the question of
+which curves we have assigned to this factor. We can make
+the subtraction in \eqref{winding} for a single factor
+without knowing whether the space-time theory assigns it
+a separate Hilbert space.
 
 \subsection*{A calculation with two boxes}
 We change variables to the character convention used below.
@@ -657,8 +1199,11 @@ Do this before specialization. Taking $y_i=-t$ now gives
 equivalent by inversion to the pair specialization $u_i=-t$.
 The two reduced answers differ by $2(t+t^{-1})+4$.
 Thus the old formula contains enough information to recover
-both answers. The remaining question is which one a given
-space of states realizes.
+both answers. At $q=t=1$ the two Laurent polynomials give
+$10$ and $2$. The second is a signed sum and need not count
+two states. At $t=-1$ even their difference disappears for
+\emph{every} $q$. Deciding which specialization a particular
+state space realizes requires another calculation.
 
 \subsection*{From a sheaf to a pair of commuting fields}
 A sheaf finite over $C$ can be described by its direct image $E$
@@ -1265,42 +1810,17 @@ a closed wrapped membrane prepares will remain.
 
 \section{Which states survive at threshold?}\label{sec:physics}
 
-In the Gopakumar--Vafa picture an M2-brane wrapped on a curve
-gives a particle in five dimensions. Supersymmetry singles out
-states saturating a mass bound, the BPS states. Their protected
-spin trace enters the topological string after compactification on
-a circle. The worldline of a single particle can wind several
-times around that circle. This is why one expects a multiple-cover
-operation on the trace of a single particle \cite{gv,dw}. It is
-also why extracting the coefficient of $Q^2$ without subtracting
-the contribution predicted by $Q$ would give the wrong question.
-
-\subsection*{The threshold test}
-Take the two triplets of \eqref{ten}. Their proposed realization is
-in a framed problem at positive resolution parameter. To call
-them bound states of the wrapped curve, remove common translation
-and specify a physical supercharge, its domain, the gauge
-projection and the action whose trace is to be taken. If $H_{\rm rel}$
-is the resulting nonnegative relative Hamiltonian, a state at
-threshold has to lie in $\ker_{L^2}H_{\rm rel}$. A normalized
-sequence of wavefunctions can have energy tending to zero while
-its entire mass leaves every compact set.
-
-A useful test on any fixed compactly supported relative probe $f$
-is
-\[
-         \lim_{\beta\to\infty}
-             \langle f,e^{-\beta H_{\rm rel}}f\rangle
-                     =\|P_{\ker H_{\rm rel}}f\|^2 .
-\]
-This follows immediately from the spectral theorem. The test
-detects a nonzero component of a normalizable state even when
-the continuous spectrum begins at zero. One vanishing matrix
-element cannot exclude a state orthogonal to the probe. An
-integrated relative heat trace, with a subtraction at infinity,
-can retain a boundary contribution even when all such matrix
-elements vanish. The boundary condition must come from the
-physical problem if that contribution is to be predictive.
+The two nonzero Higgs weights in \eqref{ten} account
+for six states. We can put them to a test in a gauge
+theory with a framing. Keep the Hamiltonian and inner
+product of that theory and vary one binding parameter.
+After switching it off we can make three measurements.
+Does a state have a component in the new kernel, as in
+\eqref{fixedsource}? If the state travels to infinity,
+can we tell which triplet we started with? What would an
+integrated trace see of this motion? The first two questions
+have answers in this model. For the third we can compute
+a contribution in a scaling limit.
 
 \subsection*{Following one state}
 
@@ -1429,6 +1949,19 @@ The expectation in the prepared state is the strictly decreasing
 Laplace transform of $\nu$. Neither calculation gives the full
 continuum contribution of the gauge theory.
 
+We can now say precisely how much of Section~\ref{sec:unit}
+has recurred. The two copies of the Neumann--Dirichlet
+difference there were on separate rays. Here the two
+copies come from the two components on \emph{one} ray.
+A detector extending to $R$ in the limiting coordinate
+again sees $\operatorname{erf}(2R/\sqrt\beta)$. No fixed
+portion of the unit remains at late times, and no constant
+wave on the ray is normalizable. To pass from this calculation
+to a trace of the full system one would have to control
+all other channels and justify integrating a scaling limit
+over an unbounded region. Convergence of the probability
+law for a prepared state does neither.
+
 \subsection*{Which cycle did we prepare?}
 So far we have restricted to $\mathrm{Sp}(2)$-invariants.
 Remove this restriction, keeping the framing and the same
@@ -1498,6 +2031,16 @@ the overlap, $H_0 W_0=0$, and time evolution is unitary.
 With coherent references these four overlaps recover relative
 amplitudes. Even a small ball suffices if the calibration is known.
 
+Two signs enter here \cite[\S\S2.2, 3.2]{neutral}. The central
+element $z_C$ of the twisted rotation group $\mathrm{SU}(2)_C$
+anticommutes with the supercharge. All ten states are even
+under $z_C$. Its product with the centre $-1$ of the handle
+group $\mathrm{Sp}(2)$ gives fermion parity up to an overall
+sign. Thus the triplets and singlets have opposite fermion
+parity. Coherent preparation across the two sectors requires
+a parity reference, for example a spectator fermion. The
+four cycle amplitudes alone have a common parity.
+
 There is a qualification to the comparison with the filtration
 in Section~\ref{sec:ten}. For the cohomological transport of
 \cite[\S7.1]{neutral}, the classes of bounded norm modulo
@@ -1507,9 +2050,60 @@ triplets. Parallel transport itself keeps every norm constant.
 To recover a filtration from physics we must explain which
 transport is prescribed.
 
+\subsection*{Where is the energy if the state stays bound?}
+
+Choose a unit vector in the ten-dimensional kernel at $\zeta>0$.
+Switch to zero. Its mean energy is $\zeta^2$. This gives
+exactly the same reading for a state which escapes and
+for one which stays. Which events carry the mean?
+
+Write $\nu_v(B)=\|\mathbf1_B(H_0)v\|^2$. For the initial
+state $u$, $Q(0)u=-\zeta c u$. Commute $Q(0)$ through each
+spectral projection of its square and take the squared norm.
+One obtains \cite[\S3.1]{neutral}
+\begin{equation}\label{bias}
+                E\,d\nu_u(E)=\zeta^2\,d\nu_{cu}(E).
+\end{equation}
+Thus acting once by a fermion without changing the position
+density converts a fraction of \emph{energy} into an ordinary
+probability. For a triplet the distribution computed above
+gives, on putting $E=\zeta^2 v^2$,
+\[
+  \lim_{\zeta\downarrow0}\frac{1}{\zeta^2}
+           \int_0^{\zeta^2} E\,d\nu_u(E)
+     =\frac4\pi\int_0^1\frac{v^2\,dv}{(1+v^2)^2}
+     =\frac12-\frac1\pi .
+\]
+More than half the readings are below the mean. They account
+for less than half the energy.
+
+Now take a parallel neutral state $u_\zeta$ tending in norm
+to $u_0$. Almost every reading in the limit is zero. The
+normalized energy measure, on the other hand, converges in
+total variation to $\nu_{cu_0}$. Indeed its distance to that
+measure is at most $2\|u_\zeta-u_0\|$ by \eqref{bias}.
+Under the central rotation $z_C$ the state $cu_0$ is odd
+and the kernel at zero is even.
+So the limiting energy measure gives zero mass to zero.
+The fraction of energy in \emph{any} window shrinking to
+zero tends to zero.
+
+One can even estimate the rarity of the positive readings.
+Choose a fixed band $0<l<h<\infty$ carrying positive mass
+for $\nu_{cu_0}$. Divide \eqref{bias} by $E$ on that band.
+The probability there is bounded below by a positive
+constant times $\zeta^2$. The total probability of a positive
+reading is at most $\|u_\zeta-u_0\|^2$, which by the convergence
+estimate of \cite[Thm.~2.1]{neutral} is $o(\zeta^{2b})$
+for every $0<b<1$. Hence this probability is
+$\zeta^{2+o(1)}$. Its leading constant is unknown.
+The rare positive readings carry the entire mean. This
+argument needs no choice of an outgoing channel for the
+neutral states.
+
 \subsection*{How long must one wait to see only ground states?}
 
-Return to the heat operator in the threshold test. Its limit
+Return to the heat operator in \eqref{fixedsource}. Its limit
 was taken on a \emph{fixed} vector. What if the measurement
 itself reaches farther out as we wait? This issue already arises
 on the resolved Hilbert square, with its Eguchi--Hanson metric
@@ -1555,7 +2149,9 @@ the Hilbert space after removal of the cutoff. For a nonincreasing
 cutoff the limiting amplitude passes from $1/72$ to $1/36$ as
 $\beta/(4L^2)$ runs from zero to infinity. Projecting first
 onto the ground states doubles this matrix element between two
-ground states.
+ground states. The correction has a sign because this is
+a transition amplitude. It is neither a probability nor
+a correction to a particle multiplicity.
 
 \subsection*{Can two branches bind at their intersection?}
 
@@ -1682,14 +2278,9 @@ of circle are three different conclusions.
 
 \section{Two objects with the same critical value}\label{sec:fan}
 
-What sort of measurement can assign individual labels when
-symmetry leaves a choice? Equivariant quantum geometry gives an
-example where we know both the objects and a measurement that
-separates them. If a symmetry exchanges two critical points with
-the same critical value, can we tell which object is attached to
-each point? We explain first why this question arises at a
-two-point collision. A second example shows how one divisor
-can settle the assignment even when all the scalar periods agree.
+Before we leave the question of how to tell two states
+apart, consider a geometric example in which we know which
+measurement to make. Even all the scalar periods can agree.
 
 On the mirror of the square $\PP^1\times\PP^1$ take
 \[
@@ -1720,62 +2311,36 @@ because both cohomology groups of $\OO_{\PP^1}(-1)$ vanish.
 Thus the same critical value can conceal two different answers
 to the geometric question of which projection kills an object.
 
-\subsection*{Why the square appears in a collision}
-The centred two-point surface $T^*\PP^1$ of Section~\ref{sec:dirac}
-occurs as a central fibre in a threefold
-$\Tot_{\PP^1}(\OO(-1)\oplus\OO(-1))$. Contracting its zero section
-gives the ordinary threefold double point. There are two small
-resolutions. The exceptional divisor of their common blowup is
-exactly the square, and its two projections are the maps above.
-Its normal line in the blowup is $\OO(-1,-1)$. Replacing this
-neighbourhood by the total space of the canonical bundle of the
-square would change the problem.
-
-The critical value is insensitive to the exchange of the two
-rulings. Naming a projection is precisely the extra information
-needed to tell the objects apart. It plays the role of choosing
-a calibrated probe in Section~\ref{sec:physics}.
+Why this square? The centred two-point surface $T^*\PP^1$
+of Section~\ref{sec:dirac} occurs as a central fibre in
+$\Tot_{\PP^1}(\OO(-1)\oplus\OO(-1))$. Contract the zero
+section to get the ordinary double point. In the common
+blowup of its two small resolutions the exceptional divisor
+is the square with just these ruling maps.
 
 \subsection*{A test away from the square}
-On the mirror of the plane blown up at the three torus fixed
-points take $W=\sum_{i=1}^3(x_i+x_i^{-1})$ with $x_1x_2x_3=1$.
-The six critical points give just three values, $6,-2,-3$, of
-multiplicities $1,3,2$. All lie on the compact torus, where $W$
-is real. Jerby's degeneration \cite{jerby} gives the underlying
-collection of line bundles. Fan symmetry gives equivariance and
-orthogonality within a block of equal values
-\cite[Thm.~14.1]{fan}. What distinguishes the two objects over
-$-3$?
+Blow up the plane at the three torus fixed points. Its mirror
+$W=\sum_{j=1}^3(x_j+x_j^{-1})$, with $x_1x_2x_3=1$, has two
+minima on the compact torus, at $x_j=\omega$ for all $j$
+and at their inverses, where $\omega=e^{2\pi i/3}$. Inversion
+preserves $W$ and the logarithmic volume form, so even the
+scalar periods over the two vanishing disks agree.
+For the collection of line bundles and the effect of the
+symmetry see \cite{jerby}, \cite[Thm.~14.1]{fan}.
 
-Write $H$ for the pullback of a line in the plane and
-$E_i$ for the three exceptional divisors. Blowing down the
-other three disjoint exceptional curves gives a second plane,
-with $H'=2H-E_1-E_2-E_3$. The involution exchanging the planes
-acts on the mirror by inversion. It exchanges the two minima,
-preserving both $W$ and the logarithmic volume form. Thus even
-the scalar periods over their vanishing disks agree as functions.
-
-The difference $H'-H$ changes sign. With the ray $x_i$
-corresponding to $H-E_j-E_k$ and $x_i^{-1}$ to $E_i$, this
-class has values
-\[
- x_i-x_i^{-1}=
- \begin{cases}
-    i\sqrt3 & x_1=x_2=x_3=\omega,\\
-   -i\sqrt3 & x_1=x_2=x_3=\bar\omega,
- \end{cases}
- \qquad \omega=e^{2\pi i/3}.
-\]
-A sign still has to be fixed. With $R=H'-H$ the normalized
-Gaussian factor on the negative imaginary axis is $-1/\sqrt3$.
-The two insertions thus give $-i$ and $i$. Their difference
-$-2i$ agrees with the pairing of $iR$ with $R$, since $R^2=-2$.
-This fixes the order in the Gamma class comparison of
-\cite[Thm.~1.1]{hexagon}.
-
-Thus with positive ranks and $-\pi<\arg z<0$ the two labels
-are respectively $\OO(H'),\OO(H)$. In the upper half-plane
-exchange the two and dualize.
+Let $H$ be the pullback of a line and $E_j$ the exceptional
+divisors. Contracting the other three disjoint exceptional
+curves gives a second plane with $H'=2H-\sum E_j$.
+Inversion exchanges the planes. Its anti-invariant class
+$R=H'-H$ is represented by $x_j-x_j^{-1}$ when $x_j$
+corresponds to $H-E_k-E_l$ and $x_j^{-1}$ to $E_j$,
+with $\{j,k,l\}=\{1,2,3\}$. The two values are $i\sqrt3$
+and $-i\sqrt3$. The Gaussian normalization $-1/\sqrt3$
+on the negative imaginary axis makes the difference $-2i$,
+the pairing of $iR$ with $R$. This fixes the order in
+\cite[Thm.~1.1]{hexagon}. With positive ranks and
+$-\pi<\arg z<0$ the labels are $\OO(H'),\OO(H)$ respectively.
+In the upper half-plane exchange them and dualize.
 
 The period with $R$ inserted changes sign under the very
 symmetry that made the scalar periods equal. The same
@@ -2011,7 +2576,7 @@ only a conic in a four-dimensional space. A theory assigning
 states to one curve and its multiples has to say what happens
 when a path in the space of supports leaves that conic.
 
-\section{What would the membrane have to explain?}
+\section{What would the membrane have to explain?}\label{sec:closed}
 
 In Section~\ref{sec:physics} we started with a prepared
 state and asked for a measurement. Suppose instead that
@@ -2028,22 +2593,93 @@ only records the homology class. In the pencil of the preceding
 section the conic and its complement have the same charge.
 A mechanism distinguishing them must do more than measure it.
 
-\subsection*{A question with two possible answers}
-Set $t=-1$ as in Section~\ref{sec:ten}. In the reduced character
-the genus-four contribution is $-2s^2$. After restoring the common factor $s$,
-does the genus-four term $-2s^3$ survive in the relative
-square-integrable index of two wrapped membranes, with charges
-and boundary conditions specified independently of the answer?
-Recovering this coefficient would be a first test. To establish
-survival of the proposed triplets one must also find a spatial
-spin-one representation at \emph{each} of Higgs weights $1$ and
-$-1$ in the odd relative kernel, with the predicted multiplicities.
-One could then ask how these states are transported as the support
-moves. If the relative kernel is empty in the required sector,
-one can instead ask whether a derived continuum term or a
-redistribution over other supports gives the same protected total.
-These alternatives make different assertions about the states,
-even when they produce the same number.
+\subsection*{Which part of the answer is a particle?}
+
+There is a numerical target small enough to write down
+without a choice of physical model. Set $t=-1$ as in
+Section~\ref{sec:ten}. Restore the common factor $s$.
+In the opposite-weight factor we have
+\[
+  \underbrace{-2s+8s^2-2s^3}_{\text{after charge-one subtraction}}
+   =\underbrace{-2s(q^2+1+q^{-2})}_{\text{two triplets}}
+     +\underbrace{4s}_{\text{four singlets}} .
+\]
+The first minus two is required by winding. The last is
+sensitive to support. In this refinement every bit of the
+genus-four coefficient comes from the six states which
+escape in the framed model. Keeping the four alone would
+give $4s$. Even the cancellation of the forbidden genus-two
+term would fail. What would make this a test for closed
+wrapped membranes?
+
+First fix the theory independently of this equality. We
+need the supercharge for relative motion, the gauge constraint,
+the inner product, the domain at collisions and at infinity,
+and the map from space-time rotations and internal symmetries
+to the two gradings. In particular the identification of a
+Higgs weight with a sign in a trace is part of the proposal
+to be checked. Sending the resolution parameter to zero in
+a theory with a fundamental multiplet leaves that multiplet
+in the theory. Even a solution of its scattering problem
+cannot alone justify removing it.
+
+Here are three ways a comparison could turn out.
+
+\emph{The proposed particles bind.} Look for a spatial
+spin-one representation at each of the two weights $+1,-1$
+in the relative kernel. Each must enter the trace with
+a minus sign relative to a singlet at weight zero. In
+\eqref{ten} this sign comes from $t^\mu$ at $t=-1$.
+Identifying it with physical fermion parity up to a common
+sign requires an argument in the closed theory.
+One possible measurement uses several fixed
+normalizable sources $f_a$ of specified quantum numbers.
+By \eqref{fixedsource} and polarization,
+\[
+    G_{ab}=\lim_{\beta\to\infty}
+        \langle f_a,e^{-\beta H_{\rm rel}}f_b\rangle
+           =\langle\Pi_0 f_a,\Pi_0 f_b\rangle .
+\]
+The rank measures the dimension spanned by their projections.
+Three independent projections transforming together as a
+triplet in each sector give a lower bound. To establish
+multiplicities one also needs an upper bound. Vanishing for
+a dense set of sources excludes a kernel in that sector.
+Vanishing for a favoured geometric preparation alone may
+merely tell us that it misses the state.
+
+\emph{A term comes from the continuum.} If these projections
+vanish, compare the physical trace with a spatial cutoff to
+the trace taken after projection. Derive the subtraction at
+large separation from the asymptotic dynamics and compute
+the signed density in the specified spin sectors. A residual
+term would have to reproduce the missing character, including
+the lower powers of $s$ which accompany $-2s^3$. The unit in
+\eqref{pairedrays} shows how these orders of limits can differ.
+It supplies neither the sign nor the size of such a difference
+for membranes. In particular the heat integral on one limiting
+ray is insufficient evidence for a six-state correction to a
+gauge index.
+
+\emph{Only the larger sum has a physical meaning.} Allow
+the support to move in the class of the double. A local
+assignment can lose a contribution which is present over
+another support, as in \eqref{transfer}. In this case try
+to transport the proposed preparations across a family and
+measure how the separate contributions change while computing
+the total independently. The pencil in Section~\ref{sec:global}
+shows how many supports a calculation restricted to doubled
+curves might omit.
+
+The mechanisms can coexist. There is also the possibility
+that the proposed physical trace fails the comparison.
+Supersymmetry alone does not guarantee that a regulated
+trace is unchanged when the continuous spectrum reaches
+zero. Nor does the Gopakumar--Vafa expansion of a compact
+answer impose such a conservation law on an individual
+factor. A nonzero boundary term in a particular regulator
+would call for an explanation of its relation to the
+space-time amplitude before one used it in \eqref{winding}.
 
 There is a mathematical version of the question which can be
 pursued independently. Construct an object over the space of
@@ -2062,6 +2698,10 @@ associated with exchanging the two pairs of normal directions.
 An explanation of \eqref{eq:exchange} in these terms should
 already recover the theta class in degree one. A calculation
 of the numerical indices on every fibre could miss it.
+Section~\ref{sec:gauge} supplies the flux derivative on each
+vacuum. Can we derive the coupling to a varying normal line
+from mirror symmetry itself and recover the integral class
+before taking the Chern character?
 
 Which three-dimensional theory supplies the states? One
 possibility is a correspondence between the wrapped-membrane
@@ -2090,9 +2730,9 @@ class map of Section~\ref{sec:dirac} along it. Which line of
 the twelve singlets does it kill? Can the geometry of the
 curve single out this line before we solve the Dirac equation?
 
-We began with a curve that could not move. Its double could
-move, and the two ways it could move accounted for the first
-difference between two rules of counting. Now mark a one-cycle on the original curve.
+We began with a count of one. The question that distinguished
+the two answers was where to look for that one at late times.
+For the genus-two curve we can ask more. Mark a one-cycle on it.
 Once we have calibrated the preparation in the framed theory,
 an observer in a small region can recover the label even at
 threshold. Could a membrane wrapped on the curve tell that
@@ -2103,10 +2743,18 @@ observer how to set up the experiment?
 \setlength{\itemsep}{0pt}
 \setlength{\parskip}{0pt}
 \raggedright
+\bibitem[BF05]{robin} J.~D.~Bondurant and S.~A.~Fulling,
+\emph{The Dirichlet-to-Robin transform}, J. Phys. A \textbf{38}
+(2005), 1505--1532. \arx{math-ph/0408054}.
+
 \bibitem[BFK19]{bfk} M.~Bullimore, A.~E.~V.~Ferrari and H.~Kim,
 \emph{Twisted indices of 3d $\mathcal N=4$ gauge theories and enumerative
 geometry of quasi-maps}, J. High Energy Phys. (2019), no.~7, 014.
 \arx{1812.05567}.
+
+\bibitem[BP01]{bps} J.~Bryan and R.~Pandharipande,
+\emph{BPS states of curves in Calabi--Yau $3$-folds},
+Geom. Topol. \textbf{5} (2001), 287--318. \arx{math/0009025}.
 
 \bibitem[BP08]{bp} J.~Bryan and R.~Pandharipande,
 \emph{The local Gromov--Witten theory of curves}, J. Amer. Math. Soc.
@@ -2127,6 +2775,10 @@ Adv. Theor. Math. Phys. \textbf{20} (2016), 1--133. \arx{1411.7108}.
 \emph{M-theory and topological strings--II}, preprint, 1998.
 \arx{hep-th/9812127}.
 
+\bibitem[HKY15]{hky} K.~Hori, H.~Kim and P.~Yi,
+\emph{Witten index and wall crossing}, J. High Energy Phys.
+(2015), no.~1, 124. \arx{1407.2567}.
+
 \bibitem[IKQSS15]{iqbal} A.~Iqbal, A.~Z.~Khan, B.~A.~Qureshi,
 K.~Shabbir and A.~Shehper,
 \emph{Topological field theory amplitudes for $A_{N-1}$ fibration},
@@ -2144,6 +2796,10 @@ preprint, 2013. \arx{1310.2436}.
 \bibitem[KM24]{km} T.~Kinjo and N.~Masuda,
 \emph{Global critical chart for local Calabi--Yau threefolds},
 Int. Math. Res. Not. IMRN (2024), no.~5, 4062--4093. \arx{2112.10052v2}.
+
+\bibitem[KLP26]{klp} S.~Komatsu, E.~Lee and C.~Patel,
+\emph{Matrix theory from holography II: Beyond counting},
+preprint, 2026. \arx{2611.06999}.
 
 \bibitem[MT18]{mt} D.~Maulik and Y.~Toda,
 \emph{Gopakumar--Vafa invariants via vanishing cycles},
@@ -2178,6 +2834,10 @@ Invent. Math. \textbf{178} (2009), 407--447. \arx{0707.2348}.
 \bibitem[Par25]{pardon} J.~Pardon,
 \emph{Universally counting curves in Calabi--Yau threefolds},
 preprint, 2025. \arx{2308.02948v3}.
+
+\bibitem[Pio15]{pioline} B.~Pioline,
+\emph{Wall-crossing made smooth}, J. High Energy Phys.
+(2015), no.~4, 092. \arx{1501.01643}.
 
 \bibitem[RW97]{rw} L.~Rozansky and E.~Witten,
 \emph{Hyper-K\"ahler geometry and invariants of three-manifolds},
@@ -2318,6 +2978,18 @@ preprint, 2026. \zen{25418542}.
 \bibitem[W26ag]{norms} B.~J.~Wuebben,
 \emph{Witten deformation and the determinant class on a genus-two double},
 preprint, 2026. \zen{25635771}.
+
+\bibitem[W26ah]{gauge} B.~J.~Wuebben,
+\emph{A correspondence between ADHM and ABJM Bethe vacua},
+preprint, 2026. \zen{25692891}.
+
+\bibitem[W26ai]{family} B.~J.~Wuebben,
+\emph{A Bethe formula for the stable-pair index in families of balanced
+local curves}, preprint, 2026. \zen{25698846}.
+
+\bibitem[W26aj]{sphere} B.~J.~Wuebben,
+\emph{Exterior powers and ordered sphere correlators in three-dimensional
+mirror symmetry}, preprint, 2026. \zen{25700959}.
 
 \end{thebibliography}
 \end{document}

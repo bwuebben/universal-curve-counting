@@ -714,21 +714,21 @@
     },
     {
       "slug": "what-belongs-to-a-curve",
-      "title": "What belongs to a curve? Multiple covers, circle exchange and elementary states",
+      "title": "What belongs to a curve? Curve Counting, Wrapped Membranes and the Fate of BPS States",
       "author": "Bernd Johannes Wuebben",
       "orcid": "0009-0002-4588-3284",
       "date": "2026-12-23",
       "revision_date": "2026-12-28",
       "status": "Preprint",
       "pdf": "what_belongs_to_a_curve/main.pdf",
-      "pages": 29,
-      "sha256": "0f2f69585ef9fd9941304a94961ed431d2ad9559c3fe0f7692c355d1b0f60427",
+      "pages": 37,
+      "sha256": "99b5b86c4a72998627a9498ba179c87a64e4ddaa1951988a42ab87f07d6033c7",
       "doi": "10.5281/zenodo.25583592",
       "concept_doi": "10.5281/zenodo.25583592",
-      "version_doi": "10.5281/zenodo.25735329",
+      "version_doi": "10.5281/zenodo.25735949",
       "archive_url": "https://doi.org/10.5281/zenodo.25583592",
       "website_url": "https://bwuebben.github.io/papers/what-belongs-to-a-curve/",
-      "version": "4.0"
+      "version": "5.0"
     },
     {
       "slug": "hitchin-dirac-three-points",

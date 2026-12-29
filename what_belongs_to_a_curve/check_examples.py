@@ -1,4 +1,4 @@
-"""Reproduce the two-box examples. Run with uv run --no-project --with sympy python check_examples.py."""
+"""Reproduce the survey examples. Run with uv run --no-project --with sympy python check_examples.py."""
 from sympy import symbols, Integer, expand, factor, cancel
 
 def disk_coefficient(pair, c, other, k):
@@ -164,3 +164,72 @@ massless = full.subs({u:-1/t,v:-1/t})
 assert cancel(massless-pair) == 0
 assert cancel(balanced-massless-2*(t+1/t)-4) == 0
 print("The two specializations of the rank-one partition function agree at t=-1.")
+
+# Fifth edition. The heat kernels below include the constant potential m**2/4.
+from sympy import exp, erf, erfc, log
+import mpmath as mp
+r, rp, beta, R = symbols("r rp beta R", positive=True)
+m = symbols("m", real=True)
+def G(a):
+    return exp(-a**2/beta - beta*m**2/4)/sqrt(pi*beta)
+
+def F(a):
+    return exp(-m*a)*erfc(a/sqrt(beta)-m*sqrt(beta)/2)/2
+
+def vanishes(expr):
+    assert simplify(expand(expr)) == 0, expr
+
+vanishes(diff(F(r),r)+G(r)+m*F(r))
+even = G(r-rp)+G(r+rp)+2*m*F(r+rp)
+odd = G(r-rp)-G(r+rp)
+vanishes((diff(even,r)+m*even).subs(r,0))
+vanishes(odd.subs(r,0))
+for K in (even, odd):
+    vanishes(4*diff(K,beta)-diff(K,r,2)+m**2*K)
+vanishes((even-odd).subs(rp,r)+diff(F(2*r),r))
+vanishes((F(0)+F(0).subs(m,-m)).rewrite(erf)-1)
+vanishes(2*(F(0)-F(2*R)).subs(m,0).rewrite(erf)-erf(2*R/sqrt(beta)))
+
+# Independently integrate the image correction in its original variable.
+with mp.workdps(38):
+    for mass,time,radius in [(0,1,2),(1,2,3),(2,1,1),(1,7,1)]:
+        both = mp.mpf(0)
+        for signed in (mass,-mass):
+            def endpoint(a):
+                return mp.quad(lambda v: mp.exp(signed*v-(a+v)**2/time-time*signed**2/4),
+                               [0,mp.inf])/mp.sqrt(mp.pi*time)
+            both += endpoint(0)
+            analytic = (F(0)-F(2*radius)).subs({beta:time,m:signed}).evalf(36)
+            assert abs(endpoint(0)-endpoint(2*radius)-mp.mpf(str(analytic))) < mp.mpf('1e-31')
+        assert abs(both-1) < mp.mpf('1e-31')
+print("Two rays: heat equations, domains, cutoff identity and opposite signs agree.")
+
+# A flux derivative and the quadratic term on the genus-two Jacobian.
+kap, y, H1, H2, R1, R2, theta = symbols('kap y H1 H2 R1 R2 theta')
+root = (1-y/kap)/(1-y)
+assert cancel(-y*(root-1/kap)/(1-root)-1) == 0
+assert cancel(-y*diff(log(-sqrt(kap)*root),y)-(1/kap-1)*y/((1-y)*(1-y/kap))) == 0
+mixture = (H1*exp(theta*R1)+H2*exp(theta*R2))/(H1+H2)
+assert cancel(diff(log(mixture),theta,2).subs(theta,0)-H1*H2*(R1-R2)**2/(H1+H2)**2) == 0
+print("Rank-one theta class and normalized two-vacuum logarithm agree.")
+
+# Two Wick assignments to distinct diagonal entries. The sign records order.
+from itertools import permutations
+def minor_word(pos):
+    # Only the diagonal monomial of det Y contributes. Each trace sums over colours.
+    def contract(trace_position, trace_colour, y_colour):
+        if trace_colour != y_colour:
+            return 0
+        return Rational(1 if trace_position < 1 else -1, 2)
+    return sum(contract(pos[0],i,a)*contract(pos[1],j,b)
+               for i in (1,2) for j in (1,2) for a,b in permutations((1,2)))
+assert minor_word((0,0)) == Rational(1,2)
+assert minor_word((0,2)) == -Rational(1,2)
+assert cancel(2*s**2*(4-s)-s**2/2 - (Rational(15,2)*s**2-2*s**3)) == 0
+assert balanced.subs({q:1,t:1}) == 10 and massless.subs({q:1,t:1}) == 2
+v = symbols("v", nonnegative=True)
+moment = 2*(atan(v)-v/(1+v**2))/pi
+assert simplify(diff(moment,v)-4*v**2/(pi*(1+v**2)**2)) == 0
+assert moment.subs(v,0)==0 and simplify(moment.subs(v,1)-Rational(1,2)+1/pi)==0
+assert limit(moment,v,oo)==1
+print("Order, winding, signed specializations and fraction of energy below the mean agree.")
