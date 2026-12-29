@@ -1,0 +1,228 @@
+\section{Dividing by the outer coefficient}\label{sec:row}
+
+\subsection{Which diagrams contribute?}
+
+On the fixed scheme a monomial of the section at a box $(i,j')$
+generates a line off its divisor of zeros $D_{ij'}$. The boxes
+form a Young diagram of size $d$ with coordinates increasing right
+and down from $(0,0)$. Thus
+\[
+       E=\sum_{(i,j')}W^{-i}Y^{-j'}\OO(D_{ij'}).
+\]
+Divisors increase under inclusion on each step right or down.
+This is the description of \cite[Prop.~3.1]{monavari}. It applies
+over $J$ because the weight lines obtained after removing the twists
+carry sections nonzero generically on every curve fibre. Their
+relative divisors determine the multiplication maps by inclusion,
+also over nonreduced bases. For $d\le3$ there are no squares in the
+diagram. The corner and the increments are independent symmetric
+powers of $C$. The weight-zero tangent from the above expression
+is their tangent, since it is the sum of
+$R\pi_*(\OO(D)-\OO)$ for these effective increments including
+the corner. On this smooth fixed scheme the obstruction sheaf
+is a bundle of rank zero, so the fixed virtual sheaf is the
+ordinary one.
+
+For width $w$ every weight $W^\alpha Y^\beta$ in
+$E+WY E^\vee-(1-W)(1-Y)E^\vee E$ has
+$1-w\le\alpha\le w$. Since $\kappa$ remains free, a moving
+weight can become trivial at $t=-1$ only for $\beta=0$ and
+$\alpha$ even and nonzero. This leaves the row in degree two
+and, in degree three, the row and $(2,1)$.
+
+Write $A_0,B_0,D_0$ for the corner, right and lower divisors of
+$(2,1)$. The entire weight with exponent $(2,0)$ is
+\begin{equation}\label{hook}
+ W^2\big(\OO(A_0-B_0)-\OO(D_0-B_0)\big)
+       =-W^2\OO(D_0-B_0)|_{D_0-A_0}.
+\end{equation}
+The first summand comes from $+W$ in the endomorphism term and
+the second from $-WY$. The difference $D_0-A_0$ is finite flat
+over the flag space. Consequently \eqref{hook} pushes to the
+negative of a vector bundle. Its inverse Euler factor is a
+polynomial. In particular a jump in $h^0(L^2)$ cannot introduce
+a pole from this diagram.
+
+\subsection{Reading the row backwards}
+
+For $d=1,2,3$ put
+\[
+  a_d=b\binom d2,\quad D_d=b\binom{d+1}2,\qquad
+  A_i=R\pi_*W^i,\qquad
+  \Phi_i=\frac{\lambda_{-\kappa}(A_i^\vee)}
+                  {\lambda_{-1}(A_i^\vee)} .
+\]
+In formulas in Chow we take the Chern character of the exterior
+classes implicitly. Let $S=\Tot_C W$, relative to $J$, and
+compactify by its infinity section. On the relative Hilbert scheme
+of $n$ points of the compactified surface write $T$ for its relative
+tangent and $\calE$ for the rank $n$ tautological bundle of the line
+of the homogenized equation $y^d=0$. Here $y$ is the tautological
+section of $W$. Let $\pi_n$ be projection to $J$ and set
+\begin{equation}\label{hilbert}
+ J_d=\sum_{n\ge0}q^n\ch\,(\pi_n)_!
+ \left(\lambda_{-1}(\calE^\vee)
+   \frac{\lambda_{-\kappa}(T^\vee)}{\lambda_{-\kappa}(\calE^\vee)}
+ \right).
+\end{equation}
+The projection is proper. We can expand in $\kappa$ first. Lemma~\ref{regular} below
+gives regularity at $t=-1$ with $\kappa$ indeterminate.
+
+\begin{lemma}\label{rowlemma}
+The row contribution to $\ch\II_d$ is
+\begin{equation}\label{row}
+     (-1)^{d^2 b}\kappa^{-a_d}q^{-D_d}
+                      \left(\prod_{i=1}^d\Phi_i\right)J_d .
+\end{equation}
+\end{lemma}
+\begin{proof}
+Write $B_0\subset\cdots\subset B_{d-1}$ for the row. Reverse
+the order to form
+\[
+     V=\sum_{j'=0}^{d-1}W^{-j'}\OO_{B_{d-1-j'}} .
+\]
+These are the decreasing quotients giving a homogeneous cluster
+in $y^d=0$. For example a row $A\subset B\subset D$ gives the
+algebra with layers $\OO_D,W^{-1}\OO_B,W^{-2}\OO_A$.
+The sum of the lengths is $n=j+D_d$.
+In the derived dual on the curve $\OO_D^\vee=\OO-\OO(D)$.
+Consequently
+\[
+  E=\sum_{i=0}^{d-1} W^{-i}-W^{1-d}V^\vee.
+\]
+Substituting in $P$ and using
+$(1-W)\sum_{i=0}^{d-1}W^i=1-W^d$ gives
+\begin{equation}\label{reverse}
+ P=\sum_{i=1}^d A_i+
+ R\pi_*\big(V-WV^\vee-(1-W)V^\vee V-W^d V\big).
+\end{equation}
+The last term subtracts $\calE$. The other three terms in
+parentheses give $T$ after pushforward. Indeed for a finite
+flat family of surface quotients $U$ the tangent class is the pushforward of
+$U+U^\vee-U^\vee U$ by the ideal sequence
+\cite[Prop.~2.2]{egl}. The same identity holds relatively and
+equivariantly, since the ideal sequence, trace splitting and
+duality commute with base change and with the torus action. Use the filtration by powers of $y$
+to replace $U$ by the zero-section push of $V$ in this formula.
+Duality contributes $-W$ and self-intersection contributes
+$1-W^{-1}$.
+
+The fixed flags here are exactly the contributing components in
+\eqref{hilbert}. The tautological equation gives a nowhere zero
+invariant section on each fixed component with points at infinity
+or with a layer above height $d$. On the others $\calE$ has only
+positive weights. All terms of $P$ on the row use only the
+first character, so $\kappa P^\vee$ has no fixed summand.
+For $h=\rk P=j+d^2b=n+a_d$ we have
+\[
+ \lambda_{-\kappa^{-1}}(P)=
+            (-1)^h\kappa^{-h}\det(P)\,\lambda_{-\kappa}(P^\vee).
+\]
+This cancels the determinant in \eqref{index}. The sign is
+$(-1)^{j+h}$ and the exponent of $\kappa$ is $n-h$.
+Using \eqref{reverse}, the moving denominators and the remaining
+numerators are precisely those of \eqref{hilbert} and the $\Phi_i$.
+\end{proof}
+
+\subsection{What division means for a principal part}
+
+The only singular factor in \eqref{row} at $t=-1$ is $\Phi_2$.
+Indeed \eqref{hilbert} is regular there by
+Lemma~\ref{regular} below, and the odd weights stay different
+from one. Put
+\[
+   V_2=\pi_*(L^2(o)),\qquad
+   E_2(x)=\ch\lambda_{-(1-x)}(V_2^\vee).
+\]
+The bundle $V_2$ has rank $g$ by duality, and
+$R\pi_*L^2=V_2-1$ by rigidification. Thus
+$\ch\lambda_{-1}(A_2^\vee)^{-1}=x/E_2(x)$, including at
+theta characteristics. The numerator of $\Phi_2$ is a unit
+in $R_J[[x]]$. The coefficient $a$ of \eqref{read} is therefore
+$\pp_x(c(x)x/E_2(x))$ for a unit $c(x)$, since the empty
+cluster contributes one and the lower product starts at $Q^{-4b}$.
+
+\begin{lemma}\label{division}
+Every coefficient in \eqref{read} has a multiplier. Its value
+at $x=0$ in $A\otimes\QQ(\sigma)$ is independent of the multiplier.
+\end{lemma}
+\begin{proof}
+The row formula gives multipliers for every Laurent coefficient
+in $Q$ by dividing the regular factors by $c(x)$. Conversion of
+a symmetric Laurent polynomial to $s$ uses only integral linear
+combinations. The annihilator of $a$ consists of $m$ with
+$xm=E_2 e$ for some $e\in R_J[[x]]$.
+
+Write $E_{2,i}=[x^i]E_2$. By the splitting principle $E_{2,i}$
+starts in codimension $g-i$. Moreover $E_{2,0}$ is nonzero. In
+cohomology $\ch(V_2)=g-4\theta$ by Riemann--Roch, since the
+Poincar\'e class has bidegree $(1,1)$ there. Hence the top
+Chern class is $(-4\theta)^g/g!$, which is the cohomology class
+of $E_{2,0}$. Now $E_{2,0}e(0)=0$ implies $\rk e(0)=0$.
+Comparing linear terms gives
+\[
+                m(0)=E_{2,1}e(0)+E_{2,0}[x]e .
+\]
+Both summands have codimension at least $g$.
+\end{proof}
+
+\subsection{Lifting the zero to the full principal part}
+
+There is also a way to characterize $\st$ without taking
+constant terms first. The cyclic module generated by $a$ is free
+of rank one over
+\[
+            \mathfrak A=R_J[[x]]/\operatorname{Ann}(a).
+\]
+Thus $\widetilde F$ in \eqref{read} is a well-defined polynomial
+over $\mathfrak A$. The constant-term map of Lemma~\ref{division}
+from this ring onto $A\otimes\QQ(\sigma)$ has nilpotent kernel.
+Indeed $E_2$ annihilates $a$ and has rank $x^g$, so $x^g$
+belongs to the nilpotent ideal of positive codimension in
+$\mathfrak A$. Elements in the kernel are sums of multiples
+of $x$ and constants of top codimension.
+
+Extend scalars from $\QQ(\sigma)$ to $\QQ((r))$ by
+$\sigma=e^{r/2}$. The simple zero of $F$ constructed in
+\S\ref{sec:extraction} lies in $A\otimes_\QQ\QQ((r))$.
+Indeed the finitely many Chow classes in the coefficients of
+$F$ generate a finite-dimensional subalgebra after taking
+homogeneous components, by bounded codimension. All successive
+corrections to the rank root stay in this subalgebra with
+Laurent coefficients. Now the same lifting by the derivative as in
+\S\ref{sec:extraction} gives a unique zero of $\widetilde F$
+above it. Equivalently, any representative in power series in
+$x$ makes every negative power of $x$ in the substituted
+principal part vanish. Conversely any such substitution on this
+branch agrees with the lift modulo $\operatorname{Ann}(a)$.
+Thus the zero used by the theorem remembers exactly the constant
+terms below top codimension of a zero of the entire principal part.
+
+\begin{example}\label{wrong}
+In genus two one might try to recover $m(0)$ from
+$B'=\pp_x(mx/E_2)$ simply by taking $[x](E_2B')$.
+In cohomology $E_2=x^2\exp(-4\theta(1-x)/x)$ by the exterior
+logarithm. For $m=1+x$ the discarded regular part has constant
+term of rank one. Since $E_{2,1}=-4\theta$ modulo degree two in
+Chow grading, the proposed answer is $1+4\theta$ instead of $1$.
+The constant-term equation in Lemma~\ref{division} is what
+prevents the loss of a divisor class.
+\end{example}
+
+\subsection{The two polynomials}
+
+We can divide the cubic and the lower product
+separately by $a$. Denote the polynomials obtained as in
+\eqref{read} by $F_3,F_{12}$, so $F=F_3-F_{12}$. Substituting
+$q=Q/\sigma$ in \eqref{row} gives the useful identities
+\begin{equation}\label{normalized}
+ \begin{split}
+ F_3&=Q^{-6b} J_3,\\
+ F_{12}&=Q^{-4b}\kappa^b\,(\Phi_1/\Phi_3) J_1J_2
+ \end{split}
+ \qquad (t=-1,\ \text{in }A\otimes\QQ(\sigma)).
+\end{equation}
+Here and below the right sides are initially expansions at $Q=0$.
+The common quadratic factor has disappeared. Once the difference of principal parts is given,
+\eqref{read} requires no separate knowledge of either term.
+We use the two terms separately to compute its zero.

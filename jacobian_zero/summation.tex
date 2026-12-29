@@ -1,0 +1,58 @@
+\section{A direct proof of the summation}\label{sec:direct}
+
+Here is a proof of the third identity of Lemma~\ref{sumlemma}
+that uses only the ratios of consecutive terms in \eqref{summand}.
+The aim is to see why the quotient by $D(y)D(z_1)$ depends
+only on $yz_1$. We differentiate with the product fixed.
+
+\begin{proof}[Second proof of Lemma~\ref{sumlemma}]
+Write $w=yz_1$ and
+$\delta=y\partial_y-z_1\partial_{z_1}$. Group \eqref{summand} by the number $n$ of columns
+of height less than three. With $a_i=P_i/F_i'$ the sum becomes
+$\mathcal Z=\sum_{n\ge0}K_n(w)B_n$ where
+\[
+ B_n=\sum_{i+k=n}a_i a_k y^i z_1^k,\qquad
+ K_n=F_n'\sum_{c\ge0}P_c\frac{G_{n+c}}{G_n}w^c .
+\]
+Set $f_n=1-A'/(B'+n-1)$, $g_n=1+A'/(B'+n)$.
+For $n\ge1$ and $B_{-1}=0$ the two recurrences are
+\begin{align*}
+ ((y+z_1)\delta+(1+A')(y-z_1))B_{n-1}
+      &= f_n\delta B_n+w g_{n-1}\delta B_{n-2},\\
+ (1+w)K_n&=f_n K_{n-1}+w g_{n+1}K_{n+1}.
+\end{align*}
+For the first, put $\rho_i=i(i+B'-A'-1)/((i+A')(i+B'-1))$,
+the ratio $a_{i-1}/a_i$ for $i>0$, with $\rho_0=0$.
+After dividing by $a_i a_k$ the two sides agree by
+\[
+  (i-k+A')\rho_i+(i-k-A')\rho_k
+          =(i-k)(f_{i+k}+g_{i+k-1}\rho_i\rho_k).
+\]
+For the second, the constant terms agree. Divide the coefficient
+of $w^c$, $c>0$, by $F_n' P_c G_{n+c}/G_n$ to get
+\[
+  1-\frac{g_n}{g_{n+c}}+
+    \frac{c}{c+A'}\left(\frac1{g_{n+c}}-f_{n+1}\right)=0 .
+\]
+Both identities follow by clearing the displayed denominators.
+Multiply the first recurrence by $K_{n-1}$ and sum. The second
+recurrence and $\delta B_0=0$ give
+\[
+ (1-y)(1-z_1)\delta\mathcal Z=(1+A')(y-z_1)\mathcal Z .
+\]
+Thus $\mathcal Z/(D(y)D(z_1))$ is killed by $\delta$ and is a
+series $H_*(w)$.
+
+To find it, take the coefficient of $y^m z_1^n$, divide by
+$P_m$ and take the leading value as $m\to\infty$ with $n$
+fixed. This is a limit of rational functions of $m$, since
+all varying factorials occur in ratios with bounded shifts.
+For each $0\le c\le n$ the ratios $P_{m-c}/P_m$,
+$F_{m+n-2c}'/F_{m-c}'$ and $G_{m+n-c}/G_{m+n-2c}$ tend to one.
+It follows that
+\[
+        \sum_{c=0}^n P_{n-c}P_c/F_{n-c}'
+                    =\sum_{c=0}^n P_{n-c}[w^c]H_* .
+\]
+Cancelling the series with coefficients $P_c$ gives $H_*=H$.
+\end{proof}

@@ -1,0 +1,138 @@
+\section{The zero and the other simple branches}\label{sec:zero}
+
+\begin{proof}[Completion of the proof of Proposition~\ref{formula}]
+The denominator of $R$ is a unit at $r=s=0$, and the quotient
+is one there. The equation for the zero is therefore $\log R=0$
+in $A[[r^2,s]]$. By \eqref{slope} and \eqref{volume},
+\[
+        \log R=r^2(b-2p_1+2q_1)-s\,\pi_*B
+                            \pmod{(r^2,s)^2}.
+\]
+The slope has rank $-2b$. The formal implicit function theorem
+now gives \eqref{formulaZ}, using
+$\pi_*\xi^2=8p_1$ and $\pi_*(K\xi)=4q_1$.
+\end{proof}
+
+In particular the cubic term of $\Lambda(\xi)-1$ is $\xi^3$.
+Its direct image is $48p_2$. The constant term $Z_0=1/2$
+and the rank $2b$ of the denominator turn this into
+$-12p_2/b$ in $Z_2$. Modulo algebraic equivalence,
+\[
+ \mathcal F\big(([C]-[C^-])_{(1)}\big)
+               =-\frac{b}{12}(Z_2-\eps^*Z_2).
+\]
+
+\subsection{Does the same cancellation occur at a different zero?}
+
+For $g\ge3$ the other simple roots of \eqref{rankpoly} are
+$s_0=1+\zeta$ with $\zeta^{2b}=1$ and $\zeta\ne\pm1$.
+We make no assertion about branches through the multiple roots
+$\pm2$. The simple roots also lift uniquely after adjoining $\zeta$. Denote the lift
+for $\rho_r F$ by $S_\zeta$ and put $s_\zeta=\rho_r^{-1}S_\zeta$.
+For a class $a$ write $a^-=(a-\eps^*a)/2$.
+
+\begin{corollary}\label{branches}
+For these roots, modulo algebraic equivalence,
+\[
+ [r^{-2}](s_\zeta)_2^-=
+    -\frac{3\zeta}{b}\,(x_1^2-x_3^2)\,p_2 ,
+ \qquad x_1=1-\frac4{3+\zeta},\quad
+ x_3=1-\frac4{(3+\zeta)\zeta^2}.
+\]
+The scalar is nonzero. Thus for a very general curve the odd
+component in codimension two has a double pole on every branch
+lifting a nonzero simple root of \eqref{rankpoly}. On the distinguished branch it is regular with
+nonzero constant term.
+\end{corollary}
+
+\begin{proof}
+At $s_0$ the rank of $\rho_r F_{12}$ at $r=0$ is nonzero and
+the logarithmic derivative of the rank quotient is $2b/\zeta$.
+In \eqref{primitiveH} at $u=0$ the coefficient of $v^3$ in
+$W_0$ is $(p^{-5}-p^{-3})/4$, so that in $P$ it is
+$(p^{-4}-1)/8$. Since $2+s^3-3s=(2+s)(s-1)^2$,
+the two arguments of $P$ at $s_0$ are the displayed $x_1,x_3$.
+Pushing the difference to $J$ gives
+$6(x_1^2-x_3^2)p_2$ in the odd part of degree two.
+Indeed the terms involving $K$ vanish there modulo algebraic
+equivalence, and all products of divisor terms are even in
+that quotient. The first correction to $s_0$ in Chow degree
+one can therefore contribute only even terms in degree two.
+Dividing by the negative rank slope gives the formula for
+$[r^0](S_\zeta)_2^-$, as required.
+
+Equality $x_1=x_3$ forces $\zeta^2=1$. Equality $x_1=-x_3$ would
+give $(1+\zeta)\zeta^2=2$, impossible since $|1+\zeta|<2$.
+The last assertions now follow from the nonvanishing used in
+\eqref{first-test}.
+\end{proof}
+
+The distinction is already visible in genus three. At $1+\iu$
+the coefficient of $r^{-2}$ is $24\iu p_2/(3+\iu)$ in the
+odd part modulo algebraic equivalence. At zero the two values
+of the local polynomial agree. It is their difference of slopes
+that retains the class, two orders later.
+
+\subsection{The Ceresa class as an obstruction}\label{sec:obstruction}
+
+The two signs in $[q\kappa]\mathcal U$ concern a single
+coefficient of an equivariant class. The weight $\omega(K,\xi)$
+in \eqref{intersection-class} retains much less. We have taken
+the leading character, evaluated it at two points and formed
+their difference as in \eqref{on-intersection}. Could the
+resulting class of rank one be the Chern character of a
+torsion-free sheaf?
+
+\begin{proposition}\label{obstruction}
+Let $g\ge3$. If a torsion-free coherent sheaf on $C\times J$
+has Chern character $\omega(K,\xi)$ in rational Chow, then
+$[C]_{(1)}$ vanishes modulo algebraic equivalence.
+In particular no such sheaf exists for a very general $C$.
+\end{proposition}
+
+\begin{proof}
+Suppose $F$ is such a sheaf. Since $F$ has rank one and
+$C\times J$ is smooth, $M=F^{\vee\vee}$ is a line bundle.
+The quotient $M/F$ has support of codimension at least two,
+so $c_1(M)=c_1(F)$.
+
+We claim that $F=M$ away from finitely many fibres of the
+projection to $C$. On $\{c\}\times J$ both $K$ and $\xi$
+vanish in cohomology, since $\calP_c$ is algebraically trivial.
+Hence the restriction of $\omega$ has cohomology class $1$,
+as does the Chern character of the restriction of $M$.
+By generic flatness we may restrict the exact sequence
+$0\to F\to M\to M/F\to0$ to a general fibre. There the
+quotient has zero cohomological Chern character, hence zero
+Hilbert polynomial by Riemann--Roch. It vanishes on that
+fibre. Properness of the projection proves the claim.
+
+It follows by localization that $c_2(F)$ is a sum of
+pushforwards of divisor classes on these finitely many fibres.
+On each of them $\ell$ restricts to $c_1(\calP_c)$. Thus
+$\pi_*(\ell\,c_2(F))$ vanishes modulo algebraic equivalence.
+
+On the other hand the expansion following Theorem~\ref{marked}
+gives
+\[
+ c_1(F)=-K-\xi,\qquad
+ c_2(F)=\tfrac12 c_1(F)^2-\ch_2(F)=-3K\xi-\tfrac12\xi^2 .
+\]
+The term supported over a canonical divisor makes no contribution
+after multiplication by $\ell$ and projection modulo algebraic
+equivalence. Since $\xi=2\ell+2b[o]$ and $\ell[o]=0$, we obtain
+in that quotient
+\[
+ \pi_*(\ell\,c_2(F))=-2\pi_*\ell^3=-12p_2
+                  =\frac b2\big(Z_2-\eps^*Z_2\big).
+\]
+Now $p_2=\mathcal F([C]_{(1)})$ and the Fourier transform is
+invertible modulo algebraic equivalence. The last assertion
+follows from the nonvanishing recalled after \eqref{first-test}.
+\end{proof}
+
+Torsion-freeness is used in the inclusion into the double dual.
+The obstruction is the very class that distinguishes the Abel
+curve from its inverse in \eqref{first-test}. It occurs in the
+zero through the cubic term of $\xi\,\omega$ and in the
+obstruction through the quadratic term of $\omega$.

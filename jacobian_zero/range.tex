@@ -1,0 +1,162 @@
+\section{Finiteness in the Euler grading}\label{sec:range}
+
+A symmetry of rational functions under $Q\mapsto Q^{-1}$ need
+not bound the powers in their expansion at zero. For example,
+$Q/(1+Q)^2$ has this symmetry and infinitely many Taylor
+coefficients. We need a polynomial statement before taking
+principal parts.
+
+\begin{proposition}\label{rangeprop}
+For $d\ge1$ put $D_d=(g-1)d(d+1)/2$. The index \eqref{index} after Chern character
+is a Laurent polynomial in $Q$ supported in $[-D_d,D_d]$,
+with coefficients rational in $\sigma,t$ over $\CH^*(J)$.
+It is invariant under $Q\mapsto Q^{-1}$.
+\end{proposition}
+
+\begin{proof}
+By \cite[Thm.~1.1 and \S5]{exchange}, the expansion of
+\eqref{index} in $t$ agrees with a series on the product
+$C\times\CC^2$ with weights $q,c/q$ on the plane, $c=\kappa^{-1}$.
+We recall the input precisely. For the plane pair let $E$ again
+denote the direct image and let $k=\chi(E)+db$. At $t^k$ the
+index on this side is the localized push of
+\[
+ (-1)^k c^k(\det R\pi_*E)^{-1}
+         \langle\det E,L K_C^{-1}\rangle\,\OO^\vir .
+\]
+Here the pairing of two lines $U,V$ is
+$\det R\pi_*(UV)\det R\pi_*\OO/
+(\det R\pi_*U\det R\pi_*V)$. The stated equality holds in
+$q^{-D_d}K^0(J)[\kappa^{\pm1}][[q,t]]$. The hypotheses of
+the exchange theorem hold since the two degrees are $g-1$,
+the product of the two normal lines is $K_C$, and $L$ is the
+rigidified universal line. The lower bound comes also from the
+fixed diagrams, where the initial Euler characteristic is
+$-b\sum_{(i,j)\in\lambda}(1+i+j)$. In any linear extension the
+box $(i,j)$ has at least $i+j$ predecessors.
+
+We prove that each plane push is Laurent in the two independent
+plane weights. Let $P'$ be the plane pair space for fixed $k,d$,
+with the diagonal torus acting. Use the ordinary fixed-determinant
+obstruction theory on the open of the pair space of
+$C\times\PP^2$ supported away from infinity. It has an equivariant
+two-term bundle presentation. Indeed the polarized construction
+by a section and a sheaf quotient \cite[\S\S3--4]{lin} can be made
+with a linearized product polarization on $C\times\PP^2$. The
+plane torus acts on the parameter spaces and their polarizing
+lines, commuting with change of basis. A power descends to a
+linearized ample bundle on the quotient. The universal pair is
+equivariant, hence so is the obstruction theory by the equivariance
+of its Atiyah class \cite[Thms.~3.3 and 4.3]{ricolfi}. The
+resolution property and perfect amplitude give the presentation.
+
+Let $X_1,X_2$ be the plane coordinates and map $P'$ to a
+representation $V$ by
+\[
+  \mu=\big(\operatorname{Tr}(X_j^l|E)\big)_{j=1,2,\ 1\le l\le d}.
+\]
+The traces are constant along $C$. Give $V$ the corresponding
+weights. The map $\mu$ is proper. Indeed over a valuation ring
+extend the pair in the projective pair space. If its traces
+extend, so do both characteristic polynomials by Newton's
+identities. Their homogenizations still kill the sheaf by
+flatness and have no common zero at infinity. This gives the
+required extension.
+
+To support the virtual class on the proper zero fibre we map
+the obstruction sheaf to $V$ with image containing the trace
+vector at every point. Any covector taking value one on that
+vector will then yield a surjective cosection.
+
+Choose a nonzero holomorphic one-form
+$\alpha$ on $C$. To each coordinate polynomial $f=X_j^l$
+associate $\alpha\wedge\dd f/l$. Contraction with the Atiyah
+class of the universal pair complex $I$, followed by projection
+to the trace-free part, gives the components of a map
+\[
+             D:\mathrm{Ob}_{P'}\longrightarrow V\otimes\OO_{P'} .
+\]
+To see the duality here, identify two-forms on the threefold
+with vector fields twisted by the canonical bundle. The contraction
+is a twisted first extension of $I$ and so is dual to the trace-free
+second extension by Serre duality. In families, if the trace-free
+derived endomorphism push has presentation $[A^1\to A^2]$,
+the relevant twisted cohomology is
+$\ker((A^2)^\vee\to(A^1)^\vee)$, the dual of the obstruction
+cokernel. The map out of $A^2$ specializes to the corresponding
+fibre map by base change for the Atiyah class and perfect duality.
+Here it is the cokernel that must commute with specialization.
+The trace-free complex vanishes away from the proper support,
+so the forms need not extend across infinity.
+
+For plane vector weights $w_j$ the two-form used for the
+$(j,l)$ component has weight $w_j^{-l}$. It therefore defines
+an equivariant map to the line of weight $w_j^l$, precisely
+the weight of the corresponding trace coordinate of $V$.
+
+We claim $\mu(z)\in\operatorname{im}D_z$ on every closed fibre.
+Suppose a linear combination with coefficients $a_{jl}$ kills
+this image. Pass to the generic point of $C$, trivializing by
+$\alpha$. The pair is the ideal $I_0$ of a length-$d$ plane
+scheme over $\CC(C)$. In plane coordinates the vanishing
+contraction is the infinitesimal action of the Hamiltonian
+vector field of $H=\sum a_{jl}X_j^l/l$, up to overall sign.
+Indeed the principal parts extension along a derivation $\delta$
+gives the connecting image of
+$f\mapsto\delta(f)\bmod I_0$ for the ideal sequence.
+There is no trace term on the affine plane. For
+$R_0=\CC(C)[X_1,X_2]$ the map
+$\Hom(I_0,R_0/I_0)\to\Ext^1(I_0,I_0)$ is injective,
+since $\Hom(I_0,R_0)=R_0$ by extension across codimension two.
+Hence the field preserves $I_0$.
+
+A derivation of a finite algebra in characteristic zero vanishes
+at each geometric point. In each local factor, differentiate the
+least vanishing power of a translated coordinate. A unit derivative
+would contradict minimality. Thus $\dd H$ vanishes at every
+point $w_i$ of the support. Counting points with multiplicity
+and using Euler's formula for each homogeneous summand gives
+\[
+     0=\sum_i\dd H(w_i)(w_i)=\sum_{j,l}a_{jl}\mu_{jl}(z).
+\]
+This proves the claim by linear duality.
+
+Finally let $U$ be the complement of the zero fibre. In a bundle
+presentation of the obstruction theory, the cone defining the
+virtual sheaf is supported in the kernel of the composite from
+the obstruction bundle to $V$. Indeed, forgetting the torus action, apply the cone reduction
+of \cite[Cor.~4.6]{klcone} to each scalar component on its
+surjective locus. At other points that component vanishes on
+the fibre. On the equivariant affine bundle
+\[
+             \{(z,h)\in U\times V^\vee:h(\mu(z))=1\}
+                         \longrightarrow U
+\]
+the composite with $h$ is surjective by the claim. Its kernel
+is an equivariant subbundle containing the support of the
+pulled-back cone. Filter the cone sheaf by powers of the kernel
+ideal. Each quotient has zero pullback by the zero section
+since the excess factor is $\lambda_{-1}(\OO)=0$. The affine
+bundle is a torsor for the kernel of evaluation at $\mu$.
+Flat base change for the Koszul complex and equivariant homotopy
+invariance \cite[Thm.~11]{merkurjev} give vanishing on $U$.
+
+Equivariant localization for coherent sheaves therefore writes
+the virtual class as a push from the proper zero fibre, also
+after taking the product with $J$ and applying the determinant
+factors. The fixed scheme lies in this fibre since $V$ has no
+invariant directions. Its inclusion thus factors through the
+proper fibre, so inverting the fixed pushforward on a class from
+the fibre amounts to inverting it there. By virtual localization
+\cite[Thm.~3.3]{qu} in the torus form of \cite[\S5]{exchange},
+the index is an ordinary pushforward from the proper fibre,
+hence a Laurent character.
+
+Interchanging the axes preserves the plane theory and the
+modification. Each $t$ coefficient is symmetric under
+$q\mapsto c/q$, or $Q\mapsto Q^{-1}$, so the lower bound gives
+the upper bound $D_d$. For fixed $q$ exponent the curve-side
+localization is a finite sum over $\QQ(\sigma,t)$. The bounds
+and symmetry of the expansions therefore hold for the rational
+coefficients themselves.
+\end{proof}

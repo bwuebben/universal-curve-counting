@@ -1,0 +1,202 @@
+\section{Why the arguments are \texorpdfstring{$Q$ and $Q^3$}{Q and Q cubed}}\label{sec:gauss}
+
+We start at $r=0$. In \eqref{box} a factor with odd vertical
+exponent tends to one, whereas a factor $\phi(X^i z^{2j})$
+tends to $(1+iu-jv)/(iu-jv)$. For the moment work over
+$\QQ(u,v)$ and write
+\[
+  A'=1/u,\quad B'=v/u,\qquad
+  P_n=\frac{(1+A')_n}{n!},\quad F_n'=\frac{(B'-A')_n}{(B')_n},
+  \quad G_n=\frac{(1+B'+A')_n}{(1+B')_n},
+\]
+using rising factorials. In this section primes on $F_n'$ distinguish
+these scalars from the polynomials of \eqref{normalized}.
+With $i,k,c$ columns of heights one, two and three, respectively,
+the limiting summand for $d=3$, apart from $Q^{i+2k+3c}$, is
+\begin{equation}\label{summand}
+       P_iP_kP_c\,\frac{F_{i+k}'}{F_i'F_k'}\,
+                             \frac{G_{i+k+c}}{G_{i+k}} .
+\end{equation}
+The bottom boxes contribute $P_iP_kP_c$. The leg-one boxes
+in rows zero and one give $F_{i+k}'/F_i'$ and
+$F_{k+c}'/F_k'$. The inverse equation factor in row one
+cancels $F_{k+c}'$. The last quotient comes from the boxes
+of leg two. For $d=2$ the weight is $P_i P_k/F_i'$,
+and for $d=1$ it is $P_i$.
+
+\begin{lemma}\label{sumlemma}
+Mark columns of heights one, two and three by $y,z_1,yz_1$,
+respectively, and set
+\[
+ H(w)=\sum_{n\ge0}\frac{P_n}{F_n'}w^n
+     ={}_2F_1(1+A',B';B'-A';w),\qquad
+ D(y)=(1-y)^{-1-A'} .
+\]
+The three limiting sums in increasing degree are
+\[
+       D(y),\qquad H(y)D(z_1),\qquad D(y)D(z_1)H(yz_1).
+\]
+In particular the quotient of the third by the first two is
+$H(Q^3)/H(Q)$ at $y=Q$, $z_1=Q^2$.
+\end{lemma}
+
+\begin{proof}
+Only the third identity requires a summation. It is a limiting
+case of Gasper's quadratic transformation \cite{gasper}, in
+the terminating form \cite[Cor.~A.5, (A.8)]{guo}.
+For the coefficient of $y^mz_1^n$ use base $\eta$, parameters
+$(\eta^{-B'-m-n},\eta^{1+A'},\eta^{-m})$ and termination $n$.
+Let $\eta$ tend to one and multiply by
+$P_mP_n F'_{m+n}/(F'_mF'_n)$. On the left the summation index
+counts columns of height three. On the right the prefactor
+cancels $F'_{m+n}/(F'_mF'_n)$, leaving the convolution with
+$H(yz_1)$.
+\end{proof}
+
+Appendix~\ref{sec:direct} derives the summation directly by
+varying $y$ and $z_1$ with their product fixed.
+
+\subsection{The value in rank}
+
+Let $F_H(w)=u\log H(w)$, $\vartheta=w\partial_w$ and
+$W_H=\vartheta F_H$. In the following calculation the arguments
+$u,v$ are implicit. The successive coefficient ratio of $H$
+gives $\vartheta(\vartheta+B'-A'-1)H
+=w(\vartheta+1+A')(\vartheta+B')H$. Thus, with
+$p=(1+w)/(1-w)$ and $a_w=w/(1-w)$,
+\begin{equation}\label{riccati}
+ W_H^2+(v-(1+u)p)W_H-(1+u)v a_w+u\vartheta W_H=0.
+\end{equation}
+At $u=0$ take the branch vanishing at $w=0$.
+Writing $W_H=W_0+uW_1+\cdots$ gives
+\begin{equation}\label{jets}
+ \Delta^2=p^2-v(2-v),\quad \Delta|_{v=0}=p,\quad
+ W_0=\frac{p-v-\Delta}{2},\qquad
+ W_1=\frac{\vartheta W_0-pW_0-v a_w}{\Delta}.
+\end{equation}
+These expansions are regular coefficientwise by
+Lemma~\ref{regular} applied in degrees one and two.
+
+At $v=0$, $F_H$ vanishes since $H=1$, and
+$\partial_v W_0=(-1+1/p)/2=-w/(1+w)$. Consequently
+$\partial_v F_H|_{u=v=0}=-\log(1+w)$.
+From Lemma~\ref{sumlemma} the three $M_d$ at $r=0$ are
+\[
+ \begin{split}
+ &(1+u)\log(1-Q),\\
+ &(1+u)\log(1-Q^2)-F_H(Q),\\
+ &(1+u)\log((1-Q)(1-Q^2))-F_H(Q^3).
+ \end{split}
+\]
+The rank of $\pi_* M_d(0,K,\xi)$ uses only the linear terms,
+since $\pi_*K=\pi_*\xi=2b$. The three ranks of $\rho_r J_d$
+at $r=0$ are therefore the $2b$th powers of
+\[
+      1-Q,\qquad (1-Q^2)(1+Q),\qquad
+      (1-Q)(1-Q^2)(1+Q^3).
+\]
+Substitution into \eqref{normalized} gives rank
+$(s^2-4)^{2b}$ for $\rho_r F_{12}$ and $(s-1)^{2b}$ for
+the quotient. This proves \eqref{rankpoly}. In particular
+the denominator of $R$ has rank $16^b$ at $r=s=0$.
+
+\subsection{Evaluating the class on the intersection}
+
+\begin{proof}[Proof of Theorem~\ref{marked}]
+By Lemmas~\ref{leading} and \ref{sumlemma}, at $r=0$ we have
+\begin{equation}\label{markW}
+ M=F_H(Q)-F_H(Q^3),\qquad
+ v\,\mathcal U_0(Q;u,v)=W_H(Q)-3W_H(Q^3).
+\end{equation}
+The factor three records the length of $yz_1=Q^3$. Already
+at this bidegree one has to combine a single tall column with
+the connected contribution from a pair of shorter columns.
+For example at $A'=1$, $B'=3$ the tall column has weight
+$P_1G_1=5/2$, whereas $[w]\log H=P_1/F'_1=3$. We compute modulo
+$u^2$ while $v$ is still a free variable. Only $W_0$ and $W_1$
+enter. Write them as functions of
+$p=(1+w)/(1-w)$. Formula~\eqref{jets} gives
+\[
+ -2(W_1+\partial_v W_0)
+ =1-p+\frac{p^2-1}{2\Delta}+\frac{p(p^2-1)}{2\Delta^2},
+ \qquad \vartheta p=(p^2-1)/2 .
+\]
+All coefficients in $v$ are Laurent polynomials in $p$.
+At $Q=\iu$ the two arguments $Q,Q^3$ give $p=\iu,-\iu$.
+Here $\Delta=p\Lambda(v)$ and the two formulas become
+\[
+  W_0=\frac{p(1-\Lambda(v))-v}{2},\qquad
+  W_1=-\frac{p}{2}\big(\Lambda(v)^{-2}+v/\Lambda(v)-1\big).
+\]
+The term independent of $p$ contributes $v$ to the difference
+in \eqref{markW}. The terms proportional to $p$ contribute
+four times their value at $\iu$. Thus at $\iu$ the right side is
+\[
+ v-2\iu\big(\Lambda(v)-1+
+             u(\Lambda(v)^{-2}+v/\Lambda(v)-1)\big).
+\]
+At $-\iu$ the arguments are interchanged. Each coefficient
+of $\mathcal U_0$ in $v$ is obtained by taking the next
+coefficient on the right of \eqref{markW}, so rationality
+and regularity pass to it. Cancelling $v$ in the formal
+series ring gives \eqref{on-intersection}. Finally put
+$u=K$, $v=\xi$ and use $K^2=0$ and
+$B=\xi\,\omega(K,\xi)$ to obtain \eqref{two-marks}.
+\end{proof}
+
+\subsection{What cancels before differentiation}
+
+We still have to check that $R=1$ at $r=s=0$ in positive
+codimensions. For this it is useful to prove one symmetry of the Gauss
+equation. It will also determine the contribution of columns
+of height three in \S\ref{sec:moment}.
+
+Write $W_H(w)=W(p)$, $\beta=1+u$ and $U=W+v/2$.
+Equation~\eqref{riccati} becomes
+\[
+    \beta p U
+       =U^2+\beta v/2-v^2/4+
+                        \tfrac12 u(p^2-1)\partial_p U .
+\]
+The branch with zero constant term in $u,v$ is unique.
+Indeed each positive total degree is determined by lower ones
+after dividing by $p$. Each coefficient of $U$ is a linear
+combination of $p^{-1},p^{-3},\ldots$ by the same induction.
+The right side contains only nonpositive even powers, and the
+term $upU$ moved across from the left does too. This solution
+expands at $w=0$ to the logarithmic derivative shifted by $v/2$,
+by uniqueness there. In particular
+\begin{equation}\label{reflection}
+                  W(p)+W(-p)=-v .
+\end{equation}
+
+At $p=1$ we have $U=v/2$, since $w=0$. Thus each coefficient of
+$U-v/(2p)=W+vw/(1+w)$ is $p^{-1}$ times a polynomial in $p^{-2}$
+divisible by $1-p^{-2}$. Since
+$\vartheta(p^{-2})=-p^{-1}(1-p^{-2})$, integration gives
+\begin{equation}\label{primitiveH}
+       F_H(w)=-v\log(1+w)+P(p^{-2};u,v),
+\end{equation}
+where each coefficient of $P$ in $u,v$ is a polynomial in its
+first argument vanishing at $1$.
+
+Substitute \eqref{primitiveH} into \eqref{logratio} at $r=0$.
+The logarithms and $Q^{-2b}$ give
+\[
+        \left(\frac{1+Q^3}{Q(1+Q)}\right)^{2b}
+                       =(s-1)^{2b}.
+\]
+The remaining exponent is the pushforward of a difference of
+two polynomials, evaluated at
+\[
+         x_1=\frac{s-2}{s+2},\qquad
+         x_3=\frac{s^3-3s-2}{s^3-3s+2},
+\]
+respectively, with $u=K,\ v=\xi$. It has positive codimension
+since $F_H=0$ at $v=0$ and the term linear in $v$ at $u=0$
+has already been removed. Its exponential is finite.
+Thus we have identified the rational function by its expansion
+at $Q=0$. At $s=0$ both arguments equal $-1$, so the difference
+vanishes. Their derivatives are $1$ and $-3$. This proves
+$R=1$ at the crossing and completes the justification of
+\eqref{slope}.

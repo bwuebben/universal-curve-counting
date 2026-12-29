@@ -1,0 +1,422 @@
+\section{Introduction}
+
+Choose a point $o$ on a smooth complex projective curve $C$ of
+genus $g\ge2$. Embed $C$ in its Jacobian $J$ by sending $y$ to
+$\OO_C(y-o)$, and write $C^-$ for its image under inversion.
+The curves $C$ and $C^-$ have the same cohomology class.
+Ceresa proved that for a very general curve of genus at least
+three they are distinct even modulo algebraic equivalence
+\cite{ceresa}. Can a count of curves in a threefold detect
+this distinction?
+
+We show that it survives in a single zero of a stable-pair
+polynomial. In fact the coefficients of this zero, together
+with their images under inversion, generate the pointed
+tautological ring of $J$ under intersection. In genus at
+least three the first two positive codimensions already
+recover the polarization, the first odd component of the Abel
+curve and the class of $K_C(-(2g-2)o)$ in $\Pic^0(C)\otimes\QQ$.
+
+The threefolds we use all contain the same curve. Put $b=g-1$
+and let $L$ vary in $\Pic^b C$. Give the
+two summands in
+\[
+                    X_L=\Tot_C(L\oplus K_C L^{-1})
+\]
+weights $t$ and $\kappa/t$. A stable pair on $X_L$ consists of
+a pure one-dimensional sheaf of proper support and a section
+generating it away from finitely many points. We count pairs
+equivariantly by the degree of their support over $C$, with
+multiplicities, and by the Euler characteristic of the sheaf.
+As $L$ varies the index takes values in algebraic $K$-theory.
+Translation by $\OO_C(bo)$ lets us read its Chern character
+in the rational Chow ring of $J$.
+
+In curve degree three we subtract the product of the indices
+in degrees one and two. We take the principal part at $t=-1$,
+keeping $\kappa$ free. This is also the principal part of the
+degree-three plethystic logarithm. Removing a common factor
+leaves a difference of two polynomials in the symmetric Euler
+variable. Of these two polynomials we retain only the point
+where they agree near zero as $\kappa$ tends to one.
+
+\medskip
+\noindent\emph{Why should the place where two enumerative
+contributions cancel remember so much about the geometry
+from which they arose?}
+\medskip
+
+The answer begins with a point of $C$. In the surface $\Tot_C L$
+the two terms involve counts of finite clusters on the triple
+curve $y^3=0$ and, separately, on the zero section $y=0$ and the double
+$y^2=0$. A cluster of length $n$ projects to a divisor of degree
+$n$ on $C$. Mark one of its points, counted with multiplicity.
+Forgetting the mark multiplies the contribution by $n$.
+Summing over lengths therefore applies the logarithmic derivative operator
+$q\partial_q$ in the Euler variable $q$, up to the initial powers of $q$
+(\S\ref{sec:slope}). The two series can agree at a point and
+have different slopes there. Keeping the position of the mark
+lets us compute this difference on the curve itself.
+
+Replace $y^2$ locally by $y^2+a$. A function on the union over
+the parameter line is a pair of functions agreeing on $y=a=0$.
+For one point this gluing condition costs one copy of the
+structure sheaf of the intersection. In \S\ref{sec:contact} we
+construct an equivariant $K$-class on the intersection
+that measures the cost of gluing in every length and exterior
+degree. For functions its length-two term is the negative
+of the conormal line of $a=0$ (Example~\ref{conormal}). We work
+on the tangent line at the mark, then use the tangent and
+normal bundles to pass to the whole curve. No global deformation
+of the double is needed.
+
+The rank of the zero depends only on the genus. Write $Z_h$ for
+its coefficient in codimension $h$ specified in Theorem~\ref{main}
+and $\mathcal F$ for the Fourier transform on $J$. Modulo
+algebraic equivalence,
+\begin{equation}\label{first-test}
+ Z_2=\frac{4\theta^2}{b^2}
+             -\frac{12}{b}\mathcal F([C]_{(1)}),\qquad g\ge3 .
+\end{equation}
+Here $\theta$ is the principal polarization and $[C]_{(1)}$ is the
+component of the Abel curve on which multiplication by $n$ acts
+by $n^3$ under pushforward. The two terms in \eqref{first-test}
+have opposite parities under inversion. The second is invisible
+in ordinary cohomology. It is the Fourier transform, up to the
+displayed factor, of half the component of $[C]-[C^-]$ in
+Beauville degree one. Its nonvanishing for a very general curve is
+the consequence of Ceresa's theorem recalled in \cite[Cor.~2.4 and \S4.5]{beauville}.
+
+\subsection{What the subtraction could have lost}
+
+Throughout, $C$ is a smooth connected complex projective curve
+of genus $g\ge2$. All Chow groups have rational coefficients.
+Write $\theta$ also for the class of a symmetric theta divisor.
+We take the Fourier kernel on $J\times J$ with first Chern class
+$\mathrm{pr}_1^*\theta+\mathrm{pr}_2^*\theta-m^*\theta$, where
+$m$ denotes addition. Let $\calP$ be the degree-zero Poincar\'e bundle on $C\times J$
+trivialized along $\{o\}\times J$, and write
+\[
+ \pi:C\times J\longrightarrow J,\qquad
+ \ell=c_1(\calP),\quad K=c_1(K_C),\quad
+ L=\calP\otimes\OO_C(bo).
+\]
+We use the same letter for a bundle on $C$ and its pullback.
+The pointed tautological ring $\calR_o$ is the smallest subalgebra
+of $\CH^*(J)$ containing the Abel curve and stable under Fourier
+transform and pullback by all multiplication maps. Its generators
+in the convention of Polishchuk \cite{polishchuk} are
+\begin{equation}\label{pq}
+       p_h=\pi_*\frac{\ell^{h+1}}{(h+1)!},\qquad
+       q_h=\pi_*\frac{K\ell^h}{2h!},\qquad h\ge1 .
+\end{equation}
+Indeed the Fourier kernel restricts to $\calP$ on $C\times J$.
+Thus $p_h=\mathcal F([C]_{(h-1)})$. For $q_h$ use
+$\theta\cdot[C]=\iota_*K/2+[0]$ for the Abel map $\iota$
+and the symmetric polarization, as in \cite[(1.1)]{polishchuk}.
+The transform of a point $a$ is $\exp(c_1(\calP_a))$, where
+$\calP_a$ is the Fourier kernel restricted at $a$. Its degree-$h$
+term supplies the factor $1/h!$ in \eqref{pq}. The origin
+contributes only in codimension zero.
+In particular $p_1=-\theta$. Writing $\eps=[-1]_J$, we have
+\begin{equation}\label{parities}
+       \eps^*p_h=(-1)^{h+1}p_h,\qquad \eps^*q_h=(-1)^h q_h .
+\end{equation}
+
+There is an easy way to obtain these classes from the normal bundle.
+Riemann--Roch and $\ell[o]=0$ give
+\begin{equation}\label{easy}
+               \ch_h R\pi_*L=p_h-q_h\qquad(h>0).
+\end{equation}
+Inversion separates the two terms. The same argument works for
+$R\pi_*L^2$. At $t=-1$ the singular terms of the cubic and of
+the lower product share a factor coming from precisely this
+complex. Lemma~\ref{division} removes that factor in the module
+of principal parts. Even then one coefficient can carry the
+whole ring, as we show after the theorem. The question about
+the zero concerns the relative variation of the two terms where
+they agree.
+
+\subsection{The zero and the theorem}
+
+Write $\II_d$ for the modified stable-pair index of $X_L$ in curve
+degree $d$, with the normalization in \S\ref{sec:extraction}.
+Let $q$ record the Euler characteristic of the sheaf, put
+$\kappa=\sigma^2$, and use the coordinates
+\[
+         Q=\sigma q,\qquad s=Q+Q^{-1},\qquad x=1-t^{-2}
+                 \quad\text{near }t=-1 .
+\]
+We apply the Chern character on $J$ only. The degree-three
+coefficient of the plethystic logarithm is
+\begin{equation}\label{primitive}
+ \BB_3=\II_3-\II_1\II_2+\tfrac13(\II_1^3-\psi^3\II_1).
+\end{equation}
+The last summand is regular at $t=-1$. The character $t^2$
+of a quadratic coefficient becomes trivial there, both on the
+cubic and on the double in $\II_1\II_2$. By the finite range
+and reflection of Appendix~\ref{sec:range}, the principal part
+$\mathcal B(s)=\pp_x\ch\BB_3$ is polynomial in $s$.
+The pole is in $t$. The zero we seek is in $s$.
+
+Here is an intrinsic way to read the zero. Put
+$R_J=\CH^*(J)\otimes_\QQ\QQ(\sigma)$ and view principal parts
+as elements of $R_J((x))/R_J[[x]]$. Take the outer coefficient
+$a=[Q^{-6b}]\mathcal B(Q+Q^{-1})$. Every coefficient of $\mathcal B$ is a power
+series multiple of $a$. Choose such multipliers and take their
+constant terms in $x$, retaining codimensions below $g$.
+In symbols, write
+\begin{equation}\label{read}
+ \mathcal B(s)=a\,\widetilde F(x,s),\qquad
+ F(s)=\widetilde F(0,s)\pmod{\CH^g(J)},\qquad
+ \widetilde F\in R_J[[x]][s].
+\end{equation}
+The first equality holds in the module of principal parts.
+Lemma~\ref{division} shows that two multipliers at $x=0$ can
+differ only in top codimension. Thus $\mathcal B$ alone determines $F$.
+
+\begin{theorem}\label{main}
+The prescription \eqref{read} gives a well-defined polynomial
+$F$. Set $\sigma=e^{r/2}$ and take coefficients in the Laurent
+series ring $(\CH^*(J)/\CH^g(J))((r))$. Then $F$ has a unique
+zero $\st$ whose rank is regular in $r$ and vanishes at $r=0$.
+The zero is simple. Its rank begins with $r^2/2$, and its component
+of codimension $h<g$ has order at least $2-h$ in $r$.
+Put $Z_h=[r^{2-h}](\st)_h$. Then in the full rational Chow ring of $J$,
+\begin{equation}\label{generation}
+ \calR_o=\QQ\big[\,Z_1,\ldots,Z_{\lceil g/2\rceil},
+          \ \eps^*Z_1,\ldots,\eps^*Z_{\lfloor g/2\rfloor}\,\big].
+\end{equation}
+\end{theorem}
+
+The same zero lifts uniquely to the ring of multipliers of the
+principal part, as explained after Lemma~\ref{division}. The ring
+on the right of \eqref{generation} uses ordinary intersection. The Fourier
+transform is needed to describe the target and identify the classes
+in the proof. We do not need to apply it to the zero. The point
+$o$ fixes both the rigidification and the identification of the
+Picard variety with $J$. Inversion here sends $L$ to
+$L^{-1}(2bo)$, which generally differs from exchanging the two
+normal directions.
+
+\subsection{What one coefficient already contains}
+
+There is a short way to recover the generators if we keep a
+different part of $F$. Take the first coefficient after the
+outermost one,
+\[
+          H(\kappa)=\sigma[Q^{-6b+1}]F(Q+Q^{-1}).
+\]
+The lower product begins at $Q^{-4b}$. Since $2b\ge2$, only
+the cubic contributes here. We are counting a single point on
+the triple curve $y^3=0$ in the surface $\Tot_C L$.
+
+Indeed, by \eqref{normalized} this is the length-one term of
+$J_3$. At a point on the zero section the two surface tangent
+directions are $T_C$ and $tL$, and the equation takes values
+in $(tL)^3$. Thus \eqref{hilbert} and Riemann--Roch give, with
+$\phi(w)=(1-\kappa w)/(1-w)$,
+\[
+ H(\kappa)=\pi_*\left((1-K/2)(1-\kappa e^K)
+        \frac{\phi(-e^{-c_1(L)})}{\phi(-e^{-3c_1(L)})}\right).
+\]
+We evaluate this rational expression only after extracting the
+coefficient. At $\kappa=0$ the quotient becomes
+$1-e^{-c_1(L)}+e^{-2c_1(L)}$. These are the three layers of
+the structure sheaf of the triple curve, with the involution
+acting by $+1,-1,+1$. Hence for $1\le h<g$,
+\[
+ H(0)_h=(-1)^{h+1}\big((2^{h+1}-1)p_h+(2^h-1)q_h\big).
+\]
+Inversion separates the two summands. This evaluation makes
+sense even though zero is not a value of a torus character.
+
+In fact the rational function $H$ gives both classes without
+inversion. Put $\alpha =(1-\kappa)/(1+\kappa)$ and write
+\[
+ G(z)=\frac{1+\alpha \tanh(z/2)}{1+\alpha \tanh(3z/2)}
+       =\frac{\phi(-e^{-z})}{\phi(-e^{-3z})}.
+\]
+Then $H(\kappa)_h/(1+\kappa)=\alpha G^{(h+1)}(0)p_h-G^{(h)}(0)q_h$.
+For $m\ge1$ the polynomial $G^{(m)}(0)$ in $\alpha$ has degree $m$
+and leading coefficient $(-1)^m m!(3/2)^{m-1}$, by the linear
+terms of the two hyperbolic tangents. Reading the coefficient
+of $\alpha^{h+2}$ recovers $p_h$, and subtraction gives $q_h$.
+
+At $\kappa=1$ the very same expression reduces to
+$\pi_*(-K)=-2b$. All positive codimensions have disappeared.
+It is at this limit that the odd part of the zero in
+\eqref{first-test} has a nonzero constant term for a very
+general curve. Here the product contributes as well, and we have
+to explain why the two variations do not cancel.
+
+\subsection{The calculation in genus three}
+
+The first two formulas before taking algebraic equivalence are
+\begin{equation}\label{low}
+ \begin{split}
+ b Z_1&=p_1+2q_1,\\
+ b Z_2&=(4p_1^2+10p_1q_1+4q_1^2)/b-12p_2-16q_2 .
+ \end{split}
+\end{equation}
+The second applies when $g\ge3$. The first already sees the
+marking. Indeed $\iota^*(2q_1)$ is the class of
+$K_C(-2bo)$, by restricting the normalized diagonal bundle to a
+canonical divisor. This class vanishes for a subcanonical point
+and is nonzero rationally for a very general point, since the map
+$o\mapsto K_C(-2bo)$ is nonconstant and torsion points are countable.
+
+In genus three, $Z_1+\eps^* Z_1=p_1$ and
+$(Z_1-\eps^* Z_1)/2=q_1$. We now
+know $p_1$ and $q_1$. Remove the three products in the second
+line of \eqref{low}. Only one measurement is left for two
+classes. Here the relation $4q_2=q_1^2$ of
+\cite[example following Prop.~4.2]{polishchuk} supplies the missing
+class, and the coefficient $-12$ allows us to solve for $p_2$.
+These three classes generate $\calR_o$. In particular the odd
+part of $Z_2$ in rational Chow is
+\[
+           \frac{Z_2-\eps^*Z_2}{2}
+                      =\frac{5}{2}p_1q_1-6p_2\qquad(g=3).
+\]
+How does this odd part depend on the marking? Replace $o$ by $o'$
+and let $D$ be the first Chern class of the Fourier kernel
+restricted at $\OO_C(o-o')\in J$. The new Poincar\'e class is
+$\ell+\pi^*D$, so \eqref{pq} gives
+\[
+              p_2'=p_2+p_1D,\qquad q_1'=q_1+2D .
+\]
+Thus the odd part changes by $(5-6)p_1D=-p_1D$.
+If $\OO_C(o-o')$ is nontorsion, $D\ne0$ by restriction to $C$.
+In the $\mathfrak{sl}_2$ action of \cite[\S1]{polishchuk},
+$D$ has weight $-2$ and multiplication by $p_1$ is the raising
+operator. It is injective in this weight. Hence the change is
+nonzero.
+
+For every genus, the $q_h$
+vanish modulo algebraic equivalence since the restrictions of
+$\calP$ to points of $C$ are algebraically trivial. This gives
+\eqref{first-test}. In genus two the first line alone and its
+pullback by inversion give both generators.
+
+\subsection{Context and method}
+
+Beauville described the tautological ring modulo algebraic
+equivalence in terms of the images of the symmetric powers of the
+curve \cite{beauville}. Polishchuk gave generators and differential
+relations in rational Chow \cite{polishchuk}. Our question is
+whether a particular enumerative construction still generates this
+ring after taking a zero. The construction starts with the
+stable pairs of Pandharipande and Thomas \cite{pttheory}.
+Monavari's description by nested divisors \cite{monavari}
+makes the family calculation possible. For a fixed local curve,
+Schimpf \cite{schimpf} expressed the cohomological descendent
+series in terms of Bethe roots. Monavari \cite{refined} studied
+the refined $K$-theoretic series and its relation to
+Donaldson--Thomas theory. In our calculation the normal bundles
+vary on the Picard variety, and it matters that we take the
+algebraic Chern character there before passing to cohomology.
+Circle exchange \cite{exchange} identifies the series with an
+index on $C\times\CC^2$ in which the Euler variable acts on the
+plane. The symmetry interchanging the axes becomes useful only
+once we know that each plane index is a Laurent polynomial.
+In Appendix~\ref{sec:range} we prove this in every curve degree.
+We use traces of the two coordinates to show that the virtual
+structure sheaf class comes from a proper fibre.
+
+The family formula of \cite[Thms.~2.1 and 3.1]{bethe} expresses
+the dependence of the index on the normal bundle by logarithmic
+derivatives and detects the Faber--Pandharipande cycle on a
+difference family in the total index. Here the subtraction in
+\eqref{primitive} forces a comparison of two such variations.
+Even when each variation is nonzero, they might agree at the zero.
+
+To compare the two contributions we first identify the diagrams
+that can give a pole. The possible pole of the diagram $(2,1)$
+disappears because the corresponding weight occurs with the
+negative of a vector bundle on the difference of two nested
+divisors. This leaves the row. Reading a row of $d$ boxes backwards
+turns its divisors into a finite cluster on $y^d=0$. A point
+added to all three layers of a triple curve gives a column
+of height three.
+
+Divide the series with a marked point by the corresponding
+unmarked series. Contributions disconnected from the mark
+cancel. The remaining points lie on a single diagonal, so we
+can work on $C\times J$ before integrating over $C$. The class
+$\xi=c_1(L^2)$ is the excess intersection of the zero section
+with its double. We want the weight with which this intersection
+enters the count. Multiplication by $\xi$ can lose information
+about the weight.
+
+To retain it, work on the projective completion of the tangent
+line at the mark. Twist the cluster index by the ideal line of
+the divisor of cycles through the mark. If $X$ is the cotangent
+character there, a cluster of length $n$ at the mark acquires
+the factor $X^n$. Comparing the two indices supplies the
+multiplicity in the limit
+\[
+            \frac{1-X^n}{1-X}=1+X+\cdots+X^{n-1}\longrightarrow n .
+\]
+Over the parameter $a$ the twist on the union agrees with the
+product of the twists on the two parts away from $a=0$. The
+difference of the corresponding direct images, with the twists
+interchanged, gives a virtual class on $a=0$ after normalization.
+The two torus variables represent the cotangent line of the
+curve and the dual of $L$.
+
+Above $s=0$ the Euler variable $Q$ takes the values $\pm\iu$,
+where $\iu^2=-1$. After rescaling by Chow degree, the mean of
+the leading characters of this class at the two values is one.
+Subtract the value at $\iu$ from the value at $-\iu$ and
+divide by $4\iu$. This gives the weight on the intersection,
+\[
+       \omega(K,\xi)=1-K+(4K-1)\xi+(1-10K)\xi^2+\cdots .
+\]
+Theorem~\ref{marked} evaluates the full series. The weighted excess
+class in \eqref{intersection-class} is $B=\xi\,\omega(K,\xi)$. The distinction matters even for
+a trivial excess line. Then $B=0$, while the weight is $1-K$.
+Every required
+power of $\xi$ occurs, both alone and multiplied by $K$. Their
+direct images give the two families in \eqref{pq}. In particular
+the term $\xi^3$ in $B$ gives $48p_2$ after integration. We
+will see in \S\ref{sec:zero} how this gives the factor $-12/b$
+in \eqref{first-test}.
+
+To have a zero in Chow we still need the two contributions to
+agree in positive codimension. In \S\ref{sec:gauss} we express
+the remaining terms of their logarithmic ratio as the difference
+of two values of the same polynomial. Its arguments are
+$(s-2)/(s+2)$ and the same function of $s^3-3s$. At $s=0$
+both are $-1$, but their derivatives are $1$ and $-3$.
+The logarithmic slope of the quotient is $-\pi_* B$. This supplies the denominator
+when we differentiate the equation for the zero.
+
+For the numerator we must vary $r^2$ while holding $s$ fixed.
+Why does the same summation no longer suffice? A column of
+height three and two columns of heights one and two both
+contribute length three. The first relative variation of their weights
+depends on how many boxes lie below each box. In a column of
+height three the top box has two below it. Neither of the
+shorter columns has such a box. In \S\ref{sec:moment} we keep track of the number of
+columns of height three until after differentiation. A
+recurrence for adding such a column expresses the correction
+in terms of the same Gauss function that gave the slope.
+A reflection symmetry of its logarithmic derivative then
+determines the numerator.
+
+The nonzero simple roots of the limiting rank polynomial
+provide a comparison. For a very general curve of genus at
+least three the odd component in codimension two, modulo
+algebraic equivalence, has a double pole in $r$ on every
+such branch. On the branch through zero it has the finite
+limit in \eqref{first-test}.
+
+Is the virtual nature of the construction essential? The
+weight on the intersection has rank one. If it were the Chern
+character of a torsion-free sheaf, that sheaf would agree with
+a line bundle away from finitely many fibres over $C$. In
+\S\ref{sec:obstruction} we show that this would force the odd
+part of $bZ_2$ to vanish modulo algebraic equivalence. Thus
+the very class that distinguishes $C$ from $C^-$ in
+\eqref{first-test} obstructs such a realization of the weight.

@@ -1,0 +1,210 @@
+\section{From a row of divisors to one point of the curve}\label{sec:diag}
+
+The subtraction in curve degree compares the cubic with a lower product. We
+now take an ordinary logarithm in point length, separately in
+each $J_d$. Its purpose is to reduce the integral on a product
+of symmetric powers to an integral on $C$.
+
+Give the two coordinate functions of a plane weights $X,z$.
+For a partition $\lambda$ a box in column $i$ and row $j$, counted
+from zero, has arm $a$ and leg $l$ (boxes to the right and below).
+Put $\phi(w)=(1-\kappa w)/(1-w)$ and define
+\begin{equation}\label{box}
+ \mathcal S_d(q;X,z)=
+ \sum_{\lambda:\,\ell(\lambda)\le d}q^{|\lambda|}
+ \prod_{\square\in\lambda}
+ \frac{\phi(X^{a+1}z^{-l})\,\phi(X^{-a}z^{l+1})}
+      {\phi(X^{-i}z^{d-j})}.
+\end{equation}
+The two numerator arguments are the cotangent weights of the
+plane Hilbert scheme at the monomial ideal
+\cite[Props.~3.1--3.2]{haiman}. The denominator comes from
+the dual equation bundle. At the box $(i,j)$ the equation is
+tested in the monomial of weight $X^i z^j$. Its dual value
+therefore has weight $X^{-i}z^{d-j}$.
+
+\begin{lemma}\label{diag}
+Set $T_d=(1-X)\log\mathcal S_d$. In each length it is regular
+at $X=1$ for indeterminate $z$. With $K=c_1(K_C)$ one has
+\begin{equation}\label{density}
+ \log J_d=\pi_*\left(\td(T_C)\,
+              T_d(q;e^K,t^{-1}e^{-c_1(L)})\right).
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+A flag is determined by its increments. A point in an increment of
+height $h$ contributes one point to each of the first $h$ layers of
+the cluster. For two labelled points the logarithm subtracts the
+product of the two one-point densities from the two-point density.
+Their difference contains the diagonal class. Its first power puts
+the points together and its square inserts $c_1(T_C)$ there.
+We give the corresponding argument with any number of labels,
+keeping track of equal heights.
+
+Let $m_h$ be the numbers of columns of each height. The fixed
+component is $D=\prod_h C^{(m_h)}$ over $J$. Order its
+$k=\sum m_h$ points. For a subset $I$ of these labels let $w_I$
+denote the pullback to the ordered product of the Riemann--Roch
+density for its subflag,
+\begin{equation}\label{weightdensity}
+ \td(T_D)\,\ch\left(
+ \frac{\lambda_{-1}(\calE^\vee)\lambda_{-\kappa}(T^\vee)}
+ {\lambda_{-\kappa}(\calE^\vee)\lambda_{-1}((T_{\mov})^\vee)}
+ \right),
+\end{equation}
+where $D,T,\calE$ refer to the subflag and tangents are relative
+to $J$. The Todd class is pulled back from the symmetric powers.
+The ordering has degree $\prod_h m_h!$, even though it ramifies.
+One can temporarily distinguish heights by separate variables.
+Expanding the logarithm, the density at these multiplicities is
+\begin{equation}\label{cumulant}
+ \frac1{\prod_h m_h!}\sum_{\mathfrak p}
+     (-1)^{|\mathfrak p|-1}(|\mathfrak p|-1)!
+                  \prod_{I\in\mathfrak p}w_I ,
+\end{equation}
+summed over partitions of the labels. The factorial counts orderings
+of the blocks divided by their number. Allocating equal-height
+labels gives the multinomial coefficients that change the ordering
+degrees of the blocks into the single denominator in \eqref{cumulant}.
+
+Write $\Delta_{ik}$ for the pair diagonals and $N_i$ for the
+tangent of $C$ at label $i$. To justify the use of diagonal
+variables before imposing Chow relations, let $\gamma_i$ be the
+graphs of the ordered points and $z_i=W_i^{-1}$. The graph exact
+sequences give, in the induced order on each block,
+\[
+ \begin{split}
+ V&=\sum_i\gamma_{i*} V_i,\qquad
+ V_i=\sum_{0\le j<h_i} z_i^j
+        \OO\left(-\sum_{k<i,\ h_k>j}\Delta_{ik}\right),\\
+ \calE&=\sum_i W_i^d V_i,\qquad
+ T_D=\sum_i N_i\OO\left(\sum_{k<i,\ h_k=h_i}\Delta_{ik}\right).
+ \end{split}
+\]
+The negative twists come from filtering the structure sheaf of a
+sum of graphs, and the positive ones from filtering
+$\OO(D')/\OO$ for each increment divisor $D'$.
+Use $T=R\pi_*(V-WV^\vee-(1-W)V^\vee V)$ from
+\eqref{reverse}. The dual of $\gamma_{i*} V_i$ is
+$-\gamma_{i*}(N_i V_i^\vee)$. The graph intersection factor
+is $1-N_i^{-1}$ on the same graph and $1-\OO(-\Delta_{ik})$
+on distinct graphs. For a mixed term evaluate $W$ at the first
+graph, consistently for all sublists. These formulas define
+\eqref{weightdensity} as a formal series in the first Chern
+classes and diagonals, with nonzero vertical weights inverted
+where necessary. The zero-weight part uses the displayed $T_D$.
+
+Setting the diagonals between different blocks equal to zero
+makes the density factor over the blocks. In a monomial draw
+an edge for every diagonal factor. If there are $c$ connected
+components, its coefficient in the sum in \eqref{cumulant}
+is the original coefficient multiplied by
+$c![z^c]\log(\exp z)$. Only connected graphs remain.
+A spanning tree cuts out the small diagonal transversely.
+Each additional edge restricts there to $\tau=c_1(T_C)$.
+We can therefore set all tangent classes equal to $\tau$,
+all line classes equal to their common value and
+all $\Delta_{ik}=\tau$, then divide by $\tau^{k-1}$.
+Division is in the formal series before specializing $\tau$.
+
+Under this substitution put $X=e^{-\tau}$, $z=W^{-1}$ in
+characters. For each block the sum of its $V_i$ becomes
+\[
+       V_I=\sum_{j\ge0}\sum_{0\le i<\#\{k\in I:h_k>j\}}X^i z^j .
+\]
+Both graph intersection factors are $1-X$. Hence $T$ becomes
+\[
+ V_I+(Xz)^{-1}V_I^\vee
+             -(1-X^{-1})(1-z^{-1})V_I^\vee V_I ,
+\]
+the tangent character at this monomial ideal. The equation
+has character $z^{-d}V_I$. For each height the fixed tangent
+characters are $X^{-j}$, $1\le j\le m_h(I)$. Replacing their
+Euler denominators by Todd factors multiplies the plane answer
+by $\prod_{h}\prod_{j=1}^{m_h(I)}j\tau$.
+Thus each block gives its summand of \eqref{box} times
+$\tau^{|I|}\prod_h m_h(I)!$. The factorials cancel the label
+allocations. After division by $\tau^{k-1}$ the density on
+the small diagonal is $\tau\log\mathcal S_d$, coefficientwise.
+It is regular by the connected graph argument. Since
+$\tau=\td(T_C)(1-X)$, integration proves both assertions.
+\end{proof}
+
+\subsection{An incidence divisor on a projective line}\label{sec:twist}
+
+We will need the value at a point of the curve even when the
+horizontal torus acts trivially. Compactify the plane to
+$\PP^1_x\times\PP^1_y$, with cotangent weights $X,z$ at the
+origin. Write $\mathcal A_d$ for the equivariant index \eqref{hilbert}
+on this surface over a point, before applying the Chern character.
+For length $n$ project the cycle of the cluster to
+$(\PP^1_x)^{(n)}$. Pull back the ideal line of the divisor of
+cycles containing $0$. Write $\mathcal A_d^-$ for the index twisted by
+this line with its natural linearization. Both series have
+constant coefficient one in $q$.
+
+The line multiplies under addition of cycles. Indeed the
+equation at $0$ for a sum of divisors is the product of their
+equations there. At the cycle $m[0]+(n-m)[\infty]$ its fibre
+has character $X^m$, as the constant coefficient of the monic
+polynomial at $0$ is the product of the $m$ local coordinates
+up to sign. Thus localization gives
+\[
+ \mathcal A_d=\mathcal S_d(q;X,z)\mathcal S_d(q;X^{-1},z),\qquad
+ \mathcal A_d^-=\mathcal S_d(Xq;X,z)\mathcal S_d(q;X^{-1},z).
+\]
+The equation excludes points at vertical infinity. The two
+remaining fixed points contribute independently. In particular,
+writing $[n]_X=1+X+\cdots+X^{n-1}$, we have
+\begin{equation}\label{twist}
+ [q^n]\log(\mathcal A_d/\mathcal A_d^-)=[n]_X[q^n]T_d,\qquad n\ge1.
+\end{equation}
+The entire contribution at horizontal infinity has disappeared.
+At $X=1$ the factor $[n]_X$ becomes precisely the multiplicity
+with which one marks a point of a cluster of length $n$.
+
+\subsection{Approaching \texorpdfstring{$t=-1$ and $\kappa=1$}{t = -1 and kappa = 1} simultaneously}
+
+Introduce independent formal variables $u,v$ and set
+\begin{equation}\label{center}
+ \begin{gathered}
+ \kappa=e^r,\quad q=Qe^{-r/2},\quad t=-e^{rv/2},\quad
+ X=e^{ru},\quad z=-e^{-rv/2},\\
+ M_d=\frac{e^{-ru/2}(1-X)}{r}\log\mathcal S_d(q;X,z).
+ \end{gathered}
+\end{equation}
+Here $X,z$ are still plane characters. After rescaling in Chow degree the two variables $u,v$ will
+receive the classes $K,2c_1(L)$ respectively.
+
+\begin{lemma}\label{regular}
+For $1\le d\le3$, each length coefficient of $J_d$ is
+regular at $t=-1$ over $\QQ(\kappa)$ with $\kappa$
+indeterminate. Moreover $M_d\in\QQ[[r^2,u,v]][[Q]]$.
+\end{lemma}
+\begin{proof}
+By properness, in each length and exterior degree (coefficient
+of $\kappa$) the left side of \eqref{twist} is a Laurent
+polynomial in $X,z$ over $\QQ$. Hence $T_d$ is Laurent in $z$
+over $\QQ(X)$ in each such degree.
+
+At a fixed length clear the finite product of equation denominators
+$1-\kappa X^{-i}z^{d-j}$ occurring in the logarithm, with
+multiplicities. What remains in $T_d$ is polynomial in $\kappa$,
+Laurent in $z$ and regular at $X=1$ by Lemma~\ref{diag}.
+For the last assertion, a pole in $X$ would have a nonzero
+leading Laurent polynomial in $z$. The cleared factors at
+$X=1,z=-1$ are units over $\QQ(\kappa)$, also after nilpotent
+changes from the line classes. This proves the first assertion.
+
+Under \eqref{center} the only vanishing equation factors have
+$d-j=2$. Each is $r$ times a unit with leading coefficient
+$-(1-iu-v)$. Thus only a finite power of $r$ can obstruct joint
+regularity. At generic $u,v$ each box ratio has a finite limit
+and $1-X$ vanishes to first order. Every negative Laurent
+coefficient consequently vanishes identically. Finally
+$\phi_{\kappa^{-1}}(w^{-1})=\kappa^{-1}\phi_\kappa(w)$.
+Each box contributes two direct factors and one reciprocal
+factor. The centring of $q$ cancels their change under $r\mapsto-r$,
+and $-2\sinh(ru/2)/r$ is even.
+\end{proof}

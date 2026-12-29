@@ -970,6 +970,24 @@
       "archive_url": "https://doi.org/10.5281/zenodo.25700959",
       "website_url": "https://bwuebben.github.io/papers/exterior-sphere-correlators/",
       "version": "1.0"
+    },
+    {
+      "slug": "jacobian-stable-pair-zero",
+      "title": "The tautological ring of a Jacobian from one zero in stable-pair theory",
+      "author": "Bernd Johannes Wuebben",
+      "orcid": "0009-0002-4588-3284",
+      "date": "2026-12-29",
+      "revision_date": "2026-12-29",
+      "status": "Preprint",
+      "pdf": "jacobian_zero/main.pdf",
+      "pages": 28,
+      "sha256": "076f38cebfb2d3e7cf6a8414ea1903050ae83a61e9ea294f183ee2b8f360494f",
+      "doi": "10.5281/zenodo.25766668",
+      "concept_doi": "10.5281/zenodo.25766668",
+      "version_doi": "10.5281/zenodo.25766669",
+      "archive_url": "https://doi.org/10.5281/zenodo.25766668",
+      "website_url": "https://bwuebben.github.io/papers/jacobian-stable-pair-zero/",
+      "version": "1.0"
     }
   ]
 }

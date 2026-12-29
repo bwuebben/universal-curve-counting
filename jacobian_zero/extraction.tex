@@ -1,0 +1,151 @@
+\section{Recovering the generators}\label{sec:extraction}
+
+\subsection{The index}
+
+For a stable pair $\OO\to\mathcal G$ the sheaf is pure of dimension
+one, its support is proper, and the cokernel is zero-dimensional.
+Its direct image $E$ on the curve is a vector bundle, since projection
+on the support is finite and purity excludes torsion. This also holds
+in families by the fibre criterion for flatness. Put $d=\rk E$,
+$j=\chi(E)$, and use $\pi$ also for projection off $C$ after base
+change. For the ordered normal lines $W=tL$ and
+$Y=(\kappa/t)K_C L^{-1}$ put
+\[
+       P=R\pi_*\big(E-(1-W)E^\vee E\big),\qquad
+       T^\vir=P-\kappa P^\vee .
+\]
+These are the polarization and relative virtual tangent of
+\cite[\S5]{exchange}. Indeed the Koszul resolution of the fibre
+diagonal gives the term $-(1-W)(1-Y)E^\vee E$ before projection.
+The two linear terms are $E+WY E^\vee$. Curve duality pairs the
+two halves since $WY=\kappa K_C$. Riemann--Roch gives
+$\rk P=j+d^2b$.
+
+With the stable-pair theory of \cite[\S2]{pttheory} relative to $J$ on
+the projective completion, restricted to pairs supported in the
+open threefold, set
+\begin{equation}\label{index}
+ \II_d=\sum_j (-q)^j\sigma^{db+j+\rk P}
+   \chi_{\rm loc}\big(\OO^\vir\otimes(\det P)^{-1}\big).
+\end{equation}
+The localized pushforward is to $J$. On the torus fixed loci we use the induced
+virtual sheaf and divide by
+$\lambda_{-1}((T^\vir_{\mov})^\vee)$, where
+$\lambda_z(V)=\sum_i z^i[\bigwedge^i V]$ with the quotient rule
+for differences. All characters remain multiplicative under the
+Chern character. We work over the rational character field.
+The factor $\sigma^{db}$ is included in \eqref{index}.
+
+For completeness, let $u$ temporarily mark curve degree.
+Taking the ordinary logarithm of $1+\sum_{d>0}u^d\II_d$ gives
+$\II_3-\II_1\II_2+\II_1^3/3$ at $u^3$. The third Adams operation
+on the degree-one term contributes $-\psi^3\II_1/3$ in the
+plethystic logarithm. It cubes the characters including $q$.
+In degree one the only moving denominators have normal weights
+$t$ and $\kappa/t$, or their inverses, so both degree-one terms
+in the last summand of \eqref{primitive} are regular at $t=-1$.
+
+\subsection{An explicit formula}
+
+Give a class of codimension $h$ the factor $r^h$. This defines a
+ring automorphism $\rho_r$ after extending scalars to $\QQ((r))$.
+Write $A=\CH^*(J)/\CH^g(J)$. In $A$ all positive-degree elements
+are nilpotent. The use of $\rho_r$ makes every desired coefficient
+a coefficient of the same power $r^2$.
+
+Write $\xi=2c_1(L)$ on $C\times J$. In the surface
+$\Tot_C L$ the restriction to the zero section of the line
+of the Cartier divisor $y^2=0$ is $L^2$. The entire zero section
+lies in the double. Their refined intersection on the zero
+section is the first Chern class $\xi$ of this excess line.
+In a family equipped with a section $a$ of $L^2$ with Cartier
+zero divisor, replacing
+$y^2$ by $y^2+a$ realizes the intersection as $(a=0)$.
+The calculation on $C\times J$ requires no choice of $a$.
+
+Put $\Lambda(x)=\sqrt{1+2x-x^2}$ with $\Lambda(0)=1$, and set
+\begin{equation}\label{intersection-class}
+ \begin{split}
+ B&=\Lambda(\xi)-1+
+                K\big(\Lambda(\xi)^{-2}+\xi/\Lambda(\xi)-1\big)\\
+  &=\xi\left(\frac{2-\xi}{1+\Lambda(\xi)}
+        +K\left(\frac1{\Lambda(\xi)}+
+                  \frac{\xi-2}{\Lambda(\xi)^2}\right)\right).
+ \end{split}
+\end{equation}
+Both expressions are finite on $C\times J$. For a Cartier
+intersection, multiplication by $\xi$ amounts to restricting
+the weight in parentheses to the intersection and pushing it
+forward. The restriction of $\xi$ there is its normal Chern
+class in the curve family. Theorem~\ref{marked} computes the
+weight in parentheses on the intersection itself from a
+virtual class constructed in \S\ref{sec:contact}.
+
+\begin{proposition}\label{formula}
+The prescription \eqref{read} is well defined. After
+$\sigma=e^{r/2}$ the polynomial $\rho_r F$ belongs to
+$A[[r^2]][s]$. Its reduction in rank at $r=0$ is
+\begin{equation}\label{rankpoly}
+                 (s^2-4)^{2b}\big((s-1)^{2b}-1\big).
+\end{equation}
+The zero reducing to $s=0$ has the form $r^2 Z+O(r^4)$, where
+\begin{equation}\label{formulaZ}
+ Z=\frac{\pi_*\big(\xi(1+K-\xi/2)/2\big)}{\pi_* B}
+   =\frac{b-2p_1+2q_1}{\pi_* B}
+               \quad\text{in } A .
+\end{equation}
+\end{proposition}
+
+\begin{proof}[Proof of Theorem~\ref{main} from Proposition~\ref{formula}]
+The derivative at zero in \eqref{rankpoly} is $-2b\,16^b$.
+First lift the simple root in rank in the complete power series ring.
+Lift next through the nilpotent ideal of positive codimension.
+In each successive quotient one divides the error by the derivative.
+Uniqueness also holds with Laurent coefficients in the nilpotent
+ideal since the derivative is a unit there. Undoing $\rho_r$ gives
+$\st$ with the asserted orders and $Z_h$ equal to the codimension
+$h$ component of \eqref{formulaZ}. In particular $Z_0=1/2$.
+
+Write $a_j=[x^j](\Lambda(x)-1)$ and
+$c_j=[x^j](\Lambda(x)^{-2}+x/\Lambda(x)-1)$.
+Since $\ell[o]=K[o]=0$, pushing the two terms of
+\eqref{intersection-class} to $J$ gives
+\begin{equation}\label{linear}
+    (\pi_*B)_h=2^{h+1}h!\big((h+1)a_{h+1}p_h+c_hq_h\big),
+                   \qquad 1\le h<g .
+\end{equation}
+In degrees one and two these are $-8p_1-4q_1$ and
+$48p_2+64q_2$. Inserting them in \eqref{formulaZ} gives
+\eqref{low}. For $h\ge2$ the new terms of $bZ_h$, after
+removing products of lower degrees, are $-(\pi_*B)_h/4$.
+
+Neither coefficient in \eqref{linear} vanishes. Indeed, with
+$T=1-2x-x^2$, both $1-\sqrt T$ and
+\[
+             T^{-1}-1-xT^{-1/2}
+              = x\big((2+x)T^{-1}-T^{-1/2}\big)
+\]
+have strictly positive coefficients in every positive degree.
+For the first series expand in $2x+x^2$. For the second use
+the coefficientwise inequality $T^{-1}\ge T^{-1/2}$.
+Thus every required power of the intersection class and every
+required product with $K$ occurs.
+
+Starting from \eqref{low}, use \eqref{parities} to separate the
+two terms at each step through $\lfloor g/2\rfloor$. In odd genus
+$g=2k+1$ the first step of the proof of
+\cite[Prop.~4.2]{polishchuk} expresses $q_{k+1}$ in the lower
+$q$'s alone. Thus $Z_{k+1}$ suffices to recover $p_{k+1}$.
+These are exactly the ranges that generate $\calR_o$ by that
+proposition. All these codimensions are strictly below $g$,
+so the recovered classes lift degree by degree without ambiguity.
+Their products are now taken in $\CH^*(J)$, including products
+of degree $g$. Conversely \eqref{formulaZ} and \eqref{parities}
+put every generator on the right of \eqref{generation} in $\calR_o$.
+\end{proof}
+
+The rest of the proof establishes Proposition~\ref{formula}.
+The denominator in \eqref{formulaZ} comes from marking a point
+to measure a slope. For the numerator we have to distinguish
+a point on all three layers from two points contributing the
+same total length.

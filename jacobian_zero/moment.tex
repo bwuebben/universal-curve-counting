@@ -1,0 +1,152 @@
+\section{The contribution of a column of height three}\label{sec:moment}
+
+To measure the slope we could sum the configurations with the
+same bidegree in $y,z_1$. To see what can go wrong at order $r^2$,
+compare one column of height three with two columns of heights
+one and two. Both have mark $yz_1$. In the first case the upper
+box has two boxes below it. In the second the lower boxes occur
+in different columns. We compute the difference before summing.
+
+For $w=\pm e^{r\alpha}$, the centred factor
+$e^{-r/2}\phi(w)$ is a quotient of hyperbolic sines in the
+positive case and of hyperbolic cosines in the negative case.
+After division by its leading value, its coefficient of $r^2$
+is $(2\alpha+1)/24$ and $3(2\alpha+1)/24$, respectively.
+Each box in \eqref{box} has two direct factors and one inverse,
+so centring these factors absorbs $e^{-r/2}$ from $q$.
+
+Let $\widehat{\mathcal S}_d$ be the sum with centred factors
+and marks $y,z_1,yz_1$. Put $\beta=1+u$. At bidegree $(m,n)$ with
+$c$ columns of height three the three multiplicities are
+$m-c,n-c,c$. Write $e_j=1$ for even $j$ and $3$ for odd $j$.
+The relative correction times $24$ at a box $(i,j)$ is
+\[
+ e_l(1+2(a+1)u+lv)+e_{l+1}(1-2au-(l+1)v)
+                        -e_{d-j}(1-2iu-(d-j)v).
+\]
+Summing over consecutive columns of each height gives
+\begin{equation}\label{table}
+\begin{array}{c|l}
+ d&24\ \text{times the relative correction}\\ \hline
+ 1&\beta m+u m^2\\
+ 2&(3\beta-v)m+(4\beta+3v)n+u(-m^2+4n^2+6mn)\\
+ 3&(\beta+6v)m+(4\beta+9v)n+u(m^2+4n^2+10mn)\\
+  &\quad{}-10c\big(v+u(m+n-c)\big).
+\end{array}
+\end{equation}
+For instance, in a row of length $N$ the arms in columns
+$I,\ldots,I+k-1$ sum to $k(N-1-I)-k(k-1)/2$.
+Use $N=m+n-c,n,c$ in the three rows. In our two configurations
+with $m=n=1$ the last line gives a difference of $-10(v+u)$.
+Thus replacing a triple by the two shorter columns would change
+the answer even at $u=0$ for moving $v$.
+
+\subsection{Summing the term that distinguishes the columns}
+
+Let $w_{m,n,c}$ be \eqref{summand} with $i=m-c,k=n-c$.
+The consecutive ratio for adding a triple is
+\[
+ c(B'+m+n-c)w_{m,n,c}
+    =(A'+c)(B'+m+n-c+A')w_{m-1,n-1,c-1}.
+\]
+Write $R(m,n,c)=c(B'+m+n-c)$ for the multiplier on the left.
+To sum the recurrence we need the same multiplier at the
+decreased indices. The difference is independent of $c$,
+\[
+ \begin{aligned}
+ &(A'+c)(B'+m+n-c+A')-R(m-1,n-1,c-1)\\
+ &\hspace{40mm}=(1+A')(B'+m+n+A'-1).
+ \end{aligned}
+\]
+Multiply by $y^mz_1^n$ and sum. Writing $w=yz_1$ and
+$Z^{(d)}=\widehat{\mathcal S}_d|_{r=0}$, we obtain
+\[
+ \frac{\sum c(B'+m+n-c)w_{m,n,c}y^mz_1^n}{Z^{(3)}}
+  =a_w(1+A')\big(B'+1+A'+
+               (\vartheta_y+\vartheta_{z_1})\log Z^{(3)}\big),
+\]
+where $a_x=x/(1-x)$ and $\vartheta_x=x\partial_x$.
+The factor $1/(1-w)$ results from moving the old multiplier
+to the left side.
+
+\subsection{Evaluating the second moment}
+
+Define $P'_d=24u[r^2]\log\widehat{\mathcal S}_d$.
+This is the weighted mean of $u$ times the corresponding row
+of \eqref{table} with the leading weights. Denote
+$u\vartheta_y\log Z^{(d)}$ and $u\vartheta_{z_1}\log Z^{(d)}$
+by $M_y,M_{z_1}$. By Lemma~\ref{sumlemma} they are
+\[
+ (\beta a_y,0),\qquad (W_H(y),\beta a_{z_1}),\qquad
+ (\beta a_y+W_H(w),\beta a_{z_1}+W_H(w)).
+\]
+In \eqref{table} replace the linear terms $m,n$ by $M_y,M_{z_1}$
+and make the substitutions
+\[
+ \begin{split}
+ um^2&\longmapsto M_y^2+u\vartheta_y M_y,\qquad
+ un^2\longmapsto M_{z_1}^2+u\vartheta_{z_1}M_{z_1},\\
+ umn&\longmapsto M_yM_{z_1}+u\vartheta_yM_{z_1} .
+ \end{split}
+\]
+These substitutions include the outside factor $u$.
+For example, $\vartheta_y^2 Z^{(d)}/Z^{(d)}$ splits into
+the second derivative of the logarithm and the square of its
+first derivative. The last line of the table contributes
+$-10a_w \beta(v+\beta+M_y+M_{z_1})$ by the preceding summation.
+
+\subsection{Reflection of the logarithmic derivative}
+
+Put $y=Q$, $z_1=Q^2$ and consider $Q=\iu$.
+The two arguments $Q,Q^3$ give $p=\iu,-\iu$ respectively.
+By the proof of \eqref{reflection}, all coefficients of $W$ and
+its derivatives are regular there.
+
+Eliminate
+$W_H^2+u\vartheta W_H$ by \eqref{riccati}. At $Q=\iu$ the result is
+\begin{equation}\label{moment}
+ P'_3-P'_2-P'_1
+          =\beta\big\{\iu(W_H(\iu)+W_H(-\iu)+v)-9v\big\}.
+\end{equation}
+For detail, the coefficients of $\beta W_H(y)$ and $\beta W_H(w)$
+are $2a_y-6a_{z_1}-2$ and $20+12a_y+18a_{z_1}+10a_w$.
+Putting $a_y=(\iu-1)/2$, $a_{z_1}=-1/2$, $a_w=(-\iu-1)/2$
+gives $\iu$ in both cases. Using
+$a_y a_{z_1}=a_w(1+a_y+a_{z_1})$, the terms independent of $W_H$
+combine to $\beta v(7a_y+6a_{z_1}+5a_w)=\beta v(\iu-9)$.
+
+By \eqref{reflection}, \eqref{moment} reduces to
+$-9v(1+u)$.
+
+We must still restore the prefactor of the logarithm in
+\eqref{center}. It is $-u-r^2u^3/24+O(r^4)$. Thus
+\[
+  [r^2]M=-\tfrac1{24}(P'_3-P'_2-P'_1)
+                   +\tfrac{u^2}{24}\,M|_{r=0}.
+\]
+By Lemma~\ref{regular} the last term vanishes modulo $u^2$.
+We discard it \emph{before} setting $Q=\iu$, since the leading
+logarithm itself need not be rational in $Q$. The two coefficients
+we have retained now give
+\[
+       \left.([r^2]M\bmod u^2)\right|_{Q=\iu}
+                              =\frac{9v(1+u)}{24}.
+\]
+By \eqref{mark} the contribution to $[r^2]\log R$ from
+the clusters is therefore
+\[
+              \frac{9}{24}\pi_*\big(\xi(1+K)\big)
+                    =\frac34 b+\frac32 q_1 .
+\]
+Indeed $K^2=0$. Adding \eqref{outside} gives
+\begin{equation}\label{volume}
+       [r^2]\log R\big|_{s=0}=b-2p_1+2q_1 .
+\end{equation}
+To justify the specialization, the coefficient of $r^2$ in
+the logarithm of the ratio is the quotient of its order-two
+coefficient by its constant term in $r$. It is rational in $Q$
+and regular at $\iu$ by the unit calculations of
+\S\ref{sec:gauss}. Its expansion at $Q=0$ is given by
+\eqref{logratio}. After reduction modulo $u^2$ the moment
+calculation identifies that expansion with a rational function
+regular at $\iu$, so both evaluations agree.

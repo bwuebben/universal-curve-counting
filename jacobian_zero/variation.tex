@@ -1,0 +1,401 @@
+\section{Keeping the position of a point}\label{sec:variation}
+
+Two series that agree can distribute their points differently on
+the curve. To compare the distributions, we mark one point with
+its multiplicity and leave its position on $C$ unintegrated.
+Write $\xi=2c_1(L)$ and $\vartheta_Q=Q\partial_Q$.
+
+\subsection{The marked class}
+In the flag integral for $J_d$ take the product of the flag
+space with a further copy of $C$. On this copy insert the
+divisor of the projected cluster. For ordered labels its class is
+\[
+                         \sum_i h_i[\gamma_i],
+\]
+where $\gamma_i$ is the graph of the $i$th point and $h_i$ its
+column height. Indeed each of its $h_i$ layers contributes that
+point once. This sum descends as the sum of the universal divisors
+of the increments with their heights as multiplicities.
+Use the same integrand \eqref{weightdensity}, ordering degrees
+and powers of $q$ as for $J_d$, and push to $C\times J$.
+Divide the resulting series by the pullback of $J_d$, whose
+constant term is one. Denote the result by $P_d^{\rm mark}$.
+It satisfies $\pi_*P_d^{\rm mark}=\vartheta_Q\log J_d$.
+
+There is a stronger equality on $C\times J$. Let $\rho_r$ also
+denote multiplication by $r^j$ in codimension $j$ on this space.
+After $t=-1$, $q=Qe^{-r/2}$ and $\kappa=e^r$ we have
+\begin{equation}\label{mark}
+ \begin{split}
+ \log(\rho_r J_d)&=\pi_* M_d(r,K,\xi),\\
+ r^{-1}\rho_r P_d^{\rm mark}&=\vartheta_Q M_d(r,K,\xi).
+ \end{split}
+\end{equation}
+We suppress the variable $Q$ of $M_d$.
+For the first equality use $r^{-1}\pi_*\rho_r=\rho_r\pi_*$
+and $\td(T_C)=e^{-K/2}$, since $K^2=0$, in \eqref{density}
+and \eqref{center}. To prove the second, expand $1/J_d$.
+For a partition into $k$ blocks choose one block carrying the
+mark. The other $k-1$ blocks occur in all orders with sign
+$(-1)^{k-1}$. Summing over the chosen block inserts the full
+divisor in \eqref{cumulant}, with the same coefficient
+$(-1)^{k-1}(k-1)!$. Thus the same connected graphs remain.
+On the small diagonal all the graphs of the marked point agree.
+Their multiplicities sum to the length. The common graph projects
+isomorphically to $C\times J$ over the diagonal. We obtain the
+density of Lemma~\ref{diag} multiplied by the length, before
+$\pi_*$. This proves \eqref{mark}. The factor $r^{-1}$ allows for
+the integration still to be performed.
+
+\subsection{A class on the intersection}\label{sec:contact}
+
+Suppose we knew that the difference of the three marked
+classes were divisible by $\xi$. Could we recover the weight
+on the intersection? Multiplication by $\xi$ can have a kernel.
+For a trivial line it loses the entire weight.
+
+We make the comparison while the two curves can still separate.
+In the surface of \S\ref{sec:twist} introduce a parameter $a$ and
+homogenize the three equations
+\[
+       Y_1=(y=0),\qquad Y_2=(y^2+a=0),\qquad
+       Y_3=(y(y^2+a)=0).
+\]
+Write $G$ for the two-dimensional torus with characters $X,z$
+as above. The parameter line $V$ has tangent character $z^{-2}$,
+so that $a$ as a function has character $z^2$.
+Over the marked point $x=0$ the intersection $Y_1\cap Y_2$
+is the origin $i:\{0\}\hookrightarrow V$, with $y=0$.
+
+Consider first one point and exterior degree zero. The difference
+between the untwisted and twisted indices restricts functions to
+$x=0$. Over $V$ we have the exact sequence
+\[
+ 0\longrightarrow\OO_{Y_3}\longrightarrow
+ \OO_{Y_1}\oplus\OO_{Y_2}\longrightarrow
+ \OO_{Y_1\cap Y_2}\longrightarrow0.
+\]
+Indeed $y$ is a nonzerodivisor modulo $y^2+a$ over $V$.
+The last map takes the difference of the two restrictions.
+At the mark, counting on the union instead of separately
+therefore contributes $-[\OO_{\{0\}}]$. In $K_G(V)$ this
+becomes $-(1-z^2)$. On the intersection itself it is $-1$.
+
+For arbitrary length let $\mathcal A_d,\mathcal A_d^-$ now denote the two indices
+over $V$ formed with the displayed equations. Their restrictions
+to the origin in $K$-theory are the series of \S\ref{sec:twist}.
+The bundles in \eqref{hilbert} are pulled back from the compact
+surface Hilbert scheme. Only the sections of the equation
+bundles vary. Compare
+\[
+             P=\mathcal A_3 \mathcal A_1^- \mathcal A_2^-,\qquad
+             P'=\mathcal A_3^- \mathcal A_1 \mathcal A_2 .
+\]
+On disjoint sheets twisting the cubic amounts to twisting both
+of its parts. The following construction retains the difference
+where the sheets meet.
+
+\begin{proposition}\label{separate}
+There is a unique series of virtual representations
+$\mathcal U\in q K_G(\{0\})[[q,\kappa]]$ on the intersection
+at the mark such that
+\begin{equation}\label{onD}
+                         i_*\mathcal U=P/P'-1.
+\end{equation}
+It has integral coefficients and $[q\kappa^0]\mathcal U=-1$.
+In the rationalized character ring, completed in $\kappa$,
+we have for $n>0$
+\begin{equation}\label{incidence-index}
+ [q^n]\log\big(1+(1-z^2)\mathcal U\big)
+         =[n]_X[q^n](T_3-T_1-T_2).
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+On $V\setminus\{0\}$ the curves are smooth over the base.
+The zero scheme of the tautological section is the relative
+Hilbert scheme of the curve, smooth of relative dimension $n$
+in dimension $2n$. The Koszul complex therefore resolves its
+structure sheaf. The conormal sequence turns the remaining
+quotient in \eqref{hilbert} into the exterior class of the
+relative cotangent bundle. Splitting a cluster between the two
+disjoint components $Y_1,Y_2$ gives the product formula for
+both indices, since the ideal lines multiply. This splitting
+is equivariant and does not order the two roots of the quadratic.
+Thus $P=P'$ on the punctured line.
+
+Equivariant localization for coherent sheaves and homotopy
+invariance \cite[Thm.~8 and Cor.~12]{merkurjev} give
+\[
+ K_G(\{0\})\xrightarrow{i_*}K_G(V)
+             \longrightarrow K_G(V\setminus\{0\})\longrightarrow0 .
+\]
+In the identifications of the first two groups with
+$\mathbb Z[X^{\pm1},z^{\pm1}]$, the first map is multiplication
+by $1-z^2$, by the resolution of the origin. It is injective.
+This proves existence and uniqueness coefficient by coefficient.
+The one-point sequence gives the asserted sign. Restrict
+\eqref{onD} to the origin and use \eqref{twist} to obtain
+\eqref{incidence-index}.
+\end{proof}
+
+\subsection{Representatives on the intersection}
+
+Proposition~\ref{separate} suffices for the character calculation
+in \S\ref{sec:character}. To see which sheaves contribute to
+$\mathcal U$, we now construct representatives on the intersection
+without dividing characters.
+
+The tautological section is regular even over the origin.
+Indeed a length $m$ cluster at a fixed point of a smooth
+surface varies in dimension at most $m-1$. To see the bound,
+choose a basis of its algebra. The data are two commuting
+nilpotent matrices and a cyclic vector, the image of $1$.
+For the first matrix fix a Jordan type with centralizer of
+dimension $c$. Its orbit has dimension $m^2-c$. The second
+matrix lies in the trace-zero hyperplane of the centralizer,
+of dimension $c-1$. The vector adds at most $m$ parameters,
+and forgetting the basis subtracts $m^2$, since the cyclic
+vector makes the stabilizer trivial. There are finitely many
+types. Allowing each support point to vary on the reduced
+curve now gives dimension at most $n$ in each fibre. The rank
+$n$ section thus cuts out the expected codimension in the
+smooth ambient scheme over $V$.
+
+On this zero scheme take the complex
+$[\calE^\vee\to T^\vee]$ in degrees $-1,0$ given by the
+relative differential of the equation. In exterior degree $k$
+take its exterior power with the sign $(-1)^k$. Its terms in
+degree $-j$ are
+$\Sym^j\calE^\vee\otimes\bigwedge^{k-j}T^\vee$ for $0\le j\le k$,
+with differential induced by the displayed map.
+The Koszul resolution gives exactly the coefficient of $\kappa^k$
+in \eqref{hilbert}. Off the origin the exterior power resolves
+ordinary relative $k$-forms, as is seen by locally splitting the
+conormal sequence.
+
+Take the derived direct images, with the indicated twists and
+derived tensor products for $P,P'$. For fixed length and exterior
+degree the signs agree on both sides. On the punctured line
+these complexes are identified by the disjoint decomposition.
+For each pair of corresponding cohomology sheaves $F,F'$ let
+$H\subset F\oplus F'$ be the inverse image of the graph of
+this identification on the punctured line. This is a coherent
+subsheaf, obtained by taking the inverse image after inverting
+$a$. Both projections are isomorphisms there. Write $K_1,K_2$
+for their kernels and $D_1,D_2$ for their cokernels. Then
+\[
+       [F]-[F']=[D_1]-[K_1]-[D_2]+[K_2].
+\]
+Each term on the right is killed by a power of $a$. Replace it
+by the sum of the successive quotients for the powers of $(a)$.
+These are sheaves on the intersection at the mark. Take the
+alternating sum with the exterior signs and multiply by
+$(i^*P')^{-1}$, expanded in positive lengths about $1$.
+The projection formula gives \eqref{onD}, so the result is
+$\mathcal U$. The uniqueness concerns the virtual class.
+
+On the curve we take the projective completions of $T_C$ and
+$L$ for the two projective lines and $L^2$ for the parameter
+line. Equivariance under changes of frame gives the associated
+virtual bundles by $X=K_C$, $z=L^{-1}$, retaining the involution
+on the second line. For $y^2=0$ the intersection is the zero
+section itself over the entire Picard family. For a Cartier
+intersection $(a=0)$ we use the same bundles restricted there.
+
+\begin{example}\label{conormal}
+In exterior degree zero one can identify the class in every
+length. Let $N^\vee$ be the conormal line of the origin in $V$,
+of character $z^2$. Then
+\[
+          [q^n\kappa^0]\mathcal U
+                   =-[(N^\vee)^{\otimes(n-1)}],\qquad n\ge1 .
+\]
+Indeed a specialization of Arbesfeld's exterior power formula
+\cite[Def.~1.1 and Prop.~1.3]{arbesfeld} gives
+\[
+ \left.\log\mathcal S_d\right|_{\kappa=0}
+     =\sum_{n\ge1}\frac{q^n}{n}
+                \frac{1-z^{dn}}{(1-X^n)(1-z^n)} .
+\]
+In his notation take the tangent characters to be
+$z^{-1},X^{-1}$, set $y=0$, $m_1=z^d$, $m_2=M$ and use
+$q/M$ as his counting variable. Take the limit $M\to\infty$
+coefficientwise. For the tautological bundle $B_n=\OO^{[n]}$
+the top term $(-M)^n\det B_n^\vee$ cancels the determinant
+and the factor $(-1/M)^n$ in his (1.7). The remaining exterior
+class is $\lambda_{-z^d}(B_n^\vee)$. Its restriction vanishes
+for partitions with more than $d$ rows by the box $(0,d)$.
+This gives \eqref{box} at $\kappa=0$, and his (1.9) gives
+the displayed logarithm.
+
+By \eqref{twist}, $\mathcal A_d/\mathcal A_d^-$ at the origin
+in this degree is $\prod_{j=0}^{d-1}(1-qz^j)^{-1}$. Thus
+\[
+  1+(1-z^2)\mathcal U|_{\kappa=0}
+           =\frac{1-q}{1-qz^2},\qquad
+  \mathcal U|_{\kappa=0}=-\frac{q}{1-qz^2}.
+\]
+In particular the length-two term is the negative of the
+conormal line itself.
+\end{example}
+
+The first exterior power already behaves differently. For
+one point the incidence twist cancels the horizontal denominator
+in \eqref{box}, giving
+\[
+ [q](\mathcal A_d/\mathcal A_d^-)
+           =(1-\kappa X)\frac{\phi(z)}{\phi(z^d)} .
+\]
+Subtract the terms for $d=1,2$ from the term for $d=3$ and use
+\eqref{onD}. Cancelling $1-z^2$ gives
+\[
+ [q]\mathcal U
+   =-\frac{(1-\kappa X)(1-\kappa^2z^3)}
+           {(1-\kappa z^2)(1-\kappa z^3)},\qquad
+ [q\kappa]\mathcal U=X-z^2-z^3 .
+\]
+Compare \cite[\S3.2]{subcurves} for a relative Cartier
+intersection finite flat over the base. Here the intersection
+lies over the special parameter alone. Since both signs occur,
+even up to an overall sign this coefficient cannot be the
+class of a single equivariant sheaf on the origin.
+
+\subsection{The characteristic class}\label{sec:character}
+
+In each length take the rational character of $\mathcal U$
+and make the substitution \eqref{center}. This takes the trace
+of the involution on the vertical line and applies the Chern
+character with degrees rescaled. The next lemma justifies both
+operations, including the change of expansion from $\kappa=0$
+to $\kappa=1$.
+
+\begin{lemma}\label{leading}
+The substituted series is regular in $r,u,v$. Denote its
+constant coefficient in $r$ by $\mathcal U_0(Q;u,v)$. Then
+\begin{equation}\label{before-specialization}
+      v\,\mathcal U_0(Q;u,v)=
+        \left.\vartheta_Q(M_3-M_1-M_2)\right|_{r=0}
+                             \quad\text{in }\QQ[[u,v,Q]].
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+In fixed length, localization expresses $i^*(P/P'-1)$ as
+a rational function. Clear the finite product of equation
+denominators as in Lemma~\ref{regular}, including those at
+horizontal infinity. The result is polynomial in $\kappa$.
+By \eqref{onD} each coefficient is a Laurent polynomial in
+$X,z$ divisible by $1-z^2$. Cancel this factor before
+substitution. All remaining denominators under \eqref{center}
+are units or $r$ times units, so at worst finitely many
+negative powers of $r$ can occur.
+
+By \eqref{incidence-index} the logarithm in that equation
+after substitution has $Q^n$ coefficient
+\[
+       [n]_{e^{ru}}\,r e^{ru/2}[Q^n](M_3-M_1-M_2).
+\]
+It is regular and divisible by $r$. Exponentiating and
+subtracting one shows the same for $(1-e^{-rv})\mathcal U$
+in the new variables. As $1-e^{-rv}$ is $rv$ times a unit
+and $v$ is a nonzerodivisor, $\mathcal U$ is regular.
+Reading the linear coefficient of $r$ gives
+\eqref{before-specialization}.
+\end{proof}
+
+This also proves the divisibility of the marked difference by
+$\xi$ in each length before rescaling, at $t=-1$ over
+$\QQ(\kappa)$. Indeed \eqref{incidence-index} gives a factor
+$1-z^2$ in the difference of the $T_d$ since $[n]_X$ is a
+unit at $X=1$ over $\QQ$. The cleared equation denominators
+are units there at $z=-1$ for indeterminate $\kappa$. Now use
+the marked diagonal calculation with $z=-e^{-c_1(L)}$.
+
+Put $M=M_3-M_1-M_2$ and
+\[
+ \mathcal M(Q)=[r^0]\,r^{-1}\rho_r
+          (P_3^{\rm mark}-P_1^{\rm mark}-P_2^{\rm mark}).
+\]
+By \eqref{mark} and \eqref{before-specialization},
+$\mathcal M(Q)=\xi\,\mathcal U_0(Q;K,\xi)$.
+To state the evaluation put
+\[
+ \omega(u,v)=\frac{2-v}{1+\Lambda(v)}
+       +u\left(\frac1{\Lambda(v)}+
+                  \frac{v-2}{\Lambda(v)^2}\right).
+\]
+
+\begin{theorem}\label{marked}
+Modulo $u^2$, each coefficient in $u,v$ of $\mathcal U_0$
+is rational in $Q$ and regular at $Q=\pm\iu$, where $\iu^2=-1$.
+In $\QQ(\iu)[[u,v]]/(u^2)$ we have
+\begin{equation}\label{on-intersection}
+                 \mathcal U_0(\pm\iu;u,v)=1\mp2\iu\,\omega(u,v).
+\end{equation}
+Consequently in $\CH^*(C\times J)_{\QQ(\iu)}$ we have
+\begin{equation}\label{two-marks}
+       \mathcal M(\iu)=\xi-2\iu B,\qquad
+       \mathcal M(-\iu)=\xi+2\iu B .
+\end{equation}
+\end{theorem}
+
+The weight in \eqref{intersection-class} is thus the difference
+of the two characters on the intersection, in the order
+$-\iu,\iu$, divided by $4\iu$. For example,
+\[
+         \omega(u,v)=1-u+(4u-1)v+(1-10u)v^2+O(v^3).
+\]
+At $\xi=0$ the marked difference vanishes but the weight is
+$1-K$. We evaluate only the rational functions determined by the
+series, as explained in the proof in \S\ref{sec:gauss}.
+
+
+\subsection{The slope of the quotient}\label{sec:slope}
+
+Let $R=(\rho_r F_3)/(\rho_r F_{12})$. We first use Laurent expansions at $Q=0$.
+By \eqref{normalized} and \eqref{mark},
+\begin{equation}\label{logratio}
+ R=Q^{-2b}E\,\exp\big(\pi_*M(r,K,\xi)\big),\qquad
+ E=\kappa^{-b}\rho_r(\Phi_3/\Phi_1).
+\end{equation}
+The factors $\Phi_j$ are evaluated at $t=-1$.
+For later use we compute $E$ through the first variation in
+$r^2$. With $j=1,3$ put
+\[
+ l_j(z)=\log\phi(-e^{-jz})
+     =r/2+\log\cosh((r-jz)/2)-\log\cosh(jz/2).
+\]
+The rank of $R\pi_*L^j$ is $(j-1)b$. Riemann--Roch gives
+$\ch_h R\pi_*L^j=j^h(jp_h-q_h)$ for $h>0$.
+Expanding in its Chern roots, with differences for a virtual
+bundle, gives
+\[
+ \log(\rho_r\Phi_j)=(j-1)b\,l_j(0)
+                +\sum_{h=1}^{g-1}r^h(jp_h-q_h)l_j^{(h)}(0).
+\]
+The linear rank term cancels in $\log E$. The remaining
+terms are even in $r$ by the simultaneous reversal of $r,z$
+in $l_j(z)-r/2$. Only $h=1$ contributes at order two since
+$l_j$ vanishes at $r=0$. Using $l'_j(0)=-j\tanh(r/2)/2$ gives
+\begin{equation}\label{outside}
+        \log E=r^2(b/4-2p_1+q_1/2)+O(r^4).
+\end{equation}
+This calculation and Lemma~\ref{regular} show that both
+rescaled polynomials of \eqref{normalized} are in $A[[r^2]][s]$.
+Indeed the bounds on their Euler exponents are finite, and the
+passage to $s$ involves only integral linear combinations.
+
+At $r=0$, \eqref{mark} gives
+\[
+          \vartheta_Q\log R=-2b+\pi_*\mathcal M(Q).
+\]
+We shall see that at $r=s=0$ the denominator of $R$ is a unit
+and $R=1$. Since $\pi_*\xi=2b$, the common term of
+\eqref{two-marks} cancels the Euler shift. Dividing by
+$\vartheta_Q s=Q-Q^{-1}$ gives the same slope at both points,
+\begin{equation}\label{slope}
+             \left.\partial_s\log R\right|_{r=s=0}=-\pi_*B .
+\end{equation}
+This is why a marked intersection enters the displacement of
+an unmarked zero.
