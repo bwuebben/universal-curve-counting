@@ -2,7 +2,7 @@
 
 Bernd Johannes Wuebben · Preprint · 30 December 2026 · This version 30 December 2026
 
-[Article, 26 pages](main.pdf) · [Abstract and citation](https://bwuebben.github.io/papers/opposite-flags-genus-two/) · [Zenodo](https://doi.org/10.5281/zenodo.25810723) · [Edition 1.0](https://doi.org/10.5281/zenodo.25810724)
+[Article, 26 pages](main.pdf) · [Abstract and citation](https://bwuebben.github.io/papers/opposite-flags-genus-two/) · [Zenodo](https://doi.org/10.5281/zenodo.25810723) · [Edition 2.0](https://doi.org/10.5281/zenodo.25810904)
 
 Two orders of a flag construction on a general genus-two triple select the same 48 dimensions among 59 compactly supported classes visible in ordinary cohomology. With fixed degree-one determinant, polar orientation and rational three-torsion invariants, the construction uses Jacobian insertions and powers of the determinant class. After matching the lowest classes, the two parametrizations agree on 29 dimensions and differ by a sign on 19.
 
