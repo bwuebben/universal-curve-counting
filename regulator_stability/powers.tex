@@ -1,0 +1,247 @@
+\section{Bounded transfer powers at fixed time}\label{sec:transfer}
+
+The next result separates the argument about time from the particular
+Hamiltonian. A compact group $G$ acts orthogonally on $\R^n$ and
+unitarily on a finite-dimensional complex space $F$. Write
+$\M=L^2(\R^n,F)$ with the induced action, $K=-\Delta/2$,
+and let $\E,\E'$ be fixed separable unitary $G$-spaces. The spaces
+on the two sides of the cut are
+\[
+         \HH=(\M\otimes\E)^G,\qquad
+         \HH'=(\M\otimes\E')^G .
+\]
+The superscript denotes the invariant subspace, or singlets.
+Let $V(x)$ be a strongly measurable self-adjoint operator on
+$F\otimes\E$, bounded in norm on each compact set, with covariant
+action under $G$, and suppose
+\begin{equation}\label{eq:growth}
+                  V(x)\ge -C(1+|x|^2)I .
+\end{equation}
+All bounds on multipliers can be understood almost everywhere.
+
+Let $b_s$ be measurable invariant scalar functions of compact support with
+$0\le b_s\le1$, equal to one on balls about the origin of radii
+tending to infinity as $s\downarrow0$. Let $R_s:\E\to\E'$ be
+any bounded intertwiner for each $s>0$. Set
+\begin{equation}\label{eq:cut}
+ \begin{aligned}
+ M_s&=b_s e^{-sV/2},&
+ A_s&=(e^{-sK/2}\otimes R_s)M_s:\HH\longrightarrow\HH',\\
+ T_s&=A_s^* A_s,& S_s&=A_s A_s^* .
+ \end{aligned}
+\end{equation}
+All these operators are bounded at each cutoff. The norm of $R_s$
+may grow arbitrarily as $s$ decreases. Multiplying either transfer
+operator by a positive scalar amounts to multiplying $R_s$ by its
+square root.
+
+\begin{theorem}\label{thm:transfer}
+Suppose that for every type $V_\tau$ in $\M$ whose dual occurs in
+$\E$, and every $L>0$, there is an isometric intertwiner
+$I:V_\tau\to C_c^\infty(\R^n,F)$ such that
+\begin{equation}\label{eq:negative}
+       (I\otimes 1)^*(K\otimes 1+V)(I\otimes 1)\le -L
+            \quad\text{on }(V_\tau\otimes\E)^G .
+\end{equation}
+Fix $t>0$ and put $s=t/N$. If $\sup_N\|T_s^N\|<\infty$, then
+\[
+                   T_s^N\longrightarrow 0,\qquad
+                   S_s^N\longrightarrow 0
+                  \quad\text{strongly on }\HH,\ \HH'
+                  \text{ respectively}.
+\]
+The boundedness hypothesis is equivalent to $\sup_N\|S_s^N\|<\infty$.
+\end{theorem}
+
+The quantifiers in \eqref{eq:negative} matter. The copy may depend
+on $L$ and the type. It must work for all couplings of that type to
+the auxiliary space. In general, unboundedness below on the
+invariant space does not suffice, even for a single matter type.
+We return to this point in Example~\ref{ex:channels}.
+
+\subsection{The loss in a fixed type}
+In both lemmas that follow we assume the hypotheses of
+Theorem~\ref{thm:transfer}, including the bound on the powers.
+Write $D_s=R_s^*R_s$, also denoting $1\otimes D_s$ by $D_s$.
+For a matter type $\tau$ let $\delta_s(\tau)$ be the norm of $D_s$
+on the $\tau^*$-isotypic subspace of $\E$, taken to be zero when
+that subspace is absent. Set
+$C_t=\max(1,\sup_N\|T_s^N\|)$. Positivity gives
+\[
+ \|S_s^N\|=\|T_s^N\|=\|A_s\|^{2N},\qquad
+ \|T_s\|\le e^{s(\log C_t)/t}.
+\]
+
+\begin{lemma}\label{lem:loss}
+For each fixed matter type and every $B>0$, for all sufficiently
+small $s=t/N$ we have $\delta_s(\tau)\le 1-Bs$.
+\end{lemma}
+
+\begin{proof}
+If $\tau^*$ is absent, $\delta_s(\tau)=0$. Otherwise take $I$ from
+\eqref{eq:negative}. Since $K$ commutes with $G$,
+$I^*KI=kI_{V_\tau}$ and $I^*e^{-sK}I=q_s I_{V_\tau}$, where
+$q_s=1-sk+O_I(s^2)$. The remainder follows from the spectral
+theorem on the fixed smooth copy. Take any unit singlet $f$ in
+$I(V_\tau)\otimes\E$. For small $s$ we have $b_s=1$ on its support.
+Use the invariant trial vector $u=e^{sV/2}f$. Since $M_su=f$, the
+two terms of the Rayleigh quotient satisfy
+\begin{align}
+ \langle u,T_s u\rangle
+     &=q_s\langle f,D_s f\rangle,\label{eq:cancel}\\
+ \|u\|^2
+     &=1+s\langle f,Vf\rangle+O_I(s^2)
+        \le 1-s(k+L)+O_I(s^2).\label{eq:denom}
+\end{align}
+Local boundedness of $V$ makes the remainder uniform in $f$, even
+for infinite auxiliary multiplicity. The invariant pairing of
+$V_\tau$ with $V_\tau^*$ identifies these singlets isometrically
+with the multiplicity space of $V_\tau^*$ in $\E$. Explicitly, pair
+an orthonormal basis with its dual, divide the sum by
+$\sqrt{\dim V_\tau}$ and tensor with any unit multiplicity vector.
+Since $D_s$ acts only on that multiplicity within the type, the
+supremum of $\langle f,D_s f\rangle$ is $\delta_s(\tau)$.
+Dividing \eqref{eq:denom} by $q_s$ gives
+\[
+          \delta_s(\tau)\le e^{s(\log C_t)/t}
+                              (1-sL+O_I(s^2)).
+\]
+Choose $L>B+(\log C_t)/t$ and then take $s$ sufficiently small.
+\end{proof}
+
+\subsection{Propagation of a fixed test}
+Let $\mathcal D\subset C_c^\infty(\R^n,F)$ be a fixed finite-dimensional
+invariant space of a single type $\tau$. Write $\HH_{\mathcal D}=(\mathcal D\otimes\E)^G$ and $\HH'_{\mathcal D}=(\mathcal D\otimes\E')^G$.
+The space $\HH_{\mathcal D}$ is preserved by $D_s$. It need not be preserved
+by $T_s$.
+
+\begin{lemma}\label{lem:test}
+For $f\in\HH_{\mathcal D}$, $f'\in\HH'_{\mathcal D}$ and
+sufficiently small $s=t/N$,
+\begin{equation}\label{eq:test}
+ \|(T_s-D_s)f\|\le C_{\mathcal D}s\|f\|,\qquad
+ \|A_s^* f'-(1\otimes R_s^*)f'\|\le C_{\mathcal D}s\|f'\|.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+For $\alpha=1,1/2$ and $v\in \mathcal D\otimes\E$ we first have
+\begin{equation}\label{eq:tail}
+           \|M_s(e^{-\alpha sK}\otimes1)v-v\|
+                       \le C_{\mathcal D}s\|v\|.
+\end{equation}
+Choose a ball of radius $r$ containing the supports of a basis of $\mathcal D$.
+On the ball of radius $r+1$, $M_s-I=O_{\mathcal D}(s)$, and the free heat
+changes $v$ in norm by at most $\alpha s\|Kv\|\le C_{\mathcal D}s\|v\|$.
+Outside that ball the heat kernel bounds the pointwise norm by
+\[
+       C_r s^{-n/2}
+       \exp\bigl(-(|x|-r)^2/(2\alpha s)\bigr)\|v\|.
+\]
+Indeed the $L^1$ norm on the support is bounded by Cauchy--Schwarz.
+By \eqref{eq:growth} multiplication costs at most
+$\exp(Cs(1+|x|^2)/2)$. Since $|x|\le (r+1)(|x|-r)$ on this exterior,
+the resulting $L^2$ norm is exponentially small in $1/s$,
+independently of the outer radius of the box.
+
+For the first estimate in \eqref{eq:test}, use the same cancellation
+as in \eqref{eq:cancel} on the input alone to obtain
+\[
+          T_s e^{sV/2} f = M_s(e^{-sK}\otimes1)D_s f .
+\]
+Here $e^{sV/2} f-f=O_{\mathcal D}(s)\|f\|$ in norm and $\|T_s\|$ is bounded.
+Lemma~\ref{lem:loss} gives $\|D_s f\|\le\|f\|$, so
+\eqref{eq:tail} applies to the right hand side. For the second estimate,
+$1\otimes R_s^*$ maps $\HH'_{\mathcal D}$ into $\HH_{\mathcal D}$ with norm at most
+$\sqrt{\delta_s(\tau)}$. Use \eqref{eq:tail} with $\alpha=1/2$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:transfer}]
+For $j\le N$ we have $\|T_s^j\|\le C_t$. Telescope with the powers
+of $D_s$ on the right. For $l=N$ or $N-1$, and $\delta=\delta_s(\tau)$,
+\begin{equation}\label{eq:tel}
+ \|T_s^l|_{\HH_{\mathcal D}}\|
+      \le \delta^l+C_t C_{\mathcal D} s\sum_{j=0}^{l-1}\delta^j .
+\end{equation}
+Lemma~\ref{lem:loss} implies $\delta^{N-1}\to0$ and
+$s/(1-\delta)\to0$. Equivalently, for every $B>0$ the upper limit
+in \eqref{eq:tel} is at most $e^{-Bt}+C_t C_{\mathcal D}/B$.
+Here $\mathcal D$ was fixed independently of the negative test used to obtain
+$B$. This proves norm convergence on $\HH_{\mathcal D}$, including its full
+auxiliary multiplicity.
+
+For $f'\in\HH'_{\mathcal D}$ use
+$S_s^N f'=A_s T_s^{N-1} A_s^* f'$.
+By Lemma~\ref{lem:test} the inner vector differs by $O_{\mathcal D}(s)\|f'\|$
+from a bounded family in $\HH_{\mathcal D}$. The preceding uniform conclusion
+and the bounds on $A_s,T_s^{N-1}$ give convergence to zero.
+Finally, the spans of these test spaces are dense on the respective
+sides. Indeed smooth compact tests are dense in matter, and projection
+onto a type preserves smoothness and compact support by group
+averaging. Each vector in one isotypic subspace generates a
+finite-dimensional representation. Taking finite sums and projecting
+onto singlets gives the required density. The uniform power bounds
+finish the proof.
+\end{proof}
+
+\begin{remark}\label{rem:box}
+Pointwise convergence of the cutoffs to one is insufficient.
+Consider the massless one-site example $V=W+Y$, with the trivial group
+and $R_s=1$ on a one-dimensional auxiliary space. By \eqref{eq:two}
+we may choose $\alpha$ large enough that $V_+=V+\alpha|x|^2\ge0$.
+The cutoff
+\[
+              b_s=e^{-s\alpha|x|^2/2}\mathbf1_{\{|x|\le1/s\}}
+\]
+tends pointwise to one. It replaces $V$ by $V_+$ inside the box.
+Now $T_s$ is a positive contraction. For a fixed smooth compactly
+supported unit vector $f$, let $u_s$ be the normalization of
+$e^{sV_+/2}f$. As in \eqref{eq:cancel}--\eqref{eq:denom},
+$\langle u_s,T_s u_s\rangle=1-sE+O(s^2)$, where
+$E=\langle f,(K+V_+)f\rangle$. Since $u_s\to f$, Jensen's inequality
+for the spectral measure of $T_s$ gives
+\[
+ \liminf_{N\to\infty}\langle f,T_s^N f\rangle
+ \ge \liminf_{N\to\infty}\langle u_s,T_s u_s\rangle^N=e^{-tE}>0 .
+\]
+Thus pointwise removal alone can change the answer even for the
+interaction of Theorem~\ref{thm:site}.
+\end{remark}
+
+\begin{example}\label{ex:channels}
+Suppose we weaken \eqref{eq:negative} by allowing a different
+negative test for each fixed finite-dimensional auxiliary subspace. The powers on one side
+of the cut can then converge strongly to zero while those on the
+other side converge to free heat.
+
+Take the trivial group, one real coordinate, $F=\E'=\C$ and
+$\E=\ell^2(\{1,2,\ldots\})$. Let $P_j$ project onto the first $j$
+coordinates, with $P_0=0$. Put
+\[
+                   V(x)=-x^2 P_{\lfloor |x|\rfloor}.
+\]
+Translate a fixed smooth unit bump supported in $(0,1)$ to $(r,r+1)$,
+where $r$ is a positive integer. Its kinetic energy $k$ is unchanged.
+Paired with a unit vector $v\in\E$, its energy is at most
+$k-r^2\|P_r v\|^2$. This tends to $-\infty$ uniformly on the unit
+sphere of each fixed finite-dimensional subspace, since $P_r\to1$
+uniformly there. Yet for any
+compactly supported test there is a coordinate on which the potential
+vanishes throughout its support.
+
+Take $b_s=\mathbf1_{\{|x|\le 1/s\}}$ and let $R_s$ read the coordinate
+$j(s)=1+\lfloor 1/s\rfloor$. On this coordinate the potential vanishes
+inside the cutoff. Thus $A_s f=e^{-sK/2}b_s f_{j(s)}$.
+Both transfers are contractions. For fixed $f$ we have
+$\|T_s^N f\|\le\|f_{j(s)}\|\to0$. On the other side,
+\[
+                   S_s=e^{-sK/2}b_s e^{-sK/2}.
+\]
+For a smooth compactly supported scalar $h$,
+$\sup_{0\le u\le t}\|x^2 e^{-uK}h\|<\infty$, as follows by
+differentiating the Fourier transform twice. Hence
+$\|(1-b_s)e^{-uK}h\|\le C_{h,t}s^2$ on the same interval.
+Telescoping $S_s^N-e^{-tK}$ on $h$ with the free powers on the right
+gives an error at most $C_{h,t}Ns^2$. This tends to zero for $s=t/N$.
+Density gives strong convergence to $e^{-tK}$.
+\end{example}

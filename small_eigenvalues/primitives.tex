@@ -1,0 +1,222 @@
+\section{The least norm of a primitive}\label{primitives}
+
+We first construct one primitive with the required growth.
+The lower bound will hold even for approximate solutions, in
+a sense made precise in Lemma~\ref{weak}.
+
+\subsection{The marked singleton}
+Write $r^2=\sum_i|x_i|^2$. The radius $\rho$ is proper,
+$|d\rho|\le1$ for the real metric, and
+\begin{equation}\label{radii}
+             0\le \rho^2-r^2\le m(m+1)\zeta/2
+\end{equation}
+by \cite[(11)]{D}. Marking a simple point disjoint from the
+remaining subscheme gives local holomorphic product coordinates
+$(y,z)$ as in \eqref{product}, with $y\in X_k$. In these coordinates
+$r^2=r_k(y)^2+|z|^2$, where $r_k$ is the internal spectral radius.
+The form metrics are uniformly equivalent to the product metrics
+when the singleton is at least a sufficiently large fixed distance
+from all the other points, regardless of $r_k$
+\cite[Lemma~5.1]{O}.
+
+For $y$ in a compact set the metric tends uniformly to the
+product as $|z|\to\infty$. To see this, concatenate the
+translated data into $v=(B_1,B_2,I)$. Only the off-diagonal
+part $R_0$ of $II^*$ remains as error in the real equation.
+For a Hermitian logarithm $u$ put
+$H(u)^2=\sum_b\|[u,B_b]\|^2+\|uI\|^2$.
+By the proof of \cite[Lemma~5.1]{O},
+$H(u)\ge c\|u\|$ and $|\tr(uR_0)|\le C H(u)/|z|$.
+The gauge potential $\tfrac12\|e^{\tau u}\cdot v\|^2-\tau\zeta\tr u$
+has derivative $\tr(uR_0)$ at zero and second derivative at least
+$cH(u)^2$ for $0\le\tau\le1$, $\|u\|\le1$.
+The correcting logarithm minimizes the potential in the interior
+of this ball, so $H(u)=O(|z|^{-1})$. Applying the gauge to
+concatenated horizontal lifts and projecting off the complex
+orbit increases lengths by at most a factor $1+O(|z|^{-1})$.
+The holomorphic symplectic form is the product form by restriction
+to distinct points. Hence the volume ratio is one, giving the
+reverse estimate.
+
+Use a smooth invariant cutoff $\chi$ equal to zero within
+distance $a$ of a collision of the singleton and one beyond
+$2a$, with bounded derivative, as in \cite[\S5.1]{O}.
+Here $a$ is fixed and sufficiently large. Write
+\[
+      U_p=\sum_{\text{markings}}\chi p,\qquad
+      J_p=\db U_p,\qquad Bp=P_K J_p .
+\]
+In each exterior factor put internal covectors first. Each
+summand extends by zero. For fixed $y$ the relative support of
+the derivative lies in $k$ balls of bounded volume. There are at
+most $m$ markings. This proves $\|J_p\|_2\le C\|p\|_{\Po}$,
+and changing the cutoff changes $U_p$ by an $L^2$ form with
+$L^2$ differential. Thus $Bp$ is unchanged.
+
+Put $V_4=\pi^2/2$. We have
+\begin{equation}\label{U}
+               R^{-4}\|U_p\|_{B_R}^2\longrightarrow V_4\|p\|_{\Po}^2 .
+\end{equation}
+Indeed truncate $p$ first to $r_k\le a'$ for a fixed $a'$.
+For $|z|$ large only one marking has its internal scheme in
+this set, since $k\ge2$. Its cutoff is one. The metric limit
+and the relative ball of radius $(R^2-r_k^2)^{1/2}$ give
+\eqref{U} for the truncation. In particular there is no factor
+$m$. The discarded sum has norm at most
+$C R^2\|p\|_{r_k>a'}$ by uniform equivalence and the bound on
+the number of markings. Let $a'\to\infty$.
+
+\subsection{Correcting the differential}
+We need $\db v=Bp$, whereas $\db U_p=J_p$. The closure of the
+exact forms contains $J_p-Bp$. Approximating it by exact
+forms without controlling their primitives would lose the
+constant in \eqref{U}.
+
+Use $D=\sqrt2(\db+\db^*)$ on all antiholomorphic degrees.
+To compare with the Riemannian Clifford convention of \cite{D},
+multiply a form of antiholomorphic degree $q$ and holomorphic
+coefficient degree $d$ by $2^{-(q+d)/2}$. This is an isometry
+to the convention in which $dx+i\,dy$ has squared norm two.
+It carries $D$ to the Dirac operator there divided by $\sqrt2$.
+This conversion factors over orthogonal products. In particular
+the kernel, the estimates up to constants and the convergence on
+product test forms used below transfer with the same change
+on each factor.
+
+\begin{lemma}\label{correct}
+There exists a smooth primitive $V_p$ of $Bp$ with
+$\|V_p-U_p\|_{B_R}=o(R)$.
+\end{lemma}
+\begin{proof}
+Put $b=J_p-Bp$. The complete Dirac operator is self-adjoint
+and $b$ is perpendicular to its kernel. Choose $f_j$ in its
+domain with $Df_j\to b$. Subtract from each $f_j$ its projection
+onto the kernel for the norm $\|(1+\rho)^{-1}\cdot\|_2$.
+The estimate \cite[(29)]{D} now gives
+\[
+          \|(1+\rho)^{-1}(f_i-f_j)\|_2
+                           \le C\|Df_i-Df_j\|_2 .
+\]
+The limit $f$ satisfies $Df=b$ distributionally and is smooth
+by elliptic regularity. Both $\db f_j$ and $\db^*f_j$ converge
+in $L^2$, by the identity
+$\|Du\|^2=2(\|\db u\|^2+\|\db^*u\|^2)$ on the complete domain.
+Their limits are the corresponding derivatives of $f$.
+Now $\db^*f$ is closed because $b$ is closed. It belongs to
+the closure of the coexact forms and hence vanishes.
+Thus $V_p=U_p-\sqrt2 f_{N-1}$ works, with the subscript denoting
+antiholomorphic degree. We may project to the required weight.
+On any fixed ball the correction has bounded norm. On its
+complement inside $B_R$ its norm is at most $C(1+R)$ times
+the weighted tail, by \eqref{radii}. This proves the assertion.
+\end{proof}
+
+\subsection{The period as a lower bound}
+A dual test on a complex $d$-fold for an $E$-valued
+$(0,q)$-form is an $E^\vee$-valued $(d,d-q)$-form. Use the
+pairing by integration and the dual norm as an integral
+functional. All dual tests called closed below are $\db$-closed.
+Compact smooth closed tests separate top ordinary classes on
+$X_l$ in degree $l-1$ \cite[\S2.1]{O}. In fact the top higher
+direct image under Hilbert--Chow is coherent and supported at the
+origin, so these groups are finite dimensional and Hausdorff.
+Closed $L^2$ dual tests annihilate the closure of the $L^2$
+exact forms by completeness and integration by parts.
+
+Let $F$ be a finite sum of compact smooth closed tests on $X_k$
+of the weight dual to $-n_k$, tensored with linear functionals
+on the constant relative tensors. We recall the period
+construction \cite[\S2.3]{O}. Outside a compact set a closed
+$L^2$ dual form $T_F$ on $X_m$ is the product of $F$ with
+\[
+ \beta=c\,\frac{\bar z_1\,d\bar z_2-\bar z_2\,d\bar z_1}{|z|^4}
+                    \wedge dz_1\wedge dz_2,\qquad
+                  \int_{|z|=s}\beta=1 .
+\]
+The restriction of $\beta$ is normalized area by unitary
+invariance. Its norm is $O(|z|^{-3})$. The compact support
+in $y$ makes the region of this product embedded for $|z|$
+large. To obtain $T_F$ one cuts the product off there and
+removes the resulting compact error by a compact correction.
+The vanishing $H^{N-1}(X_m,E_m)_{e_*}=0$ of
+\cite[Proposition~3.1]{O} makes the correction possible.
+Orient the product so that
+\begin{equation}\label{period}
+                        T_F(Bp)=F(p).
+\end{equation}
+Indeed one can restore $J_p$ in the pairing. Choose $a$ larger
+than the internal diameters on the support of $F$. Then on a
+large sphere only the designated marking contributes to $U_p$,
+and Stokes' formula gives \eqref{period}.
+
+\begin{lemma}\label{weak}
+Let $R_j\to\infty$ and let $v_j$ be smooth forms of degree
+$N-1$ and weight $e_*$ on $B_{R_j}$. Suppose $b_j=\db v_j$,
+extended by zero, converges weakly in $L^2$ to $b$.
+Then $y=P_Kb$ belongs to $A$ and
+\[
+              \liminf_j R_j^{-4}\|v_j\|_{B_{R_j}}^2
+                      \ge V_4\|B^{-1}y\|_{\Po}^2 .
+\]
+\end{lemma}
+\begin{proof}
+On each compact set the equations for $b_j$ hold eventually.
+Thus $b$ is closed and annihilates every compact closed dual
+test. Pairing with $y$ gives the same values since
+$b-y$ is in the closure of the exact forms. Hence $y\in A$.
+The same reasoning for $T_F$ gives $T_F(b)=F(B^{-1}y)$.
+
+Fix $0<\epsilon<1/2$. For $\epsilon R_j\le s\le(1-\epsilon)R_j$
+truncate $T_F$ at relative radius $s$, keeping the entire compact
+correction. The truncation is supported strictly inside $B_{R_j}$
+for large $j$. Applying Stokes to $v_j$ gives, uniformly in this
+interval,
+\begin{equation}\label{average}
+ \frac{1}{|S_s^3|}\int_{|z|=s} F(v_j(\cdot,z))\,dS
+              =T_F(b_j)+o(1)=F(B^{-1}y)+o(1).
+\end{equation}
+Here $F$ takes the component with no relative antiholomorphic
+differential. One can smooth the radial step and take the limit.
+The error in replacing the truncated integral by the full one is
+at most $\sup_j\|b_j\|_2$ times the $L^2$ norm of $T_F$ on the
+relative tail beyond $\epsilon R_j$. Only the derivatives have
+been extended by zero, and no equation across the boundary has
+been used.
+
+By Cauchy--Schwarz the squared average in \eqref{average} is at
+most $\|F\|_2^2$ times the average of the internal squared norm
+of $v_j$ over the support of $F$, in the product metric.
+Integrate against $4V_4s^3\,ds$. We use a single embedded
+region, and the metric error is uniformly $o(1)$ there. It follows
+that
+\[
+ \liminf_j R_j^{-4}\|v_j\|_{B_{R_j}}^2
+ \ge V_4\big((1-\epsilon)^4-\epsilon^4\big)
+                \frac{|F(B^{-1}y)|^2}{\|F\|_2^2}.
+\]
+
+It matters here that the denominator is the full dual norm.
+On the lowest internal harmonic space the ordinary class map
+is injective \cite[\S\S2.4, 7]{O}. By separation and finite
+dimensionality, compact closed dual tests project onto its
+entire harmonic dual. Choose one projecting to a prescribed
+functional. Its difference from its harmonic projection is in
+the closure of exact dual forms by the Hilbert complex decomposition.
+By completeness approximate this difference by differentials
+of compact smooth dual forms, averaging to the prescribed weight.
+Subtract them from the test. Its harmonic projection is unchanged and its
+norm tends to that of the harmonic functional. Do this in an
+orthonormal relative basis. We can therefore take the supremum
+over $F$ to obtain the squared product norm. Each test was fixed
+before $j$ tended to infinity. Let $\epsilon\downarrow0$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{ball}]
+If $h\notin A$, a compact closed test detecting its class fits
+in a fixed ball. Otherwise take $h=Bp$ and use Lemma~\ref{correct}
+and \eqref{U} for the upper bound. For the reverse bound take
+near minimizers on any sequence of growing balls. Circle
+averaging projects them to the correct weight without increasing
+their norms. The zero extensions of their differentials converge
+in norm to $h$, so Lemma~\ref{weak} applies.
+\end{proof}

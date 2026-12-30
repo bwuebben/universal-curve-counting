@@ -1,0 +1,252 @@
+\section{Excluding escape to infinity}\label{escape}
+
+We now use the middle degree. We keep the scalar weight $e$
+fixed but it need not be $e_*$. Constants in this section may
+depend on $e,m,g,\zeta$.
+
+\subsection{The scale of separation}
+Let $X$ be the real Euler field of holomorphic dilations and
+$Y$ the generator of scalar rotations, so $Y=JX$ for the complex
+structure $J$. Then
+\begin{equation}\label{Euler}
+ X=\operatorname{grad}\mu,\qquad
+ |\nabla X|\le C,\qquad \rho^2-C\le |X|^2\le\rho^2 .
+\end{equation}
+For this argument use the full framed ambient space of
+\cite[(10)]{D}, including a row $J'$ dual in type to $I$.
+The complex moment equation is $[B_1,B_2]+IJ'=0$ and the
+real equation has the extra term $-(J')^*J'$. On the level
+in question $J'=0$. At data $v$ the lift of $Y$ differs from $Jv$
+by a vertical rotation of the framing. The horizontal space
+is quaternionic, so the horizontal projection of $v$ lifts $X$,
+and hence gives the gradient. For the bounds write $a_v$ for
+the infinitesimal gauge action and $T_v=a_v(a_v^*a_v)^{-1}$.
+In the moment conventions of \cite[Appendix~A.1]{D} the three
+moment components have adjoint derivatives $J_b a_v$ and
+constant levels $\lambda_b$. The radial vector is perpendicular
+to the orbit and its normal part is
+$\sum_b J_b T_v(2\lambda_b)$, by homogeneity of the moments
+and orthogonality of the three normal spaces. Both $T_v$ and
+its first derivative are bounded by the uniform inverse estimates
+there. Subtract the normal part and differentiate horizontally
+to obtain \eqref{Euler}.
+
+Put $\bar Z=(X+iY)/2$. In our units the adjoint of wedging
+by $\db\mu$ is $\iota_{\bar Z}/2$ and
+$|\db\mu|^2=|X|^2/4$, as one checks in a Euclidean coordinate.
+The field $\bar Z$ is antiholomorphic, so the anticommutator
+of $\db$ and $\iota_{\bar Z}$ is the Lie derivative, also in
+holomorphic coefficient frames. On compact forms this gives
+\[
+ \Delta_t=\Delta_0+\tfrac t2(\Lie_{\bar Z}+\Lie_{\bar Z}^*)
+                                  +\tfrac{t^2}4|X|^2 .
+\]
+The symmetric part of $\Lie_X$ is bounded by \eqref{Euler}
+and the divergence formula. On the chosen weight $\Lie_Y$
+is bounded since its eigenvalue in degree $d$ is $i(e-N+d)$.
+Thus on passing to the form closure we obtain
+\begin{equation}\label{growth}
+ \mathfrak q_t(u)\ge \tfrac12\|Du\|^2+\tfrac{t^2}4\|\rho u\|^2
+                          -(C_e t+C t^2)\|u\|^2,\qquad t>0 .
+\end{equation}
+For each fixed $t>0$ this gives compact resolvent by interior
+ellipticity, Rellich compactness and the uniform tail bound on
+the unit ball of the form domain.
+
+\begin{proposition}\label{noescape}
+Let $t_j\downarrow0$ and let $u_j$ be bounded in $L^2$ of
+degree $N$ and weight $e$, with $\mathfrak q_{t_j}(u_j)=o(t_j)$.
+A subsequence converges in norm to an element of $\K_{m,e}$.
+More generally, if $\mathfrak q_{t_j}(u_j)=O(t_j)$,
+$\|u_j\|=1$ and $u_j\rightharpoonup0$, then
+\[
+                  \liminf_j\,\mathfrak q_{t_j}(u_j)/t_j\ge1 .
+\]
+\end{proposition}
+\begin{proof}
+In both cases pass first to a subsequence realizing the lower
+limit of $\mathfrak q_{t_j}(u_j)/t_j$. Write $s=t_j^{-1/2}$, $t=t_j$ and $u_s=u_j$. By \eqref{growth},
+\begin{equation}\label{scale}
+                     s\|D u_s\|+\|\rho u_s/s\|\le C .
+\end{equation}
+We recall precisely the compactness result for $D$ that we use.
+For a partition $\alpha=(m_1,\ldots,m_l)$ put
+\[
+ Z_\alpha=\{(z_i)\in(\C^2)^l:\ \sum m_i z_i=0\},
+       \qquad |z|^2=\sum m_i |z_i|^2.
+\]
+Use the flat Dolbeault complex on $Z_\alpha$ with the same $g$
+exterior factors, tensored with the undeformed harmonic spaces
+of the $X_{m_i}$, in all weights. Take invariants under permutations
+of equal parts, with the exterior signs from permuting blocks
+in each coefficient factor and in the spinors. Divide the squared norm by the
+order of this permutation group. The direct sum over partitions
+includes a point summand, the harmonic space on $X_m$.
+
+By \cite[Proposition~3.2, (17)--(21), Lemma~4.1 and
+Theorem~5.1(3)]{D} there are degree-preserving maps $J_s$
+from this sum to the original space. They dilate the centres by
+$s$, retain the internal metrics and cut off where the groups
+cease to be separated. We use the following properties.
+\begin{enumerate}
+\item $J_s^*J_s\to1$ strongly and $\|J_s\|\le1+o(1)$.
+On the point summand $J_s$ tends to inclusion.
+\item For bounded vectors supported in $\rho\le As$ with
+$s\|Du_s\|$ bounded, a subsequence has the form $J_s v+o(1)$
+in norm for a fixed $v$ in the sum.
+\item On smooth tests $\phi$ compactly supported in the relative
+variables away from collisions, tensored with internal harmonic
+forms and averaged over the finite group,
+$sD J_s\phi-J_sD_{\rm flat}\phi\to0$ in norm.
+On these supports $\rho/s$ differs from the rescaled centre
+radius by $o(1)$ uniformly.
+\end{enumerate}
+The last estimate follows from the cutoffs in \cite[(18)]{D},
+which restrict all internal radii to $o(s)$, and the spectral
+estimate in Proposition~3.2 there. The bundle maps take unitary
+parts separately on the two cotangent types. Projecting the
+third assertion to adjacent degrees therefore gives it separately
+for $\db$ and $\db^*$.
+
+Cut $u_s$ off between $\rho=As$ and $2As$. The discarded norm
+is at most $C/A$ and the bound on $sD$ persists by the commutator
+estimate. Diagonalize over positive integers $A$. The resulting
+vectors $v_A$ in the direct sum are Cauchy, since the first
+property bounds $\|v_A-v_{A'}\|$ by $C/A+C/A'$ in the limit.
+For $v=\lim_A v_A$ this gives
+\begin{equation}\label{profile}
+                         \|u_s-J_s v\|\longrightarrow0 .
+\end{equation}
+
+Since the $J_s$ preserve degrees and are asymptotically isometric,
+$v$ has total degree $N$ in the antiholomorphic variables.
+Consider a summand with $l>1$. Each internal harmonic factor
+has antiholomorphic degree $m_i-1$ by \cite[Proposition~3.1]{D}.
+Thus $v_\alpha$ has relative degree $p=l-1$.
+The energy on this summand is governed by the flat differential
+\[
+              Q_{\rm f}=e^{-|z|^2/2}\db e^{|z|^2/2}.
+\]
+Indeed, for the tests in the third property we have
+\begin{equation}\label{placed}
+ \|s Q_t J_s\phi-J_s Q_{\rm f}\phi\|
+    +\|s Q_t^*J_s\phi-J_s Q_{\rm f}^*\phi\|\longrightarrow0 .
+\end{equation}
+We need only compare multiplication by $\db\mu/s$ and its
+adjoint. To do so use $X=-JY$. The charts are equivariant
+for scalar rotation, so $Y$ in the chart is \emph{exactly}
+the sum of the rotation fields of the centres and internal
+schemes. On the support of $J_s\phi$ the internal fields have
+length $o(s)$ by \eqref{Euler} and the radius cutoffs.
+In orthonormal product frames the centre component divided by
+$s$ is rotation at the rescaled centres. The metric and complex
+structure errors tend uniformly to zero by
+\cite[Proposition~3.2]{D}, since on these tests the least
+separation is bounded below by a positive multiple of $s$.
+The rescaled centres stay bounded. Taking the metric dual and
+the $(0,1)$ component proves the required convergence to
+$\db(|z|^2/2)$, including the unitary type identifications.
+
+Write $v_*$ for the sum over $l>1$. We claim
+\begin{equation}\label{lowerprofile}
+ \liminf_{j\to\infty}\mathfrak q_{t_j}(u_j)/t_j
+ \ \ge\ \|Q_{\rm f}v_*\|^2+\|Q_{\rm f}^*v_*\|^2
+ \ \ge\ \sum_{\alpha:\,l>1}(l-1)\|v_\alpha\|^2 .
+\end{equation}
+For the first inequality pair $(sQ_tu_s,sQ_t^*u_s)$ against
+$(J_s\phi,J_s\psi)$ of the two adjacent degrees. Move the
+operators to the tests and use \eqref{placed}, \eqref{profile}
+and $J_s^*J_s\to1$ strongly. Taking the supremum over unit
+test pairs gives the bound for the distributional derivatives
+off the collision planes. Invariant tests suffice by averaging.
+The same bound holds across those planes. On a bounded set a
+cutoff across a $\delta$-tube about one of them has gradient
+of $L^2$ norm $O(\delta)$ since the real codimension is four.
+The error tends to zero by Cauchy--Schwarz against $v_*$.
+
+In orthonormal relative coordinates put
+$a_i=\partial_{\bar z_i}+z_i/2$. The commutators
+$[a_i,a_j^*]=\delta_{ij}$ give, in degree $p$,
+\[
+            Q_{\rm f}^*Q_{\rm f}+Q_{\rm f}Q_{\rm f}^*
+                            =\sum_i a_i^*a_i+p .
+\]
+The lower bound by $p$ passes from compact tests to the form
+domain by cutoff and smoothing. This proves \eqref{lowerprofile}.
+
+For energy $o(t)$ only the point summand remains, which gives
+the asserted norm convergence. Conversely the images under $J_s$ of all
+other summands escape every compact set because their least separation
+tends to infinity. Thus for weakly null unit vectors the point
+component vanishes and $\|v_*\|=1$ by \eqref{profile}. This
+proves the second assertion.
+\end{proof}
+
+\subsection{The whole resolvent}
+\begin{proof}[Proof of Theorem~\ref{main}]
+For bounded $\xi_t$, spectral calculus gives
+$\mathfrak q_t(R_t\xi_t)=O(t^2)$. Proposition~\ref{noescape}
+gives norm-convergent subsequences with limits in $K$.
+For each fixed $h\in K$, \eqref{compressed} and polarization
+identify every limit of $R_t h$ with
+$R h$, where $R$ is the right hand side of \eqref{res}.
+If $\xi_t\rightharpoonup\xi$, then
+\[
+                 (h,R_t\xi_t)=(R_th,\xi_t)\longrightarrow(Rh,\xi).
+\]
+Consequently $R_t\xi_t\to R\xi$ in norm. A sequence of unit
+vectors contradicting norm convergence would have a weakly
+convergent subsequence, and $R$ has finite rank. This proves
+\eqref{res}.
+
+The nonzero eigenvalues of $R$ give isolated clusters of $R_t$
+with norm-convergent spectral projections of the same ranks,
+by integration of the resolvent on separating circles.
+We claim that the spectral subspace of $R_t$ near one is
+precisely $\ker\Delta_t$. Choose compact closed dual tests
+distinguishing the ordinary images of a basis of $O$. Multiplication of each
+test by $e^{t\mu}$ annihilates the closed span of $Q_t$-exact
+forms and has the original value on $h_t$. As $Q_th_t=0$, the difference between $h_t$ and its harmonic
+projection lies in that closed span. Thus the projections
+of these $h_t$ to $\ker\Delta_t$ are independent for every
+$t>0$. This accounts for the whole rank at one for small $t$.
+Inverting the remaining nonzero limits gives the positive
+coefficients in the theorem.
+
+Let $P_t$ be the sum of the projections for all nonzero limits
+of eigenvalues of $R_t$. Then $P_t\to P_K$ in norm. Let
+$\lambda(t)$ be the least eigenvalue of $\Delta_t$ on $\ker P_t$.
+If $\lambda(t)/t$ stays bounded along a sequence, the corresponding
+unit eigenforms have weak limit zero. Indeed \eqref{growth}
+makes every weak limit harmonic by testing against compact
+forms, and $P_t\to P_K$ makes it orthogonal to $K$.
+Proposition~\ref{noescape} gives $\liminf\lambda(t)/t\ge1$.
+
+For the reverse inequality take the partition $(k,1)$ and a
+unit vector in $\K_{k,-n_k}$. Tensor it with the relative form
+\begin{equation}\label{firstoscillator}
+                 z_1e^{-|z|^2/2}\,d\bar z_1
+\end{equation}
+in the exterior coefficient of degree zero. Its ordinary
+pullback weight is zero, since $z_1$ and $d\bar z_1$ have
+opposite weights. The extra shift of one on the relative plane gives
+precisely $e_*$ in the product. Each $a_i$ kills its scalar
+factor, so the flat Rayleigh quotient is one. Cut the form
+off radially near zero and infinity. The error tends to zero
+in the flat form norm, by codimension four at zero and Gaussian
+decay at infinity. For each fixed such test $\phi$, $J_s\phi$
+has the required degree and weight by equivariance. It tends
+weakly to zero, so $\|P_tJ_s\phi\|\to0$. Removing this projection
+can only decrease its energy. By \eqref{placed} its original
+Rayleigh quotient divided by $t$ tends to the flat quotient.
+First let $t\downarrow0$ and then remove both cutoffs. The
+variational principle gives $\limsup\lambda(t)/t\le1$.
+\end{proof}
+
+For example at times $\tau/t^2$, $\tau>0$, we have
+\[
+              \exp(-\tau\Delta_t/t^2)
+                   \longrightarrow \exp(-\tau BB^*/\pi^2)P_K
+\]
+in norm by continuous functional calculus in \eqref{res}, with
+value zero at the origin of the resolvent spectrum.

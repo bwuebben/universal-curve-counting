@@ -1,0 +1,230 @@
+\section{The two primitive scalar classes}\label{sec:poly}
+
+We now identify classes in the eleven-dimensional complement.
+This requires distinguishing two questions about a polynomial
+in Chern classes. Does it give a class in $I$ at all? If so,
+is its image modulo flags nonzero?
+
+\subsection{Passing to the compact image}
+Together with $T,B_2,R,G,W$ from \eqref{firstthree} use
+\[
+ p(a)=\int_C a\,\bch_2,\qquad r(a)=\int_C a\,\bch_3,\qquad
+ Z=\sum_{i=1,3}\big(p(e_i)r(e_{i+1})-p(e_{i+1})r(e_i)\big).
+\]
+Here $p(a)$ is a slant product, distinct from the projection
+$p$ in \S\ref{sec:stable}. Denote a polynomial times $b_L$
+by the polynomial itself when the order is understood.
+In degree zero we write
+\begin{equation}\label{columns}
+ \xi=TR,\quad \zeta=B_2G,\quad
+ \nu=G^2-\tfrac14 T^2B_2+\tfrac13 TW,\quad
+ s=T^2\gamma_L(1).
+\end{equation}
+
+\begin{lemma}\label{lift}
+The classes in \eqref{columns} and all $p(a)r(b)$ pass to $I^0$.
+The symmetric products $p(a)r(b)+p(b)r(a)$ span its copy of
+$\Sym^2 H$.
+\end{lemma}
+\begin{proof}
+For $s$ use Lemma~\ref{pass}. For the polynomials we calculate
+on the puncture. We recall the test of \cite[\S\S6--8]{triple}.
+Divide the space of nonzero $M$ spectra upstairs by dilation
+to obtain the smooth proper seven-dimensional stack $Y_M$.
+With $h$ the weight-one class the kernel of pullback from
+$Y_M$ is $(h)$. We need the image of restriction
+$E_L^0\to\HH^0(B_M^*,\cK)$ in \eqref{triangles}. On the
+puncture the shift of $\Phi$ makes this ordinary degree eight
+upstairs. By the Lefschetz strings of \cite[\S8]{triple}
+the scalar part of this image has dimension four, generated
+by $T^4,T^2B_2,T^2G,TW$. The primitive exterior square is
+$TQ(V)$, $Q(a\wedge b)=p(a)p(b)$, and there is no symmetric
+square. On $Y_M$ the four tests
+\[
+ h^2T,\qquad hG,\qquad T(B_2+3hT/5),\qquad W+3hT^2/10
+\]
+are killed by $h$. Pairing them in order with the four
+generators followed by $TR,B_2G,G^2,Z$ gives
+\begin{equation}\label{test}
+\begin{pmatrix}
+ 60&0&0&0&0&0&0&0\\
+ 0&0&2&0&0&0&0&0\\
+ 20&12/5&0&16/5&0&0&-7/15&0\\
+ 4&16/5&2/3&-2/5&0&0&14/15&0
+\end{pmatrix}.
+\end{equation}
+The first four columns are the even test in \cite[\S7]{triple}.
+They have determinant $1344$. The last four now give zero on
+$\xi,\zeta,\nu,Z$, with the correction in $\nu$ as printed.
+For $V$, $Q(V)$ is killed by $h$ and pairs nondegenerately
+with $TQ(V)$ by $\int_{Y_M}T\prod_i p(e_i)=5/2$.
+The pairing of $p(e_1)p(e_3)$ with
+$p(e_2)r(e_4)-p(e_4)r(e_2)$ is $2/3-2/3+0=0$.
+This tests the entire $V$ by symplectic invariance.
+
+For reproducibility, the extra columns of \eqref{test} and the
+last three summands use the following specialization of the
+cut formula \cite[\S7]{triple}. Set $h=1$ in the integrands.
+On $N$ multiply by $e_1(-\Rgam(\ad E\otimes M))$, using
+\eqref{ext}. On the two-step locus use \eqref{roots} at
+$\lambda=1$. On the chain use roots $0,w-\Delta,2w-\Delta$
+of weights $0,1,2$, with $\Delta$ the diagonal on $C\times C_q$,
+and integrate over $C_q$ with multiplicity $81$.
+For each ordered source and target on the last two loci,
+let $d,z$ be the differences of ordinary roots and of weights,
+target minus source. Multiply by
+\[
+ e_z\left(\Rgam(d)\right)\,e_{z+1}\left(\Rgam(d+M)\right)^{-1},
+\]
+omitting factors with zero subscript. The characters in these
+two factors are $\int_C e^d(1-w)$ and $\int_C e^d$.
+Use roots plus weights for the insertions. For example, at
+$N$ the four row factors for integration against an eighth-degree
+column are
+\[
+ [e_1(-\Rgam(\ad E\otimes M))]_6\,T,\quad
+ 18T^2G,\quad 6T^2B_2+54T^4/5,\quad 6TW+54T^4/10 ,
+\]
+where the subscript is cohomological degree. Each has a factor
+$T$ removable by $p_*1=9T$. This gives \eqref{test} by taking
+the top terms on the three loci.
+
+Finally $H^8(N)^\Xi$ has one symmetric square, and in degrees
+six and ten there is none, by the bundle recursion and duality
+in \cite[\S3]{triple}. Universal generation there leaves only
+the symmetric mixed slants to supply it. They are primitive
+and pair nondegenerately on $N$. Equation~\eqref{bb} therefore
+proves their independence in $I$.
+\end{proof}
+
+\subsection{A single flag, including the zero arrow}
+Against $b_M$, a strict line flag consists of an extension of
+$F$ by $A$ and an arrow $F\to AL$. The same stability argument
+as at zero field makes $F$ stable. A splitting destabilizes
+exactly when the arrow is also zero. Since $\Hom(F,A)=0$,
+only the simultaneous scalar on both parameters remains.
+Projectivize their direct sum, using meromorphic arrows and
+imposing the polar equations with the hyperplane twist.
+By \S\ref{sec:euler} this includes the contribution from
+zero arrows even in excess dimension. The net index is
+\[
+             \mathcal V_{\rm tot}=-[F,A]+[F,AL],
+           \qquad\ch\mathcal V_{\rm tot}=2-H_2^2/4 .
+\]
+Indeed $e^w-1=w$ leaves only the point character of the dual
+rank-two bundle in Riemann--Roch. In \eqref{ext} we now push
+$1$ to zero and $k^{1+j}$ to $s_j(\mathcal V_{\rm tot})$.
+
+For the unflagged pairings a second pushforward is
+useful. Besides $p_*1=9T$, one has
+\begin{equation}\label{divisor}
+                       p_*D=3T^2+6G .
+\end{equation}
+To see this multiply $c_3(C_0)$ in \eqref{push} by $D$ before
+integration over $J$. The first character is $T+3D$.
+The second has constant part $-G+2B_2/3$ in the Jacobian
+variables and no degree-two part. The degree-two part of the
+third is $DB_2$. Substitution in
+$c_3=\ch_1^3/6-\ch_1\ch_2+2\ch_3$ proves \eqref{divisor}.
+Thus a factor $T$ in an integral on $N$ can be replaced on
+$\mathcal P$ by $1/9$, and a factor $G$ by $(D-T/3)/6$.
+Every product of two of $\xi,\zeta,\nu$ has one of these factors
+in each term.
+
+Here are the resulting data. The opposite pairing on
+$\xi,\zeta,\nu$ is $M_0$, and the next three rows use the
+one-flag push and \eqref{ten}.
+\begin{equation}\label{gram}
+\begin{gathered}
+ 648 M_0=\begin{pmatrix}20&-6&-6\\-6&180&45\\-6&45&27\end{pmatrix},
+ \\[3pt]
+ \begin{array}{c|rrrr|r}
+ &\xi'&\zeta'&\nu'&s'&Z'\\ \hline
+ s&2&1&1/3&216&8\\
+ T\gamma_L(D)&8/9&0&-1/9&72&14/3\\
+ \gamma_L(D^2/2)&4/27&-2/9&-4/27&8&4/3
+ \end{array}
+\end{gathered}
+\end{equation}
+For example the $\zeta$ row of $M_0$ is the integral of
+$(D-T/3)B_2(\xi',\zeta',\nu')/6$ on $\mathcal P$.
+The same rule gives $(5/27,-5/9,-2/9)$ for $Z$ against the
+three columns and $\int_N T^8=106/81$. The one-flag push gives
+$\langle T^6\gamma_L(1),b_M\rangle=40$. All entries hold in
+the other order as well.
+
+\subsection{Subtracting the two projections}
+Let $r_0=(2,1,1/3)^t$. The matrix on $\xi,\zeta,\nu,s$ against
+their opposites has upper block $M_0$ and last column
+$(r_0^t,216)^t$. Since
+\[
+ \det M_0=1/5184,\qquad M_0^{-1}r_0=(72,0,24)^t,\qquad
+                 216-r_0^tM_0^{-1}r_0=64 ,
+\]
+its determinant is $1/81$. These four classes form bases of
+the scalar part in degree zero by \eqref{type}. In particular
+the following identities follow by testing against a basis.
+\begin{equation}\label{coordinates}
+\begin{aligned}
+ Z&=5\xi-\tfrac43\zeta-2\nu,\\
+ T\gamma_L(D)&=18\xi+s/6,\\
+ \gamma_L(D^2/2)&=3\xi-3\nu+s/72 .
+\end{aligned}
+\end{equation}
+The first projection left $\delta=s-72\xi-24\nu$. For the second,
+the raised scalar plane has basis $\xi,s$, since $R$ vanishes
+on the puncture \cite[\S6]{triple} and the minor of the two
+raises is $8/3$. Its opposite annihilator in the scalar four
+is the primitive plane by transposition of $T$.
+In particular $\delta$ is not primitive, since
+$\langle\delta,s'\rangle=64$. To make $\rho=\delta+a\xi+bs$
+primitive we solve
+\[
+ \begin{pmatrix}5/162&2\\2&216\end{pmatrix}
+ \binom{a}{b}=-\binom{0}{64},
+ \qquad (a,b)=(48,-20/27).
+\]
+Thus the primitive plane has basis
+\begin{equation}\label{scalars}
+ \rho=-24\xi-24\nu+7s/27,\qquad
+ \sigma=\nu+\xi/8-7\zeta/12 .
+\end{equation}
+Indeed $\sigma$ kills both opposite raises by \eqref{gram}.
+Since $\rho$ kills the correction $\rho'-\delta'$,
+its crossed square is $\langle\rho,\delta'\rangle
+=64(1-20/27)$. Using \eqref{coordinates} for the flag
+classes gives
+\begin{equation}\label{diag}
+ \Gamma_L(u^2-tu+t^2/3)=9\rho/16,\qquad
+ \begin{pmatrix}
+ \langle\rho,\rho'\rangle&\langle\rho,\sigma'\rangle\\
+ \langle\sigma,\rho'\rangle&\langle\sigma,\sigma'\rangle
+ \end{pmatrix}=
+ \begin{pmatrix}448/27&0\\0&7/128\end{pmatrix}.
+\end{equation}
+Thus $\rho$ spans the primitive scalar in $U_L$. The line
+$\Q\sigma$ and the symmetric mixed slants span $U_M^\perp$.
+At this stage the primes in \eqref{diag} still matter.
+
+\begin{corollary}\label{relations}
+The quotient $I/U_L$ is generated by $\zeta$ and
+$P(a,b)=p(a)r(b)$, bilinear in $a,b\in H$, with precisely the
+relations
+\begin{equation}\label{rel}
+          2\omega(a,b)\zeta+3\big(P(a,b)-P(b,a)\big)=0 .
+\end{equation}
+\end{corollary}
+\begin{proof}
+The raises die and \eqref{coordinates} kills $\nu$ as well.
+The scalar $\zeta$ survives since
+$\langle\zeta,\sigma'\rangle=-3/32$. The primitive exterior
+square dies by type. The contraction $Z$ is $-4\zeta/3$ in
+the quotient. Its two symplectic pairs contribute equally,
+giving \eqref{rel}. These six relations are independent on
+the seventeen inputs. The symmetric ten survives by
+Lemma~\ref{lift} and Proposition~\ref{ordered}.
+For the Hodge structures, $b_L$ has twist $(4)$ and the
+two slants add $(1,1)$ and $(2,2)$ to the bidegrees of their
+arguments. Thus the symmetric square has net twist $(1)$.
+The scalar has type $(0,0)$.
+\end{proof}

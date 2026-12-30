@@ -1,0 +1,108 @@
+\section{The one-site interaction}\label{sec:matter}
+
+We use Euclidean norms on matrix spaces, so $|x|^2=\tr(x^t x)$.
+Write $x^i$ for the $i$th column and $x_A^i$ for its component of
+colour $A$. The orientation is $\epsilon_{1234}=1$. With repeated
+colour indices summed, put
+\begin{equation}\label{eq:minors}
+ T_A^{ijk}=\lambda\epsilon_{ABCD}x_B^i x_C^j x_D^k,\qquad
+ W=\frac12\sum_{A,\,i<j<k}(T_A^{ijk})^2
+   =\frac{\lambda^2}{2}\bigl(a^2b^2(c^2+d^2)+(a^2+b^2)c^2d^2\bigr).
+\end{equation}
+The last identity follows by taking the singular values of
+$\Lambda^3x$. The normalization $1/2$ on increasing triples is
+$1/12$ on ordered triples.
+
+\subsection{Spinors and the compact action}
+Take real Euclidean Clifford multiplication in eight dimensions, with
+generators of square one. In the decomposition by chirality let
+$g_i$ be the real $8$ by $8$ block from even to odd spinors.
+Thus $g_i g_j^t+g_jg_i^t=2\delta_{ij}I$, and likewise with
+transposes interchanged. Put
+\[
+ J=\begin{pmatrix}0&1\\-1&0\end{pmatrix},\qquad
+ G_{ij}=g_i g_j^t\quad (i\ne j).
+\]
+Each $J\otimes G_{ij}$ is a symmetric involution of trace zero.
+
+Here is an explicit convention for the real blocks. On $\Lambda^*\C^4$
+use exterior multiplication by $v$ plus its Hermitian adjoint as the
+Clifford generator $\gamma(v)$ for $v\in\C^4$ regarded as a real
+vector. In the exterior basis the four generators $\gamma(e_j)$ are
+real and the four $\gamma(ie_j)$ are imaginary. The product of the
+four imaginary generators followed by complex conjugation is an
+antilinear involution commuting with every generator. Its fixed
+spaces give the two real spinors. The exterior action of $\SU(4)$
+commutes with this involution. Indeed its conjugate by the involution
+implements the same rotations on the generators and hence differs by a
+character, necessarily trivial. In particular the internal central
+element $-I_4$ acts by $-1$ on the odd spinors.
+
+Let $\psi_A$ be a column of sixteen Hermitian Clifford generators with
+\[
+ \{\psi_{A\alpha},\psi_{B\beta}\}=\delta_{AB}\delta_{\alpha\beta}I.
+\]
+Use the irreducible complex module $\F$ of these 64 generators, of
+dimension $2^{32}$. Pairing the two real spin slots by $J$ realizes
+$\F$ as the exterior space of the complexification of the tensor product
+of the colour space and the odd real spinor. The group $G_0$ acts by
+the exterior action with invariant vacuum. In particular the simultaneous
+minus sign in colour and in $\SU(4)$ acts trivially on $\F$ as it does
+on $x$. On
+\[
+                 \M=L^2(\R^{4\times8},dx)\otimes\F
+\]
+we combine this action with pullback by the inverse matrix action
+$x\mapsto kx\ell^{-1}$, $(k,\ell)\in G_0$. There is no further
+character in this choice of lift.
+
+The Yukawa potential is
+\begin{equation}\label{eq:Y}
+ Y(x)=\frac{i\lambda}{2}
+  \sum_{j<k}\epsilon_{ABCD}x_C^j x_D^k
+         \psi_A^t(J\otimes G_{jk})\psi_B .
+\end{equation}
+The colour pairs are ordered, the scalar pairs increasing. The
+coefficient thus has magnitude $\lambda/4$ on ordered scalar pairs.
+Anticommutation gives Hermiticity. The two-index Clifford action
+transforms as a two-form, giving covariance under $G_0$.
+For spectral calculations at fixed $x$ we may use any oriented
+orthonormal frames in both spaces, lifting the internal rotation to
+the spin group. Either lift implements the same conjugation on
+\eqref{eq:Y}. These larger frame changes need not preserve $P$.
+
+\subsection{The lowest fermion energy}
+At a rank-two matrix $\xi$ take the first two columns to be
+$a e_1,b e_2$ in singular frames. Set $\omega=\lambda ab$. Then
+\[
+                  Y(\xi)=i\omega\psi_3^t(J\otimes G_{12})\psi_4.
+\]
+Diagonalize the symmetric involution by the same orthogonal change of
+basis on both columns of fermions. In this basis put
+$f_j=(\psi_{3j}+i\psi_{4j})/\sqrt2$. Since
+$i\psi_{3j}\psi_{4j}=f_j^*f_j-\tfrac12$, we obtain
+\begin{equation}\label{eq:fill}
+ Y(\xi)=\omega\sum_{j=1}^{16}\sigma_j(f_j^*f_j-\tfrac12),
+ \qquad
+ \#\{j:\sigma_j=1\}=\#\{j:\sigma_j=-1\}=8 .
+\end{equation}
+The minimum is $-8\omega$ and the gap above it is $\omega$.
+The complementary colour rotation has generator, up to sign,
+$\sum_j(f_j^*f_j-\tfrac12)$. Indeed the Clifford bilinear implements
+that rotation by commutation, and its trace is zero, as is the trace
+of the generator in the exterior action of the semisimple colour group.
+The two implementations therefore agree. On the lowest space the
+generator vanishes. The fermions in the first two colours contribute
+multiplicity and are fixed by this rotation.
+
+We shall also use two estimates, with constants allowed to depend on
+$\lambda$. If $x_2$ is a truncation of the singular value decomposition
+to the first two terms, then
+\begin{equation}\label{eq:two}
+ \|Y(x)\|\le C ab,\qquad
+ \|Y(x)-Y(x_2)\|\le C ac .
+\end{equation}
+Indeed \eqref{eq:Y} is linear in the two-rowed minors of $x$.
+In singular frames the largest product of singular values is $ab$
+and the largest omitted one is $ac$. No continuity in the choice of
+$x_2$ is required.

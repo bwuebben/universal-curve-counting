@@ -1,0 +1,254 @@
+\section{The intersection of the two line flags}\label{sec:int}
+
+We compute \eqref{omega} without deleting the diagonal. Besides
+the zero-field term there are just two families to integrate.
+We give the contributions separately, so the effect of changing
+the second line can be seen before summation.
+
+\subsection{The nonzero fields}
+The fixed schemes are described in \cite[\S3]{triple}. A
+regular chain cannot strictly lower a two-block flag.
+At each of the $81$ fixed triples with both fields nonzero,
+the degree-one middle line maps isomorphically to the two
+twisted outer lines. Each flag is unique. The weights are
+$-1,0,1$ and the degrees $0,1,0$, so $T$ vanishes equivariantly
+there. Positive-degree Jacobian insertions vanish as well.
+These points therefore make no contribution in \eqref{omega},
+or in the second moment used below.
+
+Take the active field to be $\ph_L$ with weight $\lambda$.
+The fixed bundle and arrow are
+\[
+ E=A\oplus F,\qquad 0\longrightarrow K\longrightarrow F
+       \longrightarrow Q=AL\longrightarrow0,\qquad
+ \ph_L:F\twoheadrightarrow AL .
+\]
+The extension is nonsplit. The weights on $A,F$ are $0,1$.
+The strict line must be $A$. The preserved line is graded,
+hence is either $A$ or the kernel $K$ in $F$. In the second
+case the arrow forces the line also in families. Its Jacobian
+map is a translate of $-2A$ by the determinant condition.
+
+Use $w$ for the class of a point of $C$ and $x$ for the first
+Chern class of the normalized Poincar\'e line on $C\times J$.
+Thus $D=-\int_C x^2/2$ and $\int_JD^2=2$. With $k$ the
+hyperplane class for lines of extensions, the roots and the
+equivariant determinant are
+\begin{equation}\label{roots}
+      x,\quad k-2x+\lambda,\quad x+w+\lambda,\qquad
+                         T=6D+(k-\lambda)/3 .
+\end{equation}
+The extension bundle has character $2+9D$ by Riemann--Roch.
+The push sends $1,k,k^2,k^3$ to $0,1,-9D,81D^2/2$.
+
+The three factors we need on this projective line bundle are
+\begin{equation}\label{active}
+\begin{aligned}
+ b_F&=e_{-\lambda}([F,A]),\\
+ R_A&=e_\lambda(-[A,F])\, e_{-2\lambda}(-[F,AM]),\\
+ R_K&=e_{-\lambda}(-[K,A])\,e_{-\lambda}(-[Q,KM]).
+\end{aligned}
+\end{equation}
+The densities are $b_F R_A$ and $b_F R_K$ respectively.
+In the brackets of \eqref{active} use the roots without weights.
+For a single strict flag against the opposite trivial source,
+the moving directions left are the extensions from $F$ to $A$,
+giving $b_F$. To add the preserving flag at $B$ subtract its
+source tangent from the trivial source tangent. With
+$\mathcal Q=\Hom(B,E/B)$ the base difference is
+$-\Rgam\mathcal Q$, and the field difference is
+$U_{\mathcal Q}-W_{\mathcal Q}^\vee$ in the notation of
+\eqref{source}. For $B=A$ the field weight before dualization
+is $2\lambda$. For $B=K$ the two base weights on maps to
+$A,Q$ are $-\lambda,0$, and the field weights are $0,\lambda$.
+Keep just the moving terms and use Serre duality for the
+field complex. This gives \eqref{active} up to orientation
+signs. The other family uses the reversed fields and $-\lambda$.
+
+The fixed maps have multiplicity one in absolute value.
+The graded equations for the active field are transverse,
+since a cokernel would give a commuting reverse graded arrow.
+The strict flag and the preserved line $A$ add no fixed
+equations. For $K$ the new equation is vanishing on the
+marked kernel. Its solution is again the smooth family of
+nonsplit extensions displayed above, since $F/K\to AL$ is
+an isomorphism. Both $\chi(K^\vee Q)$ and $\chi(K^\vee AL)$
+are zero, so the new flag parameters and equations give the
+expected dimension. In local coordinates the transverse
+equations and their dual variables occur as paired axes, as
+in \cite[\S5]{triple}. In particular the sign is constant on
+each of the four connected incidences. No assumption on
+transversality in moving directions is being made.
+
+At $\lambda=1$ the same-line factor $b_FR_A$ simplifies to
+$2\exp(18D/(1+k)-9D/(2+k))$. For the other line cancellation
+of the term $[K,A]$ gives
+\[
+ b_FR_K=\lambda^{-2}(k-\lambda)
+                       \exp\big(9D/(k-\lambda)\big).
+\]
+Indeed $[Q,A]$ has character $-2$ and $-[Q,KM]$ has character
+$e^k(1+9D)$. At $\lambda=1$, multiplying by
+$(6D+(k-1)/3)^4$ and pushing the three powers of $k$ as
+above gives $97$. More explicitly, the only monomials that
+matter are $kD^2,k^2D,k^3$, with coefficients
+$195/2,6,10/81$. Their integrals are $2,-18,81$, giving
+$195-108+10$. The factor $(-2)^{\deg\beta}$ for a
+second insertion $\beta$ must still be included. In the
+reversed family the factor is $(-2)^{\deg\alpha}$.
+
+\subsection{The full product over stable bundles}\label{sec:stable}
+At zero field put
+\[
+ P_\beta(\lambda)=p_*\big(\beta\,e_\lambda(-[F,AL])\big).
+\]
+The contribution is $\int_N T^l P_\alpha(\lambda)
+P_\beta(-\lambda)$ with $l=i+j$. The product includes
+self-intersections of the incidence. In particular counting
+bundles with two distinct line subbundles would not compute it.
+
+Here are explicit coefficient rules for this product. They
+will also be used for the polynomial classes. Normalize $E$
+formally to $c_1(E)=w$ by a rational base twist. On $N\times J$
+use a new Poincar\'e line $\mathcal A$ and set
+\[
+       C_0=-\Rgam(E\mathcal A^{-1}),\qquad
+       D_0'=-\Rgam(E^\vee\mathcal A L).
+\]
+The ranks are two and one. Represent a map $\mathcal A\to E$
+up to scale by a line of meromorphic sections with hyperplane
+$h$. Vanishing of polar parts has the expected codimension,
+since its zero scheme is the smooth sevenfold $\mathcal P$.
+The injected line is $\mathcal A(-h)$. The summand from its
+endomorphisms twisted by $L$ is acyclic. Consequently
+$P_\beta(\lambda)$ is obtained by integrating over $J$ the
+following expression with the indicated linear substitution.
+\begin{equation}\label{push}
+ \beta\sum_{a\ge0}c_a(D_0')(\lambda-h)^{1-a},
+         \qquad h^j\longmapsto c_{3+j}(C_0) .
+\end{equation}
+Indeed for a presentation $V^0\to V^1$ of the map complex,
+push $h^j c_{\rm top}(V^1(1))$ on $\PP(V^0)$.
+The coefficient is $c_{3+j}(V^1-V^0)$ by the projective
+bundle formula. This explains both the index $3$ and the minus
+sign in $\lambda-h$.
+
+To integrate the first factor retain its extension presentation.
+On the multiplication-by-two cover of $J$ write
+$F=F_0 A^{-1/2}$ with $\det F_0=\Lambda$ and normalize
+$c_1(F_0)=w$. Use the original $x$ pulled back, dividing
+integrals by the degree of the cover. On $N_2=SU_C(2,\Lambda)$
+write $H_2$ for the hyperplane class of the intersection of
+two quadrics \cite{new,dr}. See also \cite[Theorem~3.4]{lz}
+with $g=2$, where the linear spaces are points and one can
+adjust the odd determinant by tensoring with a line bundle.
+In a symplectic basis $e_1,\ldots,e_4$
+in consecutive pairs the normalized character is $2+b+b^2/12$
+in the needed degrees, where \cite[\S7]{triple}
+\begin{equation}\label{two}
+\begin{gathered}
+ b=-H_2^2/4+\sum e_iY_i-wH_2/2,\qquad \int_{N_2}H_2^3=4,\\
+ Y_1Y_2=Y_3Y_4=-H_2^3/4,\qquad H_2Y_i=0 .
+\end{gathered}
+\end{equation}
+All other pairings of distinct $Y_i$ in increasing order
+vanish. For example $\int_C(\sum e_iY_i)^2=H_2^3$ with the
+graded tensor sign.
+
+Put $k=c_1(\OO(1))$ on the extension projective bundle, using
+the same rational normalization for the hyperplane as for its
+bundle $\mathcal V$. Now it is $A(k)$ that occurs in $E$.
+The calculation is
+\begin{equation}\label{ext}
+\begin{aligned}
+ \ch\mathcal V&=-\int_C e^{3x/2-w/2}(2+b+b^2/12)(1-w),\\
+ d&=x+2k/3-w/3,\qquad
+ \bch(E)=e^d+e^{-d/2}(2+b+b^2/12),\\
+ \ch [F,A(k)L]&=\int_C e^{3x/2+k-w/2}(2+b+b^2/12).
+\end{aligned}
+\end{equation}
+Push $k^{2+j}$ to $s_j(\mathcal V)$, where $s=1/c$, and
+lower powers to zero. Thus one may pull \eqref{push} for
+the second flag to the first, substitute \eqref{ext} with
+$\ch E=e^{w/3}\bch(E)$ in that push, and perform the two
+Jacobian integrations independently.
+
+\subsection{The signs and the ten tests}
+We supply intermediate values for the coefficient extractions.
+For an index $V'$ use
+\[
+ e_z(V')=z^{\rk V'}\exp\left(\sum_{a\ge1}
+          (-1)^{a-1}(a-1)!\ch_a(V')z^{-a}\right).
+\]
+For instance the terms of $P_1(\lambda)$ of codimensions
+one through three are, with $B_2,R$ the point components
+of $\bch_2,\bch_3$, $G=\int_C\bch_3$ and
+$W=\sum_{i=1,3}(\int_C e_i\bch_2)(\int_C e_{i+1}\bch_2)$,
+\begin{equation}\label{firstthree}
+ 9T\lambda+\left(27T^2/2-6B_2+9G\right)
+ +(15T^3-6TB_2+18TG+12R+9W)/\lambda .
+\end{equation}
+They come respectively from $\lambda c_3(C_0)$,
+$-c_4(C_0)+c_1(D_0')c_3(C_0)$ and
+$c_2(D_0')c_3(C_0)/\lambda$ integrated over $J$.
+For all subsequent terms the contribution of $a\ge2,j\ge0$
+in \eqref{push} is
+\[
+ \binom{a+j-2}{j}\lambda^{1-a-j}
+     \int_J\beta\, c_a(D_0')c_{3+j}(C_0).
+\]
+Only codimension at most $7-l$ on $N$ is needed for the second
+factor. For the first factor multiply by
+$\alpha T^l e_\lambda(-[F,A(k)L])$ on $\mathcal P$ and keep
+degree fourteen. These instructions require only
+$\ch\Rgam(V')=\int_C\ch(V')(1-w)$ and \eqref{two}--\eqref{ext}.
+
+Take $\alpha=\beta=1$ and set $\lambda=1$ after integration.
+For $l=4$ the three codimensions of the second factor contribute
+$-180,390,-180$. For $l=2$ the five entries are
+$270,-225,-324,-225,270$, with sum $-234$.
+The absolute values from \eqref{active} for $l=2$ are
+$45,72,45,72$. Since the equivariant integral has degree
+$-4$, it vanishes. The four absolute values sum to exactly
+$234$, forcing all four signs to be positive in this moment.
+The expressions in \eqref{active} give these positive entries,
+so they apply with their printed signs to every insertion.
+Indeed a change of orientation multiplies the fundamental
+class of a connected incidence by one sign. The insertion is
+then pulled back to this same class by the projection formula.
+
+We now take $l=4-(\deg\alpha+\deg\beta)/2$.
+Write $X=a_1$, $X'=b_1$, $\eta=a_1a_2$, $\eta'=b_1b_2$
+as in \eqref{six}. For each active field the column marked
+$A$ uses coincident lines and the column marked $K$ uses
+distinct lines. To illustrate the sign for odd insertions,
+on the $L$ family with distinct lines $XX'$ pulls back to
+$-2a_1b_1$. Against powers of $D$ this contributes as $-D$,
+since $\int_J a_1b_1D=1$ and $\int_JD^2=2$. Thus the $L,K$
+entry for $X,X'$ is the negative of that for $D,1$.
+\begin{equation}\label{ten}
+\begin{array}{cc|r|rr|rr|r}
+ \alpha&\beta&N&L,A&L,K&M,A&M,K&\text{sum}\\ \hline
+ 1&1&30&-4&97&-4&97&216\\
+ D&1&88/3&-11/3&10&-11/3&40&72\\
+ D&D&220/9&-8/9&8/3&-8/9&8/3&28\\
+ D^2&1&58/9&-8/9&2/3&-8/9&32/3&16\\
+ D^2&D&8&0&0&0&0&8\\
+ D^2&D^2&4&0&0&0&0&4\\
+ X&X'&17/3&-11/6&-10&-11/6&-10&-18\\
+ DX&X'&2/9&-4/9&-2/3&-4/9&-8/3&-4\\
+ DX&DX'&-1&0&0&0&0&-1\\
+ \eta&\eta'&-2/9&4/9&-4/3&4/9&-4/3&-2
+\end{array}
+\end{equation}
+For example with $D^2$ on the first line, the two different-line
+entries are in ratio $1:16$ because multiplication by $-2$
+acts by $16$ on $H^4(J)$. All contractions used in the
+calculation are symplectic. The exterior algebra on $H$ has
+three scalar copies, two standard copies and one copy of $V$.
+The formulas are unchanged by transposing the two line maps
+and replacing $\lambda$ by $-\lambda$, with the Koszul sign
+for reversing insertions. Thus the six, three and one entries
+in \eqref{ten} suffice. They agree with the two-factor
+determinant and cofactor calculation in the proof of
+Proposition~\ref{ordered}. This proves Theorem~\ref{cross}.

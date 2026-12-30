@@ -1,0 +1,216 @@
+\section{Allowing all proper flags}\label{sec:proper}
+
+The line construction used very few insertions. For instance
+we never inserted the first Chern class of the relative
+hyperplane by itself. We now show why more insertions do
+not change the quotient.
+
+\begin{theorem}\label{more}
+Use the classes of \eqref{dual} with the $L$ field strictly
+lowering a proper flag and the $M$ field preserving it, every
+proper step of degree zero. Allow all polynomials in the
+K\"unneth components of the Chern characters of the graded
+bundles after subtracting the common mean root of $E$.
+Their span in $I$ is $U_L$. The analogous assertion holds
+for $U_M$.
+\end{theorem}
+\begin{proof}
+The span contains $U_L$ by the projection formula, since
+the mixed components of the line class generate $H^\bullet(J)$.
+By Lemma~\ref{pass} all the classes reach $I$.
+By Proposition~\ref{ordered}, $U_L$ already exhausts every
+nonzero degree. Its annihilator has dimension eleven and is
+spanned by $\sigma'$ and the ten symmetric products on $b_M$,
+by \eqref{diag} and Lemma~\ref{lift} with the orders reversed.
+It therefore suffices to kill these eleven tests in degree
+zero. Pairing with them leaves just one field, by \S\ref{sec:euler}. In the following calculations
+the tests mean their polynomials, with $b_M$ understood.
+
+\subsection*{A subline}
+The net projective push for the line kills every multiple of
+\[
+                             k^2+H_2^2/4 .
+\]
+Indeed the Segre series is $(1+H_2^2/4)^{-1}$ and the push
+of $1$ is zero. The tests themselves vanish modulo this relation.
+Here are details. Write $x=\sum e_i X_i$ and use $p_i,r_i$
+for the mixed coefficients in this basis, equivalently the
+slants after the common symplectic change of basis. From
+\eqref{ext} one has
+\[
+       \bch_2=3d^2/4+b,\qquad \bch_3=d^3/8-db/2 .
+\]
+In particular $p_i=kX_i+Y_i$ and
+$r_i=(k^2/6+H_2^2/8)X_i-kY_i/3$. Thus $r_i=-kp_i/3$
+modulo the relation, giving the symmetric vanishing.
+For the scalar write $m_1=\sum_{i=1,3}
+(X_iY_{i+1}-X_{i+1}Y_i)$. The same expansion gives
+\begin{equation}\label{rem}
+\begin{aligned}
+ T&=3D/2+k/3+H_2/2,& B_2&=k^2/3-H_2^2/4,\\
+ R&=k^3/27+kH_2^2/12,& W&=k^2D+km_1-H_2^3/2,\\
+ G&=-kD/2-k^2/18-H_2^2/24+kH_2/6+m_1/2 .
+\end{aligned}
+\end{equation}
+Use $H_2m_1=0$, $m_1^2=DH_2^3/2$, $H_2^4=0$.
+Substitution in $G^2-T^2B_2/4+TW/3+TR/8-7B_2G/12$
+with $k^2=-H_2^2/4$ gives zero in both coefficients of $1,k$.
+Since these are identities before integration, arbitrary
+additional insertions are allowed.
+
+\subsection*{A quotient line}
+Suppose now that the preserved step is a plane and that the
+strict field factors from a quotient line $Q$ of degree one
+into the twisted plane. Off the zero field the image and
+kernel determine both flags. In fact the saturated image
+after untwisting has degree at most zero by stability. The
+nonzero map from $Q$ forces equality and an isomorphism
+$Q\simeq AL$. Conversely the quotient by the kernel for a
+nonzero subline flag has degree at least one by stability,
+so the same argument applies. This recovers the other flag
+in families, since the map is everywhere of rank one.
+
+Let $Z_0$ be the closed locus of stable single-field pairs
+with square-zero field. It is proper, being closed in the
+fibre of $\pi$ over the vertex. Both flag incidences are
+proper over $Z_0$ and we compare the pushforwards of their
+localized Euler classes \emph{on $Z_0$}, using the complex
+Euler signs. On $Z_0\setminus N$ they give the same fundamental class.
+Indeed the common incidence is smooth of expected dimension
+six. One first chooses $A$, then a nonsplit extension of
+$AL$ by $K=\Lambda A^{-2}L^{-1}$ up to scale, and finally
+an extension of the resulting plane by $A$ with the arrow
+fixed. The last extension has dimension three. The inverse
+constructions above apply over infinitesimal bases, so the
+polar equations for both flags are regular here.
+
+Scale the field with weight $\lambda$. Write $z$ for the point
+root of $A$ relative to the mean. The corresponding root of
+$Q$ is $z+\lambda$. Match the insertions by this substitution
+and by $Q=AL$ on the curve. This suffices since the remaining
+block character is obtained by subtraction from the total.
+The difference of the two pushforwards with these insertions
+in equivariant Borel--Moore homology of $Z_0$ lifts by the
+support sequence to a class on $N$. To determine the lift,
+restrict to the open of $Z_0$ with stable underlying bundle.
+This retains all of $N$ and the only fixed pairs there have
+zero field. Localization therefore determines the lift uniquely,
+since the equivariant homology of $N$ is free over $\Q[\lambda]$.
+
+In the notation of \eqref{push} put
+$C_1=-C_0$, $D_1=-D_0'$. For a matched polynomial $f(z)$,
+suppressing the common integration over $N\times J$, form
+\begin{equation}\label{res}
+             \frac{f(z)\,dz}{e_{-z}(C_1)e_{z+\lambda}(D_1)} .
+\end{equation}
+The line contribution is minus the residue at $0$, and the
+plane contribution is the residue at $-\lambda$. For the
+first, the line of maps into $E$ has hyperplane $-z$ and
+index $C_1$. For the second, maps $E\to\mathcal A L$ have
+hyperplane $z+\lambda$ and index $D_1$. A nonzero map here
+is surjective by stability. The moving arrow indices are
+respectively $D_1,C_1$, since the removed endomorphism of
+the line has acyclic twist $L$. These are precisely the two
+Segre expansions \eqref{push}, now written as residues.
+
+Expand in positive cohomological degrees, with $\lambda$
+inverted. The only remaining residue is at infinity, where
+its coefficients are polynomial in $\lambda$. At $\lambda=0$,
+Riemann--Roch gives $C_1+D_1^\vee=-E|_{\rm pt}$ in rational
+characters, since the difference of the twists contributes
+one point. The inverse denominator in \eqref{res} is then,
+up to sign, the Euler polynomial of $E|_{\rm pt}$. There is
+no residue at infinity. Thus the lift specializes to zero on $N$. Pushing first
+to $Z_0$ and then to a point gives equality of the two
+ordinary integrals. Properness here is essential, as equality
+in Borel--Moore homology of the whole single-field space
+would lose information about degrees. This proves the
+vanishing for the plane without identifying the two original
+vanishing-cycle correspondences.
+
+\subsection*{A full flag}
+First form the rank-two quotient pair $(F,\psi)$ with its
+marked subline and then extend it by $(A,0)$. The quotient
+pair is stable, since a positive invariant subline lifts to
+a positive plane. Conversely a destabilizing subpair must
+map isomorphically onto the quotient. A smaller image and
+a kernel in $A$ both have degree at most zero. Thus only
+the split extension of pairs is excluded. The same argument
+applies to the inner extension.
+
+We explain the projective push here because the obstruction
+space can jump. The outer extension complex on the curve is
+\[
+      F^\vee A\longrightarrow F^\vee AL,\qquad
+                     h\longmapsto(h\otimes 1)\psi ,
+\]
+in degrees zero and one. Its zeroth hypercohomology vanishes
+by stability. The derived direct image consequently admits
+a presentation $V^1\to V^2$ in degrees one and two. The
+outer push uses lines of $V^1$ cut by $V^2(1)$, with index
+$V^1-V^2$. To check this on the localized class of the
+inner flag, split the underlying extension locally on $C$.
+The off-diagonal entries of the transition functions are a
+cocycle in $F^\vee A$. The difference of two local lifts of
+the arrow on an overlap is the product of this cocycle with
+$\psi$. Changing the splitting adds a coboundary and the
+corresponding product. Here is this calculation in the polar presentation itself.
+Use the same auxiliary divisor for the two polar complexes
+$P^0\to P^1$ of $F^\vee A$ and $Q^0\to Q^1$ of $F^\vee AL$.
+On the inner zero locus $\psi$ is regular, so composition
+with it commutes with taking polar parts. The total complex is
+\[
+ P^0\xrightarrow{h\mapsto(\partial h,h\psi)}
+ P^1\oplus Q^0\xrightarrow{(e,a)\mapsto\partial a-e\psi}Q^1 .
+\]
+Indeed $e$ gives a principal part representing the extension.
+A meromorphic splitting with this principal part makes the
+off-diagonal field meromorphic with polar part $e\psi$,
+giving the second arrow. Changing the splitting gives the
+first. This realizes the outer equations of \eqref{polarsection}
+over the inner zero locus.
+
+Before imposing the inner equations, the projection which
+forgets the outer extension and the off-diagonal field is
+smooth. Indeed the underlying bundle extensions are
+unobstructed on a curve. The meromorphic fields surject
+onto those of the quotient flag since
+$H^1(C,F^\vee AL(D_0))=0$ for our large divisor $D_0$.
+The inner equations are pulled back under this projection.
+Over their zero locus the first arrow above is fibrewise
+injective by vanishing of the pair Hom, even where the
+underlying bundle Hom jumps. Dividing by its image removes
+a free additive action and gives the bundle $V^1$, with
+$V^2=Q^1$.
+The remaining relative scalar projectivizes the nonzero
+extension classes. Pulling back the Thom classes successively
+therefore imposes first the inner equations and then the
+section of $V^2(1)$ on the resulting base. This computation
+is independent of the presentation. Adding an identity
+summand cuts out the smaller projective bundle by its own
+linear coordinates, and changes of splittings are triangular.
+Equivalently the push is the Segre class of the perfect
+index acting on the inner localized class. It does not
+require a bundle of actual extension spaces.
+
+Write $t_0$ for the inner hyperplane and $k$ for the outer
+hyperplane after removing the mean point root of $F$.
+The two centred point roots of $F$ are $\pm t_0/2$.
+As for the subline, Riemann--Roch gives the outer index
+the character of the centred $F^\vee|_{\rm pt}$. Its push
+kills the ideal $(k^2-t_0^2/4)$. With normalized Poincar\'e factors
+the inner index has virtual rank one and Chern character $1$,
+so its Segre push evaluates at $t_0=0$. The combined push thus
+kills $(t_0,k^2)$ including arbitrary multiples.
+On the determinant cover the centred roots are
+\[
+ d,\quad -d/2+e,\quad -d/2-e,\qquad
+ d=x+2k/3-w/3,\qquad e=y+(t_0-w)/2
+\]
+for two mixed Poincar\'e classes $x,y$. Modulo $(t_0,k^2)$
+the point components $B_2,R$ vanish, $p_i=kX_i$, $r_i=0$
+and $G$ is divisible by $k$. Indeed substitute $b=e^2$
+in the two character formulas above. Hence $W=G^2=0$ there
+as well. All eleven tests vanish. This exhausts the proper
+flag types and proves the theorem.
+\end{proof}

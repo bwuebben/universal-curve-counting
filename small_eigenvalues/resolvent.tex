@@ -1,0 +1,76 @@
+\section{From the ball to the Gaussian}\label{variation}
+
+Use the maximal differential $Q_t$ and the nonnegative
+self-adjoint operator of the closed form
+\[
+             \mathfrak q_t(u)=\|Q_tu\|^2+\|Q_t^*u\|^2
+\]
+on the intersection of the domains. Compact smooth forms are
+a core for each graph norm and for the form norm. Cut off using
+$\rho/R$ and then smooth locally. The commutator of a cutoff
+with either operator is bounded by its gradient, independently
+of the potential. The equation $Q_t^2=0$ holds distributionally,
+so that the range lies in the kernel in the maximal domain.
+We use the orthogonal decomposition of this Hilbert complex
+with closures of ranges. All operations respect the scalar circle.
+
+Set $R_t=(1+\sigma\Delta_t/t^2)^{-1}$. We compute its compression
+to $K$. For $h\in K$ put $h_t=e^{-t\mu}h$. Then $Q_th_t=0$ and
+$h_t\to h$ in norm. On $\ker Q_t$ in degree $N$ the Laplacian
+reduces to $TT^*$, with $T$ the differential from degree $N-1$.
+Indeed the orthogonal complement of $\ker Q_t$ lies in
+$\ker T^*$, and the form splits accordingly. For a closed densely
+defined operator $T$ and $\lambda>0$ the minimum of
+$\|f-Tw\|^2+\lambda\|w\|^2$ equals
+$(f,(1+TT^*/\lambda)^{-1}f)$ by polar decomposition.
+Putting $w=e^{-t\mu}v$ gives
+\begin{equation}\label{minimum}
+ (h_t,R_t h_t)=\inf_v\int_{X_m} e^{-t\rho^2}
+       \left(|h-\db v|^2+\frac{t^2}{\sigma}|v|^2\right)\,d\vol .
+\end{equation}
+We may use smooth compactly supported $v$ of weight $e_*$ or
+the full transformed domain. The use of the latter requires
+$e^{-t\mu}v$ and $e^{-t\mu}\db v$ to be square-integrable.
+
+By \eqref{radii} the replacement of $\rho$ by $r$ in
+\eqref{minimum} changes the infimum by a factor between one
+and $e^{Ct}$. For any $v$ we have
+\begin{equation}\label{layers}
+ t^2\int_{X_m} e^{-tr^2}|v|^2\,d\vol
+        =\int_0^\infty 2u e^{-u^2}t^2\|v\|^2_{B_{u/\sqrt t}}\,du .
+\end{equation}
+Take $v=V_p$ from Lemma~\ref{correct}. It is admissible since
+$\|V_p\|^2_{B_R}\le C_p(1+R^4)$. The right side tends to
+$2V_4\|p\|_{\Po}^2$ by dominated convergence. The first term
+in \eqref{minimum} tends to $\|h-Bp\|^2$.
+
+For the lower bound take smooth compactly supported near
+minimizers $v_t$ along a sequence realizing the lower limit.
+Comparison with zero bounds $b_t=e^{-tr^2/2}\db v_t$ in $L^2$.
+Pass to a weak limit $b$. For \emph{every} fixed $u>0$ the
+unweighted differentials restricted to $B_{u/\sqrt t}$ and
+extended by zero have the same weak limit along this sequence.
+Their norms are at most $e^{u^2/2}\|b_t\|_2$ and convergence
+holds on compact tests. Hence $y=P_K b\in A$ and
+\[
+        \liminf_{t\downarrow0}t^2\|v_t\|^2_{B_{u/\sqrt t}}
+                    \ge u^4 V_4\|B^{-1}y\|_{\Po}^2
+\]
+by Lemma~\ref{weak}. Fatou's lemma in \eqref{layers} gives
+the factor $2V_4$ again. Weak lower semicontinuity bounds
+the first term below in the limit by
+$\|h-b\|^2\ge\|h-y\|^2$. We have proved
+\begin{align}
+ \lim_{t\downarrow0}(h,R_t h)
+   &=\min_{p\in\Po}\left(\|h-Bp\|^2+
+                       \frac{\pi^2}{\sigma}\|p\|_{\Po}^2\right)\notag\\
+   &=\big(h,(1_K+\sigma BB^*/\pi^2)^{-1}h\big).
+                                                     \label{compressed}
+\end{align}
+In the first line we used $\|R_t\|\le1$ to replace $h_t$ by $h$.
+In the second, the minimizer solves
+$(B^*B+\pi^2/\sigma)p=B^*h$.
+
+Polarization now gives all matrix elements between vectors
+of $K$. A sequence of unit eigenforms tending weakly to zero
+would be invisible to all of them.

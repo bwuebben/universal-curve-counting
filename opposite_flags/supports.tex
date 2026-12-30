@@ -1,0 +1,203 @@
+\section{From a flag to a class with compact lift}\label{sec:supp}
+
+\subsection{The two supports}
+We recall the precise inputs from \cite[Theorem~1.1 and
+\S\S2--4]{triple}. We work on a common general open of the
+parameters for both orders. In particular $L,M$ are distinct
+and have no sections. For either line $P$ the generator of
+$H^0(P^2)$ has simple zeros and the pencil $|P^3|$ is base
+point free with simple ramification away from these zeros.
+We take the open of \cite[\S2]{triple} excluding also simultaneous
+nonzero coordinates on a spectral component. Write
+\[
+ B=B_L\cup B_M,\qquad B_P=H^0(P^2)\oplus H^0(P^3),\qquad B_P^*=B_P-\{0\}.
+\]
+The two affine three-spaces meet at their origins. The support map
+$\pi:X\to B$ is projective. Over $B_P^*$ only the $P$ field is
+nonzero. The space upstairs is smooth of dimension eight and
+$\Phi$ there is $\Q[8](4)$. Put $\cK=(R\pi_*\Phi)^\Xi$ and
+\[
+ E_L^k=\HH^k_{B_M}(B,\cK)=\HH^k_c(B_L,\cK|_{B_L}).
+\]
+The subscript on $E_L$ indicates the field constrained to be
+nilpotent. With $P_j$ the filtration by perverse truncation on
+$B$ before taking this cohomology, one has
+\begin{equation}\label{triangles}
+\begin{aligned}
+ P_k E_L^k&=\ker\big(E_L^k\longrightarrow\HH^k(B_M^*,\cK)\big),\\
+ P_{k-1} E_L^k&=\ker\big(E_L^k\longrightarrow\HH^k(B,\cK)\big),\\
+ P_k E_L^k/P_{k-1} E_L^k&=I^k .
+\end{aligned}
+\end{equation}
+Thus the compact image is the graded piece for which the
+perverse degree agrees with the total degree.
+The first kernel is the image of cohomology supported at the
+vertex, by excision. Simultaneous dilation identifies that group
+with compact cohomology. The intersection of opposite supports lies over the vertex
+and is proper. Verdier duality gives a perfect pairing
+of $E_L^k$ with $E_M^{-k}$. On the two first kernels this is
+the compact pairing on $I$, obtained by lifting either argument
+to compact cohomology. In particular its radicals there are
+exactly the second kernels. This follows also by moving the
+inclusion of vertex supports across the pairing by adjunction.
+
+Write $\chi_d$ for a Lefschetz representation with weights
+$-d,-d+2,\ldots,d$, and $V=\ker(\omega:\Lambda^2H\to\Q)$.
+The decomposition we shall use, suppressing twists, is
+\begin{equation}\label{type}
+ I=\chi_4+\chi_2+2\chi_0+H(\chi_3+\chi_1)+V\chi_2+(\Sym^2H)\chi_0 .
+\end{equation}
+Here $T$ raises degree by two and is self-transpose.
+The groups $E_L^k$ are pure of weight $k$ by the fixed
+locus calculation of \cite[\S3]{triple}. The symplectic types
+can be read in families. Indeed all the incidences below are
+relative constructions on a bounded presentation. After restricting
+to a smooth parameter stratum they commute with transport, by
+constructibility and base change for the finite diagram including
+the function and its zero fibre. Equivalently one can stratify
+the diagram for nearby cycles before restricting the parameters.
+A marking identifies $H^1(J)$ with $H$ by the Abel map. Translations
+do not affect this identification. Monodromy is Zariski dense in
+$\Sp(H)$ by the symplectic action of the mapping class group.
+Adding the two Picard parameters has connected fibres, and deleting
+a proper algebraic subset or passing to a level cover retains
+Zariski density. We call the invariant type the scalar type.
+
+\subsection{One function for both orders}
+We give the construction to specify both the coefficient and the
+maps to be paired. On a smooth bounded frame presentation of the
+bundle stack take a sufficiently large reduced divisor $D_0$ of
+degree $n$. For $F=\ad E\otimes L$ use the resolution
+\[
+    [U_0\xrightarrow{\partial} W_0]
+      =[H^0(F(D_0))\longrightarrow H^0(F(D_0)/F)] .
+\]
+Both ranks are $r=8n$. In this section $U_0$ denotes a bundle
+of meromorphic fields. Divide by the effective frame group and
+suppress its dimension in all shifts. On the smooth ambient
+space $Y=\Tot(U_0\oplus W_0^\vee)$ the function is
+\[
+               f(v,y)=\langle y,\partial v\rangle,\qquad m=\dim Y=8+2r .
+\]
+The fibre equations make $v$ regular and identify $y$ with the
+$M$ field by Serre duality. Variation of $E$ pairs a bundle
+deformation with the commutator. On the stable critical locus take
+$\Phi=\phi_f[-1]\Q_Y[m](m/2)$ with its complex orientation from
+this chart. This notation on a frame space means adding the smooth
+frame shift and removing it on descent, as in
+\cite[\S3]{triple}. Enlarging the divisor adds pairs with
+function $xy$ and the Thom generator from the first axis.
+We use only this orientation.
+
+Let $\mathfrak p$ preserve a flag of subbundles and let
+$\mathfrak n$ strictly lower it, inside $\ad E$.
+For $\mathfrak l=\mathfrak n$ or $\mathfrak p$ let
+$U_{\mathfrak l},W_{\mathfrak l}$ be the terms for
+$\mathfrak l L$. They are subbundles over the flag stack for
+a common large $D_0$ by boundedness of the flag Quot schemes.
+On the smooth source
+\begin{equation}\label{source}
+       a:S_{\mathfrak l}=\Tot\big(U_{\mathfrak l}\oplus
+                 (W_0/W_{\mathfrak l})^\vee\big)\longrightarrow Y
+\end{equation}
+the function is zero. Smoothness of the base follows from
+$H^2(C,\mathfrak p)=0$. On the inverse critical locus the second
+field belongs to $\mathfrak l^\perp M$ for the trace pairing.
+Indeed this condition on the jets forces it globally by the large
+negative twist bound on the quotient. Since
+$\mathfrak n^\perp=\mathfrak p$, the two choices in
+\eqref{source} impose opposite orders. For the trivial flag
+these are $\mathfrak l=0,\ad E$. Their classes will be denoted
+by $b_L,b_M$.
+
+Require each proper step to have degree zero. The inverse stable
+critical locus is proper over $X$. In the flag Quot scheme a
+limiting subsheaf and its saturation are invariant under both
+fields. Any increase of degree upon saturation would contradict
+stability. Thus the limit is still a flag of subbundles.
+
+Dualize the canonical restriction from vanishing cycles to the
+constant complex on $S_{\mathfrak l}$. Omitting twists gives
+\begin{equation}\label{dual}
+       \Q_{S_{\mathfrak l}}[2\dim S_{\mathfrak l}-m]
+                  \longrightarrow a^!\Phi
+\end{equation}
+on the zero fibre, restricted throughout to an open with stable
+critical part. In fact $a^!\Phi$ is supported on the inverse critical
+locus, so by closed adjunction the map factors through the
+restriction of the constant complex to that locus. Its map
+to $X$ is proper, and there we can apply the counit.
+
+We record why this construction gives Hodge morphisms.
+The map to the constant complex comes from the triangle
+for nearby and vanishing cycles, pulled back along $a$.
+On the unipotent part this is the cone of the canonical
+map in \cite[Corollary~2.24, (2.24.2)]{mixed}.
+Before dualizing, the restriction commutes with Milnor
+monodromy and its target has trivial monodromy. It therefore
+factors through the generalized eigenvalue-one part, on which
+the normalized duality is ordinary Verdier duality
+\cite[(2.24)--(2.25) and Appendix A.1]{bbdjs}.
+Dualizing the constant complex with shift $m$ and twist
+$(m/2)$ gives the source of \eqref{dual} with twist
+$(\dim S_{\mathfrak l}-m/2)$. One can perform these operations
+on smooth approximations to the frame quotient. For a faithful
+representation $V$ of the effective frame group take the open
+of injections $V\hookrightarrow\C^N$, form the product with
+each framed space and divide by the free diagonal action.
+These spaces are associated bundles over the quotient of the
+open of injections. On critical support this procedure just
+adds a smooth fibre whose reduced cohomology vanishes in any
+prescribed finite range for $N$ large, by the increasing
+codimension of the complement. Smooth pullback commutes with
+vanishing cycles and the extra dimension contributes equally
+to the two dualizing complexes. Thus the relative shifts and
+twists above are unchanged. The restriction, duality and
+proper pushforward in mixed Hodge modules on these spaces
+give the claimed maps in the required degrees.
+
+For successive ranks $r_i$ and an insertion of degree $a$ the
+result has degree $a-(\sum r_i^2-1)$ by Riemann--Roch.
+Indeed the dimension for the strict choice is
+$-\chi(\mathfrak p)+r+\chi(\mathfrak n L)$.
+The preserving choice has the same dimension since the
+diagonal blocks twisted by $L$ have Euler characteristic zero.
+The class lies in $E_L$ for the strict choice and $E_M$ for the
+preserving choice. Products with classes of $E$ commute with
+the push. We take invariants by projection, never by dividing
+the integral of two invariant classes by $|\Xi|$.
+
+\begin{lemma}\label{pass}
+For every proper flag the supported class maps into $I$ after
+forgetting supports. This holds with every insertion from the
+flag. The trivial flag gives a generator of $E_L^{-8}$ or
+$E_M^{-8}$ restricting to a nonzero constant on the other
+punctured branch.
+\end{lemma}
+\begin{proof}
+For the first order, a preserved subbundle is impossible at
+the generic point of an integral $M$ spectrum. The only remaining
+spectra on $B_M^*$ lie on the punctured line of reducible cubics.
+By full support \cite[\S2]{triple}, each perverse summand on
+$B_M^*$ is an intermediate extension. Its extraordinary restriction
+to the line is in perverse degrees at least one, hence in ordinary
+degrees at least zero. Thus deletion is injective in negative
+cohomological degrees of that summand. For a summand of perverse
+index $j$ the cohomology of degree $e\ge0$ on the puncture has
+weights at least $j+e+1$, by the costalk bound at the vertex
+\cite[Lemma~4.1]{triple}. It receives nothing from the pure
+$E_L^{j+e}$. Splitting the pure projective image on the puncture
+therefore proves vanishing of the whole restriction. Apply
+\eqref{triangles}. For the trivial flag the transposed equations
+on the puncture are transverse and the axis map is the Thom
+generator \cite[\S5]{triple}. The same proof exchanges $L,M$.
+\end{proof}
+
+For a subline of degree zero the insertion is pulled back along
+the map to $J$ that remembers its isomorphism class. Although
+tensoring by $\Xi$ translates this map, the pullback on cohomology
+is unchanged. For ranks $(1,2)$ denote the resulting map with insertion from
+the subline Jacobian by $\gamma_L$ or $\gamma_M$. Its degree
+shift is $-4$ and its Hodge shift is $(2)$, as follows from
+\eqref{dual} with the half-dimensional twist. We fix the signs
+of these maps relative to $b_L,b_M$ in \S\ref{sec:loc}.

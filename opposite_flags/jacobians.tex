@@ -1,0 +1,104 @@
+\section{The calculation on two Jacobians}\label{sec:jac}
+
+Here is the intersection formula. The two line bundles on the
+two copies of $J$ will be denoted by $A,B$ when no confusion
+with the support base is possible. We write $\langle\ ,\ \rangle$
+for the bilinear pairing, in the order of its arguments.
+
+\begin{theorem}\label{cross}
+With the signs specified in \S\ref{sec:loc}, for
+$\deg\alpha+\deg\beta+2(i+j)=8$ one has
+\begin{equation}\label{omega}
+ \big\langle T^i\gamma_L(\alpha), T^j\gamma_M(\beta)\big\rangle
+       =\int_{J^2}\alpha_A\beta_B\,\Omega^{i+j},
+ \qquad \Omega=D_A+D_B+D_{A+B}.
+\end{equation}
+\end{theorem}
+
+We prove the formula in \S\S\ref{sec:loc}--\ref{sec:int}.
+First we deduce the ordered part of Theorem~\ref{main}.
+Set $u=3D/2$ and $t=u+v$. Define on $H^\bullet(J)[v]$
+\begin{equation}\label{Gamma}
+ \Gamma_L(\alpha v^i)=\sum_{l=0}^i(-1)^l\binom il
+                   T^{i-l}\gamma_L(u^l\alpha),
+\end{equation}
+and define $\Gamma_M$ in the other order. The substitution is
+forced by completing the square
+\begin{equation}\label{square}
+                \Omega=\tfrac32D_A+2D_{B+A/2}.
+\end{equation}
+This is an identity of exterior algebras on rational
+degree-one generators. One can equally pull back by multiplication
+by two on the first factor. In the first argument of
+\eqref{omega}, $v$ now acts by $2D_{B+A/2}$, whose cube is zero.
+In the second argument the factors are exchanged.
+
+So far we have shown only that a multiple
+of $v^3$ pairs to zero with the opposite flags. We do not yet
+know whether it is zero, even in their span.
+
+\begin{proposition}\label{ordered}
+Each $\Gamma_P$, $P=L,M$, induces a Lefschetz isomorphism from
+$\mathcal W=H^\bullet(J)[v]/(v^3)$ onto $U_P$ with the shift in
+\eqref{model}. The two images pair perfectly with one another.
+\end{proposition}
+\begin{proof}
+Take first the $48$ inputs of $v$-degree at most two. In the
+exterior algebra on $J^2$ their first model consists of all forms
+on $A$ times the three powers of $2D_{B+A/2}$. This is a
+Lefschetz submodule for $\Omega$, by \eqref{square}. The other
+model has the same description with $A,B$ reversed.
+
+Let $G_0$ denote integration using the first model twice and
+$G_\times$ integration using the first and then the second.
+Here are the primitive generators. In each row we pair the
+generator with $t^d$ times its partner. In a symplectic basis
+$a_1,b_1,a_2,b_2$ with $D=\sum a_i b_i$, take $X=a_1$ and
+$\eta=a_1a_2$, with partners $b_1$ and $b_1b_2$.
+The dimension includes all translates under $\Sp(H)$ and all
+raises.
+\begin{equation}\label{six}
+\begin{array}{c|r|r|r|r|r}
+ \text{generator}&d&\dim&G_0&G_\times&G_\times/G_0\\ \hline
+ 1 &4&5&216&216&1\\
+ X &3&16&36&-18&-1/2\\
+ u-t/2 &2&3&-18&9&-1/2\\
+ \eta &2&15&-8&-2&1/4\\
+ (u-t/3)X &1&8&-4&-1/4&1/16\\
+ u^2-tu+t^2/3 &0&1&12&21/4&7/16
+\end{array}
+\end{equation}
+For example, $t^3(u-t/2)=0$ since $u^3=v^3=0$.
+The last generator is $(u^2-uv+v^2)/3$ and is killed by $t$.
+For the two rows with $X$ use $u^2 X=0$, and for $\eta$ use
+$u\eta=0$. These verifications give the primitive conditions.
+For the entries, on each symplectic pair the top coefficient
+of $\exp(\Omega+sD_A+rD_B)$ is
+$3+2s+2r+sr$. Thus the integral is its square. For the first
+model twice replace $D_B$ in the exponent's last term by
+$D_A$, dropping $sr$ in the answer. Inserting the two partners
+of $X$ replaces one factor by the cofactor $-1$ or $2$,
+respectively. For $\eta$ use both cofactors and a minus sign
+to bring the partners together. Differentiation supplies the
+$D$ powers, and taking the homogeneous component supplies the
+factorial for each power of $\Omega$.
+
+Different primitive degrees pair to zero in complementary
+degrees by moving powers of $t$ across. Distinct symplectic
+types are orthogonal by invariance. All six crossed entries
+are nonzero. This proves perfect pairing on the proposed inputs
+and hence injectivity of their images in $I$.
+
+By \eqref{type} these inputs already account for every positive
+degree of $I$. Every multiple of $v^3$ has shifted degree at
+least two. Its image therefore belongs to the tested space,
+where its zero pairings force it to vanish. This proves the
+relation. The maps intertwine raising by construction and
+lowering by uniqueness of the Lefschetz decomposition.
+\end{proof}
+
+In particular $I=U_L\oplus U_M^\perp$ and the second summand
+has type $\one+\Sym^2 H$ in degree zero. This splitting uses
+both orders. To see that it is unchanged upon reversal we will
+need the distinction between $G_0$ and the actual pairing of
+two classes of the first order.

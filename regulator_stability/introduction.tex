@@ -1,0 +1,201 @@
+\section{Introduction}
+
+Can a positive transfer matrix give zero evolution at every positive
+time, even if we divide each power by its operator norm?
+Consider a finite square lattice. At each vertex put eight vectors in
+$\R^4$ and their fermionic partners. Join neighbouring vertices by
+compact gauge links and project onto gauge-invariant states.
+Cutting off the lengths of the vectors gives, for the examples below,
+a nonzero positive trace-class transfer matrix $T_s$ at each time step
+$s$. Use an invariant cutoff of compact support between zero and
+one, identically one on a ball
+whose radius tends to infinity at any rate. For the masses in
+\eqref{eq:square} and $s=t/N$ we shall have
+\begin{equation}\label{eq:opening}
+ \left\|\frac{T_s^N}{\|T_s^N\|}\right\|=1,
+ \qquad
+ \frac{T_s^N}{\|T_s^N\|}u\longrightarrow 0
+ \quad\text{for every fixed state }u .
+\end{equation}
+One vertex suffices to explain the limit. There a sextic potential
+competes with a fermion energy that grows only quadratically in the
+vectors.
+
+\subsection*{The cost of two large columns}
+Write the eight vectors as the columns of a matrix $x$ and give each
+real coordinate kinetic energy $-\tfrac12\partial^2$.
+The scalar potential is
+\[
+ W(x)=\frac{\lambda^2}{2}\|\Lambda^3 x\|^2,\qquad \lambda>0.
+\]
+Thus $W$ charges the squared volumes of all triples of columns. Take
+the first two columns to be $Re_1,Re_2$ and set the others to zero.
+The scalar potential vanishes for every $R$. What does it cost to put
+a wave function near this matrix?
+
+A displacement in any of the last six columns along either of the
+last two colour directions makes a volume $R^2$ times the displacement.
+These twelve coordinates are the normal directions to the manifold of
+rank-two matrices. Each gives a harmonic oscillator of frequency
+$\lambda R^2$. Confining the wave function in all twelve costs
+$6\lambda R^2$ to leading order. Now include the Bagger--Lambert Yukawa
+interaction $Y$ of \eqref{eq:Y}. The two unused colours give sixteen
+fermion modes, eight of each sign. Filling the eight negative modes
+gives energy $-8\lambda R^2$. If we add a scalar potential $\nu |x|^2$,
+the three contributions add up to
+\begin{equation}\label{eq:balance}
+ 6\lambda R^2-8\lambda R^2+2\nu R^2=2(\nu-\lambda)R^2 .
+\end{equation}
+
+This calculation suggests a critical value. It leaves two questions.
+Can a different way of going to infinity lower the energy without bound
+even at $\nu=\lambda$? And can a symmetry condition forbid the state
+that gave the negative term? In particular, the filled fermion state must
+survive the rotations of the two unused colours.
+
+Identify the eight column labels with the real space underlying
+$\C^2\oplus\C\oplus\C$. We take as compact symmetry group
+\[
+ G_0=\SO(4)\times \mathrm S\bigl(\U(2)\times\U(1)\times\U(1)\bigr),
+\]
+acting on colours and column labels, respectively. The complexified internal
+spinor space is $\Lambda^{\mathrm{odd}}\C^4$. We specify the action
+on the full fermion space in Section~\ref{sec:matter}. A type means an
+irreducible complex representation. In fixing a type we keep its full
+multiplicity space.
+
+\begin{theorem}\label{thm:site}
+Let $a\ge b\ge c\ge d$ be the singular values of $x\in\R^{4\times8}$.
+Consider the one-site operator
+\begin{equation}\label{eq:H}
+ H_\nu=-\tfrac12\Delta+W+Y+\nu |x|^2+P(x),\qquad
+ \|P(x)\|\le C(1+abcd),
+\end{equation}
+where $P$ is a measurable Hermitian matrix potential and the operator
+commutes with $G_0$. On every nonzero isotypic subspace the following
+statements hold.
+\begin{enumerate}
+\item If $\nu<\lambda$, the energy on smooth compactly supported
+unit vectors is unbounded below.
+\item If $\nu=\lambda$, the energy is bounded below and the Friedrichs
+extension has noncompact resolvent.
+\item If $\nu>\lambda$, the Friedrichs extension has trace-class heat
+operators at every positive time.
+\end{enumerate}
+The same conclusions hold without restricting to a type.
+\end{theorem}
+
+The bound on $P$ allows bounded fermion terms and linear combinations
+of four-rowed minors. These quartics vanish to second order at a
+rank-two matrix. Merely knowing that a perturbation has degree less than
+six would say little about its effect along the zeros of $W$.
+
+There are two useful coincidences in \eqref{eq:balance}. First, the
+kinetic energy, $W$ and \emph{three quarters} of $Y$ form a sum of
+squares. On the rank-two locus the bottom of $3Y/4$ cancels the
+zero-point energies of all twelve normal oscillators. The remaining quarter is bounded below there by
+$-2\lambda ab$. At $\nu=\lambda$ the resulting lower bound is
+$\lambda(a-b)^2$. Off that locus the error in this bound is at most $Cac$.
+When $b$ is comparable with $a$, the quotient $W/(ab)$ controls
+$a^2c^2$. How can we use $W$ again? We apply the square to a weighted
+wave function. The squared weight behaves like $1/(ab)$ in this
+region at infinity and stays regular near rank one.
+
+Second, the number eight of filled modes is exactly half the number of
+modes on which the complementary colour rotation acts. The generator
+counts occupation relative to eight, as we show after \eqref{eq:fill}.
+Thus the ground state has charge zero. To use this fact one needs a matrix with no further
+effective stabilizer. At first sight this asks us to give up the equality
+$a=b$ at which the energy in \eqref{eq:balance} is smallest. Instead we
+choose a real two-plane whose unit circle projects onto one complex
+coordinate as an ellipse with unequal axes. The two singular values of
+the \emph{projection} differ, while the two nonzero singular values of
+$x$ remain equal. This permits trial functions of bounded energy at the
+critical value in every type.
+
+\subsection*{From a site to a transfer operator}
+Let $w$ be the area assigned to one site, put $X=x/\sqrt w$, and use
+$\lambda=2\pi/w$. An edge of weight one has energy
+$\tfrac12|X_i-U_{ij}X_j|^2$ with an orthogonal transport $U_{ij}$.
+If the other endpoints stay bounded, four such edges at the test
+vertex cost $4R^2+O(R)$ when $X$ has two singular values $R$.
+The first two terms of \eqref{eq:balance} now give $-4\pi R^2$.
+A mass term $m^2|x|^2/2$ adds $m^2 wR^2$. Thus
+\begin{equation}\label{eq:square}
+                         4+m^2w<4\pi
+\end{equation}
+suffices for instability, uniformly in every link. This is a
+one-vertex test. Several vertices moving together might cost less.
+
+One might try to subtract the ground energy of each cutoff problem
+before taking a limit. To see what goes wrong, suppose for a moment that
+there are no links and the one-step operator is
+$T_s=c_s e^{-sV/2}e^{-sK}e^{-sV/2}$ inside the box, where $K$ is the
+free kinetic energy. Test it on $e^{sV/2}f$ for a fixed smooth compactly
+supported unit vector $f$. The Rayleigh quotient is
+\[
+ c_s\,\frac{\langle f,e^{-sK}f\rangle}{\langle f,e^{sV}f\rangle}
+       =c_s\bigl(1-s\langle f,(K+V)f\rangle+O_f(s^2)\bigr).
+\]
+If the powers at time $t$ stay bounded, then $\|T_s\|\le 1+O(s)$.
+We can choose the energy of $f$ as negative as we please \emph{before}
+sending $s$ to zero. Hence $(1-c_s)/s$ must tend to infinity.
+Over $N$ steps this loss dominates the $O(s)$ change of any
+fixed smooth compactly supported test under a single unnormalized step.
+
+With gauge links, the potential may couple the matter and the links.
+Between the two potential factors, however, the propagation splits
+as free matter heat times an operator on the auxiliary space.
+This operator takes the place of $c_s$. Its norm may be approached
+in representations which change with $s$. Theorem~\ref{thm:transfer} applies the preceding test
+separately in each fixed representation, uniformly over all its copies.
+For this purpose we construct an entire copy of the matter type
+with negative energy for \emph{every} way of coupling it to the
+auxiliary states.
+
+If $A_s$ is the map across a half time step, the transfers on the two
+sides of the cut are $A_s^*A_s$ and $A_s A_s^*$. Their powers have
+equal norms. The uniform estimate lets us sum the errors in a
+telescoping identity and prove strong convergence to zero for both.
+Without uniformity one side can converge to zero and the other to
+the free heat operator (Example~\ref{ex:channels}).
+The theorem covers both Haar integration of the links and positive
+propagation of the links between time slices.
+Corollary~\ref{cor:graph} gives the precise lattice statement, including
+\eqref{eq:opening}. The argument only uses the trial functions of
+Section~\ref{sec:orbit} and can be read independently of the critical
+lower bound.
+
+\subsection*{Relation to earlier work}
+The interaction comes from the four-colour theory of Bagger and
+Lambert \cite[(41), (42), (45)]{BL}. Lambert and Tong
+\cite[(7), (26)]{LT} give the level normalization and the classical
+frequency proportional to the area spanned by two vectors.
+Garc\'ia del Moral, Mart\'in, Navarro, P\'erez and Restuccia
+\cite[\S5, pp.~14--15 of the preprint]{GM} prove discreteness results
+for scalar polynomial potentials and explain the difficulty posed
+by the quadratic fermion coupling in the multiple-membrane models.
+Here we keep the full matter coupling and specify separately how the
+spatial gauge degrees of freedom propagate.
+
+The use of transverse zero-point energy goes back, in particular,
+to the proof of de Wit, L\"uscher and Nicolai \cite[\S\S1, 3]{dWLN}
+for supersymmetric matrix models. In their case the leading transverse
+energies cancel. The scalar operators with potential
+$|xy|^p-\alpha(x^2+y^2)^{p/(p+2)}$ studied by Exner and Barseghyan
+\cite[\S2]{EB} and Barseghyan, Exner, Khrabustovskyi and Tater
+\cite[\S\S2--3]{BEKT} also have a transition determined by a transverse
+oscillator. In the present problem the zero set is a determinantal
+variety. Both its lower-rank strata and the representation carried by
+the transverse ground space enter the proof.
+
+For the transfer matrix we use the factorization of the time cut
+familiar from L\"uscher's construction \cite[\S II]{L}. A compact link integral
+with massive Wilson fermions also occurs in the lattice construction
+of Chen and Zimet \cite[(5), (37)]{CZ}. Their constrained scalar fields
+have no large radial direction of the kind used here.
+Our conclusion concerns a fixed spatial graph, Cartesian matter and
+the split transfer specified below. The first-order spatial gauge
+dynamics of the continuum membrane theory need not have this form.
+In particular \eqref{eq:opening} gives no criterion for binding in
+that theory.

@@ -1,0 +1,139 @@
+\section{Testing lifts on two open sets}\label{sec:plane}
+
+We first work on a variety $B$ with a closed subvariety $B_y$
+containing a point $o$. For a constructible complex $A$ on $B$ put
+\[
+ \cF^i(A)=H_c^i(B_y,A|_{B_y}),\qquad
+ \cD(A)=\frac{\ker(\cF^0(A)\to H^0(o,A|_o))}
+ {\ker(\cF^0(A)\to H^0(o,A|_o))\cap
+        \im(H_c^0(B,A)\to\cF^0(A))}.
+\]
+All the arrows are restrictions to closed subsets. In particular
+$\cD$ is functorial. Suppose $Z\subset B$ is a closed plane with
+coordinates $s,t$, meeting $B_y$ in the line $T=\{s=0\}$, with
+origin $o$. Use ordinary analytic topology for constructible sheaves.
+Write $\cS=\Q_Z[2]$, extended by zero to $B$. Suppose $s,t$
+extend to functions on $B$, as will be the case below.
+Denote the inclusions of $s\ne0,t\ne0$ by $j_s,j_t$, and
+use subscripts $s,t$ for restriction to these opens.
+
+\begin{lemma}\label{lem:plane}
+Suppose there are morphisms
+\[
+       u_\alpha:\cS_t\longrightarrow A_t,\qquad
+       v_\beta:A_s\longrightarrow \cS_s .
+\]
+On $st\ne0$ let $v_\beta u_\alpha$ be multiplication by
+$m_{\beta\alpha}$. Then $\dim\cD(A)$ is at least the rank of
+$(m_{\beta\alpha})$. More precisely the $u_\alpha$ give classes
+in $\ker(\cF^0(A)\to H^0(o,A|_o))$ and the $v_\beta$ give
+functionals on $\cF^0(A)$ vanishing on the compact image, with
+this matrix of values.
+\end{lemma}
+
+\begin{proof}
+By adjunction the maps give
+\begin{equation}\label{eq:adjunction}
+       j_{t!}\cS_t\longrightarrow A\longrightarrow Rj_{s*}\cS_s .
+\end{equation}
+There is no freedom to change their composite along either axis.
+Indeed the group of maps from the first object to the last is
+\[
+    \Hom_{st\ne0}(\cS|_{st\ne0},\cS|_{st\ne0})=\Q .
+\]
+To see this, restrict the source to $s\ne0$ by the right
+adjunction. There it is still extension by zero from $t\ne0$.
+Now use the left adjunction. The generator is the composite
+through $\cS$ of the natural maps.
+
+Apply $\cF^0$. The first natural map gives the isomorphism
+\[
+        H_c^2(T\setminus o,\Q)\xrightarrow{\ \sim\ } H_c^2(T,\Q)
+\]
+and the first object has zero stalk at $o$. The last object is
+computed on $Z$ by closed pushforward. On $T$ it restricts to
+$\Q_T[2]\otimes R\Gamma(\Delta^*,\Q)$ for a punctured transverse
+disk $\Delta^*$. Thus the second natural map is an isomorphism
+on $\cF^0$ as well. Only $H^0(\Delta^*,\Q)$ contributes, since
+$H_c^1(T,\Q)=0$.
+
+Finally $H_c^\bullet(B,Rj_{s*}\cS_s)=0$. By duality it suffices
+to check ordinary cohomology of $j_{s!}\cS_s$. This is the
+relative cohomology of the plane modulo the line $s=0$, shifted
+by two, and the line is a deformation retract. Functoriality of
+restriction now gives the vanishing of all the functionals on
+the compact image. Using the complex orientation of $T$ at both
+ends of \eqref{eq:adjunction} gives the asserted values.
+\end{proof}
+
+When a single class extends on both opens one can sometimes
+recognize a summand before taking cohomology.
+
+\begin{lemma}\label{lem:hole}
+For $A$ perverse on $B$, restriction to $B\setminus o$ induces
+isomorphisms on $\Hom(\cS,A)$ and $\Hom(A,\cS)$.
+\end{lemma}
+\begin{proof}
+Let $i$ include $o$. In the localization triangle for $A$ the
+groups on the two sides of the restriction of $\Hom(\cS,A)$ are
+\[
+ \Hom(i^*\cS,i^!A)=H^{-2}i^!A,\qquad
+ \Hom(i^*\cS,i^!A[1])=H^{-1}i^!A.
+\]
+Both vanish by the perverse costalk bound. Use Verdier duality
+for the second assertion.
+\end{proof}
+
+The dimension of the plane enters here. For a line the obstruction
+would lie in $H^0i^!A$, where a perverse sheaf may have a nonzero
+subobject supported at $o$.
+
+\subsection{Passage to the perverse filtration}\label{sec:passage}
+Return to a complex $\cK$ in \eqref{eq:maps}. Suppose that
+contraction identifies compact and ordinary cohomology on $B$
+with the costalk and stalk at $o$, respectively, also for the
+perverse truncations. Put $\cP_j=\pH^j\cK$. Suppose further
+that a morphism $\ell:\cK\to\cK[2]$ induces isomorphisms
+\begin{equation}\label{eq:HL}
+       \ell^n:\cP_{-n}\xrightarrow{\ \sim\ }\cP_n,\qquad n\ge0 .
+\end{equation}
+We work with the underlying rational complexes throughout.
+
+\begin{proposition}\label{prop:passage}
+There are natural identifications
+\[
+     \Gr^P_j E_y^{j+e}=\cF^e(\cP_j),\qquad
+     \Gr^P_k D_y^k=\cD(\cP_k).
+\]
+In particular the test in Lemma~\ref{lem:plane} applied to the
+perverse sheaves gives lower bounds in the original cohomology.
+\end{proposition}
+
+\begin{proof}
+Use the filtration by images from $ {}^p\tau_{\le j}\cK$ for
+each of the three groups of \eqref{eq:maps}. For any of these
+cohomological functors the spectral sequence degenerates on the
+$E_2$ page of the perverse cohomology objects. Indeed $d_r$ takes
+$(e,j)$ to $(e+r,j-r+1)$ for $r\ge2$. It decreases $j$ strictly
+and commutes with $\ell$, which raises $j$ by two with $e$ fixed. For each $e$ the groups on that page satisfy
+hard Lefschetz by \eqref{eq:HL}. A primitive vector in degree
+$j=-n$ is killed by $\ell^{n+1}$, which is injective in every
+degree strictly less than $-n$. Its differential is therefore
+zero. The primitives generate under $\ell$, and the argument
+repeats on successive pages. This proves the first identification
+and computes both graded arrows by restriction.
+
+In total degree $k$ the costalk has $P_k$ equal to the whole
+group and the stalk has $P_{k-1}=0$, by the point bounds for
+perverse sheaves. In particular
+\[
+             I^k\subset P_k E_y^k,\qquad P_{k-1}E_y^k\subset N^k .
+\]
+Modulo $P_{k-1}$ the image of $I^k$ is exactly the image of the
+first graded arrow at $k$. Every lift in $P_k$ of a class killed
+by the second graded arrow belongs to $N^k$, since its image in
+the stalk lies in $P_{k-1}$. This applies also to lifts in $I^k$.
+Consequently the image of $I^k\cap N^k$ in $\Gr^P_k E_y^k$ is
+the intersection of that image and kernel. Taking the quotient
+of the kernel by this intersection proves the second assertion.
+\end{proof}

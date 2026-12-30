@@ -1,0 +1,225 @@
+\section{Introduction}
+
+If the trivial representation occurs twice, which copy should one
+divide out by? The character cannot distinguish a line in the plane
+of invariants. For sheaves of multiplicity three on a local curve
+there are two ways to look for such a line. Both start with a line
+subbundle. They give the same line in cohomology, although they
+can give different answers on individual classes.
+
+Let $C$ be a general smooth projective complex curve of genus two,
+$L$ a general line bundle of degree one and $M=K_C L^{-1}$.
+Consider stable sheaves of class $3[C]$ on $\Tot_C(L\oplus M)$.
+Their support cycles move in two families of cubics, one in each
+summand, meeting only at the triple zero section. With the determinant
+and torsion conventions below, the image of compactly supported
+vanishing-cycle cohomology in ordinary cohomology has dimension
+$59$ \cite[Theorem~1.1]{triple}. We will call this image the
+compact image.
+
+The same number occurs for three points in the plane. On the centred
+Hilbert scheme there are $59$ square-integrable harmonic $(0,2)$-forms
+in normalized scalar weight zero, with coefficients in the tensor
+square of the exterior algebra of the holomorphic cotangent bundle
+and no determinant twist (\S\ref{sec:ordinary}). Only eleven independent ordinary
+Dolbeault classes remain. The other $48$ forms are detected by
+separating one point from a pair \cite[Theorems~1.1 and~1.2]{ordinary}.
+Can one find these $48$ directions on the curve, before making any
+identification with harmonic forms?
+
+One can get within a single dimension by looking at symmetries.
+Write $H=H^1(C,\Q)$ with pairing $\omega(a,b)=\int_C ab$.
+Of the $59$ dimensions, $47$ lie in nontrivial Lefschetz strings
+for the determinant class. The twelve left over are
+\[
+                    \Sym^2 H\ \oplus\ \Q\ \oplus\ \Q
+\]
+as symplectic representations, with Tate twists suppressed.
+Spatial rotations act trivially on the ordinary classes on the
+Hilbert scheme. After choosing a symplectic basis of $H$, we
+will exhibit these classes as a symmetric square and one scalar
+(\S\ref{sec:ordinary}). This leaves precisely the choice of line
+in our opening question. The construction of the line will be
+independent of the basis.
+
+\subsection{Marking one of the three sheets}
+Write $E$ for the rank-three bundle on $C$ obtained by projection
+and $\ph_L,\ph_M$ for the two commuting fields with values in $L,M$.
+A point separated from a pair suggests a line $A\subset E$ with
+a rank-two quotient. We impose
+\begin{equation}\label{inc}
+ \deg A=0,\qquad
+ \ph_L(E)\subset AL,\qquad \ph_L(A)=0,\qquad \ph_M(A)\subset AM .
+\end{equation}
+Thus one field strictly lowers the flag and the other preserves it.
+We call the flag with the fields interchanged the opposite flag.
+There is no prescribed relative position of the two lines.
+
+Fix $\Lambda\in\Pic^1(C)$ and let $X$ be the moduli space of these
+commuting pairs of fields on bundles of determinant $\Lambda$,
+without a flag. Stability requires every proper nonzero common
+invariant subbundle to have degree at most zero. Equivalently the
+sheaf is pure with proper support and stable for the polarization
+from $C$. We remove scalar automorphisms. Put $J=\Pic^0(C)$,
+$\Xi=J[3]$ acting by tensor product, and let $\Phi$ be the perverse
+sheaf of vanishing cycles oriented by the polar parts presentation
+of \S\ref{sec:supp}. Our middle cohomology is
+\[
+ I^k=\im\big(\HH^k_c(X,\Phi)^\Xi\longrightarrow
+                     \HH^k(X,\Phi)^\Xi\big),\qquad I=\bigoplus_k I^k .
+\]
+All cohomology on the curve side is rational. Write
+$T=-\int_C\bch_2(E)$, where the bar subtracts the mean Chern root.
+Denote the principal polarization on $J$ by $D$.
+
+An insertion $\alpha\in H^a(J)$ on $A$ in \eqref{inc} gives a class
+$\gamma_L(\alpha)\in I^{a-4}$. More precisely, one first obtains
+a class with supports. Its image after forgetting supports has a
+compact lift. We prove this in \S\ref{sec:supp}. Let $U_L$ be the
+span in $I$ of all $T^i\gamma_L(\alpha)$, $i\geq0$. Define $U_M$
+by interchanging the fields.
+
+\begin{theorem}\label{main}
+For general $(C,L)$ as above, the two subspaces $U_L$ and $U_M$
+coincide in $I$. Their common value $U$ has dimension $48$.
+For either first field $P=L,M$ there is a graded isomorphism
+\begin{equation}\label{model}
+ H^\bullet(J,\Q)[v]/(v^3)\ \xrightarrow{\ \sim\ }\ U,
+ \qquad \alpha\longmapsto\gamma_P(\alpha),\qquad
+                  \tfrac32D+v\longleftrightarrow T .
+\end{equation}
+Here $v$ has degree two, degrees on the left are shifted down by four,
+and the last prescription intertwines multiplication with cup product.
+The quotient $I/U$ is concentrated in degree zero and is
+$\Q\oplus\Sym^2 H(1)$ as a Hodge structure.
+\end{theorem}
+
+The same $U$ results if one allows all proper flags with every
+proper step of degree zero and all tautological insertions on
+the successive quotients (Theorem~\ref{more}). Moreover the
+compact pairing is nondegenerate on $U$. It selects a complementary
+eleven-dimensional subspace without a choice of basis.
+To test an arbitrary flag, we pair it with eleven classes
+from the opposite order. For a subline or a full flag the tests
+vanish by the projective bundle formula for extensions.
+A plane presents a different problem. For a nonzero square-zero
+field the plane is its kernel and the line is its untwisted image.
+At zero the two incidences can differ. We compute that
+difference by residues on the proper fibre over the triple
+zero section.
+
+\subsection{Where the fourth class comes from}
+Consider the four scalar classes in $I^0$, including the two
+that are raises from degree $-2$. Three independent classes can
+be made from Chern characters on the unflagged space. Call them
+$\xi,\zeta,\nu$ for the moment. Take as a prospective fourth class
+\[
+                          s=T^2\gamma_L(1).
+\]
+Use primes for the other order. The unique combination of the three
+having the same pairings as $s$ against $\xi',\zeta',\nu'$ is
+$72\xi+24\nu$. If this were $s$, the pairing with $s'$ would be
+\[
+                          72\cdot2+24\cdot\tfrac13=152 .
+\]
+There is a competing prediction. Two distinct marked lines
+$A,B$ spanning a subbundle leave a third line $Q=\Lambda/(AB)$.
+Replace the bundle for a moment by the sum of the three
+lines on $C\times J^2$, normalized at a point of $C$. In
+this split model the determinant class is
+\[
+              \Omega=D_A+D_B+D_{A+B}\qquad\text{on }J\times J ,
+\]
+where the subscripts mean pullback by the projections and addition.
+Its matrix on the two factors has diagonal entries $2$ and
+off-diagonal entries $1$. Thus
+\[
+                 \int_{J^2}\Omega^4
+                    =4!\det\begin{pmatrix}2&1\\1&2\end{pmatrix}^{\!2}
+                    =216 .
+\]
+Even for distinct lines the actual determinant class need not
+come from $J^2$. Fix nonisomorphic $A,B$ and vary the two
+nonzero components of an extension of $Q$ by $A\oplus B$.
+They give a $\PP^1\times\PP^1$. The middle bundle is stable.
+A positive line would split the extension, and a positive
+plane would split it modulo one of the two summands, the
+only degree-zero sublines of $A\oplus B$. With $h_1,h_2$ the
+two hyperplanes, the graded terms are $A(h_1),B(h_2),Q$.
+Thus $T=(h_1+h_2)/3$ here, whereas $\Omega$ pulls back to
+zero. Why should the split calculation give the right
+integral? And what happens when the two lines coincide?
+
+Scale the fields with opposite weights. At zero we intersect
+the incidences over the stable bundle space with all their
+excess. A single fixed arrow $F\to AL$ on $E=A\oplus F$
+allows the second line to be $A$ or the kernel in $F$.
+The contributions, in that order, give
+\[
+                   \langle s,s'\rangle=30+2(-4+97)=216 .
+\]
+The difference $216-152=64$ is the pairing of the two classes
+left after subtracting their polynomial projections. Thus $s$
+really is a fourth class. Its projection off the three polynomial
+classes still has a raised component. Removing the raises gives
+precisely the primitive line in $U$. We carry out the two projections
+in \S\ref{sec:poly}.
+
+The intersection calculation works with arbitrary insertions on
+the two Jacobians. The resulting formula
+(Theorem~\ref{cross}) explains the coefficient $3/2$ in
+\eqref{model} by completing a square. It proves the dimension
+statement for either order separately. We give this deduction
+first so that the reader can see just what is needed from localization.
+
+\subsection{Reversing the construction}
+The opposite pairing alone leaves open whether the two subspaces
+coincide. A reflection of the scalar plane could preserve the
+calculated pairings for a suitable indefinite self-pairing.
+The hyperelliptic involution of $C$ exchanges the two fields.
+After completing each set of flag classes to a basis by the same
+polynomial recipe, we show that the change of basis squares to
+one. To decide its signs we use the strong polarization on
+vanishing cycles. The issue here is
+that the direct image on the union of the two bases can be mixed.
+We prove that on each determinant-primitive row its weights differ
+from the central weight by at most one. Consequently the central
+weight is primitive for the monodromy logarithm. Its summand
+supported at the vertex gives the required polarization.
+On the primitive scalar plane the crossed form and this
+self-pairing then have the same definite sign. A vector
+reversed by the change of basis would have opposite squares
+for these two forms.
+
+There is a further distinction even after the subspaces agree.
+Normalize the two maps in \eqref{model} to agree on $1$ and put
+$u=3D/2$. On the very same class $\gamma_L(u)$ the inverse maps
+then give $u$ and $v$. On $\gamma_L(uX)$ for $0\ne X\in H^1(J)$
+they give
+\[
+                         uX,\qquad (u-2v)X/3 .
+\]
+In particular, the two $16$-dimensional images obtained with
+Jacobian insertions alone are different. Closing under $T$
+is essential. Even then the lines through individual vectors
+can change.
+Theorem~\ref{sign} gives the full change of coordinates.
+In \S\ref{sec:ordinary} we exhibit the same six relations on
+seventeen generators of the quotient and of ordinary Dolbeault
+cohomology, after a sign change. With the separated products
+and compact lifts of \cite{ordinary} this gives two comparisons
+of the $59$ dimensions. They agree on $40$ and differ by sign
+on $19$. A calculation in \cite{small} gives another way
+to recognize those $19$ dimensions. At unit resolution they
+form a single limiting eigenspace of the deformed Dolbeault
+Laplacian.
+
+The use of a support map with vanishing cycles goes back here to
+Maulik and Toda \cite{mt}. Critical presentations for local curves
+and their use in curve counting are developed in
+\cite{km,kk}. The two calculations from which we start are
+\cite{triple,ordinary}. In particular \cite[\S5]{triple} uses
+nilpotent flags to remove classes when bounding a restriction
+map. We keep the removed classes and intersect them in opposite
+orders. The construction of $U$ and the calculation of its
+orthogonal complement take place entirely on the curve.

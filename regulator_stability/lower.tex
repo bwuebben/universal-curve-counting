@@ -1,0 +1,137 @@
+\section{The lower bound at the critical value}\label{sec:lower}
+
+Let $K=-\Delta/2$. We work first on $C_c^\infty(\R^{4\times8},\F)$,
+and write $h[u]$ for the form of
+\[
+                         h=K+W+\tfrac34Y .
+\]
+The coefficient $3/4$ is forced by the number of ways of differentiating
+a cubic minor to obtain a given quadratic minor.
+
+\begin{lemma}\label{lem:square}
+The form $h$ is nonnegative. For every bounded real Lipschitz function
+$g$,
+\begin{equation}\label{eq:commute}
+ h[gu]\le 2\|g\|_\infty^2 h[u]+\|\nabla g\|_\infty^2\|u\|^2 .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Write $p_A^i=-i\partial_{x_A^i}$. For each colour let $F_{Ar}$
+run through the momenta and the increasing cubic minors in
+\eqref{eq:minors}. Associate to these two lists the matrices
+\[
+ M_i=I_2\otimes g_i,\qquad
+ M_{ijk}=J\otimes g_i g_j^t g_k .
+\]
+The sixteen symmetric operators
+$Q_\alpha=\sum_{A,r,\mu}F_{Ar}(M_r)_{\mu\alpha}\psi_{A\mu}$
+satisfy
+\begin{equation}\label{eq:cliffordsquare}
+ \frac1{16}\sum_{\alpha=1}^{16} Q_\alpha^2
+ =K+W+\frac1{32}\sum_{A,B,r,s}[F_{Ar},F_{Bs}]
+                 \psi_A^t M_rM_s^t\psi_B .
+\end{equation}
+In fact the anticommutator term uses
+$\tr(M_r M_s^t)=16\delta_{rs}$. For distinct triples the trace
+reduces, up to sign, to that of a Clifford word of positive even
+length at most six with distinct letters. Conjugation by the product
+of one letter in the word and one outside it changes its sign on
+each chirality. The same argument treats distinct singletons, and
+$\tr J=0$ handles the cross term.
+
+Fix $j<k$. In differentiating a triple, bring the index $i$ being
+differentiated to the front. The two alternating signs, one in the
+minor and one in its Clifford matrix, cancel. Now
+\[
+ [p_A^i,T_B^{ijk}]=i\lambda\epsilon_{ABCD}x_C^j x_D^k,\qquad
+ M_i M_{ijk}^t=J\otimes G_{jk}.
+\]
+Each of the six remaining choices of $i$ occurs twice in
+\eqref{eq:cliffordsquare}, since interchanging the two entries changes both
+the commutator sign and the fermion order. The coefficient is
+$12/32$, which gives $3Y/4$ by \eqref{eq:Y}. This proves the square
+identity for $h$.
+
+Commuting $g$ past each $Q_\alpha$ leaves only the momentum terms.
+The same Clifford anticommutator, now with real coefficients
+$\partial_{x_A^i}g$, gives
+$\sum_\alpha\|[Q_\alpha,g]u\|^2/16
+ =\||\nabla g|u\|^2/2$. This proves \eqref{eq:commute}, by approximation
+also for Lipschitz multipliers on compact supports.
+\end{proof}
+
+At rank two the part of $H_\lambda-P$ left over from $h$ is bounded
+below by $\lambda(a-b)^2$. By \eqref{eq:two}, moving off rank two
+can cost $Cac$. When $b$ is comparable with $a$, the estimate
+$W\ge \lambda^2a^2b^2c^2/2$ suggests paying for this error out of
+$W/(ab)$. But $W$ is already used in the square, and the proposed
+divisor degenerates at rank one. The next estimate addresses both
+problems.
+
+\begin{proposition}\label{prop:lower}
+For every $\eta>0$ there exists $C_\eta$ such that
+\[
+                   H_\lambda\ \ge\ (1-\eta)h-C_\eta
+\]
+on $C_c^\infty(\R^{4\times8},\F)$, uniformly for a fixed constant
+in the bound on $P$ in \eqref{eq:H}.
+\end{proposition}
+
+\begin{proof}
+For $L\ge1$ write
+\[
+ A=ab,\qquad B=L+(1+a^2)^{1/3},\qquad g=(A+B)^{-1/2}.
+\]
+The singular values are 1-Lipschitz in the Euclidean matrix norm,
+by the min--max formula. Hence $|\nabla A|\le 2a$ almost everywhere.
+The term $(1+a^2)^{1/3}$ makes $a/(A+B)^{3/2}$ bounded, so
+$\|\nabla g\|_\infty$ is bounded independently of $L$. Since
+$g^2 A\le1$, \eqref{eq:two} and Lemma~\ref{lem:square} give
+\begin{equation}\label{eq:weighted}
+ \int g^2 W |u|^2
+ \le h[gu]+C\|u\|^2
+ \le \frac{2}{L}h[u]+C'\|u\|^2.
+\end{equation}
+
+We claim the pointwise bound
+\begin{equation}\label{eq:error}
+           \tfrac14Y+\lambda |x|^2+P \ \ge\ -C_0 g^2 W-C_L
+\end{equation}
+with $C_0$ independent of $L$. First consider the quartic.
+Where $A\ge B$,
+\[
+        g^2 W\ge \tfrac14\lambda^2 A c^2,\qquad
+        abcd\le A c^2 .
+\]
+Where $A<B$ and $a\ge1$ we have
+$abcd\le Ab^2=A^3/a^2\le B^3/a^2\le C_L$.
+For $a<1$ all singular values are bounded.
+
+For the two remaining terms, fix a small $\delta>0$. If $b\le\delta a$,
+the first bound in \eqref{eq:two} gives
+$\tfrac14Y+\lambda |x|^2\ge0$ for $\delta$ sufficiently small.
+If $b>\delta a$, use \eqref{eq:fill} and the second bound in
+\eqref{eq:two} to obtain
+\[
+        \tfrac14Y+\lambda |x|^2
+             \ge \lambda(a-b)^2-Cac .
+\]
+When $A\ge B$, the preceding lower bound on $g^2W$ controls
+$a^2c^2$ with a constant independent of $L$. When $A<B$, the
+inequality $\delta a^2<B$ bounds $a$ in terms of $L$.
+This proves \eqref{eq:error}. Combine it with \eqref{eq:weighted}
+and take $2C_0/L\le\eta$.
+\end{proof}
+
+For $\nu>\lambda$, the extra term $(\nu-\lambda)|x|^2$ gives a
+comparison with the isotropic harmonic oscillator. Indeed
+$K\le h+C|x|^2$ by \eqref{eq:two}, so for some $\epsilon>0$,
+\[
+                H_\nu+C_\nu\ge\epsilon(K+|x|^2+1).
+\]
+The closed form domain embeds compactly in $\M$ and min--max gives
+the heat trace assertion. The critical lower bound and this argument
+restrict to every type. The compact group projections preserve the
+smooth core and commute with the forms, hence also with their
+Friedrichs extensions.

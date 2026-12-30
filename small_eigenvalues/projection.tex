@@ -1,0 +1,64 @@
+\section{Which zero modes survive?}\label{zeros}
+
+The period calculation used the first weight where the ordinary
+class map has a kernel. We can determine the limit of the projection
+onto $\ker\Delta_t$ even when we do not know the size of a least
+primitive.
+
+\begin{proposition}\label{every}
+Fix $m\ge2$, $g\ge2$ and an integer $e$. In antiholomorphic
+degree $N$ and weight $e$ set
+$A_e=\ker\kappa_{m,e}$ and $O_e=\K_{m,e}\ominus A_e$.
+Then, in operator norm,
+\[
+              1_{\{0\}}(\Delta_t)\longrightarrow P_{O_e}
+                    \qquad(t\downarrow0).
+\]
+For all sufficiently small positive $t$ the rank is
+$\dim\operatorname{im}\kappa_{m,e}$.
+\end{proposition}
+
+\begin{proof}
+We show that for $h\in A_e$, the form $e^{-t\mu}h$ belongs
+to the closure of the exact forms for every $t>0$.
+It suffices to bound the norm of some primitive on $B_R$ by
+a power of $R$. Work in one coefficient degree, write
+$q=e-N+d$ for the unshifted weight and let $\delta_a$ denote
+dilation by $a>0$. Take a smooth primitive $v$ of $h$ and
+use it only on $B_1$. For $\tau=-\log R$, $R\ge1$, a primitive
+on $B_R$ is
+\begin{equation}\label{local}
+ e^{-q\tau}\delta_{e^\tau}^*v-
+          2\int_0^\tau e^{-q b}\delta_{e^b}^*
+                                  (\iota_{\bar Z}h)\,db .
+\end{equation}
+Indeed $\Lie_Y h=iqh$, so that
+$(\Lie_X-q)h=2\db\iota_{\bar Z}h$. Integrating the derivative
+of $e^{-qb}\delta_{e^b}^*h$ proves the formula.
+By \eqref{Euler} the differential of this flow and its inverse
+have norm at most $e^{C|b|}$. This also bounds the distortion
+of the volume and of each tensor norm after changing $C$.
+The image of the ball stays in $B_R$ throughout, where
+$|X|\le C(1+R)$. Using $\|h\|_2<\infty$ in the integral gives
+the required polynomial bound.
+
+Take \eqref{local} on $B_{3R}$, multiply it by $e^{-t\mu}$
+and cut off between $\rho=R$ and $2R$. Its $Q_t$ differential
+converges to $e^{-t\mu}h$, since the cutoff error is bounded
+by a polynomial times $e^{-tR^2/2}$. Hence every norm limit
+of deformed unit zero modes as $t\downarrow0$ is orthogonal
+to $A_e$. By Proposition~\ref{noescape} such modes are
+subsequentially compact with limits in $\K_{m,e}$. This gives
+the upper bound $\dim O_e$ on the rank for small $t$.
+Compact dual tests give the lower bound as in the proof of
+Theorem~\ref{main}. Along any sequence we can therefore pass
+to converging orthonormal bases whose limits span $O_e$,
+which proves norm convergence.
+\end{proof}
+
+How small $t$ must be may depend on $e$.
+For three points and two exterior factors the ordinary map
+is an isomorphism at negative weights and has zero target at
+positive weights \cite[Theorem~1.2]{O}. In weight zero the
+question is finer. Which lifts of the eleven ordinary classes
+does the limiting projection select?

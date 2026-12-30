@@ -1,0 +1,285 @@
+\section{What changes when the fields are reversed?}\label{sec:ex}
+
+The two lowest flag classes lie in the same one-dimensional
+space $I^{-4}$. Multiply all the generators of the second
+order, including its trivial flag, by the same scalar so
+that $\gamma_M(1)=\gamma_L(1)$. We call this the common
+normalization.
+
+\begin{theorem}\label{sign}
+In the common normalization $U_L=U_M=U$ and
+$\Gamma_M=\Gamma_L S$ on $\mathcal W$, where $S$ is minus
+the identity on the strings starting at $X$ and $u-t/2$ in
+\eqref{six}, and the identity on the other four types.
+The two $\sigma$ classes agree, as do the two symmetric
+mixed slant maps. They span $U^\perp$, and $I=U\oplus U^\perp$.
+\end{theorem}
+
+We need an involution comparing two bases of the same space.
+Then we have to decide its signs. To see the danger in
+skipping the second step, let $D'$ be any positive diagonal
+two-by-two matrix and $C'$ a reflection orthogonal for $D'$.
+Then $B'=D'C'$ is symmetric and $B'C'=D'$. Thus even a
+positive diagonal crossed matrix allows a reflection if the
+self-pairing $B'$ is indefinite.
+
+\subsection{Exchange in the polar chart}
+Let $\iota$ be the hyperelliptic involution. Since
+$p+\iota p$ is canonical, $\iota^*L\simeq M$ and
+$\iota^*M\simeq L$. Twist $\iota^*E$ by a cube root of
+$\Lambda(\iota^*\Lambda)^{-1}$ to restore the determinant.
+Ambiguity in this choice disappears on $\Xi$-invariants.
+The normalized characters are unchanged by the twist.
+Pullback acts by $-1$ on $H$ and the line Jacobian, up to
+translation on the latter.
+
+To check the induced operation on the coefficient and on
+the inserted classes, take $D_0$ invariant and large.
+For $F=\ad E\otimes L$ put
+\[
+ A_0=H^0(F(D_0)),\quad B_0=H^0(F/F(-D_0)),\quad
+ J_0=H^0(F(D_0)/F(-D_0)).
+\]
+Both $A_0$ and $B_0$ are half-dimensional subbundles of
+$J_0$ since $\chi(F)=0$ and both large twist bounds hold.
+Use tildes for $F^\vee K_C$. Under the residue pairing
+$J_0^\vee=\widetilde J_0$, their annihilators are
+$\widetilde A_0,\widetilde B_0$ by the residue theorem and
+regularity, with equality by ranks. Consider the resolution
+\[
+         [ A_0\oplus B_0\longrightarrow J_0],\qquad
+                         (a,b)\longmapsto a-b .
+\]
+Cancelling $B_0$ recovers the original polar resolution.
+Cancelling $A_0$ gives $B_0\to J_0/A_0$, up to sign,
+the dual transpose of
+$\widetilde A_0\to\widetilde J_0/\widetilde B_0$.
+The sign can be absorbed by multiplying a field by $-1$.
+In the evaluation function each cancellation splits off
+a hyperbolic quadratic form, with the Thom identification
+of \cite[Theorem~5.4]{bbdjs}.
+
+For the flags the cancellations must agree on the maps
+as well as on the critical locus. Use a subscript $\mathfrak l$
+for the corresponding spaces of $\mathfrak l L$. The enlarged
+source uses $A_{\mathfrak l}\oplus B_{\mathfrak l}$ and the
+annihilator of $J_{\mathfrak l}$. We have
+\[
+ B_0\cap J_{\mathfrak l}=B_{\mathfrak l},\qquad
+ A_0\cap J_{\mathfrak l}=A_{\mathfrak l}.
+\]
+The second equality follows by projecting to the quotient
+with a large negative twist. Thus the splitting that isolates
+either cancelled summand can be taken compatible with
+$J_{\mathfrak l}$. For example the translation of the $B_0$
+coordinate by the $B_0$ component of $a$ then preserves the
+source. In the cancelled pair the source is
+$B_{\mathfrak l}\oplus B_{\mathfrak l}^{\perp}$ inside
+$B_0\oplus B_0^\vee$, or the analogous pair for $A_0$.
+We explain why the axis calculation applies even when this
+subspace varies with the flag. First work over the smooth
+ambient space of the remaining function $g$, after adjoining
+the Grassmannian of subspaces of the cancelled bundle.
+Write $K$ for the shifted vanishing cycles of $g$ on this
+base. The universal subspace together with its annihilator
+gives an axis of rank $r'$ in the hyperbolic pair. On the
+zero fibre of $g$ let $p$ be its bundle projection and $i$
+its zero section. Suppressing twists, restriction of vanishing
+cycles to the axis gives, after stabilization, a morphism
+\[
+                   i_*K\longrightarrow p^*K[2r'] .
+\]
+Indeed the stabilized critical locus lies on the zero
+section, and the function on the axis is pulled back from
+the base. By zero-section adjunction this is an endomorphism
+of the perverse sheaf $K$. We can therefore check equality
+locally in frames. Thom--Sebastiani \cite[Theorem~2.13]{bbdjs}
+and the circle calculation
+of \S\ref{sec:euler} give the identity up to the sign of the
+number of exchanged axes. Pull this equality back to the flag
+and compose with restriction for $g$ before dualizing
+\eqref{dual}. Naturality gives precisely the two flag maps.
+
+The splittings used here can be made on the affine bundle
+of compatible choices over the flag base. Pullback is fully faithful on
+the pulled-back complexes by adjunction and contractibility
+of the fibres, also over inverse critical support. Thus the
+comparison descends. Under residue duality the annihilator
+in $\widetilde A_0$ of $J_{\mathfrak l}$ is
+$\widetilde A_{\mathfrak l^\perp}$ by the negative twist
+bound, and the regular jet condition is dual to the corresponding
+polar condition. This exchanges the two sources.
+
+Write $J_{\rm ex}$ for the resulting invertible map on $I$.
+It also exchanges the supported groups and preserves the
+pairing up to one common multiplier, by duality for pullback,
+transposition and the paired stabilizations. Before the common
+normalization suppose its factors on $b_L,b_M$ are $a,b$
+and on $\gamma_L(1),\gamma_M(1)$ are $c,d$. The $T^8$
+pairing gives multiplier $ab$. The two $T^6$ pairings of
+value $40$ give $cb=ad=ab$. Hence the factors on the flags
+and on the trivial sources agree in each direction. After
+the common normalization both directions have the same
+factor, since the lowest flags now coincide. On a Jacobian
+insertion of degree $l$ there is additionally the sign $(-1)^l$.
+
+Adjoin to $\mathcal W$ one copy of $\Q$ and one of
+$\Sym^2 H(1)$, sent to $\sigma$ and to the symmetric mixed
+slants, respectively. Denote the resulting two isomorphisms
+onto $I$ by $F_L,F_M$. They are isomorphisms by \eqref{diag}
+and the symmetric test on $N$. In these coordinates $J_{\rm ex}$
+takes each map to the other up to a common scalar and the
+sign $\varepsilon=(-1)^k$ in degree $k$. In formulas,
+$J_{\rm ex}F_L=\lambda_0 F_M\varepsilon$ and
+$J_{\rm ex}F_M=\lambda_0 F_L\varepsilon$ for the same
+$\lambda_0\ne0$. Substituting $F_M=F_L C_*$ and commuting
+the degree sign past $C_*$ gives
+\begin{equation}\label{involution}
+                       C_*=F_L^{-1}F_M
+               \quad\text{satisfies}\quad C_*^2=1 .
+\end{equation}
+No identification of the two full supported groups by the
+identity on $I$ has been used.
+
+\subsection{Polarization on the compact image}
+Let $i$ denote the vertex and $\mathcal A$ the relative
+$T$-primitive summand of $ {}^p H^{-d}\cK$, $d\ge0$.
+A positive multiple of $T$ is relatively ample. Indeed the
+determinant calculation of \cite[\S4]{triple} gives the class
+up to sign, and \eqref{ext} gives degree $1/3$ on a line in
+the projective plane of extensions in a fibre. Write $c=-d$.
+Set $\mathcal F^j(\mathcal A)=\HH^j_c(B_L,\mathcal A|_{B_L})$.
+
+\begin{lemma}\label{polar}
+The primitive part of $I^{-d}$ with pairing against the
+$d$th raise is the punctual summand of
+$\Gr^W_c\mathcal A$ with its induced pairing. With the
+primitive sign of the projective direct-image theorem this
+is a polarization, up to the overall choice of duality sign.
+\end{lemma}
+\begin{proof}
+The normalized vanishing cycles have the strong polarization
+of Brav, Bussi, Dupont, Joyce and Szendr\H oi
+\cite[(2.24)--(2.25), Theorem~6.9 and \S6.4]{bbdjs}.
+On the ordinary Milnor eigenvalue-one part and its complement
+the weight centres are $0,-1$, respectively. Here the ambient
+dimension after descent is even. The coefficient on the
+punctures is in the first part, as the normal Morse form has
+even rank. Apply Saito's projective theorem for strongly
+polarized filtered modules
+\cite[Proposition~1(ii)--(iii), p.~855]{saito} to the two
+parts. The primitive pairing is induced by duality against
+the $d$th power of the ample class with the factor
+$(-1)^{d(d-1)/2}$ in those conventions. For a singular base
+one may embed it in a smooth space and embed the source
+over it by a relatively very ample power. Closed pushforward
+is perverse exact and preserves duality and the primitive
+conditions, so the ambient projective projection suffices.
+Taking $\Xi$-invariants is an orthogonal direct summand.
+
+Thus on $\mathcal A$ the weights are the monodromy filtration
+with centres $c,c-1$ in the two sectors. By
+\cite[Proposition~4.2]{triple}, $\mathcal F^0(\mathcal A)$
+is a summand of $\Gr^P_c E_L^c$ and is pure of weight $c$.
+The second sector is punctual, so is its own $\mathcal F^0$.
+Symmetry about $c-1$ forces it to vanish.
+
+On the punctures $\mathcal A$ is pure of weight $c$.
+Consequently $Q_+=\mathcal A/W_c\mathcal A$ is punctual, and
+there is an exact sequence
+\[
+       \mathcal F^0(\mathcal A)\longrightarrow Q_+
+            \longrightarrow\mathcal F^1(W_c\mathcal A).
+\]
+The first arrow is zero by weights. Ordinary restriction and
+direct image with compact supports preserve upper weight
+bounds for complexes \cite[(4.5.2), p.~324]{mixed}, so the last group
+has weights at most $c+1$. Thus the only possible weight
+above $c$ is $c+1$. By monodromy symmetry the only possible
+weight below is $c-1$. In particular the monodromy logarithm
+on grade $c$ has zero target in grade $c-2$. The whole
+central grade is monodromy primitive and carries the induced
+polarization.
+
+It remains to identify which part of this grade pairs on $I$.
+Contraction and the perverse bounds identify the desired
+primitive image with
+\begin{equation}\label{point}
+          \im(H^0 i^!\mathcal A\longrightarrow H^0 i^*\mathcal A).
+\end{equation}
+Indeed the perverse spectral sequences for both point functors
+degenerate. Each differential lowers the perverse index and
+commutes with raising, so vanishes on a primitive start of
+index $-a$ since $T^{a+1}$ is split injective below $-a$ by relative
+primitive decomposition. The splitting survives application
+of either point functor. Commutation then gives vanishing
+on every raise. The costalk has indices at most the total
+degree and the stalk has indices at least that degree. The
+map therefore factors through the unique common graded piece.
+Duality pairs opposite pieces, and primitive decomposition
+there gives \eqref{point} with its stated pairing.
+
+Write $P$ for the punctual summand of $\Gr^W_c\mathcal A$.
+All other strict supports have zero degree-zero stalk and
+costalk. Since $W_{c-1}\mathcal A$ is punctual,
+$H^0i^! W_c\mathcal A\to P$ is onto. Since $Q_+$ is punctual,
+$H^0 i^* W_c\mathcal A\to H^0 i^*\mathcal A$ is injective.
+The first group of lifts already covers \eqref{point} by
+strictness, because the remaining costalk quotient embeds
+in $Q_+$ and the image has weight $c$ by \eqref{triangles}
+and purity of $E_L^c$. Projecting on the
+stalk to $P$ loses at most an image of $W_{c-1}\mathcal A$,
+disjoint from this pure image. The composite on $P$ is the
+identity for a punctual module. This proves the identification.
+On two such lifts the pairing factors through the central
+grade by weights and there is the pairing on $P$ by adjunction.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{sign}]
+In the first coordinates write $B_*$ for the actual compact
+self-pairing and $D_*$ for the crossed pairing in the two
+coordinates. Then $B_*C_*=D_*$. Divide both forms by the
+same scalar so that $D_*$ has the entries already computed
+before the common normalization. This is possible because
+the whole second basis was scaled together. The bottom
+entry of $B_*$ is now $216$, since $C_*$ fixes $1$.
+
+Compare $B_*$ on primitive vectors paired against $T^d$
+with $G_0$ on $J^2$ paired against $\Omega^d$. Both use
+weight-zero coefficients, the latter $\Q[4](2)$.
+The primitive sign in Lemma~\ref{polar} is the same for the
+two applications of the projective theorem. The maps from
+the line Jacobian have Hodge shift $(2)$ and raises have
+type $(1,1)$, just as in the first model of \eqref{square}.
+Thus, after applying the Weil operator and the common
+primitive sign, the two self forms have the same definite
+sign in every row. The overall sign was fixed on $1$.
+This comparison of polarizations is important for the
+alternating rows, where the sign of an entry in a symplectic
+basis alone has no such meaning.
+
+In positive string length $d>0$ each primitive type has
+multiplicity one. The transition commutes with Lefschetz
+and symplectic monodromy, so by \eqref{involution} it acts
+there by $1$ or $-1$. The preceding comparison makes this
+exactly the sign of the last column of \eqref{six}.
+
+In primitive degree zero the crossed form on the scalar plane
+is positive definite by \eqref{diag}. On the symmetric ten
+it is the primitive middle pairing on $N$ by \eqref{bb}
+and Lemma~\ref{lift}. With the Weil operator its sign is the
+same as for $J^2$, since the middle Hodge--Riemann signs
+in dimensions eight and four are both positive.
+The two blocks are orthogonal. Thus on this whole primitive
+degree the crossed and self forms have the same definite
+sign after the Weil operator. A $-1$ eigenvector of $C_*$
+would give opposite signs. Hence $C_*$ is the identity there.
+This proves the theorem, including equality of the two
+flag subspaces and their complements, and completes the
+proof of Theorem~\ref{main}.
+\end{proof}
+
+The first descent $u$ is the sum of $t/2$ and the primitive
+$u-t/2$. The first is fixed and the second is negated, so
+$Su=v$. In contrast $(u-t/3)X$ is fixed while $tX$ is
+negated. This gives $S(uX)=(u-2v)X/3$.

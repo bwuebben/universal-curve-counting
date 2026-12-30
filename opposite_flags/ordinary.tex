@@ -1,0 +1,199 @@
+\section{The ordinary class of a harmonic form}\label{sec:ordinary}
+
+We return to three points in the plane. We will specify a
+comparison on the quotient by generators, and one on the
+kernel by products. Both require choices. The subspace on
+the curve has already been determined without them.
+
+\subsection{The two exact sequences}
+Let $X_m$ be the zero fibre of summation on $\Hilb^m(\C^2)$
+with the complete hyperk\"ahler quotient metric at positive
+real and zero complex parameter. Write $q\tau,\tau/q$ for
+the function weights of $x,y$ under spatial and scalar
+rotations. Use the induced metric on
+\[
+       \cE_m=\tau^{m-1}\bigotimes_{i=1}^2
+                         \Lambda^\bullet(\tau^{-1}\Omega^1_{X_m}).
+\]
+There is no determinant twist. Write $\mathcal H_{m,e}$ for
+the scalar-weight $e$ space of square-integrable harmonic
+$(0,m-1)$-forms with these coefficients. The ordinary class
+map uses smooth Dolbeault cohomology. In the following diagram
+the upper row is complexified.
+\begin{equation}\label{diagram}
+\begin{array}{ccccccccc}
+ 0&\to& U &\to&I&\to&I/U&\to&0\\
+ &&\downarrow&&\downarrow&&\downarrow\\
+ 0&\to&\mathcal H_{2,-1}\otimes W_{\rm rel}
+ &\xrightarrow{\ \mathcal B\ }&\mathcal H_{3,0}
+ &\xrightarrow{\ \kappa\ }& H^2(X_3,\cE_3)_0 &\to&0 .
+\end{array}
+\end{equation}
+Here $W_{\rm rel}$ consists of the constant tensors in two
+exterior algebras of the relative plane of the singleton
+and the pair. The lower sequence and the following facts
+are inputs from \cite[Theorems~1.1--1.2 and \S\S2,8]{ordinary}.
+The internal space $\mathcal H_{2,-1}$ is the three-dimensional
+spatial representation. The map $\mathcal B$ takes the
+Dolbeault derivative of a cut-off product, summed over the
+three choices of singleton, and projects harmonically.
+Relative sphere integrals paired with compact tests on the
+internal space prove injectivity. The eleven ordinary classes
+have a section $s_c$ obtained by harmonic projection of compact
+representatives of scalar weight zero. The projection is
+independent of such a representative. The construction of these maps uses the complete metric.
+
+\subsection{The six relations again}
+Use the cyclic chart where $1,y,y^2$ form a basis, with
+\[
+              y^3=ay+z,\qquad x=hy+c(y^2-2a/3).
+\]
+Put $\epsilon=(dh\wedge dc)^{\otimes2}/(hc)$ in cohomology
+with support on $h=c=0$. This is the locus of schemes
+on $x=0$, all contained in the chart, so excision gives
+a class with support on $X_3$. Let $C_3$ be Lie differentiation
+by $\partial_c$. For the marked pairs $a_i,b_i$ of $H$
+use the odd operations
+\[
+ p^o(a_i)=da\wedge_i,\quad p^o(b_i)=\iota_i(\partial_h),
+ \qquad r^o(a_i)=dz\wedge_i,\quad r^o(b_i)=\iota_i(\partial_c)
+\]
+in slot $i$, with graded tensor signs. Write $P^o(A,B)$
+for $p^o(A)r^o(B)\epsilon$ and $Z^o=aC_3\epsilon$, taking
+ordinary classes. We use capitals for elements of $H$ here
+to avoid the coordinate $a$.
+
+By \cite[Proposition~3.1 and \S4]{ordinary} these principal
+parts span the ordinary group. More precisely, the seventeen
+inputs represent spatial weight zero modulo the image from
+weight two of the lowering operator
+$\mathcal L_{y\partial_x}=\mathcal L_{\partial_h}$.
+The opposite root $\mathcal L_{x\partial_y}$ raises weight
+by two. Applying it to $C_3p^o(A)p^o(B)\epsilon$ of weight
+$-2$ gives the ordinary relation
+\begin{equation}\label{analytic}
+             2\omega(A,B)Z^o
+             -3\big(P^o(A,B)-P^o(B,A)\big)=0 .
+\end{equation}
+Indeed its double commutator with the two $p^o$ gives
+$2a\omega(A,B)$, and that with $C_3,p^o$ replaces $p^o$
+by $-3r^o$. Moving the second odd letter to the front
+changes the sign. All ordinary classes here are spatially
+trivial, so the root has zero image there. The six relations
+are independent and the dimension is eleven. Comparison
+with \eqref{rel} gives an isomorphism
+\begin{equation}\label{match}
+      R_o:I_\C/U_\C\xrightarrow{\sim}H^2(X_3,\cE_3)_0,
+     \qquad \zeta\longmapsto-Z^o/2,\qquad
+          P(A,B)\longmapsto P^o(A,B)/2 .
+\end{equation}
+The factor $1/2$ is a convention. The relative minus sign
+is forced if one uses a single multiplier on all mixed
+slants. With the common normalization this quotient map is
+the same in both orders. Indeed the symmetric products
+agree by Theorem~\ref{sign}, and
+$[\sigma]=-7[\zeta]/12$ in the quotient.
+
+\subsection{Two lifts}
+For clarity we describe the choices in the left vertical
+map of \eqref{diagram}. Identify the three powers of $v$
+with $w_0,D_Fw_0,D_F^2w_0$ for a chosen highest vector
+$w_0$ of the internal representation and its spatial lowering
+operator $D_F$. For the relative factor use coordinates $X,Y$
+of weights $q,q^{-1}$ under spatial rotations, in displacement
+from the pair mean. The trace metric has coefficient $2/3$
+since the three displacements are $2r/3,-r/3,-r/3$.
+With the convention of \S\ref{sec:spectralsign} the
+orthonormal covectors are $\sqrt{2/3}\,dX,\sqrt{2/3}\,dY$.
+Put $b_0=dX\otimes dX$. On the two slots set
+\[
+       c(a_i)=dY\wedge_i,\qquad
+       c(b_i)=\tfrac32\iota_i(\partial_X).
+\]
+Use the exterior isomorphism
+\begin{equation}\label{product}
+     A_1\cdots A_l\longmapsto
+         (2/3)^l c(A_1)\cdots c(A_l)b_0 .
+\end{equation}
+The four operations anticommute and the four subsets in
+each slot give its four basis elements. The product for
+$a_i b_i$ takes $dX$ to $3dY/2$ and kills the other three
+basis elements. Hence $u=3D/2$ acts by the relative lowering
+operator, since $(3/2)(2/3)^2(3/2)=1$. Thus $t=u+v$ acts
+by the diagonal lowering operator. Apply one spatial Weyl
+element, for example $(X,Y)\mapsto(iY,iX)$, to both factors
+to interchange lowering and raising. This gives a fixed
+isomorphism $P_0:\mathcal W_\C\to
+\mathcal H_{2,-1}\otimes W_{\rm rel}$.
+
+\begin{corollary}\label{last}
+For either $P=L,M$ take $P_0\Gamma_P^{-1}$ on the left
+and $R_o$ on the right of \eqref{diagram}. On the middle
+term use $\mathcal B P_0\Gamma_P^{-1}$ on $U_\C$ and
+$s_c R_o$ after quotient on $U^\perp_\C$. These are
+isomorphisms making \eqref{diagram} commute. The two middle
+maps agree on a space of dimension $40$ and are negatives
+of each other on a complementary space of dimension $19$.
+\end{corollary}
+\begin{proof}
+Exactness and $\kappa s_c=1$ give the first assertion.
+The two negative strings of Theorem~\ref{sign} account for
+$4\cdot4+3=19$ dimensions. The remaining $29$ in $U$ and
+all eleven in its complement agree.
+\end{proof}
+
+For example, undo the common Weyl element and write
+$D_{\rm rel}$ for relative lowering. The class $\gamma_L(u)$
+gives the two products $w_0\otimes D_{\rm rel}b_0$
+and $D_Fw_0\otimes b_0$. They are independent even after
+applying $\mathcal B$. In both cases the ordinary class
+vanishes. Thus the curve singles out the same kernel in
+either order, while the identification of individual
+harmonic forms still remembers which field lowered the flag.
+
+\subsection{A spectral description of the sign}\label{sec:spectralsign}
+Write $\Psi_L,\Psi_M$ for the middle maps of Corollary~\ref{last}.
+Use real moment level one and Hermitian norm one for $dx\pm i\,dy$
+in Euclidean coordinates as in \cite[\S1.2]{small}. On the full
+weight-zero $L^2$ space of $\cE_3$-valued $(0,2)$-forms take the
+Laplacian $\Delta_\epsilon$ of $\bar\partial+\epsilon\,\bar\partial\mu\wedge$
+with $\mu$ half the squared norm of the quotient data. Let $\Pi$ be
+the operator norm limit of the spectral projections of
+$\epsilon^{-2}\Delta_\epsilon$ for the cluster tending to $2/3$
+as $\epsilon\downarrow0$. Then
+\[
+                         \Psi_M=(1-2\Pi)\Psi_L .
+\]
+
+Indeed, by \cite[Theorems~1.1 and~1.3, Corollary~7.1 and Lemma~8.1]{small},
+$\Pi$ is the orthogonal projection onto the image under
+$\mathcal B$ of the $2/3$ eigenspace of
+$\mathcal B^*\mathcal B/\pi^2$. It kills the compact section.
+Write $V_j$ for the spatial representation of highest weight
+$j$. In relative exterior degrees with exactly one odd entry
+this eigenspace contains the $V_3$ in each of four copies of
+$V_2\otimes V_1$. In relative degrees $(1,1)$ it contains the
+$V_2$ in the product of the internal $V_2$ with the symmetric
+relative $V_2$. These are all its summands. In fact the eigenvalues of
+$\mathcal B^*\mathcal B/\pi^2$ computed in \cite{small},
+ordered by the rows of \eqref{six}, are
+\[
+              \frac43\left(1,\ \frac12,\ \frac12,\
+                       \frac14,\ \frac1{16},\ \frac7{16}\right).
+\]
+These are $4/3$ times the absolute values in the last
+column of \eqref{six}. To use this observation we must
+still identify the summands, since $V_2$ occurs six times.
+
+Under \eqref{product} a letter of $H$ changes one relative
+degree from one to zero or two. Starting with the four basis
+letters we thus obtain the four $V_3$'s. The vector $u-t/2$
+is half the difference between the relative and internal
+first descents in $V_2\otimes V_2$. It generates precisely
+the indicated $V_2$. The five other copies of $V_2$ start
+at primitive exterior squares. A letter in each slot gives
+two even degrees, and $a_1b_1-a_2b_2$ gives the alternating
+relative tensor. Thus none meets the indicated symmetric
+summand. The common Weyl element preserves this decomposition.
+Hence $\Pi$ selects exactly the negative strings of
+Theorem~\ref{sign}, as asserted.

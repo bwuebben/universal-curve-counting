@@ -1,0 +1,194 @@
+\section{Compact gauge links on a finite graph}\label{sec:graph}
+
+Let $\mathcal V$ be the vertex set of a finite graph without self-edges.
+At vertex $i$ take the matter space of Section~\ref{sec:matter},
+a weight $w_i>0$, a mass $m_i\ge0$, $\lambda_i=2\pi/w_i$ and
+$X_i=x_i/\sqrt{w_i}$.
+Use the product matter space, with $K=-\tfrac12\sum_i\Delta_{x_i}$.
+Let a compact group $G$ act on matter through a homomorphism to
+$\prod_i G_0$. This allows local colour rotations and diagonal
+flavour rotations. Take auxiliary spaces as in Section~\ref{sec:transfer}.
+
+Consider the covariant potential
+\begin{equation}\label{eq:graph}
+ V=\sum_i\bigl(W_i+Y_i+P_i+\tfrac12m_i^2|x_i|^2\bigr)
+   +\sum_{e=ij}\frac{t_e}{2}
+       \bigl(|X_i|^2+|X_j|^2-2\operatorname{Re} X_i^t U_e X_j\bigr)
+   +B .
+\end{equation}
+In the edge term the $X_i$ are regarded as real columns of length 32,
+$U_e$ is a contraction on $\C^{32}\otimes\E$, and the real part
+means the Hermitian part. Each edge is counted once with $t_e\ge0$.
+Each $P_i$ is Hermitian and satisfies the bound in \eqref{eq:H} at site $i$,
+and $B$ is a uniformly bounded Hermitian multiplier, allowing fermion
+hopping. As in Section~\ref{sec:transfer}, $V$ is a strongly measurable,
+self-adjoint, covariant multiplier. Only the norm bounds on the
+perturbations enter the estimates below.
+Equation~\eqref{eq:growth} holds because each edge is nonnegative,
+$\|Y_i\|\le C|x_i|^2$ and $abcd\le(abc)^{4/3}\le C W_i^{2/3}$
+at a site with singular values $a,b,c,d$.
+
+\begin{corollary}\label{cor:graph}
+For the transfers \eqref{eq:cut} with potential \eqref{eq:graph},
+suppose one vertex $i$ satisfies
+\begin{equation}\label{eq:vertex}
+             d_i+m_i^2 w_i<4\pi,\qquad d_i=\sum_{e\ni i}t_e .
+\end{equation}
+Fix $t>0$ and $s=t/N$. For every positive scalar normalization
+of the steps that keeps the $N$th powers bounded, these powers
+converge strongly to zero on both invariant spaces. In particular \eqref{eq:opening}
+holds whenever the steps are nonzero.
+\end{corollary}
+
+\begin{proof}
+Fix a type of $G$ occurring in matter. Some finite tensor product of
+local types contains it on restriction to $G$. Indeed the orthogonal
+projections onto the product types commute with $G$ and sum strongly
+to the identity. At each vertex other than $i$ choose one smooth
+compactly supported copy of the selected local type. Such a copy can
+be obtained by group averaging a smooth approximation to an embedding
+and normalizing its scalar Gram operator. At $i$ insert the entire copy
+of Proposition~\ref{prop:copy}, with radius $\sqrt{w_i}R$ in the
+$x_i$ coordinates. The tensor product contains the required type
+with its original coupling.
+
+Include the diagonal parts of the incident edges in the local
+quadratic coefficient
+$\nu=(m_i^2+d_i/w_i)/2$. By \eqref{eq:copy} the contribution of that
+site on the product copy is at most
+\[
+                (d_i+m_i^2w_i-4\pi)R^2+O(R).
+\]
+This upper estimate is a form inequality tensored with the auxiliary
+identity. In particular we may estimate $P_i$ by its scalar norm bound
+before compression, as in \eqref{eq:normal}. The other endpoints are
+bounded on their fixed supports. Each cross term therefore has norm
+$O(R)$ there, independently of the auxiliary state, and the other
+energies on the fixed copies are bounded. For any given $L$, taking
+$R$ large proves \eqref{eq:negative} even before coupling to auxiliary
+singlets. Apply Theorem~\ref{thm:transfer}. For \eqref{eq:opening}
+multiply $R_s$ by $\|T_s\|^{-1/2}$.
+\end{proof}
+
+\subsection{Two choices of link propagation}
+We give explicit nonzero cutoff operators. On a finite periodic square
+lattice of side at least three take link variables in the compact
+colour group $\SO(4)$, with product probability Haar measure.
+The group at the vertices acts by left and right translation at the
+two ends of each link, and $U_e$ transports the colour of each column.
+Use ordinary unit edge weights, $B=P_i=0$ and a common $w,m$.
+On $\E=L^2(\text{links})$ let $K_g$ be the sum of the nonnegative
+bi-invariant link Laplacians. We can take
+\[
+ R_s=e^{-sK_g/2}\quad\text{or}\quad R_s=J_0^*,
+\]
+where $J_0$ includes the constants and $J_0^*$ integrates the links.
+The first choice is the symmetric splitting of the kinetic energy
+$K+K_g$ and the potential. In the second choice the link kernel
+between the two potential factors is identically one. This is the
+temporal plaquette weight at vanishing plaquette coefficient.
+
+For either choice $A_s$ is Hilbert--Schmidt. The free matter Gaussian
+has finite squared integral in its output variable uniformly in its
+input, the input lies in a bounded box, and the link heat kernel is
+smooth on a compact space. Integration of the links has rank one.
+The potential factor is bounded on the box. Restriction to invariants
+preserves the Hilbert--Schmidt bound. The image is nonzero for a box
+containing an open ball about zero. Take a radial test supported in
+that ball, with constant link function and invariant fermion vacuum,
+and multiply by $e^{sV/2}$ before applying $A_s$. This leaves the
+injective scalar heat acting on the test. Thus both positive transfers
+are nonzero and trace class. For either choice \eqref{eq:square}
+implies \eqref{eq:opening}.
+
+\subsection{Keeping Wilson fermions at the cut}
+Keep the periodic square lattice, unit edge weights, common $w,m$
+and $B=P_i=0$. We now use nonconstant matrix weights to propagate
+auxiliary fermions from one time slice to the next. At fixed links the potential is
+$V(x,U)\otimes I_{\mathcal S}$, where $\mathcal S$ denotes the
+auxiliary fermion space.
+
+Use two $\U(2)$ groups per vertex, with a pair of $\U(2)$ link
+variables per edge and product probability Haar measure. For the
+application of Corollary~\ref{cor:graph} take at each vertex the
+compact covering group
+\[
+ (\U(1)\times\SU(2))^2\longrightarrow\U(2)^2,\qquad
+ ((z_1,k_1),(z_2,k_2))\longmapsto(z_1k_1,z_2k_2).
+\]
+Its homomorphism to $G_0$ uses the image of $(k_1,k_2)$ in $\SO(4)$
+and the internal rotation
+\[
+          \operatorname{diag}(h,h,h^{-1},h^{-1}),\qquad h=z_1/z_2 .
+\]
+The two kernel elements that change the sign of just one $z_j$
+and its $k_j$ both map to the simultaneous central sign of Section~\ref{sec:matter}. Thus the \emph{representation}
+on matter descends to $\U(2)^2$. Use its scalar part for the edge
+transports. Pull the link and auxiliary actions back from $\U(2)^2$.
+The cover and the original group give the same invariant spaces
+and the same orthogonal projections, since normalized Haar measure
+pushes forward to normalized Haar measure.
+
+For each of the two groups let $D$ be the direct sum of fundamental
+colour spaces over sites, and use the auxiliary fermion space
+$\Lambda^*(\C^2\otimes D)\otimes(\det D)^{-1}$. The inverse determinant
+makes the state with the negative time-spin component filled at every
+site invariant. This specifies the central character as well as the
+action on the fermion operators. Denote the product of the two spaces
+by $\mathcal S$.
+
+For clarity we give one choice of the matrix factor, using the
+two-spatial-direction version of the Wilson block in
+\cite[(C.1)--(C.6)]{Sh}. Let $S_1,S_2$ be the unitary parallel
+shifts on $D$, let $\gamma_0,\gamma_1,\gamma_2$ be Hermitian Pauli
+matrices satisfying the Euclidean Clifford relations and set
+$P_-=(1-\gamma_0)/2$. With identities on spin factors understood, put
+\begin{align*}
+ B_W&=I-\kappa\sum_{j=1}^2(S_j+S_j^*),&
+ C_W&=\tfrac12\sum_{j=1}^2\gamma_j(S_j-S_j^*),\\
+ H_W&=\tfrac12\log(B_W/(2\kappa)),&
+                     &0<\kappa<1/4 .
+\end{align*}
+On the spin-colour space write $\eta^\dagger D_0\eta$ for the
+number-preserving second quantization of a matrix $D_0$. Use
+\[
+ F(U)=\det(2\kappa B_W)^{1/4}
+       \exp(\eta^\dagger P_-C_W\eta)
+       \exp(-\eta^\dagger\gamma_0 H_W\eta),
+\]
+where the determinant includes spin. Unitarity alone gives
+$B_W\ge(1-4\kappa)I$ for every link configuration. Hence $F(U)$
+is continuous, invertible and covariant by conjugation. Take the
+tensor product of these factors, reversing one spatial gamma matrix
+in the second if desired. Denote the result by $F_s(U)$, allowing
+$\kappa$ to vary with $s$ in the indicated interval.
+
+Use $\E=L^2(\text{links},\mathcal S)$, $\E'=\mathcal S$ and
+$R_s=J_0^*F_s$ with $J_0$ now including constant $\mathcal S$-valued
+functions. At fixed links the auxiliary weight commutes with the
+matter potential. Thus on the side without link coordinates
+\[
+ S_s=e^{-sK/2} b_s^2
+     \left(\int e^{-sV(x,U)}\otimes F_s(U)F_s(U)^*\,dU\right)
+        e^{-sK/2}.
+\]
+The integral acts on the full auxiliary fermion space. Boundedness
+of $F_s$ at fixed $s$ preserves the Hilbert--Schmidt estimate. To see
+that $A_s\ne0$, include the invariant filled state in the earlier test
+and apply $F_s^{-1}$ and $e^{sV/2}$ on the input. For $4+m^2w<4\pi$,
+Corollary~\ref{cor:graph} now gives \eqref{eq:opening} without
+assuming any induced Chern--Simons level.
+
+\subsection*{What the normalization removes}
+In each example with \eqref{eq:square}, choose a unit eigenvector
+$v_s$ for the largest eigenvalue of $T_s$. For any fixed $u$,
+\[
+       |\langle u,v_s\rangle|
+        =\left|\left\langle \frac{T_s^N}{\|T_s^N\|}u,v_s
+                                             \right\rangle\right|
+        \longrightarrow0 .
+\]
+The top eigenvectors converge weakly to zero. Yet each normalized
+power has trace at least one. The limit in \eqref{eq:opening}
+holds for every fixed incident state and fails for the sequence
+of states $v_s$ selected by the normalization itself.

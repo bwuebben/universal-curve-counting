@@ -1,0 +1,234 @@
+\section{Introduction}
+
+Let $Y$ be the union of two complex lines meeting at the origin, and
+let $T$ be one of them. Suppose a compactly supported class on $T$ restricts
+to zero at the origin. Can we lift it to a compactly supported class
+on $Y$? With coefficients in any constructible complex on $Y$, the
+answer is yes. By the exact sequence for the origin in $T$, the class
+comes from compact cohomology of the punctured line. Extend by zero
+from this open subset of $Y$.
+
+Keep the same line, the same origin and the same class, but fill in
+the plane between the lines. With constant coefficients in degree two
+the maps are now
+\begin{equation}\label{eq:opening}
+ H^2_c(\C^2,\Q)\longrightarrow H^2_c(T,\Q)
+               \longrightarrow H^2(\{0\},\Q),
+ \qquad 0\longrightarrow\Q\longrightarrow0 .
+\end{equation}
+The punctured line is no longer open. The orientation class of $T$ has no
+compact lift.
+
+This change occurs in the cohomology of sheaves on a local curve.
+Let $C$ be a smooth projective complex curve of genus two. Consider
+the threefold $\Tot_C(L\oplus M)$, where $L$ is a general line bundle
+of degree one and $M=K_C L^{-1}$. At multiplicity three the spectral cycles vary
+in two families, one in each normal direction.
+The two families of cycles meet only at $3[C]$. At multiplicity four
+one can move in both directions at once. Choose generators $G,H$ of
+$H^0(C,L^2),H^0(C,M^2)$. In fibre coordinates $x,y$ a plane of
+cycles through $4[C]$ is given by
+\begin{equation}\label{eq:family}
+                 x^2=sG,\qquad y^2=tH.
+\end{equation}
+A general member is the fibre product of two smooth double covers of $C$. On either
+punctured axis one sees the remaining double cover with multiplicity two.
+
+Does \eqref{eq:opening} survive with the actual coefficients?
+Over each cycle we must take the cohomology of its moduli of
+sheaves with coefficients in vanishing cycles. Along a repeated
+cover other spectral families meet the plane. Even the unit on a
+general fibre might fail to extend \emph{with support on the plane}.
+We will find \eqref{eq:opening} as a summand and detect further
+classes by extending different fibre classes across the two axes.
+
+\subsection{The maps}
+Let $X$ be the moduli space of stable triples $(E,x,y)$ consisting
+of a bundle and two commuting fields
+\[
+ E\xrightarrow{x}E\otimes L,\qquad E\xrightarrow{y}E\otimes M,
+ \qquad \operatorname{rk}E=4,\qquad \det E\simeq\Lambda
+\]
+for a fixed $\Lambda\in\Pic^1(C)$. Stability means that every
+nonzero proper subbundle preserved by both fields has degree at most
+zero. Equivalently we take stable pure sheaves, finite over $C$ with
+this pushforward, and remove scalar automorphisms. The coefficients of
+$\det(1+ux+vy)$ give a projective morphism to an affine space.
+We write $f:X_{\mathrm{red}}\to B$ for the induced morphism to
+the reduced image. We retain the full critical scheme $X$ for
+deformations and vanishing cycles. Write $B_x,B_y$ for
+the closed loci of cycles on $y=0,x=0$, respectively, and $o$ for
+the origin, corresponding to $4[C]$.
+The plane $Z$ of \eqref{eq:family} meets $B_y$ in the $t$-axis.
+
+We use rational coefficients. Let $\Phi$ be the perverse sheaf of
+vanishing cycles for the polar part presentation of
+\S\ref{sec:chart}. This choice specifies the orientation. Put
+\[
+       \Gamma=\Pic^0(C)[4],\qquad \cK=(Rf_*\Phi)^\Gamma ,
+\]
+where $\Gamma$ acts by tensor product. Consider the restrictions
+\begin{equation}\label{eq:maps}
+ H^k_c(B,\cK)\xrightarrow{a} E_y^k:=H^k_c(B_y,\cK|_{B_y})
+                \xrightarrow{b} H^k(o,\cK|_o).
+\end{equation}
+We call a preimage under $a$ a \emph{compact lift}. Simultaneous
+dilation contracts $B$ to $o$, so the last group computes ordinary
+cohomology on $B$. Hyperbolic localization for opposite dilations
+identifies $E_y^k$ with $H^k_{B_x}(B,\cK)$. Then $a$ enlarges
+supports from the vertex and $b$ forgets supports
+(\S\ref{sec:contraction}).
+
+For $N^k=\ker b$ and $I^k=\im a$ put
+\begin{equation}\label{eq:obstruction}
+                 D_y^k=N^k/(N^k\cap I^k).
+\end{equation}
+We divide out only the restrictions of compact classes that vanish
+at the vertex.
+We give this quotient the filtration $P$ induced by perverse
+truncation of $\cK$ on $B$ before restriction to $B_y$.
+Cup product by the determinant polarization of $f$ raises this
+filtration by two. On the associated graded a Lefschetz string
+of length $n+1$ consists of a class in degree $-n$ and its
+successive images under the operator through degree
+$n$, with the last image nonzero and the next zero.
+
+\begin{theorem}\label{thm:main}
+For general $L\in\Pic^1(C)$ and any $\Lambda\in\Pic^1(C)$ we have
+\begin{equation}\label{eq:bounds}
+\begin{array}{c|rrrrrrrr}
+ k&-7&-5&-3&-1&1&3&5&7\\ \hline
+ \dim\Gr^P_k D_y^k\ \geq&1&2&3&3&3&3&2&1
+\end{array}
+\end{equation}
+There is a subspace of $\bigoplus_k\Gr_k^P D_y^k$ of these
+dimensions which is a direct sum of three Lefschetz strings of lengths
+eight, six and four. In particular, eighteen supported classes
+vanish in ordinary cohomology and are independent modulo compact
+lifts. The same holds with the fields interchanged.
+\end{theorem}
+
+Over a smooth cover in \eqref{eq:family} the sheaves with given
+cycle form a torsor under a Prym variety of dimension seven.
+The longest string comes from the unit of this Prym. We can
+locate it on the whole base. Regard $\Q_Z[2]$ as a perverse sheaf
+on $B$ by closed pushforward.
+
+\begin{theorem}\label{thm:split}
+For $0\le p\le7$, the perverse sheaf $\pH^{2p-7}\cK$ has a direct
+summand $\Q_Z[2]$. Over $st\ne0$ its fibre line is spanned by the
+$p$-th power of the Prym polarization.
+\end{theorem}
+
+Each summand accounts for one dimension in
+\eqref{eq:bounds}. The other ten dimensions arise from a pairing.
+The contribution of other classes is left undetermined.
+
+\subsection{How to test a compact lift}
+On the plane the two extension problems can be separated. Here
+an extension gives a morphism from the shifted constant sheaf
+of the plane to a perverse cohomology sheaf on the ambient
+open set in $B$. Its support must stay on the plane. Suppose
+that a fibre class $\alpha$ extends across $s=0$ while $t$ stays
+nonzero. Take its product with the compact orientation class of the punctured
+$t$-axis and extend by zero. It vanishes at the vertex. To see why it
+might have no compact lift, suppose that a dual class $\beta$
+extends across $t=0$ while $s$ stays nonzero. The test defined
+by $\beta$ kills all compact lifts. Indeed, on compact cohomology
+of the full base it factors through the dual of the relative
+cohomology of the plane modulo the line $s=0$, which vanishes
+by retraction. On the class constructed from $\alpha$ the test
+gives the pairing of $\alpha$ and $\beta$ on a smooth fibre.
+The two extensions need never be compared at the origin.
+Lemma~\ref{lem:plane} proves this assertion
+by adjunction.
+
+Here is the first case in which the choice of class matters. Write
+$\theta=X_1+Y_1+U$ for the polarization of the seven-dimensional
+Prym, split according to the three nontrivial characters of the
+two covering involutions. The factors have dimensions $2,2,3$.
+The classes $X_1,Y_1$ come from the Pryms of the $x$- and $y$-covers,
+respectively. When $s$ goes to zero the $y$-cover survives and
+its Prym still acts by translation.
+We obtain the classes $\theta,Y_1$ on one side and the tests
+$\theta^6,X_1\theta^5$ on the other. Dividing by the integral of
+$X_1^2Y_1^2U^3$, the matrix of integrals is
+\begin{equation}\label{eq:two}
+             \begin{pmatrix}210&60\\60&20\end{pmatrix}.
+\end{equation}
+For example, the bottom right entry is the coefficient of
+$X_1Y_1U^3$ in $\theta^5$. Subtracting $2/7$ of the first
+row from the second leaves $20-60^2/210=20/7$. Thus a second class in
+degree $-5$ is invisible in ordinary cohomology and independent
+of the first even modulo compact lifts.
+
+Why do the classes extend? Consider first the side where the
+$x$-cover survives. We construct a smooth point of the
+\emph{full} moduli space over a repeated cover. On a nearby smooth
+curve subtract from a fixed pullback line bundle one of the two
+points over a chosen point of the surviving cover. The two
+choices give a multisection of degree two. When they coalesce,
+the field $y$ becomes nilpotent with one zero. The choice
+that keeps the two points distinct on the smooth fibres also
+eliminates an extra tangent direction on the special fibre.
+After division by two the multisection gives the class of a point
+of the smooth Prym. Relative hard Lefschetz then
+gives its unit and all the powers of $\theta$. Doing this on
+both sides suffices, since a map from $\Q_Z[2]$ to a perverse
+sheaf extends uniquely over a missing point of $Z$. Dualizing
+the map for $\theta^{7-p}$ gives a retraction for $\theta^p$
+after division by their nonzero pairing. This proves
+Theorem~\ref{thm:split}. Translating the multisection by the
+Prym of the surviving cover gives the top power of the
+complementary polarization. Lefschetz lowering on the spaces
+of extension maps then gives the smaller powers needed
+for \eqref{eq:two}.
+
+Two features of the coefficient enter this argument. The two
+points can be added with the same sign only after we know how
+the vanishing line varies. Around each axis a half turn in one
+field changes the normal Hessian by a sign. In
+Lemma~\ref{lem:smooth} we compute the correction to the determinant
+of the normal frame and find trivial transport. Moreover, the
+inverse Lefschetz map must exist on the full base, including the
+repeated covers. We obtain it in \S\ref{sec:contraction} from
+Saito's projective theorem by descending the strong polarization
+of the vanishing cycles.
+
+The lengths in Theorem~\ref{thm:main} can now be read off from the
+Prym dimensions. On $t\ne0$ the surviving Prym surface contributes
+$Y_1$ and its five-dimensional complement contributes $V_y=X_1+U$.
+The algebra they generate is
+\[
+       \Q[Y_1,V_y]/(Y_1^3,V_y^6)
+         \simeq H^{2\bullet}(\mathbb P^2\times\mathbb P^5,\Q).
+\]
+Multiplication by $\theta$ corresponds to the sum of the two
+hyperplane classes. The point is to show that this entire algebra
+survives modulo compact lifts. In each degree the pairing with
+the opposite family becomes a matrix of moments of a positive
+measure.
+
+\subsection{Relation to earlier work}
+Maulik and Toda \cite[\S2.3]{mt} use perverse direct images of
+vanishing cycles along the support morphism in their definition
+of curve invariants. Critical presentations for local curves were
+constructed by Kinjo and Masuda \cite[Theorem~5.6]{km} and used
+by Kinjo and Koseki \cite[Propositions~3.6 and~3.10]{kk}. Here
+we fix a presentation in which the two field dilations can be
+followed separately. The result concerns its oriented coefficient.
+We make no comparison with a different choice of orientation.
+
+For multiplicity three and $L$ general as in
+\cite[Lemma~2.1]{triple}, the two families mentioned above are
+affine spaces meeting at their origins. This comparison uses
+the generality assumptions of the cubic calculation, including
+the exclusion of translates of the effective locus by
+three-torsion. The calculation of the compact image in
+\cite[Lemma~4.1]{triple} identifies $\ker b=P_{k-1}E_y^k$ and
+$\im a=P_k E_y^k$. The inclusion of the first space in the
+second follows already from the punctured-line argument, with
+each line replaced by a whole branch. Theorem~\ref{thm:main}
+shows why at multiplicity four these two identifications cannot
+both persist. It does so without determining all components of the
+space of cycles.

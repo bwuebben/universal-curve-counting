@@ -1,0 +1,157 @@
+\section{Translations by the two Prym surfaces}\label{sec:pairing}
+
+Over $Z^\circ$ let $P_x,P_y$ be the Pryms of the $x$- and
+$y$-double covers of $C$. Their pullbacks to $P_D$ are abelian
+surfaces up to isogeny. The two involutions on $D$ give an
+isogeny decomposition into the three nontrivial character
+factors, with dimensions $2,2,3$ by \eqref{eq:algebra}.
+Since distinct characters are orthogonal for the polarization,
+we can write
+\[
+                    \theta=X_1+Y_1+U
+\]
+in rational cohomology. Here $X_1,Y_1$ are the parts on
+$P_x,P_y$ and $U$ is the part on the factor on which both
+involutions act by $-1$. These classes are constant under
+the trivializations by square roots, and invariant under the
+changes of sign. In particular they define single-valued
+sections over $Z^\circ$. We have
+\[
+ X_1^3=Y_1^3=U^4=0,\qquad
+                   \int_{P_D}X_1^2Y_1^2U^3>0.
+\]
+
+\begin{proposition}\label{prop:translate}
+On $s\ne0$ the classes
+\begin{equation}\label{eq:xclasses}
+       X_1^a(Y_1+U)^c,\qquad 0\le a\le2,\quad 0\le c\le5 ,
+\end{equation}
+extend to maps $\cS_s\to(\cP_{2a+2c-7})_s$.
+On $t\ne0$ the analogous assertion holds with $X_1,Y_1$
+interchanged.
+\end{proposition}
+\begin{proof}
+Continue to work near $(s,0)$ as in Lemma~\ref{lem:boundary}.
+Identifying the first covers locally by scaling, take the
+product of the multisection with the fixed surface $P_x$.
+A line of norm one on $S$ acts by tensoring the rank-two
+pair on $S$. It preserves the determinant on $C$, and
+this defines a map from the product to $X_\Omega$. All translates
+remain in the smooth locus. On the special fibre the deformation
+calculation is unchanged since it uses endomorphisms of the
+pair. Off the special fibre use Lemma~\ref{lem:smooth}.
+The pulled-back orientation is again trivial by restriction
+to that dense open.
+
+Now $n=4$ in \eqref{eq:gysin}. Insert the $a$-th power of
+the polarization pulled back to $P_x$ from $P_D$. For
+$i=2a$ the resulting map lands in $\cP_{3+2a}$. On a general
+fibre we have pushed forward from translates of the image
+of $P_x$. Its fundamental class is a nonzero multiple of
+$(Y_1+U)^5$, as is seen after pullback by the product isogeny.
+All translates give the same class. The projection formula
+thus gives \eqref{eq:xclasses} for $c=5$ up to a nonzero
+factor, which we remove.
+
+We explain why one may now lower the exponent $c$ while
+keeping the extension property. For all $j$ the spaces of
+maps from $\cS|_\Omega$ to $\cP_j|_\Omega$ satisfy hard Lefschetz by
+\eqref{eq:HL}. Evaluation on the smooth open commutes with
+raising, hence with lowering. Indeed a primitive vector of
+degree $-m$ goes to a primitive vector or zero, and lowering
+on its $i$-th raise is $i(m-i+1)$ times its $(i-1)$-st
+raise. On the smooth fibre write $V_x=Y_1+U$ for the
+polarization complementary to $X_1$. The lowering
+operator for $\theta$ takes $X_1^a V_x^c$ to
+\begin{equation}\label{eq:lower}
+ a(3-a)X_1^{a-1}V_x^c+c(6-c)X_1^a V_x^{c-1}.
+\end{equation}
+This is the tensor product formula for the polarizations in
+dimensions two and five, obtained by adding their lowering
+operators. Terms with zero coefficient are omitted. If all
+three classes at $c>0$ extend, the first term already extends.
+Subtract it and divide by $c(6-c)$ to obtain all three at
+$c-1$. Descending from five proves the local assertion.
+As in Proposition~\ref{prop:point}, uniqueness and the single-valued
+sections glue these maps on $s\ne0$. Interchange the covers
+for the other axis.
+\end{proof}
+
+The two lists in Proposition~\ref{prop:translate} have the same
+size. Pairing them is more informative than counting them. For
+example, a primitive degree-two class on the first abelian
+surface pairs trivially with all powers of its polarization.
+If carried along in the first construction it would therefore
+give zero against the entire second list.
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+Put $j=2p-7$, $0\le p\le7$, and $m=\min(2,p,7-p)$.
+On $t\ne0$ take the $m+1$ maps to $\cP_j$ given by
+\[
+                      Y_1^a\theta^{p-a},\qquad 0\le a\le m .
+\]
+On $s\ne0$ take the maps to $\cP_{-j}$ given by
+\[
+                      X_1^b\theta^{7-p-b},\qquad 0\le b\le m .
+\]
+These extensions follow by expanding the powers in
+Proposition~\ref{prop:translate}. Dualize the second set of
+maps. They give the functionals of Lemma~\ref{lem:plane}.
+By Poincar\'e duality the matrix, up to one common nonzero
+factor, has entries
+\begin{equation}\label{eq:moments}
+  \frac{\int_{P_D}Y_1^a X_1^b\theta^{7-a-b}}
+       {\int_{P_D}X_1^2Y_1^2U^3}
+       =\frac{(7-a-b)!}{(2-a)!(2-b)!\,3!}.
+\end{equation}
+Only the term with exponents $2,2,3$ can contribute. In
+particular $p=1$ gives \eqref{eq:two}.
+
+Multiply the rows and columns by the respective factorials
+and clear $3!$. The resulting matrix is the Gram matrix of
+$1,u^{-1},\ldots,u^{-m}$ for the measure $u^7e^{-u}\,du$ on
+the positive real axis, since
+\[
+          (7-a-b)!=\int_0^\infty u^{-a}u^{-b}u^7e^{-u}\,du .
+\]
+It is positive definite. Hence $\dim\cD(\cP_j)\ge m+1$.
+Proposition~\ref{prop:passage} gives \eqref{eq:bounds}.
+
+To see the action on these classes, consider the graded algebra
+\[
+    \Q[Y_1,V_y]/(Y_1^3,V_y^6),\qquad V_y=X_1+U .
+\]
+Its monomials are independent on the Prym by the product isogeny.
+Give degree $p$ in this algebra the index $2p-7$. The rule of
+Lemma~\ref{lem:plane} sends a monomial to the class of the
+punctured axis under its extension on $t\ne0$. This map is linear
+by uniqueness of extension. In degree $p$ the algebra has precisely
+$m+1$ monomials, and we have just detected $m+1$ independent
+images. Thus the map is injective in every degree. It intertwines
+multiplication by $Y_1+V_y$ with the graded determinant action,
+since composing the extension with $\ell$ extends the product
+and all restrictions commute with $\ell$. The algebra is the
+tensor product of the Lefschetz strings of lengths three and six.
+Equivalently, by hard Lefschetz on $\mathbb P^2\times\mathbb P^5$,
+the increases $1,1,1,0$ in dimension through degree three give
+one primitive in each of indices $-7,-5,-3$. This proves the
+assertion about the three strings.
+
+In each degree choose lifts of the independent classes in
+$\Gr^P_j D_y^j$ first to $D_y^j$ and then to $N^j$. Their
+span intersects $I^j$ trivially. Summing over the degrees
+gives eighteen, and exchanging the two fields gives the
+other assertion.
+\end{proof}
+
+\goodbreak
+For $a=0$ the map on the punctured axis factors through the
+global map of Proposition~\ref{prop:point}. The isomorphism
+$H_c^2(T\setminus o)\to H_c^2(T)$ in Lemma~\ref{lem:plane}
+therefore identifies the longest string with the contributions
+of Theorem~\ref{thm:split}. In the remaining
+cases we have used only extensions across one axis at a time.
+The failure of compact lifting can thus be detected without
+computing the vanishing cycles over $4[C]$. The calculation gives no
+upper bound for the contribution of other fibre classes or of
+other supports to $\bigoplus_k D_y^k$.

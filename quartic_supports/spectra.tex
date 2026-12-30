@@ -1,0 +1,372 @@
+\section{The spectral morphism and the smooth covers}\label{sec:spectra}
+
+For the two quartic theorems it suffices to assume that
+\begin{equation}\label{eq:general}
+ H^0(L)=H^0(M)=H^0(L^2M^{-1})=H^0(M^2L^{-1})=0,\qquad L\not\simeq M,
+\end{equation}
+and that the divisors of $G,H$ are reduced and disjoint. These are
+open conditions satisfied for general $L$. Indeed the line bundles
+of degree one in \eqref{eq:general} vary by finite surjective maps
+of Picard varieties. Since $L^2\not\simeq K_C$, it has one section
+up to scale. Its divisor is a general pair of points as $L$ varies.
+If the divisor of $G$ is $p+q$, that of $H$ is
+$\iota(p)+\iota(q)$ since the hyperelliptic involution $\iota$
+takes $L$ to $K_C L^{-1}$.
+
+\subsection{The support morphism and the polar presentation}\label{sec:chart}
+The coefficients of $u^iv^j$ in $\det(1+ux+vy)$ belong to
+$H^0(L^i M^j)$ for $1\le i+j\le4$. Over the affine space of
+coefficients impose the two separate monic characteristic
+equations in the total space of the two lines. The resulting
+family is finite flat over the curve times the base, hence
+projective over the base. Use Simpson's relative moduli of
+semistable pure sheaves for a sufficiently high power of an ample
+line bundle pulled back from $C$ \cite[Theorem~1.21]{sim}.
+The finite pushforward is torsion free on the curve, hence locally
+free. In flat families it commutes with base change and is again
+a bundle by the fibrewise criterion for flatness. Multiplication by the coordinates
+gives commuting fields. The Hilbert polynomial fixes rank four
+and degree one, so semistability implies stability. Imposing the
+determinant and equality to the prescribed coefficients, including
+the mixed ones, gives closed conditions. Conversely Cayley--Hamilton
+recovers the sheaf on the finite family from the fields. Taking reductions proves
+projectivity of $f$ and closedness of $B$.
+
+We recall the polar part construction, as in \cite[\S3]{triple},
+to track the signs of the two field dilations. No stability of
+the underlying bundle is required. The bundles are bounded since
+a gap greater than one in the Harder--Narasimhan slopes would
+make the upper part invariant under both fields. In particular
+the largest slope is at most $1/4+3$.
+On the bounded open of bundles with largest slope less than four,
+use frames of global sections after a sufficiently positive
+twist. The frame atlas at fixed determinant is smooth of dimension
+$15+d$, where $d$ is the dimension of the projective linear group
+of changes of frame. Indeed bundle deformations on a curve are
+unobstructed and $-\chi(\ad E)=15$, with $\ad E$ the trace-free
+endomorphisms. Scalars act trivially and are removed.
+
+For a sufficiently large effective divisor $D_0$ the spaces
+\[
+ V_E=H^0(C,\ad E\otimes L(D_0)),\qquad
+ W_E=H^0(D_0,(\ad E\otimes L(D_0))|_{D_0})
+\]
+form bundles of equal rank $r=15\deg D_0$. The polar part map
+$\partial:V\to W$ represents $R\Gamma(C,\ad E\otimes L)$ in
+degrees zero and one. On $V\oplus W^\vee$ take the function
+\begin{equation}\label{eq:polar}
+                  h(v,\eta)=\langle\eta,\partial v\rangle .
+\end{equation}
+The two fibre derivatives make $v$ regular and identify $\eta$
+by Serre duality with a field in $\ad E\otimes M$. The obstruction
+to moving $v=x$ along a first order deformation $\gamma$ of $E$
+is $[\gamma,x]$. Thus the remaining equation is
+$\langle\gamma,[x,y]\rangle=0$ for all $\gamma$. The trace
+pairing is perfect on the trace-free part. These are the scheme
+equations as well. Over any test base the two kernels are the
+regular fields by the two-term resolution and its relative dual,
+and differentiating the transition functions gives the same
+commutator pairing. Both traces are automatically zero by
+\eqref{eq:general}.
+
+We describe the descent explicitly. Let $\mathfrak U$ be the
+smooth stack obtained by dividing this total space by the
+projective group of changes of frame. At a stable critical point
+take a smooth slice transverse to the orbit. The action from
+group times slice to the total space is \'etale near the point
+since the stabilizer is trivial. After shrinking, the slice
+is therefore \'etale over $\mathfrak U$. Its dimension is
+$n=15+2r$. The function is invariant and pulls back on this
+product from the slice. In particular the stable critical loci
+of the slices give an \'etale cover of $X$.
+
+On each slice take $\phi_h[-1]\Q[n]$, writing $h$ also for the
+restricted function. The fibre product of two slices over
+$\mathfrak U$ records a change of frame. Both projections are
+\'etale and the two functions agree there. The resulting
+identifications of vanishing cycles satisfy the cocycle condition
+by composition of changes of frame. They define $\Phi$ on $X$.
+The ambient canonical lines on the slices specify the square
+root for this orientation. Indeed removing the frame directions
+contributes the determinant of the adjoint representation, which
+is trivial.
+
+Tensoring by a line in $\Gamma$ preserves the determinant as
+a point of $\Pic^1(C)$ and identifies the two adjoint resolutions.
+The same overlap construction, now comparing a bundle with its
+tensor product, gives the action on $\Phi$. The scalar ambiguity
+in multiplying representatives of the line bundles disappears
+after rigidification. We use this action without a character twist.
+
+\subsection{Contraction and relative hard Lefschetz}\label{sec:contraction}
+Opposite dilations of $x,y$ preserve \eqref{eq:polar}, so $\cK$
+is equivariant. The fixed point on the support base is $o$.
+In fact finite eigenvalue sets invariant under these dilations
+are concentrated at zero. Take the action
+$(x,y)\mapsto(z^{-1}x,zy)$, so that $B_y$ attracts as $z\to0$
+and $B_x$ repels. Indeed existence of the first limit forces all
+characteristic coefficients of $x$ to vanish. Simultaneous
+triangularization then kills every mixed coefficient involving
+$x$, and conversely this gives the limit $o$. Interchange the
+fields for $z\to\infty$.
+
+Write $i_x,i_y$ for the inclusions of these loci in $B$ and
+$k_x,k_y$ for the inclusions of $o$ in them. Braden's morphism
+\cite[Theorem~1 and \S2]{br} is
+\[
+             k_x^*i_x^!\cK\longrightarrow k_y^!i_y^*\cK .
+\]
+Apply $k_x^*i_x^!$ to the unit $\cK\to Ri_{y*}i_y^*\cK$
+and use closed base change along $B_x\cap B_y=\{o\}$. Thus the
+map restricts a class with supports to $B_y$ with support at
+$o$. To apply the theorem, push forward by the closed inclusion
+in the linear coefficient space. Its fixed subspace may have
+positive dimension, but both localized complexes are supported
+at $o$. The theorem and contraction on the two loci identify
+\begin{equation}\label{eq:braden}
+ H^k_{B_x}(B,\cK)\simeq H_c^k(B_y,\cK|_{B_y}).
+\end{equation}
+Indeed the left complex computes ordinary cohomology of
+$i_x^!\cK$ on $B_x$ and the right one computes compact
+cohomology of $i_y^*\cK$ on $B_y$.
+
+Simultaneous dilation multiplies $h$ by $z^2$, so vanishing
+cycles are locally constant along the scaling orbits, with local
+product identifications obtained by choosing a logarithm of the
+scaling parameter. This holds for $\cK$ by proper pushforward
+and for its perverse truncations by smooth pullback. Thus ordinary
+cohomology is the stalk at $o$ and compact cohomology is the
+costalk. Indeed outside $o$ the positive real dilations identify
+the space with its link times a positive ray, with coefficient
+pulled back from the link. Restriction to successively smaller
+conical neighborhoods is an isomorphism, and duality gives the
+compact assertion. Consequently restriction in \eqref{eq:braden}
+carries enlargement from $o$ to the first arrow of
+\eqref{eq:maps}. Restricting further to $o$ gives the second.
+
+For $\ell$ use the relative Simpson polarization, up to a nonzero
+rational multiple. To obtain a universal bundle $\mathcal E$,
+start with the tautological bundle $\mathcal E_0$ on the curve
+times the stack of stable triples before removing scalars.
+For $c\in C$ the line
+\[
+        \det(\mathcal E_0|_c)\otimes\det R\Gamma_C(\mathcal E_0)
+\]
+has scalar weight $4+\chi(E)=4-3=1$. Twisting $\mathcal E_0$
+by its inverse kills the scalar action and gives descent to
+the moduli space. We take
+\begin{equation}\label{eq:theta}
+     \ell=-\int_C\left(\ch_2(\mathcal E)
+                     -\tfrac18 c_1(\mathcal E)^2\right).
+\end{equation}
+The expression is independent of twists from the base. Indeed
+write $c_1(\mathcal E)=[\mathrm{pt}]+\lambda$ by the fixed
+determinant condition, with $\lambda$ pulled back from the moduli
+space. Put $D_a=\det R\Gamma_C(\mathcal E(a))$. For Hilbert
+polynomial $P$, Riemann--Roch gives $c_1(D_a)=-\ell+P(a)\lambda/4$.
+With frames at twist $a$ and the Grassmannian embedding at
+$b\gg a\gg0$ \cite[\S1]{sim}, the Pl\"ucker line to the power
+$P(a)$ descends as $D_b^{P(a)}\otimes D_a^{-P(b)}$. The second
+factor cancels the determinant of the frame change. The resulting
+line has first Chern class $(P(b)-P(a))\ell$. Tensoring by $\Gamma$
+preserves $\ell$.
+
+\subsubsection*{Hard Lefschetz for the vanishing cycles}
+We verify \eqref{eq:HL}.
+A self-dual mixed perverse sheaf alone would not suffice.
+The vanishing cycles of \eqref{eq:polar} have the strong
+polarization of Brav, Bussi, Dupont, Joyce and Szendr\H oi
+\cite[(2.24)--(2.25)]{bbdjs}. On each overlap in \S\ref{sec:chart}
+the two \'etale pullbacks are the vanishing cycles of the same
+function on a smooth space of the same dimension as the slices.
+The identifications preserve the semisimple monodromy, the
+nilpotent logarithm and the duality pairing, with identical
+shifts and twists. Thus the strongly polarized modules glue by
+\cite[Theorem~2.21(ii), \S6.4]{bbdjs}. The same argument gives
+compatibility with $\Gamma$.
+
+To specify the weight convention, write $n=15+2r$. In the
+normalization of \cite[Example~2.23 and (2.24)]{bbdjs} the twist
+by $n/2$ is monodromic. The normalized semisimple monodromy is
+$(-1)^n$ times the semisimple part of ordinary Milnor monodromy.
+The eigenvalue-one part for the \emph{normalized} operator and
+its complement have ordinary weight centres $0$ and $-1$,
+respectively, because the duality in \cite[(2.25)]{bbdjs}
+includes a partial Tate twist \cite[pp.~21--22]{bbdjs}.
+For instance, on the smooth ninefold below the
+normal Hessian has even rank, so ordinary Milnor monodromy on
+the vanishing line is $+1$ and the normalized sign is $-1$.
+These operators are distinct from transport around loops of
+spectral curves. On each part the filtration is the shifted
+monodromy filtration, with primitive polarizations given by
+the pairing and powers of the nilpotent logarithm $N$. Thus
+on the part of centre $w$ one has
+\[
+       N^a:\Gr^W_{w+a}\xrightarrow{\ \sim\ }\Gr^W_{w-a}(-a)
+                 \qquad (a\ge0).
+\]
+Here $W$ denotes the weight filtration. This is a symmetry for
+$N$ on the coefficient. We need a symmetry for $\ell$ on the
+direct image, before taking any weight graded pieces.
+
+Write $\Phi_w$ for the rational perverse sheaf underlying the
+part of centre $w$. Let $i:B\hookrightarrow A_0$ be the closed
+inclusion into the affine space of coefficients. A sufficiently
+high power of the relative Simpson line gives a closed embedding
+$e:X_{\mathrm{red}}\hookrightarrow\mathbb P^R\times A_0$ over
+$A_0$. For the projection $\rho$ to $A_0$ and the hyperplane
+class $\xi$ from $\mathbb P^R$ we have
+\[
+ \rho e=if,\qquad e^*\xi=c\ell\quad(c>0),\qquad
+ \pH^j R\rho_*e_*\Phi_w=i_*\pH^j Rf_*\Phi_w .
+\]
+The last identity uses perverse exactness of closed pushforward.
+
+Both ambient spaces are smooth. The strongly polarized module
+supported on $e(X_{\mathrm{red}})$ retains the weight filtration,
+the operator $N$ and the primitive polarizations under closed
+pushforward. Saito's projective theorem
+\cite[Proposition~1(ii), p.~855]{sa} therefore applies to
+$\rho$ for each $w$ separately. On the underlying rational
+perverse sheaves it gives
+\[
+ \xi^m:\pH^{-m}R\rho_*e_*\Phi_w
+             \xrightarrow{\ \sim\ }\pH^m R\rho_*e_*\Phi_w
+             \qquad(m\ge0).
+\]
+By the projection formula this map is $i_*$ of cup product by
+$(c\ell)^m$. Since $i_*$ is fully faithful, we obtain the
+isomorphism on $B$. Sum the two parts and divide by $c^m$.
+Finally $\ell$ is invariant under tensor product by $\Gamma$,
+so this isomorphism commutes with
+$|\Gamma|^{-1}\sum_{\gamma\in\Gamma}\gamma$. Its restriction
+to the image of this projector is \eqref{eq:HL}. The embedding
+itself need not be equivariant.
+
+\subsection{The product of the two covers}
+Let $Z^\circ$ be the locus $st\ne0$ of \eqref{eq:family}.
+For $z=(s,t)\in Z^\circ$ write $\pi:D\to C$ for the resulting
+cover. It is smooth because the branch divisors are simple and
+disjoint, and connected because the two quadratic field
+extensions have different ramification. We have
+\begin{equation}\label{eq:algebra}
+   \pi_*\OO_D=\OO_C\oplus L^{-1}\oplus M^{-1}\oplus K_C^{-1}.
+\end{equation}
+In particular $D$ has genus nine. A line of degree five on $D$
+pushes to a stable triple of degree one, since the generic
+module is simple over the degree-four field. Conversely every
+sheaf with this cycle is such a line. The ideal of $D$ kills
+the sheaf generically, hence everywhere by purity. Rank-one
+torsion-free sheaves on $D$ are invertible.
+
+Fixing determinant gives a torsor under
+$P_D=\ker(\Nm_{D/C})$, of dimension seven. The kernel is
+connected because the dual pullback on Jacobians is injective.
+Indeed tensor \eqref{eq:algebra} with a nontrivial degree-zero
+line. There are no sections. The cycle polynomial is
+\[
+    (1-u^2sG-v^2tH)^2-4u^2v^2stGH.
+\]
+Its quadratic terms recover $s,t$ and extend these coordinates
+to $B$. Thus $Z$ is a closed graph in $B$ by projectivity.
+
+There are other families through its axes. For instance,
+$y=0$, $(x^2-sG)^2=0$ is a limit of smooth monic quartics in $L$.
+Indeed $x^4=J$ is smooth for a general $J\in H^0(L^4)$ since
+$L^4$ is base point free. A smooth monic quartic is connected
+by the direct sum description $\bigoplus_{i=0}^3 L^{-i}$ of
+its algebra as a bundle. A line of suitable degree on it gives
+a stable triple, and tensoring from $C$ adjusts the determinant.
+The same argument applies on the other axis.
+
+\begin{lemma}\label{lem:smooth}
+Over $Z^\circ$ the space $X$ is smooth of dimension nine, and
+$Z^\circ$ is open in $B$. The coefficient $\Phi$ there is
+constant shifted by nine, with trivial $\Gamma$-action on the
+coefficient line. On the Prym torsor, $\ell$ is the restriction
+$\theta$ of the Jacobian polarization.
+\end{lemma}
+\begin{proof}
+The normal bundle of $D$ is $\pi^*(L^2\oplus M^2)$. For $L^2$
+the three possible extra sections in \eqref{eq:algebra} lie in
+$L,L^2M^{-1},LM^{-1}$ and vanish by \eqref{eq:general}.
+The same holds for $M^2$. Thus the two deformations in
+\eqref{eq:family} exhaust the normal tangent space. For a line
+on this complete intersection the tangent sequence of the sheaf
+has kernel $H^1(\OO_D)$ and quotient $H^0(N_{D/\Tot(L\oplus M)})$,
+by the local-to-global Ext sequence and $H^2(\OO_D)=0$.
+The two base derivatives span the normal quotient. On the
+vertical tangent the differential of the family is the inclusion
+of the kernel of the norm differential into $H^1(\OO_D)$.
+Thus the family of Prym torsors maps immersively to $X$ and
+fills its tangent spaces of dimension $9+2-2=9$. The parameters
+and the line are recovered from the sheaf, so the family is
+locally the whole moduli space. Properness
+excludes further branches over a neighborhood of each such fibre.
+
+On a smooth critical scheme the Hessian is nondegenerate on
+the normal bundle, and vanishing cycles give the orientation
+line in the smooth shift. We check this line both on a fibre
+and around the two axes. Along the critical scheme the ambient
+canonical line after removing the frame factor is, up to constant
+lines,
+\begin{equation}\label{eq:det}
+ \det R\Gamma(\ad E)\otimes
+        \det R\Gamma(\ad E\otimes L)^{-1}.
+\end{equation}
+The first term comes from the bundle stack and the second from
+$\det W/\det V$. Express $L$ by a difference of divisors.
+Adding or removing a point in the determinant of cohomology
+contributes a constant line since $\det\ad E$ is canonically
+trivial up to a fixed scalar. This trivializes \eqref{eq:det}
+compatibly with tensoring by $\Gamma$. The intrinsic canonical
+line along each Prym torsor is also trivial, by translations
+and the base coordinates. In these trivializations the normal
+Hessian determinant is an invertible function on a connected
+proper fibre, hence constant. Its square roots have no monodromy
+on the fibre and tensor translations preserve them.
+
+Trivialize the family over the square roots of $s,t$ by scaling
+the fields. A loop in $s$ lifts to a dilation of $x$ from $1$
+to $-1$. The endpoint acts on the ambient tangent determinant
+by $(-1)^r$ from $V$. On the intrinsic tangent determinant
+it acts by $(-1)^5$. The base contributes no sign and the
+two negative summands of $H^1(\OO_D)$ have dimensions two
+and three by \eqref{eq:algebra}. These determinant comparisons
+use the trivializations above, so the two endpoints need not
+be the same line bundle. The normal Hessian has rank
+$15+2r-9=6+2r$. Dilation by $z$ multiplies $h$ by $z$.
+To transport an orthogonal frame of the normal bundle one
+must therefore multiply the transported vectors by $z^{-1/2}$.
+On the half turn this contributes another $(-1)^{3+r}$.
+The resulting sign on the vanishing line is
+\[
+                          (-1)^{r-5}(-1)^{3+r}=1 .
+\]
+The $t$ loop has the same computation with $W^\vee$ in place
+of $V$. These loops generate the fundamental group of $Z^\circ$.
+
+Finally use the finite pushforward of a Poincar\'e line on
+$D$ to compute \eqref{eq:theta}. Normalize the line at a point.
+Its first Chern class has only a degree term and the mixed
+Poincar\'e class. The norm is fixed on the torsor, so there
+is no mixed determinant term downstairs, and no base term by
+Riemann--Roch. The integrated second character is half the
+integral of the square of the mixed class, equal to $-\theta$
+by the intersection pairing on $H^1(D)$. This proves the last
+assertion.
+\end{proof}
+
+Choose a trivialization of the coefficient line over $Z^\circ$.
+Tensoring by $\Gamma$ translates the fibres and acts trivially
+on their cohomology. The restriction of $\cP_j$ to $Z^\circ$ is
+therefore the local system with fibre $H^{j+7}(P_D)$ shifted
+by two. The exponent follows by subtracting the base dimension
+two from the smooth dimension nine. Verdier duality identifies
+$\cP_{-j}$ with $\DD\cP_j$ by properness. Over $Z^\circ$
+this duality comes from a pairing of the constant vanishing line
+with itself. Since the
+base and the fibres are connected, that pairing is a single
+nonzero scalar in our trivialization. Fibre integration therefore
+gives ordinary Poincar\'e duality up to a common nonzero scalar
+in each complementary pair of degrees.

@@ -1,0 +1,285 @@
+\section{The invariant line and the harmonic metric}\label{symmetry}
+
+If $\mathcal J A=A$, the restriction of \eqref{serre} to $A$
+is unitary to its dual in the harmonic metric. A nondegenerate
+restriction alone would give no such conclusion. For instance,
+the complex bilinear extension of the Euclidean product on
+$\R^2$ takes the value $\cos(2\theta)$ on two copies of the
+unit vector $(\cos\theta,i\sin\theta)$. On its complex span the
+pairing can thus be nondegenerate with arbitrarily small norm.
+
+By
+\cite[\S4.2]{O} the ordinary quotient is the sum of eleven
+trivial spatial representations. Thus every nontrivial spatial
+type is already in $A$, and the only question is whether
+$\mathcal J$ preserves the line $V_0$ of \eqref{table} inside
+the twelve-dimensional invariant space.
+
+Consider the antiholomorphic isometry
+\[
+                       j(x,y)=(-\bar y,\bar x).
+\]
+It acts by the same rule on the matrix pair and by conjugation
+on the framing, preserving the moment equations and normalizing
+the gauge group. It satisfies $j^*\Omega=\bar\Omega$, commutes
+with spatial $\SU(2)$ and inverts scalar rotations. The map
+$C f=\overline{j^* f}$ is antiunitary. It preserves $\db$,
+harmonicity, weight and ordinary exactness, so $CA=A$.
+We shall compute the trace of a \emph{linear} lift of $j$.
+On the invariant space its trace will be twelve.
+
+\subsection{The linear lift}
+Use the same construction on $X_m$ for $m=2,3$, writing $n=m-1$.
+Let $g_0$ be $j$ followed by a spatial rotation. In paired unitary
+coframes let $g_0^*\theta'=M\bar\theta$, with coframes written
+as columns. Write $H$ also for the block sum of $n$ copies of
+the matrix above. The matrix $M$ is unitary symplectic.
+On the holomorphic coefficient covectors use the linear map
+with rows
+\[
+                             \mathbf P=MH .
+\]
+On the antiholomorphic exterior algebra send $1$ to the ordered
+unit volume $\bar\theta_1\wedge\cdots\wedge\bar\theta_{2n}$
+and replace each exterior multiplication by $\bar\theta'_i$
+in a word by
+\begin{equation}\label{cliff}
+                       -\sum_b\bar M_{ib}\iota_b ,
+\end{equation}
+in the same order, acting on this volume. Here $\iota_b$ contracts
+the $b$th letter. Denote the tensor product of this map
+and the two exterior actions of $\mathbf P$ by $W_{g_0}$,
+and put $W=W_j$.
+
+These maps are independent of the paired frames. The conversion
+from barred to unbarred covectors by $H$ is parallel since
+$H M=\bar M H$, and the ordered spinor volume is invariant.
+The spinor formula exchanges exterior multiplication with
+negative contraction as required by Clifford multiplication
+on real covectors. The corresponding formula for contractions
+follows by taking adjoints. Hence the lift is parallel over
+the isometry, unitary, even in spinor parity, and commutes with
+$D$ on the core and its closure. It factors over orthogonal
+symplectic sums because each spinor volume is even.
+
+For $m=3$ in antiholomorphic degree two we have
+\begin{equation}\label{JC}
+                        \mathcal J C=\eta' W,\qquad |\eta'|=1 .
+\end{equation}
+On coefficient covectors $C$ uses $\bar M$, and the antilinear
+duality in \eqref{serre} therefore gives $MH$. This is why we
+paired equal exterior degrees. On the spinors the signed
+complement uses the contractions in \eqref{cliff} up to the
+fixed sign from reversing two contractions and the phase of
+the volume.
+
+For both lengths $W$ exchanges normalized weights $e$ and $-e$.
+Indeed moving a scalar pullback of parameter $a$ past $W$ gives
+the inverse pullback with an extra $a^{2d}$ from the coefficient
+conversion and $a^{-2n}$ from the spinor volume. The two weight
+shifts cancel these factors. Also
+\[
+                    W^2=(-1)^{n+d}(j^2)^*=(-1)^e
+\]
+on weight $e$, since $j^2$ is the central spatial rotation by
+$-1$. The coefficient conversion squares to minus pullback on
+each covector. On the spinor vacuum contracting the full volume
+gives $(-1)^n$, and the Clifford identities give the formula
+in all degrees. In particular $W$ is an involution on weight
+zero. Only that weight contributes to its trace with a spatial
+rotation.
+
+\subsection{A trace with an antiholomorphic isometry}
+Let $q$ be a unit complex number of infinite order. Follow $j$
+by $\operatorname{diag}(q,q^{-1})$ and denote this isometry by
+$g_0$. Write $S_m(q)$ for the supertrace of $W_{g_0}$ on the
+undeformed $L^2$ harmonic space, with parity given by
+antiholomorphic degree. The local trace formula for a holomorphic
+torus element does not apply to this lift. We give the argument
+for the new insertion.
+
+Take an even Schwartz function $f$ with $f(0)=1$ and Fourier
+transform supported in $[-a,a]$. Throughout this trace calculation use the
+Riemannian Dirac operator $D_{\rm R}$ of \cite{D}, with the
+unitary conversion of Section~\ref{primitives}. The lift in
+these units is obtained by conjugation. The kernel of
+$f(sD_{\rm R})$ has propagation at most $as$. Moreover
+\[
+                       d(x,g_0 x)\ge c\rho(x)-C .
+\]
+Indeed $g_0^2$ acts by $-\operatorname{diag}(q^2,q^{-2})$,
+so $g_0$ has no nonzero periodic point on the plane. If the
+estimate failed, horizontal lifts of paths of length $o(\rho)$
+would identify, after division by $\rho$, a limiting matrix
+pair with its transform up to unitary conjugacy. Simultaneous
+triangularization and the bounded strictly upper entries in the
+proof of \cite[(11)]{D} give diagonal limits of joint norm one.
+Their joint spectrum would be permuted by $g_0$, a contradiction.
+
+Consequently the diagonal integral of the fibre supertrace
+of $W_{g_0} f(sD_{\rm R})$ has compact support at each $s$.
+It is independent of $s$ by the argument of \cite[Lemma~7.1]{D}.
+Indeed choose a compact cutoff $\chi$ equal to one near every
+point with $d(x,g_0x)\le as$ for some $s$ in a fixed compact
+interval of scales. The supertrace
+of the anticommutator of $D_{\rm R}$ with
+$\chi^2 W_{g_0} f'(sD_{\rm R})$ vanishes by graded cyclicity
+for the smooth compactly supported kernels. It equals twice
+the derivative of the integral, since the term with $d\chi$
+vanishes on the diagonal by propagation.
+
+At a fixed point with real tangent action $h$ and no fixed
+tangent vector, the small-scale contribution is
+\begin{equation}\label{flat}
+                 \frac{\Str W_{g_0}|_{\rm fibre}}
+                        {|\det_{\R}(1-h)|}.
+\end{equation}
+In radial parallel frames the lift is constant. The localized
+trace norm convergence to the tangent operator in
+\cite[\S7.4]{D} precedes insertion of the isometry, so the
+unitary insertion preserves the error estimate. The flat
+kernel is scalar convolution of integral $f(0)=1$ and the
+change of variables on its diagonal gives the denominator.
+
+At large scale the point summand contributes $S_m(q)$.
+Every other partition contributes the flat ratio \eqref{flat}
+on the relative planes times the internal supertrace, averaged
+over permutations of equal groups with the permutation included
+in both actions. Here is the equivariance check needed for this
+use of \cite[(34)]{D}. The separated charts of \cite[Appendix~A]{D}
+are constructed by correcting block data in the normal spaces
+and in the off-diagonal slice perpendicular to the infinitesimal
+orbit. Conjugation and interchange with sign preserve the block
+decomposition, carry the orbit and the triple of normal spaces
+to their transforms, and carry the moment equations to the
+same equations up to conjugation of their values. The small
+solution is unique, so the charts intertwine the base isometries.
+All separation and radius cutoffs are invariant. On bundles the
+unitary parts of the type projections respect simultaneous
+interchange of types. The symplectic conversions and volumes
+differ from the product ones by $O(d_{\min}^{-2})$ by
+\cite[Proposition~3.2]{D}, where $d_{\min}$ is the least
+separation of centres. On the support of $J_s$ for any
+proper partition, $d_{\min}\to\infty$ uniformly. On the point
+summand $J_s$ is multiplication by an invariant cutoff. Thus
+\[
+        \|W_{g_0}J_s-J_s W_{\infty,g_0}\|_{\op}=o(1)
+\]
+for the product lifts.
+
+Let $\chi_s=\chi(\rho/s)$ with $\chi$ smooth
+and compactly supported, equal to one on a sufficiently large
+interval starting at zero. Write $\chi_\infty=\chi(|z|)$ on
+each rescaled centre space and one on the point summand.
+Let $D_\infty$ be the direct sum of the flat Riemannian Dirac
+operators there, zero on the point. By \cite[(34)]{D},
+\[
+ \big\|\chi_s f(sD_{\rm R})\chi_s-
+       J_s\chi_\infty f(D_\infty)\chi_\infty J_s^*\big\|_1
+                    \longrightarrow0
+\]
+in trace norm \emph{before} the insertion. We may therefore
+insert $W_{g_0}$, use graded cyclicity and pass to the limit
+using $J_s^*J_s\to1$ strongly against the fixed trace-class
+operator $\chi_\infty f(D_\infty)\chi_\infty$.
+For each permutation $\pi$ the map $1-\pi g_0$ on the relative
+space is invertible. Thus we can take $\chi_\infty=1$ wherever
+$|z-\pi g_0z|\le a$. In lengths two and three only singletons
+can be permuted in a proper partition, and their internal
+factors are even trivial lines.
+
+\subsection{The fixed ideal and the relative planes}
+Diagonalize $\mathbf P$ in a paired unitary frame. On one pair with
+eigenvalues $w,w^{-1}$ put $z=w+w^{-1}$. Then
+$M=-\operatorname{diag}(w,w^{-1})H$. In \eqref{cliff} only
+degree one contributes to the spinor trace, with eigenvalues
+$-w^{-1},-w$. The supertrace is $z$. On complexifying the real tangent space, $1-h$ has identity
+diagonal blocks and off-diagonal blocks $-M,-\bar M$.
+Its determinant is $\det(1-M\bar M)=(1+w^2)(1+w^{-2})=z^2$. Each coefficient factor has trace $2+z$.
+The ratio per pair is therefore
+\[
+                              F(z)=\frac{(2+z)^2}{z}.
+\]
+On the flat plane $\mathbf P_j=1$. The corresponding sign on the
+tangent space at the fixed ideal needs to be computed.
+
+Any fixed scheme is supported at the origin and is invariant
+under the antidiagonal circle by taking powers of $g_0^2$.
+For length two or curvilinear length three its tangent line
+would be a coordinate axis, and $j$ exchanges the axes. Thus
+there is no fixed ideal in length two. In length three the
+remaining possibility is $(x,y)^2$. In the basis $1,x,y$
+the first-order relations there are
+\[
+              x^2=ax+by,\qquad xy=cx-ay,\qquad y^2=fx-cy .
+\]
+Commutativity forces the three constant terms to vanish to first
+order, and the two trace equations give the indicated linear
+coefficients. These four free parameters exhaust the tangent
+space. Substituting the multiplication matrices gives
+\[
+ \tr(dB_1\wedge dB_2)=3\,da\wedge dc+db\wedge df,\qquad
+ j(a,c,b,f)=(\bar c,-\bar a,\bar f,-\bar b).
+\]
+The weights are $1,-1,3,-3$. They are distinct, and the lengths
+in each pair agree by $j$. With the two positive signs in the
+symplectic form we obtain $M_j=H$, hence $\mathbf P_j=-1$ on both pairs.
+
+Set $z=q+q^{-1}$, $z_3=q^3+q^{-3}$ and
+$z_\pm=q\omega^{\pm1}+q^{-1}\omega^{\mp1}$ for a primitive
+cube root $\omega$. The centred label line for two singletons
+has the two permutation actions $\pm1$. For three singletons
+the transpositions have eigenvalues $1,-1$ on the centred
+labels and the three-cycles have $\omega,\omega^{-1}$.
+Equating the two scales gives
+\begin{align*}
+ S_2(q)&=-\tfrac12\{F(z)+F(-z)\}=-4,\\
+ S_3(q)&= F(-z)F(-z_3)-F(z)S_2(q)\\
+ &\hspace{12mm}-\tfrac16\{F(z)^2+3F(z)F(-z)+2F(z_+)F(z_-)\}.
+\end{align*}
+In the second line the subtractions come from $2+1$ and
+$1+1+1$, respectively. Using $z_++z_-=-z$, $z_+z_-=z^2-3$
+and $z_3=z^3-3z$ gives, with $\chi_i$ the character of $V_i$,
+\begin{equation}\label{trace}
+                   S_3=\chi_4-4\chi_3+4\chi_2+4\chi_1+12 .
+\end{equation}
+The character identity extends by continuity. Since the harmonic
+degree is two, this is an ordinary trace on $K$.
+
+\begin{corollary}\label{actual}
+On the triple, $\mathcal J A=A$, the compact lifts project to
+$O$, and in the unitary identification of Section~\ref{cross}
+\[
+                            B^*B=a_\zeta\,|T| .
+\]
+\end{corollary}
+\begin{proof}
+The involution $W$ commutes with spatial rotations. Its trace
+on the invariant space is twelve by \eqref{trace}, equal to
+the dimension of that space. Hence it fixes the whole space.
+Every other spatial type in $K$ belongs to $A$, so $WA=A$.
+Now \eqref{JC} and $CA=A$ give $\mathcal J A=A$.
+
+A compact closed representative pairs to zero with $A$ by
+Stokes against a smooth primitive. Restoring or removing
+harmonic projection in this pairing makes no difference.
+Since $\mathcal J A=A$, the eleven independent projected
+lifts lie in $A^\perp$ and span $O$. Orthogonal projection
+of any closed $L^2$ representative preserves its ordinary class
+by compact tests and decreases its norm unless it is harmonic.
+This proves the minimum assertion.
+
+Finally fix the two exterior degrees, and for relative degrees
+$(1,1)$ also the symmetry under interchange of factors.
+Both metrics respect these orthogonal decompositions, and $B$
+intertwines the spatial actions. Each resulting row for a fixed
+choice in \eqref{table} is multiplicity free. On each irreducible
+summand the harmonic squared norm is therefore a scalar multiple
+of the product squared norm. Both antilinear dualities preserve
+these summands, since they respect the degrees, interchange
+when the degrees agree, and spatial types, which are self-dual.
+In the harmonic metric the pairing is unitary to the dual.
+By \eqref{pair}, on a summand of eigenvalue $\lambda$ its
+singular value for the product metric is $a_\zeta|\lambda|$.
+This is exactly the squared norm ratio.
+\end{proof}

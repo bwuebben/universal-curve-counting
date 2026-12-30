@@ -1,0 +1,218 @@
+\section{Changing the pair among three points}\label{cross}
+
+We specialize to $m=3$, $g=2$, so $N=2$ and $e_*=0$.
+Our task is to compute $B^*B$. We first compute a bilinear
+pairing on the image of $B$ by integration at infinity.
+Section~\ref{symmetry} explains why its singular values give
+the metric. We leave just one integral on the Hilbert scheme
+of two points to Section~\ref{normalization}.
+
+\subsection{The two planes}
+On the ordered configuration space put
+\[
+       p=(x_1-x_2)/\sqrt2,\qquad
+       r'=(x_1+x_2-2x_3)/\sqrt6 .
+\]
+These are orthonormal for the flat product metric, with $r'=-z$ for the marking of $x_3$.
+We use $dr'_i$ for the relative covectors throughout this
+calculation. On relative degrees $(i,j)$ the change from $dz$
+acts by the unitary sign $(-1)^{i+j}$. On changing the pair
+cyclically we get
+\begin{equation}\label{jacobi}
+           (p,r')\longmapsto (cp+sr',-sp+cr'),\qquad
+                c=-1/2,\quad s=\pm\sqrt3/2 .
+\end{equation}
+Write $P$ and $R$ for the two spaces of constant holomorphic
+covectors in these coordinates. Inside
+$(\Lambda^\bullet(P\oplus R))^{\otimes2}$ consider
+\[
+       \mathcal V=\Sym^2 P\otimes
+                      \Lambda^\bullet R\otimes\Lambda^\bullet R .
+\]
+The two internal covectors occupy different factors. Give this
+space the induced metric, with the internal covector written first
+in each factor. Let $T$ be the orthogonal compression to
+$\mathcal V$ of the substitution \eqref{jacobi} on covectors.
+Changing the sign of $p$ conjugates the two rotations and acts
+trivially on $\mathcal V$. Since the rotations are inverse,
+their compressions coincide and $T=T^*$.
+
+Here is the calculation of \cite[\S8]{O}, recorded by exterior
+degrees. Write $V_j$ for the spatial $\SU(2)$ representation of
+highest weight $j$. If a factor has relative degree zero or two,
+retaining one internal covector acts by $c$. In degree one it
+acts on $dp_i\wedge dr'_j$ by $c^2+s^2\tau$, where $\tau$
+interchanges the spatial indices. Finally symmetrize the two
+internal indices. The table gives the eigenvalue on each copy.
+\begin{equation}\label{table}
+\begin{array}{c|c|c|c}
+\text{relative degrees}&\text{choices}&\text{representation}&T\\ \hline
+\text{both even}&4&V_2&1/4\\
+\text{one odd}&4&V_3,\ V_1&-1/2,\ 1/16\\
+(1,1),\ \text{symmetric}&1&V_4,\ V_2,\ V_0&1,\ -1/2,\ 7/16\\
+(1,1),\ \text{alternating}&1&V_2&1/4
+\end{array}
+\end{equation}
+For one odd degree the compressed interchange has values
+$1,-1/2$ by symmetrizing three indices. For two odd degrees
+write $16T$ as the compression of
+$1+3(\tau_1+\tau_2)+9\tau_1\tau_2$. On the symmetric relative
+pair the sum of the two interchanges compresses to half the
+sum of the four cross transpositions. Using
+$\tau_{ij}=1/2+2\vec S_i\cdot\vec S_j$ for spin $1/2$ gives
+$2,0,-1$ in descending total spin. The double interchange
+exchanges the two symmetric pairs and has signs $+,-,+$.
+On the alternating relative pair the sum compresses to one
+and the double interchange to zero. In particular the invariant
+line has eigenvalue $(1-3+9)/16$.
+
+\subsection{A bilinear form in each exterior degree}
+Let $\Omega$ be the parallel holomorphic symplectic form,
+equal on distinct points to
+$dp_1\wedge dp_2+dr'_1\wedge dr'_2$. In a paired unitary
+coframe where $\Omega$ is the sum of the two area forms,
+pair covectors by the alternating matrix
+\[
+                H=\begin{pmatrix}0&1\\-1&0\end{pmatrix}
+\]
+on each pair. Thus we use the symplectic identification with
+the dual, with this choice of sign. Take determinants on each
+exterior power, pairing distinct degrees to zero, and take the
+product on the two factors. Denote the result by $[\ ,\ ]$.
+It is parallel and unitary as a linear map to the dual. In
+the flat model it restricts to a unitary pairing $[\ ,\ ]_0$
+on $\mathcal V$, since the internal symmetrizer commutes with
+the induced antilinear isometry.
+
+On $X_3$ contract coefficients this way and wedge the two
+antiholomorphic forms in order. Set
+\begin{equation}\label{serre}
+          \mathcal S(f,h)=\frac1{16}\int_{X_3}
+                         \frac{\Omega^2}{2}\wedge[f,h] .
+\end{equation}
+The factor is $2^{-4}$ since $dz_i\wedge d\bar z_i$ has
+modulus twice real area. Thus the antilinear map $\mathcal J$
+defined by $\mathcal S(f,h)=(\mathcal J f,h)$, with inner
+product linear in the second entry, is antiunitary. Indeed it
+takes the signed complement in the antiholomorphic variables and
+uses the symplectic duality on the coefficients. By integration
+by parts it exchanges closed and coclosed equations in complementary
+degrees and preserves harmonic forms. It reverses normalized
+weight. In degree $d$ contraction of coefficients uses $d$
+inverse symplectic tensors while the volume contributes weight
+four, so the two shifts $2-d$ give precisely this rule.
+
+\subsection{An ordered moment}
+Identify $X_2$ with $T^*\PP^1$. For a polynomial $U$ of degree
+at most two take the pullback from the zero section of
+\[
+             w_U=\frac{\overline{U(b)}}{(1+|b|^2)^4}
+                         d\bar b\otimes(db)^{\otimes2},
+                \qquad b=p_2/p_1 .
+\]
+Its harmonic projection $\widehat w_U$ gives the internal
+triplet $\K_{2,-1}$ as $U$ varies \cite[\S\S2.4, 7]{O}.
+It is legitimate to use $w_U$ in the formula for $B$.
+Indeed $w_U-\widehat w_U$ is a limit of $\db f_j$ for compact
+smooth $f_j$ on the pair. The operation
+$w\mapsto\sum\db\chi\wedge w\otimes a$ is bounded on $L^2$
+for constant relative coefficients $a$ by the volume estimate
+of Section~\ref{primitives}. On $\db f_j$ its value has the
+$L^2$ primitive $-\sum\db\chi\wedge f_j\otimes a$.
+
+On the ordered $p$-plane let $\chi_0$ be a radial cutoff
+increasing from zero to one on an annulus. Integrate
+$\db\chi_0\wedge w_U\wedge dp_1\wedge dp_2$, retaining the
+two coefficient indices in constant frames. Denote this tensor
+by $M(w_U)\in\Sym^2P$. In $p=(u,ub)$ the coefficient
+$(db)^{\otimes2}$ contributes
+$u^{-2}(-b\,dp_1+dp_2)^{\otimes2}$ and the volume contributes
+$u\,du\wedge db$. The radial integral against $du/u$ has
+modulus $2\pi$ and is independent of the cutoff. For $U=1$
+the angular integrals kill all but $dp_2^{\otimes2}$, with
+\[
+        \left|\int_{\C}\frac{d\bar b\wedge db}{(1+|b|^2)^4}\right|
+                         =2\pi/3 .
+\]
+Thus $|M(w_1)|=4\pi^2/3$. The map
+$\widehat w_U\mapsto M(w_U)$ intertwines spatial rotations
+and is a multiple of an isometry by irreducibility. Divide
+by its positive norm and extend by the identity on relative
+tensors to obtain a unitary identification $\Po\simeq\mathcal V$.
+Write
+\[
+                          d_\zeta=\|\widehat w_1\|_2^2 .
+\]
+
+\begin{proposition}\label{bilinear}
+Under this identification there is a scalar $\eta$ of modulus
+one such that for $f,h\in\mathcal V$,
+\begin{equation}\label{pair}
+     \mathcal S(Bf,Bh)=\eta\,a_\zeta [f,Th]_0,\qquad
+     a_\zeta=\frac1{16}\,\frac43\,
+                       \frac{(4\pi^2/3)^2}{d_\zeta}.
+\end{equation}
+\end{proposition}
+\begin{proof}
+Write $U_f,U_h$ for the marked sums using the pullbacks just
+described, and $J_f,J_h$ for their differentials. We may restore
+both differentials in the pairing, since each is closed and the
+difference from its harmonic projection is in the closure of
+the exact forms. With a compact cutoff $\psi_L$ equal to one
+inside radius $L$ and zero beyond $2L$, Stokes gives
+\begin{equation}\label{boundary}
+  \mathcal S(Bf,Bh)=-\frac1{16}\lim_{L\to\infty}
+      \int\frac{\Omega^2}{2}\wedge\db\psi_L\wedge[U_f,J_h].
+\end{equation}
+The left hand integral before integration by parts converges
+by Cauchy--Schwarz.
+
+Use the same cutoff for both inputs. When the internal pair
+is sufficiently far apart take the product of radial cutoffs
+in the two distances from the singleton, with fixed large
+transition radii. This choice is smooth wherever it varies in
+this region and has bounded derivative by the marked metric
+estimate. Interpolate to the original cutoff for bounded
+internal separation. The difference satisfies the same bounded
+relative volume estimate. On the outer shell we may use
+$\psi_L=\psi((|p|^2+|r'|^2)/L^2)$, smoothing it near the
+diagonals where $J_h$ vanishes. Indeed, when a pair is very
+close only the distant singleton has nonzero cutoff and its
+cutoff is constant there.
+
+Where $J_h$ contributes on this shell, exactly one pair is in
+a fixed separation annulus and both other distances are of
+order $L$. Take the short pair to be $12$. The term of $U_f$
+for this pair has cutoff one. Its two other terms are $O(L^{-3})$
+in constant frames, since each of the three covectors of $w_U$
+costs an inverse distance. The differential $J_h$ consists of
+the other two markings with the same cutoff derivative
+$\db\chi_0(p)$ and is itself $O(L^{-3})$. Discarding the two
+small terms of $U_f$ costs $O(L^{-3})$ after integration, since
+the volume is $O(L^4)$ and $|d\psi_L|=O(L^{-1})$.
+
+For either remaining marking in $J_h$ its internal argument
+is $cp+sr'$. The factor $\db\chi_0(p)$ and the antiholomorphic
+form of $U_f$ already occupy both $p$ directions. In the
+coefficient functions and antiholomorphic differential of
+the other form replace $cp+sr'$ by $sr'$. After $r'=L\xi$
+the angular functions are smooth on a fixed annulus, so this
+costs $O(L^{-1})$ in the integral. The outer cutoff may likewise
+be taken to depend only on $|r'|^2/L^2$. Crucially, the
+\emph{holomorphic coefficient indices} still transform by the
+full rotation \eqref{jacobi}. In constant frames their two
+inverse powers of the radial coordinate give a factor $s^{-2}$,
+since the antiholomorphic angular differential is unchanged
+under constant dilation. The two integrals left in
+\eqref{boundary} are the ordered moments, with opposite cutoff
+directions.
+
+The first tensor lies in $\mathcal V$, so the second rotation
+is compressed to $T$ in the pairing. Both signs of $s$ give
+the same result. The three short pairs and two other markings
+cancel the degree six of the ordered cover. The changes of
+coordinates preserve holomorphic volume. All signs from the
+order of the differential forms and the two radial integrations
+are common to the coefficient degrees. Since $s^{-2}=4/3$,
+the two moment norms give \eqref{pair}.
+\end{proof}

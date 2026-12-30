@@ -1,0 +1,143 @@
+\section{The normalization on the Hilbert square}\label{normalization}
+
+It remains to compute the squared norm $d_\zeta$ of the harmonic
+projection of $w_1$. Using the norm of the pullback itself would
+give an incorrect answer. We compute all three projections at
+once in order to reduce the minimization to one variable.
+
+\begin{lemma}\label{norm}
+In the conventions of Section~1,
+$d_\zeta=\pi^2/(9\zeta)$.
+\end{lemma}
+\begin{proof}
+First take $\zeta=1$. On $T^*\PP^1$ use the base coordinate
+$b$ and fibre coordinate $w$ for the covector $w\,db$. Put
+\[
+ h=1+|b|^2,\quad P_0=db/h,\quad
+ L_0=h(dw+2w\bar b\,db/h),\quad W_0=hw,\quad
+ u=|W_0|^2,\quad R=\sqrt{1+4u}.
+\]
+The metric and real volume are
+\begin{equation}\label{EH}
+      R|P_0|^2+R^{-1}|L_0|^2,\qquad d^2b\,d^2w .
+\end{equation}
+To check the scale, use $B_2=bB_1$ with
+$w=\tr B_1^2/2$. At $b=0$ one can take
+\[
+ I=(\sqrt2,0)^t,\qquad
+ B_1=\begin{pmatrix}0&w/a\\ a&0\end{pmatrix},
+ \qquad a>0,\qquad a^2-|w|^2/a^2=1 .
+\]
+Varying $b$ there is horizontal with squared length
+$a^2+|w|^2/a^2=R$. The mixed term is zero by the stabilizer
+combining base and fibre rotations. The reduced symplectic
+form is $dw\wedge db$ by taking the trace, so the other
+coefficient is $R^{-1}$. Spatial rotations transport these
+two directions to the coframe in \eqref{EH}.
+
+Write
+\[
+ A_U=\overline{U(b)}/h,\qquad D_1=\overline{U'(b)}-2b A_U .
+\]
+In this proof juxtaposition of coefficient covectors denotes
+the symmetric product with the factor $1/2$ in a mixed term.
+Thus $w_U=A_U\bar P_0 P_0^2$. Look for its harmonic projection
+in the form
+\begin{equation}\label{ansatz}
+      \alpha_U=w_U+\db\big(F\bar W_0 A_U P_0L_0+
+                                   G\bar W_0^2 D_1 L_0^2\big)
+\end{equation}
+with $F,G$ real functions of $u$. Under a spatial change of
+coordinate $P_0$ acquires a phase, $L_0,W_0,A_U$ the inverse
+phase and $D_1$ is unchanged when $U\partial_b$ is transported
+as a vector field. Thus the formula is global.
+
+Here is why two functions suffice to test the adjoint equation.
+The family is equivariant under spatial rotations and invariant
+under fibre rotations. At $b=0$, $w\ne0$, the stabilizer rotating
+$b$ and keeping $w$ fixed acts on the three covectors
+$P_0^2,P_0L_0,L_0^2$ in the symmetric square with weights
+$2,1,0$. The three coefficients of a quadratic vector field
+give weights $1,0,-1$ up to duality. Only $1,0$ match, each
+once. The two terms inside the parentheses of \eqref{ansatz}
+realize these two independent maps, with fibre powers fixed
+by fibre invariance. Thus arbitrary complex variations of $F,G$
+supported in $0<u<\infty$ exhaust the equivariant test families
+there. In particular we may test against $\db^*\alpha_U$ times
+an invariant annular cutoff, summed over an orthonormal basis
+of quadratics. The adjoint takes values in the symmetric square
+since the splitting is parallel.
+
+Put $X=uF$, $Y=u^2G$. For $U=a_0+a_1b+a_2b^2$ write
+$A_i=\bar a_i$. At $b=0$ the components of $\alpha_U$ are
+\[
+\begin{array}{c|ccc}
+   &P_0^2&P_0L_0&L_0^2\\ \hline
+ \bar P_0 &(1+2X)A_0 &(X+4Y)A_1\bar w/u&2Y A_2\bar w^2/u^2\\
+ \bar L_0 &0&\dot X A_0&\dot Y A_1\bar w/u
+\end{array}
+\]
+where dots denote $u$ derivatives. The terms $2X,4Y$ come
+from $\partial_{\bar b} L_0=2w\,db$ at this point.
+
+Sum the squared norms for $U=1,\sqrt2 b,b^2$, orthonormal
+for the invariant metric on binary quadratics. The sum of
+the pointwise squared norms depends only on $u$. Changing
+variables from $w$ to $W_0$ gives sphere measure $d^2b/h^2$
+of mass $\pi$, and fibre measure $\pi\,du$ after angle
+integration. With primes denoting $R$ derivatives and
+$D_0=R^2-1$, the total squared norm divided by $\pi^2$ is
+\begin{equation}\label{energy}
+ \int_1^\infty\left\{
+ \frac{(1+2X)^2}{2R^2}+\frac{2(X+4Y)^2}{D_0}
+ +\frac{32R^2Y^2}{D_0^2}+(X')^2+\frac{16R^2}{D_0}(Y')^2
+                 \right\}\,dR .
+\end{equation}
+For complex variations use modulus squares. The stationary
+equations at a real solution are
+\[
+ X''=\frac{1+2X}{R^2}+\frac{2(X+4Y)}{D_0},\qquad
+ \left(\frac{16R^2}{D_0}Y'\right)'=
+              \frac{8(X+4Y)}{D_0}+\frac{32R^2Y}{D_0^2}.
+\]
+Substitution gives the solution
+\[
+           X=-\frac{R-1}{3R},\qquad
+           Y=\frac{(R-1)^2}{24R^2}.
+\]
+Since $R-1=4u/(R+1)$, $F,G$ are smooth at zero. Thus
+$\alpha_U$ is closed and coclosed everywhere. The integrand
+in \eqref{energy} becomes
+\[
+ \frac{2}{9(R+1)^2}-\frac1{18R^2}+\frac4{9R^3}+\frac1{6R^4},
+\]
+of integral $1/3$. In particular the forms are square-integrable.
+They have the prescribed ordinary classes by \eqref{ansatz},
+so injectivity at the lowest weight identifies them with the
+harmonic projections. By spatial invariance the three integrated
+norms are equal, giving $d_1=\pi^2/9$.
+
+Scaling the matrix data by $\sqrt\zeta$ multiplies the metric
+by $\zeta$ and sends $w$ to $\zeta w$, leaving the tangential
+representative unchanged. The volume gains $\zeta^2$ and the
+three covectors in the squared norm give $\zeta^{-3}$. Thus
+$d_\zeta=d_1/\zeta$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{triple}]
+Proposition~\ref{bilinear}, Corollary~\ref{actual} and
+Lemma~\ref{norm} give
+\[
+          B^*B=\frac1{16}\frac43
+                \frac{(4\pi^2/3)^2}{\pi^2/(9\zeta)}\,|T|
+               =\frac{4\pi^2\zeta}{3}|T|.
+\]
+Taking absolute values in \eqref{table} and multiplying by
+$4\zeta/3$ gives \eqref{five} at $\zeta=1$ and its stated scaling.
+The same corollary proves the assertion about the eleven lifts.
+\end{proof}
+
+In particular the twelve spatially invariant forms give eleven
+exact zeros and one eigenvalue asymptotic to $7\zeta t^2/12$.
+For a unit vector on the remaining line the least squared norm
+of a primitive on $B_R$ is asymptotic to $6R^4/(7\zeta)$.

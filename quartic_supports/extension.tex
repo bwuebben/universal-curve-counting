@@ -1,0 +1,209 @@
+\section{Extending the class of a point}\label{sec:extension}
+
+Fix $s\ne0$ and let $p:S\to C$ be the smooth double cover
+$x^2=sG$. We want a point over $(s,0)$ through which some
+nearby line bundles on the fourfold covers specialize. To
+push its class into the vanishing cycles it will be useful
+to have smoothness of $X$ at the point. A line bundle on the
+reduced double alone has the wrong rank. We use a rank-two
+bundle there and give it a nonzero nilpotent second field.
+
+\subsection{Modifying a line bundle at one point}
+On $S$ put
+\[
+       A=p^*L^2,\qquad B'=p^*M,\qquad K_S=A B'.
+\]
+Here $g(S)=4$, $\deg A=4$ and $\deg B'=2$. By
+$p_*\OO_S=\OO_C\oplus L^{-1}$ and \eqref{eq:general},
+\[
+         h^0(A)=h^0((B')^2)=1,\qquad h^0(B')=0 .
+\]
+Choose $q\in S$ off the divisor of $p^*H$. When $t\ne0$ either
+point over $q$ on the fourfold cover can be subtracted from a
+line bundle. The two choices are interchanged as $t$ goes around
+zero. Making this subtraction in a family will give the required
+multisection.
+
+Let $F$ be a line bundle of degree one on $S$ and put $J=FB'(-q)$.
+Choose $F$ so that $\det p_*(F\oplus J)=\Lambda$. Varying $F$
+changes the determinant by the square of the norm, a surjection
+on Jacobians. Consider the pair
+\begin{equation}\label{eq:nil}
+          E'=F\oplus J,\qquad
+          y|_F=0,\qquad y|_J:J\lhook\joinrel\longrightarrow FB'.
+\end{equation}
+The only invariant line over the function field of $S$ is given
+by $F$, whose pushforward has degree zero on $C$. Every
+$x$-invariant subbundle corresponds to a submodule on $S$, so
+\eqref{eq:nil} gives a stable triple. In fact the underlying
+bundle on $C$ is unstable, since $p_*J$ has rank two and degree one.
+
+\begin{lemma}\label{lem:boundary}
+Over a small bidisk of $Z$ about $(s,0)$ the map
+$(s',z)\mapsto(s',z^2)$ lifts to the smooth nine-dimensional
+locus of $X$, taking $(s,0)$ to \eqref{eq:nil}.
+\end{lemma}
+
+\begin{proof}
+First fix $s$ and set $t=z^2$. Choose $c\in B'|_q$ with
+$c^2=p^*H(q)$. On $FB'\oplus F$ take the field
+\[
+             y(u,v)=(z^2p^*H\,v,u).
+\]
+Modify this bundle by taking the kernel of
+\begin{equation}\label{eq:eigen}
+            (u,v)\longmapsto u(q)+zc\,v(q)\in FB'|_q .
+\end{equation}
+This is a quotient along the divisor $\{q\}\times\Delta_z$
+of the product of $S$ with the parameter disk. The kernel is a
+vector bundle with determinant $F^2 B'(-q)$ on each fibre.
+The quotient intertwines $y$ with multiplication by $zc$, since
+\[
+      z^2p^*H(q)v(q)+zc\,u(q)=zc\big(u(q)+zc\,v(q)\big).
+\]
+Hence the kernel inherits the field. At zero we recover
+\eqref{eq:nil}, in the reverse order of the summands.
+For $z\ne0$ the original pair is the pushforward of the pullback
+of $FB'$ to the double cover of $S$. The quotient is evaluation
+at the point over $q$ with $y=zc$. The modified line has degree
+$2\cdot3-1=5$. Its pushforward is stable and has the prescribed
+determinant. Scaling $x$ by a local square root of $s'/s$ now
+gives the lift over the bidisk.
+
+It remains to prove smoothness at the special point. The family
+places it in the closure of the smooth ninefold of
+Lemma~\ref{lem:smooth}. We need only bound its tangent dimension
+from above.
+
+A map $E'\to E'\otimes A$ commuting with $y$ has equal diagonal
+entries and zero lower entry, as one sees over the function
+field. Its upper entry belongs to $H^0(AB'^{-1}(q))$. The line
+bundle has degree three on a curve of genus four, so
+\begin{equation}\label{eq:zero}
+        h^0(AB'^{-1}(q))=h^0((B')^2(-q))=0
+\end{equation}
+by duality and Riemann--Roch. The same choice of $q$ that
+separated the two evaluations in \eqref{eq:eigen} has killed
+the extra tangent direction. The commuting space consists of
+the single scalar direction $H^0(A)$.
+
+Write $\mathcal T$ for the sheaf of the pair on $Y=\Tot_S B'$.
+Its self-Ext groups on $Y$ are the hypercohomology of
+\[
+        \mathcal End(E')\xrightarrow{[y,-]}
+                 \mathcal End(E')\otimes B' .
+\]
+Indeed the resolution by pullbacks of $E'\otimes (B')^{-1}$
+and $E'$ has differential the fibre coordinate minus the field.
+The complex has Euler characteristic $-8$. Its zeroth
+hypercohomology has dimension one by stability, and its second
+is dual to the commuting space above since $K_S=AB'$. Thus
+$\dim\Ext^1_Y(\mathcal T,\mathcal T)=10$.
+
+First order deformations of the sheaf in the threefold are
+again finite over $C$ and push forward to bundles. Indeed the
+support stays in an infinitesimal thickening of a finite scheme
+over $C$, and the flat pushforward deforms a bundle. We may
+therefore compute the tangent space before fixing the determinant
+by self-extensions in the threefold.
+
+The surface $Y$ is the divisor $x^2=sG$ in
+$V_0=\Tot_C(L\oplus M)$ with normal bundle pulled back from
+$A$. The change of rings sequence begins
+\[
+ 0\longrightarrow\Ext^1_Y(\mathcal T,\mathcal T)
+ \longrightarrow\Ext^1_{V_0}(\mathcal T,\mathcal T)
+ \longrightarrow\Hom_Y(\mathcal T,\mathcal T\otimes A).
+\]
+This follows by truncating the derived restriction of $\mathcal T$
+to $Y$, whose terms in degrees $-1,0$ are $\mathcal T\otimes A^{-1}$
+and $\mathcal T$. The last Hom space has dimension one by
+\eqref{eq:zero}. Tensoring by lines from $C$ varies the determinant
+by fourth powers, so fixing it removes two tangent dimensions.
+The upper bound is $10+1-2=9$, as required.
+\end{proof}
+
+What fails if $q$ lies on the divisor of $p^*H$? Then $c=0$,
+so the two evaluations coincide even when $z\ne0$. Both dimensions
+in \eqref{eq:zero} now equal one. The commuting space
+has dimension two and the surface already gives eleven tangent
+directions. Scaling $x$ adds another, since it changes the
+equation $x^2=sG$ to first order. Even after fixing determinant
+the tangent dimension is at least ten.
+
+\subsection{From a multisection to a morphism}
+We describe the Gysin map with its support. Write $\Omega$ for a
+neighborhood in $B$ whose intersection with $Z$ is a small
+bidisk as above, and $X_\Omega=f^{-1}(\Omega)$. Suppose $V'$ is smooth of
+dimension $n$, proper over the bidisk, and $g:V'\to X_\Omega$ over
+$\Omega$ has image in the smooth nine-dimensional locus with trivialized
+pullback of the orientation line. The map is proper to $X_\Omega$,
+since the bidisk is closed in $\Omega$ and $X_\Omega$ is separated over $\Omega$.
+Duality gives
+\[
+           g^!\Phi=\Q_{V'}[2n-9].
+\]
+For $\alpha\in H^i(V',\Q)$ pull back the constant sheaf of
+the bidisk, extended by zero to $\Omega$, and multiply by $\alpha$.
+Since $\Q_{V'}[2+i]=g^!\Phi[11-2n+i]$, the counit
+$Rg_*g^!\Phi\to\Phi$ followed by pushforward to $\Omega$ and
+averaging over $\Gamma$ gives
+\begin{equation}\label{eq:gysin}
+ \cS|_\Omega\ \longrightarrow\
+ R(fg)_*\Q_{V'}[2+i]\ \longrightarrow\
+ \cK|_\Omega[11-2n+i].
+\end{equation}
+Thus in perverse degree zero we obtain a map from $\cS|_\Omega$
+to $\cP_{11-2n+i}|_\Omega$. On a general fibre this is the usual
+Gysin push of the insertion. This can be checked over a smaller
+open where the source is smooth over the base and the map is
+between smooth families over the plane, by fibrewise duality.
+The construction gives a morphism on the full neighborhood
+even where other spectral families meet the plane.
+
+Apply \eqref{eq:gysin} with $n=2$ to the surface of
+Lemma~\ref{lem:boundary} and $i=0$. The orientation
+trivialization over $st\ne0$ extends on the source, since the
+inclusion of the complement of a proper analytic subset of a
+smooth connected manifold surjects on fundamental groups.
+On a general fibre the result is twice the point class.
+The common trivialization gives the same
+sign on every sheet. Tensor translations act trivially on the
+cohomology of the Prym, so averaging leaves this class unchanged.
+
+\begin{proposition}\label{prop:point}
+The classes $\theta^p$, $0\le p\le7$, give morphisms
+$\cS\to\cP_{2p-7}$ on $B$ after fixing the trivialization over
+$Z^\circ$.
+\end{proposition}
+\begin{proof}
+The point class is proportional to $\theta^7$. The preceding
+construction therefore extends $\theta^7$ locally across the
+punctured $s$-axis as a map to $\cP_7$, after rescaling.
+Apply the inverse of $\ell^7$ in \eqref{eq:HL} to obtain the
+unit in $\cP_{-7}$, and then $\ell^p$ to obtain $\theta^p$.
+Repeating the construction with the two covers exchanged
+extends the same powers across the punctured $t$-axis.
+
+These maps agree wherever they overlap. Indeed their values
+on the smooth open agree and a map from the shifted constant
+sheaf of a connected smooth surface to a perverse sheaf is
+determined on any dense open of the surface. Its kernel, if
+nonzero, is the entire simple source. This argument applies to
+each connected piece of the overlap. Morphisms of perverse
+sheaves glue in the analytic topology \cite[Theorem~2.7(i), \S2.6]{bbdjs}.
+We obtain a map away from $o$, taking the zero map off $Z$. Lemma~\ref{lem:hole} extends it uniquely over $o$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:split}]
+Dualize the morphism for $\theta^{7-p}$ to obtain a map back
+to $\cS$. The composite on the plane is a scalar. On $Z^\circ$
+it is nonzero since $\int_{P_D}\theta^7\ne0$. Rescaling gives
+a retraction.
+\end{proof}
+
+In particular $\cD(\cP_{-7})$ contains the copy of $\Q$ in
+\eqref{eq:opening}, with the shift by two. Proposition~\ref{prop:passage}
+gives a supported class in degree $-7$ with zero ordinary class
+and no compact lift. For this conclusion one needs just the
+multisection, without any translations of it.

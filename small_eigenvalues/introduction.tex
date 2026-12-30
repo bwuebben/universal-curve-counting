@@ -1,0 +1,263 @@
+\section{Introduction}
+
+Let $h$ be a nonzero square-integrable Dolbeault harmonic form on a complete
+K\"ahler manifold. Suppose that $h=\db v$ for a smooth form $v$.
+Every such $v$ has infinite norm. Indeed, a square-integrable
+primitive would give $\|h\|^2=(\db^*h,v)=0$. How much of this
+infinite norm is forced on us inside a ball of radius $R$? We are
+free to choose a different primitive on each ball.
+
+On the Hilbert schemes considered here the growth of this least
+norm can be read from the spectrum of a Laplacian. Let $\mu$ grow quadratically at infinity and put
+\[
+ Q_t=e^{-t\mu}\db e^{t\mu},\qquad
+ \Delta_t=Q_t^*Q_t+Q_tQ_t^*,\qquad t>0 .
+\]
+Multiplication by $e^{-t\mu}$ takes $h$ to a $Q_t$-closed form
+which tends to $h$ in norm. If the $L^2$ norm of $v$ on balls
+grows at most polynomially in their radius, then
+\[
+                  e^{-t\mu}h=Q_t(e^{-t\mu}v).
+\]
+Thus we have approximated a harmonic form by forms orthogonal to
+\emph{every} harmonic form of the deformed complex. Where in the
+spectrum have they gone?
+
+On the centred Hilbert scheme of three points in $\C^2$, take
+the complete hyperk\"ahler quotient metric and the tensor square of
+the exterior algebra of the holomorphic cotangent bundle. In
+antiholomorphic degree two and scalar weight zero, normalized
+below, there are $59$ square-integrable harmonic forms. Only
+eleven independent ordinary classes survive \cite[Theorem~1.2]{O}.
+What happens to the other $48$?
+
+For the moment map of scalar rotation we find exactly eleven
+zero modes for small $t$. Forty-eight eigenvalues tend to zero
+quadratically in $t$. The next eigenvalue in this degree and
+weight is asymptotic to $t$. At real level $\zeta=1$ the $48$ positive
+eigenvalues of order $t^2$, divided by $t^2$, have the following
+limits
+\begin{equation}\label{five}
+\begin{array}{c|ccccc}
+ \text{limit}&4/3&2/3&7/12&1/3&1/12\\ \hline
+ \text{multiplicity}&5&19&1&15&8 .
+\end{array}
+\end{equation}
+Among ordinarily exact unit harmonic forms, the largest leading coefficient
+of the least squared norm of a primitive is sixteen times the
+smallest. The more costly primitive gives the \emph{smallest} of these five numbers.
+
+\subsection{The relative volume}
+Why does $t^2$ occur? Separate one point from the other two.
+In the coordinate $z$ of relative displacement, in orthonormal
+units, a harmonic form of zero ordinary class admits a primitive
+whose leading term $p$ in mean square is constant in $z$.
+The value of this constant is itself
+a form on the centred Hilbert scheme of the pair, with extra
+constant covectors in the relative directions. The two volumes
+which enter the answer are
+\begin{equation}\label{volumes}
+ \int_{|z|<R} dz=\frac{\pi^2}2R^4,\qquad
+ \int_{\C^2}e^{-t|z|^2}\,dz=\frac{\pi^2}{t^2},
+\end{equation}
+where $dz$ denotes real volume.
+
+Why could another primitive not cancel this constant far out?
+A period at infinity constructed in \cite[\S2]{O} fixes its
+spherical average. More precisely, after testing in the pair
+variables, the average over a large relative sphere is determined
+up to an error bounded by the tail of a square-integrable dual
+form. Hence the constant already has the least possible norm
+to leading order. The same estimate works for a sequence of
+primitives whose differentials converge only weakly. This last
+freedom is essential for the spectral question.
+
+On harmonic forms $h$ of zero ordinary class we thus have two
+quadratic forms, $\|h\|^2$ and $\|p\|^2$, where $p=B^{-1}h$
+in the notation of \eqref{product} below. Take a unit vector
+in a common orthogonal basis and write $\|p\|=1/b$. Fix $\sigma>0$.
+To fit a fraction $x$ of the harmonic form by a
+differential, charge the squared error and $t^2/\sigma$ times
+the Gaussian squared norm of the primitive. By \eqref{volumes}
+the limiting minimum is
+\[
+ \min_{x\in\C}\left\{|1-x|^2+
+               \frac{\pi^2}{\sigma b^2}|x|^2\right\}
+        =\frac{1}{1+\sigma b^2/\pi^2}.
+\]
+In Section~\ref{variation} we obtain this minimum as the limit
+of the resolvent formula \eqref{minimum}. We shall prove that
+$b^2/\pi^2$ is the leading coefficient of an eigenvalue.
+
+\subsection{The operator and the weight}
+Let $X_m$ be the fibre over zero of the sum map
+$\Hilb^m(\C^2)\to\C^2$, and put $N=m-1$. Its complex dimension
+is $2N$. We use the hyperk\"ahler quotient at real level $\zeta>0$
+and complex level zero. In the matrix description of
+\cite[\S2]{Car}, with the normalization of \cite[(10)]{D},
+the data are trace-free commuting matrices $B_1,B_2$ and a
+cyclic vector $I$ satisfying
+\[
+             [B_1,B_1^*]+[B_2,B_2^*]+II^*=\zeta\,1
+\]
+modulo the unitary group. Use the real Euclidean trace metric
+upstairs, its quotient metric and Riemannian volume downstairs.
+Set
+\[
+ \rho^2=\tr(B_1B_1^*+B_2B_2^*)+|I|^2,\qquad \mu=\rho^2/2 .
+\]
+Our sign for the moment map makes its gradient the real
+infinitesimal dilation. In a Euclidean complex coordinate
+$x+iy$ both $dx+i\,dy$ and $dx-i\,dy$ have Hermitian norm
+one in their respective cotangent spaces. Exterior monomials
+in distinct orthonormal covectors have norm one.
+
+Work over $\C$ with
+\[
+ E_m=\bigotimes_{\nu=1}^g\Lambda^\bullet\Omega^1_{X_m},
+ \qquad g\ge2 .
+\]
+There is no determinant twist. Give both coordinate functions on
+the plane weight one under the scalar circle. In total holomorphic
+exterior degree $d$ add $N-d$ to the pullback weight. We call
+the commuting $\SU(2)$ action on $\C^2$ the spatial rotations.
+Write $\K_{m,e}$ for the weight-$e$ part of the $L^2$ harmonic
+space at $t=0$. The full harmonic space is finite dimensional and
+concentrated in antiholomorphic degree $N$
+\cite[Proposition~3.1 and Theorem~5.1]{D}. Let
+\[
+       \kappa_{m,e}\colon\K_{m,e}\longrightarrow H^N(X_m,E_m)_e
+\]
+take the ordinary analytic Dolbeault class.
+
+For $m\ge3$ put $k=m-1$, $n_k=(g-1)\binom{k}{2}$ and
+\[
+              e_*=1-n_k,\qquad K=\K_{m,e_*},\qquad
+              A=\ker\kappa_{m,e_*},\qquad O=K\ominus A .
+\]
+By \cite[Theorem~1.1]{O}, $\kappa_{m,e}$ is an isomorphism for
+$e<e_*$ and is onto at $e_*$. The same theorem identifies its
+kernel at $e_*$ by the isomorphism
+\begin{equation}\label{product}
+ B\colon\Po=\K_{k,-n_k}\otimes
+       \bigotimes_{\nu=1}^g\Lambda^\bullet(\C^2)^*
+       \longrightarrow A\subset K .
+\end{equation}
+To form $Bp$ cut the product $p$ off near the collisions of
+the singleton with the other points, sum over choices of the
+singleton, apply $\db$ and project orthogonally to $K$.
+If $w$ is the singleton position minus the mean of the other $k$
+points, the flat metric is $(k/m)|dw|^2$. In \eqref{product} we
+use $z=\sqrt{k/m}\,w$ and send the standard relative covectors
+to $dz_1,dz_2$. Thus $B^*$ uses the internal harmonic metric
+times the Euclidean tensor metric on $\Po$, and the actual
+$L^2$ metric on $K$.
+
+\begin{theorem}\label{main}
+Let $m\ge3$, $g\ge2$ and $\zeta>0$. On the complete $L^2$ space
+of $E_m$-valued $(0,N)$-forms of weight $e_*$, the Laplacian
+of $Q_t=\db+t\db\mu\wedge$ has compact resolvent for $t>0$.
+For each $\sigma>0$, in operator norm as $t\downarrow0$,
+\begin{equation}\label{res}
+  (1+\sigma\Delta_t/t^2)^{-1}
+        \longrightarrow (1_K+\sigma BB^*/\pi^2)^{-1}P_K ,
+\end{equation}
+where $P_K$ denotes orthogonal projection.
+For all sufficiently small $t>0$ the first $\dim K$ eigenvalues
+consist of $\dim O$ zeros and $\dim A$ positive eigenvalues
+\[
+              \lambda_{\dim O+j}(\Delta_t)
+              =t^2\lambda_j(B^*B/\pi^2)+o(t^2),\quad 1\le j\le\dim A,
+\]
+in increasing order with multiplicity. The next eigenvalue is $t+o(t)$.
+The orthogonal projection onto $\ker\Delta_t$ tends in norm to
+$P_O$. The projections for distinct positive limiting coefficients
+tend in norm to the corresponding projections of $BB^*/\pi^2$ on $K$,
+extended by zero.
+\end{theorem}
+
+\begin{theorem}\label{ball}
+Let $B_R\subset X_m$ be given by $\sum_i|x_i|^2<R^2$ on the
+unordered spectral points $x_i\in\C^2$. For $h\in K$ let
+$M_R(h)$ be the infimum of $\|v\|_{L^2(B_R)}^2$ over smooth
+primitives $\db v=h$ on $B_R$, with no boundary condition.
+For $h\in A$,
+\begin{equation}\label{ballvalue}
+          \lim_{R\to\infty}R^{-4}M_R(h)
+                  =\frac{\pi^2}2\|B^{-1}h\|_{\Po}^2 .
+\end{equation}
+For $h\notin A$ no such primitive exists for large $R$.
+\end{theorem}
+
+In particular, if $C$ represents the limiting quadratic form
+on $A$ in the harmonic metric and $L=BB^*/\pi^2$ on $A$, then
+\[
+                              CL=\tfrac12\,1_A .
+\]
+The factor $1/2$ is the ratio of the two volume constants in
+\eqref{volumes}.
+
+\begin{theorem}\label{triple}
+For $m=3$ and $g=2$, the coefficients in Theorem~\ref{main}
+are those of \eqref{five} multiplied by $\zeta$. The harmonic
+projections of the eleven compactly supported lifts of
+\cite[Theorem~1.2]{O} give the unique minimum-norm lifts of the
+ordinary classes in weight zero.
+\end{theorem}
+
+\subsection{Two difficulties}
+Even an exact calculation of the resolvent between the old
+harmonic forms might miss an eigenform moving out to infinity.
+At distances of order $t^{-1/2}$ a configuration can separate
+into $l$ groups. A group of $m_i$ points uses $m_i-1$
+antiholomorphic differentials in its harmonic space. This
+leaves
+\[
+                    (m-1)-\sum_i(m_i-1)=l-1
+\]
+for the relative motion. A Gaussian Dolbeault oscillator has
+zero modes only in degree zero. Thus every genuine separation
+costs at least one oscillator unit. A single relative
+$d\bar z_1$ costs exactly one. Multiplication by $z_1$ restores
+the weight without raising the energy. To make this count exclude
+escape even at intermediate distances, we use the compactness
+theorem of \cite[Theorem~5.1]{D}. Sections~\ref{variation}
+and~\ref{escape} prove \eqref{res} and the gap. Section~\ref{zeros}
+determines the limit of the projection onto $\ker\Delta_t$
+at every fixed weight.
+
+The other difficulty concerns the number $7/12$. On three
+points a change of the chosen pair acts by a rotation of the
+two relative coordinates. A compression of this rotation was
+computed in \cite[\S8]{O} to decide whether certain poles extend.
+Here it enters a bilinear pairing of two harmonic forms.
+To read a norm from the pairing we must know that metric
+duality preserves $A$. There is one spatially invariant line in $A$, and all eleven
+ordinary classes are spatially invariant. Spatial symmetry alone
+allows the line to mix with all eleven. Composing metric duality
+with a conjugation that preserves exactness gives, up to phase,
+a linear involution on $K$. We compute its character by comparing
+equivariant traces of a function of the undeformed Dirac operator
+at small and large scales. On the twelve invariant dimensions
+the trace is twelve. Hence the involution fixes all of them.
+Sections~\ref{cross}--\ref{normalization} give the calculation.
+
+\subsection{Relation to earlier work}
+The exponential change of differential goes back to Witten
+\cite[(11)]{Wi}. On a tamed noncompact K\"ahler manifold,
+Braverman \cite[\S5]{Br} defines background Betti numbers by
+minimizing multiplicities over admissible deformations. Dorey
+and Zhao \cite[pp.~4, 7 of the arXiv version]{DZ} use the
+moment-map Dolbeault differential on a resolution in their
+study of supersymmetric quantum mechanics. Their Hilbert
+scheme calculation concerns an equivariant index. We keep the
+resolution fixed and let the coefficient of the moment map
+tend to zero. At $t=0$ even in the weight of Theorem~\ref{main},
+zero belongs to the essential spectrum. The separated forms
+constructed from \eqref{firstoscillator} below have unit norm
+after normalization, tend weakly to zero and have undeformed
+Dirac norm tending to zero. Thus one cannot apply perturbation
+theory for an isolated eigenvalue. The location of the positive
+spectrum requires
+both metrics in \eqref{product}. Neither the ordinary dimension
+nor the harmonic character determines their ratio.

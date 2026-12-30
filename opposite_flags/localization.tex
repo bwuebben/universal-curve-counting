@@ -1,0 +1,213 @@
+\section{Localization with the two supports}\label{sec:loc}
+
+Scale the fields with weights $\lambda,-\lambda$, writing
+$\lambda$ also for the equivariant first Chern class. There
+are two useful ways to compute a pairing of \eqref{dual}.
+For two line flags we localize. When one flag is trivial we
+can integrate out its field instead.
+
+\subsection{The fixed intersection}
+Suppose that $S,S'$ are the two smooth sources and that
+$S_0,S'_0$ lie over the same fixed ambient component $Y_0$.
+Use the corresponding maps on $Y_0$ for $f|_{Y_0}$. Multiply
+their pairing by the class
+\begin{equation}\label{normal}
+                 \frac{e(N_{Y_0/Y})}
+                 {e(N_{S_0/S})e(N_{S'_0/S'})}
+\end{equation}
+inside the integral, with all classes pulled back to the
+correspondence. The sum gives the original pairing after
+inverting $\lambda$. When the fixed function is zero the
+prescription means the ordinary refined intersection over
+$Y_0$, equivalently the product of the two pushforwards.
+We justify the formula since the ambient flag maps need not
+be proper and the stable critical locus need not be smooth.
+
+First consider the fixed embeddings. Work on the framed smooth
+space, with effective frame group $G$. Delete the unwanted
+critical locus and restrict to the open on which the orbit
+differential is injective. This includes the stable critical
+part. The image of $\mathfrak g$ is now a subbundle of the
+tangent bundle. Set the torus vector field equal to zero
+modulo this subbundle. On the resulting closed scheme there
+is a unique infinitesimal change of frame compensating the
+field, regular by inversion of an orbit minor.
+
+At each such point the connected stabilizer in $G\times\GG$
+projects isogenously to $\GG$. Indeed the kernel is finite
+and the differential surjects. Thus the compensating element
+is semisimple with rational weight differences. Only finitely
+many conjugacy classes occur, since the image in the adjoint
+quotient is constructible and contained in a countable set.
+For the local scheme structure take a slice transverse to
+the frame orbit invariant under the compensating torus cover.
+Analytically one can linearize its compact circle by averaging
+a coordinate map with identity differential and take an
+invariant complement. The action map from the group times the
+slice is locally invertible at the identity. On the slice the
+equation modulo orbit directions is the vanishing of the
+combined vector field, hence cuts out exactly the weight-zero
+subspace. This proves smoothness. For each grading the quotient
+is the fixed presentation modulo its centralizer, by taking
+the fibre of the compensating element over a representative
+of its orbit. In particular the normal is the moving tangent
+\emph{modulo the moving orbit}. The same construction applies
+to the two sources. Along inverse critical support the gradings
+agree by uniqueness, and the effective stabilizers are trivial.
+The critical scheme of the restricted function is the fixed
+critical scheme, since an invariant function has zero moving
+differential there.
+
+Now restrict the ordinary equivariant unit of $S$ to the inverse
+critical set $C_S$. There it equals the sum of the restrictions
+of the Gysin images of $1/e(N_{S_0/S})$ after localization.
+Indeed self-intersection gives equality on the fixed set,
+and concentration applies on $C_S$, a flag incidence over
+the stable space. One can use the long exact sequence and
+the finite stabilizers of the circle off the fixed set to
+see this last assertion. This suffices because the target
+of \eqref{dual} is supported on $C_S$. By closed adjunction
+the map out of the constant complex factors through restriction
+to $C_S$. Thus we can make the substitution on both sources.
+
+By functoriality the maps from the fixed sources now factor
+through the vanishing cycles of the fixed ambient space.
+The middle composite is pushforward for the fixed embedding
+followed by restriction. It is multiplication by the numerator
+of \eqref{normal}, the closed embedding formula of
+Davison \cite[Proposition~2.16]{dav}. To keep supports in
+this argument, apply shifted vanishing cycles to the ordinary
+Thom map followed by restriction. Proper commutation for
+the closed embedding and duality give these two maps, and
+the composite is the normal Euler operation. These constructions
+descend on the smooth frame presentations. Only pushforward
+on critical support was used. In particular an isomorphism for
+arbitrary pullback of vanishing cycles is unnecessary.
+
+Before localization the intersection has proper support, so
+its equivariant integral is a polynomial in $\lambda$. We will
+use the vanishing of a negative-degree integral to fix four
+signs at once.
+
+\subsection{The normalization at the zero field}
+Put $N=SU_C(3,\Lambda)$. At $N$ all field directions move and
+the two trivial sources are opposite axes. We use the common
+pairing convention in which
+\begin{equation}\label{bb}
+ \langle P b_L,Q b_M\rangle=\int_N PQ
+\end{equation}
+for universal polynomials of complementary degrees, putting
+the first insertion first. In fact the supports of these
+sources meet only at $N$ and the moving factors cancel.
+The zero-field incidence for a line $A$ is the smooth space
+of nonsplit extensions
+\[
+             0\longrightarrow A\longrightarrow E
+                    \longrightarrow F\longrightarrow0 ,
+             \qquad \rk F=2,\quad\deg F=1 .
+\]
+Here $F$ is stable, since a positive line in $F$ lifts to
+a positive plane in $E$. Conversely a positive subbundle of
+such an extension must split it, by considering its image in
+$F$ and its intersection with $A$. Denote this sevenfold by
+$\mathcal P$ and its map to $N$ by $p$.
+
+Write $[D_1,D_2]=\Rgam(C,D_1^\vee D_2)$, also in families,
+and $e_\lambda$ for Euler class with added weight $\lambda$.
+At $N$ replacing $b_L$ by the strict line source multiplies
+its inverse normal factor, before push along $p$, by
+\[
+                    e_\lambda(-[F,AL]) .
+\]
+Indeed the change in field coordinates replaces the dual polar
+parts of $\mathfrak n L$ by its meromorphic sections. The sign
+is $(-1)^{\rk W_{\mathfrak n}}=(-1)^{2n}$. For a second line
+$B$ the preserving source replaces the meromorphic quotient
+by dual polar parts. Dualizing the quotient resolution for
+$\Hom(B,E/B)L$ gives the factor
+$e_{-\lambda}(-[E/B,BM])$ with sign $(-1)^{2n+1}$, from the
+meromorphic rank of that quotient. Absorb this latter sign
+in $\gamma_M$. These are the row conventions in
+\eqref{omega}. Transposing the presentation interchanges the
+two rules. A simultaneous change of pairing convention and
+of one set of generators leaves these formulas unchanged.
+
+\subsection{One flag against a trivial flag}\label{sec:euler}
+We shall need the following version including insertions and
+excess. Consider the strict source for any flag, and pair
+against $b_M$, the axis $y=0$. In the single-field chart the
+answer is the integral against the localized Euler class of
+\begin{equation}\label{polarsection}
+           \partial v'=0\quad\text{in }W_{\mathfrak n}
+                    \quad(v'\in U_{\mathfrak n}).
+\end{equation}
+Use the stable open and include the insertion on the flag.
+The overall sign per flag is fixed by the zero-field calculation.
+For the line it is positive with the preceding convention.
+The rule holds equivariantly. Here and below a localized Euler
+class means the pullback with support of the Thom class by
+the section.
+
+To see the assertion, take the Gysin map from $y=0$ and
+then the restriction to the source, the adjoint of
+\eqref{dual}. First pull the entire $y$-bundle back to
+$U_{\mathfrak n}$ over the flag base. The ordinary zero-section
+Gysin map pulls back unchanged, since its normal coordinates
+have not changed. The natural map from pullback of vanishing
+cycles to vanishing cycles of the pullback identifies the
+composites. Indeed on the initial and final zero-function
+spaces this comparison is the identity on constant coefficients,
+and the intervening square is natural for the Thom morphism.
+Next project $W_0^\vee$ to $W_{\mathfrak n}^\vee$.
+The function uses only this last coordinate $y'$. Integration
+of the zero-section Thom class in the unused annihilator
+directions gives one, by multiplicativity for the short exact
+sequence of bundles.
+
+It remains to take the Gysin map from $y'=0$ for
+$\langle y',\partial v'\rangle$ and restrict back to that
+axis. Do this first for $\langle y',z\rangle$ on the direct sum
+of a bundle and its dual. The composite has support on $z=0$
+and is in the Thom degree. Its coefficient is determined on
+a fibre. For $xy$ one can work integrally. On the $x$-axis the
+nearby cycles map to $Rj_*\mathbb Z$ for the punctured axis
+$j$. This is an isomorphism also at zero, since $x$ winds
+once on the Milnor circle. The defining triangle thus gives
+the integral Thom map for the origin on the axis. Exchanging
+$x$ and $y$ acts by inversion on the circle. Taking products
+gives a unit up to sign.
+
+For the sign let a circle scale $z$ with weight one and $y'$
+with weight minus one on a fibre of the universal pair.
+Put $q=\rk W_{\mathfrak n}$. On forgetting supports and
+restricting to the origin, self-intersection of the axis
+$y'=0$ gives $(-\lambda)^q$ by \cite[Proposition~2.16]{dav},
+whereas the Thom class of $z=0$ gives $\lambda^q$.
+Thus the composite is $(-1)^q$ times the complex Thom class.
+For the line $q=2n$. In the transposed complex the corresponding
+rank is $2n+1$, accounting for the sign absorbed in $\gamma_M$.
+
+Now pull back along $z=\partial v'$. The $y'$ zero section
+again pulls back transversely. On the axis $y'=0$ write
+$i:Z\hookrightarrow U_{\mathfrak n}$ for the zero scheme of
+the section. Suppress common shifts. The naturality
+diagram on this axis has the form
+\[
+\begin{array}{ccccc}
+ \Q &\longrightarrow & K_{\rm pull} &\longrightarrow &\Q[2q]\\
+ \Vert &&\downarrow &&\Vert\\
+ \Q &\longrightarrow & K_{\rm sect} &\longrightarrow &\Q[2q].
+\end{array}
+\]
+The top middle term is the pullback of the universal vanishing
+complex on the axis, the bottom one the vanishing complex of
+the evaluation on the section, restricted to that axis.
+Both are supported on $Z$. Thus both right arrows factor
+functorially through $i_*i^!\Q[2q]$. In this factorization
+the upper composite is the pullback with support of the
+signed Thom class just computed, and hence so is the lower
+one, even when the equations are dependent. This is a global bundle calculation. It commutes
+with changes of frames, insertion by the projection formula,
+and the transposed presentation. For the line the zero-field
+moving factor of \eqref{polarsection} is exactly
+$e_\lambda(-[F,AL])$, as required.
