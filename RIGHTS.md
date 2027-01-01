@@ -1,6 +1,6 @@
 # Rights
 
-Copyright 2026 Bernd Johannes Wuebben. All rights reserved.
+Copyright 2026–2027 Bernd Johannes Wuebben. All rights reserved.
 
 The manuscripts, original calculation code, certificates and repository prose
 are made publicly available for reading and verification. No additional license

@@ -1,0 +1,122 @@
+\section{Reconstruction from codimension two}\label{sec:reconstruction}
+
+Theorem~\ref{main} uses intersection alone. We now allow the
+Fourier transform and the Lefschetz action, which lower the amount
+of data needed. All comparisons are under group isomorphisms of
+the underlying complex abelian varieties. We keep the class on
+$J$ throughout.
+
+\begin{theorem}\label{oneclass}
+For $g\ge3$ the following data on $J$ determine one another.
+\begin{enumerate}
+\item the single class $Z_2=[r^0](\st)_2$ in $\CH^2(J)_{\QQ}$,
+\item the Abel curve class $[C_o]$ in $\CH^{g-1}(J)_{\QQ}$,
+\item the distinguished zero $\st$.
+\end{enumerate}
+In particular $Z_2$ determines the principal polarization, the
+pointed tautological ring and the isomorphism class of $C$.
+\end{theorem}
+
+\begin{proof}
+By \eqref{low}, $\operatorname{cl}(Z_2)=4\theta^2/b^2$ in
+cohomology. Indeed $q_h$ are algebraically trivial, while $p_2$
+is odd under inversion. The square determines its ample root. If $\theta'^2=\theta^2$ then $(\theta'-\theta)(\theta'+\theta)=0$,
+and multiplication by the ample sum is injective on $H^2$ by
+hard Lefschetz for $g\ge3$. The polarization gives a unique
+symmetric divisor class in rational Chow, since two symmetric
+lifts differ by a two-torsion line bundle.
+
+Write $\mathcal D=\mathcal F\circ(p_1\cdot)\circ\mathcal F^{-1}$
+for the lowering operator. It is intrinsic once $\theta$ is known.
+With the conventions of \cite[Thms.~0.1 and 0.2]{polishchuk},
+$q_0=g$ and, for $n\ge1$,
+\[
+ \mathcal Dp_n=-q_{n-1},\quad \mathcal Dq_n=0,\qquad
+ \mathcal D(p_1q_1)=(1-g)q_1.
+\]
+Taking the odd part of \eqref{low} gives the cancellation
+\begin{equation}\label{odd-return}
+  Y=\frac b2(Z_2-\eps^* Z_2)=\frac{10}{b}p_1q_1-12p_2,\qquad
+  \mathcal D Y=(-10+12)q_1=2q_1 .
+\end{equation}
+Thus $Y$ recovers $q_1$ and then $p_2$. In particular it vanishes
+exactly when $p_2=0$.
+
+For classes $x,y$ put
+$\{x,y\}_{\mathcal D}=\mathcal D(xy)-x\mathcal D y-y\mathcal D x$.
+The second-order part of the same operator gives
+\begin{equation}\label{brackets}
+ \{p_2,p_n\}_{\mathcal D}=\binom{n+2}{2}p_{n+1},
+ \qquad \{p_2,q_n\}_{\mathcal D}=\binom{n+1}{2}q_{n+1}.
+\end{equation}
+These identities recover every $p_n,q_n$, including top
+codimension, with
+$[C_o]=\mathcal F^{-1}(\sum_{n=1}^g p_n)$.
+
+Conversely, given $[C_o]$, its cohomology class is
+$\theta^{g-1}/(g-1)!$ by Poincar\'e's formula. This determines the
+polarization. Indeed on the real tangent space the $(g-1)$st
+power of a positive Hermitian form gives its cofactor matrix,
+which determines the positive matrix by taking determinants and
+inverting. Fourier transform now gives all $p_n$, and
+$q_n=\mathcal D(q_1p_n)+q_1q_{n-1}$ with $q_1=-\mathcal Dp_2$
+by \cite[Remark~2 after Cor.~0.3]{polishchuk}.
+By \eqref{normalized} and \eqref{density} these data determine
+$F$ and hence $\st$. Finally $\st$ gives $Z_2$ by extraction.
+Corollary~\ref{torelli} finishes the proof.
+\end{proof}
+
+\subsection{How much of the marking survives?}
+
+\begin{corollary}\label{pointed}
+On a fixed $C$ of genus $g\ge2$, compare the zeros on
+$J=\Pic^0(C)$ by the identity. Then
+\[
+       \st(o)=\st(o')\quad\Longleftrightarrow\quad
+       \OO_C(o-o')\text{ is torsion}.
+\]
+For a very general $C$ of genus $g\ge3$, every group isomorphism
+to another Jacobian carrying $Z_2$ to the corresponding class
+is induced by a unique isomorphism of pointed curves.
+\end{corollary}
+\begin{proof}
+Let $D$ be the Fourier divisor class of $\OO_C(o-o')$.
+The change $\ell\mapsto\ell+\pi^*D$ gives
+$q_1'=q_1+bD$, $p_1'=p_1$, so $Z_1'-Z_1=2D$.
+The kernel is exactly torsion by autoduality. If $D=0$,
+all $p_h,q_h$ agree by \eqref{pq}, so the full zero agrees.
+In particular distinct Weierstrass markings on a hyperelliptic
+curve give the same zero.
+
+For the second assertion the polarization just recovered gives
+an isomorphism of curves by strong Torelli \cite[Thm.~12.1]{milne},
+up to a sign on the induced group isomorphism. A minus sign
+would identify the Abel curve with a translate of its inverse
+in rational Chow, hence also modulo algebraic equivalence.
+This contradicts Ceresa's theorem for a very general curve.
+It remains to exclude distinct points with torsion difference.
+
+For fixed order $n>1$ such points yield a degree-$n$ map to
+$\PP^1$ totally ramified over zero and infinity. Riemann--Hurwitz
+leaves total ramification $2g$ elsewhere, hence at most $2g+2$
+branch values. There are only finitely many covers up to
+isomorphism for fixed branch values and degree, by monodromy.
+The corresponding Hurwitz loci have dimension at most $2g-1$
+after quotienting by projectivities. Since $2g-1<3g-3$, removing
+their closures for all $n$ proves the assertion.
+\end{proof}
+
+There is also an exact description of the sign on special curves.
+On the same $C$ put $P=p_2-p_1q_1/b$. It is independent of $o$
+because $p_2'=p_2+p_1D$. For $g\ge3$ one has
+\[
+  \eps^*\st(o')=\st(o)
+ \quad\Longleftrightarrow\quad
+ P=0\ \text{and}\ K_C(-b(o+o'))\text{ is torsion}.
+\]
+Indeed the condition on $K_C$ says $q_1'=-q_1$ by restriction
+under the Abel map. The pullback on $\Pic^0$ is independent of
+the marking and is an isomorphism. Under this condition
+$p_2'=-p_2$ is equivalent to $P=0$. The necessity follows from
+\eqref{odd-return}, and the converse from \eqref{brackets} and
+the reconstruction of $F$.

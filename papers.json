@@ -977,16 +977,39 @@
       "author": "Bernd Johannes Wuebben",
       "orcid": "0009-0002-4588-3284",
       "date": "2026-12-29",
-      "revision_date": "2026-12-29",
+      "revision_date": "2027-01-01",
       "status": "Preprint",
       "pdf": "jacobian_zero/main.pdf",
-      "pages": 28,
-      "sha256": "076f38cebfb2d3e7cf6a8414ea1903050ae83a61e9ea294f183ee2b8f360494f",
+      "pages": 43,
+      "sha256": "9e7651f06cbd36e0977140ba8f6551c644a57201b66845527b8abdbb3e48e4bc",
       "doi": "10.5281/zenodo.25766668",
       "concept_doi": "10.5281/zenodo.25766668",
-      "version_doi": "10.5281/zenodo.25766669",
       "archive_url": "https://doi.org/10.5281/zenodo.25766668",
       "website_url": "https://bwuebben.github.io/papers/jacobian-stable-pair-zero/",
+      "version": "2.0",
+      "archive_history": [
+        {
+          "version": "1.0",
+          "revision_date": "2026-12-29",
+          "version_doi": "10.5281/zenodo.25766669",
+          "sha256": "076f38cebfb2d3e7cf6a8414ea1903050ae83a61e9ea294f183ee2b8f360494f",
+          "pages": 28
+        }
+      ],
+      "revision_note": "Theorems 1.2 and 1.4 give the sheaf criterion and the exact integral obstruction on the Picard pencil. Theorem 10.1 reconstructs the Abel curve class from one coefficient."
+    },
+    {
+      "slug": "ceresa-five-fixed-points",
+      "title": "Five fixed points and the integral Ceresa cycle",
+      "author": "Bernd Johannes Wuebben",
+      "orcid": "0009-0002-4588-3284",
+      "date": "2027-01-01",
+      "status": "Preprint",
+      "website_url": "https://bwuebben.github.io/papers/ceresa-five-fixed-points/",
+      "revision_date": "2027-01-01",
+      "pdf": "ceresa_five_points/main.pdf",
+      "pages": 10,
+      "sha256": "f079ad76678ddfe57c55d15bf7a06738234df877bfad5ee315e2ed2531c5562e",
       "version": "1.0"
     },
     {

@@ -1,0 +1,118 @@
+\section{The same information in every curve degree}\label{sec:degrees}
+
+The zero uses a cancellation in degree three. A different way to
+recover the classes is available in each positive degree. It uses
+a pole of the total index without subtracting lower products.
+We first isolate the geometric input to this comparison.
+
+\subsection{A rescaled pole}
+Write $T_N=\ch\II_N$, $R_N=(T_N)_0$ and $V_N=R\pi_*L^N$.
+For an indeterminate $\delta$ let $\rho_\delta$ multiply a class
+of codimension $h$ by $\delta^h$.
+
+\begin{proposition}\label{poleall}
+For $g\ge2$ and $N\ge1$ let $\zeta$ be a primitive $N$th root
+of unity, $\delta=1-t^{-N}$ and keep $\sigma$ indeterminate.
+Then $R_N\ne0$ and, coefficientwise in $q$,
+\begin{equation}\label{segre}
+           \lim_{t\to\zeta}\rho_\delta(T_N/R_N)=c(V_N)^{-1}
+                               \quad\text{in }\CH^*(J)_{\QQ}.
+\end{equation}
+The right side, together with inversion, recovers all $p_h,q_h$.
+\end{proposition}
+
+\begin{proof}
+We use the row argument of \cite[\S4.2]{bethe}. We give the
+details of the rescaling since the unscaled Euler factor need
+not be regular in the top Chow degrees. For a diagram of width
+$w$ the exponents of the first character in the two independent
+normal weights lie between $1-w$ and $w$. Only the row can
+have a moving weight becoming trivial. With divisors
+$D_0\subset\cdots\subset D_{N-1}$, its term of weight $t^N$ is
+\[
+  t^N R\pi_*L^N(D_0-D_{N-1})=t^N(V_N-Q_D),
+\]
+where $Q_D$ is a bundle by finiteness and flatness of the
+difference divisor. Indeed the term comes from the last box
+mapping to the first in $tL\End E$. The $\kappa$-dual terms
+on the row still involve $\kappa$. Put $u=t^{-N}$ and
+$e=\ch\lambda_{-u}(V_N^\vee)$. The numerator from $Q_D$ is
+polynomial, giving
+\[
+              T_N=e^{-1}U+B',\qquad \rk e=\delta^m,
+              \qquad m=(N-1)b ,
+\]
+where $U$ and the nonrow sum $B'$ are regular coefficientwise.
+For $N=1$ there is no nonrow contribution.
+
+Shift by $q^{bN(N+1)/2}$. There are no negative powers left. Each box in position $(i,j)$ has at least $i+j$ predecessors,
+and the divisors add nonnegative lengths. On the row the new
+constant term comes only from empty divisors. There
+$P=\sum_{i=1}^N t^i R\pi_*L^i$ by telescoping. Its rank contribution
+after clearing $e$ is
+\[
+  (-1)^{N^2b}\kappa^{-b\binom N2}
+       \delta^m\prod_{i=1}^N
+       \left(\frac{1-\kappa t^{-i}}{1-t^{-i}}\right)^{(i-1)b}.
+\]
+This is a unit at $\zeta$, including for $N=1$.
+
+For a Chern root $y$ the factor
+$(1-u e^{-\delta y})/\delta$ is regular with value $1+y$.
+This works for a difference of bundles since $1+y$ is invertible.
+Thus $\delta^{-m}\rho_\delta e$ has limit $c(V_N)$.
+After the shift, $\rho_\delta(U+eB')$ is regular, with scalar
+limit equal to its limiting rank since $m>0$ or $B'=0$.
+That rank is a unit by the empty row calculation. Dividing by
+the rank therefore gives \eqref{segre}.
+
+The degree-$h$ logarithm of the right side is
+$(-1)^h(h-1)!\ch_h(V_N)$. Riemann--Roch gives
+\begin{equation}\label{Vcharacters}
+         \ch_h(V_N)=N^{h+1}p_h-N^h q_h,\qquad h\ge1.
+\end{equation}
+The two summands have opposite parities by \eqref{parities}.
+\end{proof}
+
+\subsection{A single class and all the indices}
+
+\begin{corollary}\label{eachdegree}
+Suppose $g\ge3$. For any \emph{one} $N\ge1$ the class
+$U_N=\lim_{t\to\zeta}\delta^2(T_N/R_N)_2$ determines $Z_2$
+on $J$, and conversely. Subject to the family formula
+\cite[Thm.~2.1]{bethe}, either class determines every diagram
+contribution to the Chern character of the modified index in
+every positive degree on this rigidified Picard family.
+\end{corollary}
+\begin{proof}
+Equations \eqref{segre} and \eqref{Vcharacters} give
+\[
+  U_N=\tfrac12(N^2p_1-Nq_1)^2+N^3p_2-N^2q_2 .
+\]
+Its cohomology class is $N^4\theta^2/2$, which recovers $\theta$
+as in Theorem~\ref{oneclass}. Its odd part divided by $N^3$ is
+$p_2-p_1q_1$. Applying $\mathcal D$ gives $(g-2)q_1$, so we
+recover $p_2$ and then all the classes in \eqref{brackets}.
+This also proves the converse starting with $Z_2$.
+
+For clarity, the input from the companion paper is its formula
+for one diagram, with the normalization of \eqref{index}.
+Put $l=c_1(L)-K/2$. Since $\ell a=0$ and squares of classes
+from $C$ vanish, the two moments in \cite[(2.11)]{bethe} are
+\[
+   \pi_*\frac{l^{h+1}}{(h+1)!}=p_h-q_h,\qquad
+   \pi_*\frac{Kl^h}{2h!}=q_h \qquad (h\ge1).
+\]
+Thus with the universal handle and flux functions $H_\lambda,P_\lambda$
+of that paper, and $\partial=t\,d/dt$ at fixed $\sigma,q$,
+the contribution is
+\[
+ H_\lambda^b\exp\!\left(
+   \sum_{h=1}^g
+   \big((p_h-q_h)\partial^h\log P_\lambda+
+                       q_h\partial^h\log H_\lambda\big)\right).
+\]
+This proves the assertion in rational Chow. The reconstruction
+of $[C_o]$ and the limit \eqref{segre} do not require the Bethe
+formula.
+\end{proof}

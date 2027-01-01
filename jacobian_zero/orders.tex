@@ -1,0 +1,333 @@
+\section{An integral Abel--Jacobi test for the second Chern class}
+
+Let $C$ have genus three, with marking $o$. The only class
+we need to compare with the alternating tensor is the part
+of $\ell^2$ with zero pushforward to $J$. Put
+\[
+ B=\ell^2-a_o\pi_*\ell^2,\qquad a_o=[o],\qquad A=A_o=\pi_*\ell^3 .
+\]
+Here $B$ denotes a new integral cycle. It is homologically
+trivial by the K\"unneth degree of $\ell$. Write $\gamma=\gamma_o$,
+$\widetilde\nu=\operatorname{AJ}(\gamma_o)$, and $F_H=\mathcal F_H$ as in
+\S\ref{sec:integral}. Put $H'=H^1(J,\mathbb Z)$
+and identify it with $H^1(C,\mathbb Z)$ by the Abel map. Define
+\[
+ j:\bigwedge^3 H'\longrightarrow H'\otimes\bigwedge^2 H',\qquad
+ j(v_1\wedge v_2\wedge v_3)=
+       \sum_{\rm cyclic} v_1\otimes(v_2\wedge v_3).
+\]
+This inclusion is primitive. For each increasing basis triple,
+the coefficient with the least index first and the two others
+in increasing order recovers the original coefficient.
+In particular the induced map of intermediate Jacobians is injective.
+
+\begin{lemma}\label{AJtest}
+For $K_C\sim4o$ one has the integral identity
+\[
+                 \operatorname{AJ}(2B)=2jF_H\widetilde\nu.
+\]
+If $\gamma$ has order $n<\infty$, then $2B$ has order
+$n/\gcd(n,2)$ in $\CH^2(C\times J;\mathbb Z)$.
+\end{lemma}
+\begin{proof}
+First allow the marking to be arbitrary. By
+Proposition~\ref{integralorder} we have $\operatorname{AJ}(2A)=6F_H\widetilde\nu$.
+Put $\tau(x,z)=\iota_o(x)+z$.
+Writing $y$ for the variable integrated over $C$, the kernel
+pulls back to $h_{yx}+\ell_{yz}$ with
+$h_{yx}=\Delta_{yx}-a_y-a_x$. Since
+$h_{yx}^2=-\Delta_{yx}K_y-2a_ya_x$ and $a_y\ell_{yz}=0$,
+expanding the cube gives
+\begin{equation}\label{identity}
+             \tau^*A-\pi^*A=3(B-K\ell).
+\end{equation}
+On third cohomology the projection of the difference of pullbacks
+to $H^1(C)\otimes H^2(J)$ is $j$ by the exterior algebra formula
+for addition. There can also be a contraction term in
+$H^2(C)\otimes H^1(J)$, which we discard at this step.
+Denote this integral K\"unneth projection by $p$.
+Thus
+\[
+       3\big(p\operatorname{AJ}(2B-2K\ell)-2jF_H\widetilde\nu\big)=0 .
+\]
+The difference in parentheses varies continuously on the full
+moduli stack of smooth pointed genus-three curves. It is a
+section of the local system of three-torsion. Monodromy includes
+$-1$ on $H'$ and hence on this triple tensor summand
+\cite[Thm.~0.1]{putman}. The marked mapping class group has the
+same symplectic image since any mapping class has a representative
+fixing the mark. There is no invariant three-torsion under
+negation. This proves equality after projection, without division
+by three in a torus.
+
+For $K_C\sim4o$ we have $K\ell=0$. The other two components of
+$\operatorname{AJ}(B)$ are zero. Restriction at $o$ kills $B$ and $\pi_*B=0$,
+which tests the $H^3(J)$ and $H^2(C)\otimes H^1(J)$ components.
+If $\gamma$ is torsion so is $2A$, and \eqref{identity} makes
+$2B$ torsion. In codimension two Abel--Jacobi is injective on
+torsion for smooth complex projective varieties by the
+Merkurjev--Suslin theorem \cite[Remark~6.25]{voisinbook}. Apply this
+both on $J$ and on $C\times J$, using primitivity of $j$.
+\end{proof}
+
+\subsection{The restriction imposed by a sheaf}
+From now on $C=C_u$ is the smooth quartic of the introduction,
+$o$ is its point at infinity and $\rho(x,y)=(x,\zeta y)$ for a
+primitive cube root of unity $\zeta$. Since $K_C\sim4o$, the
+preceding lemma applies. We will use that if the Abel--Jacobi
+image of the Ceresa cycle is torsion then so is the cycle,
+by \cite[Prop.~4.12]{ls}.
+
+\begin{lemma}\label{necessary}
+If $G$ satisfies \eqref{target} on a smooth Picard quartic with
+mark $o$ at infinity, then $\gamma_o$ is torsion. Moreover set
+$N=\operatorname{NS}(J)\subset\bigwedge^2 H'$ and $v=2mF_H\widetilde\nu$.
+If a prime $p$ divides the order of $v$, there is a nonzero
+$\rho$-invariant vector $z\in\bigwedge^3(H'/pH')$ obtained from a
+multiple of $v$ of order $p$ for which
+\[
+              jz\in (H'/pH')\otimes(N/pN).
+\]
+In particular every contraction of $z$ by a linear functional
+on $H'/pH'$ lies in $N/pN$.
+\end{lemma}
+\begin{proof}
+The double dual of $G$ is a line bundle. The second Chern
+class of $G$ is the effective cycle of the codimension-two
+components of $G^{\vee\vee}/G$ with generic lengths, integrally
+by \cite[Thm.~15.3 and Ex.~15.3.1]{fulton}. Any component dominating
+$C$ would restrict to a nonzero effective curve on a general
+fibre of $C\times J\to C$. That would have positive intersection
+with an ample class, whereas the restriction of
+$c_2(G)$ vanishes in cohomology by \eqref{target} since
+$\mathcal P|_{\{x\}\times J}\in\Pic^0(J)$. Thus
+$c_2(G)=\sum_i[x_i]\times D_i$ for divisors $D_i$ on $J$.
+Subtract $a_o$ times the pushforward of \eqref{target} to get
+\[
+              2m B=-m\sum_i([x_i]-a_o)\times D_i .
+\]
+The Abel--Jacobi image of a product on the right is the degree-zero
+Abel image tensored with the class of $D_i$, by taking a bounding
+chain times $D_i$. By Lemma~\ref{AJtest}, $jv$ therefore belongs
+to the subtorus with lattice $H'\otimes N$.
+
+The rational span of $j(\bigwedge^3 H')$ has zero intersection with
+$H'_\QQ\otimes N_\QQ$. Indeed, embed the second exterior power
+by antisymmetrization into the tensor square and decompose each
+of the three complex factors into its two Hodge types. A divisor
+has type $(1,1)$, so its two factors must have opposite types.
+A fully alternating tensor in this subspace would require
+opposite types for every pair of slots. This is impossible.
+The corresponding compact real subtori thus have finite
+intersection. Since $j$ is primitive, $v$ is torsion, and
+\cite[Prop.~4.12]{ls} gives torsion of $\gamma_o$.
+The integral $(1,1)$ theorem makes $N$ primitive. Taking a
+multiple of $v$ of order $p$ and identifying torsion with the
+lattice modulo $p$ gives the assertion. The vector is invariant
+because $\rho$ fixes $o$ and preserves the polarization.
+\end{proof}
+
+\begin{lemma}\label{away}
+In Lemma~\ref{necessary} the order of $v$ is a power of three,
+possibly one.
+\end{lemma}
+\begin{proof}
+Suppose $p\ne3$. Extend scalars to an algebraic closure of
+$\mathbb F_p$. The two eigenspaces $U_1,U_2$ of $\rho$ on $H'/pH'$
+have dimension three each. Indeed on holomorphic differentials
+$dx/y,dx/y^2,x\,dx/y^2$ the multiplicities are one and two.
+Add the conjugates and reduce the characteristic polynomial.
+An invariant three-vector belongs to
+$\bigwedge^3U_1\oplus\bigwedge^3U_2$. If the first component is nonzero,
+contracting by the dual of $U_1$ yields all of $\bigwedge^2U_1$.
+This forces a three-dimensional nontrivial eigenspace in $N/pN$.
+But over $\CC$ the part of type $(1,1)$ in $\bigwedge^2U_1$ for
+the corresponding characteristic-zero eigenspace has dimension
+two, by the multiplicities $(1,2)$ or $(2,1)$. The other exterior
+square contributes to the other eigenvalue, and mixed products
+are invariant. These eigenvalue multiplicities on $N$ are
+preserved modulo $p$ since $X^3-1$ is separable there.
+The second component is ruled out identically. This contradiction
+also works in characteristic two since the exterior contraction
+formula uses no division.
+\end{proof}
+
+\section{The prime three on the pencil}
+
+Put $u=2t$. Choose $w$ with $w^3=t^2-1$, so $Q=(w,t)$ is
+a point on the elliptic curve $E\colon t^2=w^3+1$. The point
+$P_u$ of Corollary~\ref{pencil} is the image of $Q$ under
+\begin{equation}\label{threeiso}
+ \phi:E\longrightarrow E'\colon Y^2=X^3-27,\qquad
+ (w,t)\longmapsto
+       \left(\frac{w^3+4}{w^2},\frac{t(w^3-8)}{w^3}\right)
+\end{equation}
+followed by $(x,y)=(4w^2X,-16w^3Y)$ on $E_u$, since
+$d_u=256w^6$. The formula follows by substitution. The first
+coordinate has double poles at the origin and $(0,\pm1)$
+and no others. Thus $\phi$ extends to a degree-three isogeny
+with kernel these three points, also the kernel of $1-\zeta$,
+where $\zeta$ acts on $w$.
+
+Let $\sigma(x,y)=(-x,y)$ on $C_u$, and let $D_t=C_u/\sigma$
+and $R_t$ be the connected Prym factor. Up to isogeny
+$J_u=D_t\times R_t$, identifying $D_t$ with its Jacobian.
+Indeed $D_t$ is elliptic with the model
+$(x^2+t)^2=y^3+t^2-1$, and has $j=0$.
+The factors are given up to isogeny by $1+\sigma$ and $1-\sigma$.
+
+\begin{lemma}\label{good}
+If $P_u$ is torsion on the pencil, then
+$\Hom(D_t,R_t)=0$ over $\CC$.
+\end{lemma}
+\begin{proof}
+The point $Q=(w,t)$ on $E$ is torsion by \eqref{threeiso}.
+Thus the data are algebraic over a number field. We exhibit good
+reduction at a prime where $D_t$ is supersingular and $R_t$
+is ordinary. We may extend the number field as needed.
+
+At either $p=5$ or $11$, assume for the moment that $t$ is
+integral and $t^2\ne1$ in the residue field. The plane quartic
+has good reduction since $F$ below is separable and the point at
+infinity stays smooth. With $F=x^4+2tx^2+1$ define
+\[
+   A_p=[x^{p-1}]F^{(2p-1)/3},\qquad
+   B_p=[x^{p-1}]F^{(p-2)/3}.
+\]
+The anti-invariant differentials for $\sigma$ are
+$\alpha=dx/y,\beta=dx/y^2$. The Cartier operator sends
+$\alpha$ to $A_p^{1/p}\beta$ and $\beta$ to $B_p^{1/p}\alpha$.
+Indeed write $y^{-1}=y^{-2p}F^{(2p-1)/3}$ and
+$y^{-2}=y^{-p}F^{(p-2)/3}$. Cartier selects exponents
+$jp-1$ on the polynomial, and the higher candidates vanish
+by parity or degree \cite[\S2]{Suth}. It kills $x\,dx/y^2$,
+the invariant line. Direct expansion gives
+\[
+ \begin{array}{c|cc}
+       p&A_p&B_p\\ \hline
+       5&2(t^2-1)&1\\
+       11&t(t^2-1)^2&-5t
+ \end{array}
+\]
+in the respective residue fields. In particular, for nonzero
+product the Prym is ordinary and the elliptic factor is
+supersingular. The splitting is valid on differentials in these
+characteristics since the covering involution has order two.
+
+Now choose a place over five. The fixed elliptic curve $E$ has
+good reduction. If $Q$ reduces outside
+$\{0_E,(0,1),(0,-1)\}$, the first row works. Otherwise its
+prime-to-five order divides three, by injectivity of reduction
+on prime-to-five torsion. If the order were prime to five,
+the reduction of $Q$ would agree with that of one of the three
+listed points and injectivity would identify them, which is
+excluded. Thus $5$ divides the order and $11$ does not.
+At a place over eleven the reduced point has order divisible
+by five. It avoids the three listed points and all points with
+$t=0$, the latter being two-torsion. The second row therefore
+works. Here avoiding the origin ensures integrality of $t$.
+
+A complex homomorphism between these abelian varieties descends
+to a finite extension of the field of definition by rigidity.
+At good reduction, specialization on homomorphisms is injective,
+as follows by extending over the valuation ring and using
+prime-to-residue-characteristic torsion. An ordinary abelian
+variety has no supersingular elliptic factor, by additivity of
+$p$-rank under products and its invariance under isogeny.
+This proves the lemma.
+\end{proof}
+
+\begin{proposition}\label{all}
+On the pencil, \eqref{target} implies $2m\gamma_o=0$.
+\end{proposition}
+\begin{proof}
+Use Lemmas~\ref{necessary} and~\ref{away}. Since $\gamma_o$ is torsion, $P_u$ is torsion by
+\cite[Thm.~C]{ls}. If $v\ne0$ take
+$z$ of order three as in Lemma~\ref{necessary}. Over $\mathbb F_3$
+write $H'/3H'=U_+\oplus U_-$ under $\sigma$, of dimensions
+two and four. The point $o$ is fixed by $\sigma$, so $z$ is
+invariant. The only possible summand is
+$U_+\otimes\bigwedge^2 U_-$. A nonzero tensor there has a nonzero
+contraction in $U_+\otimes U_-$, the negative eigenspace on the
+exterior square.
+
+By Lemma~\ref{good} all divisor classes are $\sigma$-invariant
+over $\QQ$. Indeed the mixed N\'eron--Severi group for a product
+is given by homomorphisms from one factor to the dual of the
+other, and pullback by an isogeny is a rational isomorphism.
+The group $N$ is torsion-free, so $\sigma$ acts trivially
+also on $N/3N$. This contradicts the required contraction.
+Hence $2mF_H\widetilde\nu=0$ and the conclusion follows from
+\cite[Prop.~4.12]{ls}.
+\end{proof}
+
+\section{Attaining the bound and counting the parameters}\label{sec:flag}
+
+\begin{proof}[Proof of Theorem~\ref{unbounded}]
+By Proposition~\ref{all}, it remains to attain the bound and
+count the parameters. Assume $2m\gamma_o=0$. Then the flag
+sheaf $\mathcal G_o$ constructed in \S\ref{sec:obstruction}
+realizes the full rational character by Theorem~\ref{realization}.
+Write $\Theta_o=[Y_1]$ as an integral divisor class. The determinant
+of the square evaluation map defining $Y_1$ has class $\theta$ in
+cohomology by Riemann--Roch. Its support $W_2$ is irreducible
+and the principal polarization is primitive, so the divisor is
+reduced. It is symmetric by Riemann--Roch on $C$ and $K_C\sim4o$.
+The symmetric class $\pi_*\ell^2+2\Theta_o$ lies in
+$\Pic^0(J)$ and is killed by two.
+
+Only the first four layers of the flag quotient contribute to
+its codimension-two cycle. They are copies of $\OO_{Y_1}$ at
+$o$. Thus integrally
+\begin{equation}\label{flag}
+ c_2(\mathcal G_o)+2\ell^2=4a_o\Theta_o+2\ell^2=2B .
+\end{equation}
+By Lemma~\ref{AJtest} this has order $n/\gcd(n,2)$ for $n$
+the order of $\gamma_o$. This proves the criterion and minimality.
+It also identifies the union, by Theorem~\ref{realization}.
+
+By \cite[Thm.~1.2]{orders}, $n=3\operatorname{ord}(P_u)$.
+In particular $\operatorname{ord}(A_o)=\operatorname{ord}(P_u)$
+by Proposition~\ref{integralorder}. Also $3\mid m$ is necessary. For $m=3k$ the condition becomes
+$[2k]P_u=0$. On $E$, \eqref{threeiso} has kernel
+$\ker(1-\zeta)$, so this is equivalent to $[2k](1-\zeta)Q=0$.
+There are $3(2k)^2$ points in this kernel. Remove the three
+points over $t=\infty,1,-1$ and divide by the free order-three
+action on $w$. This gives $4k^2-1$ distinct parameters.
+For $k=1$ the first coordinate of $2Q$ when $t\ne0$ is
+$w(w^3-8)/(4(w^3+1))$. Thus $t=0$ or $t^2=9$, giving the
+three values stated. Density follows from density of torsion
+on $E$ and the finite map to the line.
+\end{proof}
+
+\subsection{Equations for the finite sets}
+
+There is a direct way to list the parameters with no choice of a
+cube root. Write $\psi_{2k}=2Y\,D_k(X)$ for the division
+polynomial on $E'\colon Y^2=X^3-27$. Its roots away from the
+origin are the nonzero $2k$-torsion points
+\cite[Chap.~III, Ex.~3.7]{Sil}. The roots of $D_k$ are stable
+under $X\mapsto\zeta X$, so $D_k(X)=X^e R_k(X^3)$ with
+$e\in\{0,1\}$. Indeed the division polynomial has simple zeros
+and the two points with $X=0$ have nonzero $Y$. Put $d=\deg R_k$.
+Under \eqref{threeiso} one has
+\[
+               X^3=\frac{(t^2+3)^3}{(t^2-1)^2},
+           \qquad Y=\frac{t(t^2-9)}{t^2-1}.
+\]
+Consequently $S_{3k}$ consists of twice the roots of
+\[
+  t(t^2-9)(t^2+3)^e(t^2-1)^{2d}
+               R_k\!\left(\frac{(t^2+3)^3}{(t^2-1)^2}\right).
+\]
+The resulting polynomial is nonzero at $\pm1$. Its degree is
+$3+2e+6d=4k^2-1$, since $\deg D_k=2k^2-2$, so the parameter
+count also proves squarefreeness. For example the fifteen
+parameters of $S_6$ are obtained from
+\[
+ t(t^2-9)B(t)\big(B(t)-24t^3\big)\big(B(t)+24t^3\big)=0,
+       \qquad B(t)=t^4+18t^2-27 .
+\]
+The roots of $t(t^2-9)$ already occur for multiplier three.
+Every remaining root has least multiplier six.
+

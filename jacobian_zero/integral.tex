@@ -1,0 +1,73 @@
+\section{An integral cycle behind the odd coefficient}\label{sec:integral}
+
+We use integral Chow groups through the end of the main text. Define
+\[
+ A_o=\pi_*\ell^3\in\CH^2(J;\mathbb Z),\qquad
+ \gamma_o=[C_o]-[-1]_*[C_o]\in\CH^{g-1}(J;\mathbb Z).
+\]
+Both are homologically trivial. For $A_o$ this follows from
+$\ell\in H^1(C)\otimes H^1(J)$ in cohomology. Rationally
+$A_o=6p_2$, so in genus three with $K_C\sim4o$,
+\eqref{low} gives $(Z_2-\eps^*Z_2)/2=-A_o$ after tensoring
+with $\QQ$. The integral class is defined by the Poincar\'e
+bundle. The rational coefficient by itself cannot specify a
+torsion lift.
+
+Write $\operatorname{AJ}$ for the integral Abel--Jacobi map
+and $\mathcal F_H$ for the cohomological Fourier isomorphism
+from $H^{2g-3}(J,\mathbb Z)$ to $H^3(J,\mathbb Z)$, with the
+Tate twist understood, and for the induced map of intermediate
+Jacobians. Indeed the kernel in these degrees is the cube of
+the Poincar\'e class on $J\times J$ divided by $3!$. In dual
+integral bases the factorial cancels in the exterior expansion
+and the map takes complementary basis wedges to basis wedges up
+to signs. The principal polarization is unimodular.
+
+\begin{proposition}\label{integralorder}
+For every pointed curve as above,
+\[
+    \operatorname{AJ}(A_o)=
+             3\mathcal F_H\operatorname{AJ}(\gamma_o).
+\]
+In genus three, if $\gamma_o$ has finite order $n$, then
+$A_o$ has order $n/\gcd(n,3)$. If $\gamma_o$ has infinite
+order, so does $A_o$.
+\end{proposition}
+
+\begin{proof}
+Let $D$ be the first Chern class of the normalized Fourier
+kernel on $J\times J$. As an integral correspondence $D^3$
+takes $\gamma_o$ to $2A_o$, because inversion on the first
+factor negates $D$. Functoriality of Abel--Jacobi therefore gives
+\[
+  2\big(\operatorname{AJ}(A_o)-
+            3\mathcal F_H\operatorname{AJ}(\gamma_o)\big)=0.
+\]
+We must rule out a two-torsion ambiguity. The difference in
+parentheses is a continuous section of the two-torsion local
+system on the moduli stack of smooth pointed curves. Indeed both
+cycles are formed in families using the section and the normalized
+Poincar\'e bundle, and their Abel--Jacobi images are normal
+functions. This local system has fibre
+$H^3(J,\mathbb Z/2)=\bigwedge^3 H^1(J,\mathbb Z/2)$.
+
+There are no invariant vectors. The monodromy on integral first
+cohomology is the full symplectic group \cite[Thm.~0.1]{putman},
+since a mapping class has a representative fixing the marked
+point. Split the mod-two space into $g$ symplectic planes and
+use the product of their special linear groups, lifted from the
+integral block subgroups. In every summand of exterior degree
+three some plane occurs to degree one. Its group acts on that
+factor without invariants and trivially on all the others.
+This proves the identity.
+
+Rationally $A_o=0$ if and only if $\gamma_o=0$ by the
+Ceresa equivalence recalled after Theorem~\ref{realization}.
+Thus torsion of either implies torsion of both. In genus three
+both classes have codimension two. The Abel--Jacobi map is
+injective on torsion in this codimension by the
+Merkurjev--Suslin theorem (see \cite[Remark~6.25]{voisinbook}).
+The integral isomorphism $\mathcal F_H$ preserves orders, and
+multiplication by three gives the asserted formula.
+\end{proof}
+

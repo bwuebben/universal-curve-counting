@@ -1,0 +1,42 @@
+\subsection{The size of the locus}
+
+A criterion on individual points has the advantage that it places
+the construction in the setting of Voisin sets. Write
+\[
+ V_2(J)=\{x\in J:([x]-[0])^{\star 2}=0\text{ in }\CH_0(J)_{\QQ}\},
+\]
+where $\star$ denotes Pontryagin product.
+
+\begin{corollary}\label{locus}
+The sheaf in Theorem~\ref{realization} exists exactly when
+$C_o\subset V_2(J)$. For $g\ge3$ every irreducible algebraic
+family of such pointed curves has image of dimension at most
+$2g-1$ in $\mathcal M_{g,1}$. The bound is attained.
+\end{corollary}
+\begin{proof}
+Fourier transform carries the condition at $\iota_o(c)$ to
+$(\exp(\ell_c)-1)^2=0$, equivalently $\ell_c^2=0$,
+where $\ell_c$ denotes restriction to $\{c\}\times J$
+\cite[Lemma~0.7]{voisin}. Lemma~\ref{supportlemma} gives this
+condition at every point when $p_2=0$.
+
+Conversely, suppose it holds at every complex point. Choose
+a countable algebraically closed field of definition $k$ for the
+data and embed $k(C)$ into $\CC$ over $k$. The corresponding
+complex point shows that the generic restriction of $\ell^2$
+vanishes after extension to $\CC$. It already vanishes over
+$k(C)$ with rational coefficients. Spread a rational equivalence
+over a finite type integral $k(C)$-scheme, shrink to specialize at
+a closed point, and divide the pushforward by its finite degree.
+Localization over the curve now gives \eqref{vertical}.
+Lemma~\ref{supportlemma} and Theorem~\ref{realization} apply.
+
+The Abel curve generates $J$. By the dimension theorem of
+Colombo, Naranjo and Pirola \cite[Thm.~1.1]{cnp}, the image
+in the moduli space of principally polarized abelian varieties
+has dimension at most $2g-1$. Here one may take a dense locally
+closed subset of the image. Torelli and Corollary~\ref{packet}
+give finite fibres on pointed isomorphism classes. The
+hyperelliptic locus with a marked Weierstrass point has dimension
+$2g-1$, by counting its $2g+2$ branch points up to projectivities.
+\end{proof}

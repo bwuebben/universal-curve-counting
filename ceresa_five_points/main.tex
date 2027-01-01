@@ -1,0 +1,751 @@
+\pdfoutput=1
+\documentclass[11pt]{amsart}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[margin=1.2in]{geometry}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\hypersetup{pdftitle={Five fixed points and the integral Ceresa cycle},
+ pdfauthor={Bernd Johannes Wuebben}}
+\setlength{\emergencystretch}{2em}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\C}{\mathbb C}
+\newcommand{\F}{\mathbb F}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\calE}{\mathcal E}
+\newcommand{\CH}{\operatorname{CH}}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\AJ}{\operatorname{AJ}}
+\newcommand{\Pic}{\operatorname{Pic}}
+\newcommand{\NS}{\operatorname{NS}}
+\newcommand{\Hom}{\operatorname{Hom}}
+\newcommand{\End}{\operatorname{End}}
+\newcommand{\ch}{\operatorname{ch}}
+\newcommand{\pr}{\operatorname{pr}}
+\newcommand{\Ann}{\operatorname{Ann}}
+\newcommand{\wt}{\widetilde}
+\newcommand{\z}{\zeta}
+\newcommand{\Hh}{\mathbb H}
+\newcommand{\Jj}{\mathcal J}
+\newcommand{\La}{\bigwedge}
+\title[Fixed points and Ceresa cycles]{Five fixed points and the integral Ceresa cycle}
+\author{Bernd Johannes Wuebben}
+\subjclass[2020]{14C25, 14H40 (primary), 14H37, 14K12 (secondary)}
+\keywords{Ceresa cycle, Abel--Jacobi map, Picard curve, normal function, cyclic cover}
+\date{January 1, 2027}
+\begin{document}
+\begin{abstract}
+Let $C$ be a smooth complex projective curve of genus at least three.
+If an automorphism of odd prime order $p$ fixes at least five points
+of $C$, the Ceresa cycle is nonzero in the integral Chow group of
+the Jacobian for every choice of a degree-one divisor class.
+More precisely, the primitive Abel--Jacobi image represents an element
+of order $p$ in the component group of the fixed locus of the
+automorphism on the intermediate Jacobian. We detect this element by
+cutting the surface along two separating circles and subtracting two
+periods. The bound of five is sharp. For a Picard quartic based at
+infinity we determine the full order of the cycle. It is three times
+the order of the elliptic point associated to the quartic by Laga
+and Shnidman.
+\end{abstract}
+\maketitle
+
+\section{Introduction}
+
+The curve $y^3=x^4+1$ has a unique point $o$ at infinity.
+Embed it in its Jacobian by $x\mapsto[x-o]$ and subtract the image
+under inversion. This difference is zero in the Chow group with
+rational coefficients. With integral coefficients its order divides
+$2304$ by \cite[Example~5.14]{lagarde}. Could the difference itself
+be zero? Laga and Shnidman ask whether it is always nonzero for
+Picard curves in \cite[Remark~4.4]{LS}. For this curve the order is six.
+
+There are two parts to the calculation. The automorphism multiplying
+$y$ by a primitive cube root of unity fixes five points. This alone
+forces a factor of three in any finite order. To find the rest we
+compare a normal function with a section of an elliptic curve. The
+first argument works for automorphisms of every odd prime order,
+without a restriction on the genus of the quotient.
+
+\subsection{The component of a fixed point}
+Let $C$ be a smooth connected complex projective curve of genus
+$g\ge3$ and $J=\Pic^0(C)$. For $e\in\Pic^1(C)$ put
+$\iota_e(x)=[x]-e$. The cycle
+\[
+ \gamma_e=[\iota_e C]-[-1]_*[\iota_e C]\in\CH_1(J;\Z)
+\]
+is homologically trivial, since inversion acts trivially on
+$H_2(J,\Z)$. Ceresa \cite{ceresa} proved that for a very general
+curve it is nonzero even modulo algebraic equivalence. Here we are
+interested in curves on which the class can be torsion modulo
+rational equivalence.
+
+Put $H=H_1(C,\Z)$, $L=\La^3 H=H_3(J,\Z)$ and let
+$\Omega\in\La^2 H$ be the class of the Abel curve. We suppress
+Tate twists and write $\Jj(M)$ for the intermediate Jacobian of
+a Hodge structure of weight $-1$. The Abel--Jacobi image $\wt\nu_e$ of
+$\gamma_e$ projects to a point
+\[
+       \nu(C)\in\Jj(V),\qquad V=L/(H\wedge\Omega),
+\]
+independent of $e$ and consequently fixed by every automorphism of
+$C$. We recall the translation formula in \S\ref{sec:smooth}.
+
+\begin{theorem}[Five fixed points]\label{five}
+Suppose that an automorphism $\rho$ of $C$ has odd prime order $p$
+and at least five fixed points. The image of $\nu(C)$ in
+$\pi_0(\Jj(V)^\rho)$ has order $p$. In particular, for every
+$e\in\Pic^1(C)$, the cycle $\gamma_e$ is nonzero in $\CH_1(J;\Z)$
+and any finite order of $\gamma_e$ is divisible by $p$.
+\end{theorem}
+
+The order of $\nu(C)$ itself may be infinite. Four fixed points do
+not suffice. On the smooth model of $y^2=x^{4p}-1$ the automorphism
+$(x,y)\mapsto(\zeta_p x,y)$, for a primitive $p$th root $\zeta_p$,
+fixes just the two points over zero and the two over infinity.
+At infinity use $y/x^{2p}$. With a Weierstrass point as origin the
+hyperelliptic involution induces inversion on the Abel curve, so
+the difference is zero as a cycle.
+
+\subsection{Two periods}
+Consider again $y^3=x^4+1$. Draw two disjoint circles on the
+$x$-sphere, each around a pair of roots. Each lifts to one circle.
+Cut the surface there and cap the boundaries. The result is three
+elliptic curves. The central one, containing $o$, has two other
+fixed points, the centres of its caps. They are $b$ and $-b$
+for a point $b$ of order three.
+
+Collapse the two circles. An Abel map on each outer piece must
+now start at the image of the corresponding cap centre on the
+central curve. Subtraction of the inverse gives two mixed periods
+$2b$ and $-2b$. Adding them would give zero. Subtracting gives
+$4b=b$, and changing the marking adds the same term to each period.
+This explains why the difference detects the class in the primitive
+quotient.
+
+The collapse takes place on the underlying oriented surface. The
+Jacobian of the original smooth curve need not split as a product
+of abelian varieties. The point of Lemma~\ref{sweep} is that the
+change in the period vector lifts to a vector fixed over the reals.
+Invariance only modulo the lattice would leave precisely the ambiguity
+we wish to measure. For higher $p$ each outer piece has $(p-1)/2$
+handles. The central quotient may have positive genus, so one must
+also distinguish the two cap centres modulo its Jacobian. The fifth
+fixed point provides the comparison of fibre characters in
+Lemma~\ref{weights}.
+
+The use of periods here goes back to Harris \cite{Har}. The relation
+of pointed harmonic volume with the extended Johnson homomorphism
+is studied in \cite{Tad}. For a topological Ceresa class associated
+to multitwists see \cite{CEL}. Here the acting group is finite,
+and we compute the component of the fixed subgroup containing the
+primitive Abel--Jacobi image.
+
+\subsection{The full order for Picard curves}
+Let $f=x^4+ax^2+bx+c$ have nonzero discriminant $d_f$. For
+$C_f\colon y^3=f(x)$ write $\gamma_f=\gamma_o$, where $o$ is
+the unique point at infinity. The line at infinity cuts out $4o$.
+Fix a primitive cube root of unity $\z$. The map
+$\rho(x,y)=(x,\z y)$ fixes $o$ and the four finite ramification
+points. Thus Theorem~\ref{five} answers \cite[Remark~4.4]{LS}
+over $\C$.
+
+Laga and Shnidman attach to $f$ the point
+\[
+ P_f=(a^2+12c,\,72ac-2a^3-27b^2)
+ \quad\text{on}\quad \calE_f\colon Y^2=4X^3-27d_f .
+\]
+They prove that $\gamma_f$ is torsion exactly when $P_f$ is torsion,
+and that each finite order divides a fixed multiple of the other
+\cite[Thm.~4.2]{LS}. In the bielliptic case their earlier point
+\cite[Thm.~5.17]{BPC} is related to $P_f$ by a three-isogeny
+\cite[Remark~4.3]{LS}. We use the coordinates displayed above
+throughout.
+
+\begin{theorem}[Integral order]\label{order}
+For every smooth Picard quartic as above,
+\[
+                        \ord(\gamma_f)=3\ord(P_f)
+\]
+with $3\infty=\infty$. The smallest finite order is six.
+\end{theorem}
+
+The two factors in this formula have different origins.
+Theorem~\ref{five} determines the order in the group of components.
+In the identity component we prove the equality of sections
+\[
+                       3\wt\nu_o=P
+\]
+under a suitable isomorphism with the elliptic family $\calE$
+(Proposition~\ref{norm}). The rank-one theorem of Laga and
+Shnidman reduces this comparison to the pencil $y^3=x^4+2tx^2+1$.
+On the cubic cover $w^3=t^2-1$ the two sections become maps
+between elliptic curves. One has degree three by inspection.
+We compute the degree of the other using Hain's formula for the
+normal function and the integral polarization on the fixed lattice.
+The maps have the same kernel and differ by a unit.
+Corollary~\ref{allmarks} then gives the exact order for every
+degree-one class.
+
+\section{Two periods on a smooth surface}\label{sec:smooth}
+
+\subsection{Real tori and integral periods}
+For a lattice $M$ write $\Jj(M)=M_{\mathbb R}/M$, using the
+underlying real torus when an intermediate Jacobian is present.
+For any finite order operator $\rho$ on $M$,
+\begin{equation}\label{fixedzero}
+ (\Jj(M)^\rho)^0=\operatorname{im}(M_{\mathbb R}^\rho\to\Jj(M)).
+\end{equation}
+Indeed the right side is a closed connected subgroup with the
+correct Lie algebra. For $\rho^p=1$ the component group is killed
+by $p$, by applying the norm to any lift of a fixed point.
+
+Here is the chain description we will use, in the tradition of
+Harris \cite{Har}. Identify the real torus of $J$ with $\Jj(H)$.
+An integral three-chain $\Gamma$ in this torus gives a vector
+$I(\Gamma)\in\La^3 H_{\mathbb R}$ by integrating the
+translation-invariant three-forms. For closed chains the vectors
+range over the integral lattice $L$, by the exterior algebra description
+of torus homology. In particular a chain may have a nonintegral vector even when
+its boundary is homologous to zero. An integral null-homologous two-cycle
+$Z=\partial\Gamma$ gives a well-defined point
+$A(Z)=I(\Gamma)\bmod L$. For algebraic cycles this is the usual
+Abel--Jacobi image. Indeed invariant forms are the harmonic
+representatives for a flat K\"ahler metric, and restriction of a
+real functional to $F^2H^3(J,\C)$ determines it since the
+conjugate filtration is complementary. The same integral lattice
+occurs on both sides. This description also applies to auxiliary
+smooth chains with no algebraicity assumption.
+
+In a symplectic basis $\Omega=\sum_i a_i\wedge b_i$, by pairing
+with two-forms. The map $\lambda(x)=x\wedge\Omega$ from $H$ to $L$
+is a primitive inclusion. For each basis vector use its coefficient
+beside a complete symplectic pair from another handle to obtain
+an integral left inverse. Translating an Abel curve by $a\in J$
+and its inverse by $-a$ sweeps out cylinders. Integration gives
+\begin{equation}\label{translation}
+           \wt\nu_e-\wt\nu_o=2\lambda([o]-e)
+\end{equation}
+with $\iota_e=\iota_o+([o]-e)$. In fact the cylinder translating
+a two-cycle of class $\omega$ along a path with displacement
+$\tilde a\in H_{\mathbb R}$ contributes $\tilde a\wedge\omega$.
+This proves independence in $\Jj(V)$, as in \cite[\S5]{Hain}.
+
+\begin{lemma}\label{sweep}
+Let $a_0,a_1:C\to\Jj(H)$ be based $\rho$-equivariant smooth maps
+sending a fixed point $o$ to zero and inducing the same map on
+first homology. For $Z_i=(a_i)_*[C]-[-1]_*(a_i)_*[C]$ the points
+$A(Z_i)$ have the same component in $\Jj(L)^\rho$.
+\end{lemma}
+\begin{proof}
+Inversion acts trivially on second homology, so each $Z_i$
+bounds. We use the same fundamental cycle in both maps. The map $a_1-a_0$
+lifts to $H_{\mathbb R}$ since the target fundamental group is
+abelian. The lift vanishing at $o$ is equivariant by uniqueness.
+Adding its scalar multiples to $a_0$ gives an equivariant homotopy.
+Let $D$ be the chain swept out by this homotopy, oriented from
+$a_0$ to $a_1$. The chain $D-[-1]_*D$ bounds $Z_1-Z_0$. Its
+integral vector is fixed \emph{over the reals}, by change of
+variables on the oriented domain $[0,1]\times C$. Thus its class
+belongs to the identity component by \eqref{fixedzero}.
+\end{proof}
+
+\subsection{The cuts}
+In $C/\langle\rho\rangle$ choose two disjoint pairs of branch
+points, each with nonzero sum of local monodromies in $\F_p$.
+This is possible since among any three nonzero elements two have
+nonzero sum. Choose the first pair, then choose the second among
+at least three remaining points. Take $o$ over a remaining branch
+point. Enclose the two pairs in disjoint closed discs containing
+no other branch points, for instance by thickening disjoint arcs.
+
+Each boundary lifts to one circle, since its monodromy generates
+the group. The two circles separate $C$ into the two pieces over
+the discs and a connected central piece. Connectedness of the
+latter follows already from the monodromy on one boundary.
+Cap each boundary circle equivariantly by a disc, extending the
+cover by a totally ramified map at its centre. Denote the closed
+surfaces by $F_1,F_2$ and $B$ respectively. Give them invariant
+complex structures, for instance from invariant metrics.
+Each $F_i$ covers a sphere with three totally ramified points, so
+\[
+             g(F_1)=g(F_2)=d=(p-1)/2 .
+\]
+Write $b_i\in B$ and $c_i\in F_i$ for the two centres belonging
+to the $i$th cut. The action on $B$ fixes the three distinct
+points $b_1,b_2,o$. The integral symplectic splitting
+\begin{equation}\label{cut}
+ H=U\oplus V_1\oplus V_2,\qquad U=H_1(B,\Z),\quad V_i=H_1(F_i,\Z)
+\end{equation}
+is equivariant. Indeed a symplectic basis from the interior of
+each piece gives a unimodular set of the full rank on $C$.
+In particular no finite isogeny has been used.
+
+Let $q:B\to B/\langle\rho\rangle$ be the quotient and set
+\[
+       D_B=\Pic^0(B)/(\Pic^0(B)^\rho)^0,\qquad
+       z_i=[b_i-o]\in\Pic^0(B).
+\]
+\begin{lemma}\label{weights}
+The image of $z_1-z_2$ in $D_B$ has order $p$.
+\end{lemma}
+\begin{proof}
+The connected fixed part is the image of $q^*$ on degree-zero
+Picard varieties. Indeed $q^*q_*$ is the norm sum, and
+multiplication by $p$ on the connected fixed part is surjective.
+Thus $p(b_1-b_2)=q^*(q(b_1)-q(b_2))$ gives the upper bound.
+
+If $\OO_B(b_1-b_2)$ were a pullback, it would admit a
+linearization with trivial action on every fixed fibre. In
+the natural linearization of this invariant divisor the action
+at $o$ is trivial and that at $b_1$ is nontrivial, as seen on
+a local generator $1/z$ in a ramification coordinate $z$.
+Two linearizations differ by a single character, since units
+on the connected projective curve are constant. No character
+removes the difference between these weights.
+\end{proof}
+
+\subsection{Subtracting the two periods}
+Define $R_i:L\to U$ by projecting to $U\otimes\La^2 V_i$ in
+\eqref{cut} and contracting the last two entries by their
+intersection form. With $R=R_1-R_2$ we have
+\[
+        R_i(x\wedge\Omega)=d\,\pr_U(x),\qquad R\lambda=0 .
+\]
+Here $\Omega=\Omega_B+\Omega_1+\Omega_2$ and the contraction of
+$\Omega_i$ is $d$. Thus $R$ induces an equivariant integral map
+$V\to U$. On real tori, composing with the quotient to $D_B$
+kills the connected fixed subgroup of $\Jj(V)$. We do not require
+$R$ to respect the complex structures of the original curve.
+
+\begin{proof}[Proof of Theorem~\ref{five}]
+Use \eqref{cut} to identify the underlying real torus of $J$
+with $\Pic^0(B)\times\Pic^0(F_1)\times\Pic^0(F_2)$.
+Compare the based Abel map with the following map on the same
+smooth surface. Collapse each separating circle to a point.
+On the resulting three surfaces use the Abel map based at $o$
+on $B$ and the maps
+\[
+ F_1\ni x\longmapsto (z_1,[x-c_1],0),\qquad
+ F_2\ni x\longmapsto (z_2,0,[x-c_2]).
+\]
+They agree at the collapsed circles and are equivariant.
+Concretely, on each side send a collar radially onto the cap
+and a collar of its boundary, staying constant at the centre
+near the cut. A smooth radial function constant near zero and
+equal to the identity near the outer edge gives a smooth map
+of degree one on each piece after collapsing the boundary.
+The collar coordinates may be taken equivariant by lifting
+a collar downstairs. The induced map on $H$ is the identity,
+as can be checked on the interior bases of \eqref{cut}.
+
+By Lemma~\ref{sweep} we can compute the image in $D_B$ with
+this map. Each piece contributes its fundamental class once.
+For precision, work with normalized smooth singular chains,
+so that chains of positive degree collapsed to a point vanish.
+A triangulation along the two circles gives three closed
+two-chains after collapse. Each represents the fundamental class
+on its capped surface. Replacing it by any other representative
+there adds a boundary whose bounding three-chain maps through a
+surface and integrates every three-form to zero.
+
+The central cycle minus its inverse bounds in the central torus.
+Its contribution to $R$ is zero. For tail $i$ first bound the
+difference of the Abel curve and its inverse inside the tail
+torus at $-z_i$. This also gives zero under $R$. It remains to
+move the positive Abel curve from $-z_i$ to $z_i$. The cylinder
+formula gives $2z_i\otimes\Omega_i$ in the corresponding mixed
+torus, so $R_i$ gives $2d z_i$ and the other projection gives zero.
+We obtain
+\begin{equation}\label{detector}
+         R(\nu(C))\bmod(\Pic^0(B)^\rho)^0
+               =(p-1)(z_1-z_2)\quad\text{in }D_B .
+\end{equation}
+By Lemma~\ref{weights} this has order $p$. Since the component
+group is killed by $p$, the component has exact order $p$.
+The Abel--Jacobi map kills cycles rationally equivalent to zero,
+so the assertion for all $\gamma_e$ follows.
+\end{proof}
+
+\subsection{The Picard case in one coordinate}
+For the curve $C_f$, pair the four finite branch points in two
+pairs and keep $o$ on $B$. All four local monodromies agree.
+The three capped surfaces are elliptic. The central quotient
+has genus zero, so the connected fixed part of $\Pic^0(B)$
+is zero. In particular \eqref{detector} reads
+$2[b_1-b_2]\ne0$ on an elliptic curve. The two terms would
+cancel under addition since the fixed subgroup has order three
+by total ramification over the three branch points, and its
+nonzero points are opposites. Their difference survives, even after quotienting by
+$H\wedge\Omega$.
+
+\begin{corollary}\label{component}
+The component of $\wt\nu_o$ in $\Jj(L)^\rho$ has order three
+for every smooth Picard quartic.
+\end{corollary}
+\begin{proof}
+The pointed class is fixed because $\rho(o)=o$. Its image in
+the primitive component group has order three. Apply the norm bound following \eqref{fixedzero}.
+\end{proof}
+
+For an integral check, choose an
+Eisenstein basis on the central plane with $\rho$ acting by
+$\left(\begin{smallmatrix}0&-1\\1&-1\end{smallmatrix}\right)$.
+Up to sign the two nonzero fixed points are represented by
+$b=(1,2)^{\mathsf t}/3$ and $-b$. The mixed terms of the
+collapsed map are $2b\otimes(\Omega_1-\Omega_2)$. The difference
+of the two contractions sends this to $4b=b$ modulo the lattice,
+whereas the sum sends it to zero. No division by three is involved
+in the projection.
+
+\section{The elliptic section on the Picard family}
+
+It remains to measure the part of the normal function which the
+component group cannot see. We first identify the torus containing
+the triple, then compute a degree on one pencil.
+
+\subsection{The integral fixed lattice}\label{sec:fixed}
+
+Let $S$ be the complement of $d_f=0$ in the affine $(a,b,c)$-space.
+Write $H=H_1(C_f,\Z)$, with its symplectic form, and
+$L=\La^3 H$ with the usual Tate twist for a weight $-1$ structure.
+We suppress twists below. The corresponding intermediate Jacobian
+$\Jj(L)$ has real torus $L_{\mathbb R}/L$. The Abel--Jacobi image
+of $\gamma_f$ is the pointed normal function $\wt\nu\in\Jj(L)$.
+Poincar\'e duality identifies this model with the cohomological
+intermediate Jacobian in \cite[\S4]{LS}. In particular, by
+\cite[Prop.~4.12]{LS}, $\gamma_f$ and $\wt\nu_f$ have the same
+order, including infinite order.
+
+Let $\rho(x,y)=(x,\z y)$, put $W=L^\rho$ and $T=\Jj(W)$.
+The fixed subgroup $\Jj(L)^\rho$ has identity component $T$,
+and $3\wt\nu$ belongs to $T$ by the norm map $1+\rho+\rho^2$
+\cite[Lemma~4.13]{LS}. Since the quotient of the curve by
+$\rho$ has genus zero, $H_\C=U\oplus\bar U$ with the two
+nontrivial eigenvalues and both dimensions three. Thus
+\[
+                   W_\C=\La^3 U\oplus\La^3\bar U .
+\]
+The differentials $dx/y,dx/y^2,x\,dx/y^2$ show that the two
+eigenspaces have Hodge multiplicities $(1,2)$ and $(2,1)$.
+Consequently $T$ is an elliptic curve.
+
+\begin{lemma}\label{elliptic}
+There is a group isomorphism of analytic families
+$T\simeq\calE^{\mathrm{an}}$ over $S$ under which $3\wt\nu$
+is an algebraic section. The restriction of algebraic sections of
+$\calE$ to $f=x^4+2tx^2+1$ is injective.
+\end{lemma}
+\begin{proof}
+In the alternating embedding $L\hookrightarrow H^{\otimes3}$
+the image is saturated, as is seen in an integral basis.
+On $W_\C$ the operator $\rho\otimes1\otimes1$ preserves both
+displayed determinant lines. Thus it preserves $W$ integrally,
+acts as a Hodge endomorphism and satisfies $X^2+X+1=0$.
+All fibres of $T$ have $j=0$.
+
+By \cite[Prop.~4.14]{LS} there is an isogeny from $T$ to
+$\calE^{\mathrm{an}}$. Locally trivialize both as group families
+with fibre the same elliptic curve of $j=0$. This is possible
+since the period is constant locally. The isogeny is locally a
+fixed nonzero Eisenstein integer $\alpha$. Its kernel is the
+kernel of $[\alpha]$ on the source, globally, since changes of
+group coordinates are units and commute with $[\alpha]$.
+Factoring through $[\alpha]$ therefore gives an isomorphism.
+Equivalently, on the universal cover the two monodromy
+characters agree by cancellation of $\alpha$.
+
+The proof of \cite[Thm.~4.2, \S4.7]{LS} gives algebraicity of
+the image of $3\wt\nu$ under the isogeny. Dividing by a fixed
+nonzero endomorphism preserves algebraicity here. The inverse
+image of an algebraic section is finite \'etale over $S$, and a
+holomorphic section of this cover selects a component of degree one.
+By \cite[Prop.~4.15]{LS} the group of algebraic sections is
+torsion-free of rank one over $\Z[\z]$ and contains the span of
+$P$ with finite index. On the pencil $P$ has infinite order as
+a section, as also follows from the nonconstant map
+\eqref{threeiso} below. This proves injectivity.
+\end{proof}
+
+\subsection{The stable pencil}
+Restrict to $f=x^4+2tx^2+1$. We need the Hodge class
+$\lambda=c_1(\det\pi_*\omega_\pi)$ of a stable model $\pi$ and
+the boundary divisors $\delta_0,\delta_1$ of nonseparating and
+separating nodes. In this section $\lambda$ denotes the Hodge
+class. At $t_0=1$ or $-1$, the limiting equation
+$y^3=(x^2+t_0)^2$ has elliptic normalization. After
+$t=t_0+s^6$ this gives the central component of the stable fibre.
+Over the two roots $r_i$ of $x^2+t_0$ there are two elliptic tails.
+In the chart $x=r_i+s^3 X$, $y=s^2Y$ the limit is
+$Y^3=4r_i^2X^2+2r_i^2$. The nodes are totally ramified and the
+mark stays on the central component. We use the stable pencil
+only to compute divisor degrees.
+
+\begin{lemma}\label{lambda}
+For the stable pencil over the $t$-line, including infinity,
+the degrees of the Hodge class and boundary classes are
+\[
+             \deg\lambda=\tfrac13,\qquad
+             \deg\delta_0=0,\qquad \deg\delta_1=1.
+\]
+Here and below a degree on the line means the degree on a cover
+giving a stable family divided by the degree of that cover.
+\end{lemma}
+\begin{proof}
+For instance, adjoin sixth roots of both $t-1$ and $t+1$ and
+normalize the base. The ramification index is six at each of
+$1,-1,\infty$. The local charts below describe the normalization
+of the cyclic cover after separating the colliding branch points. At either finite degeneration the separation scale on
+the rational base of each pair of branch points is $s^3$ as
+above. At infinity put $t=s^{-6}$. The two charts
+\[
+ \begin{array}{lll}
+ x=s^{-3}X,& y=s^{-4}Y,& Y^3=X^4+2X^2+s^{12},\\
+ x=s^3X,& y=Y,&Y^3=s^{12}X^4+2X^2+1
+ \end{array}
+\]
+give components of genera two and one after normalization, meeting
+at one totally ramified node. The scale between the two rational
+charts is $s^6$. To see the smoothing orders, at a base node with
+coordinates $uv=s^{3e}$ the normalized cover has coordinates
+$u=U^3,v=V^3,UV=s^e$, up to units. Indeed the two colliding branch points have combined
+multiplicity two modulo three. On the neck the equation, after
+rescaling $y$ and extracting a cube root of a unit, is $z^3=u^2$.
+Then $U=z^2/u$ and $V=s^e/U$ are integral, and the ring
+$UV=s^e$ is normal. At infinity the ratio of the two $x$-scales
+is $s^6$, giving $e=2$. At each finite node $e=1$. Both sides of each node are connected cyclic covers and
+all components just listed are stable. Hence each finite
+degeneration contributes $2/6$ to $\delta_1$ and infinity also
+contributes $2/6$. There are no nonseparating nodes.
+
+For the Hodge degree set
+$\alpha=dx/y,\ \beta=dx/y^2,\ \eta=x\,dx/y^2$.
+At $t_0=\pm1$ a regular basis is $\alpha,s\beta,s\eta$.
+The first form restricts to a nonzero differential on the central component,
+and the last two restrict on the tails with coefficient rows
+$(1,r_i)$ in the bases $dX/Y^2$. The rows are independent since the two roots are distinct.
+At infinity the basis is
+$s^{-1}\alpha,s^{-3}\beta,s^{-2}\eta$. Its first and third
+members give $dX/Y,X\,dX/Y^2$ on the genus-two normalization,
+and the second gives $dX/Y^2$ on the elliptic component.
+The scalings give nonnegative orders along all components in
+the displayed stable charts. This tests regularity for the
+relative dualizing line bundle since the total space is normal
+and the nodes have codimension two. Fibrewise independence then
+gives the stated bases. Thus the rational frame
+$\alpha\wedge\beta\wedge\eta$ has respective orders $-2,-2,6$
+in the sixth-root parameters. Their sum divided by six is $1/3$.
+\end{proof}
+
+\begin{lemma}\label{pol}
+The intersection form on $L$ induced by the determinant of the
+symplectic form on $H$ has elementary divisor three on $W$.
+\end{lemma}
+\begin{proof}
+Use the equivariant splitting \eqref{cut} on a smooth Picard curve.
+The three summands are unimodular symplectic planes.
+On each, in a possibly unoriented integral basis, $\rho$ has matrix
+$R=\left(\begin{smallmatrix}0&-1\\1&-1\end{smallmatrix}\right)$.
+Indeed each plane is a torsion-free rank-one module over the
+principal ideal domain $\Z[\z]$. The summands with two factors from one plane and one
+from another have no fixed vectors. This leaves the triple
+tensor product. In lexicographic order an integral basis of
+$\ker(R^{\otimes3}-1)$ is
+\[
+ (0,1,1,1,1,1,1,0),\qquad (-1,-1,-1,0,-1,0,0,1).
+\]
+Both vectors are fixed, their last two coordinates have unit
+determinant and the rational rank is two. Their pairing under the
+tensor product of the three alternating forms is $\pm3$.
+\end{proof}
+
+\subsection{Identifying the elliptic section}
+\begin{proposition}\label{norm}
+With a suitable choice of the isomorphism of Lemma~\ref{elliptic},
+the section $3\wt\nu$ corresponds to $P$ over the full base $S$.
+\end{proposition}
+\begin{proof}
+Use Hain's notation $\phi_L,\phi_V$ for the cohomology classes
+of the parallel two-forms associated with the determinant pairing
+and the primitive quotient, respectively.
+Let $\nu$ be the image of $\wt\nu$ in that quotient.
+The section $(2g-2)o-K_C$ vanishes. Thus
+\cite[Prop.~8.4 and Thm.~10.1]{Hain}, with $g=3$, gives in rational cohomology on the base of our
+compact-type family
+\begin{equation}\label{height}
+  2\wt\nu^*\phi_L=\nu^*\phi_V,\qquad
+  2\nu^*\phi_V=28\lambda-8\delta_1,\qquad
+  \deg\wt\nu^*\phi_L=\tfrac13 .
+\end{equation}
+Indeed $28/3-8=4/3$ by Lemma~\ref{lambda}, and we divide
+by four. Here $\phi_L$
+restricts on a fixed torus to the alternating form itself.
+The factor in the first equation is $g-1$ for the primitive
+quotient polarization. The factor in the second comes from the
+biextension class formula. All degrees can be taken on a common
+stable cover. The section based at $o$ extends there, and the
+zero section of the Jacobian contributes zero to the first formula.
+
+Now take the cover $E\to\mathbb P^1_t$ of degree three given by
+$w^3=t^2-1$. The curve $E$ has origin the point at infinity.
+On the smooth part of this cover the family $\calE$ is constant,
+with model $E'\colon Y^2=X^3-27$, by the change
+$(X_f,Y_f)=(4w^2X,-16w^3Y)$ since $d_f=256w^6$.
+Under this identification $P$ is the map
+\begin{equation}\label{threeiso}
+         (w,t)\longmapsto
+       \left(\frac{w^3+4}{w^2},\frac{t(w^3-8)}{w^3}\right).
+\end{equation}
+It extends to an isogeny of degree three. It sends the origin
+to the origin. Direct substitution gives the equation and the first coordinate has double poles
+at the origin and at $q_\pm=(0,\pm1)$, with no others.
+
+Under Lemma~\ref{elliptic} the section $3\wt\nu$ similarly gives
+an algebraic map $h:E\to E'$ after extension by properness.
+To evaluate the degree, pass to a common stable cover dominating
+$E$. The homology local system with its deck action extends across
+the compact-type fibres. Hence so does the fixed lattice. Its
+identification with the constant elliptic lattice over the smooth
+part extends in flat coordinates and respects the limiting Hodge
+filtration by continuity. The normal function extends over compact
+type by \cite[Prop.~5.5 and \S5]{Hain}. Thus the extended map
+still represents the triple of the pointed normal function.
+In flat real coordinates Hain's representative $\omega_L$
+is the constant alternating form in the torus directions
+\cite[Lemma~4.4 and \S7.2]{Hain}. Thus $[3]^*\phi_L=9\phi_L$.
+On the constant elliptic subfamily the representative is pulled
+back from $E'$ alone. There are no mixed terms involving the base.
+By Lemma~\ref{pol} its degree on $E'$ is three (the sign is
+positive also by \eqref{height}). Hence
+\[
+       3\deg h=\underbrace{3}_{\deg(E/\mathbb P^1)}
+           \cdot\underbrace{9}_{\text{multiplication by }3}
+           \cdot\tfrac13=9 .
+\]
+The equality follows by pulling back to a common stable cover
+dominating $E$ and dividing by its degree over $E$.
+
+It remains to exclude a translation. Every algebraic section
+of $\calE$ respects the scaling
+\[
+ (a,b,c)\mapsto(r^2a,r^3b,r^4c),\qquad
+ (X_f,Y_f)\mapsto(r^4X_f,r^6Y_f).
+\]
+Indeed the discriminant has weight twelve. Undo the scaling
+of the fibre along this orbit to obtain a map from $\C^*$ to
+one elliptic curve. It extends to $\mathbb P^1$ and is constant.
+Use $r=\sqrt{-1}$ on the pencil. The parameter $t$ changes sign
+and we can keep $w$ fixed. Replacing $w$ by $\z w$ instead
+keeps the parameter unchanged. The displayed coordinate change
+therefore gives
+\[
+        h(-Q)=-h(Q),\qquad h(\z Q)=\z h(Q),
+\]
+where $\z$ acts on $E'$ by $(X,Y)\mapsto(\z X,Y)$.
+The origin maps to a point fixed by both negation and $\z$,
+necessarily zero. Thus $h$ is a homomorphism. Its kernel has
+order three and is preserved by $\z$. Since a group of order
+three has no automorphism of order three, $\z$ acts trivially on
+the kernel. It follows that $\ker h=\{0,q_+,q_-\}$, also the
+kernel of \eqref{threeiso}. In particular $3\wt\nu$ specializes
+to zero at both finite degenerations, without evaluating the
+Abel--Jacobi image on a singular curve.
+The two isogenies differ by an automorphism of
+$E'$ fixing the origin. Such a unit acts on the whole
+Weierstrass family $\calE$. Adjust the isomorphism by this unit
+and invoke the injectivity in Lemma~\ref{elliptic}.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{order}]
+If $\wt\nu_f$ has finite order, that order is divisible by three by
+Corollary~\ref{component}. Multiplication by three therefore divides
+its order by three. Apply Proposition~\ref{norm} and the equality
+of the Abel--Jacobi and cycle orders from \cite[Prop.~4.12]{LS}.
+The same argument detects infinite order. The point $P_f$ is
+affine and hence has order at least two when torsion.
+For $f=x^4+1$ we have $P_f=(12,0)$ of order two. Thus the
+order is six, attaining the lower bound.
+\end{proof}
+
+\begin{corollary}[All degree-one classes]\label{allmarks}
+On a smooth Picard quartic the primitive Abel--Jacobi point $\nu(C_f)$
+has the same order $n$ as $\gamma_f$. For $e\in\Pic^1(C_f)$,
+\[
+   \ord(\gamma_e)=\operatorname{lcm}
+     \big(n,\ord(2([o]-e))\big)
+\]
+with infinite order if either entry is infinite.
+\end{corollary}
+\begin{proof}
+The intersection of the cyclic group generated by $\wt\nu_o$
+with $\lambda(\Jj(H))$ is zero, where we return to the map
+$\lambda(x)=x\wedge\Omega$ of Section~\ref{sec:smooth}. Indeed the symplectic contraction
+$L\to H$ kills $\wt\nu_o$ on tori by the formula
+$c\wt\nu_o=\pm[(2g-2)o-K_C]$ in \cite[Prop.~8.4, proof]{Hain}.
+Its composite with $\lambda$ is multiplication by $g-1=2$.
+Any point of intersection therefore comes from two-torsion
+fixed by $\rho$, since $\lambda$ is injective on tori.
+There is no such nonzero point. The norm $1+\rho+\rho^2$
+is zero on $H$ as the quotient has genus zero, and is
+multiplication by three on fixed points.
+This proves the primitive assertion and, by \eqref{translation},
+the formula for the order of $\wt\nu_e$.
+If this order is finite, $e-[o]$ is torsion. By
+\cite[Lemma~2.11]{LS} the two cycles then agree in rational
+Chow, so $\gamma_e$ is torsion. Injectivity on torsion in
+codimension two \cite[Remark~6.25]{Voi} finishes the proof.
+\end{proof}
+
+
+For the opening curve $y^3=x^4+1$ every choice of $e$ with
+$4e=K_C$ therefore gives order six. Indeed $2([o]-e)$ has order
+one or two, and both divide six.
+
+\begin{thebibliography}{LMPRS26}
+\raggedright
+\bibitem[Cer83]{ceresa} G.~Ceresa,
+\emph{$C$ is not algebraically equivalent to $C^-$ in its Jacobian},
+Ann. of Math. (2) \textbf{117} (1983), 285--291.
+\href{https://doi.org/10.2307/2007078}{doi:10.2307/2007078}.
+
+\bibitem[CEL]{CEL} D.~Corey, J.~Ellenberg and W.~Li,
+\emph{The Ceresa class: tropical, topological, and algebraic}.
+\href{https://arxiv.org/abs/2009.10824}{arXiv:2009.10824}.
+
+\bibitem[Hai13]{Hain} R.~Hain, \emph{Normal functions and the geometry of
+moduli spaces of curves}. Numbering follows
+\href{https://arxiv.org/abs/1102.4031v4}{arXiv:1102.4031v4}.
+
+\bibitem[Har83]{Har} B.~Harris, \emph{Harmonic volumes},
+Acta Math. \textbf{150} (1983), 91--123.
+\href{https://doi.org/10.1007/BF02392968}{doi:10.1007/BF02392968}.
+
+\bibitem[LMPRS26]{lagarde} L.~Lagarde, M.~Moakher, M.~Porzio,
+J.~Rawson and F.~Trejos Su\'arez, \emph{On modified diagonal cycles
+and the Beauville decomposition of the Ceresa cycle}, preprint.
+\href{https://arxiv.org/abs/2510.07416v3}{arXiv:2510.07416v3}.
+
+\bibitem[LSa]{BPC} J.~Laga and A.~Shnidman,
+\emph{Ceresa cycles of bielliptic Picard curves},
+J. Reine Angew. Math. \textbf{821} (2025), 23--51.
+\href{https://arxiv.org/abs/2312.12965v2}{arXiv:2312.12965v2}.
+
+\bibitem[LS25]{LS} J.~Laga and A.~Shnidman, \emph{Vanishing criteria
+for Ceresa cycles}, Compos. Math. \textbf{161} (2025), 3017--3043.
+\href{https://doi.org/10.1112/S0010437X25102790}{doi:10.1112/S0010437X25102790}.
+
+\bibitem[Tad]{Tad} Y.~Tadokoro, \emph{Pointed harmonic volume
+and its relation to the extended Johnson homomorphism}.
+\href{https://arxiv.org/abs/1711.05455}{arXiv:1711.05455}.
+
+\bibitem[Voi14]{Voi} C.~Voisin, \emph{Chow rings, decomposition of the diagonal,
+and the topology of families}, Ann. of Math. Stud. \textbf{187},
+Princeton University Press, 2014.
+\href{https://webusers.imj-prg.fr/~claire.voisin/Articlesweb/weyllecturesformat.pdf}{Author's version}.
+\end{thebibliography}
+\end{document}

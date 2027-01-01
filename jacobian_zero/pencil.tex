@@ -1,0 +1,65 @@
+\subsection{What changes with the equivalence relation?}
+
+The ideal defining $\mathcal G_o$ makes sense for every pointed
+curve. Only the computation of its Chern character used the
+vanishing hypothesis.
+
+\begin{corollary}\label{equivalences}
+For every $(C,o)$ the equality $\ch(\mathcal G_o)=\omega$ holds
+in cohomology. Modulo algebraic equivalence a torsion-free sheaf
+with that character exists exactly when $p_2$ vanishes modulo
+algebraic equivalence. In that case $\mathcal G_o$ works.
+\end{corollary}
+\begin{proof}
+Necessity modulo algebraic equivalence follows from \eqref{defect}
+by multiplying by $\ell$ and pushing down, also for $g=2$.
+Conversely $K=2ba$ holds modulo algebraic equivalence.
+The pullback calculation at the start of Lemma~\ref{supportlemma}
+works in this quotient and gives $\ell^2=-2a\theta$ if $p_2=0$
+there. These are the only identities needed for \eqref{desired}
+and the flag calculation. In cohomology both hold for every curve
+because $p_2$ is odd under inversion.
+\end{proof}
+
+\begin{corollary}[A nonconstructible locus]\label{pencil}
+Let $C_u$ be the plane quartic of the introduction, marked at
+infinity, with $u\in S=\mathbb A^1_{\CC}\setminus\{2,-2\}$.
+Modulo algebraic equivalence $\mathcal G_o$ realizes the weight
+on every fibre. In rational Chow the parameters admitting any
+torsion-free realization form a countable analytically dense
+subset of $S(\CC)$. This set contains $0$ and omits $1$.
+In particular it is not constructible.
+\end{corollary}
+\begin{proof}
+The line at infinity cuts out $4o$, a canonical divisor.
+By Laga and Shnidman \cite[Thm.~C]{ls} the Ceresa cycle is
+zero modulo algebraic equivalence with rational coefficients.
+Project to Beauville degree one and apply Fourier transform to
+obtain the first assertion by Corollary~\ref{equivalences}.
+By the same theorem and Theorem~\ref{realization}, existence in
+rational Chow is equivalent to torsion of the point
+\[
+ P_u=(u^2+12,72u-2u^3)\quad\text{on}\quad
+ E_u\colon y^2=4x^3-27d_u,\qquad d_u=16(u^2-4)^2 .
+\]
+On the finite \'etale cover $v^6=d_u$, the point maps to
+$((u^2+12)/v^2,(72u-2u^3)/v^3)$ on $E\colon y^2=4x^3-27$.
+The map is nonconstant on every component since the cube of its
+first coordinate is $(u^2+12)^3/d_u$. It has finite fibres and is
+analytically open. The torsion points of $E$ are countable and
+dense. The same therefore holds for their preimage and its image
+in $S$. An infinite constructible subset of a complex algebraic
+curve contains a nonempty open subset.
+
+Finally $P_0$ has order two. At $u=1$ put $X=4x$, $Y=4y$.
+On $Y^2=X^3-432d_1$ the point is $(52,280)$ and its double
+has $X$-coordinate $(507/35)^2-104$, which is not integral.
+The Nagell--Lutz theorem excludes torsion.
+\end{proof}
+
+The example concerns equality of classes in each fibre.
+The flag gives a sheaf whether or not that equality holds.
+Consequently a bound on the complexity of the sheaf alone could
+not make this fibrewise Chow condition constructible.
+
+\subsection{The admissible markings}

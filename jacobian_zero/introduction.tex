@@ -12,10 +12,32 @@ this distinction?
 We show that it survives in a single zero of a stable-pair
 polynomial. In fact the coefficients of this zero, together
 with their images under inversion, generate the pointed
-tautological ring of $J$ under intersection. In genus at
-least three the first two positive codimensions already
-recover the polarization, the first odd component of the Abel
-curve and the class of $K_C(-(2g-2)o)$ in $\Pic^0(C)\otimes\QQ$.
+tautological ring of $J$ under intersection.
+
+For genus at least three a single coefficient in codimension two
+already determines the class of the Abel curve in rational Chow
+on $J$ (Theorem~\ref{oneclass}). Even the divisor coefficient
+determines the curve up to isomorphism by Torelli.
+
+There is a second way the Ceresa cycle enters the answer.
+The zero occurs where two counts agree. Marking one point in
+the count gives a weight on the intersection of the zero section
+with its double. When is this weight the Chern character of
+a torsion-free sheaf? Exactly when $[C]-[C^-]$ vanishes in
+rational Chow (Theorem~\ref{realization}).
+
+Take, for instance, the pencil of Picard curves
+\[
+        C_u\colon y^3=x^4+u x^2+1,\qquad u\ne\pm2,
+\]
+marked at infinity. Modulo algebraic equivalence the answer
+is yes for every $u$. In rational Chow it is yes at $u=0$ and
+no at $u=1$. The parameters admitting a sheaf form a countable
+dense set in the complex topology (Corollary~\ref{pencil}).
+At $u=0$ the weight prescribes an integral second Chern class
+by its formula in divisor classes. Every rank-one torsion-free
+sheaf misses that target. The smallest possible order of the
+difference is three (Theorem~\ref{unbounded}).
 
 The threefolds we use all contain the same curve. Put $b=g-1$
 and let $L$ vary in $\Pic^b C$. Give the
@@ -40,11 +62,9 @@ leaves a difference of two polynomials in the symmetric Euler
 variable. Of these two polynomials we retain only the point
 where they agree near zero as $\kappa$ tends to one.
 
-\medskip
-\noindent\emph{Why should the place where two enumerative
-contributions cancel remember so much about the geometry
-from which they arose?}
-\medskip
+In passing to this point we discard the common factor and all
+the other zeros. A numerical zero would depend only on the genus.
+The question is how the Chow classes survive the subtraction.
 
 The answer begins with a point of $C$. In the surface $\Tot_C L$
 the two terms involve counts of finite clusters on the triple
@@ -87,10 +107,17 @@ displayed factor, of half the component of $[C]-[C^-]$ in
 Beauville degree one. Its nonvanishing for a very general curve is
 the consequence of Ceresa's theorem recalled in \cite[Cor.~2.4 and \S4.5]{beauville}.
 
+On the pencil above, the odd part of $Z_2$ has a natural
+integral representative. Even where the rational class vanishes,
+the orders of these integral cycles are unbounded. The same
+phenomenon affects the second Chern class of \emph{every}
+torsion-free realization (Theorem~\ref{unbounded}).
+
 \subsection{What the subtraction could have lost}
 
 Throughout, $C$ is a smooth connected complex projective curve
-of genus $g\ge2$. All Chow groups have rational coefficients.
+of genus $g\ge2$. Chow groups have rational coefficients
+unless explicitly indicated.
 Write $\theta$ also for the class of a symmetric theta divisor.
 We take the Fourier kernel on $J\times J$ with first Chern class
 $\mathrm{pr}_1^*\theta+\mathrm{pr}_2^*\theta-m^*\theta$, where
@@ -199,6 +226,8 @@ Picard variety with $J$. Inversion here sends $L$ to
 $L^{-1}(2bo)$, which generally differs from exchanging the two
 normal directions.
 
+\input{lead}
+
 \subsection{What one coefficient already contains}
 
 There is a short way to recover the generators if we keep a
@@ -250,7 +279,7 @@ It is at this limit that the odd part of the zero in
 general curve. Here the product contributes as well, and we have
 to explain why the two variations do not cancel.
 
-\subsection{The calculation in genus three}
+\subsection{The first two coefficients}
 
 The first two formulas before taking algebraic equivalence are
 \begin{equation}\label{low}
@@ -265,6 +294,8 @@ $K_C(-2bo)$, by restricting the normalized diagonal bundle to a
 canonical divisor. This class vanishes for a subcanonical point
 and is nonzero rationally for a very general point, since the map
 $o\mapsto K_C(-2bo)$ is nonconstant and torsion points are countable.
+
+\input{torelli}
 
 In genus three, $Z_1+\eps^* Z_1=p_1$ and
 $(Z_1-\eps^* Z_1)/2=q_1$. We now
@@ -298,6 +329,54 @@ vanish modulo algebraic equivalence since the restrictions of
 $\calP$ to points of $C$ are algebraically trivial. This gives
 \eqref{first-test}. In genus two the first line alone and its
 pullback by inversion give both generators.
+
+\subsection{The integral second Chern class}
+
+The quadratic term of $\omega$ prescribes $-6K\ell-2\ell^2$
+as second Chern class by \eqref{defect}. This expression in
+integral divisor classes singles out a lift. On our pencil
+$K_C\sim4o$ and $[o]\ell=0$, so the lift is $-2\ell^2$.
+For $m\ge1$ let $S_m$ consist of the parameters $u\ne\pm2$
+for which some rank-one torsion-free sheaf $G$ satisfies
+\begin{equation}\label{target}
+      m\big(c_2(G)+2\ell^2\big)=0
+                    \quad\text{in }\CH^2(C_u\times J_u;\mathbb Z).
+\end{equation}
+We impose no other Chern class conditions on $G$. The rank
+restriction is essential. The vector bundle
+$(\calP\oplus\calP^{-1})^{\oplus2}$ has second Chern class
+$-2\ell^2$ on every fibre.
+
+\begin{theorem}[Integral realization on the Picard pencil]\label{unbounded}
+Let $\gamma_o=[C_o]-[-1]_*[C_o]$ in $\CH^2(J_u;\mathbb Z)$.
+Then $u\in S_m$ if and only if $2m\gamma_o=0$. In particular
+\[
+    S_m=\varnothing\quad(3\nmid m),\qquad
+    |S_{3k}|=4k^2-1,\qquad S_3=\{0,6,-6\}.
+\]
+The union is precisely the locus admitting a sheaf in
+Theorem~\ref{realization}. If $\gamma_o$ has order $n<\infty$,
+the least multiplier is $n/\gcd(n,2)$. It is attained by the
+same sheaf that realizes the full rational Chern character.
+\end{theorem}
+
+We count distinct parameters, including those for smaller
+divisors of the multiplier. The order of $A_o=\pi_*\ell^3$,
+the integral representative of the negative of the odd part of
+$Z_2$ on the pencil, is the order of the elliptic point $P_u$
+of Corollary~\ref{pencil}.
+
+The issue is necessity for \emph{every} sheaf. Its singularities
+give products of points and divisors. The Abel--Jacobi image of
+the target gives an alternating tensor. The two corresponding
+subtori can meet in torsion even though their tangent spaces
+meet only at zero. Away from three the deck transformation
+excludes the relevant torsion. At three we use the involution
+$x\mapsto-x$ and good reduction at one of the primes five and
+eleven. The exact order of $\gamma_o$ from
+\cite[Thm.~1.2]{orders} then gives the count.
+Appendix~\ref{sec:denominators} gives a uniform bound in any
+genus without using automorphisms.
 
 \subsection{Context and method}
 
@@ -389,7 +468,7 @@ the remaining terms of their logarithmic ratio as the difference
 of two values of the same polynomial. Its arguments are
 $(s-2)/(s+2)$ and the same function of $s^3-3s$. At $s=0$
 both are $-1$, but their derivatives are $1$ and $-3$.
-The logarithmic slope of the quotient is $-\pi_* B$. This supplies the denominator
+The logarithmic slope of the rescaled quotient at $r=s=0$ is $-\pi_* B$. This supplies the denominator
 when we differentiate the equation for the zero.
 
 For the numerator we must vary $r^2$ while holding $s$ fixed.
@@ -412,11 +491,12 @@ algebraic equivalence, has a double pole in $r$ on every
 such branch. On the branch through zero it has the finite
 limit in \eqref{first-test}.
 
-Is the virtual nature of the construction essential? The
-weight on the intersection has rank one. If it were the Chern
-character of a torsion-free sheaf, that sheaf would agree with
-a line bundle away from finitely many fibres over $C$. In
-\S\ref{sec:obstruction} we show that this would force the odd
-part of $bZ_2$ to vanish modulo algebraic equivalence. Thus
-the very class that distinguishes $C$ from $C^-$ in
-\eqref{first-test} obstructs such a realization of the weight.
+Section~\ref{sec:obstruction} proves the sheaf criterion and
+\S\ref{sec:reconstruction} recovers the Abel curve class.
+In \S\ref{sec:degrees} we give a second route to that class.
+For $g\ge3$ one rescaled coefficient at a primitive $N$th root
+of unity in any one degree $N$ suffices. With the family formula
+of \cite{bethe}, the class in turn determines the Chern characters
+of the individual diagram contributions in all degrees.
+Sections~\ref{sec:integral}--\ref{sec:flag} return to integral
+cycles and prove Theorem~\ref{unbounded}.

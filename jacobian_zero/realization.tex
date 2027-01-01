@@ -1,0 +1,229 @@
+\section{When the intersection weight comes from a sheaf}\label{sec:obstruction}
+
+We prove Theorem~\ref{realization}. Write $a=[o]$ and let $\ell$
+be the rigidified Poincar\'e class of \S1.1. We call a class on
+$C\times J$ vertical if it is supported over finitely many points
+of $C$. The key intermediate condition is
+\begin{equation}\label{vertical}
+                         \ell^2\ \text{is vertical}.
+\end{equation}
+In fact this support condition determines the class exactly.
+
+\subsection{The defect of a rank-one sheaf}
+Suppose $\ch(\mathcal G)=\omega$ with $\mathcal G$ torsion-free. Its double dual
+$M$ is a line bundle and $M/\mathcal G$ is supported in codimension at
+least two. On a general fibre $\{c\}\times J$ the restrictions
+of both Chern characters have cohomology class $1$, since
+$\calP_c\in\Pic^0(J)$. By generic flatness the quotient restricts
+there to a sheaf with zero Hilbert polynomial. It vanishes there,
+so properness makes $M/\mathcal G$ vertical. Localization and the expansion
+after Theorem~\ref{marked} now give the vertical class
+\begin{equation}\label{defect}
+ c_2(\mathcal G)=\ch_2(M/\mathcal G)=-3K\xi-\tfrac12\xi^2=-6K\ell-2\ell^2.
+\end{equation}
+Here $\xi=2\ell+2ba$ and $a\ell=0$. This proves \eqref{vertical}.
+
+One can already see the obstruction modulo algebraic equivalence.
+A vertical class of codimension two is a sum of divisors on
+fibres, where $\ell$ is algebraically trivial. In that quotient,
+for $g\ge3$, \eqref{defect} and \eqref{low} give
+\[
+   0=\pi_*(\ell\,c_2(\mathcal G))=-12p_2
+                       =\frac b2(Z_2-\eps^* Z_2).
+\]
+Thus the term distinguishing $C_o$ from its inverse is precisely the
+one a sheaf would have to lose. To work modulo rational equivalence
+we must also control products of divisors with classes in $\Pic^0$.
+
+\subsection{A support criterion for the modified diagonal}
+
+\begin{lemma}\label{supportlemma}
+In rational Chow we have the equivalences
+\[
+ \ell^2\text{ is vertical}\quad\Longleftrightarrow\quad
+ p_2=0\quad\Longleftrightarrow\quad
+ \ell^2=-2a\,\theta\quad\text{on }C\times J .
+\]
+\end{lemma}
+
+\begin{proof}
+First suppose $p_2=0$. Pull $6p_2=\pi_*\ell^3$ back by
+$(x,z)\mapsto \iota_o(x)+nz$ on $C\times J$ and read the
+coefficient of $n^2$. With $y$ the integrated variable on $C$,
+the Poincar\'e class pulls back to
+$\Delta_{yx}-a_y-a_x+n\ell_{yz}$.
+This uses the normalization at $o$. After division by three
+the coefficient is $\ell^2-a\,\pi_*\ell^2$. Thus
+$\ell^2=2a\,p_1=-2a\,\theta$, which is vertical.
+
+Conversely suppose $\ell^2=\sum_s[c_s]\times D_s$ for divisors
+$D_s$ on $J$. On $C^4$ with factors $0,1,2,3$ put
+$h_{ij}=\Delta_{ij}-a_i-a_j$. Consider the symmetric class
+\[
+       T=(\mathrm{pr}_{123})_*(h_{01}h_{02}h_{03})\in\CH^2(C^3).
+\]
+Since $a_0(\Delta_{0i}-a_i)=0$, expansion gives the small
+diagonal minus the three pair diagonals with the remaining
+coordinate $o$, plus the three coordinate curves. This is the
+modified diagonal based at $o$.
+
+Pull back the equality for $\ell^2$ by addition in the $J$ variable,
+subtract the two separate pullbacks and divide by two. Restricting
+both new factors by $\iota_o$ gives
+$h_{02}h_{03}=\sum_s[c_s]_0 B_{s,23}$, where
+\[
+ B_s=\tfrac12(\iota_o\times\iota_o)^*
+        (m^*D_s-\mathrm{pr}_1^*D_s-\mathrm{pr}_2^*D_s).
+\]
+Each $B_s$ restricts to zero on both axes through $o$. Multiplication
+by $h_{01}$ and integration give
+\begin{equation}\label{splitT}
+                  T=\sum_s([c_s]-a)\times B_s .
+\end{equation}
+
+We explain why symmetry forces \eqref{splitT} to vanish.
+Put $H=H^1(C,\QQ)$ and let $N\subset H\otimes H$ be the span
+of the cohomology classes of the $B_s$. The cycle class map is
+injective on their span in rational Chow. Indeed a homologically
+trivial divisor on $C^2$ is pulled back additively from the two
+$\Pic^0(C)$ factors, and both restrictions are zero. Choose a
+basis $B_j$ with independent classes and write $T=\sum d_j\times B_j$
+with $d_j\in\Pic^0(C)_{\QQ}$.
+
+For a rational Hodge structure $V$ of weight three write
+$\mathcal J(V)=V_{\CC}/(F^2V_{\CC}+V_{\QQ})$.
+In the $H^{\otimes3}$ summand the rational Abel--Jacobi image of
+$T$ lies in $\mathcal J(H\otimes N)$. Indeed a chain bounding $d_j$
+times a cycle representing $B_j$ computes this image as the sum
+of the Abel--Jacobi images of the $d_j$ tensored with
+$\operatorname{cl}(B_j)$. In particular this map on the displayed
+sums is injective. Indeed $N$ is a sum of copies of $\QQ(-1)$, and the
+ordinary Abel map on degree-zero divisor classes is an isomorphism
+after tensoring with $\QQ$.
+
+By symmetry the same image lies in the two other placements of
+$\mathcal J(H\otimes N)$. The three underlying Hodge substructures
+have zero intersection. In a tensor of three factors of types
+$(1,0)$ and $(0,1)$, membership in each placement requires the
+corresponding pair to have opposite types, which cannot hold for
+all three pairs. This argument uses the direct sum by type in
+\emph{each} factor. Intersections are preserved by $\mathcal J$. Apply it to the kernel of the map to the sum of the three quotients,
+using that exact sequences of polarizable rational Hodge structures
+of fixed weight split. Hence every $d_j$ is zero in
+$\Pic^0(C)_{\QQ}$ and $T=0$ in rational Chow.
+
+Push $T$ to $J$ by the sum of the three Abel maps. The result is
+$[3]_*[C_o]-3[2]_*[C_o]+3[C_o]$. Its Beauville component of
+degree one is $(27-3\cdot8+3)[C_o]_{(1)}$. Fourier transform gives
+$6p_2=0$.
+\end{proof}
+
+\subsection{A sheaf from a flag of effective loci}
+
+Assume $p_2=0$. By \cite[Thm.~1.1 and the sentence following it]{lagarde},
+$K=2ba$ in $\CH^1(C)$, a consequence also of
+$\mathcal Dp_2=-q_1$ below and \eqref{low}.
+Lemma~\ref{supportlemma} gives $K\xi=\xi^3=0$ and
+$\xi^2=-8a\theta$. For the line bundle
+$M=K_C^{-1}\otimes L^{-2}$ the required correction is therefore
+\begin{equation}\label{desired}
+          \ch(M)-\omega=-\tfrac12\xi^2=4a\theta .
+\end{equation}
+The restriction of $M$ to the fibre over $o$ is trivial.
+A divisor on that fibre would usually introduce unwanted higher
+Chern characters. We cancel them with smaller loci on the same fibre.
+
+\begin{lemma}\label{flaglemma}
+If $p_2=0$ there is a flag of closed subschemes
+$Y_1\supset\cdots\supset Y_g$ of $J$ with
+\[
+  |Y_i|=W_{g-i},\qquad
+  \ch(\OO_{Y_i})=1-e^{-\theta}\sum_{h=0}^{i-1}\frac{\theta^h}{h!},
+  \qquad \sum_{i=1}^g\ch(\OO_{Y_i})=\theta .
+\]
+Here $W_d$ is the image of $C^{(d)}$ based at $o$.
+\end{lemma}
+\begin{proof}
+Put $E=\pi_*(\calP((2g-1)o))$. The degree gives $R^1=0$ and
+$\rk E=g$. Riemann--Roch gives $\ch(E)=g-\theta$ since
+$K=2ba$, $\ell a=0$ and $\ell^3=0$. Evaluate $E$ on the
+length $g+i-1$ neighbourhood of $o$. The target $B_i$ has a
+filtration with trivial line quotients by rigidification.
+Define $Y_i$ by the maximal minors. Adding a row to an evaluation
+matrix enlarges the ideal of maximal minors, so the schemes are
+nested. Its kernel at $z\in J$ is
+$H^0(C,z((g-i)o))$. Thus the support is $W_{g-i}$ of codimension
+$i$, since a general effective divisor of degree at most $g-1$
+has a unique section up to scale (choose points imposing independent
+conditions on canonical forms).
+
+The codimension is the expected one. The Eagon--Northcott resolution
+\cite{en} has terms
+$\bigwedge^{g+j}B_i^\vee\otimes\Sym^j E\otimes\det E$ for
+$0\le j<i$ resolving the ideal. Consequently
+\[
+ \ch(\OO_{Y_i})=1-e^{-\theta}\sum_{j=0}^{i-1}
+ (-1)^j\binom{g+i-1}{g+j}\ch(\Sym^j E).
+\]
+The symmetric power series is
+$(1-u)^{-g}\exp(-\theta u/(1-u))$, by the splitting principle.
+The sum after $e^{-\theta}$ is the coefficient of $u^{i-1}$ in
+$(1+u)^{i-1}\exp(\theta u/(1+u))$, which gives the claimed
+truncation. Summing over $i$ uses
+$\sum_{h=0}^{g-1}(g-h)\theta^h/h!=(g-\theta)e^\theta$
+through degree $g$.
+\end{proof}
+
+Write $\mathfrak m$ for the ideal of the fibre over $o$ and
+pull the ideals of the $Y_i$ back from $J$. Define $Z'$ by
+\[
+       I_{Z'}=\mathfrak m^{4g}+
+               \sum_{i=1}^g\mathfrak m^{4(i-1)}I_{Y_i}.
+\]
+The ideals $I_{Y_i}$ increase. Thus in powers $4i-4$ through
+$4i-1$ of a local parameter the coefficient ideal is $I_{Y_i}$.
+The successive layers of $\OO_{Z'}$ are the $\OO_{Y_i}$ pushed
+forward to the fibre, each four times. The normal line of the fibre is trivial,
+so Riemann--Roch for its inclusion and Lemma~\ref{flaglemma} give
+$\ch(M\otimes\OO_{Z'})=4a\theta$.
+By \eqref{desired} the torsion-free sheaf $\mathcal G_o=M\otimes I_{Z'}$ has
+Chern character $\omega$.
+
+\subsection{The zero and the marking}
+
+If $p_2=0$, then $K=2ba$ and $\ell^2=-2a\theta$ imply
+$q_h=0$ for all $h\ge1$ and $p_h=0$ for $h>1$. Thus
+$\calR_o=\QQ[\theta]$. All coefficients of $F$ lie in this ring
+modulo top codimension. In \eqref{normalized} the $\Phi_i$ use
+Riemann--Roch for $R\pi_*L^i$, and \eqref{density} expresses each
+$\log J_d$ by pushing down powers of $c_1(L)$ and $K$.
+More generally these pushforwards involve only $p_h,q_h$ and
+the genus, by \eqref{pq}. For $p_2=0$ inversion therefore fixes
+$F$ and its unique distinguished zero.
+
+Conversely, if $g\ge3$, the calculation in
+\eqref{odd-return} below shows $Z_2=\eps^* Z_2$ implies $p_2=0$.
+For $g=2$ the condition on $Z_1$ gives $q_1=0$. Then
+$2o=K$ in rational Chow. The hyperelliptic involution sends the
+Abel curve to its inverse up to translation by $K_C(-2o)$, a
+torsion point. Such a translation acts trivially in rational Chow:
+under Fourier transform it multiplies by the exponential of a
+torsion divisor class. The equivalence between the pointed Ceresa
+condition and $p_2=0$ recalled in the introduction finishes the
+proof of Theorem~\ref{realization}.
+
+\input{pencil}
+
+\begin{corollary}\label{packet}
+On a fixed curve the markings admitting a sheaf as above form
+either the empty set or a single finite torsion packet. For a
+hyperelliptic curve this is the packet of any Weierstrass point.
+\end{corollary}
+\begin{proof}
+Two such markings satisfy $2b(o-o')=0$ in $\Pic(C)_{\QQ}$.
+Conversely a torsion difference gives a torsion translation of
+the Abel curve. Finiteness follows by Manin--Mumford
+\cite{raynaud} applied to the embedded curve of genus at least two.
+At a Weierstrass point on a hyperelliptic curve inversion preserves
+the Abel curve.
+\end{proof}

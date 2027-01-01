@@ -1,0 +1,52 @@
+\medskip
+\noindent\emph{Can the weight of the intersection come from a sheaf?}
+Write $F=F_3-F_{12}$ for the two normalized terms in
+\eqref{normalized}. Give codimension $h$ the factor $r^h$ by
+the operator $\rho_r$. The two rescaled terms agree at $r=s=0$.
+Marking a point gives a class $\omega$ on $C\times J$ for which
+\[
+ \left.\partial_s\log\frac{\rho_r F_3}{\rho_r F_{12}}\right|_{r=s=0}
+       =-\pi_*(\xi\,\omega)\pmod{\CH^g(J)},\qquad \xi=2c_1(L).
+\]
+Here $\xi$ is the intersection of the zero section with its double
+in $\Tot_C L$. The marked calculation specifies the weight
+\emph{before} multiplication by $\xi$ and integration over $C$.
+The slope alone need not determine it. Put
+$\Lambda=\sqrt{1+2\xi-\xi^2}$ with constant term one. Then
+\[
+ \omega(K,\xi)=\frac{2-\xi}{1+\Lambda}
+             +K\left(\frac1\Lambda+\frac{\xi-2}{\Lambda^2}\right).
+\]
+Its rank is one. The odd class in \eqref{first-test} obstructs a
+torsion-free realization. Keeping rational equivalence gives
+an exact criterion, even on a fixed hyperelliptic curve as the
+marking varies.
+
+\begin{theorem}[The Ceresa criterion for a torsion-free sheaf]\label{realization}
+Let $g\ge2$, and write $C_o$ for the Abel curve based at $o$.
+The following conditions are equivalent.
+\begin{enumerate}
+\item There is a torsion-free coherent sheaf $\mathcal G$ on $C\times J$
+with $\ch(\mathcal G)=\omega(K,\xi)$ in rational Chow.
+\item $[C_o]-[-1]_*[C_o]=0$ in $\CH^{g-1}(J)_{\QQ}$.
+\item The distinguished zero of Theorem~\ref{main} is fixed by
+inversion on $J$.
+\end{enumerate}
+For $g\ge3$ it suffices in the last condition to test
+$Z_2=\eps^* Z_2$. For $g=2$ it suffices to test $Z_1=\eps^*Z_1$.
+\end{theorem}
+
+Here the zero is a Laurent series of cycle classes. Its numerical
+value alone cannot make this distinction. The proof in
+\S\ref{sec:obstruction} passes from the singularities of a rank-one
+sheaf to the modified diagonal on $C^3$. In the reverse direction
+a flag of determinantal loci gives an explicit ideal sheaf.
+For the equivalence between vanishing of the Ceresa cycle,
+its first component and the modified diagonal we use the
+pointed case of Zhang's theorem \cite[Thm.~1.5.5]{zhang}
+in the form proved by Lagarde, Moakher, Porzio, Rawson and
+Trejos Su\'arez \cite[Thm.~1.1 and Remark~5.1]{lagarde}.
+On a fixed curve the admissible markings,
+if any, form a single finite torsion packet. In pointed moduli the
+sharp dimension bound is $2g-1$ for $g\ge3$
+(Corollaries~\ref{packet} and~\ref{locus}).
