@@ -37,7 +37,7 @@
 \author{Bernd Johannes Wuebben}
 \subjclass[2020]{14C25, 14H40 (primary), 14H37, 14K12 (secondary)}
 \keywords{Ceresa cycle, Abel--Jacobi map, Picard curve, normal function, cyclic cover}
-\date{January 1, 2027}
+\date{January 1, 2027\newline This version: January 1, 2027}
 \begin{document}
 \begin{abstract}
 Let $C$ be a smooth complex projective curve of genus at least three.
@@ -46,12 +46,12 @@ of $C$, the Ceresa cycle is nonzero in the integral Chow group of
 the Jacobian for every choice of a degree-one divisor class.
 More precisely, the primitive Abel--Jacobi image represents an element
 of order $p$ in the component group of the fixed locus of the
-automorphism on the intermediate Jacobian. We detect this element by
+automorphism on the primitive intermediate Jacobian. We detect this element by
 cutting the surface along two separating circles and subtracting two
 periods. The bound of five is sharp. For a Picard quartic based at
 infinity we determine the full order of the cycle. It is three times
-the order of the elliptic point associated to the quartic by Laga
-and Shnidman.
+the order of the point on the elliptic curve associated to the
+quartic by Laga and Shnidman.
 \end{abstract}
 \maketitle
 
@@ -124,7 +124,7 @@ Collapse the two circles. An Abel map on each outer piece must
 now start at the image of the corresponding cap centre on the
 central curve. Subtraction of the inverse gives two mixed periods
 $2b$ and $-2b$. Adding them would give zero. Subtracting gives
-$4b=b$, and changing the marking adds the same term to each period.
+$4b=b$, and changing the degree-one class adds the same term to each period.
 This explains why the difference detects the class in the primitive
 quotient.
 
@@ -162,7 +162,9 @@ Laga and Shnidman attach to $f$ the point
 \]
 They prove that $\gamma_f$ is torsion exactly when $P_f$ is torsion,
 and that each finite order divides a fixed multiple of the other
-\cite[Thm.~4.2]{LS}. In the bielliptic case their earlier point
+\cite[Thm.~4.2]{LS}. They also prove that the cycle and its
+Abel--Jacobi image have the same order \cite[Prop.~4.12]{LS}.
+In the bielliptic case their earlier point
 \cite[Thm.~5.17]{BPC} is related to $P_f$ by a three-isogeny
 \cite[Remark~4.3]{LS}. We use the coordinates displayed above
 throughout.
@@ -174,6 +176,14 @@ For every smooth Picard quartic as above,
 \]
 with $3\infty=\infty$. The smallest finite order is six.
 \end{theorem}
+
+In his Oberwolfach lecture Shnidman
+\cite[slide~13]{Shn} recorded the conjecture that the cycle based
+at infinity on $y^3=x^4-12x^2+tx-12$ has order three. Here
+$P_f=(0,27(512-t^2))$. For $t^2\ne512$ the horizontal tangent
+meets $\calE_f$ three times at $P_f$, so the point has order
+three. By Theorem~\ref{order} the cycle has order nine on every
+smooth member of this family.
 
 The two factors in this formula have different origins.
 Theorem~\ref{five} determines the order in the group of components.
@@ -738,6 +748,11 @@ J. Reine Angew. Math. \textbf{821} (2025), 23--51.
 \bibitem[LS25]{LS} J.~Laga and A.~Shnidman, \emph{Vanishing criteria
 for Ceresa cycles}, Compos. Math. \textbf{161} (2025), 3017--3043.
 \href{https://doi.org/10.1112/S0010437X25102790}{doi:10.1112/S0010437X25102790}.
+
+\bibitem[Shn24]{Shn} A.~Shnidman, \emph{Ceresa cycles},
+lecture at Explicit Methods in Number Theory, Oberwolfach,
+September 6, 2024.
+\href{https://math.huji.ac.il/~shnidman/OberwolfachCeresa.pdf}{Slides}.
 
 \bibitem[Tad]{Tad} Y.~Tadokoro, \emph{Pointed harmonic volume
 and its relation to the extended Johnson homomorphism}.

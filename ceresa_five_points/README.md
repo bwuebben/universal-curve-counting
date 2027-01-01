@@ -2,9 +2,9 @@
 
 Bernd Johannes Wuebben · Preprint · 1 January 2027
 
-[Article, 10 pages](main.pdf) · [Abstract and citation](https://bwuebben.github.io/papers/ceresa-five-fixed-points/)
+[Article, 10 pages](main.pdf) · [Abstract and citation](https://bwuebben.github.io/papers/ceresa-five-fixed-points/) · [Zenodo](https://doi.org/10.5281/zenodo.25868501)
 
-How can a cycle that vanishes with rational coefficients still have order six? The quartic y³ = x⁴ + 1 gives an example.
+How can a cycle that vanishes with rational coefficients still have order six? The quartic y³ = x⁴ + 1 gives an example. On the smooth quartics y³ = x⁴ − 12x² + tx − 12, the cycle based at infinity has order nine.
 
 ## Reading the argument
 
