@@ -502,17 +502,27 @@
       "author": "Bernd Johannes Wuebben",
       "orcid": "0009-0002-4588-3284",
       "date": "2026-12-19",
-      "revision_date": "2026-12-19",
+      "revision_date": "2027-01-01",
       "status": "Preprint",
       "pdf": "double_cover_cohomology/main.pdf",
-      "pages": 24,
-      "sha256": "f6292aa607bbee79632c376f1ccc1c193dbad07a7f9cc8bd97af86bcd59435e3",
+      "pages": 25,
+      "sha256": "e36dc352d65aef65cb9662e10e17597522bb7dea9f2d293046113733c9f05b99",
       "doi": "10.5281/zenodo.25418542",
       "concept_doi": "10.5281/zenodo.25418542",
-      "version_doi": "10.5281/zenodo.25418543",
+      "version_doi": "10.5281/zenodo.25882137",
       "archive_url": "https://doi.org/10.5281/zenodo.25418542",
       "website_url": "https://bwuebben.github.io/papers/quintic-double-covers/",
-      "version": "1.0"
+      "version": "2.0",
+      "archive_history": [
+        {
+          "version": "1.0",
+          "revision_date": "2026-12-19",
+          "version_doi": "10.5281/zenodo.25418543",
+          "sha256": "f6292aa607bbee79632c376f1ccc1c193dbad07a7f9cc8bd97af86bcd59435e3",
+          "pages": 24
+        }
+      ],
+      "revision_note": "Lemma 3.2 realizes prescribed semistable normal bundles. Section 4.7 gives a shorter proof of Theorem 1.2."
     },
     {
       "slug": "behrend-four-quintics",

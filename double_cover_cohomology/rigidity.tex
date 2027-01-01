@@ -1,33 +1,29 @@
 \subsection{The general quintic}\label{subsec:rigid}
 
 \begin{proof}[Proof of Theorem~\ref{thm:rigid}]
-First keep $D$ fixed. Let $X'$ be a general smooth quintic through
-it and set $N'=N_{D/X'}$. We prove the two vanishings
+Keep the curve $D$ on the smooth quadric fixed. Choose a stable
+$2$-rigid rank-two bundle $G$ on $D$ with $\det G=K_D$.
+Such bundles exist by Bryan and Pandharipande
+\cite[Thm.~2.2 and \S3, pp.~100--102]{BPrigidity}, who work
+with an arbitrary fixed determinant of degree $2g-2$ in their
+proof. Lemma~\ref{lem:realize} gives a smooth quintic $X'$ through
+$D$ with $N'=N_{D/X'}\simeq G$.
+
+To pass from this pair to a general quintic, we use the two
+vanishings
 \begin{equation}\label{eq:rigidity}
 \begin{aligned}
  H^0(D,N'\otimes L^{-1})&=0 &&(L\in\Pic^1(D)),\\
  H^0(D,N'\otimes\eta)&=0 &&(\eta\in\Pic^0(D)[2]).
 \end{aligned}
 \end{equation}
-The second holds on the initial split example. Indeed, squaring
-a section of $H\eta$ or $M\eta$ would give a double zero in the
-unique divisor of $H^2$ or $M^2$. Use semicontinuity for the
-sixteen twists, including the trivial one.
-
-For the first vanishing, the intersection of the moving locus
-in Proposition~\ref{prop:moving} with $\mathcal G\times U$ has
-dimension at most $m-1$. Its image in $U$ is closed by properness
-of the gerbe and misses the general point. Thus near every finite
-cover in this fibre the space of maps to $X'$ coincides
-scheme-theoretically with the smooth gerbe of maps to $D$.
-For such a map $f:Y\to D$ the tangent sequence gives a surjection
-from the tangent space of maps to $X'$ onto $H^0(Y,f^*N')$,
-since deformations of $f$ as a map to $D$ are unobstructed.
-The target of this surjection is therefore zero.
-Every $L\in\Pic^1(D)$ gives a cover with trace-free
-summand $L^{-1}$, since $L^2$ has a section by Riemann--Roch.
-The first vanishing follows. In particular $N'$ is stable, since
-a subline of degree at least one would contain a line of degree one.
+The first is equivalent to stability. Indeed a line of degree at
+least one contains a line of degree one, and the saturation of
+the image of a nonzero map $L\to N'$ has degree at least one.
+For the second, each nontrivial $\eta$ gives a connected \'etale
+double cover $f:Y\to D$ with $f_*\mathcal O_Y=\mathcal O_D\oplus\eta$.
+Thus $2$-rigidity gives the vanishing for all sixteen twists,
+including the trivial one.
 
 The two tests suffice in every source genus. On the normalization
 of a component mapping with degree two the trace-free summand is
@@ -37,7 +33,8 @@ stability. A component mapping with degree one has normalization
 $D$. Sections vanish on all these components by \eqref{eq:rigidity},
 and then on the contracted part by connectedness.
 
-It remains to let $D$ move. The open Hilbert scheme of smooth
+We now let $D$ move, allowing also curves on a quadric cone.
+The open Hilbert scheme of smooth
 connected genus-two curves of degree five in $\PP^4$ is irreducible
 of dimension $24$. Indeed a degree-five line bundle is very ample
 with four sections, and a smooth plane quintic has genus six.
@@ -72,10 +69,12 @@ open on the incidence by semicontinuity and properness of the
 relative degree-one Picard variety and the finite two-torsion
 scheme. For the semicontinuity argument one can use a
 Poincar\'e line \'etale locally, since the jumping condition is
-independent of the normalization. The failure of either test has
-image of dimension less than $125$.
-A general smooth quintic thus contains such curves and every one
-satisfies both tests. The fibre is reduced and finite since its
+independent of the normalization. The locus where either test fails
+is a proper closed subset of the irreducible incidence. Its image
+has closure of dimension at most $124$. Removing this closure
+from a nonempty open in the image of the projection gives quintics
+on which every such curve satisfies both tests.
+The fibre is reduced and finite since its
 tangent spaces vanish and it is of finite type. Finally, on each
 finite-cover gerbe the obstruction bundle now has rank two
 everywhere. The small-extension argument of Lemma~\ref{lem:exceptional}
@@ -83,3 +82,48 @@ isolates this gerbe as a component. The computation of
 Lemma~\ref{lem:excess} uses only the genus, the determinant and
 acyclicity of the normal bundle, so its top Chern class vanishes.
 \end{proof}
+
+\begin{remark}[The choice of bundle]
+In genus two one can see the choice of $G$ in a projective plane.
+Take $A\in\Pic^0(D)$ with $A^2\not\simeq\mathcal O_D$ and put
+$P=K_D A^{-1}$. The nonsplit extensions
+\[
+               0\longrightarrow A\longrightarrow G
+                \longrightarrow P\longrightarrow0
+\]
+up to rescaling form the plane
+$\PP\Ext^1(P,A)=\PP(H^0(D,P^2)^\vee)$ by Serre duality.
+A destabilizing line has degree at least one, so its projection
+to $P$ is nonzero. Its image is $P$ or $P(-p)$ for some $p\in D$.
+The first case would split the extension.
+The inclusion $P(-p)\hookrightarrow P$ lifts exactly when the
+extension class annihilates $H^0(P^2(-p))$. Since $h^0(P^2)=3$
+and $h^0(P^2(-p))=2$, this excludes the point of evaluation at $p$.
+
+For $\eta\in\Pic^0(D)[2]$ we have $h^0(A\eta)=0$ and
+$h^0(P\eta)=h^1(A\eta)=1$. If $s$ spans $H^0(P\eta)$, it lifts
+to $G\eta$ precisely when the extension class annihilates
+$s^2\in H^0(P^2)$, by Serre duality applied to the connecting map.
+Thus each twist excludes a line. Outside the image of $D$ and
+these sixteen lines, $G$ satisfies both tests in \eqref{eq:rigidity}.
+\end{remark}
+
+\begin{remark}[Deforming the split bundle]
+The moving maps give another proof of \eqref{eq:rigidity} for
+$N'=N_{D/X'}$ on a general quintic $X'$ through the fixed $D$.
+The sixteen vanishings persist by semicontinuity from the split
+example. Indeed, squaring a section of $H\eta$ or $M\eta$ would
+give a double zero in the unique divisor of $H^2$ or $M^2$.
+For the first test,
+the moving locus in Proposition~\ref{prop:moving} meets
+$\mathcal G\times U$ in dimension at most $m-1$. The image of
+this intersection in $U$ is closed by properness of the gerbe
+and misses the general point. In such a fibre the germ of maps to
+the quintic at each finite cover $f:Y\to D$ therefore coincides
+scheme-theoretically with the smooth gerbe of covers. Since maps
+to $D$ are unobstructed there, the quotient of the two tangent
+spaces is $H^0(Y,f^*N')$, which must vanish. Every $L\in\Pic^1(D)$
+occurs in this calculation, since $L^2$ has a section by
+Riemann--Roch and hence gives a cover with trace-free summand
+$L^{-1}$. This proves the first test.
+\end{remark}

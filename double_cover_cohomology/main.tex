@@ -32,7 +32,7 @@ pdfkeywords={Gromov-Witten invariant, quintic threefold, double cover, virtual c
 \subjclass[2020]{14N35 (primary), 14H30, 14J32, 13D02 (secondary)}
 \keywords{Gromov--Witten invariants, double covers, quintic threefolds,
 virtual fundamental classes, Koszul cohomology}
-\date{December 19, 2026. This version: December 19, 2026 (third draft)}
+\date{December 19, 2026\newline This version: January 1, 2027}
 \begin{document}
 \begin{abstract}
 We construct four smooth quintic threefolds in which a fixed
@@ -164,17 +164,26 @@ of the cycle map over $2D$ would kill the functions $z$ at both
 points (Section~\ref{sec:classification}).
 
 \subsection{A general quintic}
-We now allow the first normal derivative of the quintic to
-vary. A bundle on $D$ is called $2$-rigid if
-its pullback under every stable map of degree two to $D$ has no
-nonzero sections. Bryan and Pandharipande prove $2$-rigidity for
-a generic stable rank-two bundle of degree $2g-2$ on a curve of
-genus $g$ and ask for a realization as the normal bundle of a
-curve in a Calabi--Yau threefold \cite[Thm.~2.2 and p.~99]{BPrigidity}.
-Knutsen proves the existence of an isolated smooth curve of genus
-two and degree five on a general quintic \cite[Thm.~1.2(a)]{Knutsen}.
-By varying the curve and the quintic together we can impose
-$2$-rigidity on all such curves at once.
+In all four examples the curve itself is infinitesimally rigid,
+yet two of its double covers move normally to first order. Does
+this happen on a general quintic?
+
+A bundle on $D$ is called $2$-rigid if its pullback under every
+connected stable map of degree two to $D$ has no nonzero sections.
+Bryan and Pandharipande prove $2$-rigidity for a general stable
+rank-two bundle of fixed determinant of degree $2g-2$ on a curve
+of genus $g\geq 2$. They ask for a curve in a Calabi--Yau threefold
+with $2$-rigid normal bundle \cite[Thm.~2.2, p.~99 and \S3]{BPrigidity}.
+
+On a general quintic $X$, the existence of a smooth genus-two
+curve of degree five follows from Knutsen \cite[Thm.~1.2(a)]{Knutsen}.
+Ballico proves that the corresponding Hilbert locus is finite and
+reduced \cite[Thm.~1]{Ballico}. Thus $H^0(D,N_{D/X})=0$ for each
+such curve $D$.
+This already implies semistability, since every line bundle of
+degree at least two has a section on $D$. The question of stability
+for rigid curves on hypersurfaces also arises in Ran's work
+\cite[remark~(ix) after Thm.~1]{Ran}.
 
 \begin{theorem}\label{thm:rigid}
 On a general quintic threefold the Hilbert locus of smooth
@@ -184,29 +193,25 @@ The ordinary virtual class of its component of finite genus-four
 double covers vanishes in rational Chow.
 \end{theorem}
 
-To see how the exceptional covers disappear, allow the quintic
-to vary among all smooth quintics through $D$. In the local
-equations above the factor $z(z+b_i)$ becomes
-$z^2+b_i z-u_i$. The two constant terms can be varied
-independently. An infinitesimal displacement off $D$ near
-the $i$-th cover requires $u_i=0$. Away from the two covers
-the normal sections already vanish. Properness of the surface
-therefore excludes such displacements everywhere for a general
-quintic through $D$.
+The short proof starts with the bundle. For the fixed curve
+$D$ of type $(2,3)$, every semistable rank-two bundle $G$ with
+$\det G=K_D$ occurs as $N_{D/X}$ for some smooth quintic $X$
+(Lemma~\ref{lem:realize}). Indeed, a general homomorphism
+$G\to N_{D/\PP^4}$ has rank two everywhere. Its quotient is
+$\mathcal O_D(5)$, and the quotient map can be prescribed as the
+first normal derivative of a quintic equation. Taking $G$ general
+gives one curve with $2$-rigid normal bundle. Openness and
+irreducibility of the incidence of curves and quintics then give
+the assertion for all such curves at once.
 
-The passage from genus four to arbitrary source genus uses a
-feature of genus two. For every line bundle $L$ of degree one
-on $D$, the square $L^2$ has a section. Thus $L^{-1}$ occurs as
-the trace-free summand of a finite genus-four double cover.
-The absence of normal sections for these covers rules out any
-subline of degree at least one in the normal bundle, proving
-stability. This also explains why only finitely many further
-tests are needed. On normalizing the source, stability treats
-all branched double covers, since the trace-free summand then
-has negative degree. The sixteen twists by two-torsion lines,
-including the trivial line, account for \'etale covers and
-components mapping with degree one. The incidence argument in
-Section~\ref{subsec:rigid} lets $D$ vary with the quintic.
+One can also see the two exceptional covers disappear. Varying
+the first normal derivative replaces $z(z+b_i)$ by $z^2+b_i z-u_i$
+in the local equations. A normal displacement now requires $u_i=0$.
+Why does a calculation in genus four suffice? Every degree-one
+line bundle $L$ on $D$ has effective square, so $L^{-1}$ occurs
+as the trace-free summand of a finite genus-four cover. Excluding
+normal sections on these covers proves stability. Only the sixteen
+two-torsion twists remain to be checked (Section~\ref{subsec:rigid}).
 
 \subsection{Construction of the four quintics}
 In Theorem~\ref{thm:virtual} the splitting
@@ -392,8 +397,9 @@ branch (Theorem~\ref{thm:class}). A branch of degree $n_i$
 contributes either its own ring of functions or the algebra of
 rank $n_i+1$ obtained by adjoining the section with image cycle
 $2D$. Orthogonal summands supported on the section alone may
-also occur. At $u_1=u_2=0$ two squared norms have independent
-linear terms in the base parameters. This prevents the branches
+also occur. At the central point the linear terms of two squared
+norms are the independent classes of $u_1,u_2$ in the cotangent
+space of the full deformation base. This prevents the branches
 from sharing a single additional line.
 
 The smaller space of dimension $n$ in the table has a perfect
@@ -421,12 +427,18 @@ with two double roots the two six-dimensional spaces can be
 distinguished by multiplication even after forgetting the grading.
 
 One motivation for this comparison comes from the universal
-curve-counting product. For a doubled genus-two curve, the
-degree-two coefficients in the rational cycle algebra for circle
-weights $(1,1)$ and $(1,-1)$ on the two normal lines differ by
-twice the degree-one class of a genus-four curve \cite[\S8]{Product}.
-The two local idempotents and the two classes in opposite
-degrees account for the same difference in dimension. Identifying a physical state space and
+curve-counting product. In the rational cycle algebra, write
+$x_{g,m}$ and $a_{g,m}$ for the classes of a genus-$g$ curve
+taken with multiplicity $m$, defined by the circle actions of
+weights $(1,1)$ and $(1,-1)$ on the two normal lines, respectively.
+For a doubled genus-two curve one has
+$x_{2,2}-a_{2,2}=2x_{4,1}$ \cite[\S8]{Product}.
+In that calculation each of the two branches of the local cycle
+space contributes one copy of the class of a genus-four curve
+of multiplicity one. Here the two extra dimensions come either
+from the two local idempotents or from the two classes in
+opposite degrees, depending on the construction.
+Identifying a physical state space and
 determining the signed exponent of the doubled curve in that
 product require further input.
 

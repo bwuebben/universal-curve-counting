@@ -6,6 +6,7 @@ Write $\ell,Q$ for equations of the hyperplane and the quadric.
 All changes of the quintic below contain the fixed $D$.
 
 \begin{proposition}\label{prop:existence}
+For a general $H\in\Pic^1(D)$ put $M=K_DH^{-1}$.
 There is a smooth quintic satisfying \eqref{eq:normal} for which
 the two polynomials of Proposition~\ref{prop:chart} are
 \begin{equation}\label{eq:fold}
@@ -16,30 +17,79 @@ On $u_1=u_2=0$ one may vary the two $b_i$ independently while
 fixing the first normal derivative of the quintic.
 \end{proposition}
 
-\subsection{Choosing the first normal derivative}
+\subsection{Prescribing the normal bundle}
+We first separate the choice of the normal bundle from the
+higher contact required in Proposition~\ref{prop:existence}.
+The construction extends the one in \cite[\S9.1]{Isolation}.
+
+\begin{lemma}\label{lem:realize}
+Fix a smooth curve $D$ of type $(2,3)$ on a smooth quadric
+$S\subset\PP^3\subset\PP^4$. For every semistable rank-two bundle
+$G$ on $D$ with $\det G\simeq K_D$, there is a smooth quintic
+threefold $X$ containing $D$ with $N_{D/X}\simeq G$.
+\end{lemma}
+\begin{proof}
+Recall that $V=N_{D/\PP^4}$, $F=\mathcal O_D(5)$ and $T=N_{D/S}$.
+We seek an inclusion of $G$ in $V$ as a subbundle. For $p\in D$,
+tensor the filtration of $V$ in \eqref{eq:normalP} by $G^\vee(-p)$.
+The line factors of degrees $12,10,5$ give semistable bundles of
+slopes $10,8,3$, respectively. All three slopes exceed $\deg K_D$.
+Serre duality therefore gives
+\[
+             H^1(D,G^\vee\otimes V(-p))=0 .
+\]
+Thus evaluation at $p$ maps $\Hom(G,V)$ onto $\Hom(G_p,V_p)$.
+Rank at most one imposes two conditions on a $3\times 2$ matrix.
+Since $p$ varies in a curve, a general homomorphism has rank two
+everywhere. Its quotient is $F$ by $\det V=K_D F$. Write
+$\phi:V\to F$ for the quotient map. Its restriction to $T$ is
+nonzero, since a line of degree twelve cannot inject into $G$.
+
+In fact every homomorphism $V\to F$ is the normal derivative
+of a quintic equation through $D$. To realize $\phi|_T$, multiply
+the equation of $D$ on $S$ by a section of $\mathcal O_S(3,2)$.
+The restriction of this latter line bundle to $D$ is $FT^{-1}$,
+and restriction on sections is an isomorphism since
+$\mathcal O_S(1,-1)$ has zero cohomology. Lift the product to
+$\PP^4$. The difference between $\phi$ and the resulting derivative
+factors through $V/T$. Correct the two entries by adding $\ell$
+times a quartic and $Q$ times a cubic. Their restrictions to $D$
+are arbitrary, since forms on $S$ of type $(k,k)$ lift to $\PP^4$
+and the restriction kernels on $S$ for $k=4,3$ are
+$\mathcal O_S(2,1)$ and $\mathcal O_S(1,0)$.
+
+It remains to choose a smooth lift. Along $D$ this follows from
+surjectivity of $\phi$. Off $S$, multiples of $\ell^2$ by cubics
+and of $Q^2$ by linear forms span the first jets, so a general lift
+is smooth there. On $S$ the nonzero restriction $\phi|_T$ fixes
+the residual divisor. At any point of its support outside $D$
+choose a cubic $C_3$ through $D$ nonzero at that point, by lifting
+the equation of $D$ times a section of $\mathcal O_S(1,0)$.
+The perturbations $\ell C_3 L_1$ and $Q C_3$, with $L_1$ a linear
+form nonzero there, preserve $\phi$ and vary the two transverse
+derivatives independently. Singularity thus imposes at least two
+conditions over a locus of dimension one, even if the residual
+divisor has multiple components.
+\end{proof}
+
+\subsection{Choosing the two inclusions}
 Take $H$ general of degree one and put $M=K_DH^{-1}$.
 The ineffective and simple-divisor conditions hold on a nonempty
 open set by the finiteness of squaring and the Abel description
-of degree two. We seek a surjection $\phi:V\to F$ with kernel
-$H\oplus M$.
+of degree two. To control the two orders of contact we must
+choose how the summands of $N=H\oplus M$ sit in $V$. We first
+check that for any resulting quotient $\phi:V\to F$ the two
+transverse obstructions in Proposition~\ref{prop:chart} vary
+independently.
 
-Every such homomorphism is realized by a quintic. On $S$ take
-the equation of $D$ times a residual section of $\mathcal O_S(3,2)$.
-Restriction of the latter to $D$ is onto since
-$H^1(\mathcal O_S(1,-1))=0$, and realizes the specified map on
-$T$ of \eqref{eq:normalP}. Lift the product to projective space.
-Adjust the remaining two entries using $\ell$ times a quartic and
-$Q$ times a cubic. These restrictions are onto by subtracting
-$(2,3)$ on the quadric.
-
-Moreover, given $\phi$, let $\xi$ be its extension class in
+Let $\xi$ be the extension class of $\phi$ in
 $\Ext^1(F,N)$. The map
 $\Hom(N,F)\to H^1(\End N)$ given by $v\mapsto\xi v$ is surjective
 since $H^1(N^\vee V)=0$ by \eqref{eq:normalP}. The obstruction
 to lifting $v$ to $\psi:V\to F$ is $v\xi\in H^1(\mathcal O_D)$,
 the trace of $\xi v$. Thus arbitrary off-diagonal entries with
-zero diagonal can be realized. They are precisely the two
-obstructions in Proposition~\ref{prop:chart}.
+zero diagonal can be realized by varying the quintic equation,
+by the lifting argument in Lemma~\ref{lem:realize}.
 
 To construct $\phi$, choose inclusions $h:H\to V$, $m:M\to V$
 by prescribing their projections $(h_1,h_2),(m_1,m_2)$ in
@@ -148,16 +198,9 @@ simultaneously on a nonempty open of the irreducible space of
 lifts.
 
 \begin{proof}[Proof of Proposition~\ref{prop:existence}]
-For these lifts a general quintic inducing $\phi$ is smooth.
-Along $D$ this follows from surjectivity of $\phi$. Away from $S$ multiples of $\ell^2,Q^2$ in degree five
-have no base point, so Bertini applies. On $S$ the residual curve
-is fixed since $H^0(\mathcal O_S(1,-1))=0$. At any point on
-it outside $D$ there is a cubic $C_3$ through $D$ nonvanishing
-there, by generation of $\mathcal O_S(1,0)$. The perturbations
-$\ell C_3 L_1$ and $Q C_3$, with $L_1$ a suitable linear form,
-vary both transverse derivatives independently. The singularity
-condition thus has codimension at least two at each point of
-a fixed curve, so a general lift avoids it.
+For the chosen inclusions $\phi$ is surjective and $\phi|_T=\pm a$
+is nonzero. By the proof of Lemma~\ref{lem:realize} a general
+quintic inducing this $\phi$ is smooth.
 
 Use the cubic perturbations to make both linear coefficients
 of $g(0,z)$ vanish. An additional multiple of $\ell^4$ by a
