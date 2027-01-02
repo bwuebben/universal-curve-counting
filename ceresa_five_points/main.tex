@@ -155,7 +155,7 @@ $\rho(x,y)=(x,\z y)$ fixes $o$ and the four finite ramification
 points. Thus Theorem~\ref{five} answers \cite[Remark~4.4]{LS}
 over $\C$.
 
-Laga and Shnidman attach to $f$ the point
+Laga and Shnidman \cite[\S4.1]{LS} attach to $f$ the point
 \[
  P_f=(a^2+12c,\,72ac-2a^3-27b^2)
  \quad\text{on}\quad \calE_f\colon Y^2=4X^3-27d_f .
@@ -164,10 +164,6 @@ They prove that $\gamma_f$ is torsion exactly when $P_f$ is torsion,
 and that each finite order divides a fixed multiple of the other
 \cite[Thm.~4.2]{LS}. They also prove that the cycle and its
 Abel--Jacobi image have the same order \cite[Prop.~4.12]{LS}.
-In the bielliptic case their earlier point
-\cite[Thm.~5.17]{BPC} is related to $P_f$ by a three-isogeny
-\cite[Remark~4.3]{LS}. We use the coordinates displayed above
-throughout.
 
 \begin{theorem}[Integral order]\label{order}
 For every smooth Picard quartic as above,
@@ -177,13 +173,31 @@ For every smooth Picard quartic as above,
 with $3\infty=\infty$. The smallest finite order is six.
 \end{theorem}
 
+The choice of elliptic point matters for the order. When $b=0$,
+put $D=a^2-4c$, so $d_f=16cD^2$. The earlier point of
+\cite[Thm.~5.17]{BPC} is $Q_f=(D,aD)$ on $y^2=x^3+d_f/4$.
+On the model $y^2=x^3+16d_f$ of \cite[Remark~4.3]{LS} its
+coordinates are therefore $(4D,8aD)$. From the first model the
+three-isogeny to $\calE_f$ is given by
+\[
+ (x,y)\longmapsto
+ \left(x+\frac{d_f}{x^2},\,-2y\left(1-\frac{2d_f}{x^3}\right)\right).
+\]
+Substitution gives the equation of $\calE_f$ and sends $Q_f$ to
+$P_f$. The first coordinate has double poles at infinity and at
+the two points over zero. For example, for $f=x^4+6x^2+1$,
+$Q_f=(32,192)$ has double $(0,64)$ and triple $(-16,0)$.
+Thus $Q_f$ has order six whereas $P_f=(48,0)$ has order two.
+
 In his Oberwolfach lecture Shnidman
 \cite[slide~13]{Shn} recorded the conjecture that the cycle based
 at infinity on $y^3=x^4-12x^2+tx-12$ has order three. Here
 $P_f=(0,27(512-t^2))$. For $t^2\ne512$ the horizontal tangent
 meets $\calE_f$ three times at $P_f$, so the point has order
 three. By Theorem~\ref{order} the cycle has order nine on every
-smooth member of this family.
+smooth member of this family. Appendix~\ref{app:nine} gives a
+second proof. A single period on $y^3=x^4+x$ has denominator
+nine, and the order is constant on the smooth locus $a^2+12c=0$.
 
 The two factors in this formula have different origins.
 Theorem~\ref{five} determines the order in the group of components.
@@ -221,8 +235,7 @@ An integral three-chain $\Gamma$ in this torus gives a vector
 $I(\Gamma)\in\La^3 H_{\mathbb R}$ by integrating the
 translation-invariant three-forms. For closed chains the vectors
 range over the integral lattice $L$, by the exterior algebra description
-of torus homology. In particular a chain may have a nonintegral vector even when
-its boundary is homologous to zero. An integral null-homologous two-cycle
+of torus homology. An integral null-homologous two-cycle
 $Z=\partial\Gamma$ gives a well-defined point
 $A(Z)=I(\Gamma)\bmod L$. For algebraic cycles this is the usual
 Abel--Jacobi image. Indeed invariant forms are the harmonic
@@ -253,8 +266,11 @@ first homology. For $Z_i=(a_i)_*[C]-[-1]_*(a_i)_*[C]$ the points
 $A(Z_i)$ have the same component in $\Jj(L)^\rho$.
 \end{lemma}
 \begin{proof}
-Inversion acts trivially on second homology, so each $Z_i$
-bounds. We use the same fundamental cycle in both maps. The map $a_1-a_0$
+Each $Z_i$ bounds since inversion fixes second homology. For a
+fundamental cycle $c$ of $C$, write $\rho_*c-c=\partial E$ on $C$.
+Every three-form integrates to zero on $(a_i)_*E$ and its inverse,
+so equivariance gives $\rho A(Z_i)=A(Z_i)$. Use $c$ for both maps.
+The map $a_1-a_0$
 lifts to $H_{\mathbb R}$ since the target fundamental group is
 abelian. The lift vanishing at $o$ is equivariant by uniqueness.
 Adding its scalar multiples to $a_0$ gives an equivariant homotopy.
@@ -356,7 +372,7 @@ as can be checked on the interior bases of \eqref{cut}.
 
 By Lemma~\ref{sweep} we can compute the image in $D_B$ with
 this map. Each piece contributes its fundamental class once.
-For precision, work with normalized smooth singular chains,
+Work with normalized smooth singular chains,
 so that chains of positive degree collapsed to a point vanish.
 A triangulation along the two circles gives three closed
 two-chains after collapse. Each represents the fundamental class
@@ -705,16 +721,140 @@ is zero on $H$ as the quotient has genus zero, and is
 multiplication by three on fixed points.
 This proves the primitive assertion and, by \eqref{translation},
 the formula for the order of $\wt\nu_e$.
-If this order is finite, $e-[o]$ is torsion. By
-\cite[Lemma~2.11]{LS} the two cycles then agree in rational
-Chow, so $\gamma_e$ is torsion. Injectivity on torsion in
-codimension two \cite[Remark~6.25]{Voi} finishes the proof.
+For finite order, $e-[o]$ is torsion, so $\gamma_e=\gamma_o$
+in rational Chow by \cite[Lemma~2.11]{LS}. Thus $\gamma_e$ is
+torsion. Apply injectivity on torsion in codimension two
+\cite[paragraph following Remark~6.25]{Voi}.
 \end{proof}
 
 
 For the opening curve $y^3=x^4+1$ every choice of $e$ with
 $4e=K_C$ therefore gives order six. Indeed $2([o]-e)$ has order
 one or two, and both divide six.
+
+\appendix
+\section{A period of order nine}\label{app:nine}
+
+We give a direct calculation of the order of $\gamma_f$ when
+$a^2+12c=0$. It uses neither the height formula nor the
+identification of elliptic sections in Proposition~\ref{norm}.
+
+\subsection{Choosing the curve}
+On this locus $P_f=(0,72ac-2a^3-27b^2)$ is a flex of order
+three whenever $d_f\ne0$. By \cite[Thm.~4.2]{LS} a single
+integer $3M$ annihilates all the cycles $\gamma_f$ here.
+Their Abel--Jacobi images form a continuous section of the finite
+local system of $3M$-torsion points. The order is locally constant,
+and the base is connected since it is the complement of the
+discriminant in the $(a,b)$-plane with $c=-a^2/12$.
+By \cite[Prop.~4.12]{LS} the order of the cycle is the same as
+that of its Abel--Jacobi image. We can therefore use any one
+curve on this locus to compute the order for the whole family
+of \cite[slide~13]{Shn}.
+
+Take $C\colon y^3=x^4+x$ and let $\xi=\exp(2\pi i/9)$. The
+automorphism
+\[
+             g(x,y)=(\xi^3x,\xi y)
+\]
+fixes $o$. On $dx/y,dx/y^2,x\,dx/y^2$ its exponents are
+$2,1,4$. No three distinct members of $\{\pm1,\pm2,\pm4\}$
+sum to zero modulo nine. Thus $L_{\mathbb R}^g=0$ for
+$L=\La^3H$, where $H=H_1(C,\Z)$. The norm $1+g+\cdots+g^8$
+vanishes on $L$. Since $A=\wt\nu_o$ is fixed, $9A=0$.
+Moreover, the equivariant homotopy in Lemma~\ref{sweep} now
+preserves $A$ itself. Its change in the period vector is fixed
+over the reals and hence zero. The same proof works for piecewise
+smooth maps by integrating over the pieces.
+
+\subsection{Nine edges}
+The quotient map $x^3$ has branch values $0,-1,\infty$.
+Lift an arc from $\infty$ to $0$ avoiding $-1$. Its nine lifts
+$e_i=g^i e_0$, indexed modulo nine, run from $o$ to $(0,0)$.
+At the latter point $g$ multiplies the parameter $y$ by $\xi$,
+and at $o$ it multiplies $x/y$ by $\xi^2$. Thus a positive turn
+to the next edge advances the index by one at $(0,0)$ and by
+five at $o$. Over the complementary disc there are three discs,
+each a triple cover branched at $-1$. Following successive edges
+gives their boundary words, up to simultaneous reversal,
+\[
+       e_k\,e_{k+1}^{-1}\,e_{k+6}\,e_{k+7}^{-1}\,
+       e_{k+3}\,e_{k+4}^{-1},\qquad k=0,1,2.
+\]
+
+Map $o$ to zero in $\Jj(H)$. Map each edge to a straight path
+with displacement
+\[
+       u_i=\left[e_i-\tfrac19\sum_{j=0}^8 e_j\right]\in H_{\mathbb R}.
+\]
+All endpoints agree modulo $H$ since the differences $e_i-e_j$
+are integral cycles. Each boundary word closes already in
+$H_{\mathbb R}$ since the mean cancels and the word bounds a disc.
+Subdivide each disc into triangles by lifting two arcs
+from $-1$ to the two ends of the slit, meeting only at $-1$.
+Send the interior vertex to the mean of the six lifted vertices
+and extend affinely on each triangle. Changing the initial lift translates
+the vertices and their mean by the same lattice vector. Thus this
+map is equivariant, even for the subgroup rotating a single disc.
+It induces the identity on $H$ since the edge differences
+generate. We may use it in place of the Abel map.
+
+\subsection{One face in a three-torus}
+We want two coordinates in which just one disc has nonzero
+projected area. The first two cochains below vanish respectively
+on the edges of the discs $k=1$ and $k=2$. For the height take
+one edge from each residue class modulo three. In terms of the
+cochains dual to the oriented edges our choices are
+\[
+        e_0^*-e_3^*,\qquad e_1^*-e_4^*,\qquad
+        e_0^*+e_1^*+e_2^* .
+\]
+Each vanishes on the three boundary words and so defines an
+integral character of $\Jj(H)$. Write $F:C\to\mathbb R^3/\Z^3$
+for the projected map and $X,Y,Z$ for the three coordinates.
+Evaluating on $u_i$ subtracts $(0,0,1/3)$ from the vector of
+values on $e_i$. Starting at zero, the face $k=0$ has vertices
+\[
+ \begin{pmatrix}
+ 0&1&1&1&1&0\\
+ 0&0&-1&-1&-1&-1\\
+ 0&2/3&0&-1/3&0&-1/3
+ \end{pmatrix}
+ \quad\text{and centre}\quad (2/3,-2/3,0).
+\]
+
+Let $K$ be the union of the three coordinate two-tori.
+The other two faces lie in $K$. The boundary of the displayed
+face projects to the sides of a unit square, so it too lies
+in $K$. Sweep this face vertically from height zero to the
+displayed heights, obtaining a three-chain $B$. The bottom and
+the vertical sides lie in $K$. Thus $\partial B=F_*[C]$ modulo
+chains in $K$.
+
+Write $\iota$ for inversion. If $\Gamma$ is an integral filling of
+$F_*[C]-\iota_*F_*[C]$, then $\Gamma-B+\iota_*B$ is an integral
+relative cycle modulo $K$. The unit cube generates
+$H_3(\mathbb R^3/\Z^3,K;\Z)$, since $K$ is the two-skeleton
+of the product cell structure. Hence the volume form
+$\omega=dX\wedge dY\wedge dZ$ has integral relative periods.
+Inversion reverses volume, so the coordinate of $A$ we seek is
+\[
+                \int_\Gamma\omega\equiv 2\int_B\omega\pmod{\Z}.
+\]
+
+The projected centre lies on the diagonal from $(0,0)$ to
+$(1,-1)$. The two triangles incident to $(1,0)$ have total
+signed area $-1/2$ in the indicated order and mean height
+$(0+0+2/3)/3=2/9$ each. The two incident to $(0,-1)$ have
+the same total signed area and mean height $-1/9$ each.
+The two remaining triangles project to segments. Thus
+\[
+             \int_B\omega=-\frac12\cdot\frac29
+                         +\frac12\cdot\frac19=-\frac1{18}.
+\]
+The period is $-1/9$ modulo $\Z$, up to orientation. Together
+with $9A=0$ this gives order nine on $C$, and hence on every
+smooth member of $a^2+12c=0$.
 
 \begin{thebibliography}{LMPRS26}
 \raggedright
@@ -743,6 +883,7 @@ and the Beauville decomposition of the Ceresa cycle}, preprint.
 \bibitem[LSa]{BPC} J.~Laga and A.~Shnidman,
 \emph{Ceresa cycles of bielliptic Picard curves},
 J. Reine Angew. Math. \textbf{821} (2025), 23--51.
+\href{https://doi.org/10.1515/crelle-2024-0102}{doi:10.1515/crelle-2024-0102}.
 \href{https://arxiv.org/abs/2312.12965v2}{arXiv:2312.12965v2}.
 
 \bibitem[LS25]{LS} J.~Laga and A.~Shnidman, \emph{Vanishing criteria

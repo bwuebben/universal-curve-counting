@@ -1018,9 +1018,24 @@
       "website_url": "https://bwuebben.github.io/papers/ceresa-five-fixed-points/",
       "revision_date": "2027-01-01",
       "pdf": "ceresa_five_points/main.pdf",
-      "pages": 10,
-      "sha256": "f079ad76678ddfe57c55d15bf7a06738234df877bfad5ee315e2ed2531c5562e",
-      "version": "1.0"
+      "pages": 11,
+      "sha256": "1ef4d0478cec9fc6eae82702016a0ea821fd9c58ef89c38c9e9e0e4f0d584c7f",
+      "version": "2.0",
+      "concept_doi": "10.5281/zenodo.25868501",
+      "doi": "10.5281/zenodo.25868501",
+      "archive_url": "https://doi.org/10.5281/zenodo.25868501",
+      "preferred_citation_doi": "10.5281/zenodo.25868501",
+      "version_doi": "10.5281/zenodo.25886616",
+      "archive_history": [
+        {
+          "version": "1.0",
+          "revision_date": "2027-01-01",
+          "version_doi": "10.5281/zenodo.25868502",
+          "sha256": "a6482612e5f7ade3f490f24518bcc4a6888c691e19d3456f4321cde58b9dbab0",
+          "pages": 10
+        }
+      ],
+      "revision_note": "Appendix A computes a period of order nine on the curve y³ = x⁴ + x. Section 1.3 gives the three-isogeny relating the two elliptic points."
     },
     {
       "slug": "transverse-spectral-pairs",
